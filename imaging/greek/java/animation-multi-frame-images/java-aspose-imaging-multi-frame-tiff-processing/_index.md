@@ -1,50 +1,100 @@
 ---
-date: '2026-02-27'
-description: Μάθετε πώς να επεξεργάζεστε πολυκαρέ TIFF και να προσθέτετε την εξάρτηση
-  Maven για το Aspose.Imaging. Αυτό το σεμινάριο δείχνει τη μετατροπή TIFF σε JPEG
-  σε Java με σαφή βήματα και συμβουλές βέλτιστων πρακτικών.
+date: '2026-12-06'
+description: Μετατροπή TIFF σε JPEG σε Java χρησιμοποιώντας Aspose.Imaging. Μάθετε
+  πώς να φορτώνετε πολυ‑πλαισιακά TIFF, να εξάγετε κάθε πλαίσιο και να τα αποθηκεύετε
+  ως JPEG με Maven setup, licensing tips, και performance best practices.
 keywords:
-- Multi-frame TIFF processing
-- Aspose.Imaging for Java
-- Java TIFF image conversion
-- Convert TIFF to JPEG in Java
-- Animation & Multi-frame Images
-title: Επεξεργασία πολυκαρέ TIFF σε Java χρησιμοποιώντας το Aspose.Imaging
+- convert tiff to jpeg
+- aspose imaging license
+- save frames as jpeg
+- multi-frame tiff processing
+- java image conversion
+lastmod: '2026-12-06'
+og_description: Μετατροπή TIFF σε JPEG σε Java χρησιμοποιώντας Aspose.Imaging. Αυτός
+  ο οδηγός δείχνει πώς να φορτώνετε αρχεία multi‑frame TIFF, να εξάγετε κάθε πλαίσιο
+  και να τα αποθηκεύετε ως JPEG με Maven setup, licensing tips, και performance best
+  practices.
+og_image_alt: 'Guide: convert multi‑frame TIFF to JPEG in Java with Aspose.Imaging'
+og_title: Μετατροπή TIFF σε JPEG σε Java χρησιμοποιώντας Aspose.Imaging
+schemas:
+- author: Aspose
+  dateModified: '2026-12-06'
+  description: Convert TIFF to JPEG in Java using Aspose.Imaging. Learn how to load
+    multi‑frame TIFFs, extract each frame, and save them as JPEGs with Maven setup,
+    licensing tips, and performance best practices.
+  headline: Convert TIFF to JPEG in Java with Aspose.Imaging
+  type: TechArticle
+- description: Convert TIFF to JPEG in Java using Aspose.Imaging. Learn how to load
+    multi‑frame TIFFs, extract each frame, and save them as JPEGs with Maven setup,
+    licensing tips, and performance best practices.
+  name: Convert TIFF to JPEG in Java with Aspose.Imaging
+  steps:
+  - name: '**Free trial** – download a trial to evaluate the API.'
+    text: '**Free trial** – download a trial to evaluate the API.'
+  - name: '**Temporary license** – request a temporary key from the [temporary license
+      page](https://purchase.aspose.com/temporary-license/).'
+    text: '**Temporary license** – request a temporary key from the [temporary license
+      page](https://purchase.aspose.com/temporary-license/).'
+  - name: '**Purchase** – obtain a full license at the [Aspose website](https://purchase.aspose.com/buy).'
+    text: '**Purchase** – obtain a full license at the [Aspose website](https://purchase.aspose.com/buy).'
+  type: HowTo
+- questions:
+  - answer: Yes, the Aspose.Imaging Maven package bundles all required native binaries
+      for supported platforms.
+    question: Does the Maven dependency include native libraries?
+  - answer: Aspose.Imaging for Java is not officially supported on Android; use the
+      .NET version for mobile scenarios.
+    question: Can I run this code on Android?
+  - answer: Create a `JpegOptions` instance and call `setQuality(int)` before passing
+      it to `frame.save()`.
+    question: How do I set JPEG compression quality?
+  - answer: Each `TiffFrame` exposes a `getMetadata()` method that returns EXIF and
+      other TIFF tags.
+    question: Is there a way to extract metadata from each frame?
+  - answer: Aspose.Imaging automatically decompresses supported TIFF compression schemes
+      during load.
+    question: What if the TIFF uses compression (LZW, CCITT)?
+  type: FAQPage
+tags:
+- convert tiff
+- Aspose.Imaging
+- Java image processing
+- multi-frame TIFF
+- JPEG conversion
+title: Μετατροπή TIFF σε JPEG σε Java με Aspose.Imaging
 url: /el/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Mastering Multi-frame TIFF Processing in Java with Aspose.Imaging
 
-Αναζητάτε τρόπους για **επεξεργασία multi frame tiff** εικόνων αποδοτικά στις εφαρμογές Java; Σε αυτόν τον οδηγό θα μάθετε πώς να φορτώνετε ένα multi‑frame TIFF, να προσπελάζετε κάθε καρέ και να μετατρέπετε αυτά τα καρέ στη διαδεδομένη μορφή JPEG χρησιμοποιώντας το Aspose.Imaging for Java. Θα περάσουμε από τη ρύθμιση, τον κώδικα και πρακτικές συμβουλές, ώστε να μπορείτε να προσθέσετε αυτή τη δυνατότητα σε οποιοδήποτε έργο με σιγουριά.
+# Μετατροπή TIFF σε JPEG σε Java με Aspose.Imaging
 
-## Quick Answers
-- **What library handles TIFF frames?** Aspose.Imaging for Java  
-- **Which dependency adds Aspose.Imaging?** The Maven dependency for Aspose.Imaging (or Gradle equivalent)  
-- **Can I convert each frame to JPEG?** Yes – iterate `TiffFrame` objects and save with `JpegOptions`  
-- **Do I need a license for production?** A valid Aspose.Imaging license is required for commercial use  
-- **Is memory a concern?** Use try‑with‑resources to release image objects promptly  
+Σε σύγχρονες εφαρμογές Java συχνά χρειάζεται να **μετατρέψετε TIFF σε JPEG**—ιδιαίτερα όταν εργάζεστε με αρχεία multi‑frame TIFF από σαρωτές, ιατρικές συσκευές ή αρχειακά αποθετήρια. Αυτό το tutorial σας καθοδηγεί στη φόρτωση ενός multi‑frame TIFF, την εξαγωγή κάθε καρέ και την αποθήκευση αυτών των καρέ ως εικόνες JPEG χρησιμοποιώντας το Aspose.Imaging για Java. Θα δείτε επίσης πώς να ρυθμίσετε την εξάρτηση Maven, να διαχειριστείτε την άδεια και να βελτιστοποιήσετε τη χρήση μνήμης για μεγάλες παρτίδες.
 
-## What is “process multi frame tiff”?
-Η επεξεργασία multi frame tiff σημαίνει το άνοιγμα ενός αρχείου TIFF που περιέχει πολλές εικόνες (σελίδες ή καρέ animation), η εξαγωγή κάθε μεμονωμένου καρέ και, προαιρετικά, η μετατροπή ή η επεξεργασία αυτών των καρέ. Αυτό είναι συνηθισμένο στην ιατρική απεικόνιση, την αρχειοθέτηση εγγράφων και τις διαδικασίες σάρωσης.
+## Σύντομες απαντήσεις
+- **Ποια βιβλιοθήκη διαχειρίζεται τα καρέ TIFF;** Aspose.Imaging for Java.  
+- **Ποια εξάρτηση Maven προσθέτει το Aspose.Imaging;** The `aspose-imaging` artifact from Maven Central.  
+- **Μπορώ να μετατρέψω κάθε καρέ σε JPEG;** Yes—iterate `TiffFrame` objects and save them with `JpegOptions`.  
+- **Χρειάζομαι άδεια για παραγωγή;** A valid Aspose.Imaging license is required for commercial use.  
+- **Είναι η μνήμη πρόβλημα;** Use try‑with‑resources to release image objects promptly and process files in small batches.
 
-## Why use Aspose.Imaging for Java?
-Το Aspose.Imaging παρέχει ένα υψηλού επιπέδου API που αφαιρεί τις λεπτομέρειες χαμηλού επιπέδου της διαχείρισης TIFF. Υποστηρίζει όλες τις κύριες μορφές εικόνας, προσφέρει ισχυρές επιλογές όπως `JpegOptions` και λειτουργεί σταθερά σε όλες τις πλατφόρμες χωρίς εγγενείς εξαρτήσεις.
+## Τι είναι η «επεξεργασία multi frame tiff»;
+Η επεξεργασία multi‑frame TIFF σημαίνει το άνοιγμα ενός αρχείου TIFF που περιέχει πολλές εικόνες (σελίδες ή καρέ animation), την εξαγωγή κάθε μεμονωμένου καρέ και, προαιρετικά, τη μετατροπή ή την επεξεργασία αυτών των καρέ. Αυτή η τεχνική είναι κοινή στην ιατρική απεικόνιση, την αρχειοθέτηση εγγράφων και τις ροές εργασίας σάρωσης, επιτρέποντας στους προγραμματιστές να διαχειρίζονται έγγραφα πολλαπλών σελίδων ως ξεχωριστές εικόνες.
 
-## Prerequisites
+## Γιατί να χρησιμοποιήσετε το Aspose.Imaging για Java;
+Το Aspose.Imaging παρέχει ένα υψηλού επιπέδου, πλήρως διαχειριζόμενο API που αφαιρεί την ανάγκη για χαμηλού επιπέδου χειρισμό TIFF. Υποστηρίζει **50+** μορφές εισόδου και εξόδου, μπορεί να επεξεργαστεί έγγραφα εκατοντάδων σελίδων χωρίς να φορτώνει ολόκληρο το αρχείο στη μνήμη, και προσφέρει ενσωματωμένες επιλογές όπως `JpegOptions` για λεπτομερή έλεγχο της ποιότητας εξόδου.
 
-- **Java Development Kit (JDK)** – οποιαδήποτε πρόσφατη έκδοση (συνιστάται 8+)  
-- **Aspose.Imaging for Java** – προστίθεται μέσω Maven ή Gradle (δείτε την επόμενη ενότητα)  
-- Βασικές γνώσεις Java file‑IO  
+## Προαπαιτούμενα
+- **Java Development Kit (JDK)** – έκδοση 8 ή νεότερη.  
+- **Aspose.Imaging for Java** – προστέθηκε μέσω Maven ή Gradle (δείτε την επόμενη ενότητα).  
+- Βασική εξοικείωση με το Java file‑I/O.
 
-## Maven Dependency for Aspose.Imaging
+## Εξάρτηση Maven για το Aspose.Imaging
 
-Για να ξεκινήσετε, προσθέστε την **maven dependency aspose imaging** στο έργο σας. Αυτή η μοναδική γραμμή φέρνει όλα όσα χρειάζεστε.
+Προσθέστε την παρακάτω εξάρτηση Maven στο `pom.xml`. Αυτή η μοναδική γραμμή φέρνει τη βασική βιβλιοθήκη και όλα τα απαιτούμενα native binaries.
 
 ```xml
 <dependency>
@@ -54,34 +104,35 @@ weight: 1
 </dependency>
 ```
 
-Αν προτιμάτε Gradle, το ισοδύναμο απόσπασμα είναι:
+Αν προτιμάτε Gradle, χρησιμοποιήστε το αντίστοιχο απόσπασμα:
 
 ```gradle
-compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
+implementation 'com.aspose:aspose-imaging:25.5'
 ```
 
 Μπορείτε επίσης να κατεβάσετε το πιο πρόσφατο JAR απευθείας από τη σελίδα κυκλοφορίας: [Aspose.Imaging for Java releases](https://releases.aspose.com/imaging/java/).
 
-### License Acquisition Steps
+### Βήματα απόκτησης άδειας
+1. **Δωρεάν δοκιμή** – κατεβάστε μια δοκιμή για να αξιολογήσετε το API.  
+2. **Προσωρινή άδεια** – ζητήστε ένα προσωρινό κλειδί από τη [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).  
+3. **Αγορά** – αποκτήστε πλήρη άδεια στον [ιστότοπο Aspose](https://purchase.aspose.com/buy).
 
-1. **Free Trial** – κατεβάστε μια δοκιμαστική έκδοση για να αξιολογήσετε το API.  
-2. **Temporary License** – ζητήστε ένα προσωρινό κλειδί από τη [temporary license page](https://purchase.aspose.com/temporary-license/).  
-3. **Purchase** – αποκτήστε πλήρη άδεια στην [Aspose website](https://purchase.aspose.com/buy).
+## Βασική αρχικοποίηση
 
-## Basic Initialization
-
-Μόλις η εξάρτηση είναι στη θέση της, εισάγετε την κύρια κλάση και αρχίστε να χρησιμοποιείτε το API:
+Η κλάση `Image` είναι το σημείο εισόδου του Aspose.Imaging για φόρτωση και επεξεργασία αρχείων εικόνας. Εισάγετε την και αρχίστε να χρησιμοποιείτε το API:
 
 ```java
 import com.aspose.imaging.Image;
 // Your code for using Aspose.Imaging here.
 ```
 
-## Implementation Guide
+## Πώς να μετατρέψετε TIFF σε JPEG σε Java
 
-### Load and Access TIFF Frames
+Η μέθοδος `Image.load` διαβάζει ένα αρχείο εικόνας και επιστρέφει το αντίστοιχο αντικείμενο εικόνας.  
+Ένα `TiffFrame` αντιπροσωπεύει μια μεμονωμένη σελίδα ή καρέ μέσα σε μια multi‑frame εικόνα TIFF.  
+Η κλάση `JpegOptions` διαμορφώνει ρυθμίσεις JPEG όπως η ποιότητα και η προοδευτική κωδικοποίηση.
 
-Παρακάτω είναι ο κώδικας που ανοίγει ένα multi‑frame TIFF και ανακτά τα καρέ του.
+Φορτώστε το multi‑frame TIFF, επαναλάβετε κάθε `TiffFrame` και αποθηκεύστε το ως JPEG χρησιμοποιώντας `JpegOptions`. Αυτό το μοτίβο δύο βημάτων διαχειρίζεται οποιονδήποτε αριθμό καρέ και σας επιτρέπει να ελέγχετε την ποιότητα συμπίεσης ενώ διατηρείτε την πιστότητα της εικόνας. Η μέθοδος `Image.load` επιστρέφει ένα αντικείμενο `TiffImage`, και το `getFrames()` παρέχει έναν πίνακα αντικειμένων `TiffFrame`—κάθε ένα αντιπροσωπεύει μια μεμονωμένη σελίδα ή καρέ animation.
 
 ```java
 import com.aspose.imaging.Image;
@@ -93,11 +144,7 @@ try (TiffImage multiImage = (TiffImage) Image.load("YOUR_DOCUMENT_DIRECTORY/samp
 }
 ```
 
-Η μέθοδος `Image.load` επιστρέφει ένα αντικείμενο `TiffImage`, και το `getFrames()` σας δίνει έναν πίνακα αντικειμένων `TiffFrame`—κάθε ένα αντιπροσωπεύει μια μεμονωμένη σελίδα ή καρέ animation.
-
-### Save TIFF Frame to JPEG Format
-
-Τώρα επαναλάβετε τα καρέ και αποθηκεύστε το καθένα ως JPEG. Η κλάση `JpegOptions` σας επιτρέπει να ελέγχετε την ποιότητα και άλλες ρυθμίσεις.
+Η κλάση `JpegOptions` σας επιτρέπει να ορίσετε ρυθμίσεις JPEG όπως η ποιότητα συμπίεσης, η προοδευτική κωδικοποίηση και το βάθος χρώματος.
 
 ```java
 import com.aspose.imaging.fileformats.tiff.TiffFrame;
@@ -111,76 +158,100 @@ for (TiffFrame frame : frames) {
 }
 ```
 
-Αισθανθείτε ελεύθεροι να προσαρμόσετε το `JpegOptions` (π.χ., `setQuality(90)`) ώστε να ανταποκρίνεται στις οπτικές σας απαιτήσεις.
+## Πρακτικές εφαρμογές
+- **Ιατρική απεικόνιση** – Μετατρέψτε τα στοίβα DICOM‑derived TIFF σε JPEG για γρήγορη προεπισκόπηση στο web.  
+- **Αρχειοθέτηση εγγράφων** – Εξάγετε μεμονωμένες σελίδες από σαρωμένα multi‑page TIFF.  
+- **Διαχείριση ψηφιακών πόρων** – Δημιουργήστε μικρογραφίες JPEG από υψηλής ανάλυσης TIFF πόρους.
 
-## Practical Applications
+## Σκέψεις απόδοσης
+- **Απόρριψη νωρίς** – Το μπλοκ try‑with‑resources απελευθερώνει αυτόματα τους εγγενείς πόρους.  
+- **Επεξεργασία παρτίδων** – Επεξεργαστείτε αρχεία σε μικρές παρτίδες για προβλέψιμη χρήση μνήμης.  
+- **Παράλληλη εκτέλεση** – Για μεγάλες συλλογές, εξετάστε ένα thread pool, αλλά κρατήστε τον κύκλο ζωής κάθε εικόνας απομονωμένο.
 
-- **Medical Imaging** – Μετατροπή στοίβων TIFF προερχόμενων από DICOM σε JPEG για γρήγορη προεπισκόπηση στο web.  
-- **Document Archiving** – Εξαγωγή μεμονωμένων σελίδων από σκαναρισμένα multi‑page TIFF.  
-- **Digital Asset Management** – Δημιουργία μικρογραφιών JPEG από υψηλής ανάλυσης περιουσιακά στοιχεία TIFF.
+## Συμπέρασμα
 
-## Performance Considerations
+Τώρα έχετε μάθει πώς να **μετατρέψετε TIFF σε JPEG** σε Java, να εξάγετε κάθε καρέ από ένα multi‑frame TIFF και να τα αποθηκεύσετε αποδοτικά με το Aspose.Imaging. Ενσωματώστε αυτά τα αποσπάσματα στον service layer, στα batch jobs ή σε desktop εργαλεία για να προσθέσετε ισχυρή διαχείριση εικόνων με ελάχιστη προσπάθεια.
 
-- **Dispose Early** – Το μπλοκ try‑with‑resources απελευθερώνει αυτόματα τους εγγενείς πόρους.  
-- **Batch Processing** – Επεξεργαστείτε αρχεία σε μικρές παρτίδες για να διατηρήσετε την κατανάλωση μνήμης προβλέψιμη.  
-- **Parallelism** – Για μεγάλες συλλογές, εξετάστε τη χρήση thread pool, αλλά κρατήστε τη ζωή κάθε εικόνας ανεξάρτητη.
-
-## Conclusion
-
-Τώρα έχετε μάθει πώς να **process multi frame tiff** αρχεία, να εξάγετε κάθε καρέ και να τα μετατρέπετε σε JPEG χρησιμοποιώντας το Aspose.Imaging for Java. Ενσωματώστε αυτά τα αποσπάσματα κώδικα στο service layer, στα batch jobs ή σε desktop εργαλεία για να προσθέσετε ισχυρή διαχείριση εικόνας με ελάχιστη προσπάθεια.
-
-### Next Steps
+### Επόμενα βήματα
 Εξερευνήστε περισσότερες δυνατότητες—όπως αλλαγή μεγέθους, περικοπή ή εφαρμογή φίλτρων—επισκεπτόμενοι την [official documentation](https://reference.aspose.com/imaging/java/). Πειραματιστείτε με άλλες μορφές εξόδου (PNG, BMP) για να διευρύνετε το εργαλείο σας.
 
-## FAQ Section
+## Ενότητα Συχνών Ερωτήσεων
+- **Τι είναι ένα multi‑frame TIFF;**  
+  Ένα multi‑frame TIFF περιέχει πολλαπλές εικόνες μέσα σε ένα μόνο αρχείο, συχνά χρησιμοποιείται για αποθήκευση ακολουθιών όπως σάρωση ή animation.  
 
-1. **What is a multi-frame TIFF?**  
-   - A multi-frame TIFF contains multiple images within a single file, often used for storing sequences like scans or animations.  
-2. **Can I convert other image formats using Aspose.Imaging?**  
-   - Yes, Aspose.Imaging supports various formats including PNG, BMP, GIF, and more.  
-3. **What are the system requirements for running Aspose.Imaging?**  
-   - Ensure you have Java installed and your IDE is configured to use Maven or Gradle as needed.  
-4. **How do I handle large TIFF files?**  
-   - Utilize try‑with‑resources for memory management and process images in chunks if necessary.  
-5. **Is there support for additional image manipulations with Aspose.Imaging?**  
-   - Absolutely, you can perform operations like resizing, cropping, filtering, and more.
+- **Μπορώ να μετατρέψω άλλες μορφές εικόνας χρησιμοποιώντας το Aspose.Imaging;**  
+  Ναι, το Aspose.Imaging υποστηρίζει PNG, BMP, GIF και πολλές άλλες μορφές.  
 
-## Frequently Asked Questions
+- **Ποιες είναι οι απαιτήσεις συστήματος για το Aspose.Imaging;**  
+  Βεβαιωθείτε ότι έχετε εγκατεστημένο το Java και ότι το IDE σας είναι ρυθμισμένο να χρησιμοποιεί Maven ή Gradle όπως απαιτείται.  
 
-**Q: Does the Maven dependency include native libraries?**  
-A: Yes, the Aspose.Imaging Maven package bundles all required native binaries for supported platforms.
+- **Πώς να διαχειριστώ μεγάλα αρχεία TIFF;**  
+  Χρησιμοποιήστε try‑with‑resources για διαχείριση μνήμης και επεξεργαστείτε τις εικόνες σε τμήματα αν χρειαστεί.  
 
-**Q: Can I run this code on Android?**  
-A: Aspose.Imaging for Java is not officially supported on Android; use the .NET version for mobile scenarios.
+- **Υπάρχει υποστήριξη για πρόσθετες επεξεργασίες εικόνας με το Aspose.Imaging;**  
+  Απόλυτα—μπορείτε να αλλάξετε μέγεθος, να περικόψετε, να εφαρμόσετε φίλτρα και πολλά άλλα.  
 
-**Q: How do I set JPEG compression quality?**  
-A: Create a `JpegOptions` instance and call `setQuality(int)` before passing it to `frame.save()`.
+## Συχνές ερωτήσεις
 
-**Q: Is there a way to extract metadata from each frame?**  
-A: Each `TiffFrame` exposes a `getMetadata()` method that returns EXIF and other TIFF tags.
+**Q: Περιλαμβάνει η εξάρτηση Maven native libraries;**  
+A: Ναι, το πακέτο Aspose.Imaging Maven περιλαμβάνει όλα τα απαιτούμενα native binaries για τις υποστηριζόμενες πλατφόρμες.
 
-**Q: What if the TIFF uses compression (LZW, CCITT)?**  
-A: Aspose.Imaging automatically decompresses supported TIFF compression schemes during load.
+**Q: Μπορώ να τρέξω αυτόν τον κώδικα σε Android;**  
+A: Το Aspose.Imaging for Java δεν υποστηρίζεται επίσημα σε Android· χρησιμοποιήστε την έκδοση .NET για κινητές πλατφόρμες.
 
-## Resources
+**Q: Πώς ορίζω την ποιότητα συμπίεσης JPEG;**  
+A: Δημιουργήστε μια παρουσία `JpegOptions` και καλέστε `setQuality(int)` πριν τη περάσετε στο `frame.save()`.
 
-- [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)
-- [Download Latest Release](https://releases.aspose.com/imaging/java/)
-- [Purchase License](https://purchase.aspose.com/buy)
-- [Free Trial Download](https://releases.aspose.com/imaging/java/)
-- [Request Temporary License](https://purchase.aspose.com/temporary-license/)
+**Q: Υπάρχει τρόπος εξαγωγής μεταδεδομένων από κάθε καρέ;**  
+A: Κάθε `TiffFrame` εκθέτει τη μέθοδο `getMetadata()` που επιστρέφει EXIF και άλλες ετικέτες TIFF.
+
+**Q: Τι γίνεται αν το TIFF χρησιμοποιεί συμπίεση (LZW, CCITT);**  
+A: Το Aspose.Imaging αποσυμπιέζει αυτόματα τις υποστηριζόμενες τεχνικές συμπίεσης TIFF κατά τη φόρτωση.
+
+## Πόροι
+- [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)  
+- [Download Latest Release](https://releases.aspose.com/imaging/java/)  
+- [Purchase License](https://purchase.aspose.com/buy)  
+- [Free Trial Download](https://releases.aspose.com/imaging/java/)  
+- [Request Temporary License](https://purchase.aspose.com/temporary-license/)  
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-12-06  
+**Δοκιμή με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose  
+
+
+
+
+
+
+
+
+
+```xml
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-imaging</artifactId>
+    <version>25.5</version>
+</dependency>
+```
+
+```gradle
+compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
+```
+
+## Σχετικά Μαθήματα
+
+- [Aspose.Imaging Java: Load and Save TIFF Frames Efficiently](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
+- [Extract Tiff Frames To Bmp Aspose Imaging Java](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [process multi frame tiff in Java using Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
