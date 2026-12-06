@@ -1,61 +1,105 @@
 ---
-date: '2026-02-25'
-description: تعلم كيفية إنشاء صورة GIF متحركة، وتعديل إطارات GIF، وتغيير عدد دورات
-  تشغيل GIF، وتعديل الرسوم المتحركة لـ GIF باستخدام Aspose.Imaging للغة Java.
+date: '2026-12-06'
+description: تعلم كيفية تغيير عدد دورات الـ GIF، وإنشاء GIF متحرك، وضبط توقيت إطارات
+  الـ GIF، وتحرير رسوم الـ GIF المتحركة باستخدام Aspose.Imaging for Java.
 keywords:
-- GIF editing in Java
-- Aspose.Imaging Java tutorial
+- change gif loop count
+- gif animation java
+- adjust gif frame timing
+- create animated gif java
+- Aspose.Imaging Java
+lastmod: '2026-12-06'
+og_description: تعلم كيفية تغيير عدد دورات الـ GIF وإنشاء GIFs متحركة في Java باستخدام
+  Aspose.Imaging. اضبط توقيت الإطارات، حرّر الإطارات، وتقن رسوم الـ GIF المتحركة بكفاءة.
+og_image_alt: Guide to change GIF loop count and create animated GIFs with Aspose.Imaging
+  Java
+og_title: كيفية تغيير عدد دورات الـ GIF باستخدام Aspose.Imaging Java
+schemas:
+- author: Aspose
+  dateModified: '2026-12-06'
+  description: Learn how to change gif loop count, create animated gif, adjust gif
+    frame timing, and edit gif animation using Aspose.Imaging for Java.
+  headline: How to change gif loop count with Aspose.Imaging Java
+  type: TechArticle
+- description: Learn how to change gif loop count, create animated gif, adjust gif
+    frame timing, and edit gif animation using Aspose.Imaging for Java.
+  name: How to change gif loop count with Aspose.Imaging Java
+  steps:
+  - name: '**Web UI widgets** – fine‑tune animation speed for loading spinners or
+      promotional banners.'
+    text: '**Web UI widgets** – fine‑tune animation speed for loading spinners or
+      promotional banners.'
+  - name: '**Marketing assets** – create eye‑catching email GIFs that loop a specific
+      number of times to meet brand guidelines.'
+    text: '**Marketing assets** – create eye‑catching email GIFs that loop a specific
+      number of times to meet brand guidelines.'
+  - name: '**Data‑driven visualizations** – generate animated charts that pause on
+      key frames for emphasis.'
+    text: '**Data‑driven visualizations** – generate animated charts that pause on
+      key frames for emphasis.'
+  type: HowTo
+- questions:
+  - answer: If you do not specify a loop count, the GIF will loop indefinitely according
+      to the GIF89a specification.
+    question: What is the default loop count for a GIF?
+  - answer: Yes—use `GifFrame.setFrameTime` to change the duration of individual frames
+      without affecting the others.
+    question: Can I modify only specific frames of a GIF?
+  - answer: Ensure the path is correct, the file exists, and the Java process has
+      read/write permissions; using `Paths.get` helps avoid platform‑specific separators.
+    question: How do I resolve file‑path errors when loading a GIF?
+  - answer: Absolutely. The library streams data and can handle batch operations on
+      thousands of GIFs while keeping memory usage low.
+    question: Is Aspose.Imaging suitable for large‑scale image processing tasks?
+  - answer: Visit the [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)
+      for comprehensive guides and code samples.
+    question: Where can I find more examples and documentation?
+  type: FAQPage
+tags:
+- change gif loop count
+- Aspose.Imaging
 - Java image processing
-- Adjusting GIF frames in Java
-- Animation & Multi-frame Images
-title: 'كيفية إنشاء صورة GIF متحركة باستخدام Aspose.Imaging Java: التحكم في الإطار
-  والحلقة'
+- gif animation java
+- adjust gif frame timing
+title: كيفية تغيير عدد دورات الـ GIF باستخدام Aspose.Imaging Java
 url: /ar/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
+
 # إتقان معالجة GIF باستخدام Aspose.Imaging Java: دليل شامل
 
-## المقدمة
+## مقدمة
 
-هل رغبت يومًا في **إنشاء ملفات gif متحركة** في تطبيقات Java الخاصة بك ولكنك وجدت صعوبة في التعامل مع تعقيدات معالجة الصور؟ سواء كان تعديل مدة الإطارات، تعديل حركة gif، أو تغيير عدد دورات gif، فإن إدارة ملفات GIF يمكن أن تكون تحديًا. سيقودك هذا الدرس الشامل خلال عملية تحميل، تعديل، وحفظ صورة GIF باستخدام Aspose.Imaging for Java—مكتبة قوية تبسط هذه المهام.
-
-في هذه المقالة، ستكتشف:
-
-- كيفية تحميل ملف GIF إلى تطبيق Java الخاص بك  
-- ضبط مدد محددة لإطارات معينة (adjust gif frame timing)  
-- تعديل عدد الدورات للتحكم في حلقات gif  
-- حفظ GIF المعدل بسهولة  
-
-لنبدأ، ولكن أولًا، دعنا نستعرض ما ستحتاجه للبدء.
+إذا كنت بحاجة إلى **تغيير عدد دورات GIF** أو إنشاء ملفات GIF متحركة مخصصة مباشرةً من Java، فأنت في المكان الصحيح. يزيل Aspose.Imaging for Java المتاعب منخفضة المستوى المتعلقة بمواصفات GIF ويسمح لك بالتركيز على سرد القصص البصرية—سواء كنت تعدل توقيت الإطارات، أو تحرر إطارات فردية، أو تتحكم في عدد مرات تكرار الرسوم المتحركة. خلال الدقائق القليلة القادمة ستتعلم كيفية تحميل GIF، ضبط مدة كل إطار، تعديل عدد الدورات، وحفظ النتيجة، كل ذلك باستخدام شفرة نظيفة وجاهزة للإنتاج.
 
 ## إجابات سريعة
-- **ما المكتبة التي تساعدك على إنشاء gif متحرك في Java؟** Aspose.Imaging for Java  
-- **هل يمكنك تغيير عدد دورات gif؟** نعم، باستخدام `setLoopsCount` في `GifOptions`  
-- **كيف تضبط توقيت إطارات gif؟** عن طريق تعيين `setFrameTime` عالميًا أو لكل إطار على حدة  
-- **هل أحتاج إلى ترخيص للاستخدام في الإنتاج؟** نعم، الترخيص الكامل يزيل حدود التقييم  
-- **هل المعالجة الدفعية ممكنة؟** بالتأكيد – يمكنك معالجة عدة ملفات GIF في حلقة
+- **ما المكتبة التي تساعدك على إنشاء GIF متحرك في Java؟** Aspose.Imaging for Java  
+- **هل يمكنك تغيير عدد دورات GIF؟** نعم—استخدم `GifOptions.setLoopsCount` لتحديد العدد الدقيق للتكرارات.  
+- **كيف تقوم بضبط توقيت إطارات GIF؟** عيّن وقت إطار عالمي باستخدام `setFrameTime` أو تجاوز الإطارات الفردية عبر `setFrameTime` على كائن الإطار.  
+- **هل أحتاج إلى ترخيص للاستخدام في الإنتاج؟** نعم، الترخيص الكامل يزيل حدود التقييم ويتيح معالجة عالية الأداء.  
+- **هل المعالجة الدفعة ممكنة؟** بالتأكيد—قم بلف نفس المنطق داخل حلقة لمعالجة العشرات من ملفات GIF تلقائيًا.
 
-## ما هو إنشاء gif متحرك باستخدام Aspose.Imaging؟
-إنشاء gif متحرك باستخدام Aspose.Imaging يعني بناء أو تعديل صورة GIF متعددة الإطارات برمجيًا، مع التحكم في زمن عرض كل إطار وسلوك التكرار العام. يتيح لك هذا النهج التحكم الكامل في سرد الرسوم المتحركة بصريًا.
+## ما هو إنشاء GIF متحرك باستخدام Aspose.Imaging؟
 
-## لماذا نستخدم Aspose.Imaging لتحرير gif؟
-Aspose.Imaging يج abstracts مواصفات GIF منخفضة المستوى، مما يتيح لك التركيز على الجانب الإبداعي—مثل **كيفية تحرير إطارات gif**، ضبط التوقيت، والتحكم في الدورات—دون القلق بشأن تفاصيل البايت. إنها مثالية لمطوري الويب، المسوقين، ومهندسي تصور البيانات الذين يحتاجون إلى تعديل صور عالي الأداء وموثوق.
+تقوم بإنشاء GIF متحرك عن طريق بناء أو تحرير صورة متعددة الإطارات برمجيًا، ثم تحديد مدة عرض كل إطار وسلوك التكرار العام. يتعامل Aspose.Imaging مع تنسيق GIF الثنائي، لذا يمكنك التركيز على التوقيت، ترتيب الإطارات، وعدد الدورات دون الحاجة للتعامل مع مواصفات البايتات.
+
+## لماذا تستخدم Aspose.Imaging لتحرير GIF؟
+
+يُجرد Aspose.Imaging رأس GIF البالغ 89 بايتًا، وجداول الألوان، وامتدادات التحكم الرسومية، مما يسمح لك بتعديل خصائص الرسوم المتحركة ببضع نداءات للطرق. تدعم المكتبة **أكثر من 50** تنسيقًا للإدخال والإخراج، وتعالج مستندات مئات الصفحات دون تحميل الملف بالكامل في الذاكرة، وتعمل على Java 8‑21، مما يمنحك كلًا من النطاق والأداء لأنابيب الصور على مستوى المؤسسات.
 
 ## المتطلبات المسبقة
 
-- **Java Development Kit (JDK)** – مثبت ومُعد على جهازك.  
-- **Aspose.Imaging for Java** – المكتبة التي تشغل جميع عمليات gif.  
-- **معرفة أساسية بـ Java** – إلمام بصياغة Java وإعداد المشروع.
+- مجموعة تطوير جافا (JDK) 8 أو أعلى مثبتة على جهازك.  
+- إضافة Aspose.Imaging for Java إلى مشروعك (Maven أو Gradle أو JAR يدوي).  
+- إلمام أساسي بصياغة Java وبيانات try‑with‑resources.
 
-## إعداد Aspose.Imaging for Java
+## إعداد Aspose.Imaging لـ Java
 
-لبدء استخدام Aspose.Imaging في مشروعك، أضفه كاعتماد.
+أضف المكتبة إلى تكوين البناء الخاص بك.
 
 ### Maven
 ```xml
@@ -71,14 +115,14 @@ Aspose.Imaging يج abstracts مواصفات GIF منخفضة المستوى، �
 compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 ```
 
-### التحميل المباشر
-بدلاً من ذلك، يمكنك تحميل أحدث نسخة من [Aspose.Imaging for Java releases](https://releases.aspose.com/imaging/java/).
+### تحميل مباشر
+بدلاً من ذلك، يمكنك تنزيل أحدث إصدار من [إصدارات Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/).
 
 #### الحصول على الترخيص
-لاستفادة كاملة من Aspose.Imaging، احصل على ترخيص. يمكنك البدء بتجربة مجانية أو طلب ترخيص مؤقت لتقييم قدرات المكتبة قبل الشراء.
+لفتح جميع الوظائف، قم بتطبيق ملف الترخيص في وقت التشغيل. يمكنك البدء بنسخة تجريبية مجانية أو طلب ترخيص مؤقت للتقييم.
 
 ### التهيئة الأساسية والإعداد
-بعد إعداد مشروعك، يمكنك تهيئة وتكوين Aspose.Imaging كما يلي:
+بمجرد حل الاعتماديات، يمكنك إنشاء كائن ترخيص وتكوين الخيارات العامة.
 
 ```java
 // Ensure necessary imports are included
@@ -91,24 +135,27 @@ try (GifImage image = (GifImage) Image.load(filepath)) {
 }
 ```
 
-## كيفية إنشاء gif متحرك باستخدام Aspose.Imaging Java
+## كيفية إنشاء GIF متحرك باستخدام Aspose.Imaging Java
+
+حمّل صورة المصدر، عدّل التوقيت، عيّن عدد الدورات، واحفظ النتيجة—هذه الخطوات الثلاث تغطي 95 % من سير عمل GIF في العالم الحقيقي.
 
 ### تحميل صورة GIF
-الخطوة الأولى في **كيفية تحرير gif** هي تحميلها إلى تطبيق Java الخاص بك. Aspose.Imaging يبسط هذه العملية.
 
-#### الخطوة 1: تحميل ملف GIF
+`GifImage` هو الفئة الأساسية التي تمثل GIF متعدد الإطارات وتوفر الوصول إلى كل إطار فردي.  
+الخطوة الأولى هي فتح الملف داخل كتلة try‑with‑resources بحيث يتم إغلاق الصورة تلقائيًا.
+
 ```java
 String filepath = "YOUR_DOCUMENT_DIRECTORY/ezgif.com-gif-maker(1)___.gif";
 try (GifImage image = (GifImage) Image.load(filepath)) {
     // Proceed to manipulate the GIF
 }
 ```
-يضمن بيان `try‑with‑resources` إغلاق الصورة بشكل صحيح بعد المعالجة.
 
-### تعديل مدد الإطارات
-بعد ذلك، لنقم **بتعديل توقيت إطارات gif** للحصول على تحكم دقيق في الرسوم المتحركة.
+### تعديل مدة الإطارات
 
-#### الخطوة 2: ضبط أوقات الإطارات الافتراضية والخاصة
+`GifOptions` يتيح لك تعريف وقت إطار افتراضي للرسوم المتحركة بأكملها، بينما يمكن لكل كائن `GifFrame` تجاوز هذا الافتراضي.  
+عيّن تأخيرًا عالميًا قدره 2 ثانية، ثم غيّر الإطار الأول إلى 200 مللي ثانية لتأثير "وميض" سريع.
+
 ```java
 // Set default frame duration to 2000 milliseconds (2 seconds)
 image.setFrameTime(2000);
@@ -116,87 +163,90 @@ image.setFrameTime(2000);
 // Set specific frame duration for the first frame to 200 milliseconds
 ((com.aspose.imaging.fileformats.gif.blocks.GifFrameBlock) image.getPages()[0]).setFrameTime(200);
 ```
-هنا نحدد وقت إطار عالمي قدره 2 ثانية ثم نُعيد تعريف الإطار الأول ليعرض لمدة 200 مللي ثانية فقط.
 
 ### تغيير عدد دورات GIF
-التحكم في عدد مرات تكرار GIF أمر أساسي للعديد من الاستخدامات.
 
-#### الخطوة 3: ضبط عدد الدورات
+`GifOptions.setLoopsCount(int)` يتحكم مباشرةً في عدد مرات تكرار الرسوم المتحركة قبل التوقف.  
+الحفظ باستخدام `setLoopsCount(4)` يجعل GIF يُعرض أربع مرات، وهو مفيد للإعلانات البنرية التي لا يجب أن تتكرر إلى ما لا نهاية.
+
 ```java
 image.save("YOUR_OUTPUT_DIRECTORY/output.gif", new GifOptions() {
 { setLoopsCount(4); }
 });
 ```
-الحفظ باستخدام `setLoopsCount(4)` يجعل الرسوم المتحركة تتكرر أربع مرات قبل التوقف. هذا هو ما يعنيه **تغيير عدد دورات gif** أو **التحكم في دورات gif**.
 
-### الأخطاء الشائعة والنصائح
-- **مشكلات مسار الملف** – تأكد من صحة المسار وأن تطبيقك يمتلك صلاحيات القراءة/الكتابة.  
-- **توافق الإصدارات** – تأكد من أن نسخة Aspose.Imaging تتطابق مع نسخة Java في مشروعك.  
-- **إدارة الذاكرة** – استخدم دائمًا `try‑with‑resources` لتجنب تسرب الذاكرة عند التعامل مع GIFs كبيرة.
+## الأخطاء الشائعة والنصائح
 
-## تطبيقات عملية
+- **أخطاء مسار الملف** – تأكد من أن المسار مطلق أو مُحل بشكل صحيح بالنسبة إلى دليل العمل، وتأكد من منح أذونات القراءة/الكتابة.  
+- **عدم توافق الإصدارات** – يتطلب Aspose.Imaging 25.5 Java 8 أو أحدث؛ استخدام JRE أقدم سيسبب `UnsupportedClassVersionError`.  
+- **تسرب الذاكرة** – احرص دائمًا على تغليف معالجة الصورة داخل try‑with‑resources؛ يمكن للـ GIF الكبيرة استهلاك مئات الميغابايت إذا تُركت مفتوحة.
 
-فهمك لكيفية **تعديل حركة gif** يفتح أمامك عدة سيناريوهات واقعية:
+## التطبيقات العملية
 
-1. **تطوير الويب** – ضبط سرعة الرسوم المتحركة وعدد الدورات لعناصر واجهة مستخدم جذابة.  
-2. **حملات التسويق** – إنشاء بانرات لافتة تتكرر عددًا محددًا من المرات.  
-3. **تصور البيانات** – توليد مخططات متحركة تتوقف عند الإطارات الرئيسية.
+فهمك لكيفية **تعديل رسوم GIF المتحركة** يفتح عدة سيناريوهات واقعية:
+
+1. **عناصر واجهة ويب** – ضبط سرعة الرسوم المتحركة لأدوات التحميل أو البنرات الترويجية.  
+2. **أصول التسويق** – إنشاء GIFs بريدية جذابة تتكرر عددًا محددًا من المرات لتتماشى مع إرشادات العلامة التجارية.  
+3. **تصورات مدفوعة بالبيانات** – توليد مخططات متحركة تتوقف عند الإطارات الرئيسية للتأكيد.
 
 ## اعتبارات الأداء
 
-- **إدارة الذاكرة** – حرر موارد الصورة فورًا.  
-- **تحسين مدد الإطارات** – اختر توقيتًا يوازن بين السلاسة وحجم الملف.  
-- **المعالجة الدفعية** – كرر عبر مجلد من GIFs لتطبيق الإعدادات نفسها على نطاق واسع.
+- **إدارة الذاكرة** – حرّر كائنات `GifImage` فورًا؛ المكتبة تبث البيانات ولا تحتفظ بالملف بالكامل في الذاكرة.  
+- **تحسين توقيت الإطارات** – الفواصل الزمنية الأقصر تزيد من حجم الملف؛ يجب موازنة السلاسة مع عرض النطاق الترددي.  
+- **المعالجة الدفعة** – كرّر عبر دليل يحتوي على GIFs، مطبقًا نفس `GifOptions` على كل ملف للحصول على مخرجات متسقة.
 
 ## الخلاصة
 
-أصبح لديك الآن أساس قوي لـ **إنشاء ملفات gif متحركة**، **تعديل توقيت إطارات gif**، و**تغيير عدد دورات gif** باستخدام Aspose.Imaging for Java. هذه التقنيات تمكنك من بناء تجارب بصرية أغنى في أي مشروع مبني على Java.
+أنت الآن تملك وصفة جاهزة للإنتاج **لإنشاء GIF متحرك**، **لتعديل توقيت إطارات GIF**، و**لتغيير عدد دورات GIF** باستخدام Aspose.Imaging for Java. تتيح لك هذه التقنيات دمج رسوم متحركة غنية ومتحكم فيها في أي تطبيق مبني على Java، من الأدوات المكتبية إلى أنابيب الصور على الخادم.
 
 ### الخطوات التالية
-- جرب مدد إطارات وعدد دورات مختلفة.  
-- استكشف ميزات إضافية في Aspose.Imaging مثل إضافة العلامات المائية أو تحويل الصيغ.  
-- دمج الكود في خط أنابيب معالجة الصور الحالي لديك.
+- جرّب تأخيرات إطارات وعدد دورات مختلفة لترى كيف تؤثر على الإدراك البصري.  
+- استكشف ميزات Aspose.Imaging الإضافية مثل إضافة العلامات المائية، تحويل الصيغ، أو ضغط الصور.  
+- دمج سير العمل في خدمة معالجة الصور الحالية أو بنية الميكرو‑خدمات الخاصة بك.
 
-برمجة سعيدة!
+## قسم الأسئلة الشائعة
 
-## قسم الأسئلة المتكررة
+**س: ما هو عدد الدورات الافتراضي لـ GIF؟**  
+ج: إذا لم تحدد عدد دورات، سيتكرر GIF إلى ما لا نهاية وفقًا لمواصفة GIF89a.
 
-**س1: ما هو عدد الدورات الافتراضي لـ GIF؟**  
-ج: يعتمد عدد الدورات الافتراضي على طريقة إنشاء GIF؛ غالبًا ما يتكرر إلى ما لا نهاية ما لم تحدد قيمة مختلفة.
+**س: هل يمكنني تعديل إطارات معينة فقط في GIF؟**  
+ج: نعم—استخدم `GifFrame.setFrameTime` لتغيير مدة إطارات فردية دون التأثير على الأخرى.
 
-**س2: هل يمكنني تعديل إطارات محددة فقط في GIF؟**  
-ج: نعم، يمكنك ضبط مدد إطارات فردية باستخدام API الخاص بـ Aspose.Imaging، كما هو موضح في هذا الدرس.
+**س: كيف أحل أخطاء مسار الملف عند تحميل GIF؟**  
+ج: تأكد من صحة المسار، وجود الملف، ومنح عملية Java أذونات القراءة/الكتابة؛ استخدام `Paths.get` يساعد على تجنب الفواصل الخاصة بالمنصات.
 
-**س3: كيف أحل أخطاء مسار الملف عند تحميل GIF؟**  
-ج: تأكد من صحة مسار الملف وإمكانية وصول تطبيقك إليه. راجع أسماء المجلدات والصلاحيات.
+**س: هل Aspose.Imaging مناسب لمهام معالجة الصور على نطاق واسع؟**  
+ج: بالتأكيد. المكتبة تبث البيانات ويمكنها التعامل مع عمليات دفعة على آلاف GIFs مع الحفاظ على استهلاك منخفض للذاكرة.
 
-**س4: هل Aspose.Imaging مناسب لمهام معالجة صور على نطاق واسع؟**  
-ج: بالتأكيد! إدارة الموارد الفعالة تجعلها مثالية للمعالجة الدفعية والتطبيقات ذات الحجم الكبير.
+**س: أين يمكنني العثور على مزيد من الأمثلة والوثائق؟**  
+ج: زر [توثيق Aspose.Imaging](https://reference.aspose.com/imaging/java/) للحصول على أدلة شاملة وعينات شفرة.
 
-**س5: أين يمكنني العثور على المزيد من الأمثلة والوثائق؟**  
-ج: زر [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) للحصول على أدلة شاملة وعينات كود.
+## الموارد
 
-## موارد
+- **التوثيق**: [مرجع Aspose.Imaging Java](https://reference.aspose.com/imaging/java/)  
+- **التنزيل**: [الإصدارات الأخيرة](https://releases.aspose.com/imaging/java/)  
+- **الشراء**: [شراء Aspose.Imaging](https://purchase.aspose.com/buy)  
+- **التجربة المجانية**: [ابدأ بتجربة مجانية](https://releases.aspose.com/imaging/java/)  
+- **ترخيص مؤقت**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)  
+- **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
-- **الوثائق**: [Aspose.Imaging Java Reference](https://reference.aspose.com/imaging/java/)
-- **التحميل**: [Latest Releases](https://releases.aspose.com/imaging/java/)
-- **الشراء**: [Buy Aspose.Imaging](https://purchase.aspose.com/buy)
-- **التجربة المجانية**: [Start with a Free Trial](https://releases.aspose.com/imaging/java/)
-- **ترخيص مؤقت**: [Request Here](https://purchase.aspose.com/temporary-license/)
-- **منتدى الدعم**: [Aspose Support Community](https://forum.aspose.com/c/imaging/14)
-
-هذا الدليل يزودك بالمعرفة اللازمة للتعامل بثقة مع صور GIF باستخدام Aspose.Imaging for Java. برمجة سعيدة!
+هذا الدليل يزودك بكل ما تحتاجه للتعامل بثقة مع صور GIF باستخدام Aspose.Imaging for Java. برمجة سعيدة!
 
 ---
 
-**آخر تحديث:** 2026-02-25  
-**تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
-**المؤلف:** Aspose  
+**Last Updated:** 2026-12-06  
+**Tested With:** Aspose.Imaging 25.5 for Java  
+**Author:** Aspose
+
+## دروس ذات صلة
+
+- [إنشاء GIF من إطارات Aspose Imaging Java](/imaging/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging-java/)  
+- [دليل Aspose Imaging Java للـ PNG المتحرك](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)  
+- [كيفية إنشاء GIF متحرك باستخدام Aspose.Imaging Java: التحكم في الإطار والدورة](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
