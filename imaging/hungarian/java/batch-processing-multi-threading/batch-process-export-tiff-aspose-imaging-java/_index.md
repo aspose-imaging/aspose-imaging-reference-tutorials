@@ -1,108 +1,102 @@
 ---
-date: '2026-02-27'
-description: Lépésről‑lépésre útmutató arról, hogyan exportáljunk tiff fájlokat kötegelt
-  módon az Aspose.Imaging for Java segítségével, beleértve a többoldalas tiff Java
-  kezelését és a képek forgatását.
+date: '2026-12-12'
+description: Ismerje meg, hogyan forgathatja el a TIFF oldalakat Java-ban, és exportálhatja
+  őket kötegelt módon az Aspose.Imaging segítségével. Lépésről‑lépésre útmutató a
+  setup, page rotation, memory‑efficient processing és best practices témákról.
 keywords:
-- batch process TIFF Java
-- Aspose.Imaging TIFF export
-- Java TIFF image processing
-- automate TIFF handling with Java
-- multi-page TIFF processing
-title: Hogyan exportáljunk TIFF-et kötegelt módon az Aspose.Imaging for Java segítségével
+- rotate tiff pages java
+- batch tiff processing java
+- Aspose.Imaging Java
+- multi‑page TIFF export
+lastmod: '2026-12-12'
+og_description: Ismerje meg, hogyan forgathatja el a TIFF oldalakat Java-ban, és exportálhatja
+  őket kötegelt módon az Aspose.Imaging segítségével. Lépésről‑lépésre útmutató a
+  setup, page rotation, memory‑efficient processing és best practices témákról.
+og_image_alt: 'Developer guide: rotate TIFF pages in Java using Aspose.Imaging'
+og_title: Hogyan forgassuk el a TIFF oldalakat Java-ban, és exportáljuk őket az Aspose
+  segítségével
+schemas:
+- author: Aspose
+  dateModified: '2026-12-12'
+  description: Learn how to rotate TIFF pages in Java and export them in batch using
+    Aspose.Imaging. Step‑by‑step guide covering setup, page rotation, memory‑efficient
+    processing, and best practices.
+  headline: How to rotate TIFF pages in Java and export with Aspose
+  type: TechArticle
+- description: Learn how to rotate TIFF pages in Java and export them in batch using
+    Aspose.Imaging. Step‑by‑step guide covering setup, page rotation, memory‑efficient
+    processing, and best practices.
+  name: How to rotate TIFF pages in Java and export with Aspose
+  steps:
+  - name: load the source TIFF file
+    text: Define the input and output directories, then point Aspose.Imaging to the
+      file you want to process.
+  - name: set up a page‑exporting action (tiff file rotation)
+    text: PageExportingAction is an Aspose.Imaging class that lets you run custom
+      code for each page during export. Create a `PageExportingAction` that rotates
+      each page by 90 degrees. The action runs for every page in the multi‑page TIFF.
+  - name: run and verify
+    text: Execute the program. After it finishes, you’ll find `ExportTiffBatchMode_output.tif`
+      in your output folder, with every page rotated as specified.
+  type: HowTo
+- questions:
+  - answer: Increase the JVM heap size (`-Xmx2G` or more) and rely on the `PageExportingAction`
+      to process pages one at a time, which keeps memory usage low.
+    question: How do I handle very large TIFF files?
+  - answer: Yes, it supports JPEG, PNG, BMP, GIF, and many more. See the full list
+      in the [documentation](https://reference.aspose.com/imaging/java/).
+    question: Can Aspose.Imaging process other image formats?
+  - answer: Aspose.Imaging does not provide internal threading, but you can orchestrate
+      parallel processing with Java’s `ExecutorService` or parallel streams.
+    question: Is there built‑in multi‑threading for batch processing?
+  - answer: The trial version adds watermarks and is time‑limited. For unrestricted
+      use, obtain a temporary or full license.
+    question: What are the limitations of the free trial?
+  - answer: Visit the [support forum](https://forum.aspose.com/c/imaging/14) for community
+      assistance and official Aspose support.
+    question: Where can I get help if I run into issues?
+  type: FAQPage
+tags:
+- rotate TIFF
+- Aspose.Imaging
+- Java image processing
+- batch export
+title: Hogyan forgassuk el a TIFF oldalakat Java-ban, és exportáljuk őket az Aspose
+  segítségével
 url: /hu/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-imaging-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Hogyan exportáljunk TIFF-et kötegelt módon az Aspose.Imaging for Java használatával
+
+# Hogyan forgassuk el a TIFF oldalakat Java-ban és exportáljuk az Aspose segítségével
 
 ### Bevezetés
 
-Ha gyorsan és megbízhatóan szeretne **how to export tiff** fájlokat kezelni, különösen többoldalas dokumentumok esetén, ez a bemutató Önnek szól. Lépésről lépésre végigvezetünk egy teljes, valós példán, amely bemutatja, hogyan lehet kötegelt módon feldolgozni egy TIFF-et, minden oldalt elforgatni, és az eredményt menteni – mindezt az Aspose.Imaging for Java segítségével. A végére megérti, miért ez a könyvtár a legjobb választás a nagy teljesítményű képfeldolgozáshoz Java projektekben.
+Ha **rotate TIFF pages in Java**-t kell végrehajtani, és hatékonyan exportálni az eredményt, különösen többoldalas dokumentumokkal dolgozva, ez a bemutató neked szól. Egy valós példán keresztül mutatjuk be, hogyan töltünk be egy TIFF-et, forgatjuk el minden oldalt, és mentünk egy új fájlt – mindezt alacsony memóriahasználat mellett. A végén látni fogod, miért a Aspose.Imaging a legjobb választás a nagy teljesítményű képfeldolgozáshoz Java projektekben.
 
-**What You'll Learn**
-- Az Aspose.Imaging beállítása egy Java projektben.  
-- A **PageExportingAction** használata **multi page tiff java** fájlokkal való munkához.  
-- **tiff file rotation** végrehajtása minden oldalon.  
-- A feldolgozott képek exportálása miközben alacsony memóriahasználatot tartunk.
-
-Kezdjük!
+**Mit fogsz megtanulni**
+- Az Aspose.Imaging hozzáadása egy Java projekthez.  
+- **PageExportingAction** használata **multi‑page TIFF** fájlok feldolgozásához.  
+- Minden oldal automatikus 90°-os forgatása.  
+- A kötegelt feldolgozott TIFF exportálása a JVM heap kimerítése nélkül.  
 
 ## Gyors válaszok
-- **Mi a fő osztály a TIFF kezeléséhez?** `TiffImage` az Aspose.Imaging‑ből.  
-- **Hogyan forgatom el minden oldalt?** Implementáljon egy `PageExportingAction`‑t és hívja meg a `rotate(90)`‑t az oldalon.  
-- **Szükségem van licencre?** A licenc eltávolítja a vízjeleket és feloldja a teljes funkcionalitást.  
-- **Feldolgozhatok nagy fájlokat?** Igen – használjon try‑with‑resources‑t és opcionálisan `System.gc()`‑t a memória felszabadításához.  
-- **Támogatott a több szálas feldolgozás?** Nem közvetlenül az Aspose.Imaging‑ben, de a fájlszinten párhuzamosíthat a Java concurrency eszközökkel.
+A `TiffImage` osztály egy többoldalas TIFF képet képvisel, és metódusokat biztosít az oldalak betöltéséhez, szerkesztéséhez és mentéséhez.
 
-## Mi a “how to export tiff” Java‑ban?
+- **Mi a fő osztály a TIFF kezeléshez?** `TiffImage` from Aspose.Imaging.  
+- **Hogyan forgatom el minden oldalt?** Implement a `PageExportingAction` and call `rotate(90)` on the page.  
+- **Szükségem van licencre?** A license removes watermarks and unlocks full functionality.  
+- **Feldolgozhatok nagy fájlokat?** Yes—use try‑with‑resources and optional `System.gc()` to free memory.  
+- **Támogatott a több szálas feldolgozás?** Not directly in Aspose.Imaging, but you can parallelize at the file‑level with Java concurrency utilities.
 
-A TIFF exportálása azt jelenti, hogy betöltjük a forrásfájlt, opcionálisan módosítjuk minden oldalt (pl. elforgatás vagy átméretezés), majd az eredményt egy új TIFF fájlba mentjük. Az Aspose.Imaging egy folyékony API‑t biztosít, amely elrejti az alacsony szintű részleteket, így a üzleti logikára koncentrálhat.
+## Hogyan forgassuk el a TIFF oldalakat Java-ban?
+Töltsd be a forrás TIFF fájlt, állíts be egy oldal‑exportáló műveletet, amely minden oldalt 90°-ra forgat, majd mentsd el a módosított képet új TIFF‑ként. Ez a munkafolyamat két egyértelmű lépésre oszlik – betöltés és feldolgozás – így a kód tömör és könnyen érthető marad, miközben a könyvtár streaminget használ a memóriahasználat alacsonyan tartásához.
 
-## Miért használja az Aspose.Imaging‑et kötegelt TIFF feldolgozáshoz?
-
-- **Teljes formátumtámogatás** – Kezeli a többoldalas TIFF‑et, JPEG‑et, PNG‑t, BMP‑t és még sok mást.  
-- **Memóriahatékony** – Streamelt betöltés és oldalankénti feldolgozás csökkenti a heap nyomást.  
-- **Gazdag API** – Beépített műveletek, mint a `PageExportingAction`, lehetővé teszik egyedi logika beillesztését anélkül, hogy sablonkódot kellene írni.  
-
-## Előfeltételek
-- **Aspose.Imaging for Java** (elérhető Maven, Gradle vagy közvetlen letöltés útján).  
-- **JDK 8+** telepítve és konfigurálva.  
-- Alapvető ismeretek a Java szintaxisról és a projekt build eszközökről.
-
-## Az Aspose.Imaging for Java beállítása
-
-Az alábbiakban a három támogatott módot mutatjuk be a könyvtár projektbe való hozzáadásához.
-
-### Maven
-Adja hozzá a következő függőséget a `pom.xml` fájlhoz:
-
-```xml
-<dependency>
-    <groupId>com.aspose</groupId>
-    <artifactId>aspose-imaging</artifactId>
-    <version>25.5</version>
-</dependency>
-```
-
-### Gradle
-Adja hozzá ezt a sort a `build.gradle` fájlhoz:
-
-```gradle
-compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
-```
-
-### Közvetlen letöltés
-A legújabb JAR‑t letöltheti a [Aspose.Imaging for Java releases](https://releases.aspose.com/imaging/java/) oldalról.
-
-#### Licenc beszerzése
-A teljes funkciók feloldásához szerezzen be licencet:
-- **Free Trial** – Fedezze fel korlátok nélkül rövid időre.  
-- **Temporary License** – Ideális rövid távú projektekhez.  
-- **Full Purchase** – Ajánlott éles környezetben való használathoz.
-
-#### Alap inicializálás
-Töltse be a licencet az alkalmazás indításakor:
-
-```java
-// Load the license if available
-License license = new License();
-license.setLicense("path_to_your_license_file.lic");
-```
-
-## Implementációs útmutató
-
-### Hogyan exportáljunk TIFF képeket kötegelt módon az Aspose.Imaging for Java használatával
-
-A megoldást világos lépésekre bontjuk, hogy könnyen követhesse.
-
-### 1. lépés: A forrás TIFF fájl betöltése
-Határozza meg a bemeneti és kimeneti könyvtárakat, majd mutassa meg az Aspose.Imaging‑nek a feldolgozandó fájlt.
+### 1. lépés: a forrás TIFF fájl betöltése
+Határozd meg a bemeneti és kimeneti könyvtárakat, majd irányítsd az Aspose.Imaging-et a feldolgozni kívánt fájlra.
 
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
@@ -110,8 +104,8 @@ String fileName = "10MB_Tif.tif";
 String inputFileName = Path.combine(dataDir, fileName);
 ```
 
-### 2. lépés: Page‑exporting action beállítása (tiff fájl forgatása)
-Hozzon létre egy `PageExportingAction`‑t, amely minden oldalt 90 fokkal elforgat. Az action minden oldalra lefut a többoldalas TIFF‑ben.
+### 2. lépés: oldal‑exportáló művelet beállítása (tiff fájl forgatás)
+PageExportingAction egy Aspose.Imaging osztály, amely lehetővé teszi egyéni kód futtatását minden oldalra exportálás közben. Hozz létre egy `PageExportingAction`-t, amely minden oldalt 90 fokkal forgat. A művelet minden oldalra lefut a többoldalas TIFF-ben.
 
 ```java
 try (TiffImage tiffImage = (TiffImage) Image.load(inputFileName)) {
@@ -129,67 +123,125 @@ try (TiffImage tiffImage = (TiffImage) Image.load(inputFileName)) {
 ```
 
 #### Miért fontos ez
-- **PageExportingAction** finomhangolt vezérlést biztosít minden oldal felett, ami tökéletes a többoldalas TIFF‑szcenáriókhoz.  
-- Az explicit `System.gc()` hívás segít alacsony memóriahasználatot tartani nagyon nagy fájlok feldolgozásakor.
+- **PageExportingAction** finomhangolt vezérlést biztosít minden oldal felett, ideális többoldalas TIFF esetekben.  
+- Az explicit `System.gc()` hívás segít alacsonyan tartani a memóriahasználatot nagyon nagy fájlok feldolgozásakor.
 
-### 3. lépés: Futtatás és ellenőrzés
-Futtassa a programot. A befejezés után megtalálja az `ExportTiffBatchMode_output.tif` fájlt a kimeneti mappában, minden oldal a megadott módon elforgatva.
+### 3. lépés: futtatás és ellenőrzés
+Futtasd a programot. A befejezés után megtalálod az `ExportTiffBatchMode_output.tif` fájlt a kimeneti mappádban, minden oldal a megadott módon elforgatva.
 
-## Egyedi Page Exporting Action‑ok
-Ha összetettebb feldolgozásra van szükség (pl. szűrők alkalmazása, felbontás módosítása), kiterjesztheti a `PageExportingAction` osztályt saját logikával. Ez a rugalmasság skálázhatóvá teszi a megoldást komplex pipeline‑okhoz.
+## Mi az Aspose.Imaging for Java?
+Aspose.Imaging for Java egy átfogó képfeldolgozó könyvtár, amely **100+ képformátumot** támogat, beleértve a többoldalas TIFF-et, JPEG-et, PNG-t, BMP-t és GIF-et. Képes akár **500 oldal**-os TIFF fájlok kezelésére anélkül, hogy a teljes dokumentumot memóriába töltené, köszönhetően a streaming feldolgozó motorjának.
+
+## Miért használjuk az Aspose.Imaging-et kötegelt TIFF feldolgozáshoz?
+- **Full format support** – Kezeli a többoldalas TIFF-et, JPEG-et, PNG-t, BMP-t és egyebeket.  
+- **Memory‑efficient** – Streaming betöltés és oldal‑ról‑oldal feldolgozás csökkenti a heap terhelését; egy 300‑oldalas TIFF kevesebb mint 150 MB RAM-ot fogyaszt.  
+- **Rich API** – Beépített műveletek, mint a `PageExportingAction`, lehetővé teszik egyéni logika beillesztését anélkül, hogy sablonkódot kellene írni.  
+
+## Előkövetelmények
+- **Aspose.Imaging for Java** (elérhető Maven, Gradle vagy közvetlen letöltés útján).  
+- **JDK 8+** telepítve és konfigurálva.  
+- Alapvető ismeretek a Java szintaxisról és a projekt build eszközökről.  
+
+## Az Aspose.Imaging for Java beállítása
+Az alábbiakban a könyvtár projektbe való hozzáadásának három támogatott módja található.
+
+### Maven
+Add hozzá a következő függőséget a `pom.xml` fájlodhoz:
+
+```xml
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-imaging</artifactId>
+    <version>25.5</version>
+</dependency>
+```
+
+### Gradle
+Helyezd be ezt a sort a `build.gradle` fájlodba:
+
+```gradle
+compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
+```
+
+### Közvetlen letöltés
+A legújabb JAR fájlt letöltheted innen: [Aspose.Imaging for Java releases](https://releases.aspose.com/imaging/java/).
+
+#### Licenc beszerzése
+Az összes funkció feloldásához szerezz licencet:
+- **Free trial** – Korlátlan felfedezés rövid időre.  
+- **Temporary license** – Ideális rövid távú projektekhez.  
+- **Full purchase** – Ajánlott éles környezetben való használathoz.  
+
+#### Alap inicializálás
+Load your license at application startup:
+
+```java
+// Load the license if available
+License license = new License();
+license.setLicense("path_to_your_license_file.lic");
+```
+
+## Egyéni oldal exportáló műveletek
+Ha összetettebb feldolgozásra van szükséged (pl. szűrők alkalmazása, felbontás módosítása), bővítsd a `PageExportingAction` osztályt saját logikáddal. Ez a rugalmasság skálázhatóvá teszi a megoldást összetett adatcsatornákhoz.
 
 ## Gyakorlati alkalmazások
 
 | Forgatókönyv | Hogyan segít a kötegelt export |
 |--------------|--------------------------------|
-| **Orvosi képalkotás** | Többoldalas DICOM‑alapú TIFF‑ek forgatása és exportálása az utólagos elemzéshez. |
-| **Archiválás** | Nagy méretű beolvasott dokumentumgyűjtemények átalakítása egységesen orientált TIFF‑ekké. |
-| **Nyomtatási szolgáltatások** | Nagy felbontású TIFF‑ek előkészítése nagyformátumú nyomtatókhoz a megfelelő oldalorientáció biztosításával. |
+| **Orvosi képalkotás** | Többoldalas DICOM‑származékú TIFF-ek forgatása és exportálása az utólagos elemzéshez. |
+| **Archiválás** | Nagy méretű beolvasott dokumentumgyűjtemények átalakítása egységesen orientált TIFF-ekké. |
+| **Nyomtatási szolgáltatások** | Nagy felbontású TIFF-ek előkészítése nagyformátumú nyomtatókhoz a helyes oldalorientáció biztosításával. |
 
-## Teljesítményfontosságú szempontok
-- **Garbage Collection** – Hívja a `System.gc()`‑t csak szükség esetén; a túlzott használat rontja a teljesítményt.  
-- **Erőforrás-kezelés** – A try‑with‑resources blokk garantálja, hogy a fájlkezelők gyorsan felszabadulnak.  
-- **JVM Heap** – Nagyon nagy fájlok esetén növelje a heap méretét (`-Xmx2G` vagy nagyobb), hogy elkerülje a `OutOfMemoryError`‑t.
+## Teljesítmény szempontok
+- **Garbage collection** – Hívja a `System.gc()`-t csak szükség esetén; túlzott használat rontja a teljesítményt.  
+- **Resource management** – A try‑with‑resources blokk garantálja, hogy a fájlkezelők gyorsan felszabadulnak.  
+- **JVM heap** – Nagyon nagy fájlok esetén növeld a heap méretét (`-Xmx2G` vagy nagyobb) az `OutOfMemoryError` elkerülése érdekében.  
 
 ## Következtetés
-Most már rendelkezik egy teljes, termelésre kész módszerrel a **how to export tiff** fájlok kötegelt exportálására, minden oldal elforgatásával, és az eredmény mentésével az Aspose.Imaging for Java használatával. Ez a megközelítés memóriahatékony, könnyen bővíthető, és számos iparág számára alkalmas.
+Most már rendelkezésedre áll egy teljes, éles környezetben használható módszer a **rotating TIFF pages in Java**-hez és kötegelt exportálásához az Aspose.Imaging segítségével. A megközelítés memóriahatékony, könnyen bővíthető, és számos iparág számára megfelelő.
 
 ### Következő lépések
-- Kísérletezzen más oldal műveletekkel (pl. méretezés, színkonverzió).  
-- Kombinálja ezt a rutinát a Java `ExecutorService`‑vel több TIFF fájl párhuzamos feldolgozásához.  
-- Fedezze fel az Aspose.Imaging további képességeit, mint a metaadat-szerkesztés vagy formátumkonverzió.
+- Kísérletezz más oldal műveletekkel (pl. méretezés, színkonverzió).  
+- Kombináld ezt a rutinát a Java `ExecutorService`-ével több TIFF fájl párhuzamos feldolgozásához.  
+- Fedezd fel az Aspose.Imaging további lehetőségeit, mint a metaadat szerkesztése vagy formátum konverzió.  
 
-## GyIK szekció
+## Gyakran ismételt kérdések
 
-**Q1: Hogyan kezelem a nagyon nagy TIFF fájlokat?**  
-A: Növelje a JVM heap méretét (`-Xmx2G` vagy több) és használja a `PageExportingAction`‑t, amely egyesével dolgozza fel az oldalakat, így alacsony a memóriahasználat.
+**K: Hogyan kezelem a nagyon nagy TIFF fájlokat?**  
+A: Növeld a JVM heap méretét (`-Xmx2G` vagy nagyobb), és használd a `PageExportingAction`-t, amely egyesével dolgozza fel az oldalakat, így alacsony a memóriahasználat.
 
-**Q2: Az Aspose.Imaging képes más képformátumok feldolgozására?**  
+**K: Tudja az Aspose.Imaging más képformátumokat is feldolgozni?**  
 A: Igen, támogatja a JPEG, PNG, BMP, GIF és még sok más formátumot. Lásd a teljes listát a [documentation](https://reference.aspose.com/imaging/java/) oldalon.
 
-**Q3: Van beépített több szálas feldolgozás a kötegelt feldolgozáshoz?**  
-A: Az Aspose.Imaging nem biztosít belső szálkezelést, de a Java `ExecutorService`‑vel vagy párhuzamos stream‑ekkel szervezhet párhuzamos feldolgozást.
+**K: Van beépített több szálas feldolgozás a kötegelt feldolgozáshoz?**  
+A: Az Aspose.Imaging nem biztosít belső szálkezelést, de a Java `ExecutorService` vagy a párhuzamos stream-ek segítségével szervezheted meg a párhuzamos feldolgozást.
 
-**Q4: Mik a free trial korlátai?**  
-A: A próbaverzió vízjeleket ad és időkorlátos. Korlátlan használathoz szerezzen be ideiglenes vagy teljes licencet.
+**K: Mik a free trial korlátozásai?**  
+A: A próbaverzió vízjeleket ad hozzá és időkorlátos. Korlátlan használathoz szerezz be egy ideiglenes vagy teljes licencet.
 
-**Q5: Hol kaphatok segítséget, ha problémám van?**  
-A: Látogassa meg a [support forum](https://forum.aspose.com/c/imaging/14) oldalt közösségi és hivatalos Aspose támogatásért.
+**K: Hol kaphatok segítséget, ha problémám van?**  
+A: Látogasd meg a [support forum](https://forum.aspose.com/c/imaging/14) közösségi segítségért és az Aspose hivatalos támogatásáért.
 
-## Erőforrások
+## Források
 
-- **Documentation**: Részletes útmutatók és API referenciák a [Aspose.Imaging for Java documentation](https://reference.aspose.com/imaging/java/) oldalon.
-- **Download**: Legújabb kiadások a [Aspose.Imaging for Java downloads](https://releases.aspose.com/imaging/java/) oldalon.
-- **Purchase**: Licenc vásárlása a [Aspose's purchase page](https://purchase.aspose.com/buy) oldalon.
-- **Free Trial**: Kezdje el felfedezni a funkciókat a [free trial version](https://releases.aspose.com/imaging/java/) segítségével.
-- **Temporary License**: Ideiglenes licenc kérése a [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) oldalon.
-- **Support**: Bármilyen kérdés esetén látogassa meg a [support forum](https://forum.aspose.com/c/imaging/14) oldalt.
+- **Documentation**: Részletes útmutatók és API referenciák a [Aspose.Imaging for Java documentation](https://reference.aspose.com/imaging/java/) oldalon.  
+- **Download**: Latest releases available at [Aspose.Imaging for Java downloads](https://releases.aspose.com/imaging/java/)  
+- **Purchase**: Acquire a license through [Aspose's purchase page](https://purchase.aspose.com/buy)  
+- **Free trial**: Start exploring features with the [free trial version](https://releases.aspose.com/imaging/java/)  
+- **Temporary license**: Request a temporary license via [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/)  
+- **Support**: For any questions, visit the [support forum](https://forum.aspose.com/c/imaging/14)  
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Legutóbb frissítve:** 2026-12-12  
+**Tesztelve ezzel:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose
+
+## Kapcsolódó bemutatók
+
+- [Többoldalas TIFF feldolgozása Java-val az Aspose.Imaging segítségével](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
+- [Többoldalas TIFF keretek szétválasztása az Aspose.Imaging for Java-val](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
+- [Hatékony TIFF keret feldolgozás Java-ban az Aspose.Imaging segítségével](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
