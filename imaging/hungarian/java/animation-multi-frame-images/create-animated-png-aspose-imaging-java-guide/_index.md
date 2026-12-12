@@ -1,62 +1,103 @@
 ---
-date: '2026-03-15'
-description: Tanulja meg, hogyan töltsön be PNG-t Java-ban, és hogyan készítsen animált
-  PNG-ket az Aspose.Imaging segítségével. Ez az útmutató bemutatja a Maven beállítását,
-  az APNG opciókat és a képkocka hatásokat.
+date: '2026-12-12'
+description: Ismerje meg, hogyan hozhat létre animált PNG-t Java-ban az Aspose.Imaging
+  segítségével. Ez az útmutató bemutatja a Maven beállítását, az APNG lehetőségeket,
+  a keret‑effekteket és a teljesítmény‑tippeket.
 keywords:
-- Animated PNG Java
-- Aspose.Imaging tutorial
-- create APNG in Java
-- animated image processing with Aspose
-- Java animation guide
-title: PNG betöltése Java-ban, animált PNG-k létrehozása az Aspose.Imaging segítségével
+- create animated png java
+- Aspose.Imaging Java
+- APNG tutorial
+- Java image processing
+lastmod: '2026-12-12'
+og_description: Ismerje meg, hogyan hozhat létre animált PNG-t Java-ban az Aspose.Imaging
+  segítségével. Kövesse lépésről‑lépésre a Maven beállítást, az APNG lehetőségeket
+  és a keret‑effekteket a magas minőségű animációkhoz.
+og_image_alt: Guide showing Java code to generate animated PNG with Aspose.Imaging
+og_title: Hogyan készítsünk animált PNG-t Java-ban az Aspose.Imaging használatával
+schemas:
+- author: Aspose
+  dateModified: '2026-12-12'
+  description: Learn how to create animated PNG in Java with Aspose.Imaging. This
+    guide covers Maven setup, APNG options, frame effects, and performance tips.
+  headline: How to create animated png java using Aspose.Imaging
+  type: TechArticle
+- description: Learn how to create animated PNG in Java with Aspose.Imaging. This
+    guide covers Maven setup, APNG options, frame effects, and performance tips.
+  name: How to create animated png java using Aspose.Imaging
+  steps:
+  - name: Add the Maven dependency shown above to your `pom.xml`.
+    text: Add the Maven dependency shown above to your `pom.xml`.
+  - name: Run `mvn clean install` to download the JARs.
+    text: Run `mvn clean install` to download the JARs.
+  - name: (Optional) Apply a temporary or permanent license – see the **License acquisition**
+      step later.
+    text: (Optional) Apply a temporary or permanent license – see the **License acquisition**
+      step later.
+  type: HowTo
+- questions:
+  - answer: Aspose.Imaging for Java (available via Maven/Gradle)
+    question: What library do I need?
+  - answer: Yes – use `Image.load()` and cast to `RasterImage`
+    question: Can I load PNG files directly?
+  - answer: Up to thousands; frame count is limited by memory and file size
+    question: How many frames can I add?
+  - answer: A free trial works for testing; a permanent license removes evaluation
+      restrictions
+    question: Do I need a license?
+  - answer: Maven is the recommended way to manage dependencies
+    question: Is Maven support required?
+  type: FAQPage
+tags:
+- animated png
+- Aspose.Imaging
+- Java imaging
+- APNG creation
+title: Hogyan készítsünk animált PNG-t Java-ban az Aspose.Imaging használatával
 url: /hu/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Animált PNG létrehozása Aspose.Imaging segítségével Java-ban: Átfogó megvalósítási útmutató
+
+# Animált PNG létrehozása Aspose.Imaging segítségével Java-ban: átfogó megvalósítási útmutató
 
 ## Bevezetés
 
-Ha **PNG betöltése Java-ban** és a statikus grafikák élénk animált PNG‑kké (APNG‑kké) alakítása a cél, jó helyen jársz. Ebben az útmutatóban minden lépést végigvezetünk – a Maven‑es Aspose.Imaging beállításától a saját, gamma‑korrekcióval ellátott képkockák hozzáadásáig – hogy sima, magas minőségű animációkat tudj szállítani web‑ vagy asztali projektekhez.
+Ha **load PNG in Java**-ra van szükséged, és statikus grafikákat élénk animált PNG‑kké (APNG‑kké) szeretnél alakítani, jó helyen jársz. Ebben az útmutatóban minden lépést végigvezetünk – a Maven beállítástól a saját gamma‑korrekcióval ellátott keretek hozzáadásáig – hogy sima, magas minőségű animációkat tudj szállítani web‑ vagy asztali projektekben. A végére képes leszel **create animated PNG java** alkalmazásokat készíteni, amelyek bármely, a Java futtatókörnyezet által támogatott platformon futnak.
 
 **Mit fogsz megtanulni**
 
-- Hogyan **töltsd be a PNG‑t Java‑ban** az Aspose.Imaging segítségével  
-- APNG beállítások konfigurálása animált kép létrehozásához  
-- Több képkocka hozzáadása gamma‑korrekciós hatásokkal  
-- Erőforrások hatékony kezelése a legjobb teljesítmény érdekében  
+- Hogyan **load PNG in Java**-t használva az Aspose.Imaging-et
+- APNG beállítások konfigurálása animált kép létrehozásához
+- Több keret hozzáadása gamma‑korrekcióhoz hasonló hatásokkal
+- Erőforrások hatékony kezelése az optimális teljesítmény érdekében
 
-Győződj meg róla, hogy a fejlesztői környezet készen áll, mielőtt belemerülnél.
+Ellenőrizzük, hogy a fejlesztői környezet készen áll-e, mielőtt belemerülnénk.
 
 ## Gyors válaszok
-- **Milyen könyvtárra van szükségem?** Aspose.Imaging for Java (elérhető Maven/Gradle‑on keresztül)  
-- **Betölthetek PNG fájlokat közvetlenül?** Igen – használd a `Image.load()` metódust és cast-olj `RasterImage`‑re  
-- **Hány képkockát adhatok hozzá?** Több ezer is; a képkockák száma a memória és a fájlméret korlátaitól függ  
-- **Szükség van licencre?** Egy ingyenes próba verzió teszteléshez elegendő; egy állandó licenc eltávolítja a kiértékelési korlátozásokat  
-- **Kötelező a Maven támogatás?** A Maven a javasolt módja a függőségek kezelésének  
+
+- **Milyen könyvtárra van szükségem?** Aspose.Imaging for Java (available via Maven/Gradle)  
+- **Betölthetek PNG fájlokat közvetlenül?** Igen – használd a `Image.load()`‑t és cast-olj `RasterImage`‑re  
+- **Hány keretet adhatok hozzá?** Több ezer is; a keretszámot a memória és a fájlméret korlátozza  
+- **Szükségem van licencre?** Egy ingyenes próba a teszteléshez elegendő; egy állandó licenc eltávolítja a kiértékelési korlátozásokat  
+- **Kell Maven támogatás?** A Maven a függőségek kezelésének ajánlott módja  
 
 ## Mi az az animált PNG (APNG)?
 
-Az APNG a szabványos PNG formátum kiterjesztése, amely több képkockát támogat, lehetővé téve veszteségmentes animációk létrehozását, amelyek gyakran élesebbek és kisebb fájlméretűek, mint a GIF‑ek.
+Az APNG (Animated PNG) egy PNG‑alapú fájlformátum, amely több keret támogatását adja hozzá, lehetővé téve veszteségmentes animációkat gazdagabb színmélységgel, mint a GIF‑ek.  
+Az APNG (Animated PNG) egy PNG kiterjesztés, amely több keretes animációt támogat. Megőrzi a PNG veszteségmentes tömörítését, miközben minden keretnek saját időzítési információt ad, így ideális a nagy pontosságú webgrafikákhoz.
 
 ## Miért töltsünk PNG‑t Java‑ban az Aspose.Imaging segítségével?
 
-- **Teljes irányítás** a képadatok és a pixelmanipuláció felett  
-- **Nagy teljesítmény** natív függőségek nélkül  
-- **Platformfüggetlen** kompatibilitás (Windows, Linux, macOS)  
-- **Gazdag funkciókészlet** gamma‑korrekcióval, színkezeléssel és még sok mással  
+A PNG fájlok Java‑ban történő betöltése az Aspose.Imaging‑kel közvetlen hozzáférést biztosít a kép pixeladataihoz és metaadataihoz, anélkül, hogy natív könyvtárakra támaszkodnál. Az API lehetővé teszi a színek manipulálását, szűrők alkalmazását és a formátumok teljes egészében Java‑ban történő konvertálását, ezáltal biztosítva a viselkedés konzisztenciáját a különböző operációs rendszerek között és egyszerűsítve a telepítést.
 
 ## Előfeltételek
 
 ### Szükséges könyvtárak és függőségek
 
-Az Aspose.Imaging for Java használatához add hozzá a könyvtárat a projektedhez. Az alábbi Maven koordinátát kell használnod.
+Az Aspose.Imaging for Java használatához add hozzá a könyvtárat a projektedhez. Az alábbi Maven koordináta szükséges.
 
 ```xml
 <dependency>
@@ -66,44 +107,69 @@ Az Aspose.Imaging for Java használatához add hozzá a könyvtárat a projekted
 </dependency>
 ```
 
-```gradle
-compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
-```
-
 A legújabb JAR‑t letöltheted a [Aspose.Imaging for Java releases](https://releases.aspose.com/imaging/java/) oldalról.
 
 ### Környezet beállítása
 
 - Java 8 vagy újabb (JDK 11 vagy későbbi ajánlott)  
-- Kedvenc IDE‑d (IntelliJ IDEA, Eclipse, VS Code, stb.)  
+- A kedvenc IDE‑d (IntelliJ IDEA, Eclipse, VS Code, stb.)  
 
-### Tudásbeli előfeltételek
+### Tudás előfeltételek
 
-Alap Java programozás és a build eszközök (Maven/Gradle) ismerete elegendő.
+Alapvető Java programozás és a build eszközök (Maven/Gradle) ismerete elegendő.
 
-## Aspose Imaging beállítása Maven‑nel
+## Hogyan állítsuk be az Aspose Imaging-et Maven‑nel
 
-1. Add hozzá a fent látható Maven függőséget a `pom.xml` fájlodhoz.  
+1. Add hozzá a fent látható Maven függőséget a `pom.xml`‑hez.  
 2. Futtasd a `mvn clean install` parancsot a JAR‑ok letöltéséhez.  
-3. (Opcionális) Alkalmazz ideiglenes vagy állandó licencet – lásd a **License Acquisition** lépést később.
+3. (Opcionális) Alkalmazz ideiglenes vagy állandó licencet – lásd a **License acquisition** lépést később.
 
 ## Implementációs útmutató
 
-### 1. funkció: Egyoldalas kép betöltése
+### 1. funkció: egyoldalas kép betöltése
+
+**Definition anchor:** `Image.load()` reads an image file from disk and returns an `Image` object that can be cast to a raster‑specific type.  
 
 #### Áttekintés
-Az első dolog, amit meg kell tenned, **PNG betöltése Java‑ban**, hogy manipulálni tudd.
+Az első dolog, amit meg kell tenned, hogy **load PNG in Java**, majd manipuláld azt.
 
 #### Lépések
 
-**1. lépés:** Szükséges osztályok importálása  
+**Step 1:** import required classes  
+
+```xml
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-imaging</artifactId>
+    <version>25.5</version>
+</dependency>
+```
+
+**Step 2:** load the image  
+
+```gradle
+compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
+```
+
+*Explanation*: `Image.load()` reads the PNG file from disk. Casting to `RasterImage` gives access to raster‑specific methods such as `adjustGamma`.
+
+### 2. funkció: APNG beállítások konfigurálása
+
+**Definition anchor:** `ApngOptions` is a configuration object that defines frame timing, color type, and output destination for an animated PNG.  
+
+#### Áttekintés
+Az APNG beállítások lehetővé teszik a keret időzítésének, színtípusának és a kimeneti cél meghatározását.
+
+#### Lépések
+
+**Step 1:** import classes  
 
 ```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.RasterImage;
 ```
 
-**2. lépés:** Kép betöltése  
+**Step 2:** set APNG options  
 
 ```java
 String inputFilePath = "YOUR_DOCUMENT_DIRECTORY/not_animated.png";
@@ -112,23 +178,25 @@ try (RasterImage sourceImage = (RasterImage) Image.load(inputFilePath)) {
 }
 ```
 
-*Magyarázat*: A `Image.load()` beolvassa a PNG fájlt a lemezről. A `RasterImage`‑re való castolás hozzáférést biztosít a raszter‑specifikus metódusokhoz, például az `adjustGamma`‑hez.
+*Explanation*: The `ApngOptions` object tells Aspose.Imaging how to build the animated PNG, including default frame duration and color format.
 
-### 2. funkció: APNG beállítások konfigurálása
+### 3. funkció: APNG kép létrehozása és keretek hozzáadása
+
+**Definition anchor:** `ApngImage` represents an animated PNG container that can hold multiple `RasterImage` frames.  
 
 #### Áttekintés
-Az APNG beállítások lehetővé teszik a képkocka időzítés, színtípus és a kimeneti cél meghatározását.
+Most felépítjük az animált PNG‑t keretek hozzáadásával. Egyszerű gamma‑korrekciót is alkalmazunk, hogy fade‑in/fade‑out hatást érjünk el.
 
 #### Lépések
 
-**1. lépés:** Osztályok importálása  
+**Step 1:** import class  
 
 ```java
 import com.aspose.imaging.fileformats.apng.ApngOptions;
 import com.aspose.imaging.sources.FileCreateSource;
 ```
 
-**2. lépés:** APNG beállítások megadása  
+**Step 2:** create APNG and add frames  
 
 ```java
 String outputFilePath = "YOUR_OUTPUT_DIRECTORY/raster_animation.png";
@@ -139,22 +207,24 @@ try (ApngOptions createOptions = new ApngOptions()) {
 }
 ```
 
-*Magyarázat*: Az `ApngOptions` objektum megmondja az Aspose.Imaging‑nek, hogyan építse fel az animált PNG‑t, beleértve az alapértelmezett képkocka időtartamot és a színformátumot.
+*Explanation*: This loop creates a series of frames, each with a slightly different gamma value, producing a smooth transition effect.
 
-### 3. funkció: APNG kép létrehozása és képkockák hozzáadása
+### 4. funkció: kimeneti fájl törlése
+
+**Definition anchor:** `Utils.deleteFile` is a helper method that safely removes a file from the file system.  
 
 #### Áttekintés
-Most felépítjük az animált PNG‑t képkockák hozzáadásával. Emellett egyszerű gamma‑korrekciót alkalmazunk, hogy fade‑in/fade‑out hatást érjünk el.
+Az ideiglenes fájlok törlése segít rendben tartani a munkaterületet.
 
 #### Lépések
 
-**1. lépés:** Osztály importálása  
+**Step 1:** import class  
 
 ```java
 import com.aspose.imaging.fileformats.apng.ApngImage;
 ```
 
-**2. lépés:** APNG létrehozása és képkockák hozzáadása  
+**Step 2:** delete file  
 
 ```java
 try (ApngImage apngImage = (ApngImage) Image.create(createOptions, sourceImage.getWidth(), sourceImage.getHeight())) {
@@ -181,91 +251,86 @@ try (ApngImage apngImage = (ApngImage) Image.create(createOptions, sourceImage.g
 }
 ```
 
-*Magyarázat*: Ez a ciklus sorozatnyi képkockát hoz létre, mindegyikben egy kicsit más gamma‑értékkel, így sima átmeneti hatást eredményez.
+*Explanation*: `Utils.deleteFile` removes the generated file when you no longer need it.
 
-### 4. funkció: Kimeneti fájl törlése
+## Gyakorlati alkalmazások
 
-#### Áttekintés
-Az ideiglenes fájlok törlése segít rendben tartani a munkaterületet.
+- **Web animációk** – könnyű, magas minőségű grafikák weboldalakhoz  
+- **GIF alternatívák** – jobb színmélység és tömörítés  
+- **Asztali UI elemek** – animált ikonok vagy gombok  
+- **Digitális marketing** – figyelemfelkeltő bannerek és hirdetések  
 
-#### Lépések
+## Teljesítmény szempontok
 
-**1. lépés:** Osztály importálása  
+- **Képkockasebesség** – a magasabb képkockasebesség simább lejátszást biztosít, de nagyobb fájlméretet eredményez.  
+- **Memória kezelés** – használj try‑with‑resources (ahogy a példában látható) a kép memória automatikus felszabadításához.  
+- **Kötegelt feldolgozás** – több kép feldolgozása egy ciklusban csökkenti a terhelést.  
+
+## Gyakori problémák és megoldások
+
+| Issue | Cause | Fix |
+|-------|-------|-----|
+| **OutOfMemoryError** | Loading very large PNGs without releasing resources | Use `try (RasterImage ...)` blocks and call `System.gc()` after large batches |
+| **Missing frames** | Incorrect `defaultFrameTime` or frame count calculation | Verify `numOfFrames` calculation matches desired total duration |
+| **License exception** | Running without a valid license in production | Apply a temporary or permanent license as described in the License acquisition step |
+
+## Gyakran ismételt kérdések
+
+**Q:** Használhatok APNG‑ket minden böngészőben?  
+**A:** A legtöbb modern böngésző (Chrome, Firefox, Edge, Safari) támogatja az APNG‑ket, de az Internet Explorer régebbi verziói nem. Ellenőrizd a kompatibilitást a CanIUse.com‑on.
+
+**Q:** Hogyan javíthatom az animáció teljesítményét?  
+**A:** Csökkentsd a képkockák számát, alacsonyabbra állítsd a képméretet, és tartsd a `defaultFrameTime` értékét 50 ms felett az alacsonyabb teljesítményű eszközökön.
+
+**Q:** Van korláta az Aspose.Imaging‑kel létrehozott APNG méretének?  
+**A:** A könyvtár nem szab szigorú korlátot, de a nagyon nagy fájlok meghaladhatják a böngésző vagy a hálózati korlátokat. Törekedj a minőség és a méret közötti egyensúlyra.
+
+**Q:** Mit tegyek, ha hiba lép fel a keretek hozzáadása közben?  
+**A:** Ellenőrizd, hogy a forráskép helyesen be van‑töltve, a kimeneti útvonal írható‑e, és kompatibilis Aspose.Imaging verziót használsz.
+
+**Q:** Hozzáadhatok más effektusokat a gamma‑korrekció mellett?  
+**A:** Igen – az Aspose.Imaging biztosít módszereket fényerő, kontraszt, forgatás stb. kísérletezéshez. Például a `sourceImage.adjustBrightness()` vagy hasonló API‑k.
+
+## Következtetés
+
+A tutorial követésével most már tudod, hogyan **load PNG in Java**, hogyan konfiguráld az APNG beállításokat, és hogyan generálj animált PNG‑ket egyedi kereteffektusokkal az Aspose.Imaging segítségével. Mélyedj el a [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) oldalán további átalakítások és optimalizációk felfedezéséhez.
+
+## Források
+
+- **Documentation**: [Aspose.Imaging Java Reference](https://reference.aspose.com/imaging/java/)  
+- **Download**: [Latest Releases](https://releases.aspose.com/imaging/java/)  
+- **Purchase**: [Buy a License](https://purchase.aspose.com/buy)  
+- **Free trial**: [Try Aspose.Imaging for Free](https://releases.aspose.com/imaging/java/)  
+- **Temporary license**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
+- **Support**: [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)  
+- **API Reference**: [API Reference](https://reference.aspose.com/imaging/java/)  
+- **Download Free Trial**: [Download Free Trial](https://releases.aspose.com/imaging/java/)
+
+---
+
+**Last Updated:** 2026-12-12  
+**Tested With:** Aspose.Imaging 25.5 for Java  
+**Author:** Aspose  
+**Related Resources:** [API Reference](https://reference.aspose.com/imaging/java/) | [Download Free Trial](https://releases.aspose.com/imaging/java/)
 
 ```java
 import com.aspose.imaging.examples.Utils;
 ```
 
-**2. lépés:** Fájl törlése  
-
 ```java
 Utils.deleteFile(outputFilePath);
 ```
 
-*Magyarázat*: A `Utils.deleteFile` eltávolítja a generált fájlt, ha már nincs rá szükség.
+## Kapcsolódó oktatóanyagok
 
-## Gyakorlati alkalmazások
+- [Aspose Imaging Java Animated Png Guide](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)
+- [PNG Image Processing in Java with Aspose.Imaging: A Comprehensive Guide](/imaging/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/)
+- [Java Image Processing Tutorial - Multi-Threaded Image Export with Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 
-- **Web animációk** – könnyű, magas minőségű grafika weboldalakhoz  
-- **GIF alternatívák** – jobb színmélység és tömörítés  
-- **Asztali UI elemek** – animált ikonok vagy gombok  
-- **Digitális marketing** – figyelemfelkeltő bannerek és hirdetések  
-
-## Teljesítménybeli megfontolások
-
-- **Képkockasebesség** – a magasabb képkockasebesség növeli a folyamatosságot, de a fájlméretet is.  
-- **Memóriakezelés** – használj `try‑with‑resources`‑t (ahogy a példában látható), hogy automatikusan felszabaduljon a kép memória.  
-- **Kötegelt feldolgozás** – több kép feldolgozása egy ciklusban csökkenti a túlterhelést.
-
-## Gyakori problémák és megoldások
-
-| Probléma | Ok | Megoldás |
-|----------|----|----------|
-| **OutOfMemoryError** | Nagyon nagy PNG‑k betöltése erőforrások felszabadítása nélkül | Használj `try (RasterImage ...)` blokkokat és hívd meg a `System.gc()`‑t nagy kötegek után |
-| **Hiányzó képkockák** | Hibás `defaultFrameTime` vagy képkockaszám számítás | Ellenőrizd, hogy a `numOfFrames` számítása megegyezik a kívánt teljes időtartammal |
-| **Licenc kivétel** | Érvényes licenc hiánya éles környezetben | Alkalmazz ideiglenes vagy állandó licencet a License Acquisition lépésben leírtak szerint |
-
-## Gyakran feltett kérdések
-
-**K:** Használhatók az APNG‑k minden böngészőben?  
-**V:** A legtöbb modern böngésző (Chrome, Firefox, Edge, Safari) támogatja az APNG‑ket, de az Internet Explorer régebbi verziói nem. Ellenőrizd a kompatibilitást a CanIUse.com oldalon.
-
-**K:** Hogyan javíthatom az animáció teljesítményét?  
-**V:** Csökkentsd a képkockák számát, alacsonyabb felbontású képet használj, és tartsd a `defaultFrameTime` értékét 50 ms felett a lassúbb eszközökön is sima lejátszáshoz.
-
-**K:** Van korlátozás az Aspose.Imaging‑kel létrehozott APNG méretére?  
-**V:** Maga a könyvtár nem szab szigorú határt, de a rendkívül nagy fájlok meghaladhatják a böngésző vagy a hálózati korlátokat. Törekedj a minőség és a méret közötti egyensúlyra.
-
-**K:** Mit tegyek, ha hibát kapok a képkockák hozzáadása közben?  
-**V:** Ellenőrizd, hogy a forráskép helyesen be van-e töltve, a kimeneti útvonal írható‑e, és kompatibilis‑e az Aspose.Imaging verzióval.
-
-**K:** Hozzáadhatok más hatásokat is a gamma‑korrekción kívül?  
-**V:** Igen – az Aspose.Imaging biztosít metódusokat fényerő, kontraszt, forgatás és még sok más módosítására. Kísérletezz a `sourceImage.adjustBrightness()` vagy hasonló API‑kkal.
-
-## Összegzés
-
-Ezzel a tutorialral most már tudod, hogyan **töltsd be a PNG‑t Java‑ban**, konfiguráld az APNG beállításokat, és generálj animált PNG‑ket egyedi képkocka‑effektekkel az Aspose.Imaging segítségével. Mélyedj el tovább a [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/) oldalán, hogy további átalakításokat és optimalizációkat fedezhess fel.
-
-## Források
-
-- **Dokumentáció**: [Aspose.Imaging Java Reference](https://reference.aspose.com/imaging/java/)
-- **Letöltés**: [Latest Releases](https://releases.aspose.com/imaging/java/)
-- **Vásárlás**: [Buy a License](https://purchase.aspose.com/buy)
-- **Ingyenes próba**: [Try Aspose.Imaging for Free](https://releases.aspose.com/imaging/java/)
-- **Ideiglenes licenc**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
-- **Támogatás**: [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
-
----
-
-**Utoljára frissítve:** 2026-03-15  
-**Tesztelve a következővel:** Aspose.Imaging 25.5 for Java  
-**Szerző:** Aspose  
-**Kapcsolódó források:** [API Reference](https://reference.aspose.com/imaging/java/) | [Download Free Trial](https://releases.aspose.com/imaging/java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
