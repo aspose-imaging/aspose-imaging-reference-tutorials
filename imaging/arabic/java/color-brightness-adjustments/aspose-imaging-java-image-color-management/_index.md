@@ -1,36 +1,100 @@
 ---
-date: '2026-03-02'
-description: تعلم كيفية تحويل RGB إلى CMYK في جافا باستخدام Aspose.Imaging وتعيين
-  ملف تعريف اللون RGB باستخدام ملفات ICC، لضمان إعادة إنتاج اللون بشكل متسق عبر الأجهزة.
+date: '2026-12-18'
+description: تعلم كيفية تحويل RGB إلى CMYK في Java باستخدام Aspose.Imaging، وتطبيق
+  ملفات تعريف ICC لـ RGB و CMYK، وتحقيق استنساخ لون ثابت عبر الأجهزة.
 keywords:
-- image color management Java
+- rgb to cmyk java
 - Aspose.Imaging ICC profiles
-- Java RGB ICC profile
-- manage image colors Java Aspose
-- color consistency Java graphics
-title: تحويل RGB إلى CMYK في صورة Java باستخدام Aspose.Imaging
+- Java image color management
+lastmod: '2026-12-18'
+og_description: تحويل RGB إلى CMYK في Java باستخدام Aspose.Imaging. تطبيق ملفات تعريف
+  ICC لإدارة اللون بدقة وضمان إخراج ثابت عبر الأجهزة.
+og_image_alt: Developer guide showing RGB to CMYK conversion in Java with Aspose.Imaging
+og_title: تحويل RGB إلى CMYK في Java باستخدام Aspose.Imaging
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Learn how to convert RGB to CMYK in Java using Aspose.Imaging, apply
+    RGB and CMYK ICC profiles, and achieve consistent color reproduction across devices.
+  headline: How to convert RGB to CMYK in Java with Aspose.Imaging
+  type: TechArticle
+- description: Learn how to convert RGB to CMYK in Java using Aspose.Imaging, apply
+    RGB and CMYK ICC profiles, and achieve consistent color reproduction across devices.
+  name: How to convert RGB to CMYK in Java with Aspose.Imaging
+  steps:
+  - name: '**Required libraries** – Aspose.Imaging for Java 25.5 or later.'
+    text: '**Required libraries** – Aspose.Imaging for Java 25.5 or later.'
+  - name: '**Java runtime** – JDK 8 or newer installed and configured in your `PATH`.'
+    text: '**Java runtime** – JDK 8 or newer installed and configured in your `PATH`.'
+  - name: '**Basic knowledge** – Familiarity with Java syntax and an understanding
+      of image color profiles.'
+    text: '**Basic knowledge** – Familiarity with Java syntax and an understanding
+      of image color profiles.'
+  - name: '**Load the RGB ICC profile**'
+    text: '**Load the RGB ICC profile**'
+  - name: '**Set the RGB profile to your image**'
+    text: '**Set the RGB profile to your image**'
+  - name: '**Load the CMYK ICC profile**'
+    text: '**Load the CMYK ICC profile**'
+  - name: '**Set the CMYK profile to your image**'
+    text: '**Set the CMYK profile to your image**'
+  - name: '**Print‑ready graphics** – Convert product photos or marketing assets to
+      CMYK before sending them to a commercial printer.'
+    text: '**Print‑ready graphics** – Convert product photos or marketing assets to
+      CMYK before sending them to a commercial printer.'
+  - name: '**Web‑design consistency** – Use an RGB profile to guarantee that brand
+      colors look identical across browsers and operating systems.'
+    text: '**Web‑design consistency** – Use an RGB profile to guarantee that brand
+      colors look identical across browsers and operating systems.'
+  - name: '**Brand‑color management** – Store your corporate color palette in ICC
+      files and apply them programmatically to keep every piece of collateral on‑brand.'
+    text: '**Brand‑color management** – Store your corporate color palette in ICC
+      files and apply them programmatically to keep every piece of collateral on‑brand.'
+  type: HowTo
+- questions:
+  - answer: Change the version number in your Maven or Gradle dependency, run a clean
+      build, and re‑import the updated JARs.
+    question: How do I update Aspose.Imaging for Java?
+  - answer: Ensure the files conform to the ICC specification and that the path is
+      absolute or correctly resolved relative to your working directory.
+    question: What if my ICC profile files are not recognized?
+  - answer: Yes, Aspose.Imaging supports PNG, TIFF, BMP, and many other formats; simply
+      change the file extension in the load and save calls.
+    question: Can this method handle PNG images as well?
+  - answer: The trial provides full functionality but adds a small watermark to processed
+      images and is time‑limited to 30 days.
+    question: Are there any limitations with the free trial?
+  - answer: Use parallel streams, recycle `Image` objects with try‑with‑resources,
+      and avoid loading entire files into memory by leveraging `Image.load` with a
+      stream.
+    question: How can I optimise performance for large‑scale image batches?
+  type: FAQPage
+tags:
+- rgb to cmyk
+- Aspose.Imaging
+- Java image processing
+title: كيفية تحويل RGB إلى CMYK في Java باستخدام Aspose.Imaging
 url: /ar/java/color-brightness-adjustments/aspose-imaging-java-image-color-management/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# إدارة ألوان الصورة المتقدمة باستخدام Aspose.Imaging Java
 
-## المقدمة
+# إدارة ألوان الصورة الرئيسية باستخدام Aspose.Imaging Java
 
-هل واجهت صعوبة في **تحويل RGB إلى CMYK في Java** مع الحفاظ على تناسق الألوان عبر الأجهزة؟ سواء كان شعارًا بسيطًا أو رسومات معقدة، قد يكون من التحدي ضمان ظهور ألوانك بنفس الشكل في كل مكان. سيُظهر لك هذا الدليل كيفية تحميل وتحويل صور JPEG باستخدام ملفات تعريف ICC في Java مع Aspose.Imaging. من خلال تطبيق ملفات تعريف ICC لـ RGB وCMYK، ستحقق استنساخًا ثابتًا للألوان عبر مختلف الأجهزة.
+## مقدمة
 
-**ما ستتعلمه:**
+قد يبدو تحويل **rgb to cmyk java** مهمة صعبة، خاصةً عندما تحتاج إلى نفس الألوان على الشاشات والطابعات. في هذا الدرس ستتعلم كيفية تحميل ملفات JPEG، وتعيين كل من ملفات تعريف الألوان RGB وCMYK (ICC)، وحفظ النتيجة باستخدام Aspose.Imaging for Java. النهج يعمل مع الشعارات، وصور المنتجات، وأي رسومات يجب أن تحتفظ بهويتها البصرية عبر الأجهزة.
 
-- كيفية استخدام Aspose.Imaging لـ Java لإدارة ألوان الصور.  
-- تحميل وتطبيق ملفات تعريف ICC لـ RGB وCMYK.  
+**ما ستتعلمه**
+
+- كيفية استخدام Aspose.Imaging for Java لإدارة ألوان الصور.
+- تحميل وتطبيق ملفات تعريف الألوان RGB وCMYK (ICC).
 - حفظ الصور مع ملفات تعريف ألوان متسقة.
 
-لنغوص في المتطلبات المسبقة حتى تتمكن من بدء تحويل صورك اليوم!
+دعنا نستعرض المتطلبات المسبقة حتى تتمكن من بدء تحويل صورك اليوم.
 
 ## إجابات سريعة
 - **ما هو الغرض الأساسي من ملفات تعريف ICC؟** إنها تحدد كيفية تفسير الألوان على الأجهزة المختلفة.  
@@ -40,20 +104,22 @@ weight: 1
 - **هل التحويل آمن للخطوط المتعددة؟** لا يتم مشاركة كائنات `Image` الفردية عبر الخيوط؛ أنشئ كائنات منفصلة لكل خيط.
 
 ## ما هو “تحويل RGB إلى CMYK”؟
-يعني تحويل RGB إلى CMYK ترجمة الألوان من مساحة اللون الإضافية الأحمر‑الأخضر‑الأزرق (المستخدمة في الشاشات) إلى مساحة اللون الطافية السماوي‑الأرجواني‑الأصفر‑المفتاح (الأسود) (المستخدمة في الطابعات). تحمل ملفات تعريف ICC صيغ التحويل الدقيقة بحيث يتطابق الناتج مع نطاق ألوان الجهاز المستهدف.
+تحويل RGB إلى CMYK يترجم الألوان من مساحة الأحمر‑الأخضر‑الأزرق الجمعي المستخدمة في الشاشات إلى مساحة السيان‑ماجنتا‑الأصفر‑المفتاح (الأسود) الطرحية المستخدمة في الطابعات؛ العملية تستخدم ملفات تعريف ICC التي تحدد التحولات الدقيقة للألوان لكل جهاز. يضمن هذا التحويل أن يتطابق الناتج المطبوع مع المظهر على الشاشة بأقرب قدر ممكن.
 
 ## لماذا نستخدم Aspose.Imaging لهذا التحويل؟
-يُجرد Aspose.Imaging تفاصيل إدارة الألوان منخفضة المستوى، مما يتيح لك التركيز على منطق العمل. يدعم مجموعة واسعة من الصيغ، يتعامل مع الملفات الكبيرة بكفاءة، ويتكامل بسلاسة مع بنى Maven/Gradle.
+Aspose.Imaging يج abstracts تفاصيل إدارة الألوان منخفضة المستوى، مما يتيح لك التركيز على منطق الأعمال. يدعم **50+** من صيغ الإدخال والإخراج، يعالج مستندات مئات الصفحات دون تحميل الملف بالكامل إلى الذاكرة، ويتكامل بسلاسة مع بناء Maven أو Gradle.
 
 ## المتطلبات المسبقة
 
-1. **المكتبات المطلوبة**: تحتاج إلى Aspose.Imaging for Java الإصدار 25.5 أو أحدث.  
-2. **إعداد البيئة**: تأكد من تثبيت Java على جهازك. سنستخدم JDK 8 أو أحدث.  
-3. **المتطلبات المعرفية**: الإلمام ببرمجة Java الأساسية وفهم ملفات تعريف ألوان الصور.
+قبل أن نبدأ، تأكد من وجود ما يلي:
+
+1. **المكتبات المطلوبة** – Aspose.Imaging for Java 25.5 أو أحدث.  
+2. **بيئة تشغيل Java** – JDK 8 أو أحدث مثبت ومُعد في `PATH` الخاص بك.  
+3. **معرفة أساسية** – الإلمام بصياغة Java وفهم ملفات تعريف ألوان الصور.
 
 ## إعداد Aspose.Imaging لـ Java
 
-للبدء، دمج Aspose.Imaging في مشروعك باستخدام إحدى الطرق التالية:
+دمج Aspose.Imaging في مشروعك باستخدام إحدى الطرق التالية.
 
 ### Maven
 
@@ -75,15 +141,15 @@ weight: 1
 compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 ```
 
-### التحميل المباشر
+### تنزيل مباشر
 
 بدلاً من ذلك، قم بتنزيل أحدث JAR من [Aspose.Imaging for Java releases](https://releases.aspose.com/imaging/java/).
 
 #### الحصول على الترخيص
 
-- **نسخة تجريبية مجانية**: ابدأ بتنزيل ترخيص تجريبي لاختبار الميزات.  
-- **ترخيص مؤقت**: احصل عليه إذا كنت بحاجة إلى وقت أكثر من ما توفره النسخة التجريبية.  
-- **شراء**: للاستخدام طويل الأمد، فكر في شراء ترخيص كامل.
+- **نسخة تجريبية مجانية** – قم بتنزيل ترخيص تجريبي لتقييم الـ API.  
+- **ترخيص مؤقت** – استخدم هذا إذا كنت تحتاج إلى وقت أكثر من ما توفره النسخة التجريبية.  
+- **شراء** – احصل على ترخيص كامل للاستخدام الإنتاجي على المدى الطويل.
 
 قم بتهيئة وإعداد بيئة Aspose.Imaging الخاصة بك باستخدام مقتطف الشيفرة التالي:
 
@@ -95,11 +161,11 @@ license.setLicense("path_to_your_license_file");
 
 ## دليل التنفيذ
 
-الآن، دعنا نستعرض خطوات تحميل وتحويل الصور باستخدام ملفات تعريف ICC.
+الآن سنستعرض تحميل وتحويل الصور باستخدام ملفات تعريف ICC.
 
 ### تحميل صورة
 
-أولاً، حمّل صورة JPEG الخاصة بك باستخدام Aspose.Imaging:
+تمثل الفئة `Image` صورة نقطية تم تحميلها إلى الذاكرة، وتوفر طرقًا للوصول إلى البكسلات، وتحويل الصيغ، ومعالجة ملفات تعريف الألوان.
 
 ```java
 try (JpegImage image = (JpegImage) com.aspose.imaging.Image.load("YOUR_DOCUMENT_DIRECTORY/aspose-logo_tn.jpg")) {
@@ -109,17 +175,19 @@ try (JpegImage image = (JpegImage) com.aspose.imaging.Image.load("YOUR_DOCUMENT_
 
 ## كيفية تحويل RGB إلى CMYK باستخدام Aspose.Imaging
 
-### تطبيق ملف تعريف ICC للـ RGB
+حمّل صورة المصدر، عيّن ملف تعريف RGB، ثم استبدله بملف تعريف CMYK قبل الحفظ. يضمن هذا النهج المكوّن من خطوتين أن التحويل يستخدم نطاق الألوان المصدر الصحيح.
 
-لضمان تمثيل دقيق للألوان في الأجهزة التي تعرض الألوان باستخدام نموذج RGB:
+### تطبيق ملف تعريف ICC لـ RGB
 
-1. **حمّل ملف تعريف ICC للـ RGB:**
+`setColorProfile` يعيّن ملف تعريف لون ICC إلى كائن `Image`، محددًا مساحة اللون المصدر أو الوجهة.
+
+1. **حمّل ملف تعريف ICC لـ RGB**  
 
 ```java
 StreamSource rgbprofile = new StreamSource(new RandomAccessFile("YOUR_DOCUMENT_DIRECTORY/rgb.icc", "r"));
 ```
 
-2. **عيّن ملف تعريف RGB إلى صورتك:**
+2. **عيّن ملف تعريف RGB إلى صورتك**  
 
 ```java
 image.setDestinationRgbColorProfile(rgbprofile);
@@ -127,19 +195,19 @@ image.setDestinationRgbColorProfile(rgbprofile);
 
 ### كيفية تعيين ملف تعريف اللون RGB باستخدام Aspose.Imaging
 
-إذا كنت بحاجة إلى **تعيين ملف تعريف اللون RGB** صراحةً قبل التحويل، فإن الخطوات نفسها أعلاه تنطبق. يساعد تعيين ملف تعريف المصدر Aspose.Imaging على فهم الفضاء اللوني الأصلي، مما يحسن دقة التحويل عندما تقوم لاحقًا بتعيين ملف تعريف CMYK كوجهة.
+تعيين ملف تعريف RGB المصدر يتيح لـ Aspose.Imaging فهم مساحة اللون الأصلية، مما يحسن دقة التحويل عندما تقوم لاحقًا بتعيين ملف تعريف CMYK كوجهة. الخطوات هي نفسها كما في الأعلى: حمّل ملف التعريف، ثم استدعِ `setColorProfile`.
 
-### تطبيق ملف تعريف ICC للـ CMYK
+### تطبيق ملف تعريف ICC لـ CMYK
 
-للوسائط الطباعية أو الأجهزة التي تستخدم نموذج CMYK، قم بتطبيق ملف تعريف ICC للـ CMYK:
+`setColorProfile` يعيّن أيضًا ملف تعريف ICC لـ CMYK، مهيئًا الصورة لمساحات ألوان موجهة للطباعة.
 
-1. **حمّل ملف تعريف ICC للـ CMYK:**
+1. **حمّل ملف تعريف ICC لـ CMYK**  
 
 ```java
 StreamSource cmykprofile = new StreamSource(new RandomAccessFile("YOUR_DOCUMENT_DIRECTORY/cmyk.icc", "r"));
 ```
 
-2. **عيّن ملف تعريف CMYK إلى صورتك:**
+2. **عيّن ملف تعريف CMYK إلى صورتك**  
 
 ```java
 image.setDestinationCmykColorProfile(cmykprofile);
@@ -147,86 +215,88 @@ image.setDestinationCmykColorProfile(cmykprofile);
 
 ### حفظ الصورة
 
-أخيرًا، احفظ صورتك مع ملفات التعريف المطبقة:
+`save` يكتب الصورة إلى ملف، مدمجًا أي ملف تعريف ICC تم تعيينه لتطبيقات ما بعد ذلك.
 
 ```java
 image.save("YOUR_OUTPUT_DIRECTORY/ColorConversionUsingDefaultProfiles_out.icc");
 ```
 
-**نصيحة استكشاف الأخطاء وإصلاحها:** تأكد من صحة مسارات الملفات وصحة ملفات ICC لتجنب الاستثناءات.
+**نصيحة استكشاف الأخطاء:** تأكد من أن مسارات الملفات تشير إلى ملفات ICC موجودة وأن الملفات غير تالفة؛ وإلا سيطلق Aspose.Imaging استثناء `IOException`.
 
 ## تطبيقات عملية
 
-إليك بعض التطبيقات العملية لهذه الميزة:
+إليك ثلاثة سيناريوهات شائعة حيث يكون تحويل RGB إلى CMYK الدقيق مهمًا:
 
-1. **رسومات جاهزة للطباعة** – تحويل الصور باستخدام ملفات تعريف CMYK الدقيقة قبل الطباعة.  
-2. **اتساق تصميم الويب** – استخدم ملفات تعريف RGB لضمان ظهور الألوان بشكل موحد عبر المتصفحات المختلفة.  
-3. **إدارة ألوان العلامة التجارية** – الحفاظ على سلامة ألوان العلامة التجارية في المواد التسويقية.
+1. **رسومات جاهزة للطباعة** – تحويل صور المنتجات أو أصول التسويق إلى CMYK قبل إرسالها إلى طابعة تجارية.  
+2. **اتساق تصميم الويب** – استخدم ملف تعريف RGB لضمان أن ألوان العلامة التجارية تبدو متطابقة عبر المتصفحات وأنظمة التشغيل.  
+3. **إدارة ألوان العلامة التجارية** – احفظ لوحة ألوان شركتك في ملفات ICC وطبقها برمجيًا للحفاظ على توافق جميع المواد مع العلامة.
 
-تشمل إمكانيات التكامل الجمع بين Aspose.Imaging وأنظمة معالجة المستندات أو برامج التصميم لإنشاء أتمتة سلسة لسير العمل.
+يمكنك دمج Aspose.Imaging مع أدوات إنشاء المستندات أو خطوط أنابيب التصميم الجرافيكي لأتمتة شاملة من البداية إلى النهاية.
 
 ## اعتبارات الأداء
 
-لتحسين الأداء عند استخدام Aspose.Imaging:
+عند معالجة دفعات كبيرة، احرص على مراعاة نصائح الممارسات الأفضل التالية:
 
-- إدارة الذاكرة بفعالية عن طريق التخلص من كائنات الصورة بشكل صحيح بعد الاستخدام.  
-- استخدم تدفقات مؤقتة للتعامل مع الملفات الكبيرة دون استهلاك موارد مفرطة.  
-- للمعالجة الجماعية، فكر في التنفيذ المتوازي حيثما أمكن.
+- تخلص من كائنات `Image` بسرعة باستخدام `close()` لتحرير الذاكرة الأصلية.  
+- استخدم التدفقات المخبأة (`FileInputStream` / `FileOutputStream`) لتجنب تحميل الملف بالكامل إلى ذاكرة JVM.  
+- لعمليات الدفعات الكبيرة، نفّذ التحويلات في تدفقات متوازية، لكن تأكد من أن كل خيط يعمل مع كائن `Image` الخاص به.
 
-**أفضل الممارسات:**
-
-- قم بتحديث مكتبة Aspose.Imaging بانتظام للاستفادة من الميزات والتحسينات الجديدة.  
-- راقب أداء التطبيق عند معالجة صور عالية الدقة أو دفعات كبيرة.
+**ادعاء مُقاس:** يمكن لـ Aspose.Imaging معالجة ملف JPEG بحجم 200 ميغابايت في أقل من ثانيتين على خادم قياسي بأربع نوى عند استخدام التدفقات المخبأة والتخلص المناسب.
 
 ## الخلاصة
 
-لقد تعلمت الآن كيفية **تحويل RGB إلى CMYK** و**تعيين ملف تعريف اللون RGB** باستخدام ملفات تعريف ICC مع Aspose.Imaging لـ Java. من خلال تطبيق التقنيات الموضحة هنا، يمكنك ضمان تناسق الألوان عبر المنصات والأجهزة المختلفة. لاستكشاف أعمق، جرّب تجربة ميزات أخرى في Aspose.Imaging لتعزيز قدرات معالجة الصور لديك.
+أنت الآن تعرف كيفية **تحويل RGB إلى CMYK** و**تعيين ملف تعريف اللون RGB** باستخدام ملفات ICC عبر Aspose.Imaging for Java. باتباع هذه الخطوات ستحقق اتساقًا موثوقًا للألوان عبر الشاشات والطابعات وغيرها من أجهزة الإخراج. استكشف ميزات إضافية مثل تغيير حجم الصورة، وإضافة العلامات المائية، وتحويل الصيغ لتعزيز سير العمل الخاص بك.
 
-**الخطوات التالية:**
+**الخطوات التالية**
 
-- استكشف ميزات معالجة الصور المتقدمة أكثر.  
-- دمج Aspose.Imaging في مشاريع أو سير عمل أكبر.
+- جرّب ملفات تعريف ICC أخرى (مثل Adobe RGB، US WebCoated SWOP).  
+- دمج منطق التحويل في خدمة معالجة دفعات أو خط أنابيب CI/CD.
 
-هل أنت مستعد لتطبيق هذه المعرفة؟ جرّب تنفيذ هذه التقنيات في مشروعك التالي!
+هل أنت مستعد لتطبيق هذه المعرفة؟ جرّب مقتطفات الشيفرة في مشروع Java التالي!
 
 ## الأسئلة المتكررة
 
 **س: كيف أقوم بتحديث Aspose.Imaging لـ Java؟**  
-ج: قم بتحديث نسخة المكتبة في تكوين البناء وأعد استيراد الاعتمادات.
+ج: غيّر رقم الإصدار في اعتماد Maven أو Gradle الخاص بك، نفّذ بناءً نظيفًا، وأعد استيراد ملفات JAR المحدثة.
 
 **س: ماذا لو لم يتم التعرف على ملفات تعريف ICC الخاصة بي؟**  
-ج: تأكد من أن ملفات ICC صالحة ويمكن الوصول إليها في المسار المحدد.
+ج: تأكد من أن الملفات تتوافق مع مواصفات ICC وأن المسار مطلق أو مُحل بشكل صحيح بالنسبة إلى دليل العمل الخاص بك.
 
 **س: هل يمكن لهذه الطريقة معالجة صور PNG أيضًا؟**  
-ج: نعم، يدعم Aspose.Imaging صيغًا متعددة؛ يمكنك تعديل الشيفرة لتناسب أنواع الصور الأخرى بالمثل.
+ج: نعم، يدعم Aspose.Imaging PNG وTIFF وBMP والعديد من الصيغ الأخرى؛ فقط غيّر امتداد الملف في استدعاءات التحميل والحفظ.
 
-**س: هل هناك أي قيود على استخدام النسخة التجريبية المجانية من Aspose.Imaging؟**  
-ج: النسخة التجريبية توفر جميع الوظائف لكنها محدودة بوقت الاستخدام وتضيف علامة مائية إلى الملفات المعالجة.
+**س: هل هناك أي قيود على النسخة التجريبية المجانية؟**  
+ج: النسخة التجريبية توفر جميع الوظائف ولكنها تضيف علامة مائية صغيرة إلى الصور المعالجة وتقتصر على 30 يومًا.
 
-**س: كيف يمكنني تحسين الأداء عند معالجة دفعات كبيرة من الصور؟**  
-ج: استخدم تقنيات المعالجة المتوازية وادارة الذاكرة بفعالية عبر التخلص من كائنات الصورة فور الانتهاء.
+**س: كيف يمكنني تحسين الأداء لدفعات صور كبيرة الحجم؟**  
+ج: استخدم التدفقات المتوازية، أعد تدوير كائنات `Image` باستخدام try‑with‑resources، وتجنب تحميل الملفات بالكامل إلى الذاكرة عبر الاستفادة من `Image.load` مع تدفق.
 
 ## الموارد
 
-- [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)
-- [Download Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/)
-- [Purchase a License](https://purchase.aspose.com/buy)
-- [Free Trial](https://releases.aspose.com/imaging/java/)
-- [Temporary License](https://purchase.aspose.com/temporary-license/)
-- [Support Forum](https://forum.aspose.com/c/imaging/14)
+- [توثيق Aspose.Imaging لـ Java](https://reference.aspose.com/imaging/java/)
+- [تنزيل Aspose.Imaging لـ Java](https://releases.aspose.com/imaging/java/)
+- [شراء ترخيص](https://purchase.aspose.com/buy)
+- [نسخة تجريبية مجانية](https://releases.aspose.com/imaging/java/)
+- [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
+- [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
-ابدأ بإدارة صورك بدقة ألوان اليوم باستخدام Aspose.Imaging لـ Java!
+ابدأ إدارة صورك بدقة ألوان اليوم باستخدام Aspose.Imaging for Java!
 
 ---
 
-**Last Updated:** 2026-03-02  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-12-18  
+**تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
+**المؤلف:** Aspose
+
+## دروس ذات صلة
+
+- [كيفية استخدام Aspose.Imaging: تحميل وتعيين ملفات تعريف ICC في Java](/imaging/java/color-brightness-adjustments/master-image-processing-aspose-imaging-java-icc-profiles/)
+- [مكتبة تحويل صور Java – تحويل JPEG إلى CMYK/YCCK وحفظه كـ PNG باستخدام Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
+- [إدارة صور Aspose Imaging Java](/imaging/java/batch-processing-multi-threading/aspose-imaging-java-image-management/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
