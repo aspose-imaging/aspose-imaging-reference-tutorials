@@ -1,51 +1,118 @@
 ---
-date: '2026-03-04'
-description: Pelajari cara menggunakan ExecutorService dengan pool thread tetap di
-  Java untuk memproses gambar secara paralel, mengonversi DJVU ke PNG, dan meningkatkan
-  kinerja menggunakan Aspose.Imaging.
+date: '2026-12-18'
+description: Pelajari cara menggunakan java executorservice thread pool dengan Aspose.Imaging
+  untuk mengonversi DJVU ke PNG, meningkatkan kinerja, dan menangani file secara efisien.
 keywords:
-- Aspose.Imaging Java
+- java executorservice thread pool
+- how to use executorservice java
 - parallel image processing
-- Java multithreading
-- batch image handling with Aspose
-- ExecutorService in Java
-title: Cara Menggunakan ExecutorService untuk Pemrosesan Gambar Paralel
+- Aspose.Imaging Java
+- batch image handling
+lastmod: '2026-12-18'
+og_description: Pelajari cara menggunakan java executorservice thread pool dengan
+  Aspose.Imaging untuk mengonversi DJVU ke PNG, meningkatkan kinerja, dan menangani
+  file secara efisien.
+og_image_alt: Developer guide showing java executorservice thread pool converting
+  DJVU images to PNG using Aspose.Imaging
+og_title: Cara menggunakan java executorservice thread pool untuk pemrosesan gambar
+  paralel
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Learn how to use java executorservice thread pool with Aspose.Imaging
+    to convert DJVU to PNG, boost performance, and handle files efficiently.
+  headline: How to use java executorservice thread pool for parallel image processing
+  type: TechArticle
+- description: Learn how to use java executorservice thread pool with Aspose.Imaging
+    to convert DJVU to PNG, boost performance, and handle files efficiently.
+  name: How to use java executorservice thread pool for parallel image processing
+  steps:
+  - name: create a fixed thread pool
+    text: '`Executors.newFixedThreadPool(20)` creates a pool of 20 worker threads
+      that will execute submitted tasks concurrently. Adjust the size to match `Runtime.getRuntime().availableProcessors()`
+      for optimal performance.'
+  - name: submit image‑processing tasks
+    text: Each lambda you submit represents a single conversion job. In production
+      you would replace the `Thread.sleep` placeholder with a call to the conversion
+      routine shown later.
+  - name: graceful shutdown
+    text: Calling `shutdown()` stops the pool from accepting new tasks, while the
+      subsequent loop waits until all running tasks finish. This pattern guarantees
+      that no thread is left hanging and that all resources are released cleanly.
+  - name: open the DJVU file
+    text: Opening the file in read‑only mode (`"r"`) lets you seek to any offset without
+      loading the entire file into memory.
+  - name: read a chunk of data
+    text: Reading up to 1 KB at a time is memory‑friendly and works well for page‑by‑page
+      processing.
+  - name: load the DJVU image
+    text: '`Image.load` is the entry point for all supported formats; it returns an
+      `Image` object that encapsulates the raster data.'
+  - name: save as PNG
+    text: '`PngOptions` provides fine‑grained control over compression level, color
+      type, and resolution. Saving with these options completes the **convert DJVU
+      to PNG** workflow in a single line of code.'
+  type: HowTo
+- questions:
+  - answer: Add the Maven or Gradle dependency shown above, or download the JAR from
+      the official releases page.
+    question: How do I install Aspose.Imaging for Java in my project?
+  - answer: An unbounded pool can spawn thousands of threads, exhausting OS resources
+      and causing crashes. A fixed thread pool gives you predictable limits.
+    question: What are the risks of using an unbounded thread pool?
+  - answer: Absolutely—Aspose.Imaging supports 50+ formats; just change the file extension
+      and, if needed, use the corresponding `*Options` class.
+    question: Can I process other formats like TIFF or JPEG with the same code?
+  - answer: Use a thread‑safe counter or capture the `Future` objects returned by
+      `submit()` and poll `isDone()` to report completion.
+    question: How can I monitor the progress of each conversion task?
+  - answer: A free trial works for development and testing, but a full license is
+      mandatory for production deployments.
+    question: Is a license required for development builds?
+  type: FAQPage
+tags:
+- java multithreading
+- Aspose.Imaging
+- image conversion
+- DJVU to PNG
+title: Cara menggunakan java executorservice thread pool untuk pemrosesan gambar paralel
 url: /id/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Menguasai Aspose.Imaging Java: Pemrosesan Gambar Paralel dan Penanganan File yang Efisien
 
-## Introduction
+# Menguasai Aspose.Imaging Java: pemrosesan gambar paralel dan penanganan file yang efisien
 
-Dalam lanskap digital yang bergerak cepat saat ini, **cara menggunakan ExecutorService** secara efektif dapat menjadi perbedaan antara pekerjaan batch yang lambat dan pipeline gambar berkecepatan tinggi. Baik Anda perlu mengonversi ribuan file DJVU ke PNG atau menerapkan watermark pada arsip foto yang sangat besar, menggabungkan kemampuan multithreading Java dengan Aspose.Imaging memberi Anda kecepatan dan keandalan yang dibutuhkan aplikasi modern. Dalam panduan ini kami akan menjelaskan cara menyiapkan **fixed thread pool Java**, menangani file dengan `RandomAccessFile`, dan mengonversi DJVU ke PNG—semua sambil menjaga kode Anda tetap bersih dan mudah dipelihara.
+## Pendahuluan
 
-## Quick Answers
-- **Apa itu ExecutorService?** API tingkat tinggi untuk mengelola kumpulan thread dan mengeksekusi tugas `Runnable` atau `Callable`.
-- **Mengapa menggunakan fixed thread pool?** Membatasi jumlah thread bersamaan, mencegah kehabisan sumber daya pada mesin host.
-- **Bisakah saya mengonversi DJVU ke PNG dengan Aspose.Imaging?** Ya—muat file DJVU dan simpan menggunakan `PngOptions`.
-- **Apakah saya memerlukan lisensi untuk produksi?** Lisensi penuh Aspose.Imaging diperlukan untuk penggunaan komersial; versi percobaan gratis tersedia untuk evaluasi.
-- **Versi Java apa yang dibutuhkan?** JDK 8 atau yang lebih baru; kode ini bekerja pada runtime Java modern mana pun.
+Dalam panduan ini Anda akan menemukan **how to use java executorservice thread pool** bersama Aspose.Imaging untuk mengubah koleksi DJVU yang besar menjadi PNG dengan kecepatan kilat. Baik Anda membangun pekerjaan batch malam hari atau layanan mikro waktu‑nyata, kombinasi thread pool tetap dan I/O file yang efisien memberikan throughput yang dapat diprediksi, tekanan memori yang rendah, dan kode yang bersih serta dapat dipelihara.
 
-## What is ExecutorService and Why It Matters?
+## Jawaban Cepat
+- **What is ExecutorService?** Ini adalah API Java tingkat tinggi yang mengelola pool thread pekerja dan menjadwalkan tugas `Runnable` atau `Callable`.  
+- **Why choose a fixed thread pool?** Ini membatasi konkurensi agar sesuai dengan inti CPU, mencegah kehabisan sumber daya sekaligus menjaga latensi tetap rendah.  
+- **Can Aspose.Imaging convert DJVU to PNG?** Ya—muat file DJVU dengan `Image.load` dan simpan menggunakan `PngOptions`.  
+- **Do I need a license for production?** Lisensi penuh Aspose.Imaging diperlukan untuk penggunaan komersial; percobaan gratis dapat digunakan untuk pengembangan.  
+- **Which Java version is supported?** JDK 8 atau yang lebih baru; kode dapat dijalankan pada JVM modern apa pun.
 
-`ExecutorService` mengabstraksi pembuatan thread, penjadwalan, dan manajemen siklus hidup, memungkinkan Anda fokus pada logika pemrosesan gambar yang sebenarnya. Dengan mendelegasikan pekerjaan ke **fixed thread pool Java**, Anda mendapatkan kinerja yang dapat diprediksi, pemanfaatan CPU yang lebih baik, dan penanganan error yang lebih mudah.
+## Apa itu ExecutorService dan mengapa penting?
 
-## Prerequisites
+`ExecutorService` adalah API Java tingkat tinggi yang mengelola pool thread pekerja dan menjadwalkan tugas `Runnable` atau `Callable`. Muat pekerjaan pemrosesan gambar Anda ke dalam pool ini dan kerangka kerja menangani pembuatan thread, antrian, dan penghentian yang elegan, sehingga Anda dapat fokus pada logika konversi daripada manajemen thread tingkat rendah.
 
-- **Aspose.Imaging for Java** (versi 25.5 atau lebih baru disarankan).  
+Menggunakan **java executorservice thread pool** memberi Anda pemanfaatan CPU yang deterministik, penyeimbangan beban otomatis, dan mekanisme bawaan untuk menangani pengecualian di seluruh thread.
+
+## Prasyarat
+
+- **Aspose.Imaging for Java** (versi 25.5 atau lebih baru; mendukung lebih dari 50 format input dan output).  
 - **JDK 8+** terpasang pada mesin pengembangan Anda.  
-- IDE seperti IntelliJ IDEA atau Eclipse dengan dukungan Maven/Gradle.  
-- Familiaritas dasar dengan konsep konkruensi Java.
+- Alat build Maven atau Gradle yang terintegrasi dengan IDE Anda (IntelliJ IDEA, Eclipse, dll.).  
+- Pemahaman dasar tentang konsep konkruensi Java seperti `Runnable`, `Callable`, dan `Future`.
 
-## Setting Up Aspose.Imaging for Java
+## Menyiapkan Aspose.Imaging untuk Java
 
-### Maven Dependency
+### Dependensi Maven
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -54,26 +121,27 @@ Dalam lanskap digital yang bergerak cepat saat ini, **cara menggunakan ExecutorS
 </dependency>
 ```
 
-### Gradle Dependency
+### Dependensi Gradle
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 ```
 
-### Direct Download
+### Unduhan Langsung
 Anda juga dapat mengunduh pustaka langsung dari [Aspose.Imaging for Java releases](https://releases.aspose.com/imaging/java/).
 
-#### License Acquisition
-- **Free Trial** – jelajahi API tanpa komitmen.  
-- **Temporary License** – periode evaluasi yang diperpanjang.  
+#### Akuisisi Lisensi
+- **Free trial** – jelajahi API tanpa komitmen.  
+- **Temporary license** – periode evaluasi yang diperpanjang.  
 - **Purchase** – lisensi produksi penuh untuk penggunaan tak terbatas.
 
-## Implementation Guide
+## Cara menggunakan ExecutorService untuk pemrosesan gambar paralel
 
-Berikut kami membagi solusi menjadi tiga fitur kecil: multithreading dengan `ExecutorService`, penanganan file via `RandomAccessFile`, dan konversi gambar menggunakan Aspose.Imaging.
+ExecutorService adalah antarmuka Java yang mengabstraksi manajemen thread‑pool dan eksekusi tugas, memungkinkan Anda mengirimkan pekerjaan konversi dan mengambil hasil secara asynchronous. Dengan menggunakan thread pool tetap Anda membatasi jumlah thread bersamaan agar sesuai dengan core CPU yang tersedia, yang mencegah kehabisan sumber daya dan menjaga latensi tetap dapat diprediksi. Langkah‑langkah di bawah ini menunjukkan pola lengkap, dari pembuatan pool hingga penghentian yang elegan.
 
-### How to Use ExecutorService for Parallel Image Processing
+### Langkah 1: buat thread pool tetap
 
-#### Step 1: Create a Fixed Thread Pool
+`Executors.newFixedThreadPool(20)` creates a pool of 20 worker threads that will execute submitted tasks concurrently. Adjust the size to match `Runtime.getRuntime().availableProcessors()` for optimal performance.
+
 ```java
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -87,9 +155,11 @@ public class MultithreadingFeature {
     }
 }
 ```
-*Penjelasan*: `Executors.newFixedThreadPool(20)` membuat kumpulan 20 thread pekerja yang akan mengeksekusi tugas yang dikirim secara bersamaan.
 
-#### Step 2: Submit Image‑Processing Tasks
+### Langkah 2: kirim tugas pemrosesan gambar
+
+Each lambda you submit represents a single conversion job. In production you would replace the `Thread.sleep` placeholder with a call to the conversion routine shown later.
+
 ```java
 for (int i = 0; i < 20; i++) {
     execServ.execute(() -> {
@@ -102,20 +172,26 @@ for (int i = 0; i < 20; i++) {
     });
 }
 ```
-*Penjelasan*: Setiap lambda mewakili unit kerja—di sini kami hanya menunggu selama satu detik untuk menggambarkan eksekusi paralel. Pada skenario nyata Anda akan memanggil logika konversi gambar di dalam lambda.
 
-#### Step 3: Graceful Shutdown
+### Langkah 3: penghentian yang elegan
+
+Calling `shutdown()` stops the pool from accepting new tasks, while the subsequent loop waits until all running tasks finish. This pattern guarantees that no thread is left hanging and that all resources are released cleanly.
+
 ```java
 execServ.shutdown();
 while (!execServ.awaitTermination(1, TimeUnit.SECONDS)) {
     Thread.yield(); // Yield to other threads if necessary
 }
 ```
-*Penjelasan*: `shutdown()` menghentikan penerimaan tugas baru, dan loop menunggu hingga semua tugas yang sedang berjalan selesai, memastikan penghentian yang bersih.
 
-### How to Use RandomAccessFile for Efficient File Handling
+## Cara menggunakan RandomAccessFile untuk penanganan file yang efisien
 
-#### Step 1: Open the DJVU File
+`RandomAccessFile` lets you read or write at any offset without loading the whole file into memory—a crucial advantage when dealing with multi‑megabyte DJVU documents. It provides methods such as `seek`, `read`, and `write` that enable random access to large files, reducing memory consumption and improving I/O performance for batch processing scenarios.
+
+### Langkah 1: buka file DJVU
+
+Opening the file in read‑only mode (`"r"`) lets you seek to any offset without loading the entire file into memory.
+
 ```java
 import java.io.IOException;
 import java.io.RandomAccessFile;
@@ -130,9 +206,11 @@ public class FileHandlingFeature {
     }
 }
 ```
-*Penjelasan*: Membuka file dalam mode read‑only (`"r"`) memungkinkan kita melakukan seek ke offset mana pun tanpa memuat seluruh file ke memori.
 
-#### Step 2: Read a Chunk of Data
+### Langkah 2: baca sebagian data
+
+Reading up to 1 KB at a time is memory‑friendly and works well for page‑by‑page processing.
+
 ```java
 byte[] buffer = new byte[1024];
 int bytesRead = fs.read(buffer);
@@ -140,11 +218,15 @@ if (bytesRead != -1) {
     System.out.println("Bytes read: " + bytesRead);
 }
 ```
-*Penjelasan*: Membaca hingga 1 KB sekaligus, berguna saat memproses dokumen besar halaman per halaman.
 
-### How to Convert DJVU to PNG with Aspose.Imaging
+## Cara mengonversi DJVU ke PNG dengan Aspose.Imaging
 
-#### Step 1: Load the DJVU Image
+`Image.load` is a static method that reads an image file and returns an `Image` object representing the raster data. It automatically detects the DJVU format and creates an in‑memory representation. `PngOptions` is a class that configures PNG output parameters such as compression level, color type, and resolution, allowing fine‑grained control over the resulting file.
+
+### Langkah 1: muat gambar DJVU
+
+`Image.load` is the entry point for all supported formats; it returns an `Image` object that encapsulates the raster data.
+
 ```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.imageoptions.PngOptions;
@@ -157,72 +239,77 @@ public class ImageProcessingFeature {
     }
 }
 ```
-*Penjelasan*: `Image.load` secara otomatis mendeteksi format DJVU dan membuat representasi dalam memori.
 
-#### Step 2: Save as PNG
+### Langkah 2: simpan sebagai PNG
+
+`PngOptions` provides fine‑grained control over compression level, color type, and resolution. Saving with these options completes the **convert DJVU to PNG** workflow in a single line of code.
+
 ```java
 image.save("YOUR_OUTPUT_DIRECTORY/output.png", new PngOptions());
 ```
-*Penjelasan*: Menggunakan `PngOptions` memberi tahu Aspose.Imaging untuk menulis gambar dalam format PNG, menyelesaikan alur kerja **convert DJVU to PNG**.
 
-## Practical Applications
+## Aplikasi praktis
 
-- **Bulk Image Conversion** – Mengubah ribuan file DJVU ke PNG dalam hitungan menit.  
-- **Batch Watermarking** – Menerapkan branding atau catatan hukum pada seluruh koleksi dengan satu pekerjaan thread‑pool.  
-- **Data Extraction** – Membaca metadata tersemat dari arsip gambar besar menggunakan `RandomAccessFile` untuk akses acak.  
-- **Web Service Integration** – Menyediakan endpoint REST yang menerima unggahan gambar dan mengembalikan PNG yang telah diproses secara langsung.
+- **Bulk image conversion** – Mengubah ribuan file DJVU menjadi PNG dalam hitungan menit menggunakan satu pekerjaan thread‑pool.  
+- **Batch watermarking** – Menerapkan merek atau pemberitahuan hukum di seluruh arsip tanpa intervensi manual.  
+- **Metadata extraction** – Gunakan `RandomAccessFile` untuk mengekstrak EXIF atau tag khusus dari kumpulan gambar besar secara efisien.  
+- **RESTful microservice** – Menyediakan endpoint yang menerima unggahan DJVU dan mengembalikan aliran PNG secara langsung, didukung oleh pola executor yang sama.
 
-## Performance Considerations
+## Pertimbangan kinerja
 
-- **Thread Count** – Sesuaikan ukuran pool dengan jumlah core CPU (misalnya, `Runtime.getRuntime().availableProcessors()`) untuk menghindari overhead context‑switch.  
-- **Memory Management** – Segera dispose objek `Image` (try‑with‑resources) untuk membebaskan buffer native.  
-- **Aspose.Imaging Options** – Gunakan `PngOptions` dengan level kompresi yang disesuaikan dengan batas penyimpanan Anda.
+- **Thread count** – Sesuaikan ukuran pool dengan jumlah core fisik (`availableProcessors()`) untuk menghindari pergantian konteks yang berlebihan.  
+- **Memory management** – Bungkus penggunaan `Image` dalam try‑with‑resources atau panggil `dispose()` secara eksplisit untuk melepaskan buffer native dengan cepat.  
+- **Aspose.Imaging options** – Sesuaikan kompresi `PngOptions` (0‑9) untuk menyeimbangkan ukuran file dengan beban CPU; level 6 sering memberikan kompromi terbaik.
 
-## Common Issues and Solutions
+## Masalah umum dan solusi
 
-| Gejala | Penyebab Kemungkinan | Perbaikan |
-|---------|----------------------|-----------|
-| `OutOfMemoryError` selama batch besar | Terlalu banyak gambar dimuat secara bersamaan | Batasi tugas bersamaan; gunakan thread pool yang lebih kecil atau proses gambar dalam batch. |
-| File tidak ditemukan | Path yang salah pada `RandomAccessFile` atau `Image.load` | Gunakan path absolut atau verifikasi direktori kerja. |
-| Gambar tampak rusak | Lisensi hilang atau menggunakan versi trial dengan pembatasan | Terapkan lisensi Aspose.Imaging yang valid sebelum memproses. |
+| Gejala | Penyebab kemungkinan | Solusi |
+|---------|--------------|-----|
+| `OutOfMemoryError` selama batch besar | Terlalu banyak gambar dimuat secara bersamaan | Kurangi ukuran thread pool atau proses file dalam batch yang lebih kecil. |
+| File tidak ditemukan | Path tidak tepat di `RandomAccessFile` atau `Image.load` | Gunakan path absolut atau verifikasi direktori kerja sebelum eksekusi. |
+| Gambar terlihat rusak | Lisensi yang hilang atau percobaan yang memberlakukan pembatasan | Terapkan lisensi Aspose.Imaging yang valid sebelum memproses. |
 
-## Frequently Asked Questions
+## Pertanyaan yang sering diajukan
 
-**Q: Bagaimana cara menginstal Aspose.Imaging for Java di proyek saya?**  
+**Q: Bagaimana cara menginstal Aspose.Imaging untuk Java di proyek saya?**  
 A: Tambahkan dependensi Maven atau Gradle yang ditunjukkan di atas, atau unduh JAR dari halaman rilis resmi.
 
 **Q: Apa risiko menggunakan thread pool tak terbatas?**  
-A: Thread pool tak terbatas dapat membuat ribuan thread, menghabiskan sumber daya OS dan menyebabkan crash. Fixed thread pool memberikan batas yang dapat diprediksi.
+A: Pool tak terbatas dapat membuat ribuan thread, menghabiskan sumber daya OS dan menyebabkan crash. Thread pool tetap memberikan batas yang dapat diprediksi.
 
 **Q: Bisakah saya memproses format lain seperti TIFF atau JPEG dengan kode yang sama?**  
-A: Tentu—Aspose.Imaging mendukung berbagai format; cukup ubah ekstensi file dan, bila diperlukan, kelas `*Options` yang sesuai.
+A: Tentu—Aspose.Imaging mendukung lebih dari 50 format; cukup ubah ekstensi file dan, jika diperlukan, gunakan kelas `*Options` yang sesuai.
 
-**Q: Bagaimana cara memantau progres setiap tugas konversi?**  
-A: Sertakan counter yang thread‑safe atau gunakan objek `Future` yang dikembalikan oleh `submit()` untuk melacak status penyelesaian.
+**Q: Bagaimana saya dapat memantau kemajuan setiap tugas konversi?**  
+A: Gunakan penghitung yang thread‑safe atau tangkap objek `Future` yang dikembalikan oleh `submit()` dan periksa `isDone()` untuk melaporkan penyelesaian.
 
 **Q: Apakah lisensi diperlukan untuk build pengembangan?**  
-A: Versi trial gratis dapat digunakan untuk pengembangan dan pengujian, namun lisensi penuh diperlukan untuk deployment produksi.
+A: Percobaan gratis dapat digunakan untuk pengembangan dan pengujian, tetapi lisensi penuh wajib untuk penyebaran produksi.
 
-## Resources
+## Sumber daya
 
-- [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)
-- [Download Aspose.Imaging](https://releases.aspose.com/imaging/java/)
-- [Purchase License](https://purchase.aspose.com/buy)
-- [Free Trial and Temporary License](https://releases.aspose.com/imaging/java/)
-- [Support Forum](https://forum.aspose.com/c/imaging/14) 
+- [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/java/)
+- [Unduh Aspose.Imaging](https://releases.aspose.com/imaging/java/)
+- [Beli Lisensi](https://purchase.aspose.com/buy)
+- [Percobaan Gratis dan Lisensi Sementara](https://releases.aspose.com/imaging/java/)
+- [Forum Dukungan](https://forum.aspose.com/c/imaging/14) 
 
-Siap mempercepat pipeline gambar Anda? Terapkan langkah‑langkah di atas, sesuaikan ukuran thread pool dengan hardware Anda, dan saksikan pekerjaan batch selesai dalam sekejap.
+Siap untuk meningkatkan pipeline gambar Anda? Terapkan langkah‑langkah di atas, sesuaikan ukuran thread pool agar cocok dengan perangkat keras Anda, dan saksikan pekerjaan batch Anda selesai dalam sebagian kecil waktu.
 
----
+**Last Updated:** 2026-12-18  
+**Tested With:** Aspose.Imaging 25.5 for Java  
+**Author:** Aspose
 
-**Terakhir Diperbarui:** 2026-03-04  
-**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
-**Penulis:** Aspose  
+## Tutorial Terkait
+
+- [Tutorial Pemrosesan Gambar Java - Ekspor Gambar Multi-Thread dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
+- [Konversi DJVU ke PNG Menggunakan Aspose.Imaging di Java](/imaging/java/image-loading-saving/convert-djvu-to-png-aspose-imaging-java/)
+- [Konversi DJVU ke PNG dan Optimalkan Gambar dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/improve-djvu-image-optimization/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
