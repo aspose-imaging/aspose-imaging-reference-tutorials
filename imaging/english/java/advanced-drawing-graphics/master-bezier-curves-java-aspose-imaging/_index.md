@@ -1,33 +1,34 @@
 ---
-date: '2026-10-18'
-description: Learn how to create a bezier image in Java using aspose imaging maven.
-  Step‑by‑step guide covers Maven setup, drawing bezier curves, and customizing colors.
+date: '2026-12-23'
+description: Learn how to change bezier curve color in Java using Aspose.Imaging and
+  Maven. Step‑by‑step guide covers Maven setup, drawing bezier curves, and customizing
+  colors.
 images:
 - /java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/og-image.png
 keywords:
+- change bezier curve color
 - aspose imaging maven
-- how to draw bezier
 - bezier curves java
-- aspose imaging for java
-- java graphic design
-lastmod: '2026-10-18'
-og_description: Learn how to create a bezier image in Java using aspose imaging maven.
-  Follow this guide for Maven setup, drawing bezier curves, and customizing colors.
-og_image_alt: Tutorial showing how to draw a bezier curve in Java with Aspose.Imaging
+- java graphics
+lastmod: '2026-12-23'
+og_description: Learn how to change bezier curve color in Java using Aspose.Imaging
+  and Maven. Follow this guide for Maven setup, drawing bezier curves, and customizing
+  colors.
+og_image_alt: Tutorial showing how to change bezier curve color in Java with Aspose.Imaging
   and Maven
-og_title: Create a bezier image in Java using aspose imaging maven
+og_title: How to change bezier curve color in Java with Aspose.Imaging
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Learn how to create a bezier image in Java using aspose imaging maven.
-    Step‑by‑step guide covers Maven setup, drawing bezier curves, and customizing
+  dateModified: '2026-12-23'
+  description: Learn how to change bezier curve color in Java using Aspose.Imaging
+    and Maven. Step‑by‑step guide covers Maven setup, drawing bezier curves, and customizing
     colors.
-  headline: Create a bezier image in Java using aspose imaging maven
+  headline: How to change bezier curve color in Java with Aspose.Imaging
   type: TechArticle
-- description: Learn how to create a bezier image in Java using aspose imaging maven.
-    Step‑by‑step guide covers Maven setup, drawing bezier curves, and customizing
+- description: Learn how to change bezier curve color in Java using Aspose.Imaging
+    and Maven. Step‑by‑step guide covers Maven setup, drawing bezier curves, and customizing
     colors.
-  name: Create a bezier image in Java using aspose imaging maven
+  name: How to change bezier curve color in Java with Aspose.Imaging
   steps:
   - name: configure BMP options
     text: The `BmpOptions` class tells Aspose.Imaging which pixel format to use. Setting
@@ -35,7 +36,7 @@ schemas:
       32‑bit depth preserves the full color range and prevents banding on gradients.
   - name: create the image canvas
     text: Instantiate an `Image` object that represents a bitmap you can draw on.
-      **Why:** A 100 × 100 pixel canvas is small enough for quick tests yet large
+      **Why:** A 100 × 100 pixel canvas is small enough for quick tests yet large
       enough to see curve details.
   - name: prepare the graphics context
     text: Clear the background to a contrasting color and create a `Pen` that defines
@@ -59,7 +60,7 @@ schemas:
   - answer: Verify that all four points lie inside the canvas and increase the pen
       thickness for better visibility.
     question: What if my curve doesn’t appear as expected?
-  - answer: Absolutely. The library handles images up to 10 000 × 10 000 pixels without
+  - answer: Absolutely. The library handles images up to 10 000 × 10 000 pixels without
       a noticeable performance hit on modern hardware.
     question: Is Aspose.Imaging suitable for high‑resolution images?
   - answer: Check that your `pom.xml` references the correct version, confirm the
@@ -72,7 +73,7 @@ tags:
 - java graphics
 - bezier curve
 - maven integration
-title: Create a bezier image in Java using aspose imaging maven
+title: How to change bezier curve color in Java with Aspose.Imaging
 url: /java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/
 weight: 1
 ---
@@ -81,31 +82,26 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Create a bezier image in Java using aspose imaging maven
+# How to change bezier curve color in Java with Aspose.Imaging
 
 ## Introduction
 
-If you need to **create a bezier image in Java** and want a reliable, Maven‑friendly library, you’re in the right place. In this tutorial you’ll learn how to set up Aspose.Imaging with Maven, draw a smooth bezier curve, and tweak colors, thickness, and control points to match any design requirement. By the end you’ll have a 32‑bit BMP file that showcases a perfect curve, and you’ll understand how to adapt the code for other formats.
+If you need to **change bezier curve color** in a Java application and prefer a Maven‑ready, pure‑Java library, you’re in the right place. In this tutorial you’ll learn how to set up Aspose.Imaging with Maven, draw a smooth bezier curve, and adjust its color, thickness, and control points to match any design requirement. By the end you’ll have a 32‑bit BMP file that showcases a perfectly colored curve, and you’ll understand how to adapt the code for other formats.
 
-### Quick answers
-- **What library is best for drawing curves in Java?** Aspose.Imaging for Java, available via Maven.  
+## Quick answers
+- **What library is best for drawing and coloring curves in Java?** Aspose.Imaging for Java, available via Maven.  
 - **How many lines of core drawing code are needed?** Roughly 15 lines once the project is set up.  
 - **Do I need a license for development?** A free trial works for evaluation; a commercial license is required for production use.  
 - **Which image format is demonstrated?** BMP with 32‑bit color depth, but you can switch to PNG, JPEG, or TIFF with a single line change.  
 - **Can I change curve colors?** Yes—adjust the `Pen` object's color and width properties.
 
-## What is draw bezier curve java?
+## What is a bezier curve in Java?
 
-A bezier curve is a mathem‑etric path defined by a start point, an end point, and two control points that determine the curve’s shape. In Java you supply these four points and the rendering engine calculates a smooth, resolution‑independent line between them.
+A bezier curve is a mathematically defined smooth path created from a start point, an end point, and two control points. In Java you provide these four points and the rendering engine interpolates a continuous curve that scales without loss of quality.
 
 ## Why use Aspose.Imaging for Java?
 
-Aspose.Imaging for Java provides a pure‑Java graphics engine that delivers high‑quality, anti‑aliased rendering without native dependencies, supports over 50 image formats, and offers a simple API for drawing, converting, and processing large images efficiently on any JVM platform while maintaining performance and low memory footprint.
-
-- **High‑quality rendering** – supports 32‑bit color and anti‑aliasing.  
-- **Cross‑platform** – works on any JVM‑compatible system.  
-- **Rich API** – includes drawing primitives, image conversion, and more.  
-- **No native dependencies** – pure Java, easy to integrate with Maven or Gradle.
+Aspose.Imaging delivers high‑quality, anti‑aliased rendering, supports 50+ image formats, and processes images up to 10 000 × 10 000 pixels with a memory‑efficient streaming model. It runs on any JVM, requires no native binaries, and offers a simple API that lets you draw, convert, and manipulate images in a single, pure‑Java package.
 
 ## Prerequisites
 
@@ -148,9 +144,9 @@ License license = new License();
 license.setLicense("path/to/license.file");
 ```
 
-## How to create a bezier image in Java using aspose imaging maven – step‑by‑step guide
+## How to change bezier curve color in Java?
 
-Load the image, configure a pen, define four points, draw the curve, and save the result. The entire workflow fits in a single `try‑with‑resources` block, which guarantees that native resources are released automatically.
+Load the image, configure a `Pen` with the desired `Color`, define the four curve points, draw the curve, and save the result. This entire workflow fits in a single `try‑with‑resources` block, which guarantees that native resources are released automatically. You can also adjust the pen thickness and background color to further customize the visual appearance of the curve.
 
 ### Step 1: configure BMP options
 
@@ -271,16 +267,15 @@ Start drawing those curves today and elevate your Java projects with Aspose.Imag
 
 ---
 
-**Last Updated:** 2026-10-18  
+**Last Updated:** 2026-12-23  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose
 
-## Related Tutorials
+## Related tutorials
 
 - [Learn to Create Advanced Drawings with Aspose.Imaging for Java](/imaging/java/advanced-drawing-graphics/)
-- [Master Drawing Lines in Java with Aspose.Imaging&#58; A Step-by-Step Guide](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
+- [Master Drawing Lines in Java with Aspose.Imaging&#58; A Step‑By‑Step Guide](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Create WMF Graphics in Java with Aspose.Imaging&#58; A Comprehensive Guide](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
