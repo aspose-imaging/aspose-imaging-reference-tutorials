@@ -1,23 +1,25 @@
 ---
-date: '2026-10-29'
-description: Tanulja meg, hogyan állíthatja be a háttérszínt Java-ban, alkalmazhat
+date: '2026-12-29'
+description: Ismerje meg, hogyan állíthatja be a háttérszínt Java-ban, alkalmazhat
   átlátszó színeket, és hatékonyan menthet képeket az Aspose.Imaging használatával
-  ebben az átfogó Java képfeldolgozási útmutatóban.
+  ebben a átfogó Java képfeldolgozási útmutatóban.
+images:
+- /java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/og-image.png
 keywords:
 - set background color java
-- java image processing
-- aspose imaging java
-- image manipulation java
-- java graphics library
-lastmod: '2026-10-29'
-og_description: Tanulja meg, hogyan állíthatja be a háttérszínt Java-ban az Aspose.Imaging
-  segítségével, módosíthatja a képek hátterét, alkalmazhat átlátszóságot, és néhány
+- java image background
+- change canvas background java
+- convert image color java
+- java image manipulation tutorial
+lastmod: '2026-12-29'
+og_description: Ismerje meg, hogyan állíthatja be a háttérszínt Java-ban az Aspose.Imaging
+  használatával, módosíthatja a képek hátterét, alkalmazhat átlátszóságot, és néhány
   lépésben menthet optimalizált PNG-ket.
 og_image_alt: Tutorial showing set background color java with Aspose.Imaging in Java
 og_title: Hogyan állítsuk be a háttérszínt Java-ban az Aspose.Imaging segítségével
 schemas:
 - author: Aspose
-  dateModified: '2026-10-29'
+  dateModified: '2026-12-29'
   description: Learn how to set background color java, apply transparent colors, and
     efficiently save images using Aspose.Imaging in this comprehensive Java image
     processing tutorial.
@@ -59,31 +61,31 @@ weight: 1
 
 ## Bevezetés
 
-A modern Java fejlesztésben a **set background color java** programozott beállításának képessége elengedhetetlen dinamikus grafikák létrehozásához, bélyegképek generálásához vagy webes és mobilalkalmazások számára szánt eszközök előkészítéséhez. Ez a bemutató végigvezet a raszteres képek betöltésén, a vászon háttér megváltoztatásán, átlátszó színek alkalmazásán, és a végső eredmény optimális PNG beállításokkal történő mentésén – mindezt a hatékony **Aspose.Imaging for Java** könyvtár segítségével. A végére képes lesz fejlett képfeldolgozást integrálni bármely Java‑alapú szolgáltatásba vagy asztali eszközbe.
+Modern Java fejlesztésben a **set background color java** programozott beállítása elengedhetetlen a dinamikus grafikák létrehozásához, bélyegképek generálásához vagy webes és mobilalkalmazások számára szánt eszközök előkészítéséhez. Ez az útmutató végigvezet a raszteres képek betöltésén, a vászon háttér megváltoztatásán, átlátszó színek alkalmazásán, és a végső eredmény optimális PNG beállításokkal történő mentésén – mindezt a hatékony **Aspose.Imaging for Java** könyvtár segítségével. A végére képes leszel fejlett képfeldolgozást integrálni bármely Java‑alapú szolgáltatásba vagy asztali eszközbe.
 
 ## Gyors válaszok
 - **Mi a fő könyvtár?** Aspose.Imaging for Java.  
-- **Beállíthatok háttérszínt?** Igen — használja a `setBackgroundColor` metódust a kép objektumon.  
-- **Hogyan tehetek egy színt átlátszóvá?** Hívja a `setTransparentColor`‑t és engedélyezze az átlátszóságot a `PngOptions`‑ban.  
-- **Melyik formátum őrzi meg az átlátszóságot?** PNG, ha `PngOptions`‑sal ment.  
-- **Szükség van licencre a termeléshez?** Egy ingyenes próba működik fejlesztéshez; kereskedelmi licenc szükséges a termelési környezethez.
+- **Beállíthatok háttérszínt?** Igen – használd a `setBackgroundColor` metódust a képobjektumon.  
+- **Hogyan tehetek egy színt átlátszóvá?** Hívd meg a `setTransparentColor` metódust és engedélyezd az átlátszóságot a `PngOptions`‑ban.  
+- **Melyik formátum őrzi meg az átlátszóságot?** PNG, ha `PngOptions`‑sal mented.  
+- **Szükség van licencre a termeléshez?** Egy ingyenes próba működik fejlesztéshez; a termelési környezethez kereskedelmi licenc szükséges.
 
-## Mi a Java képfeldolgozási bemutató?
+## Mi az a Java képfeldolgozási útmutató?
 
-Egy **Java image processing tutorial** egy lépésről‑lépésre útmutató, amely megtanítja, hogyan manipulálhatók programozottan a képpontok, színek és metaadatok Java-ban. Általában lefedi a kép betöltését, olyan átalakítások alkalmazását, mint a háttér módosítása vagy az átlátszóság, és az eredmény mentését a teljesítménybeli szempontok figyelembevételével.
+Az **Java image processing tutorial** egy lépésről‑lépésre útmutató, amely megtanítja, hogyan manipulálj képpixeleket, színeket és metaadatokat programozottan Java-ban. Általában lefedi a kép betöltését, olyan átalakítások alkalmazását, mint a háttér módosítása vagy átlátszóság, és az eredmény mentését, miközben a teljesítménybeli szempontokat is kezeli.
 
 ## Miért használjuk az Aspose.Imaging-et Java-ban?
 
-Az Aspose.Imaging **több mint 100 képfájltípust** támogat, és akár **500 MB** méretű fájlokat is képes feldolgozni anélkül, hogy a teljes bitmapet a memóriába töltené, köszönhetően a streaming architektúrájának. A könyvtár magas szintű API‑kat biztosít, amelyek megszüntetik a natív kód szükségességét, így ideálissá teszi vállalati szintű Java grafikai megoldásokhoz.
+Az Aspose.Imaging **több mint 100 képformátumot** támogat, és akár **500 MB** méretű fájlokat is képes feldolgozni anélkül, hogy a teljes bitmapet a memóriába töltené, köszönhetően a streaming architektúrájának. A könyvtár magas szintű API‑kat biztosít, amelyek megszüntetik a natív kód szükségességét, így ideális vállalati szintű Java grafikai megoldásokhoz.
 
 ## Előfeltételek
 
-- **Aspose.Imaging for Java** – 25.5‑ös vagy újabb verzió.  
+- **Aspose.Imaging for Java** – 25.5 vagy újabb verzió.  
 - **IDE** – IntelliJ IDEA, Eclipse vagy bármely Java‑kompatibilis szerkesztő.  
-- **JDK** – Java 8 vagy újabb.  
+- **JDK** – Java 8 vagy újabb.  
 - Alapvető ismeretek a Java I/O‑ról és az objektum‑orientált programozásról.
 
-## Az Aspose.Imaging beállítása Java-ban
+## Az Aspose.Imaging beállítása Java-hoz
 
 ### Maven telepítés
 
@@ -103,13 +105,13 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 
 ### Közvetlen letöltés
 
-Alternatívaként töltse le a legújabb Aspose.Imaging for Java JAR‑t a [Aspose.Imaging releases](https://releases.aspose.com/imaging/java/) oldalról.
+Alternatívaként töltsd le a legújabb Aspose.Imaging for Java JAR‑t a [Aspose.Imaging releases](https://releases.aspose.com/imaging/java/) oldalról.
 
 #### Licenc beszerzése
 
-- **Free trial** – Látogassa meg a [Aspose Imaging Free Trial](https://releases.aspose.com/imaging/java/) oldalt.  
-- **Temporary license** – Kérjen ideiglenes licencet a [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) címen.  
-- **Purchase** – Hosszú távú használathoz fontolja meg a licenc megvásárlását a [Aspose Purchase](https://purchase.aspose.com/buy) oldalon.
+- **Ingyenes próba** – Látogasd meg a [Aspose Imaging Free Trial](https://releases.aspose.com/imaging/java/) oldalt.  
+- **Ideiglenes licenc** – Kérd a [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) oldalon.  
+- **Vásárlás** – Hosszú távú használathoz fontold meg a licenc megvásárlását a [Aspose Purchase](https://purchase.aspose.com/buy) oldalon.
 
 ### Alapvető inicializálás
 
@@ -122,9 +124,9 @@ RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png");
 // Your image manipulation code goes here.
 ```
 
-## Implementációs útmutató
+## Megvalósítási útmutató
 
-### java image processing tutorial: kép betöltése és megjelenítése
+### java képfeldolgozási útmutató: kép betöltése és megjelenítése
 
 #### Áttekintés  
 Raszteres kép betöltése az első lépés minden manipulációs munkafolyamatban.
@@ -146,14 +148,19 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 }
 ```
 
-## Hogyan állítsuk be a háttérszínt Java-ban
+## Hogyan állítsuk be a háttérszínt Java-ban?
+
+`setBackgroundColor(Color)` beállítja a kép vászon háttérszínét.  
+Töltsd be a képet, hívd meg a `setBackgroundColor` metódust a kívánt `Color` értékkel, majd mentsd a képet a megfelelő beállításokkal. Ez a megközelítés frissíti a vászont anélkül, hogy módosítaná a meglévő pixeladatokat, biztosítva egy tiszta, egységes hátteret a további feldolgozáshoz vagy UI megjelenítéshez.
+
+### Hogyan állítsuk be a háttérszínt Java-ban
 
 `setBackgroundColor(Color)` beállítja a kép vászon háttérét a megadott színre.
 
-A vászon háttérjét a betöltött kép objektumon a `setBackgroundColor` hívásával állíthatja be, egy `Color` példányt átadva, amely a kívánt árnyalatot képviseli. Ez a művelet frissíti a kép háttérrétegét anélkül, hogy a meglévő képpontadatokat módosítaná, ami különösen hasznos, ha átlátszó PNG‑ket szilárd háttérre konvertál webes felhasználáshoz.
+A `setBackgroundColor(Color)` metódus beállítja a vászon háttérszínét. A vászon háttérjét úgy állítod be, hogy a betöltött képobjektumon meghívod a `setBackgroundColor`‑t, és egy `Color` példányt adsz át, amely a kívánt árnyalatot képviseli. Ez a művelet frissíti a kép háttérrétegét anélkül, hogy módosítaná a meglévő pixeladatokat, ami különösen hasznos, ha átlátszó PNG‑ket konvertálsz szilárd háttérre webes felhasználáshoz.
 
 #### Áttekintés  
-A vászon háttér módosítása akkor segít, ha átlátszó PNG‑khez szilárd háttérre van szükség.
+A vászon háttér megváltoztatása akkor segít, ha átlátszó PNG‑khez szilárd háttérre van szükség.
 
 ##### 1. lépés: szükséges osztályok importálása
 
@@ -172,13 +179,18 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 }
 ```
 
-> **Pro tip:** Használja a `Color.getTransparent()` metódust, ha teljesen átlátszó hátteret szeretne egy szilárd szín helyett.
+> **Pro tip:** Használd a `Color.getTransparent()`‑t, ha teljesen átlátszó hátteret szeretnél egy szilárd szín helyett.
 
-## Átlátszó szín beállítása Java-ban
+## Hogyan állítsunk be átlátszó színt Java-ban?
 
-`setTransparentColor(Color)` egy olyan színt definiál, amely a kép mentésekor teljesen átlátszónak lesz kezelve.
+`setTransparentColor(Color)` definiál egy színt, amely mentéskor teljesen átlátszónak lesz kezelve.  
+Átlátszó színt definiálhatsz a `setTransparentColor` meghívásával a képen, és az alfa csatorna engedélyezésével a mentési beállításokban. Ez azt mondja a kódolónak, hogy a megadott árnyalatot teljesen átlátszónak kezelje, lehetővé téve, hogy a kapott PNG zökkenőmentesen beleolvadjon bármilyen UI háttérbe.
 
-Átlátszó színt úgy definiál, hogy a képen meghívja a `setTransparentColor` metódust, és engedélyezi az alfa csatornát a mentési beállításokban. Ez azt mondja a kódolónak, hogy a megadott árnyalatot teljesen átlátszónak kezelje, ami elengedhetetlen olyan eszközök létrehozásához, amelyek zökkenőmentesen illeszkednek a különböző UI témákhoz.
+### Átlátszó szín beállítása Java-ban
+
+`setTransparentColor(Color)` definiál egy színt, amely mentéskor teljesen átlátszónak lesz kezelve.
+
+Átlátszó színt úgy definiálsz, hogy a képen meghívod a `setTransparentColor`‑t és engedélyezed az alfa csatornát a mentési beállításokban. Ez azt mondja a kódolónak, hogy a megadott árnyalatot teljesen átlátszónak kezelje, ami elengedhetetlen olyan eszközök létrehozásához, amelyek zökkenőmentesen illeszkednek a változó UI témákhoz.
 
 #### Áttekintés  
 Átlátszó szín definiálása kulcsfontosságú a PNG eszközök számára, amelyeknek különböző UI háttérbe kell beleolvadniuk.
@@ -201,14 +213,19 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 }
 ```
 
-## Kép mentése megadott tulajdonságokkal
+## Hogyan mentsünk képet meghatározott PNG beállításokkal Java-ban?
 
-`PngOptions` konfigurálja a PNG kódolási paramétereket, mint például a tömörítési szintet és az alfa csatorna kezelését.
+`PngOptions` konfigurálja a PNG kódolási paramétereket, mint például a tömörítési szint és az alfa csatorna kezelése.  
+Hozz létre egy `PngOptions` példányt, állítsd be a tömörítési szintet, a színtípust és az alfa csatorna kezelését, majd add át a `save` metódusnak. Ez garantálja, hogy a háttér és az átlátszóság beállításai pontosan úgy maradjanak meg, ahogy definiáltad.
 
-A megfelelő beállításokkal való mentés garantálja, hogy a háttér- és átlátszósági beállítások megmaradnak. Használja a `PngOptions`‑t a tömörítési szint, a színtípus és az alfa csatorna megőrzésének konfigurálásához.
+## Kép mentése meghatározott tulajdonságokkal
+
+`PngOptions` konfigurálja a PNG kódolási paramétereket, mint például a tömörítési szint és az alfa csatorna kezelése.
+
+A megfelelő beállításokkal való mentés garantálja, hogy a háttér és az átlátszóság beállításai megmaradnak. Használd a `PngOptions`‑t a tömörítési szint, a színtípus és az alfa csatorna megőrzésének konfigurálásához.
 
 #### Áttekintés  
-A megfelelő beállításokkal való mentés garantálja, hogy a háttér- és átlátszósági beállítások megmaradnak.
+A megfelelő beállításokkal való mentés garantálja, hogy a háttér és az átlátszóság beállításai megmaradnak.
 
 ##### 1. lépés: szükséges osztályok importálása
 
@@ -236,78 +253,75 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 
 ## Gyakorlati alkalmazások
 
-1. **Web development** – Dinamikusan generáljon tematikus eszközöket (pl. sötét módú ikonok).  
-2. **Graphic‑design tools** – Lehetővé teszi a végfelhasználók számára, hogy egyetlen kattintással megváltoztassák a hátteret vagy átlátszóvá tegyenek egy színt.  
-3. **Marketing automation** – Kötegelt feldolgozással biztosítja a márkaeszközök egységes háttérszíneket a kampányok során.
+1. **Webfejlesztés** – Dinamikusan generálj tematikus eszközöket (pl. sötét módú ikonok).  
+2. **Grafikai tervező eszközök** – Lehetővé teszi a felhasználók számára a háttér megváltoztatását vagy egy szín átlátszóvá tételét egyetlen kattintással.  
+3. **Marketing automatizálás** – Kőtegelt feldolgozása a márkaeszközöknek a kampányok során egységes háttérszínek biztosítása érdekében.
 
-## Teljesítménybeli szempontok
+## Teljesítmény szempontok
 
-- **Memory management** – Használjon try‑with‑resources‑t (ahogy látható), hogy automatikusan felszabadítsa a natív kép puffereket.  
-- **Buffered I/O** – Nagy fájlok esetén csomagolja be a fájlfolyamokat `BufferedInputStream`‑nel.  
-- **Thread safety** – Az Aspose.Imaging objektumok nem szálbiztosak; minden szálnak külön példányt hozzon létre.
+- **Memóriakezelés** – Használd a try‑with‑resources‑t (ahogy látható) a natív képbuffer automatikus felszabadításához.  
+- **Pufferelt I/O** – Csomagold be a fájlfolyamokat `BufferedInputStream`‑tel nagy fájlok esetén.  
+- **Szálbiztonság** – Az Aspose.Imaging objektumok nem szálbiztosak; hozz létre külön példányokat szálanként.
 
 ## Gyakori problémák és megoldások
 
 | Probléma | Ok | Megoldás |
 |----------|----|----------|
-| A kép betöltése sikertelen | Helytelen útvonal vagy nem támogatott formátum | Ellenőrizze a `dataDir`‑t, és győződjön meg róla, hogy a fájl támogatott raszteres típus. |
-| Az átlátszó háttér eltűnik | Olyan formátumba mentett, amely nem támogatja az alfa csatornát (pl. JPEG) | Használjon `PngOptions`‑t vagy más, átlátszóságot támogató formátumot. |
-| Memóriahiányos hibák nagy képeknél | `RasterImage` objektumok nem kerülnek felszabadításra | Használjon try‑with‑resources‑t vagy hívja meg explicit módon az `image.dispose()` metódust. |
+| A kép betöltése sikertelen | Helytelen útvonal vagy nem támogatott formátum | `dataDir` ellenőrzése és biztosítás, hogy a fájl támogatott raszteres típus legyen |
+| Az átlátszó háttér eltűnik | Olyan formátumba mentve, amely nem támogatja az alfa csatornát (pl. JPEG) | `PngOptions` vagy más, átlátszóságot támogató formátum használata |
+| Memóriahiány hiba nagy képeknél | `RasterImage` objektumok nem felszabadítása | Használd a try‑with‑resources‑t vagy hívd meg explicit módon az `image.dispose()`‑t |
 
 ## Gyakran feltett kérdések
 
-**Q: Hogyan tarthatom naprakészen az Aspose.Imaging könyvtárat?**  
-A: Rendszeresen ellenőrizze a [Aspose.Imaging releases](https://releases.aspose.com/imaging/java/) oldalt, és frissítse a verziót a Maven/Gradle fájljában.
+**Q: Hogyan tartom naprakészen az Aspose.Imaging könyvtárat?**  
+A: Rendszeresen ellenőrizd a [Aspose.Imaging releases](https://releases.aspose.com/imaging/java/) oldalt, és frissítsd a verziót a Maven/Gradle fájlodban.
 
 **Q: Mit tegyek, ha a kép betöltése kivételt dob?**  
-A: Ellenőrizze a fájl útvonalát, győződjön meg a olvasási jogosultságokról, és ellenőrizze, hogy a kép formátuma támogatott-e az Aspose.Imaging által.
+A: Ellenőrizd a fájl útvonalát, a olvasási jogosultságokat, és győződj meg róla, hogy a képformátum támogatott az Aspose.Imaging által.
 
-**Q: Dolgozhatok vektor formátumokkal, például SVG‑vel ugyanazzal az API‑val?**  
-A: Igen, az Aspose.Imaging támogatja az SVG, EMF és más vektor formátumokat, bár az API felülete eltér a raszteres kezelésétől.
+**Q: Használhatok vektorformátumokat, mint az SVG, ugyanazzal az API‑val?**  
+A: Igen, az Aspose.Imaging támogatja az SVG‑t, EMF‑et és más vektorformátumokat, bár az API felülete eltér a raszteres kezelésétől.
 
-**Q: Hogyan konvertálhatok egy képet egy színtérből a másikba?**  
-A: Használja a könyvtár színkonverziós segédeszközeit – tekintse meg a hivatalos dokumentációt olyan metódusokért, mint a `convertToGrayScale()`.
+**Q: Hogyan konvertálhatok egy képet egy színterületről a másikra?**  
+A: Használd a könyvtár színkonverziós segédeszközeit – lásd a hivatalos dokumentációt olyan metódusokért, mint a `convertToGrayScale()`.
 
 **Q: Vannak-e buktatók PNG‑k átlátszósággal való mentésekor?**  
-A: Győződjön meg róla, hogy `PngOptions`‑t használ, és a célfájl kiterjesztése `.png`. JPEG‑be mentés eldobja az alfa csatornát.
+A: Győződj meg róla, hogy `PngOptions`‑t használsz, és a célfájl kiterjesztése `.png`. JPEG‑be mentés eldobja az alfa csatornát.
 
-## GyIK
+## GYIK
 
-**Q: Használhatom ezt a kódot egy Spring Boot mikro-szolgáltatásban?**  
-A: Igen, az Aspose.Imaging tisztán Java, és zökkenőmentesen működik a Spring Boot‑ban, amennyiben felveszi a Maven/Gradle függőséget és érvényes licencet.
+**Q: Használhatom ezt a kódot Spring Boot mikroservice‑ben?**  
+A: Igen, az Aspose.Imaging tiszta Java, és zökkenőmentesen működik Spring Boot‑ban, ha felveszed a Maven/Gradle függőséget és egy érvényes licencet.
 
-**Q: Támogatja a könyvtár a több szálon futó kötegelt feldolgozást?**  
-A: Bár az egyes `RasterImage` példányok nem szálbiztosak, képeket párhuzamosan feldolgozhat úgy, hogy minden szálnak külön példányt hoz létre.
+**Q: Támogatja a könyvtár a több szálas kötegelt feldolgozást?**  
+A: Bár az egyes `RasterImage` példányok nem szálbiztosak, párhuzamosan feldolgozhatsz képeket úgy, hogy szálanként külön példányt hozol létre.
 
-**Q: Mi a maximális képméret, amelyet az Aspose.Imaging kezelni tud?**  
-A: A könyvtár akár **500 MB** méretű képeket is képes streamelni és manipulálni anélkül, hogy a teljes bitmapet a memóriába töltené, köszönhetően a csempézett feldolgozó motorjának.
+**Q: Mekkora a maximális képméret, amelyet az Aspose.Imaging kezelni tud?**  
+A: A könyvtár akár **500 MB** méretű képeket is képes streamelni és manipulálni anélkül, hogy a teljes bitmapet a memóriába töltené, köszönhetően a csempésített feldolgozó motorjának.
 
 **Q: Van mód az EXIF metaadatok megőrzésére mentéskor?**  
-A: Igen, használja a `image.getMetadata().setExifData(exifData)` metódust a mentés előtt; a metaadatok megmaradnak a kimeneti fájlban.
+A: Igen, a mentés előtt hívd meg a `image.getMetadata().setExifData(exifData)`‑t; a metaadatok megmaradnak a kimeneti fájlban.
 
-**Q: Hogyan kapcsolhatom be a magas minőségű anti‑aliasing‑et a háttér kitöltéséhez?**  
-A: Állítsa be a `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` értéket a háttérszín alkalmazása előtt.
+**Q: Hogyan kapcsoljam be a magas minőségű anti‑aliasing‑et a háttér kitöltéséhez?**  
+A: Állítsd be a `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)`‑t a háttérszín alkalmazása előtt.
 
-## Források
+## Erőforrások
 
 - **Dokumentáció**: [Aspose.Imaging Java Reference](https://reference.aspose.com/imaging/java/)  
 - **Letöltés**: [Aspose.Imaging for Java Releases](https://releases.aspose.com/imaging/java/)  
-- **Vásárlás**: [Aspose Purchase Page](https://purchase.aspose.com/buy)  
-- **Ingyenes próba**: [Try Aspose.Imaging Free Trial](https://releases.aspose.com/imaging/java/)  
-- **Ideiglenes licenc**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)  
-- **Támogatási fórum**: [Aspose Support Community](https://forum.aspose.com/c/imaging/14)
+- **Vásárlás**: [Aspose Purchase](https://purchase.aspose.com/buy)  
+- **Vásárlási oldal**: [Aspose Purchase Page](https://purchase.aspose.com/buy)  
+- **Ingyenes próba**: [Aspose Imaging Free Trial](https://releases.aspose.com/imaging/java/)  
+- **Próbáld ki az Aspose.Imaging ingyenes próbát**: [Try Aspose.Imaging Free Trial](https://releases.aspose.com/imaging/java/)  
+- **Ideiglenes licenc**: [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)  
+- **Ideiglenes licenc kérése**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)  
+- **Támogatási fórum**: [Aspose Support Community](https://forum.aspose.com/c/imaging/14)  
 
----
+## Kapcsolódó útmutatók
 
-**Utolsó frissítés:** 2026-10-29  
-**Tesztelve a következővel:** Aspose.Imaging 25.5 for Java  
-**Szerző:** Aspose
-
-## Kapcsolódó bemutatók
-
-- [Java Image Manipulation: Drawing Shapes with Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
-- [Load and Save Images as PDF with Aspose.Imaging in Java: A Comprehensive Guide](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
-- [Master Image Processing with Aspose.Imaging for Java: Load, Save & Remove Backgrounds](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
+- [Java képmanipuláció: alakzatok rajzolása az Aspose.Imaging segítségével](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)  
+- [Képek betöltése és mentése PDF‑ként az Aspose.Imaging Java‑val: Átfogó útmutató](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)  
+- [Mesteri képfeldolgozás az Aspose.Imaging for Java‑val: betöltés, mentés és háttér eltávolítása](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
