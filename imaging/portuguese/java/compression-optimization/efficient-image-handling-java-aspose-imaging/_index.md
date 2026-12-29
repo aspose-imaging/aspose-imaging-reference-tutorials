@@ -264,6 +264,6 @@ Com este guia abrangente, você está bem preparado para começar a integrar o A
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-03-18  
+**Testado com:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

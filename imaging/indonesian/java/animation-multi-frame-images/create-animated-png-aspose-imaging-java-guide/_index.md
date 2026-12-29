@@ -300,9 +300,9 @@ Dengan mengikuti tutorial ini Anda kini tahu cara **load PNG in Java**, mengonfi
 - **API Reference**: [API Reference](https://reference.aspose.com/imaging/java/)  
 - **Download Free Trial**: [Download Free Trial](https://releases.aspose.com/imaging/java/)
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-12-12  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose  
 **Related Resources:** [API Reference](https://reference.aspose.com/imaging/java/) | [Download Free Trial](https://releases.aspose.com/imaging/java/)
 
 ```java

@@ -288,9 +288,9 @@ Spiegazione: la chiamata `image.save()` scrive l'immagine elaborata utilizzando 
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Imaging for Java 23.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-08-16  
+**Testato con:** Aspose.Imaging for Java 23.10  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

@@ -188,9 +188,9 @@ A: Absolutely – set different filter types on the same `PngOptions` instance b
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-01  
+**ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
+**ผู้เขียน:** Aspose  
 
 **Resources**
 

@@ -127,6 +127,6 @@ Ora sai **come ritagliare un'immagine** in un rettangolo e persino **espandere l
 
 ---
 
-**Last Updated:** 2026-05-03  
+**Ultimo aggiornamento:** 2026-05-03  
 **Testato con:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Autore:** Aspose  

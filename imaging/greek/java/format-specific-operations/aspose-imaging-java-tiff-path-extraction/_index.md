@@ -259,9 +259,9 @@ A: Τα σύνθετα σχήματα μπορεί να χρειάζονται �
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-09-02  
+**Δοκιμάστηκε Με:** Aspose.Imaging for Java 24.12  
+**Συγγραφέας:** Aspose  
 
 ## Πόροι
 

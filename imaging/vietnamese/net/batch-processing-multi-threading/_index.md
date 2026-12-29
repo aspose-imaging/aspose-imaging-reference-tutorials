@@ -65,6 +65,6 @@ A: Giấy phép tạm thời không áp đặt giới hạn chức năng nào đ
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-12  
+**Kiểm tra với:** Aspose.Imaging 24.11 for .NET  
+**Tác giả:** Aspose  

@@ -180,6 +180,6 @@ A: 定期访问 [Aspose.Imaging releases page](https://releases.aspose.com/imagi
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-03-15  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  

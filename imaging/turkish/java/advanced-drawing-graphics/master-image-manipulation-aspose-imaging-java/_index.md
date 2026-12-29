@@ -324,9 +324,9 @@ By utilizing these resources, you can further enhance your understanding and app
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-18  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

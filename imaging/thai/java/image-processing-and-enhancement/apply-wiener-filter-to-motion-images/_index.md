@@ -131,6 +131,6 @@ try (Image image = Image.load(dataDir + "your-motion-image.png"))
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-01-09  
+**ทดสอบด้วย:** Aspose.Imaging for Java 24.12  
+**ผู้เขียน:** Aspose  

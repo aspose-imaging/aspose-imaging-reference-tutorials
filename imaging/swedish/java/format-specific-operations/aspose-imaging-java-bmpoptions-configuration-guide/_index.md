@@ -232,9 +232,9 @@ A: Konvertera PNG‑filen till en 32‑bit BMP; alfakanalen bevaras, vilket möj
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-22  
+**Testad med:** Aspose.Imaging for Java 24.10  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

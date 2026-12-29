@@ -243,9 +243,9 @@ A: Tekintse meg az hivatalos Aspose.Imaging dokumentációt és a mintaprojektek
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-04-08  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose  
 
 **Resources**
 

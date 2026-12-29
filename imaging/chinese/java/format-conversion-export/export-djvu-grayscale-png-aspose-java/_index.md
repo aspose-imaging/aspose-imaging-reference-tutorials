@@ -263,9 +263,9 @@ A: 当然。将示例代码放入 `for` 循环或使用并行流即可高效转�
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**最后更新：** 2026-06-13  
+**测试环境：** Aspose.Imaging for Java 25.5  
+**作者：** Aspose  
 
 ## 相关教程
 

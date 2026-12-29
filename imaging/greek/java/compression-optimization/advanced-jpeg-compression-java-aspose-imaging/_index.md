@@ -213,5 +213,5 @@ A: Εκμεταλλευτείτε προσαρμοσμένα μεγέθη buffer
 ---
 
 **Τελευταία Ενημέρωση:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
 **Συγγραφέας:** Aspose  

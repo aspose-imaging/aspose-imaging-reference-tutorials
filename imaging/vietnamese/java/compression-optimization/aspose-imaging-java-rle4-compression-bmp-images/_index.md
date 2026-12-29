@@ -172,6 +172,6 @@ A: Tham khảo [Tham khảo Aspose.Imaging Java](https://reference.aspose.com/im
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-18  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose  

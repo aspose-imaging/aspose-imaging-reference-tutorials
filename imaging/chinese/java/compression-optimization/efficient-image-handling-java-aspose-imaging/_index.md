@@ -265,6 +265,6 @@ A9: The free trial is unrestricted for development and testing. Production deplo
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最后更新：** 2026-03-18  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose

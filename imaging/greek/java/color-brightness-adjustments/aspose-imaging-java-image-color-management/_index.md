@@ -282,9 +282,9 @@ image.save("YOUR_OUTPUT_DIRECTORY/ColorConversionUsingDefaultProfiles_out.icc");
 
 ---
 
-**Last updated:** 2026-12-18  
-**Tested with:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-12-18  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

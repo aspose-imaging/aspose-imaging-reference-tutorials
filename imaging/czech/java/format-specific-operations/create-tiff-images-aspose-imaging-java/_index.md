@@ -270,9 +270,9 @@ Nyní máte kompletní, produkčně připravený průvodce, jak **vytvořit TIFF
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-13  
+**Testováno s:** Aspose.Imaging 24.12 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

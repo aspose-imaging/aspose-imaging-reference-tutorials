@@ -165,6 +165,6 @@ A: Ja, API:et kan kopiera metadata från källbilden till den resulterande PDF�
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-03  
+**Testad med:** Aspose.Imaging for Java 24.12  
+**Författare:** Aspose  

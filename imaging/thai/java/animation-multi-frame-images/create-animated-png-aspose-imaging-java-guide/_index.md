@@ -301,9 +301,9 @@ try (ApngImage apngImage = (ApngImage) Image.create(createOptions, sourceImage.g
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-12-12  
+**ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
+**ผู้เขียน:** Aspose  
 **Related Resources:** [API Reference](https://reference.aspose.com/imaging/java/) | [Download Free Trial](https://releases.aspose.com/imaging/java/)
 
 ```java

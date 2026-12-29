@@ -205,8 +205,8 @@ A: Absolutely. Explore additional properties of `DxfOptions` such as `setExportL
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-02  
+**Тестировано с:** Aspose.Imaging for Java 25.5  
+**Автор:** Aspose  
 
 ---

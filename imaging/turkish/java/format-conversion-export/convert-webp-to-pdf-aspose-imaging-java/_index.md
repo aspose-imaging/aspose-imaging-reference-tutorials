@@ -264,9 +264,9 @@ Yardıma ihtiyacınız olursa, [Aspose Support Forum](https://forum.aspose.com/c
 
 ---  
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-03  
+**Test Edilen Versiyon:** Aspose.Imaging 24.12 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

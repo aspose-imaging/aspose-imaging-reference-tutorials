@@ -318,9 +318,9 @@ Door deze bronnen te gebruiken, kun je je begrip en toepassing van Aspose Imagin
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-18  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

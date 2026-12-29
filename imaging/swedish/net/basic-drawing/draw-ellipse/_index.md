@@ -155,6 +155,6 @@ Du kan söka support och engagera dig i Aspose‑communityn på [forum](https://
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-02-14  
+**Testad med:** Aspose.Imaging for .NET (latest release)  
+**Författare:** Aspose

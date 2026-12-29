@@ -224,6 +224,6 @@ A: Yes, the library can handle animated WebP and convert each frame to an animat
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-26  
+**Testato con:** Aspose.Imaging 25.5 for Java  
+**Autore:** Aspose  

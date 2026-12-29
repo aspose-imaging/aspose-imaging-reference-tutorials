@@ -244,9 +244,9 @@ A: Existují jiné knihovny, ale Aspose.Imaging nabízí komplexní podporu form
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-08-06  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

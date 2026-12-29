@@ -227,9 +227,9 @@ Nächste Schritte? Experimentieren Sie mit unterschiedlichen Konfigurationen in 
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-03  
+**Getestet mit:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  
 
 ## Ressourcen
 

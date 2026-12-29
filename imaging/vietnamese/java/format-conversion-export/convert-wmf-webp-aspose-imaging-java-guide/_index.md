@@ -280,9 +280,9 @@ image.save(outputDir + "/ConvertWMFToWebp_out.webp", imageOptions);
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-08  
+**Kiểm tra với:** Aspose.Imaging for Java 24.12  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

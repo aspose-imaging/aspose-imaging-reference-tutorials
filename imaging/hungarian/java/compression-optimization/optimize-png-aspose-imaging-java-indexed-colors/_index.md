@@ -221,6 +221,6 @@ Most már rendelkezik egy teljes **java képfeldolgozási útmutatóval**, amely
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-20  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose  

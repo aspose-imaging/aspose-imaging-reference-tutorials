@@ -308,9 +308,9 @@ A: 大きな SVG はメモリを大量に消費する可能性があります。
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose  
+**最終更新日:** 2026-06-08  
+**テスト環境:** Aspose.Imaging for Java 24.10  
+**作者:** Aspose  
 
 ### 追加リソース
 - [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)  

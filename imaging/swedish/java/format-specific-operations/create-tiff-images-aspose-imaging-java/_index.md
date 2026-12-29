@@ -271,9 +271,9 @@ Du har nu en komplett, produktionsklar guide för att **skapa TIFF i Java** med 
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-13  
+**Testad med:** Aspose.Imaging 24.12 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

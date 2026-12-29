@@ -112,6 +112,6 @@ A5: Ja, je kunt Aspose.Imaging voor Java integreren in je webapplicaties voor se
 
 ---
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-01-17  
+**Getest met:** Aspose.Imaging for Java 24.11  
+**Auteur:** Aspose

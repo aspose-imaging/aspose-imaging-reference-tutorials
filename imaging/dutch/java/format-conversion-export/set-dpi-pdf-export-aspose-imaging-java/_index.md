@@ -207,9 +207,9 @@ A: Hergebruik één `PdfOptions`‑object, verwerk bestanden in parallelle strea
 - **Tijdelijke licentie aanvragen:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuning:** [Aspose Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-17  
+**Getest met:** Aspose.Imaging for Java 25.5  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -129,6 +129,6 @@ A: 该库支持图像缩放、裁剪、旋转、滤镜应用、格式转换等�
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-01-14  
+**测试环境：** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

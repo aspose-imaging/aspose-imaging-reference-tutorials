@@ -258,9 +258,9 @@ A: Конечно. Библиотека не имеет зависимостей
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-03  
+**Тестировано с:** Aspose.Imaging for Java 24.12  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

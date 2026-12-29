@@ -310,9 +310,9 @@ A: Vergewissern Sie sich, dass Ihre Maven‑ oder Gradle‑Konfiguration die kor
 
 Durch die Nutzung dieser Ressourcen können Sie Ihr Verständnis und Ihre Anwendung von Aspose Imaging Java weiter vertiefen. Viel Spaß beim Coden!
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-18  
+**Getestet mit:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

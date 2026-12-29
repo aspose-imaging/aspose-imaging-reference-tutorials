@@ -225,9 +225,9 @@ A: コミュニティ支援と公式サポートは [support forum](https://foru
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-12-12  
+**テスト環境:** Aspose.Imaging 25.5 for Java  
+**作者:** Aspose
 
 ## Related Tutorials
 

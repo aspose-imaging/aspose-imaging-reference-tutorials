@@ -210,6 +210,6 @@ Utforska dessa resurser för att fördjupa din förståelse och utöka ditt verk
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-07  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose

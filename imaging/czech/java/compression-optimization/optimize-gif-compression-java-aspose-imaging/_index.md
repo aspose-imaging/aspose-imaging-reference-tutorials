@@ -195,6 +195,6 @@ Dodržením tohoto průvodce můžete efektivně **komprimovat animované gif** 
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-20  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

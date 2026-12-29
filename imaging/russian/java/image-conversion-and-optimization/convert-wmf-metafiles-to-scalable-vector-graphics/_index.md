@@ -121,6 +121,6 @@ image.save("Your Document Directory" + "ConvertWMFMetaFileToSVG_out.svg", new Sv
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2025-12-30  
+**Тестировано с:** Aspose.Imaging for Java 24.11  
+**Автор:** Aspose  

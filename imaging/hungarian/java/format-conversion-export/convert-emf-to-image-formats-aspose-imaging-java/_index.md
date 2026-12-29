@@ -272,9 +272,9 @@ Ebben a bemutatóban megtanulta, hogyan **convert emf to bmp**, **convert emf to
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-31  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose  
 
 **Resources**
 

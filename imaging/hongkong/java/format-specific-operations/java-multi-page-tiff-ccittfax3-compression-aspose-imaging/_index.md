@@ -243,9 +243,9 @@ license.setLicense("path_to_your_license.lic");
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最後更新：** 2026-09-28  
+**測試環境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

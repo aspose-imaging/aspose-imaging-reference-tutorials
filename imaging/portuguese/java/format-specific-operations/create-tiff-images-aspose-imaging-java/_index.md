@@ -270,9 +270,9 @@ Agora você tem um guia completo e pronto para produção sobre **criar TIFF em 
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-09-13  
+**Testado com:** Aspose.Imaging 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

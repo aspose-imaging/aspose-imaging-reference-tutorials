@@ -224,9 +224,9 @@ Bây giờ bạn đã có một công thức hoàn chỉnh, sẵn sàng cho sả
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-23  
+**Kiểm tra với:** Aspose.Imaging for Java 25.5  
+**Tác giả:** Aspose  
 
 **Tài nguyên**  
 - [Tài liệu](https://reference.aspose.com/imaging/java/)  

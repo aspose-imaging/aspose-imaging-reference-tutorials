@@ -195,9 +195,9 @@ A: Absoluut – stel verschillende filtertypes in op dezelfde `PngOptions`‑ins
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-01  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose  
 
 **Resources**
 

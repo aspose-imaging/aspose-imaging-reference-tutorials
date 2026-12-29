@@ -235,6 +235,6 @@ Bằng cách làm theo hướng dẫn toàn diện này, bạn đã sẵn sàng 
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose Imaging 25.5 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-05  
+**Kiểm tra với:** Aspose Imaging 25.5 for Java  
+**Tác giả:** Aspose  

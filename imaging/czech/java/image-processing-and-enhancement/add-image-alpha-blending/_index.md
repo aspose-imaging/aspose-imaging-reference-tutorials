@@ -138,6 +138,6 @@ Smíchání PNG obrázků pomocí Aspose.Imaging for Java je jednoduché a vysoc
 
 ---
 
-**Last Updated:** 2026-01-09  
+**Poslední aktualizace:** 2026-01-09  
 **Testováno s:** Aspose.Imaging for Java 24.11 (latest)  
 **Autor:** Aspose  

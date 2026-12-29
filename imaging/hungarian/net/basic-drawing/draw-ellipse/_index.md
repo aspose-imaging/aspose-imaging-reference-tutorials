@@ -160,6 +160,6 @@ Támogatást és közösségi segítséget a [fórumban](https://forum.aspose.co
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-02-14  
+**Tesztelve:** Aspose.Imaging for .NET (latest release)  
+**Szerző:** Aspose

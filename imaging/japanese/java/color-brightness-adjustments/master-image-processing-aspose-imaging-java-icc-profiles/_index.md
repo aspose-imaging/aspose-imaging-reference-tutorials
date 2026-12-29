@@ -205,8 +205,8 @@ A: 通常、画像は同時に RGB **または** CMYK のどちらか一方の�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-03-07  
+**テスト環境:** Aspose.Imaging 25.5 for Java  
+**作者:** Aspose  
 
 ---

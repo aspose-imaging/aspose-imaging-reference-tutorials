@@ -220,6 +220,6 @@ A: 과도한 압축은 밴딩을 유발할 수 있으니 `CompressionLevel`이�
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-20  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose  

@@ -283,9 +283,9 @@ Door deze gids te volgen, heb je nu een volledige, productie‑klare workflow om
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-13  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

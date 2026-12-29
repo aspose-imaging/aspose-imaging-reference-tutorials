@@ -150,9 +150,9 @@ A: Το tutorial “Parallel image processing in java with Aspose.Imaging : mu
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-12-18  
+**Δοκιμάστηκε Με:** Aspose.Imaging 24.12 for Java  
+**Συγγραφέας:** Aspose  
 
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());

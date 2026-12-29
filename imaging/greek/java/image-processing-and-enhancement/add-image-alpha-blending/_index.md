@@ -140,6 +140,6 @@ Utils.deleteFile(outDir + "/blended.png");
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest)  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-01-09  
+**Δοκιμάστηκε Με:** Aspose.Imaging for Java 24.11 (latest)  
+**Συγγραφέας:** Aspose  

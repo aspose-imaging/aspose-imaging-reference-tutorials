@@ -173,6 +173,6 @@ A: 可以，API 能將來源影像的中繼資料複製到產生的 PDF 文件�
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-05-03  
+**測試環境：** Aspose.Imaging for Java 24.12  
+**作者：** Aspose  

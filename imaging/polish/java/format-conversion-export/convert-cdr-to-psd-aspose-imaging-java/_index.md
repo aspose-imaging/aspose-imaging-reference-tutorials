@@ -211,6 +211,6 @@ Embark on your journey with Aspose.Imaging for Java and unlock new possibilities
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-26  
+**Testowano z:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

@@ -266,9 +266,9 @@ I: Teljesen – minden konvertálás futtatható saját szálon, mivel a könyvt
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 ---  
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-13  
+**Tesztelve:** Aspose.Imaging for Java 25.5  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -160,6 +160,6 @@ Bạn có thể tìm kiếm hỗ trợ và tham gia cộng đồng Aspose trên 
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Imaging cho .NET (phiên bản mới nhất)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-02-14  
+**Kiểm tra với:** Aspose.Imaging cho .NET (phiên bản mới nhất)  
+**Tác giả:** Aspose

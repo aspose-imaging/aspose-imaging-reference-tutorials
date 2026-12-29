@@ -140,8 +140,8 @@ Aspose.Imaging för Java gör det enkelt att **skapa JP2 image Java**‑lösning
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest release)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-01-01  
+**Testad med:** Aspose.Imaging for Java 24.11 (latest release)  
+**Författare:** Aspose  
 
 ---

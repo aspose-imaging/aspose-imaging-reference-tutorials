@@ -64,6 +64,6 @@ A: De tijdelijke licentie legt geen functionele beperkingen op aan multithreadin
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-12  
+**Getest met:** Aspose.Imaging 24.11 for .NET  
+**Auteur:** Aspose  

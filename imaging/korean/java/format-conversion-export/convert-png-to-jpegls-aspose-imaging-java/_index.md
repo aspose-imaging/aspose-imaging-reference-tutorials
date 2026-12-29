@@ -235,6 +235,6 @@ A: 예, IntelliJ IDEA, Eclipse, NetBeans 등 인기 있는 IDE에서 모두 작�
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose Imaging 25.5 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-05  
+**테스트 환경:** Aspose Imaging 25.5 for Java  
+**작성자:** Aspose  

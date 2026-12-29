@@ -130,9 +130,9 @@ A: Silnik używa natywnych ścieżek kodu i pamięci‑mapowanego I/O, co pozwal
 **Q:** Czy mogę bezpośrednio generować obrazy PNG z przezroczystością?  
 A: Tak. Ustawiając format `ImageCreateOptions` na `Png` i włączając flagę `Transparency`, możesz tworzyć w pełni przezroczyste PNG bez dodatkowego przetwarzania.
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-10-24  
+**Testowano z:** Aspose.Imaging for Java 24.11  
+**Autor:** Aspose  
 
 ```java
 // Set image dimensions using Aspose.Imaging

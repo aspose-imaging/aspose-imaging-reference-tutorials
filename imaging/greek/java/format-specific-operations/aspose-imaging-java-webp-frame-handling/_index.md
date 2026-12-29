@@ -238,9 +238,9 @@ A: Η επίσημη σελίδα αναφοράς περιλαμβάνει δε
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-09-07  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

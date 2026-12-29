@@ -255,6 +255,6 @@ A7: Version 25.5 (or later) fully supports PSD version 4 with RLE compressio
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-02  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  

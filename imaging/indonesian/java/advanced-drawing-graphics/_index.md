@@ -132,9 +132,9 @@ A: Ya. Dengan mengatur format `ImageCreateOptions` ke `Png` dan mengaktifkan fla
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-10-24  
+**Diuji Dengan:** Aspose.Imaging for Java 24.11  
+**Penulis:** Aspose  
 
 ```java
 // Set image dimensions using Aspose.Imaging

@@ -182,9 +182,9 @@ A: Für Schwarz‑weiß‑Dokumente bietet CCITT Group 4 hohe Kompression. Fü
 **Q: Benötige ich für jedes Format (TIFF, PNG, JPEG) eine separate Lizenz?**  
 A: Nein. Eine einzige Aspose.Imaging‑Lizenz deckt alle unterstützten Bildformate ab.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-17  
+**Getestet mit:** Aspose.Imaging 24.11 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

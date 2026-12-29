@@ -117,6 +117,6 @@ I den här handledningen utforskade vi hur man **process multi-page tiff java** 
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-01-01  
+**Testad med:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose

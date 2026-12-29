@@ -115,6 +115,6 @@ A4: Bạn có thể truy cập [diễn đàn Aspose.Imaging cho Java](https://fo
 **Q5: Aspose.Imaging cho Java có hỗ trợ các định dạng ảnh khác ngoài TIFF không?**  
 A5: Có, Aspose.Imaging cho Java hỗ trợ nhiều định dạng ảnh, bao gồm JPEG, PNG, BMP và nhiều hơn nữa.
 
-**Last Updated:** 2026-01-04  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-04  
+**Kiểm tra với:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  

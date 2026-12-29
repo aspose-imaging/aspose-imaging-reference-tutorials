@@ -185,9 +185,9 @@ R : Oui, vous pouvez enregistrer dans un `OutputStream` afin d’éviter de ch
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-11-04  
+**Testé avec :** Aspose.Imaging for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

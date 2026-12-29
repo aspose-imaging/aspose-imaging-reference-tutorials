@@ -314,9 +314,9 @@ A: 确认您的 Maven 或 Gradle 配置包含正确的 **aspose imaging maven de
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最后更新：** 2026-10-18  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -120,8 +120,8 @@ Bu öğreticide, Aspose.Imaging kullanarak **process multi-page tiff java** nas�
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-01-01  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ---

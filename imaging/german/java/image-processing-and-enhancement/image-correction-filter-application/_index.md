@@ -151,6 +151,6 @@ A5: Ja, Aspose.Imaging für Java kann mit anderen Java‑Bibliotheken und -Frame
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-01-14  
+**Getestet mit:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

@@ -152,6 +152,6 @@ rasterImage.save("Your Document Directory" + "a1_out.jpg");
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-01-14  
+**تم الاختبار مع:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**المؤلف:** Aspose  

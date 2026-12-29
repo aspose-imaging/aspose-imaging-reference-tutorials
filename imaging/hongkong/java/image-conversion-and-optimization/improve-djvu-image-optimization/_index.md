@@ -124,6 +124,6 @@ A5：DJVU 影像最佳化可減少檔案大小，讓網頁上的影像載入更�
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-01-01  
+**測試環境：** Aspose.Imaging for Java 24.11  
+**作者：** Aspose  

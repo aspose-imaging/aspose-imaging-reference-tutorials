@@ -127,6 +127,6 @@ Artık **Aspose.Imaging for Java'ı** **CMX'i PNG'ye** verimli bir şekilde **na
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2025-12-30  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 24.12  
+**Yazar:** Aspose  

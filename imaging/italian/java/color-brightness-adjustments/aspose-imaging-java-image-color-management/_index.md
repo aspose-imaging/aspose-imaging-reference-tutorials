@@ -280,9 +280,9 @@ Inizia a gestire le tue immagini con precisione colore oggi usando Aspose.Imagin
 
 ---
 
-**Last updated:** 2026-12-18  
-**Tested with:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-18  
+**Testato con:** Aspose.Imaging 25.5 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

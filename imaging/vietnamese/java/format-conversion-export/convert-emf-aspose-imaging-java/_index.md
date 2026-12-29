@@ -260,9 +260,9 @@ A: Truy cập tài liệu chính thức tại [documentation](https://reference.
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-29  
+**Kiểm tra với:** Aspose.Imaging 24.12 for Java  
+**Tác giả:** Aspose
 
 ```java
 // Example: Convert to PNG

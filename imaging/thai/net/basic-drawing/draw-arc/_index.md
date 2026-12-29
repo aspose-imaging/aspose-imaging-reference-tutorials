@@ -144,6 +144,6 @@ A5: คุณสามารถเยี่ยมชมฟอรั่ม Aspose
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-09  
+**ทดสอบด้วย:** Aspose.Imaging 24.11 for .NET  
+**ผู้เขียน:** Aspose  

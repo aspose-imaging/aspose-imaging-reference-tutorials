@@ -209,6 +209,6 @@ Agora você tem uma solução completa, de ponta a ponta, para carregar imagens 
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-03-28  
+**Testado com:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  

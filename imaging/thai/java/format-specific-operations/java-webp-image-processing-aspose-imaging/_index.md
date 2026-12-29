@@ -283,9 +283,9 @@ A: แน่นอน—เพียงแค่รวม dependency ของ M
 
 **Need more help?** เยี่ยมชม [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) เพื่อขอความช่วยเหลือจากชุมชน.
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-28  
+**ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

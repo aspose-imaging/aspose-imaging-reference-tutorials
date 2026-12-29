@@ -291,7 +291,7 @@ Most már tudja, hogyan **create GraphicsPath from TIFF**-t hozhat létre az Asp
 
 ---
 
-**Last Updated:** 2026-10-18  
+**Utolsó frissítés:** 2026-10-18  
 **Tesztelt verzió:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose
 

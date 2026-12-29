@@ -145,6 +145,6 @@ Jeśli masz jakiekolwiek pytania lub napotkasz problemy, możesz uzyskać pomoc 
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-02-14  
+**Testowano z:** Aspose.Imaging 24.11 for .NET  
+**Autor:** Aspose

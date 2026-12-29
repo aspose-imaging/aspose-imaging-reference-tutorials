@@ -237,9 +237,9 @@ A: Lupa menutup stream gambar, mengabaikan keunikan format (misalnya profil warn
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-17  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

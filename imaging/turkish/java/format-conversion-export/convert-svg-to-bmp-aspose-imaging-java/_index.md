@@ -225,9 +225,9 @@ Artık **aspose imaging java** kullanarak SVG dosyalarını BMP formatına dön�
 
 Sonraki adımlar? `BmpOptions` içinde farklı yapılandırmalar deneyin ve Aspose.Imaging'in sunduğu diğer özellikleri keşfedin. Daha derin bilgiler için [Aspose Documentation](https://reference.aspose.com/imaging/java/) sayfasını ziyaret ederek gelişmiş rasterleştirme teknikleri ve performans ayarlama yönergelerini keşfedin.
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-03  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 24.12  
+**Yazar:** Aspose  
 
 ## Kaynaklar
 

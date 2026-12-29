@@ -147,9 +147,9 @@ Kísérletezz további átalakításokkal, például forgatással, vízjelezéss
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-05-24  
+**Tesztelve:** Aspose.Imaging for Java 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

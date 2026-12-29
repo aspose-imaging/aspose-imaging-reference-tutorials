@@ -196,9 +196,9 @@ A: Lihat dokumentasi resmi [Aspose.Imaging documentation](https://reference.aspo
 - **Free trial:** Coba Aspose.Imaging dengan percobaan gratis yang tersedia di halaman rilis mereka.  
 - **Support:** Bergabung dalam diskusi atau minta bantuan di [Aspose Forum](https://forum.aspose.com/c/imaging/14).
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 untuk Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-12-12  
+**Diuji Dengan:** Aspose.Imaging 25.5 untuk Java  
+**Penulis:** Aspose  
 
 ```java
 import com.aspose.imaging.StreamContainer;

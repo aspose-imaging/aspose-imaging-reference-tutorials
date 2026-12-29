@@ -261,9 +261,9 @@ A: Navštivte [Aspose.Imaging forum](https://forum.aspose.com/c/imaging/14) pro 
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-08  
+**Testováno s:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

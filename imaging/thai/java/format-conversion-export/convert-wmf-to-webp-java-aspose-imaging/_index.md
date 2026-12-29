@@ -236,9 +236,9 @@ A: ไม่, Aspose.Imaging มีตัวเข้ารหัส WebP เน
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-03  
+**ทดสอบด้วย:** Aspose.Imaging 24.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

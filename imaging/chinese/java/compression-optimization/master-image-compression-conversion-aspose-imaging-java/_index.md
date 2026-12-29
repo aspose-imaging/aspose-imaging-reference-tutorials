@@ -175,9 +175,9 @@ A: 提供免费试用；但生产环境的全部功能访问需要购买许可�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-03-23  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  
 
 ## 资源
 

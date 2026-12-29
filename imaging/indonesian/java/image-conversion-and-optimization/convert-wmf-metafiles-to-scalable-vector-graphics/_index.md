@@ -119,6 +119,6 @@ Untuk detail lebih lanjut, jelajahi referensi API resmi di [Aspose.Imaging for J
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-30  
+**Diuji Dengan:** Aspose.Imaging for Java 24.11  
+**Penulis:** Aspose  

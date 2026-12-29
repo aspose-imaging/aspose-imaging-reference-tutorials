@@ -298,7 +298,7 @@ A: Bearbeta sidor individuellt, frigör `Image`‑objekt omedelbart och övervä
 
 **Senast uppdaterad:** 2026-05-29  
 **Testad med:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

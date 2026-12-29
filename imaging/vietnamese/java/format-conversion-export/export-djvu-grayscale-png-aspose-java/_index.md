@@ -266,9 +266,9 @@ Khám phá các tài nguyên này để nâng cao hiểu biết và thành thạ
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-13  
+**Kiểm tra với:** Aspose.Imaging for Java 25.5  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

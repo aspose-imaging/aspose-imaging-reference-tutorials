@@ -238,9 +238,9 @@ A: Oficjalna strona referencyjna zawiera dziesiątki fragmentów kodu dotyczący
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-07  
+**Testowano z:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

@@ -294,9 +294,9 @@ C: [Temporary License](https://purchase.aspose.com/temporary-license/) adresinde
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-29  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

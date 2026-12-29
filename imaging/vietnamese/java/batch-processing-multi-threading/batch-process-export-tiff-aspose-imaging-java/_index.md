@@ -230,9 +230,9 @@ A: Truy cập [support forum](https://forum.aspose.com/c/imaging/14) để nhậ
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-12  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

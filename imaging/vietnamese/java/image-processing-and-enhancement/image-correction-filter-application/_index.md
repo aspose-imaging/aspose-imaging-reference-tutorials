@@ -147,6 +147,6 @@ rasterImage.save("Your Document Directory" + "a1_out.jpg");
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-14  
+**Kiểm tra với:** Aspose.Imaging cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose  

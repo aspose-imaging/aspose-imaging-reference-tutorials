@@ -127,6 +127,6 @@ Du har nu lärt dig **how to crop image** till en rektangel och även **expand i
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-03  
+**Testad med:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose  

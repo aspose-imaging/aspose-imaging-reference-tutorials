@@ -130,6 +130,6 @@ Als je tegen problemen aanloopt, stel dan gerust een vraag op het [Aspose.Imagin
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-01-14  
+**Getest met:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose  

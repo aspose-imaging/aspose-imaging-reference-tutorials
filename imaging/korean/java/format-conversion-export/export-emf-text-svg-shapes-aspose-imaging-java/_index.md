@@ -234,9 +234,9 @@ A: 공식 **[Aspose forum](https://forum.aspose.com/c/imaging/14)**에 질문을
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-18  
+**테스트 환경:** Aspose.Imaging for Java 25.5  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

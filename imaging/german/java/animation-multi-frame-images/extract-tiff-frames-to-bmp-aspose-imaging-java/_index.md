@@ -219,9 +219,9 @@ A: Absolut. Verpacken Sie das Snippet in einer Schleife, die einen Ordner scannt
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-17  
+**Getestet mit:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

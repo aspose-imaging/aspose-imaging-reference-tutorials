@@ -290,9 +290,9 @@ A: Start with a free trial from [Temporary License](https://purchase.aspose.com/
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最後更新：** 2026-10-29  
+**測試環境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -266,9 +266,9 @@ A: 可前往 **[Aspose Support Forum](https://forum.aspose.com/c/imaging/14)** �
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**最後更新：** 2026-09-13  
+**測試環境：** Aspose.Imaging 24.12 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

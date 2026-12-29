@@ -232,9 +232,9 @@ A: 배치 변환 및 이미지 변환과 같은 추가 시나리오를 위해 �
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-28  
+**테스트 환경:** Aspose.Imaging for Java 25.5  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

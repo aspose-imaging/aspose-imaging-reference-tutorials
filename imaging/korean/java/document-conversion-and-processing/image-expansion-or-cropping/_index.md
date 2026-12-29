@@ -125,6 +125,6 @@ You’ve now learned **how to crop image** to a rectangle and even **expand imag
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-03  
+**테스트 환경:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  

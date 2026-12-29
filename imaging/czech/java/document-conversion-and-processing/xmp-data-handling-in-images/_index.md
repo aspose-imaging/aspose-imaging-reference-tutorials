@@ -271,9 +271,9 @@ V tomto tutoriálu jsme prozkoumali, jak pracovat s XMP metadaty v obrázcích p
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-18  
+**Testováno s:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

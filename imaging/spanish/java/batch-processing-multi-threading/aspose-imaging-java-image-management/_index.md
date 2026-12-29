@@ -209,9 +209,9 @@ Al seguir esta guía, ahora tiene una base sólida para **load images aspose.ima
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-12-06  
+**Probado con:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

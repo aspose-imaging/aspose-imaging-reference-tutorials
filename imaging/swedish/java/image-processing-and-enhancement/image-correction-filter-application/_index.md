@@ -150,6 +150,6 @@ A: Bilateral smoothing minskar brus samtidigt som kanterna bevaras, till skillna
 **Q: Kan jag justera skärpningens intensitet?**  
 A: `SharpenFilterOptions`‑konstruktören accepterar parametrar för radie och mängd; genom att justera dessa kan du kontrollera styrkan på skärpeeffekten.
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging för Java 24.12 (senaste vid skrivande stund)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-01-14  
+**Testad med:** Aspose.Imaging för Java 24.12 (senaste vid skrivande stund)  
+**Författare:** Aspose  

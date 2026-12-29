@@ -245,9 +245,9 @@ R : D’autres bibliothèques existent, mais Aspose.Imaging offre un support c
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-06  
+**Testé avec :** Aspose.Imaging 25.5 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

@@ -134,6 +134,6 @@ Para detalhes mais aprofundados, explore a documentação oficial: [Aspose.Imagi
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-01-09  
+**Testado com:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  

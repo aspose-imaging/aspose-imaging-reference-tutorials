@@ -148,6 +148,6 @@ A: `SharpenFilterOptions` कंस्ट्रक्टर रेडियस �
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-01-14  
+**परीक्षित संस्करण:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose  

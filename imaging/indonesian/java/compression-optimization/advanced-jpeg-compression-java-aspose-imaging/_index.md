@@ -212,6 +212,6 @@ A: Manfaatkan ukuran buffer khusus melalui `LoadOptions.setBufferSizeHint` dan s
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-15  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose  

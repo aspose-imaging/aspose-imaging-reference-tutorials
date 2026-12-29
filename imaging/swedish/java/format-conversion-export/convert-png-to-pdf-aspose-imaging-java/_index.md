@@ -209,6 +209,6 @@ try (PngImage pngImage = (PngImage) Image.load("YOUR_DOCUMENT_DIRECTORY/aspose_l
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-05  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose  

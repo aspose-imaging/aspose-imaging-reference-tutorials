@@ -123,6 +123,6 @@ Aspose.Imaging for Java를 이용한 SVG 이미지 크기 조정은 위 단계�
 
 ---
 
-**Last Updated:** 2026-01-19  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-19  
+**테스트 환경:** Aspose.Imaging for Java 24.12  
+**작성자:** Aspose  

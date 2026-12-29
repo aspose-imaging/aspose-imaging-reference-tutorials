@@ -174,9 +174,9 @@ A: มี, คุณสามารถประมวลผลอ็อบเจ
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.Imaging 23.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-09-23  
+**ทดสอบด้วย:** Aspose.Imaging 23.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ```xml
 <dependency>

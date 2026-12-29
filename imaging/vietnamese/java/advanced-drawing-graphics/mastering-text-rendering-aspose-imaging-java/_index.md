@@ -286,9 +286,9 @@ A: Bắt đầu với bản dùng thử miễn phí từ [Temporary License](htt
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested with:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-29  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

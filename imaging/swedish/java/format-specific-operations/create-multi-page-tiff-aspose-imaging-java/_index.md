@@ -210,9 +210,9 @@ För hjälp, besök [Aspose Support Forum](https://forum.aspose.com/c/imaging/14
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-07  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose  
 
 ```xml
 <dependency>

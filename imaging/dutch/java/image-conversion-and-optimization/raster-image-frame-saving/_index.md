@@ -117,8 +117,8 @@ In deze tutorial hebben we onderzocht hoe **process multi-page tiff java** te ge
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-01-01  
+**Getest met:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ---

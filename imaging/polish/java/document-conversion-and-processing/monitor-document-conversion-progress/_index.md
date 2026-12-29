@@ -155,6 +155,6 @@ A: Forum wsparcia Aspose dostępne pod adresem [forum.aspose.com](https://forum.
 
 ---
 
-**Last Updated:** 2025-12-20  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2025-12-20  
+**Testowano z:** Aspose.Imaging for Java 24.12 (latest)  
+**Autor:** Aspose

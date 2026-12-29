@@ -106,6 +106,6 @@ A: Použijte `rasterCachedImage.binarize(thresholdValue)`, kde `thresholdValue` 
 **Q: Můžu kombinovat Otsu s dalšími filtry?**  
 A: Rozhodně. Aplikujte filtry (např. `filterGaussianBlur`) před voláním `binarizeOtsu()` pro zlepšení výsledků na šumivých obrázcích.
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-01-17  
+**Testováno s:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  

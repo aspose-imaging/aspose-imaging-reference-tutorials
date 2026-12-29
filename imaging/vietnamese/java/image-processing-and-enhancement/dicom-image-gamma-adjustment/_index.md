@@ -124,8 +124,8 @@ Nếu bạn gặp bất kỳ khó khăn nào, cộng đồng tại [diễn đàn
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-14  
+**Kiểm tra với:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ---

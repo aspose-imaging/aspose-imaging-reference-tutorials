@@ -179,9 +179,9 @@ A: Yes—load the TIFF, iterate through its frames, add each to a `GifImage`, se
 **Q: Does the library support streaming output for large images?**  
 A: Yes, you can save to an `OutputStream` to avoid loading the entire file into memory, which is ideal for cloud services.
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-11-04  
+**テスト環境:** Aspose.Imaging for Java 24.12  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

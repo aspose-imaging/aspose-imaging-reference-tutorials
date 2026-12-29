@@ -238,9 +238,9 @@ A: The official reference page lists dozens of code snippets for WebP handling a
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-07  
+**Тестировано с:** Aspose.Imaging 25.5 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

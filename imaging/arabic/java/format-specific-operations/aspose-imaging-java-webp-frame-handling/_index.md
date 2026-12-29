@@ -236,9 +236,9 @@ String outputDir = "YOUR_OUTPUT_DIRECTORY";
 - **ترخيص مؤقت**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **الدعم**: [منتدى Aspose](https://forum.aspose.com/c/imaging/14)
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-07  
+**تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

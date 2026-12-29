@@ -285,9 +285,9 @@ A: 물론입니다—Maven/Gradle 의존성을 포함하고 변환 로직을 RES
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-28  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

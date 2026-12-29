@@ -296,9 +296,9 @@ A: ประมวลผลหน้าเป็นรายหน้า, ทำ
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-29  
+**ทดสอบด้วย:** Aspose.Imaging 24.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

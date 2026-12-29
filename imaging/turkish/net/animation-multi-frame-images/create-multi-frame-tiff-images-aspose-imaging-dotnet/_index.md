@@ -257,6 +257,6 @@ Bu öğretici, **convert JPEG to TIFF** için gerekli adımları ve Aspose.Imagi
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-02-09  
+**Test Edilen Versiyon:** Aspose.Imaging for .NET (latest stable version)  
+**Yazar:** Aspose

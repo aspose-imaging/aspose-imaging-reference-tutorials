@@ -208,9 +208,9 @@ Bằng cách làm theo hướng dẫn này, bạn đã có nền tảng vững c
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-06  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

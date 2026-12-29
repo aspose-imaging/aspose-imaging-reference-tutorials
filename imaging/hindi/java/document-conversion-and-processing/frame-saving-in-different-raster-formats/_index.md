@@ -108,6 +108,6 @@ A: किसी भी प्रश्न, समस्या, या सहा�
 
 ---
 
-**Last Updated:** 2026-04-28  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-04-28  
+**परीक्षित संस्करण:** Aspose.Imaging for Java 24.11  
+**लेखक:** Aspose  

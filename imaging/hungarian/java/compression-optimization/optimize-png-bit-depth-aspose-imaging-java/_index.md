@@ -192,6 +192,6 @@ Győződj meg róla, hogy a kép a várt helyre lett mentve, és hogy a frissen 
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-23  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose  

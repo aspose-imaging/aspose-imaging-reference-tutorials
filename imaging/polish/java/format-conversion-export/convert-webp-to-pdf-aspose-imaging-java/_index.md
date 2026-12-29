@@ -264,7 +264,7 @@ Jeśli potrzebujesz pomocy, odwiedź [Aspose Support Forum](https://forum.aspose
 
 ---  
 
-**Last Updated:** 2026-06-03  
+**Ostatnia aktualizacja:** 2026-06-03  
 **Testowane z:** Aspose.Imaging 24.12 for Java  
 **Autor:** Aspose
 

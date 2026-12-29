@@ -237,9 +237,9 @@ Aspose.Imaging — это независимая от .NET Java‑библиот
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Imaging 24.10 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-06  
+**Тестировано с:** Aspose.Imaging 24.10 for Java  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

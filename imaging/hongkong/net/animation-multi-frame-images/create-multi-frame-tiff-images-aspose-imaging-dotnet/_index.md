@@ -257,6 +257,6 @@ A: 將 `TiffCompressions.CcittFax3` 改為 `TiffCompressions.Lzw` 或 `TiffCompr
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**最後更新：** 2026-02-09  
+**測試環境：** Aspose.Imaging for .NET (latest stable version)  
+**作者：** Aspose

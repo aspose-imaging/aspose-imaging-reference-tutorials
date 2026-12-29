@@ -208,8 +208,8 @@ Zapoznaj się z tymi zasobami, aby pogłębić wiedzę i rozbudować swój zesta
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-07  
+**Testowano z:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 ---

@@ -127,6 +127,6 @@ Agora você aprendeu **como recortar imagem** para um retângulo e até **expand
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-05-03  
+**Testado com:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

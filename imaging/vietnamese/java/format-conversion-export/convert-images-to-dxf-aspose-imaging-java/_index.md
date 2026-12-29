@@ -205,7 +205,7 @@ Bắt đầu thực hiện các bước này ngay hôm nay và khai thác tối 
 
 ---
 
-**Last Updated:** 2026-04-02  
+**Cập nhật lần cuối:** 2026-04-02  
 **Đã kiểm tra với:** Aspose.Imaging for Java 25.5  
 **Tác giả:** Aspose  
 

@@ -237,9 +237,9 @@ R: Absolutamente. La clase `ExifData` te permite leer y escribir etiquetas EXIF 
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Imaging 24.10 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-08-06  
+**Probado con:** Aspose.Imaging 24.10 for Java  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

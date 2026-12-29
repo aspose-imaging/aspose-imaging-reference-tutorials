@@ -214,6 +214,6 @@ With this guide, you’re ready to load, resize, and save TIFF images efficientl
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-23  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose

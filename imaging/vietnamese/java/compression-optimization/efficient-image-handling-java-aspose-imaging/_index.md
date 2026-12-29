@@ -270,6 +270,6 @@ Với hướng dẫn toàn diện này, bạn đã sẵn sàng tích hợp Aspos
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-18  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose

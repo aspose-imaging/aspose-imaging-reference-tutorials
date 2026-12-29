@@ -158,6 +158,6 @@ A: Có, bạn có thể tùy chỉnh các tùy chọn chuyển đổi TIFF bằn
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-01  
+**Kiểm tra với:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  

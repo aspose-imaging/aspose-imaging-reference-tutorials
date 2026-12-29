@@ -235,6 +235,6 @@ Door deze uitgebreide gids te volgen, ben je nu in staat om PNG‑naar‑JPEG‑
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose Imaging 25.5 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-05  
+**Getest met:** Aspose Imaging 25.5 for Java  
+**Auteur:** Aspose  

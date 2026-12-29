@@ -238,9 +238,9 @@ A: Nem, az Aspose.Imaging tartalmaz egy natív WebP enkódert, így nincs szüks
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-03  
+**Tesztelve:** Aspose.Imaging 24.12 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

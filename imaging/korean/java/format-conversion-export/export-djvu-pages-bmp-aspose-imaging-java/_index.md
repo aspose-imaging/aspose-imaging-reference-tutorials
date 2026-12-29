@@ -258,7 +258,7 @@ A: 포괄적인 가이드, API 레퍼런스 및 샘플 프로젝트는 [Aspose.I
 
 **마지막 업데이트:** 2026-06-18  
 **테스트 환경:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -248,9 +248,9 @@ void saveAsTiff(RasterImage rasterImage) {
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最后更新：** 2026-12-23  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -252,9 +252,9 @@ A: Post questions on the official **[Aspose forum](https://forum.aspose.com/c/im
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-18  
+**Testováno s:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

@@ -205,6 +205,6 @@ A: 일반적으로 이미지에는 RGB **또는** CMYK 프로파일 중 하나�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-07  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose

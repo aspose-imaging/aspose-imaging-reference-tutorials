@@ -237,9 +237,9 @@ Agora você tem uma receita completa e pronta para produção para **converter i
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Última atualização:** 2026-06-23  
+**Testado com:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 **Resources**  
 - [Documentação](https://reference.aspose.com/imaging/java/)  

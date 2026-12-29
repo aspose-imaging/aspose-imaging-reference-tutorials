@@ -271,9 +271,9 @@ A: समुदाय सहायता के लिए [Aspose.Imaging forums
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-18  
+**परीक्षित संस्करण:** Aspose.Imaging for Java 24.12  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

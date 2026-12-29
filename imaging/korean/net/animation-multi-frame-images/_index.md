@@ -90,6 +90,6 @@ A: A full commercial license removes evaluation limitations and provides priorit
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-06  
+**테스트 환경:** Aspose.Imaging 24.11 for .NET  
+**작성자:** Aspose  

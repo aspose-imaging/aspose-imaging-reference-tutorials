@@ -134,6 +134,6 @@ In deze tutorial hebben we onderzocht hoe je **raster naar svg** kunt **converte
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2025-12-30  
+**Getest met:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  

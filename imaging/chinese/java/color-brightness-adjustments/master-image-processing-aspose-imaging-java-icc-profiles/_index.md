@@ -206,6 +206,6 @@ A: 通常情况下，一张图像只能包含一个 RGB **或** CMYK 配置文�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最后更新：** 2026-03-07  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose

@@ -257,9 +257,9 @@ for (int i : range.getRange()) {
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-18  
+**Тестировано с:** Aspose.Imaging 25.5 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

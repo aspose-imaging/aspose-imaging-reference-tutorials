@@ -268,9 +268,9 @@ Bạn đã có một hướng dẫn đầy đủ, sẵn sàng cho sản xuất �
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-13  
+**Kiểm tra với:** Aspose.Imaging 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

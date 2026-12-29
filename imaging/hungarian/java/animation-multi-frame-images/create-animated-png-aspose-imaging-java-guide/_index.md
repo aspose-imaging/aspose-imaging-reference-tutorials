@@ -304,9 +304,9 @@ A tutorial követésével most már tudod, hogyan **load PNG in Java**, hogyan k
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-12-12  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose  
 **Related Resources:** [API Reference](https://reference.aspose.com/imaging/java/) | [Download Free Trial](https://releases.aspose.com/imaging/java/)
 
 ```java

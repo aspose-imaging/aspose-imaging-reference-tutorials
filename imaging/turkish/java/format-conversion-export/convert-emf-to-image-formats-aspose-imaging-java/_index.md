@@ -272,9 +272,9 @@ Bu öğreticide, Aspose.Imaging for Java kullanarak **convert emf to bmp**, **co
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-31  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose  
 
 **Kaynaklar**
 

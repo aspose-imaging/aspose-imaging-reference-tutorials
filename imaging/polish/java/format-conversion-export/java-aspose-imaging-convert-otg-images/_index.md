@@ -238,9 +238,9 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy dla **convert otg to p
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-28  
+**Testowano z:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 **Resources**
 - [Dokumentacja](https://reference.aspose.com/imaging/java/)

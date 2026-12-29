@@ -141,6 +141,6 @@ Mieszanie obrazów PNG przy użyciu Aspose.Imaging dla Javy jest proste i wysoce
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-01-09  
+**Testowano z:** Aspose.Imaging for Java 24.11 (latest)  
+**Autor:** Aspose  

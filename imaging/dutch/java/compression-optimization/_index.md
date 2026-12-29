@@ -124,9 +124,9 @@ A: Een kwaliteitswaarde van 70‑75 biedt een balans tussen visuele getrouwheid 
 **V: Is een licentie vereist voor ontwikkelingsgebruik?**  
 A: Een gratis tijdelijke licentie verwijdert evaluatielimieten voor testen; een volledige licentie is nodig voor productie‑implementaties.
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-24  
+**Getest met:** Aspose.Imaging 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

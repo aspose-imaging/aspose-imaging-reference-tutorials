@@ -132,9 +132,9 @@ A: हां। `ImageCreateOptions` फ़ॉर्मेट को `Png` स�
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-10-24  
+**परीक्षित संस्करण:** Aspose.Imaging for Java 24.11  
+**लेखक:** Aspose  
 
 ```java
 // Set image dimensions using Aspose.Imaging

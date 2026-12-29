@@ -124,9 +124,9 @@ A: A quality value of 70‑75 balances visual fidelity and a 40‑50 % size re
 **Q: Czy licencja jest wymagana do użytku deweloperskiego?**  
 A: A free temporary license removes evaluation limits for testing; a full license is needed for production deployments.
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-24  
+**Testowano z:** Aspose.Imaging 24.12 for Java  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

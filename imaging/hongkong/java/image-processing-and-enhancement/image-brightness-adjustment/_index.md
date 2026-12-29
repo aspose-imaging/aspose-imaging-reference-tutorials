@@ -131,6 +131,6 @@ A5：您可於 [Aspose.Imaging for Java 論壇](https://forum.aspose.com/) 獲�
 
 ---
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-01-17  
+**測試環境：** Aspose.Imaging for Java 24.12  
+**作者：** Aspose  

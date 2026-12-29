@@ -235,9 +235,9 @@ Artık Aspose.Imaging for Java kullanarak **convert images to WebP** için eksik
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-23  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 25.5  
+**Yazar:** Aspose  
 
 **Kaynaklar**  
 - [Dokümantasyon](https://reference.aspose.com/imaging/java/)  

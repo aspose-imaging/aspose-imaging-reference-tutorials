@@ -267,9 +267,9 @@ Sie haben nun einen vollständigen, produktionsreifen Workflow für **wie man PN
 
 ---  
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-11  
+**Getestet mit:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

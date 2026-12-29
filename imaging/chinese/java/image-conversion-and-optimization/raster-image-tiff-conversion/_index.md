@@ -141,6 +141,6 @@ A: 您可以加入 Aspose.Imaging 社区并在 [Aspose.Imaging Forum](https://fo
 
 ---
 
-**Last Updated:** 2026-01-04  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-01-04  
+**测试环境：** Aspose.Imaging for Java 24.12  
+**作者：** Aspose  

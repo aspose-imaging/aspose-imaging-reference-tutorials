@@ -131,6 +131,6 @@ Pomoc i społeczność znajdziesz na [forum Aspose.Imaging for Java](https://for
 
 W tym **java image processing tutorial** pokazaliśmy **jak dostosować jasność** przy użyciu Aspose.Imaging dla Javy. Postępując zgodnie z czterema zwięzłymi krokami — importowanie pakietów, definiowanie ścieżek, ładowanie obrazu, dostosowywanie jasności i zapisywanie — możesz zintegrować solidne **java image enhancement** w dowolnej aplikacji, od potoków obrazowania medycznego po przepływy pracy zdjęć e‑commerce. Eksperymentuj z różnymi wartościami jasności, łącz je z korektą kontrastu lub gamma i odblokuj pełny potencjał swoich danych wizualnych.
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-01-17  
+**Testowano z:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  

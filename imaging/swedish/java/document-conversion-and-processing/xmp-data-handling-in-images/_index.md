@@ -269,9 +269,9 @@ I den här handledningen utforskade vi hur man arbetar med XMP‑metadata i bild
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-18  
+**Testad med:** Aspose.Imaging for Java 24.12  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

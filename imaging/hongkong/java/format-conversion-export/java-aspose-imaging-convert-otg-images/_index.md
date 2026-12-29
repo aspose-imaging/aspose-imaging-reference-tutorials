@@ -237,9 +237,9 @@ for (ImageOptionsBase item : options) {
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-06-28  
+**測試環境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  
 
 **資源**
 - [文件說明](https://reference.aspose.com/imaging/java/)

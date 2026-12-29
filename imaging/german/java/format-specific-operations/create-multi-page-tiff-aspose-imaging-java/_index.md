@@ -220,9 +220,9 @@ Für Hilfe besuchen Sie das [Aspose Support Forum](https://forum.aspose.com/c/im
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-09-07  
+**Getestet mit:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

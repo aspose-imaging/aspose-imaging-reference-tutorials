@@ -208,6 +208,6 @@ Explore estos recursos para profundizar su comprensión y ampliar su conjunto de
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-03-07  
+**Probado con:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

@@ -154,4 +154,4 @@ Je hebt nu een volledige, productie‑klare handleiding om **convert OTG to PDF*
 
 **Laatst bijgewerkt:** 2026-01-24  
 **Getest met:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Auteur:** Aspose  

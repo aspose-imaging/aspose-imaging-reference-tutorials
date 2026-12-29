@@ -129,6 +129,6 @@ If you run into any issues, feel free to ask for help on the [Aspose.Imaging sup
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-01-14  
+**Getestet mit:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

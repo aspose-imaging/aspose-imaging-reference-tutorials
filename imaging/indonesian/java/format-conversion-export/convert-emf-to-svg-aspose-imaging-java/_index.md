@@ -203,6 +203,6 @@ A: Verifikasi path file, pastikan versi perpustakaan yang benar, dan konsultasik
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-31  
+**Diuji Dengan:** Aspose.Imaging for Java 25.5  
+**Penulis:** Aspose  

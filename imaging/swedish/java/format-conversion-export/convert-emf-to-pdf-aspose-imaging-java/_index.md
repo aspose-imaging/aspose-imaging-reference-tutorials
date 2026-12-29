@@ -238,5 +238,5 @@ A: Ja, Aspose.Imaging kan konvertera EMF till många rasterformat genom att anv�
 ---
 
 **Senast uppdaterad:** 2026-03-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose  

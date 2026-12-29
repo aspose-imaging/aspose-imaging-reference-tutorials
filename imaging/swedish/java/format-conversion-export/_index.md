@@ -129,9 +129,9 @@ A: Java 8 och senare stöds fullt ut, inklusive Java 11, 17 och nyare LTS‑
 **Q: Hur hanterar jag stora bilder utan att få slut på minne?**  
 A: Använd `Image.load`‑metoden med `LoadOptions` för att möjliggöra tiled‑laddning, eller bearbeta bilder sida‑för‑sida för flersidiga format.
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Imaging för Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-24  
+**Testad med:** Aspose.Imaging för Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 - [Aspose.Imaging Java: Konvertera JPEG till CMYK/YCCK och spara som PNG](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)

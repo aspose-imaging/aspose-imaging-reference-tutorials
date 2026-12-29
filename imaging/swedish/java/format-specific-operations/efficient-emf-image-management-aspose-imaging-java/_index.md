@@ -218,9 +218,9 @@ A: Aspose.Imaging kan hantera EMF‑filer med flera hundra sidor; se bara till a
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.Imaging 24.10 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-13  
+**Testad med:** Aspose.Imaging 24.10 for Java  
+**Författare:** Aspose  
 
 ```text
 // Direct answer (40‑70 words):

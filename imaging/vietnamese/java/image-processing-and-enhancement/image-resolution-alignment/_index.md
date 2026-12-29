@@ -133,6 +133,6 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách **căn chỉn
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-14  
+**Kiểm tra với:** Aspose.Imaging for Java 24.12  
+**Tác giả:** Aspose  

@@ -208,9 +208,9 @@ R: Reutilize um único objeto `PdfOptions`, processe arquivos em streams paralel
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Última atualização:** 2026-07-17  
+**Testado com:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

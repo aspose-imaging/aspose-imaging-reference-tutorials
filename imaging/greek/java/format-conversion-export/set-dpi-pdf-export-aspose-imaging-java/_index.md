@@ -207,9 +207,9 @@ if (file.exists()) {
 - **Προσωρινή Άδεια:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Aspose Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-07-17  
+**Δοκιμάστηκε Με:** Aspose.Imaging for Java 25.5  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

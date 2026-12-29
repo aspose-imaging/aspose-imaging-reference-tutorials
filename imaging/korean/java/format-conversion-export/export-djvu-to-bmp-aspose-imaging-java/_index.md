@@ -242,9 +242,9 @@ A: 공식 [Aspose.Imaging documentation](https://reference.aspose.com/imaging/ja
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging 23.12 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-18  
+**테스트 환경:** Aspose.Imaging 23.12 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

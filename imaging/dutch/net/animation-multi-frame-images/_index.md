@@ -91,6 +91,6 @@ A: Een volledige commerciële licentie verwijdert evaluatiebeperkingen en biedt 
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-06  
+**Getest met:** Aspose.Imaging 24.11 for .NET  
+**Auteur:** Aspose  

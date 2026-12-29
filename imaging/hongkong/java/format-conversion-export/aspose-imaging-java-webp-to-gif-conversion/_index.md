@@ -224,6 +224,6 @@ A：支援，函式庫可處理動畫 WebP 並將每個幀轉換為動畫 GIF。
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-03-26  
+**測試環境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  

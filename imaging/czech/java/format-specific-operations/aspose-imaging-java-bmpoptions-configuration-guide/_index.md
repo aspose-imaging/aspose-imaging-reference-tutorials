@@ -234,9 +234,9 @@ A: Převěďte PNG na 32‑bitový BMP; alfa kanál je zachován, což umožňuj
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-22  
+**Testováno s:** Aspose.Imaging for Java 24.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 

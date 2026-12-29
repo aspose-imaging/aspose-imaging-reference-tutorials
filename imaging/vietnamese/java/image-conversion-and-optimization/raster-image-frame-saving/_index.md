@@ -119,6 +119,6 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách **process multi-pag
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-01-01  
+**Kiểm tra với:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose

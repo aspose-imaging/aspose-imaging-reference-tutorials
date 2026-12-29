@@ -175,6 +175,6 @@ A: Rendszeresen ellenőrizze a [Aspose.Imaging releases page](https://releases.a
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-03-15  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose  

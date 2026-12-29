@@ -157,6 +157,6 @@ Sie können Support erhalten und sich mit der Aspose‑Community im [Forum](http
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-02-14  
+**Getestet mit:** Aspose.Imaging for .NET (latest release)  
+**Autor:** Aspose

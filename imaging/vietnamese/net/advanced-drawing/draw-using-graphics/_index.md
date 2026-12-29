@@ -145,6 +145,6 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có câu hỏi, hãy truy c
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging cho .NET (bản phát hành mới nhất)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-02-06  
+**Kiểm tra với:** Aspose.Imaging cho .NET (bản phát hành mới nhất)  
+**Tác giả:** Aspose

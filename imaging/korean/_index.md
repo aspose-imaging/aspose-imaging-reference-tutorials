@@ -210,6 +210,6 @@ A: “배치 처리 및 멀티스레딩” 섹션의 각 튜토리얼에 병렬 
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.Imaging 24.12 for .NET & Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-24  
+**테스트 환경:** Aspose.Imaging 24.12 for .NET & Java  
+**작성자:** Aspose

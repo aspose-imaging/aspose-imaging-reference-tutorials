@@ -264,9 +264,9 @@ Bây giờ bạn đã có mọi thứ cần thiết để giám sát tiến trì
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-29  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose
 
 ## Bài hướng dẫn liên quan
 

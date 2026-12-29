@@ -296,9 +296,9 @@ A: Przetwarzaj strony indywidualnie, niezwłocznie zwalniaj obiekty `Image` i ro
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-29  
+**Testowano z:** Aspose.Imaging 24.12 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

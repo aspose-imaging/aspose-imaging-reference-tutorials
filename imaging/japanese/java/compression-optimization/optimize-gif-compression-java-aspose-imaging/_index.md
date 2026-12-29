@@ -193,6 +193,6 @@ A5: はい、[Aspose Imaging Forum](https://forum.aspose.com/c/imaging/14) で�
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-03-20  
+**テスト環境:** Aspose.Imaging 25.5 for Java  
+**作者:** Aspose

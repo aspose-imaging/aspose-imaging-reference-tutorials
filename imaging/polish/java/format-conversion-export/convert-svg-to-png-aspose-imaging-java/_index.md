@@ -276,9 +276,9 @@ A: Duże pliki SVG mogą zużywać znaczną ilość pamięci; ustaw odpowiednie 
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-08  
+**Testowano z:** Aspose.Imaging for Java 24.10  
+**Autor:** Aspose  
 
 ### Dodatkowe zasoby
 - [Dokumentacja Aspose.Imaging dla Javy](https://reference.aspose.com/imaging/java/)  

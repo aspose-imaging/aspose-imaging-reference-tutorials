@@ -123,6 +123,6 @@ A4: Untuk pertanyaan atau masalah, Anda dapat menghubungi komunitas Aspose.Imagi
 
 A5: Optimasi gambar DJVU mengurangi ukuran file, sehingga gambar dimuat lebih cepat di halaman web. Ini juga meningkatkan kualitas gambar secara keseluruhan, membuatnya lebih menarik secara visual bagi pengguna.
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-01-01  
+**Diuji Dengan:** Aspose.Imaging for Java 24.11  
+**Penulis:** Aspose  

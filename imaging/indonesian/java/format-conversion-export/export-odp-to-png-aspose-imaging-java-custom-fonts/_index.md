@@ -233,7 +233,7 @@ A: Jelajahi [dokumentasi resmi Aspose.Imaging](https://reference.aspose.com/imag
 
 ---
 
-**Last Updated:** 2026-06-28  
+**Terakhir Diperbarui:** 2026-06-28  
 **Diuji Dengan:** Aspose.Imaging for Java 25.5  
 **Penulis:** Aspose
 

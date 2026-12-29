@@ -227,9 +227,9 @@ A: Zakupte licenci v obchodě Aspose; poté umístěte licenční soubor do proj
 **Podpora**  
 Pokud potřebujete další pomoc, navštivte [Support Forum](https://forum.aspose.com/c/imaging/14).
 
-**Last Updated:** 2026-09-02  
+**Poslední aktualizace:** 2026-09-02  
 **Testováno s:** Aspose.Imaging 23.12 pro Java  
-**Author:** Aspose  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

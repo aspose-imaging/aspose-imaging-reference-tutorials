@@ -126,6 +126,6 @@ Du vet nu **hur du använder Aspose.Imaging för Java** för att **konvertera CM
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-30  
+**Testad med:** Aspose.Imaging for Java 24.12  
+**Författare:** Aspose  

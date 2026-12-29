@@ -144,6 +144,6 @@ A: Aspose.Imaging สำหรับ .NET มีคุณลักษณะเ�
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-02-06  
+**ทดสอบด้วย:** Aspose.Imaging for .NET (latest release)  
+**ผู้เขียน:** Aspose

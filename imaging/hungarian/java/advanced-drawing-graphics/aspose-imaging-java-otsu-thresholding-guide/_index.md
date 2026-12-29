@@ -256,9 +256,9 @@ A: Látogassa meg a [Aspose](https://purchase.aspose.com/buy) oldalt a licencel�
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-11-04  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

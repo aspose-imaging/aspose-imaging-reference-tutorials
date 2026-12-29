@@ -256,9 +256,9 @@ Com esses recursos à sua disposição, você está pronto para extrair quadros 
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-08-27  
+**Testado com:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

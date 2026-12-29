@@ -237,9 +237,9 @@ Je hebt nu een volledige, productie‑klare handleiding voor **convert images to
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-23  
+**Getest met:** Aspose.Imaging for Java 25.5  
+**Auteur:** Aspose  
 
 **Bronnen**  
 - [Documentation](https://reference.aspose.com/imaging/java/)  

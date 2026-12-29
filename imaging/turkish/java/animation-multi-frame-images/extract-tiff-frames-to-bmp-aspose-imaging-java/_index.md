@@ -209,7 +209,7 @@ A: Kesinlikle. Kodu bir klasörü tarayan ve her TIFF'i sırayla işleyen bir d�
 
 ---
 
-**Last Updated:** 2026-11-17  
+**Son Güncelleme:** 2026-11-17  
 **Test Edilen:** Aspose.Imaging 25.5 for Java  
 **Yazar:** Aspose
 

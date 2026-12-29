@@ -238,9 +238,9 @@ Je hebt nu een volledige, productie‑klare workflow voor **convert otg to pdf**
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-28  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose  
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/imaging/java/)

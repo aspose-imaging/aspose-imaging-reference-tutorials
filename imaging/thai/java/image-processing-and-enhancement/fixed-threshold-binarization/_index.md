@@ -130,6 +130,6 @@ A: ไลบรารีรองรับการปรับขนาด, ก
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-01-14  
+**ทดสอบด้วย:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

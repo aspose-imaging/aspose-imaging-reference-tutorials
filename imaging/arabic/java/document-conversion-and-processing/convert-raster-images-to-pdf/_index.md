@@ -133,6 +133,6 @@ A9: بعد الحفظ، يمكنك استخدام Aspose.PDF لفتح PDF الم
 ### س10: هل تدعم المكتبة ملفات TIFF عالية الدقة؟
 A10: نعم، يتعامل Aspose.Imaging مع ملفات TIFF متعددة الصفحات ويمكنه تحويل كل صفحة إلى صفحة PDF منفصلة.
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-03  
+**تم الاختبار مع:** Aspose.Imaging for Java 24.12  
+**المؤلف:** Aspose  

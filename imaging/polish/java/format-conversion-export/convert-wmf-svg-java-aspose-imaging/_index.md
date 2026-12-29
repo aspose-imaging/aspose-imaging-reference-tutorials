@@ -256,9 +256,9 @@ Następnie eksperymentuj z różnymi wartościami `WmfRasterizationOptions` — 
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-13  
+**Testowano z:** Aspose.Imaging 24.12 for Java  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

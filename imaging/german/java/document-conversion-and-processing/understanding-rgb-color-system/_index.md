@@ -142,9 +142,9 @@ A5: Temporäre Lizenzen dienen Evaluierungszwecken und können einige Beschränk
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-28  
+**Getestet mit:** Aspose.Imaging for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

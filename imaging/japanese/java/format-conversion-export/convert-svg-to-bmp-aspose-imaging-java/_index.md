@@ -226,9 +226,9 @@ A: 公式の Aspose.Imaging Java Reference に豊富なコードサンプルと 
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-06-03  
+**テスト環境:** Aspose.Imaging for Java 24.12  
+**作者:** Aspose  
 
 ## Resources
 - **Documentation:** [Aspose.Imaging Java Reference](https://reference.aspose.com/imaging/java/)  

@@ -141,6 +141,6 @@ A: [Aspose.Imaging Forum](https://forum.aspose.com/)에서 커뮤니티와 소�
 
 ---
 
-**Last Updated:** 2026-01-04  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-04  
+**테스트 환경:** Aspose.Imaging for Java 24.12  
+**작성자:** Aspose  

@@ -144,8 +144,8 @@ Jeśli napotkasz problemy lub masz pytania, odwiedź [forum wsparcia Aspose.Imag
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-06  
+**Testowano z:** Aspose.Imaging for .NET (latest release)  
+**Autor:** Aspose  
 
 ---

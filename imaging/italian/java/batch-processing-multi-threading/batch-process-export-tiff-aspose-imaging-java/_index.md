@@ -228,9 +228,9 @@ A: Visita il [forum di supporto](https://forum.aspose.com/c/imaging/14) per assi
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-12  
+**Testato con:** Aspose.Imaging 25.5 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

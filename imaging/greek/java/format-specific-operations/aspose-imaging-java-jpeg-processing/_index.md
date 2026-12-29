@@ -277,9 +277,9 @@ A: Από την έκδοση 25.5, το Aspose.Imaging περιλαμβάνε
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-10-08  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

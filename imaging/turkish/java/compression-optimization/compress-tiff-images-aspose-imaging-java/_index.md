@@ -191,6 +191,6 @@ A: BMP, JPEG, PNG, GIF ve daha birçok formatı işler. Tam listeyi [documentati
 
 ---  
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-20  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose  

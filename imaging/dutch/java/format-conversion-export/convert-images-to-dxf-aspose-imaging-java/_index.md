@@ -205,8 +205,8 @@ Begin vandaag nog met het implementeren van deze stappen en ontgrendel het volle
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-02  
+**Getest met:** Aspose.Imaging for Java 25.5  
+**Auteur:** Aspose  
 
 ---

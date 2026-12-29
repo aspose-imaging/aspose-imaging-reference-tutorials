@@ -210,6 +210,6 @@ Aspose.Imaging for Java ile yolculuğunuza başlayın ve vektör görüntü işl
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-26  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose

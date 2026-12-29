@@ -256,9 +256,9 @@ A: Absolutamente – combina el código de extracción con streams paralelos de 
 **Q: ¿Existen limitaciones al crear rutas de recorte en TIFF?**  
 A: Las formas complejas pueden requerir ajuste manual después de la creación; la API maneja de forma fiable curvas Bezier estándar y líneas rectas.
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-09-02  
+**Probado con:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  
 
 ## Recursos
 

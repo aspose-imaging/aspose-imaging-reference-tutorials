@@ -212,6 +212,6 @@ Vydejte se na cestu s Aspose.Imaging pro Java a odemkněte nové možnosti ve zp
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-26  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

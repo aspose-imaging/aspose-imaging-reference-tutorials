@@ -238,9 +238,9 @@ Agora você tem um fluxo de trabalho completo e pronto para produção para **co
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-06-28  
+**Testado com:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 **Recursos**
 - [Documentação](https://reference.aspose.com/imaging/java/)

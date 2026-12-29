@@ -181,9 +181,9 @@ A: Ya—muat TIFF, iterasi melalui frame‑nya, tambahkan masing‑masing ke `Gi
 **Q: Apakah perpustakaan mendukung output streaming untuk gambar besar?**  
 A: Ya, Anda dapat menyimpan ke `OutputStream` untuk menghindari memuat seluruh file ke memori, yang ideal untuk layanan cloud.
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-04  
+**Diuji Dengan:** Aspose.Imaging for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

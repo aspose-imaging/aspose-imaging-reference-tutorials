@@ -211,6 +211,6 @@ Induljon el az Aspose.Imaging for Java‑val, és nyisson új lehetőségeket a 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-03-26  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose

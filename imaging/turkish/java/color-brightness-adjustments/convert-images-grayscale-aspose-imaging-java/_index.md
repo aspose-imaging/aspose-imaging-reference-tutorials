@@ -174,6 +174,6 @@ C: Düzenli olarak [Aspose.Imaging releases page](https://releases.aspose.com/im
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-15  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose  

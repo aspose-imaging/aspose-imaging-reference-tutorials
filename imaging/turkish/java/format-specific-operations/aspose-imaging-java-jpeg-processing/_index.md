@@ -277,9 +277,9 @@ Artık Aspose.Imaging kullanarak Java'da **JPEG sıkıştırmanın nasıl yapıl
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-08  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

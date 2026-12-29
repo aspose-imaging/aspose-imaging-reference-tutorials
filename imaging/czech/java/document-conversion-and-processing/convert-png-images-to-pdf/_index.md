@@ -168,9 +168,9 @@ V tomto tutoriálu jsme ukázali, jak **vytvořit PDF z PNG** pomocí Aspose.Ima
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-29  
+**Testováno s:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

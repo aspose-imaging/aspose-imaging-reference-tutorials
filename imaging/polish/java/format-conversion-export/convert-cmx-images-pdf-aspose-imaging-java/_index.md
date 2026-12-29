@@ -242,9 +242,9 @@ A: Sprawdź oficjalną dokumentację Aspose.Imaging oraz przykładowe projekty w
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-08  
+**Testowano z:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 **Zasoby**
 

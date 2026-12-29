@@ -121,6 +121,6 @@ Per approfondimenti sulla manipolazione delle immagini, consulta la documentazio
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging per Java 24.12 (ultima versione al momento della stesura)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-01-09  
+**Testato con:** Aspose.Imaging per Java 24.12 (ultima versione al momento della stesura)  
+**Autore:** Aspose  

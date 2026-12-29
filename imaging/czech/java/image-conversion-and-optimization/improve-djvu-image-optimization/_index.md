@@ -123,6 +123,6 @@ A4: Pro jakékoli otázky nebo problémy se můžete obrátit na komunitu Aspose
 
 A5: Optimalizace DJVU obrázků snižuje velikost souborů, což umožňuje rychlejší načítání obrázků na webových stránkách. Také zlepšuje celkovou kvalitu obrázků, díky čemuž jsou pro uživatele vizuálně atraktivnější.
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-01-01  
+**Testováno s:** Aspose.Imaging for Java 24.11  
+**Autor:** Aspose  

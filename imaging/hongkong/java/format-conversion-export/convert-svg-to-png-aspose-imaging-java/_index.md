@@ -304,9 +304,9 @@ A: 需要有效的 Aspose.Imaging 授權才能無限制部署；提供免費試�
 **Q: 在光柵化 SVG 為 PNG 時常見的陷阱是什麼？**  
 A: 大型 SVG 可能佔用大量記憶體；請在 `RasterizationOptions` 中設定適當的 DPI，並在使用後釋放影像。
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose  
+**最後更新：** 2026-06-08  
+**測試環境：** Aspose.Imaging for Java 24.10  
+**作者：** Aspose  
 
 ### 其他資源
 - [Aspose.Imaging for Java 文件](https://reference.aspose.com/imaging/java/)  

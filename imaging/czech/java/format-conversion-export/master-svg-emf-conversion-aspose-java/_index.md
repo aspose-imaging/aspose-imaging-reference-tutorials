@@ -266,9 +266,9 @@ Prozkoumejte tyto zdroje a rozšiřte své znalosti a schopnosti s Aspose.Imagin
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-08  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

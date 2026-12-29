@@ -256,9 +256,9 @@ Vous pouvez modifier l'extension du fichier et `JpegOptions` pour d'autres forma
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-11-04  
+**Testé avec :** Aspose.Imaging 25.5 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -265,9 +265,9 @@ Agora você tem tudo o que precisa para monitorar o progresso de carregamento e 
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-10-29  
+**Testado com:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

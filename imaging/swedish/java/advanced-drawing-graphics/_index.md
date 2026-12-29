@@ -132,9 +132,9 @@ A: Ja. Genom att sätta `ImageCreateOptions`‑formatet till `Png` och aktivera 
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-10-24  
+**Testad med:** Aspose.Imaging for Java 24.11  
+**Författare:** Aspose  
 
 ```java
 // Set image dimensions using Aspose.Imaging

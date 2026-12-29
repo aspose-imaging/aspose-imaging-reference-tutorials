@@ -178,6 +178,6 @@ Wypróbuj te kroki w swoim kolejnym projekcie, aby zobaczyć, jak Aspose.Imaging
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-23  
+**Testowano z:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

@@ -228,9 +228,9 @@ A: Aspose.Imaging for Java รองรับ JDK 8 ถึง JDK 21 คร�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-22  
+**ทดสอบด้วย:** Aspose.Imaging 24.12 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

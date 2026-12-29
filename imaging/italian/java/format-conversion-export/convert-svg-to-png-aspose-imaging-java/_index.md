@@ -307,9 +307,9 @@ A: Gli SVG di grandi dimensioni possono consumare molta memoria; imposta un DPI 
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-08  
+**Testato con:** Aspose.Imaging for Java 24.10  
+**Autore:** Aspose  
 
 ### Risorse Aggiuntive
 - [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)  

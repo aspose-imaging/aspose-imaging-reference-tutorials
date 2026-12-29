@@ -220,6 +220,6 @@ Agora você tem um **java image processing tutorial** completo que mostra como *
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-03-20  
+**Testado com:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  

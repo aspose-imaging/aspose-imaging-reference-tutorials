@@ -195,6 +195,6 @@ C: Aspose mühendisleri ve diğer geliştiricilerden destek almak için [Aspose'
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-26  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose  

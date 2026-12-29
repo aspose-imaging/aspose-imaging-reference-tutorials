@@ -158,6 +158,6 @@ A9: ऊपर दिया गया कोड एक लूप में रख
 
 A10: उत्पादन उपयोग के लिए एक भुगतान किया गया Aspose.Imaging for Java लाइसेंस आवश्यक है। विकास के दौरान एक अस्थायी ट्रायल लाइसेंस का उपयोग किया जा सकता है।
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-03  
+**परीक्षित संस्करण:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose  

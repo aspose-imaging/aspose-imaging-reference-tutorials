@@ -234,9 +234,9 @@ A: Χρησιμοποιήστε τα SDK του παρόχου cloud (π.χ., AW
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-07-03  
+**Δοκιμάστηκε Με:** Aspose.Imaging for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Σεμινάρια
 

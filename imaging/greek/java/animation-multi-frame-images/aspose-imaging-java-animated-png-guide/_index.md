@@ -232,9 +232,9 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/img4.tif")) {
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-11-04  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

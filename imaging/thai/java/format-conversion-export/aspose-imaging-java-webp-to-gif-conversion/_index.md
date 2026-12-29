@@ -223,6 +223,6 @@ A: รองรับ, ไลบรารีสามารถจัดการ
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-26  
+**ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
+**ผู้เขียน:** Aspose  

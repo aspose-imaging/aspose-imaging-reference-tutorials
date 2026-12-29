@@ -144,6 +144,6 @@ A5: Puoi visitare il forum di Aspose.Imaging per supporto e discussioni [qui](ht
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-09  
+**Testato con:** Aspose.Imaging 24.11 for .NET  
+**Autore:** Aspose  

@@ -127,6 +127,6 @@ Teraz wiesz **jak używać Aspose.Imaging for Java** do **efektywnej konwersji C
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2025-12-30  
+**Testowano z:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  

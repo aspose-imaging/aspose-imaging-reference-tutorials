@@ -238,9 +238,9 @@ Dengan memanfaatkan Aspose.Imaging untuk Java, Anda dapat menyederhanakan alur k
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 24.9 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-07  
+**Diuji Dengan:** Aspose.Imaging 24.9 for Java  
+**Penulis:** Aspose
 
 ```xml
   <dependency>

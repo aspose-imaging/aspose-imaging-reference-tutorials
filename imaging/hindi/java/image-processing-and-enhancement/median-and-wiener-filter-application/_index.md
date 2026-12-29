@@ -110,6 +110,6 @@ A5: हाँ, आप सर्वर‑साइड इमेज प्रो�
 
 ---
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-01-17  
+**परीक्षित संस्करण:** Aspose.Imaging for Java 24.11  
+**लेखक:** Aspose

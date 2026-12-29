@@ -232,9 +232,9 @@ Sie haben nun ein vollständiges, produktionsreifes Rezept für **convert images
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-23  
+**Getestet mit:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 **Ressourcen**  
 - [Documentation](https://reference.aspose.com/imaging/java/)  

@@ -293,9 +293,9 @@ A: Setzen Sie `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` be
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-29  
+**Getestet mit:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

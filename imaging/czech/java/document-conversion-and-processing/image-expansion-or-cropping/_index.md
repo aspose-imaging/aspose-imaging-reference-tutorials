@@ -127,6 +127,6 @@ Nyní jste se naučili **jak oříznout obrázek** na obdélník a dokonce **roz
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-03  
+**Testováno s:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

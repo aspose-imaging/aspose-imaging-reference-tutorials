@@ -303,7 +303,7 @@ try (ApngImage apngImage = (ApngImage) Image.create(createOptions, sourceImage.g
 
 **最終更新日:** 2026-12-12  
 **テスト環境:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**作者:** Aspose  
 **Related Resources:** [API Reference](https://reference.aspose.com/imaging/java/) | [Download Free Trial](https://releases.aspose.com/imaging/java/)
 
 ```java

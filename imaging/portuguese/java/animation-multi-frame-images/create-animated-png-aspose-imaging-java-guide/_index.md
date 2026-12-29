@@ -302,9 +302,9 @@ Seguindo este tutorial, você agora sabe como **load PNG in Java**, configurar o
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-12-12  
+**Testado com:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 **Related Resources:** [API Reference](https://reference.aspose.com/imaging/java/) | [Download Free Trial](https://releases.aspose.com/imaging/java/)
 
 ```java

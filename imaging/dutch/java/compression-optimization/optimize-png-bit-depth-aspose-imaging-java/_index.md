@@ -191,6 +191,6 @@ Controleer of de afbeelding wordt opgeslagen op de verwachte locatie en of u het
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-23  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose  

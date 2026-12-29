@@ -258,9 +258,9 @@ C: Raster formatları doğal olarak vektör verisini atar; ancak, orijinal EMF'y
 **S: Daha ayrıntılı API belgelerini nerede bulabilirim?**  
 C: Kapsamlı sınıf referansları ve örnekler için resmi [documentation](https://reference.aspose.com/imaging/java/) sayfasını ziyaret edin. Daha derin bilgiler için [Reference Guide](https://reference.aspose.com/imaging/java/) sayfasına bakabilirsiniz.
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-29  
+**Test Edilen Versiyon:** Aspose.Imaging 24.12 for Java  
+**Yazar:** Aspose
 
 ```java
 // Example: Convert to PNG

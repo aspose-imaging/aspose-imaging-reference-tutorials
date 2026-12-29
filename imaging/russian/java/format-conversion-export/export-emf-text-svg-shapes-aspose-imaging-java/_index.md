@@ -254,9 +254,9 @@ A: Задавайте вопросы на официальном **[Aspose forum
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-18  
+**Тестировано с:** Aspose.Imaging for Java 25.5  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

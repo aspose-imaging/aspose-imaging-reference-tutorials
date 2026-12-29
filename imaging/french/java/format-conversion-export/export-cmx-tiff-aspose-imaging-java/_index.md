@@ -282,9 +282,9 @@ En suivant ce guide, vous disposez désormais d’un flux de travail complet et 
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-13  
+**Testé avec :** Aspose.Imaging 25.5 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

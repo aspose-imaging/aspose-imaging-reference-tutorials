@@ -137,6 +137,6 @@ A10: Ya, Aspose.Imaging menangani TIFF multi‑halaman dan dapat mengonversi set
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-03  
+**Diuji Dengan:** Aspose.Imaging for Java 24.12  
+**Penulis:** Aspose  

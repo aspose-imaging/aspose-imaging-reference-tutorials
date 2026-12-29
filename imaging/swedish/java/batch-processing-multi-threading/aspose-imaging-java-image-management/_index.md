@@ -208,7 +208,7 @@ Genom att följa den här guiden har du nu en solid grund för **load images asp
 
 **Senast uppdaterad:** 2026-12-06  
 **Testad med:** Aspose.Imaging 25.5 för Java  
-**Author:** Aspose
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

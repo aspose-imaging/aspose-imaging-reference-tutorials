@@ -294,9 +294,9 @@ Görüntü iş akışınızı süper hızlandırmaya hazır mısınız? Yukarıd
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-18  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

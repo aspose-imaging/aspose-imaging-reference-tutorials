@@ -209,6 +209,6 @@ Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a rozšířili svůj 
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-07  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

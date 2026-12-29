@@ -254,9 +254,9 @@ R: Publica preguntas en el foro oficial **[Aspose forum](https://forum.aspose.co
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Última actualización:** 2026-06-18  
+**Probado con:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

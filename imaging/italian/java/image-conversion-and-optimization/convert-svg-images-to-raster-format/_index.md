@@ -113,6 +113,6 @@ Abbiamo coperto tutto ciò che ti serve per **creare PNG da SVG** usando Aspose.
 
 ---
 
-**Last Updated:** 2025-12-30  
+**Ultimo aggiornamento:** 2025-12-30  
 **Testato con:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Autore:** Aspose  

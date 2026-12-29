@@ -222,9 +222,9 @@ Image.create(options, images.toArray(new Image[0])).save(outputPath);
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-09-07  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose  
 
 ```xml
 <dependency>

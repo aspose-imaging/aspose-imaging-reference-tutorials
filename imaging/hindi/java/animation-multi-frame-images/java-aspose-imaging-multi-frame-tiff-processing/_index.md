@@ -213,9 +213,9 @@ A: Absolutely—you can resize, crop, filter, and more.
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-12-06  
+**परीक्षित संस्करण:** Aspose.Imaging 25.5 for Java  
+**लेखक:** Aspose  
 
 ```xml
 <dependency>

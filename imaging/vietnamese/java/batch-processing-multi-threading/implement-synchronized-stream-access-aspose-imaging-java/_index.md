@@ -196,9 +196,9 @@ A: Kiểm tra tài liệu chính thức của [Aspose.Imaging documentation](htt
 - **Dùng thử miễn phí:** Thử Aspose.Imaging với bản dùng thử có sẵn trên trang phát hành của họ.  
 - **Hỗ trợ:** Tham gia thảo luận hoặc tìm trợ giúp trên [Aspose Forum](https://forum.aspose.com/c/imaging/14).
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-12-12  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose  
 
 ```java
 import com.aspose.imaging.StreamContainer;

@@ -228,9 +228,9 @@ A: Použijte SDK vašeho poskytovatele cloudu (např. AWS S3, Azure Blob Storage
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-03  
+**Testováno s:** Aspose.Imaging for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

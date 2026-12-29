@@ -242,9 +242,9 @@ R : Consultez la documentation officielle d'Aspose.Imaging et les projets d’
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-08  
+**Testé avec :** Aspose.Imaging 25.5 for Java  
+**Auteur :** Aspose  
 
 **Ressources**
 

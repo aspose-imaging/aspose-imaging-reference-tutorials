@@ -206,9 +206,9 @@ A: 前往 [Aspose purchase page](https://purchase.aspose.com/buy) 購買完整�
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最後更新：** 2026-12-06  
+**測試環境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

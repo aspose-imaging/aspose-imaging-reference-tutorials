@@ -242,9 +242,9 @@ public class CMXToPDFConverter {
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-04-08  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose  
 
 **Πόροι**
 

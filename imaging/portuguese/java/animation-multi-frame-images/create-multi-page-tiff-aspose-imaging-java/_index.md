@@ -299,9 +299,9 @@ Ao aproveitar esses recursos, você pode aprofundar seu entendimento do Aspose.I
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose
+**Última atualização:** 2026-11-17  
+**Testado com:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose
 
 ```java
 // Example: load and save a TIFF

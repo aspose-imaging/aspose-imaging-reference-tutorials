@@ -195,9 +195,9 @@ A: Απόλυτα – ορίστε διαφορετικούς τύπους φί�
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-08-01  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose  
 
 **Resources**
 - **Documentation:** [Aspose.Imaging Java Reference](https://reference.aspose.com/imaging/java/)  

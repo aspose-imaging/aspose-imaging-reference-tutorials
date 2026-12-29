@@ -265,9 +265,9 @@ Nyní máte kompletní, připravený workflow pro **how to compress PNG** na JPE
 
 ---  
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-08-11  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

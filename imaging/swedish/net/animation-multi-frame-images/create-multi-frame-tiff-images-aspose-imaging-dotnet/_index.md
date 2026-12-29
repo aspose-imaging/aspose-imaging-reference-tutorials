@@ -259,6 +259,6 @@ Denna handledning har täckt de väsentliga stegen för **convert JPEG to TIFF**
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-02-09  
+**Testad med:** Aspose.Imaging for .NET (latest stable version)  
+**Författare:** Aspose

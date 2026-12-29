@@ -208,9 +208,9 @@ Wenn Sie diesem Leitfaden folgen, haben Sie nun eine solide Grundlage für **loa
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-06  
+**Getestet mit:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

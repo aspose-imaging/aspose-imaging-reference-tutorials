@@ -121,6 +121,6 @@ Nếu gặp khó khăn, cộng đồng là nơi tuyệt vời để nhận hỗ 
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.Imaging 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-12  
+**Kiểm tra với:** Aspose.Imaging 24.12 for .NET  
+**Tác giả:** Aspose  

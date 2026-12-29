@@ -254,9 +254,9 @@ A: ประมวลผลไฟล์เป็นชิ้น ๆ ปิด `D
 **Q: จะหาแหล่งข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Imaging ได้จากที่ไหน?**  
 A: เยี่ยมชม [Aspose.Imaging documentation](https://reference.aspose.com/imaging/java/) หรือ [Aspose.Imaging Java Documentation](https://reference.aspose.com/imaging/java/) เพื่อดูคู่มือเชิงลึก, API reference, และตัวอย่างโครงการ สำหรับการช่วยเหลือจากชุมชน ดูที่ [Aspose.Imaging Support](https://forum.aspose.com/c/imaging/14)
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-18  
+**ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

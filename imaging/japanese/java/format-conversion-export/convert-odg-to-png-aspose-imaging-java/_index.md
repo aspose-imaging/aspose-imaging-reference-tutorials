@@ -201,6 +201,6 @@ A: 詳細なガイドと API リファレンスは [Aspose Documentation](https:
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**最終更新日:** 2026-04-05  
+**テスト環境:** Aspose.Imaging for Java 25.5  
+**作者:** Aspose  

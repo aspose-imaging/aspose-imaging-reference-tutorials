@@ -238,9 +238,9 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **mengonversi otg
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-28  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose  
 
 **Sumber Daya**
 - [Dokumentasi](https://reference.aspose.com/imaging/java/)

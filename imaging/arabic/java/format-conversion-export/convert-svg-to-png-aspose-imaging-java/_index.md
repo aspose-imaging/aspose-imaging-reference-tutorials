@@ -284,9 +284,9 @@ public class Main {
 **س: ما هي المشكلات الشائعة عند ترصيص SVG إلى PNG؟**  
 ج: Large SVGs may consume significant memory; set appropriate DPI in `RasterizationOptions` and dispose of images after use.
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose  
+**آخر تحديث:** 2026-06-08  
+**تم الاختبار مع:** Aspose.Imaging for Java 24.10  
+**المؤلف:** Aspose  
 
 ### موارد إضافية
 - [توثيق Aspose.Imaging للـ Java](https://reference.aspose.com/imaging/java/)  

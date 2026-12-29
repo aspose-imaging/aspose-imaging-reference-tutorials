@@ -240,9 +240,9 @@ A: Voor zwart‑wit documenten biedt CCITT Group 4 hoge compressie. Voor kleur
 **Q: Heb ik een aparte licentie nodig voor elk formaat (TIFF, PNG, JPEG)?**  
 A: Nee. Eén enkele Aspose.Imaging‑licentie dekt alle ondersteunde beeldformaten.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-17  
+**Getest met:** Aspose.Imaging 24.11 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

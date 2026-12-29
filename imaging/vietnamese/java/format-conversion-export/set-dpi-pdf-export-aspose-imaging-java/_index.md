@@ -208,9 +208,9 @@ A: Tái sử dụng một đối tượng `PdfOptions` duy nhất, xử lý tệ
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-17  
+**Kiểm tra với:** Aspose.Imaging for Java 25.5  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

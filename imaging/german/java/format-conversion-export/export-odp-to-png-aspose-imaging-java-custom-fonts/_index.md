@@ -234,9 +234,9 @@ A: Durchstöbern Sie die offizielle [Aspose.Imaging Dokumentation](https://refer
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging für Java 25.5  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-28  
+**Getestet mit:** Aspose.Imaging für Java 25.5  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

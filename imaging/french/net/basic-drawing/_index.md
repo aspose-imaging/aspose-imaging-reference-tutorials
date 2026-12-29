@@ -77,6 +77,6 @@ R : Consultez les sous‑tutoriels détaillés listés ci‑dessus ou visitez 
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-09  
+**Testé avec :** Aspose.Imaging for .NET (latest release)  
+**Auteur :** Aspose  

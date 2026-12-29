@@ -311,9 +311,9 @@ A: Verify that your Maven or Gradle configuration includes the correct **aspose 
 
 Χρησιμοποιώντας αυτούς τους πόρους, μπορείτε να ενισχύσετε περαιτέρω την κατανόηση και την εφαρμογή του Aspose Imaging Java. Καλή προγραμματιστική!
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-10-18  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά μαθήματα
 

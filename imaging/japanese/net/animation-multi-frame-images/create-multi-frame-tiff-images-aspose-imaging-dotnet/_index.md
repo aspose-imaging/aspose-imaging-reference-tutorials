@@ -262,6 +262,6 @@ A: `TiffCompressions.CcittFax3` を `TiffCompressions.Lzw` または `TiffCompre
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**最終更新日:** 2026-02-09  
+**テスト環境:** Aspose.Imaging for .NET (latest stable version)  
+**作者:** Aspose

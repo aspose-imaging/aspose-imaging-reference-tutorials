@@ -257,9 +257,9 @@ A: 물론입니다. 이 라이브러리는 UI 종속성이 없으며 컨테이�
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-03  
+**테스트 환경:** Aspose.Imaging for Java 24.12  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

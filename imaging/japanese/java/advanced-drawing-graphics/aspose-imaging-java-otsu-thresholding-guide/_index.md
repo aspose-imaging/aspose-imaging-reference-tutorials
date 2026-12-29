@@ -254,9 +254,9 @@ A: [Aspose](https://purchase.aspose.com/buy) にアクセスしてライセン�
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-11-04  
+**テスト環境:** Aspose.Imaging 25.5 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

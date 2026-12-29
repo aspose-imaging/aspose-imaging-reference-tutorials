@@ -177,6 +177,6 @@ WebP 可提供更小的檔案大小，且視覺品質相當或更佳，從而加
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最後更新：** 2026-03-23  
+**測試環境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose

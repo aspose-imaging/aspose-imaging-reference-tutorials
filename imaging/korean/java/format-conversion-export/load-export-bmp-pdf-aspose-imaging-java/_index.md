@@ -233,9 +233,9 @@ A: AWS S3, Azure Blob Storage 등 클라우드 제공업체 SDK를 사용해 이
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-03  
+**테스트 환경:** Aspose.Imaging for Java 24.11  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

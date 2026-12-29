@@ -259,9 +259,9 @@ A: Bentuk kompleks mungkin memerlukan penyesuaian manual setelah pembuatan; API 
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-02  
+**Diuji Dengan:** Aspose.Imaging for Java 24.12  
+**Penulis:** Aspose  
 
 ## Sumber Daya
 

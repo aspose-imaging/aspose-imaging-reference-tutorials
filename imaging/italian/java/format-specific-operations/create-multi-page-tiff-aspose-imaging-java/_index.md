@@ -218,9 +218,9 @@ Per assistenza, visita il [Aspose Support Forum](https://forum.aspose.com/c/imag
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-07  
+**Testato con:** Aspose.Imaging 25.5 for Java  
+**Autore:** Aspose  
 
 ```xml
 <dependency>

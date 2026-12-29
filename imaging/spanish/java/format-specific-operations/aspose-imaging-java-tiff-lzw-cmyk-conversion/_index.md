@@ -287,9 +287,9 @@ R: Visita el [foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14) 
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Imaging for Java 23.10  
-**Author:** Aspose  
+**Última actualización:** 2026-08-16  
+**Probado con:** Aspose.Imaging for Java 23.10  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

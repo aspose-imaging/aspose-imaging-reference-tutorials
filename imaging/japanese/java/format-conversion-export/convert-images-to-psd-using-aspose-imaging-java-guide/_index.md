@@ -254,6 +254,6 @@ A7: バージョン 25.5（以降）で PSD バージョン 4 と RLE 圧縮
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-04-02  
+**テスト環境:** Aspose.Imaging 25.5 for Java  
+**作者:** Aspose  

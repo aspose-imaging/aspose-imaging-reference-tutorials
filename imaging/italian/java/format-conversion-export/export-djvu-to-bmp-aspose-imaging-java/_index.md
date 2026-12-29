@@ -243,9 +243,9 @@ R: La documentazione ufficiale di [Aspose.Imaging documentation](https://referen
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging 23.12 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-18  
+**Testato con:** Aspose.Imaging 23.12 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

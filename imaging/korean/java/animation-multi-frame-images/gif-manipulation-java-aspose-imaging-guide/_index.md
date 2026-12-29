@@ -218,9 +218,9 @@ A: 전체 API 레퍼런스와 추가 코드 샘플을 보려면 [Aspose.Imaging 
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-12-06  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

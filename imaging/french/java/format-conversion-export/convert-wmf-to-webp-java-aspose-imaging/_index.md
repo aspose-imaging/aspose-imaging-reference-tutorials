@@ -238,9 +238,9 @@ R : Non, Aspose.Imaging inclut un encodeur WebP natif, aucune dépendance exte
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-03  
+**Testé avec :** Aspose.Imaging 24.12 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

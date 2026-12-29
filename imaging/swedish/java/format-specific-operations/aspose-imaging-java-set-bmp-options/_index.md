@@ -244,9 +244,9 @@ A: Andra bibliotek finns, men Aspose.Imaging erbjuder omfattande formatstöd, st
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-06  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

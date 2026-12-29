@@ -258,9 +258,9 @@ Als Nächstes experimentieren Sie mit verschiedenen `WmfRasterizationOptions`‑
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-13  
+**Getestet mit:** Aspose.Imaging 24.12 for Java  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

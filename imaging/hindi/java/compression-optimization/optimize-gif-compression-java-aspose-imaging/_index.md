@@ -195,6 +195,6 @@ A5: हाँ, आप टिप्स और समस्या निवार�
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-20  
+**परीक्षित संस्करण:** Aspose.Imaging 25.5 for Java  
+**लेखक:** Aspose

@@ -203,6 +203,6 @@ A: Verifica las rutas de los archivos, asegura la versión correcta de la biblio
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Última actualización:** 2026-03-31  
+**Probado con:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  

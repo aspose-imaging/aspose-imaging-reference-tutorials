@@ -147,6 +147,6 @@ A: Ναι, το Aspose.Imaging διαχειρίζεται multi‑page TIFF κα
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-05-03  
+**Δοκιμάστηκε Με:** Aspose.Imaging for Java 24.12  
+**Συγγραφέας:** Aspose  

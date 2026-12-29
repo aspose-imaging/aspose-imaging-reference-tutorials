@@ -216,9 +216,9 @@ Utforska dessa länkar för att fördjupa din kunskap och få ut det mesta av As
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-27  
+**Testad med:** Aspose.Imaging 24.11 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

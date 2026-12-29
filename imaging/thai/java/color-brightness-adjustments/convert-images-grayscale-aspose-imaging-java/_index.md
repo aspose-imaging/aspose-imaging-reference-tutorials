@@ -173,6 +173,6 @@ A: ตรวจสอบหน้า [Aspose.Imaging releases page](https://rele
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-15  
+**ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
+**ผู้เขียน:** Aspose  

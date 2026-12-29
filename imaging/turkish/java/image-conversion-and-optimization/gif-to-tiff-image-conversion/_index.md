@@ -158,6 +158,6 @@ C: Evet, `TiffOptions` sınıfını kullanarak TIFF dönüşüm performansların
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-01-01  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  

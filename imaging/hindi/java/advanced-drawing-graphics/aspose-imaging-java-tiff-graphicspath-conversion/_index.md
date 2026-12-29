@@ -288,9 +288,9 @@ A: केवल आवश्यक फ्रेम लोड करें, ऑ�
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-18  
+**परीक्षित संस्करण:** Aspose.Imaging 25.5 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

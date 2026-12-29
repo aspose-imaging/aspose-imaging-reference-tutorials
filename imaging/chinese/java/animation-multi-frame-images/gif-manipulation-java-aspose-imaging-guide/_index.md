@@ -218,9 +218,9 @@ A: 请访问 [Aspose.Imaging Documentation](https://reference.aspose.com/imaging
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-12-06  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  
 
 ## 相关教程
 

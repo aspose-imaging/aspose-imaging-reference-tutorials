@@ -232,9 +232,9 @@ A: Kesinlikle—Spring, Apache Commons veya JavaFX gibi herhangi bir UI çerçev
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-11-04  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

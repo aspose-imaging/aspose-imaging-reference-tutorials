@@ -234,9 +234,9 @@ Az Aspose.Imaging for Java kihasználásával egyszerűsítheti a képkonverzió
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 24.9 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-09-07  
+**Tesztelve:** Aspose.Imaging 24.9 for Java  
+**Szerző:** Aspose
 
 ```xml
   <dependency>

@@ -276,9 +276,9 @@ try {
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Imaging for Java 23.10  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-16  
+**ทดสอบด้วย:** Aspose.Imaging for Java 23.10  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

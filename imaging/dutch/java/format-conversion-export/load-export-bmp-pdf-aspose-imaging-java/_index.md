@@ -229,9 +229,9 @@ Gebruik de SDK's van uw cloudprovider (bijv. AWS S3, Azure Blob Storage) om afbe
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-03  
+**Getest met:** Aspose.Imaging for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

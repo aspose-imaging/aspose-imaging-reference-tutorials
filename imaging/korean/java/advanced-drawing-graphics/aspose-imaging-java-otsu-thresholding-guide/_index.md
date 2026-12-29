@@ -254,9 +254,9 @@ A: [Aspose](https://purchase.aspose.com/buy)에서 라이선스 옵션을 확인
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-11-04  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

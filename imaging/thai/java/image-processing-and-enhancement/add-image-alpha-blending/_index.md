@@ -139,6 +139,6 @@ A5: มี คุณสามารถรับการทดลองใช้
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-01-09  
+**ทดสอบด้วย:** Aspose.Imaging for Java 24.11 (latest)  
+**ผู้เขียน:** Aspose  

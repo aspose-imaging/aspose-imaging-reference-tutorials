@@ -131,6 +131,6 @@ A: 您可造訪 Aspose.Imaging for Java 支援論壇 **[here](https://forum.aspo
 
 ---
 
-**Last Updated:** 2026-01-24  
-**Tested With:** Aspose.Imaging for Java 24.9  
-**Author:** Aspose  
+**最後更新：** 2026-01-24  
+**測試環境：** Aspose.Imaging for Java 24.9  
+**作者：** Aspose  

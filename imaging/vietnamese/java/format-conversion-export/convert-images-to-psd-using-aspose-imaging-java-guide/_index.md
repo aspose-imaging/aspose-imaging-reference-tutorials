@@ -255,6 +255,6 @@ A7: Phiên bản 25.5 (hoặc mới hơn) hỗ trợ đầy đủ PSD version�
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-02  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose  

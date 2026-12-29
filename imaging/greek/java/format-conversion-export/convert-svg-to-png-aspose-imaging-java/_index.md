@@ -284,9 +284,9 @@ A: Large SVGs may consume significant memory; set appropriate DPI in `Rasterizat
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-06-08  
+**Δοκιμάστηκε Με:** Aspose.Imaging for Java 24.10  
+**Συγγραφέας:** Aspose  
 
 ### Πρόσθετοι Πόροι
 - [Aspose.Imaging for Java Documentation](https://reference.aspose.com/imaging/java/)  

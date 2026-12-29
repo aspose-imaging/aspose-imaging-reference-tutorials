@@ -195,9 +195,9 @@ A: बिल्कुल – `save` कॉल करने से पहले �
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-01  
+**परीक्षित संस्करण:** Aspose.Imaging 25.5 for Java  
+**लेखक:** Aspose  
 
 **Resources**
 

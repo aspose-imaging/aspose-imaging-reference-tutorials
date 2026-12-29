@@ -308,9 +308,9 @@ A: Egy érvényes Aspose.Imaging licenc szükséges a korlátlan termelési beve
 **Q: Melyek a gyakori buktatók SVG‑PNG rasterizálásakor?**  
 A: Nagy SVG‑k jelentős memóriát fogyaszthatnak; állíts be megfelelő DPI‑t a `RasterizationOptions`‑ban, és a képek használata után szabadítsd fel őket.
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-08  
+**Tesztelve:** Aspose.Imaging for Java 24.10  
+**Szerző:** Aspose  
 
 ### További források
 - [Aspose.Imaging for Java dokumentáció](https://reference.aspose.com/imaging/java/)  

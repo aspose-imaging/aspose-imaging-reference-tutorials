@@ -264,6 +264,6 @@ A: Ναι, με σωστή διαχείριση πόρων μπορεί να χ�
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-04-02  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose  

@@ -231,9 +231,9 @@ A: はい。保存前に `WebPOptions.getMetadata().add(...)` を使用して EX
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**最終更新日:** 2026-06-23  
+**テスト環境:** Aspose.Imaging for Java 25.5  
+**作者:** Aspose  
 
 **Resources**  
 - [ドキュメント](https://reference.aspose.com/imaging/java/)  

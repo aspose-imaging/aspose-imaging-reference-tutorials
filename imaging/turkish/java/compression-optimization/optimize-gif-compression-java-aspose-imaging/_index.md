@@ -196,6 +196,6 @@ Bu rehberi izleyerek Aspose.Imaging for Java kullanarak **compress animated gif*
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-20  
+**Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
+**Yazar:** Aspose

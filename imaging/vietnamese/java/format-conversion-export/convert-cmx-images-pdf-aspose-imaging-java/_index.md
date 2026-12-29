@@ -242,9 +242,9 @@ A: Tham khảo tài liệu chính thức của Aspose.Imaging và các dự án 
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-08  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose  
 
 **Resources**
 

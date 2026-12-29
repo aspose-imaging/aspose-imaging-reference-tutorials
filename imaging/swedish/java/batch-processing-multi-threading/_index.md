@@ -148,9 +148,9 @@ A: Handledningen “Parallell bildbehandling i java med Aspose.Imaging : multi
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-12-18  
+**Testad med:** Aspose.Imaging 24.12 for Java  
+**Författare:** Aspose  
 
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());

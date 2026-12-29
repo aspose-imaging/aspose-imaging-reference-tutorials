@@ -218,9 +218,9 @@ A: Absoluut. Plaats de code‑fragment in een lus die een map scant en elke TIFF
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-17  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

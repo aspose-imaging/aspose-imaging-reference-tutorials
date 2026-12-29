@@ -121,6 +121,6 @@ A10: เวลาโหลดโดยทั่วไปอยู่ภายใ
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.Imaging 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-12  
+**ทดสอบด้วย:** Aspose.Imaging 24.12 for .NET  
+**ผู้เขียน:** Aspose  

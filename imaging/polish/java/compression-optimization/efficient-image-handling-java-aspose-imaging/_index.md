@@ -268,6 +268,6 @@ Dzięki temu kompleksowemu przewodnikowi jesteś dobrze przygotowany, aby rozpoc
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-18  
+**Testowano z:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

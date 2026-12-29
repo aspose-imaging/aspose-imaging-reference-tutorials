@@ -227,9 +227,9 @@ Mi a következő lépés? Kísérletezzen a `BmpOptions` különböző beállít
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-03  
+**Tesztelve:** Aspose.Imaging for Java 24.12  
+**Szerző:** Aspose  
 
 ## Erőforrások
 

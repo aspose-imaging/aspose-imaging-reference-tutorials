@@ -281,9 +281,9 @@ Begin vandaag nog met het beheren van je afbeeldingen met kleurprecisie via Aspo
 
 ---
 
-**Last updated:** 2026-12-18  
-**Tested with:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-18  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

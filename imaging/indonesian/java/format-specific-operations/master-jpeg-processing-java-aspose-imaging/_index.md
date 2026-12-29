@@ -175,9 +175,9 @@ J: Ya, Anda dapat memproses instance `Image` yang berbeda secara aman pada threa
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.Imaging 23.12 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-23  
+**Diuji Dengan:** Aspose.Imaging 23.12 for Java  
+**Penulis:** Aspose  
 
 ```xml
 <dependency>

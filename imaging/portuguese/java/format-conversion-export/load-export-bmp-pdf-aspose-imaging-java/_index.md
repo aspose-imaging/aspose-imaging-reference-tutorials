@@ -232,9 +232,9 @@ A: Use os SDKs do seu provedor de nuvem (por exemplo, AWS S3, Azure Blob Storage
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-07-03  
+**Testado com:** Aspose.Imaging for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

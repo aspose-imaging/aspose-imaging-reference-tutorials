@@ -133,6 +133,6 @@ In questo **java image processing tutorial** abbiamo dimostrato **come regolare 
 
 ---
 
-**Last Updated:** 2026-01-17  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-01-17  
+**Testato con:** Aspose.Imaging for Java 24.12  
+**Autore:** Aspose  

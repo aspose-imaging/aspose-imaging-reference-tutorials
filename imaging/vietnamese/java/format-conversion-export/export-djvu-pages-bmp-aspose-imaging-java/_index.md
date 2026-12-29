@@ -255,9 +255,9 @@ A: Tham khảo [Aspose.Imaging documentation](https://reference.aspose.com/imagi
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-18  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose
 
 ## Các Hướng Dẫn Liên Quan
 

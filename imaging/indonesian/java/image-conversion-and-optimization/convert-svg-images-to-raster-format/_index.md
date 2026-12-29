@@ -113,6 +113,6 @@ Kami telah membahas semua yang Anda perlukan untuk **membuat PNG dari SVG** meng
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-30  
+**Diuji Dengan:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose  

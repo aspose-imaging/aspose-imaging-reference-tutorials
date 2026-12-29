@@ -316,9 +316,9 @@ Využitím těchto zdrojů můžete dále rozšířit své znalosti a aplikaci A
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-18  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

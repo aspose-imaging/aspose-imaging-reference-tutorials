@@ -259,9 +259,9 @@ V tomto tutoriálu jsme ukázali, jak **java image conversion library** Aspose
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-03  
+**Testováno s:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

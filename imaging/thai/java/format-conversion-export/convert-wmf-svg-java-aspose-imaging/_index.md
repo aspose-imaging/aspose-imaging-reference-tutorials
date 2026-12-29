@@ -253,9 +253,9 @@ image.save("YOUR_OUTPUT_DIRECTORY/ConvertWMFMetaFileToSVG_out.svg", new SvgOptio
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-13  
+**ทดสอบด้วย:** Aspose.Imaging 24.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

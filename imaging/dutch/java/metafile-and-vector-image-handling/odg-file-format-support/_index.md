@@ -124,6 +124,6 @@ Door de bovenstaande stappen te volgen, heb je nu een betrouwbare manier om **od
 
 ---
 
-**Last Updated:** 2026-01-24  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-01-24  
+**Getest met:** Aspose.Imaging for Java 24.11  
+**Auteur:** Aspose  

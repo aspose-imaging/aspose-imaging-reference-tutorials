@@ -173,6 +173,6 @@ A: 정기적으로 [Aspose.Imaging releases page](https://releases.aspose.com/im
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-15  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose  

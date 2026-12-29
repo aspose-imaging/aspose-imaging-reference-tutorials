@@ -112,6 +112,6 @@ image.save("Your Document Directory" + "ConvertingSVGToRasterImages_out.png", pn
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-30  
+**ทดสอบด้วย:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

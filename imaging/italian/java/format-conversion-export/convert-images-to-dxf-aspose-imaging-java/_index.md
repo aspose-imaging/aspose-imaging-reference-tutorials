@@ -204,6 +204,6 @@ A: Assolutamente. Esplora proprietà aggiuntive di `DxfOptions` come `setExportL
 
 Inizia a implementare questi passaggi oggi e sblocca tutto il potenziale della conversione da immagine a DXF nei tuoi progetti Java!
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-02  
+**Testato con:** Aspose.Imaging for Java 25.5  
+**Autore:** Aspose  

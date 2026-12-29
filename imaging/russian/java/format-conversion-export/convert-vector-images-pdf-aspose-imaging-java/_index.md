@@ -296,9 +296,9 @@ Aspose.Imaging поддерживает **более 50 форматов вво�
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-29  
+**Тестировано с:** Aspose.Imaging 24.12 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

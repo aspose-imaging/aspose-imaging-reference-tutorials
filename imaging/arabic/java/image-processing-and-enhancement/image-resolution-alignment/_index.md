@@ -131,6 +131,6 @@ Aspose.Imaging for Java يدعم مجموعة واسعة من صيغ وأحجا�
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-01-14  
+**تم الاختبار مع:** Aspose.Imaging for Java 24.12  
+**المؤلف:** Aspose  

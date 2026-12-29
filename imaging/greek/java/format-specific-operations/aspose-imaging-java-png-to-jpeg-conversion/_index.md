@@ -267,9 +267,9 @@ You now have a complete, production‑ready workflow for **how to compress PNG**
 
 ---  
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-08-11  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

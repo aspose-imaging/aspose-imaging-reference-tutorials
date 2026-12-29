@@ -275,9 +275,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **hur man komprimerar
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-08  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

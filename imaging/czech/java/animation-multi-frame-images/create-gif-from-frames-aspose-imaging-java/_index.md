@@ -251,9 +251,9 @@ Po zvládnutí výše uvedených kroků můžete nyní **vytvořit gif z rámců
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-11-17  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

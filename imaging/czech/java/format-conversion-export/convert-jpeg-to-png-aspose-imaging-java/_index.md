@@ -264,6 +264,6 @@ A: Ano, při správném řízení zdrojů může zvládat rozsáhlé úlohy zpra
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-02  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  

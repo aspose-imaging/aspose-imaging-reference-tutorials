@@ -216,9 +216,9 @@ Prozkoumejte tyto odkazy, abyste prohloubili své znalosti a získali maximum z 
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-27  
+**Testováno s:** Aspose.Imaging 24.11 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

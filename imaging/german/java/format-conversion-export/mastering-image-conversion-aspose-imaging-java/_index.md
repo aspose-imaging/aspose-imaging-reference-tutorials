@@ -248,7 +248,7 @@ A: Keine feste Grenze, aber überwachen Sie den JVM‑Heap und erwägen Sie die 
 
 ---
 
-**Last Updated:** 2026-07-22  
+**Zuletzt aktualisiert:** 2026-07-22  
 **Getestet mit:** Aspose.Imaging 24.10 for Java  
 **Autor:** Aspose  
 

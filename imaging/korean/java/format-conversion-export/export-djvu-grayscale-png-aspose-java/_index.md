@@ -261,9 +261,9 @@ A: 물론입니다. 샘플 코드를 `for` 루프에 감싸거나 병렬 스트�
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-13  
+**테스트 환경:** Aspose.Imaging for Java 25.5  
+**작성자:** Aspose  
 
 ## Related Tutorials
 

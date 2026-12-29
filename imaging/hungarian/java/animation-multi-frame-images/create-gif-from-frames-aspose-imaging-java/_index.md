@@ -250,9 +250,9 @@ A: Teljes mértékben – csak bölcsen kezelje a memóriát, és időben dobja 
 
 A fenti lépések elsajátításával most már **create gif from frames** hatékonyan tudja végrehajtani, és beépítheti az animált GIF generálást bármely Java‑alapú megoldásba.
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-11-17  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

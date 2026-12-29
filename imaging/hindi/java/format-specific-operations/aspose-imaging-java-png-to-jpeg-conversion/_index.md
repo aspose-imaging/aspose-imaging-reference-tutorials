@@ -267,9 +267,9 @@ Aspose.Imaging इमेज को स्ट्रीमिंग फ़ैश�
 
 ---  
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-11  
+**परीक्षित संस्करण:** Aspose.Imaging 25.5 for Java  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

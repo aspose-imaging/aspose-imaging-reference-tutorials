@@ -123,6 +123,6 @@ A5: Да, существуют альтернативы, такие как вс�
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-01-01  
+**Тестировано с:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose

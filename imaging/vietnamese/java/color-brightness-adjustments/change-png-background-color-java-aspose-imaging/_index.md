@@ -215,6 +215,6 @@ A: The [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) offers assi
 
 ---
 
-**Last Updated:** 2026-03-04  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-04  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose  

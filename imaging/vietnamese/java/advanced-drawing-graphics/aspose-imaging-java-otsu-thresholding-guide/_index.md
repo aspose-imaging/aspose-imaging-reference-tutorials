@@ -253,9 +253,9 @@ A: Truy cập [Aspose](https://purchase.aspose.com/buy) để khám phá các t�
 - **Free trial & temporary license**: Thử Aspose Imaging với bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời tại [Aspose Licensing](https://purchase.aspose.com/temporary-license/).  
 - **Support**: Đặt câu hỏi trên [Aspose support forum](https://forum.aspose.com/c/imaging/14).
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-11-04  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

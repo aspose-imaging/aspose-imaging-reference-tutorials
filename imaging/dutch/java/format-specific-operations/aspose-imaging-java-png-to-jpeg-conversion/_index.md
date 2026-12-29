@@ -267,9 +267,9 @@ Je beschikt nu over een volledige, productie‑klare workflow voor **how to comp
 
 ---  
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-11  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -236,6 +236,6 @@ Seguindo este guia abrangente, você está agora apto a lidar eficientemente com
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose Imaging 25.5 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-04-05  
+**Testado com:** Aspose Imaging 25.5 for Java  
+**Autor:** Aspose  

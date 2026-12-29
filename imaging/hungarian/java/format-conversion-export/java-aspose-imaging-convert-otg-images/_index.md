@@ -238,9 +238,9 @@ Most már rendelkezésedre áll egy teljes, termelés‑kész munkafolyamat a **
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-28  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose  
 
 **Erőforrások**
 - [Dokumentáció](https://reference.aspose.com/imaging/java/)

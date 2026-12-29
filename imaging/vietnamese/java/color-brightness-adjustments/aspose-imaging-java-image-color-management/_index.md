@@ -281,9 +281,9 @@ Bắt đầu quản lý ảnh của bạn với độ chính xác màu ngay hôm
 
 ---
 
-**Last updated:** 2026-12-18  
-**Tested with:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-12-18  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

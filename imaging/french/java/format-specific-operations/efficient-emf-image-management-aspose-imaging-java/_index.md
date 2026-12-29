@@ -203,9 +203,9 @@ A : Aspose.Imaging peut gérer des fichiers EMF de plusieurs centaines de page
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.Imaging 24.10 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-09-13  
+**Testé avec :** Aspose.Imaging 24.10 for Java  
+**Auteur :** Aspose  
 
 ```text
 // Direct answer (40‑70 words):

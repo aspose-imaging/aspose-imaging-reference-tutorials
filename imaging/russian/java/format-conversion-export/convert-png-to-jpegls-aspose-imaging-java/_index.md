@@ -236,6 +236,6 @@ finally {
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose Imaging 25.5 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-05  
+**Тестировано с:** Aspose Imaging 25.5 for Java  
+**Автор:** Aspose  

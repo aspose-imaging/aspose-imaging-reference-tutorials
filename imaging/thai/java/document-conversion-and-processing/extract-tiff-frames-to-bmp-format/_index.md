@@ -147,6 +147,6 @@ A9: ใส่โค้ดข้างต้นในลูปที่วนผ�
 ### Q10: ต้องการไลเซนส์แบบใดสำหรับการใช้งานเชิงพาณิชย์?
 A10: จำเป็นต้องมีไลเซนส์ Aspose.Imaging for Java แบบชำระเงินสำหรับการใช้งานในผลิตภัณฑ์ ไลเซนส์ทดลองชั่วคราวสามารถใช้ได้ในระหว่างการพัฒนา  
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-03  
+**ทดสอบด้วย:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

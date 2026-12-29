@@ -148,6 +148,6 @@ A9: Yukarıdaki kodu, bir dizindeki `File` nesneleri üzerinde dönen bir döng�
 ### Q10: Ticari dağıtım için hangi lisansa ihtiyacım var?
 A10: Üretim kullanımı için ücretli bir Aspose.Imaging for Java lisansı gereklidir. Geliştirme sırasında geçici bir deneme lisansı kullanılabilir.
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-03  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose  

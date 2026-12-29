@@ -252,9 +252,9 @@ A: Assolutamente – la libreria supporta oltre 50 formati di output, inclusi JP
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-18  
+**Testato con:** Aspose.Imaging 24.12 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

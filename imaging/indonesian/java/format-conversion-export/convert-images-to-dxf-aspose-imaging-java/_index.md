@@ -206,8 +206,8 @@ Mulailah menerapkan langkah-langkah ini hari ini dan buka potensi penuh konversi
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-02  
+**Diuji Dengan:** Aspose.Imaging for Java 25.5  
+**Penulis:** Aspose  
 
 ---

@@ -238,9 +238,9 @@ Genom att utnyttja Aspose.Imaging för Java kan du effektivisera bildkonverterin
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 24.9 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-07  
+**Testad med:** Aspose.Imaging 24.9 for Java  
+**Författare:** Aspose
 
 ```xml
   <dependency>

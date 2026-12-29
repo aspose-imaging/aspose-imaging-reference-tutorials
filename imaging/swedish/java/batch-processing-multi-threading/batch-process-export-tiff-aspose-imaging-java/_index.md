@@ -229,9 +229,9 @@ A: Besök [support forum](https://forum.aspose.com/c/imaging/14) för gemenskaps
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-12  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose
 
 ## Related Tutorials
 

@@ -233,9 +233,9 @@ C: PNG'yi 32‑bit BMP'ye dönüştürün; alfa kanalı korunur ve yarı şeffaf
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-22  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 24.10  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

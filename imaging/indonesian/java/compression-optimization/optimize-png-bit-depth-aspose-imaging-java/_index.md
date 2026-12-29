@@ -191,6 +191,6 @@ Pastikan gambar disimpan ke lokasi yang diharapkan dan Anda membuka file yang ba
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-23  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose  

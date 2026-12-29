@@ -110,6 +110,6 @@ A5: Ja, Aspose.Imaging für Java unterstützt eine Vielzahl von Bildformaten, da
 
 ---
 
-**Last Updated:** 2026-01-04  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-01-04  
+**Getestet mit:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

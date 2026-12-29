@@ -238,9 +238,9 @@ Door gebruik te maken van Aspose.Imaging voor Java kun je afbeeldingsconversiewo
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 24.9 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-07  
+**Getest met:** Aspose.Imaging 24.9 for Java  
+**Auteur:** Aspose
 
 ```xml
   <dependency>

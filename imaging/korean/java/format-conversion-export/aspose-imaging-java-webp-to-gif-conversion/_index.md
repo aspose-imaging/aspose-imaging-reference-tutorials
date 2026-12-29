@@ -222,6 +222,6 @@ A: 예, 라이브러리는 애니메이션 WebP를 처리하고 각 프레임을
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose  

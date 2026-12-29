@@ -255,9 +255,9 @@ Med dessa resurser till ditt förfogande är du nu rustad att effektivt extraher
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-27  
+**Testad med:** Aspose.Imaging for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

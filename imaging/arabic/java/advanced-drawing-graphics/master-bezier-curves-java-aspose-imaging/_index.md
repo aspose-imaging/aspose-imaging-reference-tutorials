@@ -261,9 +261,9 @@ image.save();
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-12-23  
+**تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

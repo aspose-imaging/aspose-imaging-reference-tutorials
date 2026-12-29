@@ -172,9 +172,9 @@ A: Μια δωρεάν δοκιμή είναι διαθέσιμη· ωστόσο
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-03-23  
+**Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Πόροι
 

@@ -221,6 +221,6 @@ Je hebt nu een volledige **java-afbeeldingsverwerkingstutorial** die laat zien h
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-20  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose  

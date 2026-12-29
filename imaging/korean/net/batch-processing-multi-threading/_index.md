@@ -68,6 +68,6 @@ A: 임시 라이선스는 멀티스레딩에 대한 기능적 제한을 두지 �
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-12  
+**테스트 환경:** Aspose.Imaging 24.11 for .NET  
+**작성자:** Aspose  

@@ -265,6 +265,6 @@ A: Replace `TiffCompressions.CcittFax3` with `TiffCompressions.Lzw` or `TiffComp
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-02-09  
+**ทดสอบด้วย:** Aspose.Imaging for .NET (latest stable version)  
+**ผู้เขียน:** Aspose

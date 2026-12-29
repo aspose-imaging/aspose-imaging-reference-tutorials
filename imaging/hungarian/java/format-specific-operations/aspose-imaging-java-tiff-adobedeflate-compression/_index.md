@@ -215,9 +215,9 @@ Fedezd fel ezeket a linkeket, hogy mélyebb tudást szerezz, és a legtöbbet ho
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-27  
+**Tesztelve:** Aspose.Imaging 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

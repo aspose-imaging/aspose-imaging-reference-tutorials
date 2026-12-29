@@ -280,9 +280,9 @@ A: Gunakan parallel streams, daur ulang objek `Image` dengan try‑with‑resour
 
 Mulailah mengelola gambar Anda dengan presisi warna hari ini menggunakan Aspose.Imaging untuk Java!
 
-**Last updated:** 2026-12-18  
-**Tested with:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-18  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

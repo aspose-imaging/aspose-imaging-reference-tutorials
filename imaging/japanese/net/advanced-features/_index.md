@@ -60,9 +60,9 @@ A: Aspose.Imaging が提供する `Resize`、`Compress`、`Crop` 操作を使用
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose  
+**最終更新日:** 2026-02-06  
+**テスト環境:** Aspose.Imaging for .NET (latest release)  
+**作者:** Aspose  
 
 ## 高度機能チュートリアル
 ### [Aspose.Imaging for .NET でオリジナルオプションを取得する](./get-original-options/)

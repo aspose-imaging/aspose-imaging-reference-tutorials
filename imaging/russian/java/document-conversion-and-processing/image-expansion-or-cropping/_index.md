@@ -127,6 +127,6 @@ A: Да, вы можете изучить библиотеку с бесплат
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-03  
+**Тестировано с:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Автор:** Aspose  

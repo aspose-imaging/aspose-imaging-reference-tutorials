@@ -217,6 +217,6 @@ Grâce à ce guide, vous êtes prêt à charger, redimensionner et enregistrer d
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-23  
+**Testé avec :** Aspose.Imaging 25.5 for Java  
+**Auteur :** Aspose

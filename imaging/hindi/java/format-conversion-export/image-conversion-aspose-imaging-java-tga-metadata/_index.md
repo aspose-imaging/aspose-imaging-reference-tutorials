@@ -274,9 +274,9 @@ TGA में रूपांतरण प्रत्येक पिक्स�
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-18  
+**परीक्षित संस्करण:** Aspose.Imaging for Java 25.5  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

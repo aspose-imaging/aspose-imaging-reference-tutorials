@@ -231,9 +231,9 @@ A: Az Aspose.Imaging for Java támogatja a JDK 8‑tól a JDK 21‑ig terjed
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-07-22  
+**Tesztelve:** Aspose.Imaging 24.12 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

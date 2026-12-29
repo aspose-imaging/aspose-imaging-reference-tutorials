@@ -134,6 +134,6 @@ For deeper details, explore the official docs: [Aspose.Imaging for Java document
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-01-09  
+**Δοκιμάστηκε Με:** Aspose.Imaging for Java 24.12  
+**Συγγραφέας:** Aspose  

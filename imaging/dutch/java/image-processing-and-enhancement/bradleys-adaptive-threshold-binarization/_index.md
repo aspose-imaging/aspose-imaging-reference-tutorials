@@ -119,6 +119,6 @@ Voor diepgaandere verkenningen van beeldmanipulatie, bekijk de officiële docume
 
 ---
 
-**Last Updated:** 2026-01-09  
+**Laatst bijgewerkt:** 2026-01-09  
 **Getest met:** Aspose.Imaging for Java 24.12 (laatste versie op het moment van schrijven)  
 **Auteur:** Aspose  

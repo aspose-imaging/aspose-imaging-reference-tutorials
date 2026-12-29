@@ -258,9 +258,9 @@ A: 래스터 형식은 본질적으로 벡터 데이터를 버리지만, TIFF에
 **Q: 자세한 API 문서는 어디서 찾을 수 있나요?**  
 A: 공식 [documentation](https://reference.aspose.com/imaging/java/)에서 포괄적인 클래스 레퍼런스와 예제를 확인하십시오. [Reference Guide](https://reference.aspose.com/imaging/java/)에서도 심층적인 내용을 제공합니다.
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-29  
+**테스트 환경:** Aspose.Imaging 24.12 for Java  
+**작성자:** Aspose
 
 ```java
 // Example: Convert to PNG

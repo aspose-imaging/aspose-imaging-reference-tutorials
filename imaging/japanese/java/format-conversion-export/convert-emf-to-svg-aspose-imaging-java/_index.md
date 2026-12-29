@@ -195,6 +195,6 @@ A: ファイルパスを確認し、正しいライブラリバージョンを�
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**最終更新日:** 2026-03-31  
+**テスト環境:** Aspose.Imaging for Java 25.5  
+**作者:** Aspose  

@@ -182,9 +182,9 @@ A: Ja—ladda TIFF‑filen, iterera genom dess ramar, lägg till varje i en `Gif
 **Q: Stöder biblioteket streaming‑utdata för stora bilder?**  
 A: Ja, du kan spara till en `OutputStream` för att undvika att ladda hela filen i minnet, vilket är idealiskt för molntjänster.
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-04  
+**Testad med:** Aspose.Imaging for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

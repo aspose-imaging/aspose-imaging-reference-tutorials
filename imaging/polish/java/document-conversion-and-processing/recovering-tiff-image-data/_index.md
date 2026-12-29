@@ -173,9 +173,9 @@ Recovering TIFF image data is essential for anyone managing high‑resolution or
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-18  
+**Testowano z:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

@@ -201,6 +201,6 @@ A: Verifiera filsökvägar, säkerställ att rätt biblioteksversion används oc
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-31  
+**Testad med:** Aspose.Imaging for Java 25.5  
+**Författare:** Aspose  

@@ -246,9 +246,9 @@ Nếu bạn cần trợ giúp, hãy truy cập [Aspose Support Forum](https://fo
 
 ---  
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-03  
+**Kiểm tra với:** Aspose.Imaging 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 - [Chuyển đổi WebP sang GIF trong Java với Aspose.Imaging: Hướng dẫn từng bước](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)

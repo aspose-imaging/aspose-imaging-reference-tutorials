@@ -275,9 +275,9 @@ Doufáme, že vám tento průvodce umožní efektivně využívat Aspose.Imaging
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-18  
+**Testováno s:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

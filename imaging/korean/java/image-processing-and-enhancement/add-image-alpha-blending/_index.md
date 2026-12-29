@@ -140,6 +140,6 @@ Aspose.Imaging for Java를 사용한 PNG 이미지 블렌딩은 간단하면서�
 
 ---
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-09  
+**테스트 환경:** Aspose.Imaging for Java 24.11 (latest)  
+**작성자:** Aspose  

@@ -179,6 +179,6 @@ Probeer deze stappen in je volgende project om te zien hoe Aspose.Imaging Java j
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-23  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose

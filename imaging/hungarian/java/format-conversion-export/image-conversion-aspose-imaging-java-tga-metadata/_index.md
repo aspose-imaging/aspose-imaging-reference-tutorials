@@ -274,9 +274,9 @@ Reméljük, ez az útmutató felhatalmaz arra, hogy hatékonyan használd az Asp
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-18  
+**Tesztelve:** Aspose.Imaging for Java 25.5  
+**Szerző:** Aspose  
 
 ## Kapcsolódó bemutatók
 

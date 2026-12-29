@@ -207,9 +207,9 @@ A: Tek bir `PdfOptions` nesnesini yeniden kullanın, dosyaları paralel akışla
 - **Geçici Lisans:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-17  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 25.5  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

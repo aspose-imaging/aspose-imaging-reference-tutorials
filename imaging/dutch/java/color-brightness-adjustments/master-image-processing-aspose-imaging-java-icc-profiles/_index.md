@@ -206,6 +206,6 @@ Verken deze bronnen om je kennis te verdiepen en je toolbox voor beeldverwerking
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-07  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose

@@ -255,6 +255,6 @@ La versione 25.5 (o successiva) supporta pienamente la versione 4 di PSD con
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-02  
+**Testato con:** Aspose.Imaging 25.5 for Java  
+**Autore:** Aspose  

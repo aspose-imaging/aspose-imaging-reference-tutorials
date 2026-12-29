@@ -225,6 +225,6 @@ A: Ja, biblioteket kan hantera animerade WebP och konvertera varje ram till en a
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-26  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose  

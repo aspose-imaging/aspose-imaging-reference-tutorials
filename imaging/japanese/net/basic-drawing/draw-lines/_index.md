@@ -143,6 +143,6 @@ Aspose.Imaging for .NET を使用したライン描画は、このステップ�
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Imaging 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-02-14  
+**テスト環境:** Aspose.Imaging 24.11 for .NET  
+**作者:** Aspose

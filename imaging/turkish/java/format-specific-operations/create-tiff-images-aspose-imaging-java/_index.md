@@ -266,9 +266,9 @@ Artık Aspose.Imaging kullanarak **Java'da TIFF oluşturma** konusunda eksiksiz,
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-13  
+**Test Edilen Versiyon:** Aspose.Imaging 24.12 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

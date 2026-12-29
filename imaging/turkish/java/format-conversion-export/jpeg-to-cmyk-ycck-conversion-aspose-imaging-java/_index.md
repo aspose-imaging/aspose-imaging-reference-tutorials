@@ -259,9 +259,9 @@ Bu öğreticide **java image conversion library** Aspose.Imaging for Java'in J
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-03  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 24.12  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

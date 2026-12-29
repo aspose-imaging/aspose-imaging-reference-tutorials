@@ -208,9 +208,9 @@ En suivant ce guide, vous disposez maintenant d’une base solide pour **charger
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-06  
+**Testé avec :** Aspose.Imaging 25.5 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

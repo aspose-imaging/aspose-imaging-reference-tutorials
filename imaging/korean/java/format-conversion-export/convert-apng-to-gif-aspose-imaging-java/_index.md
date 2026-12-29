@@ -198,6 +198,6 @@ A: Visit the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) for c
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose  

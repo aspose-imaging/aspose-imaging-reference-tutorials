@@ -262,9 +262,9 @@ Nu har du allt du behöver för att övervaka bildladdnings‑ och sparningsfram
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-29  
+**Testad med:** Aspose.Imaging 25.5 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

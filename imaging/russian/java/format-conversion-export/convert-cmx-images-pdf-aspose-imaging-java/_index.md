@@ -242,9 +242,9 @@ A: Ознакомьтесь с официальной документацией
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-08  
+**Тестировано с:** Aspose.Imaging 25.5 for Java  
+**Автор:** Aspose  
 
 **Resources**
 

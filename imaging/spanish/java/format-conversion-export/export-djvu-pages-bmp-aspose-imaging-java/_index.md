@@ -257,9 +257,9 @@ A: Visite la [documentación de Aspose.Imaging](https://reference.aspose.com/ima
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-06-18  
+**Probado con:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

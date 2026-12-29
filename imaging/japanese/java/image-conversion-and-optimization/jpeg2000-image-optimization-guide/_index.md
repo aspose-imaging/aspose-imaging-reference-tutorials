@@ -145,8 +145,8 @@ Aspose.Imaging for Java は、メモリ効率が高く高品質な **create JP2 
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest release)  
-**Author:** Aspose  
+**最終更新日:** 2026-01-01  
+**テスト環境:** Aspose.Imaging for Java 24.11 (latest release)  
+**作者:** Aspose  
 
 ---

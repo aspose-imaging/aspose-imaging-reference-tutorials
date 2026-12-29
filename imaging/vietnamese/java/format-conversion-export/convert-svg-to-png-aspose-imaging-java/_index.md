@@ -301,9 +301,9 @@ A: Cần một giấy phép Aspose.Imaging hợp lệ cho các triển khai sả
 **Q: Những khó khăn thường gặp khi rasterize SVG sang PNG là gì?**  
 A: Các SVG lớn có thể tiêu tốn nhiều bộ nhớ; đặt DPI phù hợp trong `RasterizationOptions` và giải phóng ảnh sau khi sử dụng.
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-08  
+**Kiểm tra với:** Aspose.Imaging for Java 24.10  
+**Tác giả:** Aspose  
 
 ### Tài nguyên bổ sung
 - [Tài liệu Aspose.Imaging cho Java](https://reference.aspose.com/imaging/java/)  

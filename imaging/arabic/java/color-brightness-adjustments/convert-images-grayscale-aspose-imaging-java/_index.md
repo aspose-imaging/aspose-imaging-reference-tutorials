@@ -188,6 +188,6 @@ rasterCachedImage.save(outputDir + "Grayscaling_out.jpg");
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-15  
+**تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
+**المؤلف:** Aspose  

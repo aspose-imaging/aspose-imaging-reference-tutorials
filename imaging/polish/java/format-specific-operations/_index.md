@@ -241,9 +241,9 @@ A: Dla dokumentów czarno‑białych rekomendowany jest CCITT Group 4, który 
 **Q: Czy potrzebna jest oddzielna licencja dla każdego formatu (TIFF, PNG, JPEG)?**  
 A: Nie. Jedna licencja Aspose.Imaging obejmuje wszystkie obsługiwane formaty obrazów.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-17  
+**Testowano z:** Aspose.Imaging 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

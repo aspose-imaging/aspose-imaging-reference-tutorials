@@ -250,9 +250,9 @@ A: No hay un límite estricto, pero monitoree el heap de la JVM y considere proc
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging 24.10 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-07-22  
+**Probado con:** Aspose.Imaging 24.10 for Java  
+**Autor:** Aspose  
 
 ## Tutoriales Relacionados
 

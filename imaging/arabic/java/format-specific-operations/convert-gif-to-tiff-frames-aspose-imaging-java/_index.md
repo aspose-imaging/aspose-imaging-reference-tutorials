@@ -238,9 +238,9 @@ public class GifToTiffConverter {
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 24.9 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-07  
+**تم الاختبار مع:** Aspose.Imaging 24.9 for Java  
+**المؤلف:** Aspose
 
 ```xml
   <dependency>

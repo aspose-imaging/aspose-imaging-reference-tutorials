@@ -61,9 +61,9 @@ A: Use the `Resize`, `Compress`, and `Crop` operations provided by Aspose.Imagin
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-06  
+**테스트 환경:** Aspose.Imaging for .NET (latest release)  
+**작성자:** Aspose  
 
 ## Advanced Features Tutorials
 ### [Aspose.Imaging for .NET에서 원본 옵션 가져오기](./get-original-options/)

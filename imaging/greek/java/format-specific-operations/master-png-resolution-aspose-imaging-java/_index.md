@@ -295,9 +295,9 @@ A: The library is thread‑safe; you can process dozens concurrently, limited on
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-10-03  
+**Δοκιμάστηκε Με:** Aspose.Imaging 24.12 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

@@ -264,6 +264,6 @@ A: Ya, dengan manajemen sumber daya yang tepat, dapat menangani tugas pemrosesan
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-02  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose  

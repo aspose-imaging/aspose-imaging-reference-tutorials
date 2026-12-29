@@ -112,6 +112,6 @@ A4: Możesz odwiedzić [forum Aspose.Imaging for Java](https://forum.aspose.com/
 **Q5: Czy Aspose.Imaging for Java obsługuje inne formaty obrazów poza TIFF?**  
 A5: Tak, Aspose.Imaging for Java obsługuje szeroką gamę formatów obrazów, w tym JPEG, PNG, BMP i inne.
 
-**Last Updated:** 2026-01-04  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-01-04  
+**Testowano z:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

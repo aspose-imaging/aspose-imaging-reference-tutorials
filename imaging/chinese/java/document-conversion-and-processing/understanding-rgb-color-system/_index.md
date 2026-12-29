@@ -136,9 +136,9 @@ A5: 您可以访问 Aspose.Imaging 论坛获取支持和帮助 [here](https://fo
 **Q5: Aspose.Imaging for Java 的临时许可证是否有任何限制？**  
 A5: 临时许可证仅用于评估目的，可能会有一些限制。建议在项目中获取商业许可证，以获得完整功能。
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-06-28  
+**测试环境：** Aspose.Imaging for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 

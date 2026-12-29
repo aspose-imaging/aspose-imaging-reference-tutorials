@@ -203,6 +203,6 @@ A: Zweryfikuj ścieżki plików, upewnij się, że używasz właściwej wersji b
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-31  
+**Testowano z:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  

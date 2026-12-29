@@ -171,6 +171,6 @@ A: Oficiální [Aspose.Imaging Java Reference](https://reference.aspose.com/imag
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-18  
+**Testováno s:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  

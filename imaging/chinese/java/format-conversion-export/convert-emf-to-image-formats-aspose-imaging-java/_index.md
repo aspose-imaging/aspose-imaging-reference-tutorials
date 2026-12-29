@@ -260,9 +260,9 @@ A6: 使用 `JpegOptions` 设置 `quality` 属性（例如 75），并在支持�
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-03-31  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  
 
 **Resources**
 

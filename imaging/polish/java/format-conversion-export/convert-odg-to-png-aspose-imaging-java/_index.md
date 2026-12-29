@@ -205,6 +205,6 @@ A: Kod został przetestowany z Aspose.Imaging for Java 25.5.
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-05  
+**Testowano z:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  

@@ -92,6 +92,6 @@ A: Placená licence Aspose.Imaging odstraňuje omezení evaluace a poskytuje pln
 
 ---
 
-**Last Updated:** 2026-01-04  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-01-04  
+**Testováno s:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  

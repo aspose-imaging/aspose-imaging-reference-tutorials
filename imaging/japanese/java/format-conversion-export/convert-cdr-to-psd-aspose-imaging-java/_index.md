@@ -209,6 +209,6 @@ Aspose.Imaging for Java でベクトル画像処理の新たな可能性を切�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-03-26  
+**テスト環境:** Aspose.Imaging 25.5 for Java  
+**作者:** Aspose

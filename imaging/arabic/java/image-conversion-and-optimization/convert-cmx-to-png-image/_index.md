@@ -126,6 +126,6 @@ A: تشمل السيناريوهات النموذجية إنشاء رسومات 
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2025-12-30  
+**تم الاختبار مع:** Aspose.Imaging for Java 24.12  
+**المؤلف:** Aspose  

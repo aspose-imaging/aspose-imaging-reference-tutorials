@@ -233,9 +233,9 @@ Ora disponi di una ricetta completa e pronta per la produzione per **convertire 
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-23  
+**Testato con:** Aspose.Imaging for Java 25.5  
+**Autore:** Aspose  
 
 **Risorse**  
 - [Documentation](https://reference.aspose.com/imaging/java/)  

@@ -125,6 +125,6 @@ A: มี คุณสามารถสำรวจไลบรารีด้�
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-03  
+**ทดสอบด้วย:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

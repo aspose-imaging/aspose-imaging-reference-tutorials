@@ -139,6 +139,6 @@ En este tutorial, hemos explorado el **aspose imaging bigtiff example** de princ
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose  
+**Última actualización:** 2026-02-06  
+**Probado con:** Aspose.Imaging for .NET (latest release)  
+**Autor:** Aspose  

@@ -228,9 +228,9 @@ A: हाँ। ट्रायल संस्करण 30 दिन के �
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-28  
+**परीक्षित संस्करण:** Aspose.Imaging 25.5 for Java  
+**लेखक:** Aspose  
 
 **Resources**
 - [Documentation](https://reference.aspose.com/imaging/java/)

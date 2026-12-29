@@ -288,9 +288,9 @@ A: Absoluut—voeg gewoon de Maven/Gradle‑dependency toe en injecteer de conve
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-28  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

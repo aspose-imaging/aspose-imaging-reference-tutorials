@@ -222,9 +222,9 @@ DjvuImage — объект верхнего уровня, представляю
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-08  
+**Тестировано с:** Aspose.Imaging 25.5 for Java  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

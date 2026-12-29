@@ -257,9 +257,9 @@ Commencez à dessiner ces courbes dès aujourd'hui et améliorez vos projets Jav
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-23  
+**Testé avec :** Aspose.Imaging 25.5 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

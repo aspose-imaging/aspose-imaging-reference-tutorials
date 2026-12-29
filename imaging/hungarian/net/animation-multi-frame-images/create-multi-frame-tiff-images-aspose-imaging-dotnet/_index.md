@@ -260,6 +260,6 @@ Ez az oktatóanyag bemutatta a **convert JPEG to TIFF** folyamatának alapvető 
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-02-09  
+**Tesztelve:** Aspose.Imaging for .NET (latest stable version)  
+**Szerző:** Aspose

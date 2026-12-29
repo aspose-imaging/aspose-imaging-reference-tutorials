@@ -263,9 +263,9 @@ A: Látogassa meg az [Aspose.Imaging fórumot](https://forum.aspose.com/c/imagin
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-08  
+**Tesztelve:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

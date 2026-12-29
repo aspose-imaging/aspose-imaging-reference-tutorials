@@ -231,9 +231,9 @@ Kolejne kroki? Eksperymentuj z różnymi konfiguracjami w `BmpOptions` i odkrywa
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-03  
+**Testowano z:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  
 
 ## Zasoby
 

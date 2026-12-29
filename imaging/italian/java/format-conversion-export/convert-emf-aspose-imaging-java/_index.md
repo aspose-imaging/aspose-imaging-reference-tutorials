@@ -260,9 +260,9 @@ A: Visita la documentazione ufficiale [documentation](https://reference.aspose.c
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-29  
+**Testato con:** Aspose.Imaging 24.12 for Java  
+**Autore:** Aspose
 
 ```java
 // Example: Convert to PNG

@@ -145,6 +145,6 @@ Om du stöter på problem eller har frågor, tveka inte att besöka [Aspose.Imag
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-02-06  
+**Testad med:** Aspose.Imaging for .NET (latest release)  
+**Författare:** Aspose

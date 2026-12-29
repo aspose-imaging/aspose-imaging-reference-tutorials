@@ -232,9 +232,9 @@ Du har nu ett komplett, produktionsklart recept för **convert images to WebP** 
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-23  
+**Testad med:** Aspose.Imaging for Java 25.5  
+**Författare:** Aspose  
 
 **Resurser**  
 - [Dokumentation](https://reference.aspose.com/imaging/java/)  

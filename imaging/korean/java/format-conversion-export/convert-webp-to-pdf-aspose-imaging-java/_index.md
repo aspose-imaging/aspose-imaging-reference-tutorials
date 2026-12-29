@@ -262,9 +262,9 @@ A: 물론입니다. `PdfDocumentInfo`를 사용하면 주제, 키워드, 생성 
 
 ---  
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-03  
+**테스트 환경:** Aspose.Imaging 24.12 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

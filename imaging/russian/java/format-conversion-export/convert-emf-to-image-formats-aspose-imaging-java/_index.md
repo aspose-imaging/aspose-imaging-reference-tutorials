@@ -272,9 +272,9 @@ A6: Используйте `JpegOptions` для установки свойст�
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-31  
+**Тестировано с:** Aspose.Imaging 25.5 for Java  
+**Автор:** Aspose  
 
 **Resources**
 

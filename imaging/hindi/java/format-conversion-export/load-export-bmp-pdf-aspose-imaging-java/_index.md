@@ -232,9 +232,9 @@ A: अपने क्लाउड प्रोवाइडर (जैसे AWS
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-03  
+**परीक्षित संस्करण:** Aspose.Imaging for Java 24.11  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

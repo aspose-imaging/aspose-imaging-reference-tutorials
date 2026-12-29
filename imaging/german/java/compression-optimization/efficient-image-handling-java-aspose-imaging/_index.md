@@ -268,6 +268,6 @@ Mit diesem umfassenden Leitfaden sind Sie gut gerüstet, um Aspose.Imaging in Ih
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-03-18  
+**Getestet mit:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

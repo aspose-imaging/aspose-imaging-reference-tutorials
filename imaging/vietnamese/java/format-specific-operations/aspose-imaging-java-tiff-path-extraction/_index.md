@@ -258,9 +258,9 @@ A: Các hình dạng phức tạp có thể cần điều chỉnh thủ công sa
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-09-02  
+**Kiểm tra với:** Aspose.Imaging for Java 24.12  
+**Tác giả:** Aspose  
 
 ## Tài nguyên
 

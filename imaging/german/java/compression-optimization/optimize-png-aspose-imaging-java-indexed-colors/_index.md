@@ -221,6 +221,6 @@ Sie haben nun ein vollständiges **java image processing tutorial**, das zeigt, 
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-20  
+**Getestet mit:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  

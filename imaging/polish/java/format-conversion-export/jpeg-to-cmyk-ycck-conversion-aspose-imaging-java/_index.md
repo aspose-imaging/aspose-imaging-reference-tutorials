@@ -259,9 +259,9 @@ W tym samouczku pokazaliśmy, jak **java image conversion library** Aspose.Ima
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-03  
+**Testowano z:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

@@ -148,6 +148,6 @@ Bằng cách thực hiện các bước trên, bạn đã có một cách đáng
 
 ---
 
-**Last Updated:** 2026-01-24  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-24  
+**Kiểm tra với:** Aspose.Imaging for Java 24.11  
+**Tác giả:** Aspose  

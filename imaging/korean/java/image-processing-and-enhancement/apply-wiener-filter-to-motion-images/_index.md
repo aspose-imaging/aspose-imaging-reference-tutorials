@@ -129,6 +129,6 @@ try (Image image = Image.load(dataDir + "your-motion-image.png"))
 
 자세한 내용은 공식 문서를 확인하세요: [Aspose.Imaging for Java documentation](https://reference.aspose.com/imaging/java/).
 
-**Last Updated:** 2026-01-09  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-01-09  
+**테스트 환경:** Aspose.Imaging for Java 24.12  
+**작성자:** Aspose  

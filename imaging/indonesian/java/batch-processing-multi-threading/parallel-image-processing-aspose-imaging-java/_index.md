@@ -292,9 +292,9 @@ A: Percobaan gratis dapat digunakan untuk pengembangan dan pengujian, tetapi lis
 
 Siap untuk meningkatkan pipeline gambar Anda? Terapkan langkah‑langkah di atas, sesuaikan ukuran thread pool agar cocok dengan perangkat keras Anda, dan saksikan pekerjaan batch Anda selesai dalam sebagian kecil waktu.
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-18  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

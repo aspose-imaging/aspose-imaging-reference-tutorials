@@ -133,6 +133,6 @@ Durch die Befolgung dieser Anleitung haben Sie gelernt, **java image resolution*
 
 ---
 
-**Last Updated:** 2026-01-14  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-01-14  
+**Getestet mit:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose  

@@ -265,9 +265,9 @@ Esplora queste risorse per approfondire la tua comprensione e padronanza di Aspo
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-13  
+**Testato con:** Aspose.Imaging for Java 25.5  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

@@ -286,9 +286,9 @@ A: Habilite `LoadOptions.setUseEmbeddedColorManagement(true)` para respeitar o p
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-09-18  
+**Testado com:** Aspose.Imaging 24.12 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

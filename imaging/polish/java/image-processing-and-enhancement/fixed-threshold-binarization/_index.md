@@ -131,6 +131,6 @@ Jeśli napotkasz jakiekolwiek problemy, śmiało pytaj o pomoc na [forum wsparci
 
 ---
 
-**Last Updated:** 2026-01-14  
+**Ostatnia aktualizacja:** 2026-01-14  
 **Testowano z:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  

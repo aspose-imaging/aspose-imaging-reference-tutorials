@@ -129,6 +129,6 @@ A: Абсолютно. Библиотека чисто Java и может выз
 
 ---
 
-**Last Updated:** 2026-01-04  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-01-04  
+**Тестировано с:** Aspose.Imaging 24.11 for Java  
+**Автор:** Aspose  

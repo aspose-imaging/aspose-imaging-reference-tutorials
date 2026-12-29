@@ -259,6 +259,6 @@ A: `TiffCompressions.CcittFax3` को `TiffCompressions.Lzw` या `TiffCompre
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-02-09  
+**परीक्षित संस्करण:** Aspose.Imaging for .NET (latest stable version)  
+**लेखक:** Aspose

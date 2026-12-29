@@ -245,9 +245,9 @@ Most már tudod, **hogyan konvertáljunk képet BMP‑be** az Aspose.Imaging for
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-08-06  
+**Tesztelve:** Aspose.Imaging 25.5 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

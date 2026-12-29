@@ -290,9 +290,9 @@ Anda kini tahu cara **create GraphicsPath from TIFF** menggunakan Aspose.Imaging
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-18  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -256,9 +256,9 @@ Bu kaynakları keşfederek Aspose.Imaging for Java konusundaki bilginizi ve usta
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-13  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 25.5  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

@@ -257,6 +257,6 @@ using (TiffImage tiffImage = (TiffImage)Aspose.Imaging.Image.Create(outputSettin
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-02-09  
+**Δοκιμάστηκε Με:** Aspose.Imaging for .NET (latest stable version)  
+**Συγγραφέας:** Aspose

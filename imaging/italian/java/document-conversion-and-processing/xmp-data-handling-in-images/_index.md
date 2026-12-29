@@ -273,9 +273,9 @@ In questo tutorial abbiamo esplorato come lavorare con i metadati XMP nelle imma
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-18  
+**Testato con:** Aspose.Imaging for Java 24.12  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

@@ -125,6 +125,6 @@ A5: Tối ưu hóa hình ảnh DJVU giảm kích thước tệp, giúp hình ả
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-01-01  
+**Kiểm tra với:** Aspose.Imaging for Java 24.11  
+**Tác giả:** Aspose  

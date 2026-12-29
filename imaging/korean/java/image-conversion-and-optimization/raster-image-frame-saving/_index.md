@@ -119,6 +119,6 @@ A5: Java 내장 라이브러리, OpenCV, Java Advanced Imaging(JAI) 등 대안�
 
 ---
 
-**Last Updated:** 2026-01-01  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-01-01  
+**테스트 환경:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose

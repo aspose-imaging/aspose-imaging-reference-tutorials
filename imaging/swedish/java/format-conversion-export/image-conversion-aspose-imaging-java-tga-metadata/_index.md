@@ -274,9 +274,9 @@ Vi hoppas att den här guiden ger dig möjlighet att effektivt använda Aspose.I
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-18  
+**Testad med:** Aspose.Imaging for Java 25.5  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

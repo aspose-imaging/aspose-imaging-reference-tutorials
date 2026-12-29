@@ -294,7 +294,7 @@ Neste **java image processing tutorial** você aprendeu como **criar gráficos v
 
 **Última atualização:** 2026-10-29  
 **Testado com:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

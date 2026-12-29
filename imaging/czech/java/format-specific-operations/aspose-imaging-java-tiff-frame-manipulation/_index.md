@@ -257,9 +257,9 @@ S těmito zdroji po ruce jste nyní připraveni efektivně extrahovat TIFF ráme
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-27  
+**Testováno s:** Aspose.Imaging for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

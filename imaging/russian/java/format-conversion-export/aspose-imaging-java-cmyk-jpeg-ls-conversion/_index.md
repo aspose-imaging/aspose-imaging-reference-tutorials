@@ -196,6 +196,6 @@ A: Visit the community forum at [Aspose's Support Forum](https://forum.aspose.co
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-26  
+**Тестировано с:** Aspose.Imaging 25.5 for Java  
+**Автор:** Aspose  

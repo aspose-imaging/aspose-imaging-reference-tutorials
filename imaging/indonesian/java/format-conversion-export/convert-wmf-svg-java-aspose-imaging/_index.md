@@ -260,7 +260,7 @@ Selanjutnya, coba nilai `WmfRasterizationOptions` yang berbeda—seperti DPI ata
 
 **Terakhir Diperbarui:** 2026-06-13  
 **Diuji Dengan:** Aspose.Imaging 24.12 untuk Java  
-**Author:** Aspose  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

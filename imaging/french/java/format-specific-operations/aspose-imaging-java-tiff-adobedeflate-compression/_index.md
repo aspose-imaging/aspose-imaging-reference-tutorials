@@ -206,9 +206,9 @@ Explorez ces liens pour approfondir vos connaissances et tirer le meilleur parti
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-27  
+**Testé avec :** Aspose.Imaging 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

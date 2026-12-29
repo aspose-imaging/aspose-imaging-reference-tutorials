@@ -229,9 +229,9 @@ A: PNG를 32‑bit BMP로 변환하면 알파 채널이 보존되어 반투명 �
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging for Java 24.10  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-22  
+**테스트 환경:** Aspose.Imaging for Java 24.10  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 - [Aspose.Imaging for Java를 사용한 BMP 이미지 생성 방법: 완전 가이드](/imaging/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/)

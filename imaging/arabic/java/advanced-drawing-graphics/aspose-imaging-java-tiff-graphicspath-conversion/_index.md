@@ -288,9 +288,9 @@ private static BezierShape createBezierShape(float ... coordinates) {
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-18  
+**تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

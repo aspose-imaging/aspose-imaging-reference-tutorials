@@ -231,9 +231,9 @@ A: Aspose.Imaging cho Java hỗ trợ JDK 8 đến JDK 21, bao gồm cả m�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-22  
+**Kiểm tra với:** Aspose.Imaging 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Hướng Dẫn Liên Quan
 

@@ -139,6 +139,6 @@ In questo tutorial, abbiamo esplorato l'**aspose imaging bigtiff example** dall'
 
 ---
 
-**Last Updated:** 2026-02-06  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-06  
+**Testato con:** Aspose.Imaging for .NET (latest release)  
+**Autore:** Aspose  

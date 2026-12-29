@@ -134,6 +134,6 @@ A: 이미지 디스플레이를 전시하고 도구도 존재합니다. 하지�
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2025-12-30  
+**테스트 환경:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose  

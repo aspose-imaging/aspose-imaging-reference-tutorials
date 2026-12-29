@@ -213,9 +213,9 @@ A: Absolutamente—você pode redimensionar, recortar, aplicar filtros e muito m
 
 ---
 
-**Last Updated:** 2026-12-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-12-06  
+**Testado com:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

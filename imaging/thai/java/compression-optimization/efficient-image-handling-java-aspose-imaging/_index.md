@@ -268,6 +268,6 @@ A9: รุ่นทดลองฟรีไม่มีข้อจำกัด�
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-18  
+**ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
+**ผู้เขียน:** Aspose

@@ -266,9 +266,9 @@ Przeglądaj te zasoby, aby pogłębić swoją wiedzę i opanowanie Aspose.Imagin
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-13  
+**Testowano z:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

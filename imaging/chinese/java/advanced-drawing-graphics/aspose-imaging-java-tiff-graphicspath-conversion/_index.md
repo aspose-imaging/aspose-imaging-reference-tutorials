@@ -286,9 +286,9 @@ A: 仅加载所需帧，及时释放对象，并在可能的情况下简化路�
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**最后更新：** 2026-10-18  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

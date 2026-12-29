@@ -158,6 +158,6 @@ try (Image objImage = Image.load(dataDir + "aspose-logo.gif"))
 
 ---
 
-**Last Updated:** 2026-01-01  
+**Ostatnia aktualizacja:** 2026-01-01  
 **Testowano z:** Aspose.Imaging for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  

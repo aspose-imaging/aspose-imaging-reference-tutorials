@@ -238,9 +238,9 @@ A: Περιηγηθείτε στο πλήρες σύνολο δειγμάτων 
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 24.9 for Java  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-09-07  
+**Δοκιμάστηκε Με:** Aspose.Imaging 24.9 for Java  
+**Συγγραφέας:** Aspose
 
 ```xml
   <dependency>

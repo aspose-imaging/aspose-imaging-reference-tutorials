@@ -233,9 +233,9 @@ A: Explore the official [Aspose.Imaging documentation](https://reference.aspose.
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-28  
+**ทดสอบด้วย:** Aspose.Imaging for Java 25.5  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

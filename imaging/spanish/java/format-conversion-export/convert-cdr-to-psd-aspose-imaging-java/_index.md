@@ -210,6 +210,6 @@ R: Absolutamente – Aspose.Imaging también admite la conversión a PDF, PNG, J
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-03-26  
+**Probado con:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose

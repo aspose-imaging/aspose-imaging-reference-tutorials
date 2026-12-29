@@ -209,6 +209,6 @@ Aspose.Imaging for Java와 함께 여정을 시작하고 벡터 이미지 처리
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose

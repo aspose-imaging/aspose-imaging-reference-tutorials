@@ -238,9 +238,9 @@ Využitím Aspose.Imaging pro Java můžete zjednodušit pracovní postupy konve
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Imaging 24.9 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-07  
+**Testováno s:** Aspose.Imaging 24.9 for Java  
+**Autor:** Aspose
 
 ```xml
   <dependency>

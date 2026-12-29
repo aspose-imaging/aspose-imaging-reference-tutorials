@@ -113,6 +113,6 @@ Aspose.Imaging for Java kullanarak **SVG'den PNG oluşturma** sürecinin tüm ad
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2025-12-30  
+**Test Edilen Versiyon:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose  

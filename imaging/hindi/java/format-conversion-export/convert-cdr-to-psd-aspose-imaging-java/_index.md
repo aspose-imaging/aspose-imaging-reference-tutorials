@@ -210,6 +210,6 @@ Aspose.Imaging for Java के साथ अपनी यात्रा शु�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षित संस्करण:** Aspose.Imaging 25.5 for Java  
+**लेखक:** Aspose

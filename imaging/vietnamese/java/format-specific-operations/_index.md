@@ -183,9 +183,9 @@ A: No. A single Aspose.Imaging license covers all supported image formats.
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-17  
+**Kiểm tra với:** Aspose.Imaging 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

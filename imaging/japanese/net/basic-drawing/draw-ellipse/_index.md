@@ -159,6 +159,6 @@ Aspose.Imaging for .NET は、画像の作成、操作、変換、レンダリ�
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.Imaging for .NET (latest release)  
-**Author:** Aspose
+**最終更新日:** 2026-02-14  
+**テスト環境:** Aspose.Imaging for .NET (latest release)  
+**作者:** Aspose

@@ -221,9 +221,9 @@ Dengan menguasai langkah-langkah di atas, Anda dapat dengan andal **how to expor
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-08  
+**Diuji Dengan:** Aspose.Imaging 25.5 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

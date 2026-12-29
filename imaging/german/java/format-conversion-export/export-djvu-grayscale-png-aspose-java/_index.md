@@ -265,9 +265,9 @@ Erkunden Sie diese Ressourcen, um Ihr Verständnis und Ihre Beherrschung von Asp
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-13  
+**Getestet mit:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

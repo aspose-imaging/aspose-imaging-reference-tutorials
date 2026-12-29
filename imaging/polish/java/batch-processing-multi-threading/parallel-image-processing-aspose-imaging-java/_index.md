@@ -291,9 +291,9 @@ A: Darmowa wersja próbna działa w środowisku deweloperskim i testowym, ale pe
 
 Gotowy, aby przyspieszyć swój potok obrazów? Zaimplementuj powyższe kroki, dostosuj rozmiar puli wątków do swojego sprzętu i obserwuj, jak zadania wsadowe kończą się w ułamku czasu.
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-18  
+**Testowano z:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

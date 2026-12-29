@@ -199,9 +199,9 @@ A: Consulta la documentación oficial de [Aspose.Imaging documentation](https://
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-12-12  
+**Probado con:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.imaging.StreamContainer;

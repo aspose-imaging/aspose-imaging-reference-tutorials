@@ -262,9 +262,9 @@ Se hai bisogno di aiuto, visita il [Forum di Supporto Aspose](https://forum.aspo
 
 ---  
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-03  
+**Testato con:** Aspose.Imaging 24.12 for Java  
+**Autore:** Aspose
 
 ## Tutorial Correlati
 

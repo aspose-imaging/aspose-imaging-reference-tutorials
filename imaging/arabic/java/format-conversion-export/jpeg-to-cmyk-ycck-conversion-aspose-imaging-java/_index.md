@@ -259,9 +259,9 @@ try {
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-03  
+**تم الاختبار مع:** Aspose.Imaging for Java 24.12  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

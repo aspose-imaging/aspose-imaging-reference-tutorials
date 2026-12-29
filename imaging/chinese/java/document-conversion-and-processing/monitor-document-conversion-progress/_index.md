@@ -154,6 +154,6 @@ static void exportProgressCallback(ProgressEventHandlerInfo info) {
 
 ---
 
-**Last Updated:** 2025-12-20  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest)  
-**Author:** Aspose
+**最后更新：** 2025-12-20  
+**测试环境：** Aspose.Imaging for Java 24.12 (latest)  
+**作者：** Aspose

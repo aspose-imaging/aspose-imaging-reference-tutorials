@@ -53,5 +53,5 @@ Learn how to validate file formats and manage paths using Aspose.Imaging for Jav
 **A:** Yes. You can preprocess images with Aspose.Imaging (e.g., deskew, denoise the result into an OCR engine such as Tesseract.
 
 **Q:** *대용량 이미지 배:** Process images in streams, reuse `ImageLoadOptions`, and consider, Words, and:** 2026-01-19  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose  
+**테스트 환경:** Aspose.Imaging 24.12 for Java  
+**작성자:** Aspose  

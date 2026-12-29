@@ -224,6 +224,6 @@ A: 是的，库可以处理动画 WebP 并将每帧转换为动画 GIF。
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  

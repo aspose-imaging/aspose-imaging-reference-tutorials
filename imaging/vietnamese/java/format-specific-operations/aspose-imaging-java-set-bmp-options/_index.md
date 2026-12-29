@@ -243,9 +243,9 @@ A: Có các thư viện khác, nhưng Aspose.Imaging cung cấp hỗ trợ đị
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-06  
+**Kiểm tra với:** Aspose.Imaging 25.5 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

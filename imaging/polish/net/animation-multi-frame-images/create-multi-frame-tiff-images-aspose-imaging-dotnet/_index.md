@@ -259,6 +259,6 @@ Ten samouczek omówił niezbędne kroki do **konwersji JPEG na TIFF** i tworzeni
 
 ---
 
-**Last Updated:** 2026-02-09  
-**Tested With:** Aspose.Imaging for .NET (latest stable version)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-02-09  
+**Testowano z:** Aspose.Imaging for .NET (latest stable version)  
+**Autor:** Aspose

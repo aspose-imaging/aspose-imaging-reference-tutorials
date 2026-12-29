@@ -230,9 +230,9 @@ C: Aspose.Imaging for Java, JDK 8'den JDK 21'e kadar destek sağlar; hem esk
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-22  
+**Test Edilen Versiyon:** Aspose.Imaging 24.12 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

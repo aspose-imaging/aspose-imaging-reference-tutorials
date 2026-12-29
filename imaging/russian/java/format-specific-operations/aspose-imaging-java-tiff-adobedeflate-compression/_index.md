@@ -212,9 +212,9 @@ try (TiffFrame tiffFrame = TiffFrame.fromRasterImage(image)) {
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-27  
+**Тестировано с:** Aspose.Imaging 24.11 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

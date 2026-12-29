@@ -289,9 +289,9 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 - **ترخيص مؤقت**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **منتدى الدعم**: [Aspose Support Community](https://forum.aspose.com/c/imaging/14)
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-29  
+**تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

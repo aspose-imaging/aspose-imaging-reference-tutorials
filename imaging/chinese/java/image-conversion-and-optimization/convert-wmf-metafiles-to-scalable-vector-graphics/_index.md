@@ -117,6 +117,6 @@ A: Aspose.Imaging for Java 与 Java 8 及更高版本兼容。
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2025-12-30  
+**测试环境：** Aspose.Imaging for Java 24.11  
+**作者：** Aspose  

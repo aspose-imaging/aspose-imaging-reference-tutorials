@@ -144,9 +144,9 @@ A5: Οι προσωρινές άδειες προορίζονται για σκ�
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-06-28  
+**Δοκιμάστηκε Με:** Aspose.Imaging for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

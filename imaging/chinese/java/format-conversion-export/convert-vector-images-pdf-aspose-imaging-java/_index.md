@@ -295,9 +295,9 @@ A: 逐页处理，及时释放 `Image` 对象，仅在必要时才增加 JVM 堆
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**最后更新：** 2026-05-29  
+**测试环境：** Aspose.Imaging 24.12 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

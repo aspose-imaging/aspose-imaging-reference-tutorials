@@ -132,9 +132,9 @@ A: Igen. A `ImageCreateOptions` formátumát `Png`‑re állítva és a `Transpa
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.Imaging for Java 24.11  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-10-24  
+**Tesztelve:** Aspose.Imaging for Java 24.11  
+**Szerző:** Aspose  
 
 ```java
 // Set image dimensions using Aspose.Imaging

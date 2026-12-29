@@ -206,9 +206,9 @@ A: Znovu použijte jediný objekt `PdfOptions`, zpracovávejte soubory paraleln�
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-17  
+**Testováno s:** Aspose.Imaging for Java 25.5  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

@@ -219,6 +219,6 @@ You now have a complete **java image processing tutorial** that shows how to **l
 
 ---
 
-**Last Updated:** 2026-03-20  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-03-20  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  

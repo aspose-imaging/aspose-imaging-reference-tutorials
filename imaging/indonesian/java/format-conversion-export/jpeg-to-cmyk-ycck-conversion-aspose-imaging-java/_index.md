@@ -259,9 +259,9 @@ Pada tutorial ini kami menunjukkan bagaimana **java image conversion library**â€
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-03  
+**Diuji Dengan:** Aspose.Imaging for Java 24.12  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -178,6 +178,6 @@ WebP는 동일하거나 더 나은 시각적 품질을 유지하면서 파일 �
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-23  
+**테스트 환경:** Aspose.Imaging 25.5 for Java  
+**작성자:** Aspose

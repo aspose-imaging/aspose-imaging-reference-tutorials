@@ -128,5 +128,5 @@ A: `Graphics` nesnesini uygun `CompositingMode` ile kullanın ve hedef görünt�
 A: Kesinlikle. Kütüphane saf Java'dır ve yapı betiklerinden, Maven eklentilerinden veya Docker konteynerlerinden çağrılabilir.
 
 **Son Güncelleme:** 2026-01-04  
-**Tested With:** Aspose.Imaging 24.11 for Java  
-**Author:** Aspose  
+**Test Edilen Versiyon:** Aspose.Imaging 24.11 for Java  
+**Yazar:** Aspose  

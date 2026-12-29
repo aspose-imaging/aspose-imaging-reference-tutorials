@@ -294,9 +294,9 @@ Bằng việc nắm vững các bước **cách đặt png** độ phân giải,
 
 ---
 
-**Last Updated:** 2026-10-03  
-**Tested With:** Aspose.Imaging 24.12 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-03  
+**Kiểm tra với:** Aspose.Imaging 24.12 for Java  
+**Tác giả:** Aspose
 
 ## Các tutorial liên quan
 

@@ -174,9 +174,9 @@ A: Een gratis proefversie is beschikbaar; echter, volledige toegang tot alle fun
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-23  
+**Getest met:** Aspose.Imaging 25.5 for Java  
+**Auteur:** Aspose  
 
 ## Resources
 - **Documentatie:** [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)  

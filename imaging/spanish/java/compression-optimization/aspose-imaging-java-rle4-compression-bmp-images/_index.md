@@ -172,6 +172,6 @@ R: La [Referencia oficial de Aspose.Imaging Java](https://reference.aspose.com/i
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-03-18  
+**Probado con:** Aspose.Imaging 25.5 for Java  
+**Autor:** Aspose  

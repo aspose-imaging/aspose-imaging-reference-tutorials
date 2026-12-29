@@ -191,6 +191,6 @@ String outputPath = Path.combine(Utils.getOutDir(), "SpecifyBitDepth_out.png");
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.Imaging 25.5 for Java  
+**作者:** Aspose  

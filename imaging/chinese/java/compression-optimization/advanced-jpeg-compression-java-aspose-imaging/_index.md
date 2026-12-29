@@ -210,6 +210,6 @@ A: Utilize custom buffer sizes via `LoadOptions.setBufferSizeHint` and always pr
 
 ---
 
-**Last Updated:** 2026-03-15  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-03-15  
+**测试环境：** Aspose.Imaging 25.5 for Java  
+**作者：** Aspose  

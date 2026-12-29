@@ -236,9 +236,9 @@ Anda kini memiliki resep lengkap dan siap produksi untuk **convert images to Web
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Imaging for Java 25.5  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-23  
+**Diuji Dengan:** Aspose.Imaging for Java 25.5  
+**Penulis:** Aspose  
 
 **Resources**  
 - [Documentation](https://reference.aspose.com/imaging/java/)  

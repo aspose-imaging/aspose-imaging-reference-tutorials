@@ -134,6 +134,6 @@ I den här handledningen har vi utforskat hur man **convert raster to svg** med 
 
 ---
 
-**Last Updated:** 2025-12-30  
-**Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-30  
+**Testad med:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose  

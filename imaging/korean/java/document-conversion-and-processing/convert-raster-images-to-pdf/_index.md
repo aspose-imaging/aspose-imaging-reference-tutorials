@@ -134,6 +134,6 @@ A: 예, Aspose.Imaging은 다중 페이지 TIFF를 처리하며 각 페이지를
 
 ---
 
-**Last Updated:** 2026-05-03  
-**Tested With:** Aspose.Imaging for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-03  
+**테스트 환경:** Aspose.Imaging for Java 24.12  
+**작성자:** Aspose  
