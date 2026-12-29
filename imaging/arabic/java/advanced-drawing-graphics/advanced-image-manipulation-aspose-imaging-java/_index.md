@@ -1,21 +1,23 @@
 ---
-date: '2026-10-29'
-description: تعلم كيفية تعيين لون الخلفية Java، وتطبيق الألوان الشفافة، وحفظ الصور
-  بكفاءة باستخدام Aspose.Imaging في هذا الدليل الشامل لمعالجة الصور في Java.
+date: '2026-12-29'
+description: تعلم كيفية تعيين لون الخلفية في Java، وتطبيق الألوان الشفافة، وحفظ الصور
+  بكفاءة باستخدام Aspose.Imaging في هذا الدرس الشامل لمعالجة الصور في Java.
+images:
+- /java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/og-image.png
 keywords:
 - set background color java
-- java image processing
-- aspose imaging java
-- image manipulation java
-- java graphics library
-lastmod: '2026-10-29'
-og_description: تعلم كيفية تعيين لون الخلفية Java باستخدام Aspose.Imaging، وتغيير
+- java image background
+- change canvas background java
+- convert image color java
+- java image manipulation tutorial
+lastmod: '2026-12-29'
+og_description: تعلم كيفية تعيين لون الخلفية في Java باستخدام Aspose.Imaging، وتغيير
   خلفيات الصور، وتطبيق الشفافية، وحفظ ملفات PNG المُحسّنة في بضع خطوات فقط.
 og_image_alt: Tutorial showing set background color java with Aspose.Imaging in Java
 og_title: كيفية تعيين لون الخلفية في Java باستخدام Aspose.Imaging
 schemas:
 - author: Aspose
-  dateModified: '2026-10-29'
+  dateModified: '2026-12-29'
   description: Learn how to set background color java, apply transparent colors, and
     efficiently save images using Aspose.Imaging in this comprehensive Java image
     processing tutorial.
@@ -57,28 +59,28 @@ weight: 1
 
 ## مقدمة
 
-في تطوير جافا الحديث، القدرة على **set background color java** برمجيًا أمر أساسي لإنشاء رسومات ديناميكية، توليد صور مصغرة، أو إعداد أصول لتطبيقات الويب والموبايل. يشرح هذا الدليل كيفية تحميل الصور النقطية، تغيير خلفية القماش، تطبيق ألوان شفافة، وحفظ النتيجة النهائية بإعدادات PNG المثلى—كل ذلك باستخدام مكتبة **Aspose.Imaging for Java** القوية. في النهاية، ستتمكن من دمج معالجة الصور المتقدمة في أي خدمة أو أداة سطح مكتب مبنية على جافا.
+في تطوير جافا الحديث، القدرة على **set background color java** برمجيًا أمر أساسي لإنشاء رسومات ديناميكية، توليد صور مصغرة، أو إعداد الأصول لتطبيقات الويب والهواتف المحمولة. يشرح هذا الدليل كيفية تحميل الصور النقطية، تغيير خلفية القماش، تطبيق ألوان شفافة، وحفظ النتيجة النهائية بإعدادات PNG المثالية — كل ذلك باستخدام مكتبة **Aspose.Imaging for Java** القوية. في النهاية، ستكون قادرًا على دمج معالجة الصور المتقدمة في أي خدمة أو أداة سطح مكتب مبنية على جافا.
 
 ## إجابات سريعة
 - **ما هي المكتبة الأساسية؟** Aspose.Imaging for Java.  
-- **هل يمكنني تعيين لون خلفية؟** نعم—use the `setBackgroundColor` method on the image object.  
-- **كيف أجعل اللون شفافًا؟** استدعِ `setTransparentColor` وفعّل الشفافية في `PngOptions`.  
+- **هل يمكنني تعيين لون خلفية؟** Yes—use the `setBackgroundColor` method on the image object.  
+- **كيف أجعل اللون شفافًا؟** Call `setTransparentColor` and enable transparency in `PngOptions`.  
 - **أي تنسيق يحافظ على الشفافية؟** PNG, when saved with `PngOptions`.  
 - **هل أحتاج إلى ترخيص للإنتاج؟** A free trial works for development; a commercial license is required for production deployments.
 
 ## ما هو دليل معالجة الصور في جافا؟
 
-**Java image processing tutorial** هو دليل خطوة‑بخطوة يعلمك كيفية تعديل بكسلات الصورة، الألوان، والبيانات الوصفية برمجيًا في جافا. عادةً ما يغطي تحميل صورة، تطبيق تحولات مثل تغيير الخلفية أو الشفافية، وحفظ النتيجة مع مراعاة الأداء.
+دليل **Java image processing tutorial** هو دليل خطوة بخطوة يعلمك كيفية تعديل بكسلات الصورة، الألوان، والبيانات الوصفية برمجيًا في جافا. عادةً ما يغطي تحميل صورة، تطبيق تحولات مثل تغيير الخلفية أو الشفافية، وحفظ النتيجة مع مراعاة قضايا الأداء.
 
 ## لماذا نستخدم Aspose.Imaging لجافا؟
 
-يدعم Aspose.Imaging **أكثر من 100 تنسيق صورة** ويمكنه معالجة ملفات تصل إلى **500 MB** دون تحميل البت ماب بالكامل في الذاكرة، بفضل بنية البث. توفر المكتبة واجهات برمجة تطبيقات عالية المستوى تلغي الحاجة إلى الكود الأصلي، مما يجعلها مثالية لحلول الرسومات الجافا على مستوى المؤسسات.
+يدعم Aspose.Imaging **أكثر من 100 تنسيق صورة** ويمكنه معالجة ملفات تصل إلى **500 ميغابايت** دون تحميل الصورة الكاملة في الذاكرة، بفضل بنية البث الخاصة به. توفر المكتبة واجهات برمجة تطبيقات عالية المستوى تُلغي الحاجة إلى الشيفرة الأصلية، مما يجعلها مثالية لحلول الرسومات الجافا على مستوى المؤسسات.
 
 ## المتطلبات المسبقة
 
-- **Aspose.Imaging for Java** – version 25.5 or later.  
-- **IDE** – IntelliJ IDEA, Eclipse, or any Java‑compatible editor.  
-- **JDK** – Java 8 or newer.  
+- **Aspose.Imaging for Java** – الإصدار 25.5 أو أحدث.  
+- **IDE** – IntelliJ IDEA، Eclipse، أو أي محرر متوافق مع جافا.  
+- **JDK** – Java 8 أو أحدث.  
 - معرفة أساسية بـ Java I/O والبرمجة الكائنية.
 
 ## إعداد Aspose.Imaging لجافا
@@ -99,15 +101,15 @@ weight: 1
 compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 ```
 
-### التنزيل المباشر
+### تحميل مباشر
 
-بدلاً من ذلك، قم بتنزيل أحدث ملف JAR لـ Aspose.Imaging for Java من [Aspose.Imaging releases](https://releases.aspose.com/imaging/java/).
+بدلاً من ذلك، قم بتحميل أحدث ملف JAR لـ Aspose.Imaging لجافا من [Aspose.Imaging releases](https://releases.aspose.com/imaging/java/).
 
 #### الحصول على الترخيص
 
-- **نسخة تجريبية مجانية** – Visit [Aspose Imaging Free Trial](https://releases.aspose.com/imaging/java/).  
-- **ترخيص مؤقت** – Request it at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).  
-- **شراء** – For long‑term use, consider buying a license from [Aspose Purchase](https://purchase.aspose.com/buy).
+- **Free trial** – زيارة [Aspose Imaging Free Trial](https://releases.aspose.com/imaging/java/).  
+- **Temporary license** – طلبه من [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).  
+- **Purchase** – للاستخدام طويل الأمد، فكر في شراء ترخيص من [Aspose Purchase](https://purchase.aspose.com/buy).
 
 ### التهيئة الأساسية
 
@@ -125,7 +127,7 @@ RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png");
 ### دليل معالجة الصور في جافا: تحميل وعرض صورة
 
 #### نظرة عامة  
-تحميل صورة نقطية هو الخطوة الأولى في أي سير عمل تعديل.
+تحميل صورة نقطية هو الخطوة الأولى في أي سير عمل للمعالجة.
 
 ##### الخطوة 1: استيراد الفئات الضرورية
 
@@ -144,11 +146,16 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 }
 ```
 
-## كيفية تعيين لون الخلفية في جافا
+## كيف يمكنني تعيين لون الخلفية في جافا؟
 
-`setBackgroundColor(Color)` يحدد خلفية قماش الصورة إلى اللون المحدد.
+`setBackgroundColor(Color)` يحدد لون خلفية القماش للصورة.  
+حمّل الصورة، استدعِ `setBackgroundColor` مع الـ `Color` المطلوب، ثم احفظ الصورة باستخدام الخيارات المناسبة. يحدّث هذا الأسلوب القماش دون تعديل بيانات البكسل الحالية، مما يضمن خلفية نظيفة وموحدة للمعالجة اللاحقة أو عرض واجهة المستخدم.
 
-تقوم بتعيين خلفية القماش عن طريق استدعاء `setBackgroundColor` على كائن الصورة المحمل، مع تمرير كائن `Color` يمثل اللون المطلوب. تقوم هذه العملية بتحديث طبقة الخلفية دون تعديل بيانات البكسل الحالية، وهو أمر مفيد خاصةً عند تحويل PNG شفاف إلى خلفية صلبة للاستخدام على الويب.
+### كيفية تعيين لون الخلفية في جافا
+
+`setBackgroundColor(Color)` يحدد خلفية القماش للصورة إلى اللون المحدد.
+
+طريقة `setBackgroundColor(Color)` تحدد لون خلفية القماش للصورة. تقوم بتحديد خلفية القماش عن طريق استدعاء `setBackgroundColor` على كائن الصورة المحمَّل، مع تمرير كائن `Color` يمثل اللون المطلوب. هذه العملية تُحدّث طبقة خلفية الصورة دون تعديل بيانات البكسل الحالية، وهو مفيد بشكل خاص عند تحويل PNG شفاف إلى خلفية صلبة للاستخدام على الويب.
 
 #### نظرة عامة  
 تغيير خلفية القماش يساعد عندما تحتاج إلى خلفية صلبة للـ PNG الشفاف.
@@ -172,14 +179,19 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 
 > **نصيحة احترافية:** استخدم `Color.getTransparent()` إذا كنت تريد خلفية شفافة بالكامل بدلاً من لون صلب.
 
-## تعيين لون شفاف في جافا
+## كيف يمكنني تعيين لون شفاف في جافا؟
+
+`setTransparentColor(Color)` يحدد لونًا سيُعامل كشفاف تمامًا عند حفظ الصورة.  
+حدد لونًا شفافًا عن طريق استدعاء `setTransparentColor` على الصورة وتمكين قناة ألفا في خيارات الحفظ. هذا يُخبر المُشفّر بمعالجة اللون المحدد كشفاف تمامًا، مما يسمح للـ PNG الناتج بالاندماج بسلاسة مع أي خلفية واجهة مستخدم.
+
+### تعيين لون شفاف في جافا
 
 `setTransparentColor(Color)` يحدد لونًا سيُعامل كشفاف تمامًا عند حفظ الصورة.
 
-تحدد لونًا شفافًا عن طريق استدعاء `setTransparentColor` على الصورة وتفعيل قناة ألفا في خيارات الحفظ. هذا يخبر المشفر بمعالجة اللون المحدد كشفاف كامل، وهو أمر أساسي لإنشاء أصول تتماشى بسلاسة مع سمات واجهة المستخدم المتنوعة.
+تحدد لونًا شفافًا عن طريق استدعاء `setTransparentColor` على الصورة وتمكين قناة ألفا في خيارات الحفظ. هذا يُخبر المُشفّر بمعالجة اللون المحدد كشفاف تمامًا، وهو أمر أساسي لإنشاء أصول تندمج بسلاسة مع سمات واجهة مستخدم مختلفة.
 
 #### نظرة عامة  
-تعريف لون شفاف أمر حاسم لأصول PNG التي تحتاج إلى الاندماج مع خلفيات واجهة مستخدم مختلفة.
+تحديد لون شفاف أمر حاسم لأصول PNG التي تحتاج إلى الاندماج مع خلفيات واجهة مستخدم متغيرة.
 
 ##### الخطوة 1: استيراد الفئات الضرورية
 
@@ -199,14 +211,19 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 }
 ```
 
-## حفظ صورة بالخصائص المحددة
+## كيف أحفظ صورة باستخدام خيارات PNG محددة في جافا؟
+
+`PngOptions` يضبط معلمات ترميز PNG مثل مستوى الضغط ومعالجة قناة ألفا.  
+أنشئ كائن `PngOptions`، اضبط مستوى الضغط، نوع اللون، ومعالجة قناة ألفا، ثم مرره إلى طريقة `save`. يضمن ذلك أن إعدادات الخلفية والشفافية تُحفظ تمامًا كما حددتها.
+
+## حفظ صورة بخصائص محددة
 
 `PngOptions` يضبط معلمات ترميز PNG مثل مستوى الضغط ومعالجة قناة ألفا.
 
-الحفظ بالإعدادات الصحيحة يضمن بقاء إعدادات الخلفية والشفافية. استخدم `PngOptions` لتكوين مستوى الضغط، نوع اللون، وما إذا كان يجب الحفاظ على قناة ألفا.
+الحفظ باستخدام الخيارات الصحيحة يضمن بقاء إعدادات الخلفية والشفافية. استخدم `PngOptions` لضبط مستوى الضغط، نوع اللون، وما إذا كان يجب الحفاظ على قناة ألفا.
 
 #### نظرة عامة  
-الحفظ بالإعدادات الصحيحة يضمن بقاء إعدادات الخلفية والشفافية.
+الحفظ باستخدام الخيارات الصحيحة يضمن بقاء إعدادات الخلفية والشفافية.
 
 ##### الخطوة 1: استيراد الفئات الضرورية
 
@@ -234,22 +251,22 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 
 ## تطبيقات عملية
 
-1. **تطوير الويب** – إنشاء أصول ذات طابع مخصص ديناميكيًا (مثل أيقونات الوضع الداكن).  
-2. **أدوات التصميم الجرافيكي** – تمكين المستخدمين النهائيين من تغيير الخلفية أو جعل لون شفاف بنقرة واحدة.  
-3. **أتمتة التسويق** – معالجة أصول العلامة التجارية دفعيًا لضمان ألوان خلفية متسقة عبر الحملات.
+1. **Web development** – إنشاء أصول ذات طابع مخصص ديناميكيًا (مثل أيقونات الوضع الداكن).  
+2. **Graphic‑design tools** – تمكين المستخدمين النهائيين من تغيير الخلفية أو جعل لون شفاف بنقرة واحدة.  
+3. **Marketing automation** – معالجة أصول العلامة التجارية على دفعات لضمان ألوان خلفية متسقة عبر الحملات.
 
 ## اعتبارات الأداء
 
-- **إدارة الذاكرة** – استخدم try‑with‑resources (كما هو موضح) لإطلاق مخازن الصور الأصلية تلقائيًا.  
-- **I/O مؤقت** – غلف تدفقات الملفات بـ `BufferedInputStream` عند التعامل مع ملفات كبيرة.  
-- **سلامة الخيوط** – كائنات Aspose.Imaging غير آمنة للاستخدام المتعدد الخيوط؛ أنشئ نسخًا منفصلة لكل خيط.
+- **Memory management** – استخدم try‑with‑resources (كما هو موضح) لإطلاق سراح مخازن الصور الأصلية تلقائيًا.  
+- **Buffered I/O** – غلف تدفقات الملفات بـ `BufferedInputStream` عند العمل مع ملفات كبيرة.  
+- **Thread safety** – كائنات Aspose.Imaging غير آمنة للاستخدام المتعدد الخيوط؛ أنشئ مثيلات منفصلة لكل خيط.
 
 ## المشكلات الشائعة والحلول
 
 | المشكلة | السبب | الحل |
 |-------|-------|-----|
-| فشل تحميل الصورة | مسار غير صحيح أو تنسيق غير مدعوم | تحقق من `dataDir` وتأكد من أن الملف من نوع raster مدعوم |
-| اختفاء الخلفية الشفافة | تم حفظه بتنسيق لا يدعم قناة ألفا (مثل JPEG) | استخدم `PngOptions` أو تنسيقًا آخر يدعم الشفافية |
+| فشل تحميل الصورة | مسار غير صحيح أو تنسيق غير مدعوم | تحقق من `dataDir` وتأكد من أن الملف من نوع نقطي مدعوم |
+| اختفاء الخلفية الشفافة | تم حفظها بتنسيق لا يدعم قناة ألفا (مثل JPEG) | استخدم `PngOptions` أو تنسيقًا آخر يدعم الشفافية |
 | أخطاء نفاد الذاكرة على الصور الكبيرة | عدم تحرير كائنات `RasterImage` | استخدم try‑with‑resources أو استدعِ `image.dispose()` صراحةً |
 
 ## الأسئلة المتكررة
@@ -257,53 +274,52 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 **س: كيف أحافظ على تحديث مكتبة Aspose.Imaging؟**  
 ج: تحقق بانتظام من [Aspose.Imaging releases](https://releases.aspose.com/imaging/java/) وقم بتحديث الإصدار في ملف Maven/Gradle الخاص بك.
 
-**س: ماذا أفعل إذا ألقى تحميل الصورة استثناءً؟**  
-ج: تحقق من مسار الملف، تأكد من أذونات القراءة، وتأكد من أن تنسيق الصورة مدعوم من Aspose.Imaging.
+**س: ماذا أفعل إذا رمى تحميل الصورة استثناءً؟**  
+ج: تأكد من مسار الملف، وتحقق من أذونات القراءة، وتأكد من أن تنسيق الصورة مدعوم من قبل Aspose.Imaging.
 
 **س: هل يمكنني العمل مع تنسيقات المتجه مثل SVG باستخدام نفس الـ API؟**  
-ج: نعم، يدعم Aspose.Imaging تنسيقات SVG، EMF، وغيرها من تنسيقات المتجه، رغم أن سطح الـ API يختلف عن معالجة الـ raster.
+ج: نعم، يدعم Aspose.Imaging تنسيقات SVG و EMF وغيرها من تنسيقات المتجه، رغم أن واجهة البرمجة تختلف عن معالجة الصور النقطية.
 
 **س: كيف يمكنني تحويل صورة من مساحة ألوان إلى أخرى؟**  
-ج: استخدم أدوات تحويل الألوان في المكتبة—ارجع إلى الوثائق الرسمية للطرق مثل `convertToGrayScale()`.
+ج: استخدم أدوات تحويل الألوان في المكتبة—راجع الوثائق الرسمية للطرق مثل `convertToGrayScale()`.
 
 **س: هل هناك أي مشاكل عند حفظ PNGs مع الشفافية؟**  
-ج: تأكد من استخدام `PngOptions` وأن امتداد الملف المستهدف هو `.png`. حفظ كـ JPEG سيحذف قناة ألفا.
+ج: تأكد من استخدام `PngOptions` وأن امتداد الملف المستهدف هو `.png`. حفظ الصورة كـ JPEG سيحذف قناة ألفا.
 
-## الأسئلة الشائعة
+## أسئلة شائعة
 
-**س: هل يمكنني استخدام هذا الكود في خدمة مصغرة Spring Boot؟**  
-ج: نعم، Aspose.Imaging هو Java نقي ويعمل بسلاسة داخل Spring Boot، بشرط تضمين تبعية Maven/Gradle وترخيص صالح.
+**س: هل يمكنني استخدام هذا الكود في خدمة مايكرو Spring Boot؟**  
+ج: نعم، Aspose.Imaging هي جافا صافية وتعمل بسلاسة داخل Spring Boot، بشرط تضمين اعتماد Maven/Gradle وترخيص صالح.
 
-**س: هل تدعم المكتبة المعالجة الدفعية متعددة الخيوط؟**  
-ج: بينما لا تكون كائنات `RasterImage` آمنة للخلية، يمكنك معالجة الصور بالتوازي بإنشاء نسخة منفصلة لكل خيط.
+**س: هل تدعم المكتبة المعالجة المتوازية للدفعات متعددة الخيوط؟**  
+ج: رغم أن كائنات `RasterImage` الفردية غير آمنة للاستخدام المتعدد الخيوط، يمكنك معالجة الصور بالتوازي بإنشاء مثيل منفصل لكل خيط.
 
 **س: ما هو الحد الأقصى لحجم الصورة الذي يمكن لـ Aspose.Imaging التعامل معه؟**  
-ج: يمكن للمكتبة بث ومعالجة صور تصل إلى **500 MB** دون تحميل البت ماب الكامل في الذاكرة، بفضل محرك المعالجة المتقطعة.
+ج: يمكن للمكتبة بث ومعالجة صور تصل إلى **500 ميغابايت** دون تحميل الصورة الكاملة في الذاكرة، بفضل محرك المعالجة المتقاطع الخاص بها.
 
 **س: هل هناك طريقة للحفاظ على بيانات EXIF الوصفية عند الحفظ؟**  
-ج: نعم، استخدم `image.getMetadata().setExifData(exifData)` قبل الحفظ؛ سيتم الاحتفاظ بالبيانات الوصفية في الملف الناتج.
+ج: نعم، استخدم `image.getMetadata().setExifData(exifData)` قبل الحفظ؛ تُحفظ البيانات الوصفية في ملف الإخراج.
 
-**س: كيف يمكنني تمكين مضاد التعرج عالي الجودة لتعبئة الخلفية؟**  
-ج: قم بتعيين `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` قبل تطبيق لون الخلفية.
+**س: كيف يمكنني تمكين تمهيد عالي الجودة لملء الخلفية؟**  
+ج: اضبط `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` قبل تطبيق لون الخلفية.
 
-## الموارد
+## موارد
 
 - **الوثائق**: [Aspose.Imaging Java Reference](https://reference.aspose.com/imaging/java/)  
 - **التنزيل**: [Aspose.Imaging for Java Releases](https://releases.aspose.com/imaging/java/)  
-- **الشراء**: [Aspose Purchase Page](https://purchase.aspose.com/buy)  
-- **نسخة تجريبية مجانية**: [Try Aspose.Imaging Free Trial](https://releases.aspose.com/imaging/java/)  
-- **ترخيص مؤقت**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)  
-- **منتدى الدعم**: [Aspose Support Community](https://forum.aspose.com/c/imaging/14)
-
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Imaging 25.5 for Java  
-**Author:** Aspose
+- **الشراء**: [Aspose Purchase](https://purchase.aspose.com/buy)  
+- **صفحة الشراء**: [Aspose Purchase Page](https://purchase.aspose.com/buy)  
+- **نسخة تجريبية مجانية**: [Aspose Imaging Free Trial](https://releases.aspose.com/imaging/java/)  
+- **جرب النسخة التجريبية المجانية**: [Try Aspose.Imaging Free Trial](https://releases.aspose.com/imaging/java/)  
+- **ترخيص مؤقت**: [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)  
+- **طلب ترخيص مؤقت**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)  
+- **منتدى الدعم**: [Aspose Support Community](https://forum.aspose.com/c/imaging/14)  
 
 ## دروس ذات صلة
 
-- [معالجة صور جافا: رسم أشكال باستخدام Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
+- [معالجة الصور في جافا: رسم الأشكال باستخدام Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [تحميل وحفظ الصور كملف PDF باستخدام Aspose.Imaging في جافا: دليل شامل](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
-- [إتقان معالجة الصور باستخدام Aspose.Imaging لجافا: تحميل، حفظ وإزالة الخلفيات](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
+- [إتقان معالجة الصور باستخدام Aspose.Imaging لجافا: التحميل، الحفظ وإزالة الخلفيات](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
