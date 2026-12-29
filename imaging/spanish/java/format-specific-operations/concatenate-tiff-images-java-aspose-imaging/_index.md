@@ -213,7 +213,6 @@ Absolutamente—establezca `TiffOptions.setCompression` a `LZW`, `CCITT4`, `Defl
 **¿Qué problemas comunes surgen al concatenar fotogramas TIFF?**  
 Rutas de archivo incorrectas, dimensiones de imagen incompatibles o espacios de color no soportados pueden causar fallos; siempre valide los archivos de origen antes de fusionar.
 
-**Preguntas y respuestas adicionales**
 **Q: ¿Aspose.Imaging admite otros formatos de imagen además de TIFF?**  
 A: Sí, admite más de 70 formatos, incluidos JPEG, PNG, BMP, GIF y WebP, lo que permite una conversión fluida entre ellos.
 

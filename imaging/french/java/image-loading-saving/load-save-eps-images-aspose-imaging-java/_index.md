@@ -220,7 +220,7 @@ R : Assurez-vous que votre environnement répond aux exigences de version Java 
 
 **Q : Comment puis-je optimiser les performances lorsque je traite des fichiers EPS volumineux dans mon application ?**
 
-: Utilisez des opérations asynchrones, gérez efficacement la mémoire et envisagez des mécanismes de mise en cache pour améliorer les performances.
+R : Utilisez des opérations asynchrones, gérez efficacement la mémoire et envisagez des mécanismes de mise en cache pour améliorer les performances.
 
 ## Ressources
 

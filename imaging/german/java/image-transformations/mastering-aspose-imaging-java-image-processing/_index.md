@@ -165,15 +165,22 @@ for (int hint : textRenderingHints) {
    - Besuchen Sie das [Aspose.Imaging GitHub‑Repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) für umfassende Code‑Beispiele und Anwendungsfälle.
 
 **Wie kann ich SVG in ein Rasterbild in Java konvertieren?**  
-Verwenden Sie die passende `SvgRasterizationOptions`‑Klasse, setzen Sie die gewünschten Abmessungen undngOptions`.
+Verwenden Sie die passende `SvgRasterizationOptions`‑Klasse, setzen Sie die gewünschten Abmessungen und speichern Sie das Ergebnis mit `PngOptions`.
 
 **Was ist der beste Weg, ein Bild in Java als PNG zu speichern?**  
-Konfigurieren Sie eine `PngOptions`‑Instanz, weisen Sie ggf. Vektor‑Rasterisierungs‑Optionen zu und rufen Sie `image.save("output**Q: Unterstützt Aspose.Imaging mehrseitige PDFs?**  
-A: Ja, Sie können mehrseitige Dokumente laden und jede Seite einzeln mit den bereitgestellten Rasterisierungs‑Optionen verarbeiten.
+Konfigurieren Sie eine `PngOptions`‑Instanz, weisen Sie ggf. Vektor‑Rasterisierungs‑Optionen zu und rufen Sie `image.save("output.png", pngOptions)` auf.
+
+**Unterstützt Aspose.Imaging mehrseitige PDFs?**  
+Ja, Sie können mehrseitige Dokumente laden und jede Seite einzeln mit den bereitgestellten Rasterisierungs‑Optionen verarbeiten.
 
 **Kann ich DPI‑Einstellungen während der Rasterisierung anpassen?**  
-Absolut – setzen Sie die Eigenschaften `ResolutionX` und `ResolutionY` in den Rasterisierungs‑Option DPI zu steuern.
+Absolut – setzen Sie die Eigenschaften `ResolutionX` und `ResolutionY` in den Rasterisierungs‑Optionen, um die DPI zu steuern.
 
-**mit:**  
-Aspose.Imaging 25.5 für Java
+**Gibt es eine kostenlose Testversion?**  
+Ja, Aspose bietet eine kostenlose temporäre Lizenz zu Evaluierungszwecken an.
+
+---
+
+**Zuletzt aktualisiert:** 2026-01-19  
+**Getestet mit:** Aspose.Imaging 25.5 für Java  
 **Autor:** Aspose  

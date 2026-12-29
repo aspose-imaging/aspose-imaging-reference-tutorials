@@ -138,27 +138,17 @@ Att rita ellipser i Aspose.Imaging för .NET är en enkel process. Med stegen so
 
 ## FAQ's
 
-### Q1: What are the key features of Aspose.Imaging for .NET?
-
 **Vilka är de viktigaste funktionerna i Aspose.Imaging för .NET?**  
 Aspose.Imaging för .NET erbjuder ett brett utbud av funktioner, inklusive bildskapande, manipulation, konvertering och rendering. Det stödjer olika bildformat och tillhandahåller avancerade bildredigeringsmöjligheter.
-
-### Q2: Can I use Aspose.Imaging for .NET in both Windows and web applications?
 
 **Kan jag använda Aspose.Imaging för .NET i både Windows‑ och webbapplikationer?**  
 Ja, du kan använda Aspose.Imaging för .NET i både Windows‑desktop‑ och webbapplikationer, vilket gör det mångsidigt för olika utvecklingsscenarier.
 
-### Q3: Is there a free trial available for Aspose.Imaging for .NET?
-
 **Finns det en gratis provversion av Aspose.Imaging för .NET?**  
 Ja, du kan få en gratis provversion av Aspose.Imaging för .NET från [trial page](https://releases.aspose.com/).
 
-### Q4: Where can I find comprehensive documentation for Aspose.Imaging for .NET?
-
 **Var kan jag hitta omfattande dokumentation för Aspose.Imaging för .NET?**  
 Du kan komma åt detaljerad dokumentation för Aspose.Imaging för .NET på [documentation page](https://reference.aspose.com/imaging/net/).
-
-### Q5: How can I get support for Aspose.Imaging for .NET if I encounter issues?
 
 **Hur kan jag få support för Aspose.Imaging för .NET om jag stöter på problem?**  
 Du kan söka support och engagera dig i Aspose‑communityn på [forum](https://forum.aspose.com/).

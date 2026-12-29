@@ -251,29 +251,19 @@ image.save("YOUR_OUTPUT_DIRECTORY/ColorConversionUsingDefaultProfiles_out.icc");
 
 ## คำถามที่พบบ่อย
 
-**Q: How do I update Aspose.Imaging for Java?**  
-A: Change the version number in your Maven or Gradle dependency, run a clean build, and re‑import the updated JARs.  
-=> **ถาม: ฉันจะอัปเดต Aspose.Imaging for Java อย่างไร?**  
+**ถาม: ฉันจะอัปเดต Aspose.Imaging for Java อย่างไร?**  
 **ตอบ:** เปลี่ยนหมายเลขเวอร์ชันในการอ้างอิง Maven หรือ Gradle ของคุณ, ทำการ build ใหม่อย่างสะอาด, แล้วนำเข้า JAR ที่อัปเดตใหม่อีกครั้ง
 
-**Q: What if my ICC profile files are not recognized?**  
-A: Ensure the files conform to the ICC specification and that the path is absolute or correctly resolved relative to your working directory.  
-=> **ถาม: ถ้าไฟล์โปรไฟล์ ICC ของฉันไม่ถูกจดจำจะทำอย่างไร?**  
+**ถาม: ถ้าไฟล์โปรไฟล์ ICC ของฉันไม่ถูกจดจำจะทำอย่างไร?**  
 **ตอบ:** ตรวจสอบว่าไฟล์สอดคล้องกับสเปค ICC และเส้นทางเป็นแบบ absolute หรือแก้ไขให้สัมพันธ์กับไดเรกทอรีทำงานของคุณอย่างถูกต้อง
 
-**Q: Can this method handle PNG images as well?**  
-A: Yes, Aspose.Imaging supports PNG, TIFF, BMP, and many other formats; simply change the file extension in the load and save calls.  
-=> **ถาม: วิธีนี้รองรับภาพ PNG ด้วยหรือไม่?**  
+**ถาม: วิธีนี้รองรับภาพ PNG ด้วยหรือไม่?**  
 **ตอบ:** รองรับ, Aspose.Imaging รองรับ PNG, TIFF, BMP และรูปแบบอื่น ๆ มากมาย; เพียงเปลี่ยนส่วนขยายไฟล์ในคำสั่ง load และ save
 
-**Q: Are there any limitations with the free trial?**  
-A: The trial provides full functionality but adds a small watermark to processed images and is time‑limited to 30 days.  
-=> **ถาม: มีข้อจำกัดใดกับการทดลองใช้ฟรีหรือไม่?**  
+**ถาม: มีข้อจำกัดใดกับการทดลองใช้ฟรีหรือไม่?**  
 **ตอบ:** การทดลองให้ฟังก์ชันเต็มแต่จะใส่น้ำหนักโลโก้เล็ก ๆ ลงบนภาพที่ประมวลผลและจำกัดเวลาไว้ที่ 30 วัน
 
-**Q: How can I optimise performance for large‑scale image batches?**  
-A: Use parallel streams, recycle `Image` objects with try‑with‑resources, and avoid loading entire files into memory by leveraging `Image.load` with a stream.  
-=> **ถาม: ฉันจะเพิ่มประสิทธิภาพสำหรับชุดภาพขนาดใหญ่ได้อย่างไร?**  
+**ถาม: ฉันจะเพิ่มประสิทธิภาพสำหรับชุดภาพขนาดใหญ่ได้อย่างไร?**  
 **ตอบ:** ใช้ parallel streams, รีไซเคิลอ็อบเจ็กต์ `Image` ด้วย try‑with‑resources, และหลีกเลี่ยงการโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำโดยใช้ `Image.load` กับสตรีม
 
 ## แหล่งข้อมูล
