@@ -72,11 +72,6 @@ url: /hu/java/format-specific-operations/aspose-imaging-java-set-bmp-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kép BMP formátumba konvertálása az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -254,17 +249,8 @@ Most már tudod, **hogyan konvertáljunk képet BMP‑be** az Aspose.Imaging for
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [TIFF BMP keretekre konvertálása Aspose.Imaging segítségével Java‑ban](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [RLE4 tömörítés megvalósítása Java‑ban az Aspose.Imaging BMP képekhez](/imaging/java/compression-optimization/aspose-imaging-java-rle4-compression-bmp-images/)
 - [DICOM BMP‑re konvertálása Java‑ban az Aspose.Imaging segítségével: Teljes útmutató](/imaging/java/format-conversion-export/aspose-imaging-java-dicom-to-bmp-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

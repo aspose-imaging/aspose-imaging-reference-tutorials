@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membalik Gambar DICOM Menggunakan Aspose.Imaging untuk .NET dalam Aplikasi Pencitraan Medis
 
 ## Perkenalan
@@ -87,11 +82,3 @@ Buka file DICOM menggunakan `FileStream` dari direktori yang Anda tentukan.
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

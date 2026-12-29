@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengubahan Ukuran Gambar di .NET dengan Aspose.Imaging: Panduan Lengkap
 
 ## Perkenalan
@@ -151,11 +146,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur Aspose.
 - **Mendukung**: https://forum.aspose.com/c/imaging/14
 
 Mulailah perjalanan Anda untuk menguasai pemrosesan gambar dengan Aspose.Imaging hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

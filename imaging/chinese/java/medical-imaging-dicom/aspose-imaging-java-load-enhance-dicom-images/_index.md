@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：加载和增强 DICOM 图像
 
 ## 介绍
@@ -206,11 +201,3 @@ try (FileInputStream fis = new FileInputStream(file)) {
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 通过本教程，您现在可以使用 Aspose.Imaging 强大的图像处理功能来增强您的 Java 应用程序。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

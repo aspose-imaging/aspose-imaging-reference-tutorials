@@ -14,11 +14,6 @@ url: /hu/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan méretezzünk át TIFF képeket hatékonyan Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -214,14 +209,6 @@ A: Látogassa meg a [Aspose.Imaging Fórumot](https://forum.aspose.com/c/imaging
 - **Temporary License**: [Itt kérheti](https://purchase.aspose.com/temporary-license/)
 
 Ezzel az útmutatóval készen áll a TIFF képek betöltésére, átméretezésére és mentésére Java-ban, miközben a memóriahasználatot kordában tartja. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

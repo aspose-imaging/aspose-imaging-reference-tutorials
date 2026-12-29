@@ -15,11 +15,6 @@ url: /de/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man Aspose.Imaging Java für Bildkompression und Formatkonvertierung verwendet
 
 Im Bereich der digitalen Bildverarbeitung ist ein effizientes Dateimanagement entscheidend, insbesondere bei der Verarbeitung großer Mengen hochauflösender Bilder. Egal, ob Sie Entwickler oder Fotograf sind, **wie man Aspose** effektiv nutzt, kann sowohl Zeit als auch Speicherplatz sparen. In diesem Tutorial lernen Sie, wie man ein PNG komprimiert, es mit Deflate‑Kompression in ein TIFF konvertiert, den Alphakanal überprüft und das Bild anschließend wieder in ein PNG mit True‑Color‑Transparenz zurückkonvertiert – alles mit Aspose.Imaging für Java.
@@ -191,11 +186,3 @@ A: Eine kostenlose Testversion ist verfügbar; jedoch erfordert der volle Funkti
 - **Kostenlose Testversion:** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **Temporäre Lizenz:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Support:** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

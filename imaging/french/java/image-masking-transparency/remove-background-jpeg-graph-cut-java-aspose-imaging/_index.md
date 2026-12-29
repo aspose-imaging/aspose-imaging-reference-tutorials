@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation d'images en Java avec Aspose.Imaging : supprimer les arrière-plans avec Graph Cut
 
 Bienvenue dans ce guide complet conçu pour vous aider à maîtriser la manipulation d'images grâce à la puissante bibliothèque Aspose.Imaging en Java. Si vous avez déjà rencontré des difficultés avec la suppression manuelle de l'arrière-plan ou recherché une méthode plus automatisée pour traiter vos images, ce tutoriel est fait pour vous. Nous explorerons les fonctionnalités de masquage automatique d'Aspose.Imaging avec l'algorithme Graph Cut pour supprimer facilement l'arrière-plan de vos images.
@@ -215,11 +210,3 @@ Pour améliorer vos compétences, explorez d'autres fonctionnalités d'Aspose.Im
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 Commencez votre voyage avec Aspose.Imaging dès aujourd'hui et libérez tout le potentiel du traitement d'images en Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

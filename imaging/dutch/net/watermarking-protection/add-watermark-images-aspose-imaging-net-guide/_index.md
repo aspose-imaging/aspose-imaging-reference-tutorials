@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een watermerk toevoegen aan afbeeldingen met Aspose.Imaging voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -161,11 +156,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u watermerken aan afbeelding
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Door gebruik te maken van deze bronnen kunt u de Aspose.Imaging-bibliotheek voor .NET verder verkennen en onder de knie krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

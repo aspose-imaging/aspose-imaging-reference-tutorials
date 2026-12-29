@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Imaging ile FODG Görüntü Desteği
 
 Aspose.Imaging for Java'nın gücünden yararlanarak görüntüleri etkili bir şekilde düzenlemek ve dönüştürmek istiyorsanız doğru yerdesiniz. Bu kapsamlı eğitimde, Aspose.Imaging for Java ile çalışma sürecinde, ön koşullardan paketleri içe aktarmaya ve her örneği birden fazla kolay takip edilebilir adıma ayırmaya kadar size rehberlik edeceğiz.
@@ -121,11 +115,3 @@ Aspose.Imaging for Java, JPEG, PNG ve BMP gibi yaygın formatların yanı sıra 
 ### S5: Aspose.Imaging for Java toplu görüntü işleme için uygun mudur?
 
 Evet, Aspose.Imaging for Java toplu görüntü işleme için oldukça uygundur. Bunu, birden fazla görüntünün işlenmesini ve dönüştürülmesini verimli bir şekilde otomatikleştirmek için kullanabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

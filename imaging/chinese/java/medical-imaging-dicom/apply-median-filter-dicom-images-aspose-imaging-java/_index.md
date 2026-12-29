@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 标题：使用 Aspose.Imaging Java 掌握 DICOM 图像处理：应用中值滤波器
 
 ## 介绍
@@ -188,11 +183,3 @@ Aspose.Imaging Java 可以集成到各种系统中，以增强医学成像解决
 - **支持论坛**： [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14)
 
 立即开始探索 Aspose.Imaging for Java 强大的图像处理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

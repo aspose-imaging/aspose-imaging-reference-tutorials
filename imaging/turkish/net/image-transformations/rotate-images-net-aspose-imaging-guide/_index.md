@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Kullanarak .NET'te Görüntüleri Döndürme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -159,11 +154,3 @@ Daha fazla bilgi ve yardım için:
 - **Destek**: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/imaging/14) yardım ve topluluk tartışmaları için.
 
 Bu tekniklere hakim olarak, çok çeşitli görüntü işleme görevlerini güvenle ele almak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

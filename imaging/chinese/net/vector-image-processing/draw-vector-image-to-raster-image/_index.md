@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Imaging for .NET 中将矢量图像绘制为光栅图像
-
 
 您是否希望在 .NET 应用程序中轻松地将矢量图像转换为光栅图像？Aspose.Imaging for .NET 为这项任务提供了高效的解决方案。在本分步指南中，我们将引导您完成使用 Aspose.Imaging for .NET 将矢量图像绘制为光栅图像的过程。 
 
@@ -119,12 +112,3 @@ Aspose.Imaging for .NET 是一个 .NET 库，提供强大的图像处理功能�
 
 ### 在哪里可以获得 Aspose.Imaging for .NET 的支持？
 如需任何支持或疑问，您可以访问 [Aspose.Imaging 论坛](https://forum。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

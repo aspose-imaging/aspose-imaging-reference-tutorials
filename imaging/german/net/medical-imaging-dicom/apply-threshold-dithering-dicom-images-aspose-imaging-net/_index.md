@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie Schwellenwert-Dithering auf DICOM-Bilder mit Aspose.Imaging für .NET an
 
 ## Einführung
@@ -157,11 +152,3 @@ Sind Sie bereit, Ihre DICOM-Bildverarbeitungskenntnisse zu erweitern? Implementi
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Dieser umfassende Leitfaden stattet Sie mit allem aus, was Sie brauchen, um mit Aspose.Imaging für .NET Schwellenwert-Dithering auf DICOM-Bilder anzuwenden und so Ihre Bildverarbeitungsfunktionen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek arányos átméretezése az Aspose.Imaging for .NET használatával
 ## Bevezetés
 képek átméretezése az eredeti arányok megőrzése mellett kulcsfontosságú számos alkalmazásban, például weboptimalizálásban, miniatűrök létrehozásában vagy nyomtatás előkészítésében. Az Aspose.Imaging for .NET segítségével könnyedén elérheti az arányos képátméretezést, biztosítva, hogy a vizuális elemek élesek és professzionálisak maradjanak.
@@ -129,11 +124,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 - [Ingyenes próbaverzió](https://releases.aspose.com/imaging/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

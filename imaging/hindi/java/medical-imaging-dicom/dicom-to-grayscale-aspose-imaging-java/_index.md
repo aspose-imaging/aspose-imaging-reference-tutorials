@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके DICOM छवियों को ग्रेस्केल में परिवर्तित करना
 
 ## परिचय
@@ -157,11 +152,3 @@ Aspose.Imaging Java के साथ DICOM इमेज को ग्रेस�
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging Java के साथ अपनी यात्रा शुरू करें और Java में इमेज प्रोसेसिंग की विशाल क्षमता का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

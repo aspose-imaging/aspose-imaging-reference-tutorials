@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений .NET: загрузка и извлечение дат изменений с помощью Aspose.Imaging
 
 ## Введение
@@ -136,11 +131,3 @@ A: Aspose.Imaging поддерживает пакетные операции п�
 - **Форум поддержки**: [Задавайте вопросы здесь](https://forum.aspose.com/c/imaging/14)
 
 Начните использовать Aspose.Imaging сегодня, чтобы улучшить свои .NET-приложения с помощью надежных возможностей обработки изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

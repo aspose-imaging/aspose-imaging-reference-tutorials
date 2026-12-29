@@ -9,12 +9,6 @@ url: /ja/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 用 Aspose.Imaging で Otsu 閾値二値化を適用する方法
 
 Java プロジェクトで画像に **Otsu 閾値** を適用したい場合は、ここが最適です。このチュートリアルでは、画像の読み込み、キャッシュによる高速アクセス、最適閾値の自動決定、そして二値化した結果の保存までの一連のフローを解説します。最後まで読めば、任意の Java ベース画像処理パイプラインにシームレスに組み込めるコードスニペットが手に入ります。
@@ -116,11 +110,3 @@ A: 可能です。ノイズが多い画像では `filterGaussianBlur` などの�
 **最終更新日:** 2026-01-17  
 **テスト環境:** Aspose.Imaging for Java 24.12  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

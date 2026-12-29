@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Imaging을 사용하여 AVIF 이미지를 로드하는 방법: 완전한 개발자 가이드
 
 ## 소개
@@ -201,11 +196,3 @@ Java 프로젝트를 한 단계 더 발전시킬 준비가 되셨나요? 지금 
 - **지원하다:** 커뮤니티에 참여하고 지원을 구하세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 이러한 리소스를 활용하면 프로젝트에서 Aspose.Imaging for Java의 강력한 기능을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

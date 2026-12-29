@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用した Java での画像操作のマスター: グラフカットを使用して背景を削除する
 
 この包括的なガイドへようこそ。Javaで強力なAspose.Imagingライブラリを使った画像操作をマスターできるよう設計されています。手作業で背景を消すのに苦労したことがある方、あるいは画像処理をより自動化する方法を探している方は、このチュートリアルがまさにうってつけです。Aspose.Imagingの自動マスク機能とGraph Cutアルゴリズムを活用して、画像からシームレスに背景を消す方法を詳しく解説します。
@@ -215,11 +210,3 @@ public class RemoveBackgroundGraphCut {
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Aspose.Imaging を使い始めて、Java での画像処理の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

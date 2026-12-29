@@ -7,11 +7,6 @@ url: /ja/net/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET アニメーションとマルチフレーム画像のチュートリアル（Aspose.Imaging 用）
 
 動的なビジュアルコンテンツの作成は、最新の .NET アプリケーションにおいて一般的な要件です—目を引くアニメーション PNG（APNG）、ループする GIF、またはマルチフレーム TIFF が必要な場合でも。本ガイドでは Aspose.Imaging を使用して **APNG の作成方法** を学び、さらに **GIF のループ回数設定**、**TIFF から APNG への変換**、**.NET でのアニメーション GIF の作成** といった関連技術も紹介します。以下の各チュートリアルは、実際のシナリオを通じて、すぐに実行できる C# コードと共に解説するので、すぐに魅力的なグラフィックの作成を始められます。
@@ -84,11 +79,3 @@ A: フル商用ライセンスは評価制限を解除し、優先サポート�
 **最終更新日:** 2026-02-06  
 **テスト環境:** Aspose.Imaging 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

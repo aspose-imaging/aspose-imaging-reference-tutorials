@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して非可逆 GIF 圧縮を実装する方法
 
 ## 導入
@@ -146,11 +141,3 @@ Aspose.Imaging は、自動化された画像処理パイプラインやコン�
 - **無料トライアル**： [試してみる](https://releases.aspose.com/imaging/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [質問する](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

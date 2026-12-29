@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Imaging for .NET 中绘制贝塞尔曲线
 
 Aspose.Imaging for .NET 是一个功能强大的库，提供全面的图像处理和处理支持。在本教程中，我们将指导您使用 Aspose.Imaging for .NET 绘制贝塞尔曲线。贝塞尔曲线对于在 .NET 应用程序中创建流畅且视觉上引人入胜的图形至关重要。
@@ -134,11 +128,3 @@ A4：是的，Aspose.Imaging for .NET 支持多种图像格式，包括 BMP、PN
 ### 问题5：在哪里可以找到有关 Aspose.Imaging for .NET 的更多资源和支持？
 
 A5：您可以探索 [文档](https://reference.aspose.com/imaging/net/) 对于 Aspose.Imaging for .NET 并寻求帮助 [Aspose.Imaging 论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ग्राफकट विधि का उपयोग करके Aspose.Imaging Java के साथ इमेज ऑटो-मास्किंग में महारत हासिल करना
 
 आज के डिजिटल युग में, इमेज प्रोसेसिंग और हेरफेर कई सॉफ्टवेयर अनुप्रयोगों के आवश्यक घटक हैं, फोटो एडिटिंग टूल से लेकर मशीन लर्निंग सिस्टम तक, जिन्हें ऑब्जेक्ट डिटेक्शन और सेगमेंटेशन की आवश्यकता होती है। Aspose.Imaging for Java में उपलब्ध एक शक्तिशाली विशेषता ग्राफकट सेगमेंटेशन विधि का उपयोग करके स्वचालित इमेज मास्किंग है। यह ट्यूटोरियल आपको इस सुविधा को लागू करने में मार्गदर्शन करेगा, जिससे आपको इसे अपनी परियोजनाओं में सहजता से एकीकृत करने में मदद मिलेगी।
@@ -234,11 +229,3 @@ class LEIntegerReader {
 - **सहायता**: [Aspose.Imaging फ़ोरम](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging और Java के साथ आज ही इमेज ऑटो-मास्किंग में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

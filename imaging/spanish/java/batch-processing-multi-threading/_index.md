@@ -70,10 +70,6 @@ url: /es/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de imágenes en paralelo java con Aspose.Imaging
 
 Procesar miles de imágenes una tras otra rápidamente se convierte en un cuello de botella en las aplicaciones Java modernas. **Parallel image processing java** distribuye la carga de trabajo entre todos los núcleos de CPU disponibles, reduciendo el tiempo de ejecución de forma drástica mientras mantiene predecible el uso de memoria. En este tutorial verás cómo Aspose.Imaging for Java facilita el manejo por lotes, el escalado y la afinación del rendimiento, y recorrerás un flujo de trabajo completo listo para producción.
@@ -112,16 +108,16 @@ Escalar un flujo de trabajo de imágenes requiere más que hilos; debes reducir 
 
 ## Tutoriales disponibles
 
-### [Procesar por lotes archivos TIFF con Aspose.Imaging para Java - Tutorial]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [Procesar por lotes archivos TIFF con Aspose.Imaging para Java - Tutorial](./batch-process-export-tiff-aspose-imaging-java/)
 Aprende cómo procesar y exportar eficientemente imágenes TIFF por lotes usando Aspose.Imaging en Java. Optimiza tu flujo de trabajo de procesamiento de imágenes.
 
-### [Domina la gestión de imágenes en java con Aspose.Imaging: batch & multi-threading]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [Domina la gestión de imágenes en java con Aspose.Imaging: batch & multi-threading](./aspose-imaging-java-image-management/)
 Aprende cómo cargar, guardar y eliminar imágenes de manera eficiente usando Aspose.Imaging para Java. Mejora tus aplicaciones Java con potentes técnicas de gestión de imágenes.
 
-### [Procesamiento de imágenes en paralelo en java con Aspose.Imaging: multithreading & batch handling]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [Procesamiento de imágenes en paralelo en java con Aspose.Imaging: multithreading & batch handling](./parallel-image-processing-aspose-imaging-java/)
 Aprende cómo mejorar la eficiencia del procesamiento de imágenes usando Aspose.Imaging y ExecutorService para tareas paralelas en Java. Incrementa la productividad con técnicas de multihilo.
 
-### [Acceso sincronizado a streams en java con Aspose.Imaging: una guía completa]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [Acceso sincronizado a streams en java con Aspose.Imaging: una guía completa](./implement-synchronized-stream-access-aspose-imaging-java/)
 Aprende cómo implementar acceso sincronizado a streams usando Aspose.Imaging para Java. Garantiza operaciones thread‑safe y mejora el rendimiento en tus aplicaciones multihilo.
 
 ## Recursos adicionales
@@ -156,14 +152,6 @@ A: El tutorial “Procesamiento de imágenes en paralelo en java con Aspose.Imag
 **Probado con:** Aspose.Imaging 24.12 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -187,11 +175,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Tutorial de procesamiento de imágenes Java - Exportación de imágenes multihilo con Aspose.Imaging para Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Procesamiento de imágenes Java con Aspose.Imaging: Cargar y extraer píxeles eficientemente](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Domina Aspose.Imaging para Java: Técnicas y optimización del procesamiento de imágenes](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

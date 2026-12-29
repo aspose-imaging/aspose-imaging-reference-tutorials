@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Cómo cargar y guardar archivos EMF fácilmente
 
 ## Introducción
@@ -155,11 +150,3 @@ Para mejorar tus habilidades, explora el [Documentación de Aspose.Imaging](http
 - **Foro de soporte:** [Comunidad Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Imaging para .NET y mejore las capacidades de procesamiento de imágenes de su aplicación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

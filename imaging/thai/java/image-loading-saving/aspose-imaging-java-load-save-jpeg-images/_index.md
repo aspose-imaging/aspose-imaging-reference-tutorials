@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและบันทึกรูปภาพโดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ A: แน่นอน คุณสามารถวนซ้ำผ่านไ�
 - **สนับสนุน:** [ฟอรั่ม Aspose สำหรับการสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเชี่ยวชาญการประมวลผลภาพด้วย Aspose.Imaging ใน Java ได้ไม่ยาก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

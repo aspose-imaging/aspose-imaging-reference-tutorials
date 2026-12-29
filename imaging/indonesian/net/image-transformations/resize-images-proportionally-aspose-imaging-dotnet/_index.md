@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Ukuran Gambar Secara Proporsional Menggunakan Aspose.Imaging untuk .NET
 ## Perkenalan
 Mengubah ukuran gambar sambil mempertahankan proporsi aslinya sangat penting dalam berbagai aplikasi, seperti pengoptimalan web, pembuatan gambar mini, atau persiapan cetak. Dengan Aspose.Imaging for .NET, Anda dapat mengubah ukuran gambar secara proporsional dengan mudah, memastikan visual Anda tetap tajam dan profesional.
@@ -129,11 +124,3 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya!
 - [Uji Coba Gratis](https://releases.aspose.com/imaging/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 이미지 처리 마스터하기: Aspose.Imaging Java 튜토리얼
 
 ## 소개
@@ -181,11 +176,3 @@ A5: Aspose.Imaging 자체에는 명확한 제한이 없지만, 매우 큰 이미
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따라 하면 이제 Aspose.Imaging을 사용하여 Java 애플리케이션에서 효과적인 이미지 처리를 구현할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Transparansi Gambar: Menerapkan Java Aspose.Imaging untuk Menampilkan Opacity PNG
 
 ## Perkenalan
@@ -180,11 +175,3 @@ Siap untuk menjelajah lebih jauh? Coba terapkan solusi ini dan lihat bagaimana s
 - **Mendukung**: Bergabunglah dalam diskusi dan ajukan pertanyaan tentang [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Dengan panduan lengkap ini, Anda kini siap menguasai transparansi gambar di Java menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

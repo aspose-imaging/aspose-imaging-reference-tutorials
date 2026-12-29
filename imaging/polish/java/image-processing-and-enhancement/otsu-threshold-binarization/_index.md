@@ -10,12 +10,6 @@ url: /pl/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zastosować binaryzację progową Otsu przy użyciu Aspose.Imaging dla Java
 
 Jeśli potrzebujesz **zastosować progowanie Otsu** do obrazu w projekcie Java, trafiłeś we właściwe miejsce. W tym samouczku przeprowadzimy Cię przez cały proces — wczytanie obrazu, buforowanie go dla szybkiego dostępu, automatyczne określenie optymalnego progu oraz zapisanie wynikowego obrazu binarnego. Na końcu będziesz mieć gotowy fragment kodu, który bezproblemowo wpasuje się w każdy pipeline przetwarzania obrazów oparty na Javie.
@@ -117,11 +111,3 @@ A: Oczywiście. Zastosuj filtry (np. `filterGaussianBlur`) przed wywołaniem `bi
 **Ostatnia aktualizacja:** 2026-01-17  
 **Testowano z:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

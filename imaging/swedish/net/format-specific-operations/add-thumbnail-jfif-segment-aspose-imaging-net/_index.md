@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en miniatyrbild i JFIF-segmentet i JPEG-filer med hjälp av Aspose.Imaging för .NET
 
 ## Introduktion
@@ -177,11 +172,3 @@ För närvarande stöder JFIF-segmentet en enda miniatyrbild; du kan dock bädda
 - **Gratis provperiod**: [Starta din gratis provperiod](https://releases.aspose.com/imaging/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,12 +14,6 @@ url: /hi/java/document-conversion-and-processing/frame-saving-in-different-raste
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff to png java – TIFF को PNG में बदलें और विभिन्न रास्टर फ़ॉर्मेट्स में फ्रेम सहेजें
 
 मल्टी‑पेज TIFF फ़ाइलों के साथ काम करना दस्तावेज‑भारी अनुप्रयोगों में एक सामान्य परिदृश्य है। यदि आपको **convert tiff to png** करना है—या व्यक्तिगत फ्रेम निकालकर उन्हें अन्य रास्टर फ़ॉर्मेट्स में संग्रहीत करना है—तो Aspose.Imaging for Java प्रक्रिया को सरल और तेज़ बनाता है। इस ट्यूटोरियल में हम TIFF को लोड करने, उसके फ्रेमों पर इटररेट करने, और प्रत्येक को PNG के रूप में सहेजने के सटीक चरणों से गुजरेंगे (बाद में आप आसानी से BMP या GIF में स्विच कर सकते हैं)। अंत तक आप देखेंगे कि कैसे **how to convert tiff** को समर्थित किसी भी रास्टर फ़ॉर्मेट में कुछ ही लाइनों के कोड से बदला जा सकता है।
@@ -117,11 +111,3 @@ A: किसी भी प्रश्न, समस्या, या सहा�
 **Last Updated:** 2026-04-28  
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ độ trong suốt của hình ảnh: Triển khai Aspose.Imaging Java để hiển thị độ mờ PNG
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Sẵn sàng khám phá thêm? Hãy thử triển khai giải pháp này và xem 
 - **Ủng hộ**:Tham gia thảo luận và đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã sẵn sàng để làm chủ tính năng trong suốt của hình ảnh trong Java bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

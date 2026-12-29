@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizálja a képbetöltést/gyorsítótárazást és állítsa be a gamma értékét az Aspose.Imaging for .NET segítségével
 
 ## C# technikák elsajátítása: .NET alkalmazásaid fejlesztése
@@ -220,11 +215,3 @@ Az Aspose.Imaging for .NET használatával megtanultad, hogyan töltsd be és gy
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével most már képes leszel fejlett képfeldolgozási funkciókat megvalósítani .NET alkalmazásaidban az Aspose.Imaging használatával. Jó szórakozást a további felfedezéshez és projektjeid fejlesztéséhez!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

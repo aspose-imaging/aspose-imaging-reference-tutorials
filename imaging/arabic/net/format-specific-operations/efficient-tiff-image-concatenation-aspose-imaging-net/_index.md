@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ربط صور TIFF بكفاءة باستخدام Aspose.Imaging .NET: دليل شامل
 
 ## مقدمة
@@ -239,11 +234,3 @@ Aspose.Imaging for .NET هي مكتبة تتيح للمطورين العمل م�
 
 **3. هل يمكن استخدام هذه الطريقة لتنسيقات الصور الأخرى؟**
 نعم، يدعم Aspose.Imaging تنسيقات مختلفة مثل JPEG، PNG، BMP، وما إلى ذلك، مع وظائف مماثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

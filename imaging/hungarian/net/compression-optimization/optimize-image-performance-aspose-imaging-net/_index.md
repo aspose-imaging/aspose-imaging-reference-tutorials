@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képteljesítmény optimalizálása .NET-ben az Aspose.Imaging segítségével: Betöltés és kontraszt beállítása
 
 ## Bevezetés
@@ -173,11 +168,3 @@ További felfedezéshez érdemes lehet belemerülni az Aspose.Imaging fejlettebb
 - **Támogatási fórum**: [Aspose.Imaging támogatás](https://forum.aspose.com/c/imaging/14)
 
 Tedd meg a következő lépést: valósítsd meg ezeket az optimalizálásokat a .NET projektjeidben, és fedezd fel, hogyan emelheti az Aspose.Imaging a képfeldolgozási feladataid szintjét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

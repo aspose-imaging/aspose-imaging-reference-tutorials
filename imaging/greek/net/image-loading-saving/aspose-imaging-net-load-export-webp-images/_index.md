@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας με το Aspose.Imaging .NET: Φόρτωση και εξαγωγή εικόνων στο WebP
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ image.Save(outputPath, options);
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας στην επεξεργασία εικόνας με σιγουριά χρησιμοποιώντας το Aspose.Imaging .NET και εξερευνήστε ατελείωτες δυνατότητες στην ψηφιακή απεικόνιση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

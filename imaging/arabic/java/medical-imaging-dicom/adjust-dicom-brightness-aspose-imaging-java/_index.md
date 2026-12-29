@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور: ضبط سطوع DICOM باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -186,11 +181,3 @@ image.save(outputFile, new BmpOptions());
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 استمتع بقوة Aspose.Imaging for Java للارتقاء بمهام معالجة الصور الخاصة بك بسهولة ودقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

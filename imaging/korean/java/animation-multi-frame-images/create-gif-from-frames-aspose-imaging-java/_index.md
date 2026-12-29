@@ -82,10 +82,6 @@ url: /ko/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용하여 프레임에서 GIF 만들기
 
 ## 소개
@@ -263,10 +259,3 @@ A: 물론입니다—메모리를 현명하게 관리하고 중간 객체를 즉
 - [Aspose.Imaging Java로 애니메이션 GIF 만들기: 프레임 및 루프 제어](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Java에서 PNG 로드, Aspose.Imaging으로 애니메이션 PNG 만들기](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [Aspose.Imaging for Java로 다중 페이지 TIFF 만들기 – 완전 가이드](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

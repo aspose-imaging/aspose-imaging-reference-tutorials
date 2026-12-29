@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konfigurace obrázků BMP v .NET pomocí Aspose.Imaging: Kompletní průvodce
 
 ## Zavedení
@@ -161,11 +156,3 @@ A5: Optimalizací konfiguračních nastavení, efektivní správou paměti a vyu
 - **Bezplatná zkušební verze**: [Stáhnout Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora zobrazování Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

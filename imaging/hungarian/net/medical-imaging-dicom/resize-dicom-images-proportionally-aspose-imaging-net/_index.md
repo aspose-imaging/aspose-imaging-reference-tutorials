@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Arányos DICOM képátméretezés az Aspose.Imaging for .NET segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -86,11 +81,3 @@ string outputDir = "YOUR_OUTPUT_DIRECTORY";
 // DICOM fájl megnyitása olvasáshoz
 using (var fileStream = new FileStream(dataDir + "/file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

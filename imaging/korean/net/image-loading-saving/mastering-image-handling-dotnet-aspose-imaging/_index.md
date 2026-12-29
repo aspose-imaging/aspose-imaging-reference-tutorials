@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 이미지 처리 마스터하기: PNG 파일 로드 및 저장
 
 ## 소개
@@ -97,11 +92,3 @@ PNG 이미지를 저장할 파일 경로를 설정하세요. `"YOUR_OUTPUT_DIREC
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

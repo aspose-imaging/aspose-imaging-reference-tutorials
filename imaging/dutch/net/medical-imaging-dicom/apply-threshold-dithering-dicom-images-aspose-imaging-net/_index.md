@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Drempeldithering toepassen op DICOM-afbeeldingen met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -157,11 +152,3 @@ Klaar om je DICOM-beeldverwerkingsvaardigheden naar een hoger niveau te tillen? 
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Deze uitgebreide handleiding geeft u alles wat u nodig hebt om drempelwaarde-dithering toe te passen op DICOM-afbeeldingen met behulp van Aspose.Imaging voor .NET, waardoor uw beeldverwerkingsmogelijkheden worden uitgebreid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

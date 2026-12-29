@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e salvar um metarquivo aprimorado (EMF) usando Aspose.Imaging para Java
 
 ## Introdução
@@ -199,11 +194,3 @@ Sempre use blocos try-catch para lidar com possíveis IOExceptions ou outras exc
 - **Apoiar**: Junte-se à discussão em [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Com esses recursos, você estará bem equipado para se aprofundar no processamento de imagens com o Aspose.Imaging para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

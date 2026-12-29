@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak przetwarzać i tworzyć przezroczyste obrazy PNG przy użyciu Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -166,11 +161,3 @@ Spróbuj wdrożyć te funkcje w swoim kolejnym projekcie, aby zobaczyć, jak Asp
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/imaging/net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia i społeczności](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

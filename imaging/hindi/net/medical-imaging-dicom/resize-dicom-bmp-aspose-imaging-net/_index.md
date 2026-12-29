@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मेडिकल इमेजिंग के लिए Aspose.Imaging .NET का उपयोग करके DICOM को BMP में आकार दें
 
 ## परिचय
@@ -150,11 +145,3 @@ image.Save(outputDir + "/DICOMSimpleResizing_out.bmp", new BmpOptions());
 - **अस्थायी लाइसेंस**विस्तारित परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें।
 
 Aspose.Imaging .NET का प्रभावी ढंग से उपयोग करने में अपनी समझ और कौशल को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

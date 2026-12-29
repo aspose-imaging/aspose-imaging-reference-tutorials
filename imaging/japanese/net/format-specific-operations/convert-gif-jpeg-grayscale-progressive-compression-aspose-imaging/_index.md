@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 包括的なガイド: Aspose.Imaging .NET を使用して、グレースケールとプログレッシブ圧縮で GIF を JPEG に変換する
 
 ## 導入
@@ -156,11 +151,3 @@ A: はい、異なるバージョンの.NET FrameworkおよびCoreで動作す�
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging を使った変換プロセスをマスターすれば、.NET アプリケーションで複雑な画像処理タスクを効率的に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging .NET để xử lý hình ảnh DjVu
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ A: Có, nó có thể được tích hợp vào các ứng dụng ASP.NET và c�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn tận dụng Aspose.Imaging cho nhu cầu xử lý hình ảnh DjVu của bạn trong .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

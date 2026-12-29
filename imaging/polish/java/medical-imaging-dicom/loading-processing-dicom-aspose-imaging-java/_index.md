@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy samouczek: ładowanie i przetwarzanie obrazów DICOM przy użyciu Aspose.Imaging dla Java
 
 ## Wstęp
@@ -185,11 +180,3 @@ Aby dalej odkrywać możliwości Aspose.Imaging, rozważ wypróbowanie innych fu
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do wydajnego obsługiwania obrazów DICOM przy użyciu Aspose.Imaging for Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

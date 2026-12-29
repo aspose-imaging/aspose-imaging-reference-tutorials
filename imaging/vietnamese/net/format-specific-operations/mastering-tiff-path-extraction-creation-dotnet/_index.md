@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc trích xuất và tạo đường dẫn TIFF bằng .NET bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 - **Tải xuống:** [Aspose.Imaging phát hành](https://releases.aspose.com/imaging/net/)
 - **Mua:** [Mua Aspose.Total](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Imaging cho .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak stosować dithering progowy do obrazów DICOM przy użyciu Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -157,11 +152,3 @@ Gotowy, aby rozwinąć swoje umiejętności przetwarzania obrazu DICOM? Wdróż 
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Ten kompleksowy przewodnik wyposaży Cię we wszystko, co potrzebne, aby zastosować dithering progowy do obrazów DICOM przy użyciu Aspose.Imaging dla .NET, zwiększając Twoje możliwości przetwarzania obrazów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

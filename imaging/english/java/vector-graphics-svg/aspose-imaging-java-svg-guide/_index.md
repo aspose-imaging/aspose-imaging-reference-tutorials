@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Loading and Saving SVG Images with Aspose.Imaging for Java
 
 ## Introduction
@@ -209,11 +204,3 @@ Ready to take your Java projects to the next level? Dive into implementing these
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Start integrating Aspose.Imaging for Java today and streamline your image processing workflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

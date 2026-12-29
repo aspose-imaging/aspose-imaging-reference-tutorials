@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της φόρτωσης εικόνων DICOM με το Aspose.Imaging Java: Ένα ολοκληρωμένο σεμινάριο
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ A5: Μπορείτε να ζητήσετε βοήθεια από [Φόρουμ �
 - **Αίτηση Προσωρινής Άδειας:** Υποβάλετε αίτηση για προσωρινή άδεια χρήσης για την αξιολόγηση όλων των λειτουργιών στο [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει να είστε άρτια εξοπλισμένοι για να χειρίζεστε εικόνες DICOM στις εφαρμογές Java σας χρησιμοποιώντας το Aspose.Imaging. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF Görüntüsünü Aspose.Imaging for .NET Kullanarak PDF'ye Nasıl Dönüştürürsünüz
 
 ## giriiş
@@ -168,11 +163,3 @@ A5: Sağlam olsa da, bazı gelişmiş özellikler tam işlevsellik için ücretl
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuz, Aspose.Imaging for .NET kullanarak TIFF görüntülerini PDF'lere dönüştürmeye başlamak için gereken tüm bilgileri sağlar ve belge yönetimi çözümlerinizi güçlendirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come convertire PNG in PDF utilizzando Aspose.Imaging .NET
 
 ## Introduzione
@@ -169,11 +164,3 @@ Per gestire in modo efficace l'utilizzo della memoria, si consiglia di suddivide
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Inizia subito il tuo viaggio con Aspose.Imaging e trasforma le tue attività di elaborazione delle immagini in flussi di lavoro semplificati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

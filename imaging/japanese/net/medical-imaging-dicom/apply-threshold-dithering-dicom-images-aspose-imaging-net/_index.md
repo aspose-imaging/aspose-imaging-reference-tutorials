@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して DICOM 画像にしきい値ディザリングを適用する方法
 
 ## 導入
@@ -157,11 +152,3 @@ DICOM 画像処理スキルをさらに向上させたいですか? 今すぐソ
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 この包括的なガイドには、Aspose.Imaging for .NET を使用して DICOM 画像にしきい値ディザリングを適用するために必要なものがすべて揃っており、画像処理機能が強化されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

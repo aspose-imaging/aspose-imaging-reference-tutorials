@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Průvodce převodem obrázků DICOM do stupňů šedi pomocí Aspose.Imaging .NET pro lékařské zobrazování
 
 Vítejte v našem podrobném tutoriálu o převodu obrázků DICOM do stupňů šedi pomocí výkonné knihovny Aspose.Imaging v .NET. Tato příručka vám pomůže zorientovat se v běžných problémech spojených s lékařskými zobrazovacími daty, ať už pracujete s velkými datovými sadami nebo integrujete zpracování obrazu do zdravotnických aplikací.
@@ -151,11 +146,3 @@ Prozkoumejte další funkce Aspose.Imaging nebo integrujte další techniky zpra
 - [Bezplatná zkušební verze](https://releases.aspose.com/imaging/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

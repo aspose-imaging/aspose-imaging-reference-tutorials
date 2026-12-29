@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation d'images en Java avec Aspose.Imaging
 
 ## Introduction
@@ -216,11 +211,3 @@ Prêt à mettre en pratique vos apprentissages ? Essayez d'intégrer ces foncti
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dans votre voyage avec Aspose.Imaging pour Java et libérez tout le potentiel de manipulation d'images dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

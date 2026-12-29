@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ ब्रैडली के अनुकूली थ्रेशोल्ड का उपयोग करके DICOM छवियों को बाइनरीकृत करें
 
 ## परिचय
@@ -170,11 +165,3 @@ A5: प्रभावी होने के बावजूद, यह उन 
 - **सहायता**किसी भी प्रश्न के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET के साथ अपनी यात्रा शुरू करें और मेडिकल इमेजिंग में नई क्षमताओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

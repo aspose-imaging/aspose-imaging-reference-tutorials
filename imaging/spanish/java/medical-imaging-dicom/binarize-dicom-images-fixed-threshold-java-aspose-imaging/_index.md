@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo realizar binarización con umbral fijo en imágenes DICOM usando Aspose.Imaging para Java
 
 ## Introducción
@@ -174,11 +169,3 @@ En este tutorial, hemos aprendido a realizar la binarización de umbral fijo en 
 - **Prueba gratuita y licencia temporal**Pruébelo antes de comprarlo en [Lanzamientos](https://releases.aspose.com/imaging/java/) o obtener una licencia temporal de [Licencias temporales](https://purchase.aspose.com/temporary-license/).
 
 Siguiendo este tutorial, ya podrás implementar la binarización de umbral fijo en imágenes DICOM con Aspose.Imaging para Java de forma eficaz. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh-hant/java/image-processing-and-enhancement/fixed-threshold-binarization
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Imaging for Java 的固定閾值二值化
 
 ## 簡介
@@ -138,11 +132,3 @@ A: 此函式庫支援調整大小、裁切、旋轉、套用濾鏡、格式轉�
 **最後更新：** 2026-01-14  
 **測試環境：** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

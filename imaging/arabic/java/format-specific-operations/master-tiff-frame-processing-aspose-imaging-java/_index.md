@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور باستخدام Aspose.Imaging Java: تحميل وحفظ إطارات TIFF بتنسيق PNG
 
 ## مقدمة
@@ -168,11 +163,3 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 - **يدعم**:انضم إلى المناقشات واطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك لإتقان Aspose.Imaging في Java اليوم، وقم بتغيير طريقة تعاملك مع مهام معالجة الصور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # उन्नत ग्राफिक्स के लिए Aspose.Imaging के साथ .NET में छवि हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -152,11 +147,3 @@ Aspose.Imaging के साथ काम करते समय, ध्या�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 .NET के लिए Aspose.Imaging के साथ कोडिंग का आनंद लें! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

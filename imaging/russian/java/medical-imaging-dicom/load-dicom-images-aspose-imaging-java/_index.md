@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить изображение DICOM с помощью Aspose.Imaging Java: полное руководство
 
 ## Введение
@@ -172,11 +167,3 @@ Aspose.Imaging в первую очередь ориентирован на DICO
 - **Поддерживать:** Присоединяйтесь к сообществу Aspose на форуме поддержки для получения помощи.
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию возможностей Aspose.Imaging в своих приложениях Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

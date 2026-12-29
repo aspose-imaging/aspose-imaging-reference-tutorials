@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 .NET 图像遮罩和透明度教程
 
 我们的图像蒙版和透明度教程将向您展示如何使用 .NET 中的 Aspose.Imaging 实现高级选择和蒙版技术。这些实用指南演示了如何创建自动和手动蒙版、实现魔棒选择工具、使用 Alpha 通道以及应用透明效果。每个教程都包含常见蒙版场景的详细 C# 代码示例，帮助您构建具有专业级选择功能的复杂图像编辑应用程序。
@@ -45,11 +40,3 @@
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

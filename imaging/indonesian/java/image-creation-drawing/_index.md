@@ -8,11 +8,6 @@ url: /id/java/image-creation-drawing/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pembuatan Gambar dan Menggambar dengan Aspose.Imaging untuk Java
 
 Jika Anda ingin **menggabungkan gambar gaya Java** atau menggambar grafik secara programatik, Anda berada di tempat yang tepat. Pusat ini mengumpulkan semua tutorial penting Aspose.Imaging untuk Java yang Anda perlukan untuk menguasai pembuatan gambar, menggambar bentuk, dan manipulasi lanjutan. Baik Anda ingin **menggambar bentuk Java**, **membuat gambar BMP Java**, atau sekadar mencampur dan menggabungkan gambar, setiap panduan akan memandu Anda melalui kode langkah demi langkah.
@@ -135,11 +130,3 @@ A: Tentu saja. Perpustakaan ini murni Java dan dapat dipanggil dari skrip build,
 **Terakhir Diperbarui:** 2026-01-04  
 **Diuji Dengan:** Aspose.Imaging 24.11 for Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

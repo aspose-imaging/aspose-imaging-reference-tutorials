@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 綜合指南：使用 Aspose.Imaging for Java 將 DjVu 轉換為 TIFF
 
 ## 介紹
@@ -300,11 +295,3 @@ public class SaveAsTiff {
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 透過遵循本指南，您已經掌握了高效處理 DjVu 到 TIFF 轉換的技能。繼續使用 Aspose.Imaging 探索和增強您的 Java 應用程式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

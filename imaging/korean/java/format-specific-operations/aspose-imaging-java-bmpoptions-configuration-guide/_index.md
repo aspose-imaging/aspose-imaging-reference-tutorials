@@ -47,11 +47,6 @@ url: /ko/java/format-specific-operations/aspose-imaging-java-bmpoptions-configur
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging BmpOptions를 사용한 Java BMP 이미지 생성
 
 ## 소개
@@ -242,12 +237,3 @@ A: PNG를 32‑bit BMP로 변환하면 알파 채널이 보존되어 반투명 �
 - [Aspose.Imaging for Java를 사용한 BMP 이미지 생성 방법: 완전 가이드](/imaging/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/)
 - [포괄적인 가이드: Aspose.Imaging Java 이미지 처리 및 내보내기](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [효율적인 PNG 이미지 처리 with Aspose.Imaging for Java - 단계별 가이드](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van beeldverwerking in .NET met Aspose.Imaging: PNG-bestanden laden en opslaan
 
 ## Invoering
@@ -97,11 +92,3 @@ Stel het bestandspad in waar u uw PNG-afbeelding wilt opslaan. Zorg ervoor `"YOU
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

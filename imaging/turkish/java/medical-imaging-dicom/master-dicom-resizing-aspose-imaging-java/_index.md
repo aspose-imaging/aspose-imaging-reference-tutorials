@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Başlık: Aspose.Imaging Java ile DICOM Görüntü Yeniden Boyutlandırmada Ustalaşma
 
 ## giriiş
@@ -183,11 +178,3 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu teknikleri deney
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kapsamlı kılavuzu takip ederek artık Aspose.Imaging for Java'yı kullanarak DICOM görüntü işleme görevlerini verimli bir şekilde yönetebilecek donanıma sahip olacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

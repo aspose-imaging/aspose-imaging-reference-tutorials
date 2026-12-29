@@ -49,10 +49,6 @@ url: /id/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Ekstraksi Frame TIFF ke Format BMP menggunakan Aspose.Imaging Java
 
 ## Pendahuluan
@@ -225,11 +221,3 @@ A: Tentu saja. Bungkus potongan kode dalam loop yang memindai folder dan mempros
 - [Mengonversi TIFF Multi-Frame ke JPEG dengan Aspose.Imaging untuk Java - Panduan Lengkap](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Membagi Frame TIFF Multi Halaman dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [memproses tiff multi frame di Java menggunakan Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

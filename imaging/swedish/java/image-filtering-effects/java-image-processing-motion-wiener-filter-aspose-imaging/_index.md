@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera Motion Wiener Filter med Aspose.Imaging för Java
 
 ## Introduktion
@@ -180,11 +175,3 @@ A: Kontrollera [Aspose.Imaging-dokumentation](https://reference.aspose.com/imagi
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Den här omfattande guiden bör ge dig möjlighet att effektivt använda Motion Wiener-filtret och förbättra dina Java-baserade bildbehandlingsprojekt med Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

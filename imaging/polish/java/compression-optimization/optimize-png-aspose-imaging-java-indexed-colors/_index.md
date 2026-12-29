@@ -14,11 +14,6 @@ url: /pl/java/compression-optimization/optimize-png-aspose-imaging-java-indexed-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # samouczek przetwarzania obrazów w java – indeksowany kolor PNG
 
 ## Wprowadzenie
@@ -229,11 +224,3 @@ Masz teraz kompletny **samouczek przetwarzania obrazów w java**, który pokazuj
 **Ostatnia aktualizacja:** 2026-03-20  
 **Testowano z:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

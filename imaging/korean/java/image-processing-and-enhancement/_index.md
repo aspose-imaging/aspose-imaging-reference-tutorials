@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 처리 및 향상
 
 ## 소개 
@@ -124,11 +118,3 @@ Aspose.Imaging for Java를 사용하여 이미지 밝기를 조정하는 방법�
 Aspose.Imaging for Java를 사용하여 DICOM 이미지에 필터를 적용하는 방법을 알아보세요. 의료 영상 품질을 손쉽게 향상시켜 보세요.
 ### [이미지 이진화](./bradleys-adaptive-threshold-binarization/)
 Aspose.Imaging for Java를 사용하여 이미지 이진화를 배우고, DICOM 이미지를 쉽게 변환해 보세요. 코드 예제를 통해 단계별 가이드를 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

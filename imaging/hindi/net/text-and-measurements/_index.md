@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging .NET के साथ पाठ और माप ट्यूटोरियल
-
 
 क्या आप छवियों में टेक्स्ट को सटीक रूप से मापने के विचार से रोमांचित हैं? खैर, आप सही जगह पर हैं! इस लेख में, हम .NET के लिए Aspose.Imaging का उपयोग करके टेक्स्ट माप की दुनिया में जाने वाले हैं। हम इस शक्तिशाली .NET लाइब्रेरी का पता लगाएंगे, जो सटीक और कुशल टेक्स्ट माप क्षमताएं प्रदान करती है। जब तक आप पढ़ना समाप्त करेंगे, तब तक आप टेक्स्ट माप विशेषज्ञ बनने की राह पर होंगे।
 
@@ -36,11 +29,3 @@
 ## पाठ और माप ट्यूटोरियल
 ### [.NET के लिए Aspose.Imaging में टेक्स्ट मापें](./measure-text/)
 .NET के लिए Aspose.Imaging का उपयोग करके छवियों में टेक्स्ट मापें। एक शक्तिशाली .NET लाइब्रेरी। सटीक और कुशल टेक्स्ट माप।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

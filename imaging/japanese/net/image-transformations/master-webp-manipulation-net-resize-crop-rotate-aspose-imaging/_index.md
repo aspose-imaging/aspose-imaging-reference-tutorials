@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET での WebP 画像操作をマスターする: Aspose.Imaging によるサイズ変更、切り取り、回転
 
 ## 導入
@@ -219,11 +214,3 @@ Aspose.Imaging for .NET を使用して WebP 画像のサイズ変更、切り�
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET を使用して、自信を持って画像操作の旅に乗り出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

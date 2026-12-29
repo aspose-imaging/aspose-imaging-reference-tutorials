@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging .NET 文字和測量教程
-
 
 您是否對精確測量影像中的文字感興趣？嗯，您來對地方了！在本文中，我們將深入探討使用 Aspose.Imaging for .NET 進行文字測量的奧秘。我們將探索這個強大的 .NET 函式庫，它提供精確且有效率的文字測量功能。讀完本文後，您將成為文字測量專家。
 
@@ -36,11 +29,3 @@
 ## 文字和測量教程
 ### [在 Aspose.Imaging for .NET 中測量文本](./measure-text/)
 使用 Aspose.Imaging for .NET 測量圖像中的文字。一個強大的 .NET 函式庫。精確高效率的文字測量。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging .NET 将特定的 DjVu 页面导出为 PDF
 
 ## 介绍
@@ -153,11 +148,3 @@ image.Save(outputDir + "/ConvertDjVuToPDFFormat_out.pdf", exportOptions);
 答：参观 [Aspose 文档](https://reference.aspose.com/imaging/net/) 和 [下载页面](https://releases.aspose.com/imaging/net/) 以获得全面的指南和示例。
 
 立即利用 Aspose.Imaging for .NET 的功能，满怀信心地开始您的下一个项目！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

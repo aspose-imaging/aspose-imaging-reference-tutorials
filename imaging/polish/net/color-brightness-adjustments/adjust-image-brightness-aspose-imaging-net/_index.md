@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosowywanie jasności obrazu za pomocą Aspose.Imaging dla .NET
 
 **Wstęp**
@@ -175,11 +170,3 @@ A: Choć technicznie jest to wykonalne, drastyczne zmiany mogą pogorszyć jako�
 - **Forum wsparcia**: [Społeczność Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Ten przewodnik powinien służyć jako kompleksowe źródło wiedzy na temat opanowywania regulacji jasności za pomocą Aspose.Imaging dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

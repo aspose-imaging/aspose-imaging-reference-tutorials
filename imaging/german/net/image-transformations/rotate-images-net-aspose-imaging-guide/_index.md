@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Drehen Sie Bilder in .NET mit Aspose.Imaging: Ein umfassender Leitfaden
 
 ## Einführung
@@ -159,11 +154,3 @@ Weitere Informationen und Hilfe:
 - **Unterstützung**: Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/imaging/14) für Hilfe und Community-Diskussionen.
 
 Wenn Sie diese Techniken beherrschen, sind Sie bestens gerüstet, um eine Vielzahl von Bildverarbeitungsaufgaben sicher zu bewältigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

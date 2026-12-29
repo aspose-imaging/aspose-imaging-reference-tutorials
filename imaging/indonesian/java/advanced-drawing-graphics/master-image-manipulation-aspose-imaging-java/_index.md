@@ -77,10 +77,6 @@ url: /id/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah ukuran gambar java menggunakan Aspose Imaging dan membaca ukuran
 
 ## Pendahuluan
@@ -330,11 +326,3 @@ Dengan memanfaatkan sumber daya ini, Anda dapat lebih meningkatkan pemahaman dan
 - [Tutorial Pemrosesan Gambar Java: JPEG ke PNG menggunakan Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Panduan Memuat Gambar di Java dengan Aspose.Imaging: Langkah‑per‑Langkah](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [Panduan Lengkap Manipulasi Gambar di Java dengan Aspose.Imaging](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

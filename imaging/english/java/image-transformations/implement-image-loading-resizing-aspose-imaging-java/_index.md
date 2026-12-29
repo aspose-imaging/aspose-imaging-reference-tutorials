@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Image Loading and Resizing with Aspose.Imaging for Java
 
 ## Introduction
@@ -186,11 +181,3 @@ A5: Absolutely. It's designed to be easily integrated and used alongside other l
 - **Support**: [Community Forum](https://forum.aspose.com/c/imaging/14)
 
 With this comprehensive guide, you're now equipped to master image loading and resizing in Java using Aspose.Imaging. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

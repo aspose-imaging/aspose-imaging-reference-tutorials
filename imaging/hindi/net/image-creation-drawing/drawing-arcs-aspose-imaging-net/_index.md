@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में Aspose.Imaging के साथ आर्क्स बनाने की कला में निपुणता प्राप्त करें
 
 ## परिचय
@@ -184,11 +179,3 @@ Aspose.Imaging का उपयोग करते समय इष्टतम 
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 हमें उम्मीद है कि यह गाइड Aspose.Imaging for .NET के साथ आपकी यात्रा में आपकी मदद करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

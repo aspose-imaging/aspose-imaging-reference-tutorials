@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して CDR イメージを読み込み、複数ページの PSD として保存する方法
 
 ## 導入
@@ -209,11 +204,3 @@ image.save(outFile, psdOptions); // 複数ページおよびラスタライズ�
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このガイドに従うことで、Aspose.Imaging を使用した Java アプリケーションで CDR 画像の読み込みと変換タスクを処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับความคมชัดของภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET
 
 ในโลกของการถ่ายภาพทางการแพทย์ การควบคุมคุณภาพของภาพอย่างแม่นยำถือเป็นสิ่งสำคัญที่สุด Aspose.Imaging สำหรับ .NET มอบโซลูชันอันทรงพลังในการจัดการภาพ DICOM ได้อย่างง่ายดาย ในบทช่วยสอนแบบทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการปรับคอนทราสต์ของภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET บทช่วยสอนนี้ได้รับการออกแบบมาสำหรับผู้ที่ต้องการปรับปรุงการมองเห็นภาพทางการแพทย์เพื่อวัตถุประสงค์ในการวินิจฉัยหรือการวิจัย 
@@ -120,11 +114,3 @@ A4: ใช่ Aspose.Imaging สำหรับ .NET มีฟีเจอร์
 ### คำถามที่ 5: ฉันสามารถใช้ Aspose.Imaging สำหรับ .NET สำหรับการประมวลผลภาพที่ไม่ใช่ทางการแพทย์ได้หรือไม่
 
 A5: แน่นอน! แม้ว่า Aspose.Imaging จะมีความอเนกประสงค์ในการประมวลผลภาพทางการแพทย์ แต่ก็สามารถใช้สำหรับงานปรับแต่งภาพทั่วไปได้เช่นกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

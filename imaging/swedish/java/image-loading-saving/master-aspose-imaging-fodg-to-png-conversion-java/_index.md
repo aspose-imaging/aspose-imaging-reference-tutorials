@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbehandling med Aspose.Imaging Java: Ladda och spara FODG-filer som PNG
 
 ## Introduktion
@@ -216,11 +211,3 @@ Nästa steg:
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Genom att bemästra dessa tekniker är du på god väg att utnyttja Aspose.Imaging för sofistikerade bildbehandlingsuppgifter i Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

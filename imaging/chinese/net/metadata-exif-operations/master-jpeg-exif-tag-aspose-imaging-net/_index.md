@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 读取 JPEG EXIF 标签
 
 ## 介绍
@@ -157,11 +152,3 @@ A5：访问 [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging/14) 获�
 - **下载**：从获取最新版本 [本页](https://releases。aspose.com/imaging/net/).
 - **购买**：如需获取许可证，请访问 [Aspose的购买网站](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：可在 [这些链接](https://releases.aspose.com/imaging/net/) 和 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

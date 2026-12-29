@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi và tối ưu hóa hình ảnh
-
 
 # Giới thiệu
 
@@ -94,11 +87,3 @@ Làm chủ nghệ thuật lưu khung hình ảnh raster với Aspose.Imaging cho
 Tìm hiểu cách chuyển đổi hình ảnh raster sang định dạng TIFF trong Java bằng Aspose.Imaging cho Java. Hướng dẫn toàn diện về thao tác hình ảnh.
 ### [Tách khung hình ảnh TIFF](./tiff-image-frame-splitting/)
 Tìm hiểu cách chia khung hình ảnh TIFF bằng Aspose.Imaging cho Java. Hướng dẫn từng bước với các điều kiện tiên quyết, ví dụ mã và câu hỏi thường gặp dành cho nhà phát triển.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

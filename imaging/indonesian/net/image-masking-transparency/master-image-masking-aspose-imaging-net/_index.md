@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Masker Gambar dengan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -198,11 +193,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membua
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan potensi penuh Aspose.Imaging for .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

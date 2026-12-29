@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมในการโหลด ครอบตัด และบันทึกภาพ EMF ใน Java โดยใช้ Aspose.Imaging
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ A5: ปฏิบัติตามขั้นตอนที่ระบุไ�
 - **สนับสนุน**- [ฟอรั่มชุมชน](https://forum.aspose.com/c/imaging/14)
 
 การใช้ประโยชน์จากทรัพยากรเหล่านี้จะช่วยให้คุณสำรวจความสามารถของ Aspose.Imaging ได้มากขึ้น และรับมือกับความท้าทายต่างๆ ที่คุณพบระหว่างการใช้งาน สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

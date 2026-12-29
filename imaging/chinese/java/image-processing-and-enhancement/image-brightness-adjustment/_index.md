@@ -8,12 +8,6 @@ url: /zh/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 调整图像亮度
 
 ## 介绍
@@ -140,11 +134,3 @@ A5：您可以在 [Aspose.Imaging for Java forum](https://forum.aspose.com/) 获
 **最后更新：** 2026-01-17  
 **测试环境：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

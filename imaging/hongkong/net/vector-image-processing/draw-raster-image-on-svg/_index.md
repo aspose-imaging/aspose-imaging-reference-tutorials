@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Imaging for .NET 中在 SVG 上繪製光柵圖像
-
 
 在 .NET 程式設計領域，Aspose.Imaging 是一個可靠且功能強大的函式庫，可用於處理各種影像相關任務。它提供的一項引人入勝的功能是在 SVG 畫布上繪製光柵圖像。在本逐步指南中，我們將引導您完成使用 Aspose.Imaging for .NET 在 SVG 上繪製光柵影像的過程。
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### 如何取得 Aspose.Imaging for .NET 的臨時授權？
    您可以從 [這裡](https://purchase。aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

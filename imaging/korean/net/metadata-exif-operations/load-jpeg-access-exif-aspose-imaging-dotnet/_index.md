@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 JPEG 이미지를 로드하고 EXIF 데이터에 액세스하는 방법
 
 ## 소개
@@ -175,11 +170,3 @@ if (exif != null)
 - **지원하다:** [Aspose 포럼 지원](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따라 하면 Aspose.Imaging for .NET을 사용하여 JPEG 이미지와 해당 메타데이터를 처리하는 데 필요한 모든 기능을 갖추게 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

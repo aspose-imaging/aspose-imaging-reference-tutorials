@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đọc thẻ JPEG EXIF bằng Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ A5: Ghé thăm [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging/
 - **Tải về**: Nhận phiên bản mới nhất từ [trang này](https://releases.aspose.com/imaging/net/).
 - **Mua**: Để có được giấy phép, hãy truy cập [Trang web mua hàng của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Có sẵn tại [những liên kết này](https://releases.aspose.com/imaging/net/) Và [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 将 PNG 转换为带 Alpha 通道的 TIFF：分步指南
 
 ## 介绍
@@ -145,11 +140,3 @@ A5：其他流行的选项包括 ImageSharp 和 SkiaSharp，但 Aspose.Imaging �
 - **免费试用**： [开始](https://releases.aspose.com/imaging/net/)
 - **临时执照**： [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

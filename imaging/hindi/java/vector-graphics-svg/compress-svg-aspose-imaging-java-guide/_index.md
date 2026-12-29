@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Imaging का उपयोग करके SVG फ़ाइलों को संपीड़ित करने के लिए व्यापक गाइड
 
 ## परिचय
@@ -214,11 +209,3 @@ Aspose.Imaging के साथ काम करते समय प्रदर
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 इन संसाधनों का उपयोग करके, आप Aspose.Imaging की क्षमताओं का और अधिक अन्वेषण कर सकते हैं और शक्तिशाली छवि प्रसंस्करण कार्यात्मकताओं के साथ अपने Java अनुप्रयोगों को बढ़ा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

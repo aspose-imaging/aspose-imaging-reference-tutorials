@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 的维纳滤波器增强彩色图像
 
 如果您想提升彩色图像的质量并降低噪点，Aspose.Imaging for Java 可以满足您的需求。在本分步教程中，我们将引导您完成将维纳滤波器应用于彩色图像的过程。维纳滤波器是一种强大的技术，可以显著提升图像质量。让我们开始吧！
@@ -111,11 +105,3 @@ A4：如果您在使用 Aspose.Imaging for Java 时有任何问题或遇到问�
 ### 问题5：我可以将 Aspose.Imaging 用于商业用途吗？
 
 答5：是的，您可以将 Aspose.Imaging for Java 用于商业项目。要获取许可证，您可以访问 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

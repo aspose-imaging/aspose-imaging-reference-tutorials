@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 輕鬆實現 DICOM 影像抖動
 
 抖動是一種基本的影像處理技術，用於在保持視覺品質的同時減少影像中的色彩數量。在本逐步指南中，我們將探索如何使用 Aspose.Imaging for .NET 對 DICOM 影像執行抖動。這個強大的庫提供了豐富的影像處理和處理功能，是醫學影像開發人員的絕佳選擇。 
@@ -100,11 +94,3 @@ A4：Aspose.Imaging for .NET 的一些替代品包括 ImageMagick、OpenCV 和 A
 ### 問題5：如何獲得 Aspose.Imaging for .NET 的支援？
 
 A5：您可以在 [Aspose.Imaging 論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

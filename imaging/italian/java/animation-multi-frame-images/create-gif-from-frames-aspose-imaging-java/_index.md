@@ -84,10 +84,6 @@ url: /it/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare gif da fotogrammi usando Aspose.Imaging per Java
 
 ## Introduzione
@@ -265,10 +261,3 @@ Padroneggiando i passaggi sopra, ora puoi **create gif from frames** in modo eff
 - [Come creare gif animata con Aspose.Imaging Java: Controllo di fotogrammi e loop](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Carica PNG in Java, crea PNG animati con Aspose.Imaging](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [Come creare TIFF multi-pagina con Aspose.Imaging per Java – Guida completa](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

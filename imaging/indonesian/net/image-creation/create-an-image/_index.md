@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Gambar dengan Aspose.Imaging untuk .NET
 
 Di era digital saat ini, membuat dan memanipulasi gambar merupakan persyaratan umum untuk berbagai aplikasi. Aspose.Imaging for .NET adalah alat canggih yang dapat membantu Anda mencapai tugas ini dengan lancar. Dalam tutorial ini, kami akan memandu Anda melalui proses pembuatan gambar menggunakan Aspose.Imaging for .NET. Sebelum kita menyelami langkah-langkahnya, mari pastikan Anda memiliki semua prasyarat yang diperlukan.
@@ -32,7 +26,6 @@ Sekarang setelah prasyaratnya siap, mari beralih ke langkah-langkah untuk membua
 ## Mengimpor Ruang Nama
 
 Pertama, Anda perlu mengimpor namespace yang diperlukan untuk bekerja dengan Aspose.Imaging. Tambahkan namespace berikut di bagian atas file C# Anda:
-
 
 ```csharp
 using Aspose.Imaging;
@@ -108,11 +101,3 @@ A4: Ya, Anda dapat mengunduh versi uji coba gratis [Di Sini](https://releases.as
 ### Q5: Pilihan dukungan apa yang tersedia untuk Aspose.Imaging for .NET?
 
 A5: Anda dapat mencari dukungan dan mendapatkan jawaban atas pertanyaan Anda di forum komunitas Aspose [Di Sini](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

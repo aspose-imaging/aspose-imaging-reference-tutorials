@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط سطوع صورة DICOM باستخدام Aspose.Imaging لـ .NET
 
 في عالم التصوير الطبي، يُعد التعامل مع ملفات DICOM (التصوير الرقمي والاتصالات في الطب) أمرًا بالغ الأهمية. تحتوي هذه الملفات على بيانات طبية حيوية، وقد يلزم أحيانًا إجراء تعديلات على الصور الموجودة فيها، مثل تغيير سطوعها. في هذا الدليل التفصيلي، سنوضح لك كيفية ضبط سطوع صورة DICOM باستخدام Aspose.Imaging لـ .NET.
@@ -103,11 +97,3 @@ A4: يمكنك الحصول على الدعم والتواصل مع مجتمع A
 ### س5: ما هي ميزات معالجة الصور الأخرى التي يوفرها Aspose.Imaging؟
 
 A5: يوفر Aspose.Imaging مجموعة واسعة من الميزات لمعالجة الصور، بما في ذلك تغيير الحجم، والقص، والتدوير، وخيارات التصفية المختلفة، مما يجعله حلاً شاملاً للعمل مع الصور الطبية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

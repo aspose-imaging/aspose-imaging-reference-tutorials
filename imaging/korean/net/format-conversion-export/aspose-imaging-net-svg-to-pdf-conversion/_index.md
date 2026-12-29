@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 효율적인 SVG-PDF 변환
 
 ## 소개
@@ -235,11 +230,3 @@ public class SvgCallbackFontTest : SvgResourceKeeperCallback
 ### 성능 최적화를 위한 팁
 - 사용 후 스트림을 즉시 폐기하는 등 효율적인 파일 처리 방식을 사용합니다.
 - 처리가 완료되면 사용되지 않는 객체와 디렉터리를 지워 메모리 사용량을 최소화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

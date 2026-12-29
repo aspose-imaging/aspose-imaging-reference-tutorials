@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM Görüntülerini Aspose.Imaging for .NET ile Döndürün
 
 ## giriiş
@@ -102,11 +96,3 @@ C4: Kesinlikle! Aspose.Imaging for .NET, tüm beceri seviyelerindeki geliştiric
 ### S5: Aspose.Imaging for .NET için lisanslama seçenekleri var mı?
 
 C5: Evet, ücretsiz deneme ve satın alma dahil olmak üzere lisanslama seçeneklerini inceleyebilirsiniz. [Aspose.Imaging satın alma sayfası](https://purchase.aspose.com/buy) Ve [geçici lisanslar](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

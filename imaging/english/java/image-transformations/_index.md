@@ -6,11 +6,6 @@ url: "/java/image-transformations/"
 date: 2026-01-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Image Transformation Tutorials for Aspose.Imaging
 
 Our image transformation tutorials provide detailed guidance on how to **resize image java**, manipulate geometry, and adjust dimensions using Aspose.Imaging for Java. Whether you need to **crop image java**, **auto rotate jpeg**, or perform advanced **image manipulation java**, these step‑by‑step guides will help you build robust applications quickly.
@@ -126,11 +121,3 @@ A: Install the library via Maven or Gradle, obtain a license, and follow the int
 **Last Updated:** 2026-01-19  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

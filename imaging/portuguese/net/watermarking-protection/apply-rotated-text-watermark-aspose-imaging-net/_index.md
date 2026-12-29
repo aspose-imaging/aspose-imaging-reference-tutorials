@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como aplicar uma marca d'água de texto girado no .NET usando Aspose.Imaging
 
 ## Introdução
@@ -162,11 +157,3 @@ Você aprendeu com sucesso a aplicar uma marca d'água com texto rotacionado a u
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Experimente implementar essas etapas e veja como o Aspose.Imaging pode otimizar suas tarefas de processamento de imagens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

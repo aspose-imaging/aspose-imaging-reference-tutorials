@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So lesen Sie EXIF-Tags aus JPEG-Bildern mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -148,11 +143,3 @@ A5: Verarbeiten Sie Bilder nach Möglichkeit parallel und stellen Sie sicher, da
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Imaging für .NET und nutzen Sie die Leistungsfähigkeit von Bildmetadaten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

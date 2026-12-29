@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να περικόψετε και να αποθηκεύσετε εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ saveAsBMP(image, outputPath);
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμές Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Προσωρινή Άδεια:** [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

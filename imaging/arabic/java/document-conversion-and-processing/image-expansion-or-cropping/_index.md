@@ -15,12 +15,6 @@ url: /ar/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قص الصورة إلى مستطيل باستخدام Aspose.Imaging للـ Java
 
 في عالم الرقمية سريع الحركة اليوم، معرفة **كيفية قص الصورة** بسرعة وبشكل موثوق هي متطلب أساسي لأي سير عمل صور مبني على Java. سواء كنت تقص الصور التي يرفعها المستخدمون لخدمة ويب، أو تولد صورًا مصغرة متسقة لكاتالوغ التجارة الإلكترونية، أو تحضر الأصول لحملة تسويقية، فإن Aspose.Imaging للـ Java يوفر واجهة برمجة تطبيقات نظيفة وعالية الأداء لإنجاز المهمة. في هذا الدليل سنستعرض عملية قص مستطيل من صورة وتوسيع لوحة الصورة — مثالي لأي شخص يرغب في إتقان تقنيات معالجة الصور في Java.
@@ -136,11 +130,3 @@ rasterImage.save("Your Document Directory" + "Grayscaling_out.jpg", new JpegOpti
 **آخر تحديث:** 2026-05-03  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

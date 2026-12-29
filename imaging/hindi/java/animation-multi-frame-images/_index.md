@@ -79,10 +79,6 @@ url: /hi/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मल्टी पेज TIFF और एनिमेटेड GIF Java बनाएँ – Aspose.Imaging एनीमेशन ट्यूटोरियल
 
 यदि आप **animated GIF Java** प्रोजेक्ट बनाना चाहते हैं—या रिपोर्टिंग, आर्काइविंग, या बैच इमेज प्रोसेसिंग के लिए **multi page tiff** फ़ाइलें बनानी हैं—तो यह गाइड आपके लिए है। हम आवश्यक अवधारणाओं पर चर्चा करेंगे, समझाएंगे कि Aspose.Imaging जावा एनीमेशन और मल्टी‑फ़्रेम इमेज हैंडलिंग के लिए क्यों प्रमुख लाइब्रेरी है, और आपको व्यावहारिक ट्यूटोरियल्स की ओर ले जाएंगे जो GIF फ्रेम नियंत्रण से लेकर मल्टी‑पेज TIFF निर्माण तक सब कुछ दर्शाते हैं।
@@ -149,13 +145,13 @@ public class CreateMultiPageTiff {
 5. **सेव** एनीमेशन को डिस्क या आउटपुट स्ट्रीम में।
 
 ## अतिरिक्त संसाधन
-- [Java में Aspose.Imaging के साथ उन्नत GIF संपादन: फ्रेम और लूप नियंत्रण]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [Aspose.Imaging in Java का उपयोग करके TIFF को BMP फ्रेम्स में बदलें]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Aspose.Imaging for Java (ट्यूटोरियल) के साथ फ्रेम्स से एनिमेटेड GIF बनाएं]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Java में Aspose.Imaging के साथ एनिमेटेड PNG बनाएं: व्यापक गाइड]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Aspose.Imaging for Java के साथ मल्टी‑पेज TIFF बनाएं: पूर्ण गाइड]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Java में Aspose.Imaging के साथ एनिमेटेड PNG बनाना: डेवलपर गाइड]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Java में Aspose.Imaging के साथ कुशल मल्टी‑फ़्रेम TIFF प्रोसेसिंग]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Java में Aspose.Imaging के साथ उन्नत GIF संपादन: फ्रेम और लूप नियंत्रण](./gif-manipulation-java-aspose-imaging-guide/)
+- [Aspose.Imaging in Java का उपयोग करके TIFF को BMP फ्रेम्स में बदलें](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Aspose.Imaging for Java (ट्यूटोरियल) के साथ फ्रेम्स से एनिमेटेड GIF बनाएं](./create-gif-from-frames-aspose-imaging-java/)
+- [Java में Aspose.Imaging के साथ एनिमेटेड PNG बनाएं: व्यापक गाइड](./aspose-imaging-java-animated-png-guide/)
+- [Aspose.Imaging for Java के साथ मल्टी‑पेज TIFF बनाएं: पूर्ण गाइड](./create-multi-page-tiff-aspose-imaging-java/)
+- [Java में Aspose.Imaging के साथ एनिमेटेड PNG बनाना: डेवलपर गाइड](./create-animated-png-aspose-imaging-java-guide/)
+- [Java में Aspose.Imaging के साथ कुशल मल्टी‑फ़्रेम TIFF प्रोसेसिंग](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Aspose.Imaging for Java Documentation](https://docs.aspose.com/imaging/java/)
 - [Aspose.Imaging for Java API Reference](https://reference.aspose.com/imaging/java/)
 - [Download Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/)
@@ -195,12 +191,3 @@ A: हाँ, आप पूरे फ़ाइल को मेमोरी म�
 - [Aspose.Imaging for Java का उपयोग करके मल्टी पेज TIFF को BMP में बदलें](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Aspose.Imaging for Java के साथ मल्टी पेज TIFF फ्रेम्स को विभाजित करें](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java मल्टी पेज TIFF Ccittfax3 संपीड़न Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

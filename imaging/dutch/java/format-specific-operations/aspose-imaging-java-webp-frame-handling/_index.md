@@ -71,10 +71,6 @@ url: /nl/java/format-specific-operations/aspose-imaging-java-webp-frame-handling
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meesterschap in Aspose.Imaging Java: laad en sla WebP‑beeldframes op
 
 Welkom bij een uitgebreide gids over het gebruik van **Aspose.Imaging voor Java** om **WebP‑frames te extraheren** en deze op te slaan als BMP‑bestanden. Of je nu een web‑optimalisatie‑pipeline bouwt of een desktop‑conversietool, deze tutorial leidt je stap voor stap, van het opzetten van de omgeving tot het uitvoeren van de uiteindelijke code.
@@ -251,12 +247,3 @@ A: De officiële referentiepagina bevat tientallen code‑fragmenten voor WebP�
 - [Aspose Imaging Maven Dependency: Convert WebP to GIF in Java – Stap‑voor‑stap gids](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [Hoe WebP naar PDF converteren met Aspose.Imaging in Java – Stap‑voor‑stap gids](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
 - [Aspose.Imaging Java&#58; Laad en sla TIFF‑frames efficiënt op](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

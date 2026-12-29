@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o processamento de imagens com Aspose.Imaging Java: Carregando e pontilhando imagens raster
 
 ## Introdução
@@ -195,11 +190,3 @@ Pronto para levar suas habilidades em processamento de imagens para o próximo n
 - **Teste grátis**: Comece com um teste gratuito para explorar os recursos em [Downloads do Aspose](https://releases.aspose.com/imaging/java/).
 - **Licença Temporária**: Solicite uma licença temporária para testes prolongados em [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade e busque ajuda no [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

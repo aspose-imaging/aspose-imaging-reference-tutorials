@@ -14,11 +14,6 @@ url: /fr/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir EMF en PDF avec Aspose.Imaging Java - Guide étape par étape
 
 ### Introduction
@@ -246,11 +241,3 @@ R : Oui, Aspose.Imaging peut convertir EMF vers de nombreux formats raster en 
 **Dernière mise à jour :** 2026-03-28  
 **Testé avec :** Aspose.Imaging 25.5 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

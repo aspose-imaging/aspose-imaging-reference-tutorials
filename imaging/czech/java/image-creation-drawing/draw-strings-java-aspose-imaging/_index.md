@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí kreslení řetězců s různými zarovnáními pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -207,11 +202,3 @@ Nyní máte znalosti, jak kreslit řetězce s různým zarovnáním na obrázcí
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Prozkoumejte tyto zdroje a prohloubete své znalosti a schopnosti s Aspose.Imaging pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

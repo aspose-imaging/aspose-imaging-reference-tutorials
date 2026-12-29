@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging में DICOM इमेज पर ब्रैडली के अनुकूली थ्रेशोल्ड के साथ बाइनरीकरण
 
 क्या आप Aspose.Imaging for .NET का उपयोग करके ब्रैडली के अनुकूली थ्रेशोल्ड को DICOM इमेज पर लागू करना चाहते हैं? इस व्यापक ट्यूटोरियल में, हम आपको चरण दर चरण प्रक्रिया से अवगत कराएँगे। इस गाइड के अंत तक, आप DICOM इमेज पर कुशलतापूर्वक बाइनरीकरण करने में सक्षम हो जाएँगे। हम पूर्वापेक्षाओं से लेकर नामस्थानों को आयात करने और प्रत्येक उदाहरण को कई चरणों में विभाजित करने तक सब कुछ कवर करेंगे।
@@ -32,7 +26,6 @@
 ## नामस्थान आयात करना
 
 इस अनुभाग में, हम .NET के लिए Aspose.Imaging के साथ काम करने के लिए आवश्यक नामस्थान आयात करेंगे। यह चरण आपके कोड के लिए सभी कार्यक्षमताएँ उपलब्ध कराने के लिए आवश्यक है।
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: हां, आप निःशुल्क परीक्षण संस�
 ### प्रश्न 5: मैं Aspose.Imaging for .NET के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 
 A5: आप Aspose समुदाय में शामिल हो सकते हैं और साथी डेवलपर्स से समर्थन प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

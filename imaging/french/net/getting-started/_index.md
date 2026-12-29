@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de démarrage d'Aspose.Imaging pour les développeurs .NET
 
 Commencez votre aventure avec ces tutoriels essentiels sur Aspose.Imaging qui vous guident à travers l'installation, la configuration des licences et la création de vos premières applications de traitement d'images dans .NET. Nos guides, adaptés aux débutants, expliquent comment configurer votre environnement de développement, initialiser la bibliothèque Aspose.Imaging et effectuer des opérations d'image fondamentales. Suivez ces tutoriels pour maîtriser rapidement les bases et vous préparer à des tâches de traitement d'images plus avancées dans vos applications .NET.
@@ -39,11 +34,3 @@ Apprenez à charger, mettre en cache et binariser efficacement des images grâce
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

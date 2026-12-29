@@ -45,11 +45,6 @@ url: /zh/java/format-specific-operations/aspose-imaging-java-bmpoptions-configur
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging BmpOptions 在 Java 中创建 BMP 图像
 
 ## 介绍
@@ -244,12 +239,3 @@ public class BmpOptionsFeature {
 - [如何使用 Aspose.Imaging for Java 创建 BMP 图像：完整指南](/imaging/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/)  
 - [全面指南：Aspose.Imaging Java 图像处理与导出](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)  
 - [高效的 PNG 图像处理（Aspose.Imaging for Java）- 步骤指南](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

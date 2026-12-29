@@ -77,10 +77,6 @@ url: /es/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo redimensionar imágenes java usando Aspose Imaging y leer tamaño
 
 ## Introducción
@@ -330,12 +326,3 @@ Al utilizar estos recursos, puedes ampliar aún más tu comprensión y aplicaci�
 - [Java Image Processing Tutorial: JPEG to PNG using Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Master Image Loading in Java with Aspose.Imaging: Step‑By‑Step Guide](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [Master Image Manipulation in Java with Aspose.Imaging: A Complete Guide](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

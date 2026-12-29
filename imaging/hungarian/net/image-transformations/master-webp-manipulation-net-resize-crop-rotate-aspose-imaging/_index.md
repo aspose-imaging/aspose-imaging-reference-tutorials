@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WebP képmanipuláció elsajátítása .NET-ben: Átméretezés, vágás és forgatás az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -219,11 +214,3 @@ Alkalmazd ezeket a megoldásokat még ma a projektjeidben!
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Kezdje el magabiztosan a képszerkesztési utaját az Aspose.Imaging for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

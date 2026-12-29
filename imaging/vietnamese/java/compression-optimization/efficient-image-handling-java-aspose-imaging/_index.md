@@ -15,11 +15,6 @@ url: /vi/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải, thay đổi kích thước, lưu trữ và lưu ảnh một cách hiệu quả với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -272,14 +267,6 @@ Chúng ta đã tìm hiểu cách quản lý ảnh một cách hiệu quả trong
 - **Hỗ trợ**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) 
 
 Với hướng dẫn toàn diện này, bạn đã sẵn sàng tích hợp Aspose.Imaging vào các dự án Java để quản lý ảnh một cách hiệu quả. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

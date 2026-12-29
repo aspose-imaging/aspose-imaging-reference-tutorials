@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके .NET में PNG फ़ाइल का आकार अनुकूलित करें
 
 ## परिचय
@@ -157,11 +152,3 @@ A5: हालांकि यह अत्यधिक बहुमुखी ह
 - **मुफ्त परीक्षण**: डाउनलोड करके बिना किसी सीमा के Aspose.Imaging का परीक्षण करें [मुफ्त परीक्षण](https://releases.aspose.com/imaging/net/).
 - **अस्थायी लाइसेंस**: विस्तारित मूल्यांकन के लिए अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय तक पहुंचें या मदद मांगें [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

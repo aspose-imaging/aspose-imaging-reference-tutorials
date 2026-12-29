@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging Java: Tải và chuyển đổi hình ảnh DNG
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Có, Aspose.Imaging có thể được sử dụng trong các ứng dụng thư�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình với Aspose.Imaging for Java ngay hôm nay và khai thác toàn bộ tiềm năng xử lý hình ảnh trong ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

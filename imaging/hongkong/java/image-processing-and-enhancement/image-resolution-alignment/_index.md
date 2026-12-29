@@ -9,12 +9,6 @@ url: /zh-hant/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 圖像解析度 – 使用 Aspose.Imaging for Java 完成主圖像解析度對齊
 
 在不斷演變的數位影像領域，**java image resolution** 對齊是實現清晰列印與完美螢幕顯示的關鍵步驟。無論您處理的是相片、掃描文件或向量圖稿，確保水平與垂直 DPI 數值相同可避免變形，並保證品質一致。Aspose.Imaging for Java 為您提供簡易的 API 來對齊、驗證與修改圖像 DPI。本教學將一步步說明所需內容——從前置條件到完整可執行的程式碼範例——讓您在短時間內掌握 java image resolution 的處理方式。
@@ -140,11 +134,3 @@ A5：Aspose.Imaging for Java 能處理多種圖像格式與尺寸。但功能範
 **最後更新：** 2026-01-14  
 **測試環境：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

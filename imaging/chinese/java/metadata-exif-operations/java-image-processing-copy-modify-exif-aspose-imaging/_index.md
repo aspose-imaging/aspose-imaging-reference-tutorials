@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 图像处理：使用 Aspose.Imaging 复制和修改 EXIF 数据
 
 ## 介绍
@@ -208,11 +203,3 @@ try (Image image = Image.load(workFile)) {
 - **免费试用和临时许可证**： [开始使用 Aspose](https://releases.aspose.com/imaging/java/)
 
 立即开始使用 Aspose.Imaging 掌握 Java 图像处理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

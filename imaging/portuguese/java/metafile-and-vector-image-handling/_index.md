@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de metarquivos e imagens vetoriais
 
 ## Introdução
@@ -63,11 +57,3 @@ Aprenda a aproveitar o poder do Aspose.Imaging para Java neste guia passo a pass
 Aprenda a converter SVG para EMF usando o Aspose.Imaging para Java. Preserve a qualidade e a escalabilidade da imagem sem esforço.
 ### [Sincronizar propriedade raiz em imagens](./synchronize-root-property-in-images/)
 Aprenda a sincronizar a propriedade raiz em imagens usando o Aspose.Imaging para Java. Garanta o processamento de imagens thread-safe com este guia passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

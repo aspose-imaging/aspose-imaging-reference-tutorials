@@ -13,11 +13,6 @@ url: /es/java/format-conversion-export/aspose-imaging-java-dicom-to-bmp-conversi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y volver a guardar imágenes DICOM como BMP usando Aspose.Imaging Java
 
 ## Introducción
@@ -219,11 +214,3 @@ Ahora dispones de una solución sólida de extremo a extremo para cargar imágen
 **Última actualización:** 2026-03-28  
 **Probado con:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

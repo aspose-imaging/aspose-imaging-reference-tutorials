@@ -46,10 +46,6 @@ url: /tr/java/color-brightness-adjustments/aspose-imaging-java-image-brightness-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java ile parlaklığı ayarlama
 
 ## Giriş
@@ -265,12 +261,3 @@ C: `BitsPerSample` ayarını atlamak veya desteklenmeyen bir `Photometric` değe
 - [Efficiently Load & Save TIFF Images in Java with Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [Java Image Processing with Aspose.Imaging: Loading, Enhancing & Saving Images](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Java Image Processing with Aspose.Imaging: Load, Cache, and Crop](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildbinarisierung mit dem Bradley-Schwellenwertalgorithmus mit Aspose.Imaging für Java meistern
 
 ## Einführung
@@ -201,11 +196,3 @@ A5: Erwägen Sie die Optimierung Ihrer Java-Umgebung für die Speicherverwaltung
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Bildverarbeitungsprojekte mit Aspose.Imaging für Java zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

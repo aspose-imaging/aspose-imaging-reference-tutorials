@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách vẽ hình elip trên ảnh bằng Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Các bước tiếp theo có thể bao gồm tích hợp tính năng này vào �
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hãy thử áp dụng các kỹ thuật này vào dự án tiếp theo của bạn và xem Aspose.Imaging cho .NET có thể nâng cao khả năng xử lý hình ảnh của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

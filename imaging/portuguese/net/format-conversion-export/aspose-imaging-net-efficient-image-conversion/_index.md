@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a conversão eficiente de imagens com Aspose.Imaging para .NET: exporte para JPEG, PNG, TIFF
 
 ## Introdução
@@ -140,11 +135,3 @@ Explore recursos mais avançados do Aspose.Imaging, como processamento em lote o
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Explore estes recursos para aprofundar seu conhecimento e aprimorar suas implementações com o Aspose.Imaging .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

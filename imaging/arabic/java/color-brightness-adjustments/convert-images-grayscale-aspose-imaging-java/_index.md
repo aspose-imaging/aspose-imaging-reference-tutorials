@@ -28,11 +28,6 @@ Arabic text direction: we can just write Arabic sentences; markdown will render.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تخزين الصور مؤقتًا وتحويل الصور إلى تدرج الرمادي باستخدام Aspose.Imaging Java
 
 ## Introduction
@@ -196,11 +191,3 @@ rasterCachedImage.save(outputDir + "Grayscaling_out.jpg");
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a nakreslit rastrový obrázek na SVG plátno pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -190,11 +185,3 @@ V tomto tutoriálu jsme se seznámili s tím, jak načíst a nakreslit rastrový
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu byste nyní měli být dobře vybaveni k integraci rastrových obrázků do SVG pláten pomocí Aspose.Imaging pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile Görüntü İşlemede Nasıl Ustalaşılır: JPG'leri Yeniden Boyutlandırın ve TIFF Çerçeveleri Oluşturun
 
 ## giriiş
@@ -210,11 +205,3 @@ Artık Aspose.Imaging for Java kullanarak JPG resimlerinin boyutunu nasıl yenid
    Birden fazla görseli tek bir dosyada birleştirerek, ilgili görsellerden oluşan büyük koleksiyonların işlenmesini ve dağıtılmasını kolaylaştırır.
 
 Daha fazla kaynak için Aspose.Imaging'e bakın [belgeleme](https://reference.aspose.com/imaging/java/) ve keşfetmek [indirme sayfası](https://releases.aspose.com/imaging/java/) en son güncellemeler için. Herhangi bir destek sorusu için şu adresi ziyaret edin: [Aspose forumu](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Làm chủ Aspose.Imaging Java: Chuyển đổi tệp CMX sang PNG
 
 ## Giới thiệu
@@ -221,11 +216,3 @@ A: Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt bộ nhớ �
 - **Ủng hộ**:Tham gia thảo luận về những thách thức trong xử lý hình ảnh [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt tay vào dự án tiếp theo của bạn một cách tự tin, biết rằng bạn có các công cụ và kiến thức để chuyển đổi các tệp CMX một cách liền mạch. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

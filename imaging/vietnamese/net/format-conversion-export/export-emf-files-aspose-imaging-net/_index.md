@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất tệp EMF sang định dạng Raster bằng Aspose.Imaging cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bây giờ bạn đã hiểu toàn diện về việc xuất tệp EMF sang nhi�
 - **Mua**: Để có giấy phép đầy đủ, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để đánh giá Aspose.Imaging tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/imaging/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để truy cập toàn diện thông qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

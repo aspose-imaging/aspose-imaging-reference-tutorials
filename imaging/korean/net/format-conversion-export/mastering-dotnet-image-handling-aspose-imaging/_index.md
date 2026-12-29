@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용한 .NET에서의 이미지 처리 마스터하기: 로드 및 저장 가이드
 
 ## 소개
@@ -173,11 +168,3 @@ string inputImagePath = Path.Combine(dataDir, "aspose-logo.jpg");
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따라 하면 이제 Aspose.Imaging for .NET을 사용하여 .NET 이미지 처리를 자신 있게 수행할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

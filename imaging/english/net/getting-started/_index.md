@@ -5,11 +5,6 @@ weight: 1
 url: "/net/getting-started/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Getting Started Tutorials for .NET Developers
 
 Begin your journey with these essential Aspose.Imaging tutorials that walk you through installation, licensing configuration, and creating your first image processing applications in .NET. Our beginner-friendly guides demonstrate how to set up your development environment, initialize the Aspose.Imaging library, and perform fundamental image operations. Follow these tutorials to quickly master the basics and prepare for more advanced image processing tasks in your .NET applications.
@@ -39,11 +34,3 @@ Learn how to efficiently load, cache, and binarize images using Otsu threshold w
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

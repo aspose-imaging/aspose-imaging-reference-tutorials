@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل APS إلى PSD باستخدام Aspose.Imaging لـ .NET
 
 هل تبحث عن تحويل ملفات APS إلى PSD بسهولة مع الحفاظ على خصائص المتجهات؟ Aspose.Imaging for .NET هنا لتبسيط مهمتك. في هذا الدليل المفصل، سنوضح لك كيفية تحقيق هذا التحويل. 
@@ -110,12 +104,3 @@ A3: يدعم Aspose.Imaging for .NET تحويل تنسيقات الصور الم
 ### س5: أين يمكنني الحصول على الدعم أو طرح الأسئلة المتعلقة بـ Aspose.Imaging لـ .NET؟
 
 ج5: إذا كان لديك أي أسئلة أو تحتاج إلى دعم، يمكنك زيارة [منتديات Aspose.Imaging](https://forum.aspose.com/) للحصول على المساعدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

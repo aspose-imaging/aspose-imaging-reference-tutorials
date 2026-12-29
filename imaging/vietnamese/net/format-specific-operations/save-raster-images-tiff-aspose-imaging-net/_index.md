@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lưu hình ảnh Raster dưới dạng TIFF bằng Aspose.Imaging .NET với AdobeDeflate Compression
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Sẵn sàng áp dụng những kỹ thuật này chưa? Hãy thử áp dụng ch
 - **Dùng thử miễn phí:** [Hãy thử ngay bây giờ](https://releases.aspose.com/imaging/net/)
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Đặt câu hỏi](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

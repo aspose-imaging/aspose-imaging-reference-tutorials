@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل الصور إلى صور ثنائية باستخدام خوارزمية عتبة برادلي مع Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -201,11 +196,3 @@ A5: فكر في تحسين بيئة Java الخاصة بك لإدارة الذا
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين مشاريع معالجة الصور باستخدام Aspose.Imaging لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

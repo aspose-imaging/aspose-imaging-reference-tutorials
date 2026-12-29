@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพด้วย Aspose.Imaging Java: เทคนิคการแรสเตอร์แบบกำหนดเอง
 
 ## การแนะนำ
@@ -234,11 +229,3 @@ try (Image img = Image.load(dataDir + "missing-font.wmf")) {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคู่มือนี้ คุณจะพร้อมรับมือกับงานประมวลผลภาพที่ซับซ้อนใน Java โดยใช้ Aspose.Imaging สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

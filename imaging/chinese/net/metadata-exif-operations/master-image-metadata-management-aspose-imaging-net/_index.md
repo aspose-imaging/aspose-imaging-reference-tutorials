@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 掌握 DICOM 文件的图像元数据管理
 
 ## 介绍
@@ -198,11 +193,3 @@ image.Save(outputPath, exportOptions);
 - **支持：** [社区论坛](https://forum.aspose.com/c/imaging/14)
 
 我们希望本指南能够帮助您自信地使用 Aspose.Imaging for .NET 管理图像元数据。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

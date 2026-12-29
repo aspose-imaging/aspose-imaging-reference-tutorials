@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat kreslení čar a tvarů v Javě pomocí Aspose.Imaging
 
 ## Zavedení
@@ -244,11 +239,3 @@ Naučili jste se, jak využít knihovnu Aspose.Imaging ke kreslení čar, tvarů
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Nyní, když máte komplexního průvodce implementací kreslicích funkcí s Aspose.Imaging pro Javu, začněte experimentovat a integrovat tyto techniky do svých projektů. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

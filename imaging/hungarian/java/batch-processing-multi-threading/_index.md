@@ -70,10 +70,6 @@ url: /hu/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Párhuzamos képfeldolgozás Java-val az Aspose.Imaging segítségével
 
 Több ezer kép egymás utáni feldolgozása gyorsan szűk keresztmetszetté válik a modern Java alkalmazásokban. **Parallel image processing java** elosztja a munkaterhet az összes elérhető CPU mag között, drámaian csökkentve a végrehajtási időt, miközben a memóriahasználat előre látható marad. Ebben az útmutatóban megmutatjuk, hogyan teszi az Aspose.Imaging for Java a kötegelt kezelés, a méretezés és a teljesítményhangolás egyszerűvé, és végigvezetünk egy teljes, termelésre kész munkafolyamaton.
@@ -112,16 +108,16 @@ Méretezni egy képmunkafolyamatot több, mint szálak használatát igényli; c
 
 ## Elérhető oktatóanyagok
 
-### [TIFF fájlok kötegelt feldolgozása Aspose.Imaging for Java segítségével – Oktatóanyag]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [TIFF fájlok kötegelt feldolgozása Aspose.Imaging for Java segítségével – Oktatóanyag](./batch-process-export-tiff-aspose-imaging-java/)
 Learn how to efficiently batch process and export TIFF images using Aspose.Imaging in Java. Streamline your image processing workflow.
 
-### [Képkezelés mestersége Java-ban az Aspose.Imaging segítségével: kötegelt és több szálas]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [Képkezelés mestersége Java-ban az Aspose.Imaging segítségével: kötegelt és több szálas](./aspose-imaging-java-image-management/)
 Learn how to efficiently load, save, and delete images using Aspose.Imaging for Java. Enhance your Java applications with powerful image management techniques.
 
-### [Párhuzamos képfeldolgozás Java-ban az Aspose.Imaging segítségével: több szálas és kötegelt kezelés]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [Párhuzamos képfeldolgozás Java-ban az Aspose.Imaging segítségével: több szálas és kötegelt kezelés](./parallel-image-processing-aspose-imaging-java/)
 Learn how to enhance image processing efficiency using Aspose.Imaging and ExecutorService for parallel tasks in Java. Boost productivity with multithreading techniques.
 
-### [Szinkronizált adatfolyam hozzáférés Java-ban az Aspose.Imaging segítségével: teljes útmutató]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [Szinkronizált adatfolyam hozzáférés Java-ban az Aspose.Imaging segítségével: teljes útmutató](./implement-synchronized-stream-access-aspose-imaging-java/)
 Learn how to implement synchronized stream access using Aspose.Imaging for Java. Ensure thread-safe operations and enhance performance in your multi-threaded applications.
 
 ## További források
@@ -154,14 +150,6 @@ A: A fenti “Parallel image processing in java with Aspose.Imaging : multithr
 **Tesztelt verzió:** Aspose.Imaging 24.12 for Java  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -185,11 +173,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Java képfeldolgozás oktatóanyag – Többszálas kép exportálás Aspose.Imaging for Java segítségével](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Java képfeldolgozás az Aspose.Imaging segítségével: Képek betöltése és pixelkivonás hatékonyan](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Az Aspose.Imaging for Java mestersége: Képfeldolgozási technikák és optimalizálás](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

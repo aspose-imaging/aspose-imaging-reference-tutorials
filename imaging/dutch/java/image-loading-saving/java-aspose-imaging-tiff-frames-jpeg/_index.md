@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldmanipulatie in Java onder de knie krijgen met Aspose.Imaging: TIFF-frames laden en opslaan als JPEG
 
 ### Invoering
@@ -255,11 +250,3 @@ Ontdek meer functies van Aspose.Imaging door er dieper op in te gaan [documentat
 - **Downloaden:** Download de nieuwste versie van [Aspose.Imaging-releases](https://releases.aspose.com/imaging/java/).
 - **Aankoop en proefperiode:** Krijg toegang tot aankoopopties of begin met een gratis proefperiode op [Aspose Aankooppagina](https://purchase.aspose.com/buy) En [Gratis proefperiode](https://releases.aspose.com/imaging/java/).
 - **Steun:** Voor vragen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

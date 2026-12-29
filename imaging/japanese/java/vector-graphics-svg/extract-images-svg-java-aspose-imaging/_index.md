@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用して Java で SVG ファイルから画像抽出をマスターする
 
 Javaを使ってSVGファイルに埋め込まれた画像を効率的に管理・抽出したいとお考えですか？このガイドでは、画像処理タスク向けに特別に設計された堅牢なライブラリ、Aspose.Imaging for Javaの活用方法を解説します。この包括的なチュートリアルでは、SVGファイルをシームレスに読み込み、埋め込まれたラスター画像を抽出し、個別に保存し、その後一時ファイルをクリーンアップする方法を習得できます。
@@ -253,11 +248,3 @@ A: スムーズなパフォーマンスを確保するには、バッチ処理�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 これらの機能をJavaプロジェクトに実装することで、Aspose.Imagingを使った新しい機能を活用し、画像処理ワークフローを効率化できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

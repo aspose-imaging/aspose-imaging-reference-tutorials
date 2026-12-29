@@ -10,12 +10,6 @@ url: /sv/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar en båge med Aspose.Imaging för .NET
 
 I bildbehandlingens värld är **hur man ritar en båge** en vanlig uppgift som kan ge visuellt uttryck till vilken grafik som helst. Med Aspose.Imaging för .NET kan du skapa BMP‑bilder, ange bildens storlek och rita en båge med en penna på bara några rader C#. I slutet av den här handledningen vet du exakt hur du ritar en båge, sätter grafikens bakgrund och sparar den resulterande BMP‑filen utan ansträngning.
@@ -153,11 +147,3 @@ A5: Du kan besöka Aspose.Imaging‑forumet för support och diskussioner [här]
 **Senast uppdaterad:** 2026-02-09  
 **Testad med:** Aspose.Imaging 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

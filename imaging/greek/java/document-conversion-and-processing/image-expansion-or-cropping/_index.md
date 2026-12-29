@@ -15,12 +15,6 @@ url: /el/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Κόψετε Εικόνα σε Ορθογώνιο με Aspose.Imaging για Java
 
 Στον σημερινό ταχύτατα εξελισσόμενο ψηφιακό κόσμο, η γνώση **πώς να κόψετε εικόνα** γρήγορα και αξιόπιστα αποτελεί βασική απαίτηση για οποιοδήποτε Java‑βασισμένο ροή εργασίας εικόνας. Είτε περικόπτετε φωτογραφίες που ανέβηκαν από χρήστες για μια διαδικτυακή υπηρεσία, είτε δημιουργείτε συνεπείς μικρογραφίες για έναν κατάλογο e‑commerce, είτε προετοιμάζετε πόρους για μια καμπάνια μάρκετινγκ, το Aspose.Imaging για Java παρέχει ένα καθαρό, υψηλής απόδοσης API για να ολοκληρώσετε τη δουλειά. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τη διαδικασία περικοπής ενός ορθογωνίου από μια εικόνα και την επέκταση του καμβά της εικόνας — ιδανικό για όποιον θέλει να κυριαρχήσει τις τεχνικές επεξεργασίας εικόνας σε Java.
@@ -136,11 +130,3 @@ You’ve now learned **how to crop image** to a rectangle and even **expand imag
 **Τελευταία Ενημέρωση:** 2026-05-03  
 **Δοκιμή Με:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

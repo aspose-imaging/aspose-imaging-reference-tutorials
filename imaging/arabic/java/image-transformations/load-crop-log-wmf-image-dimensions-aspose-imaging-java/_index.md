@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صورة WMF وقصها وتسجيل أبعادها باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -171,11 +166,3 @@ int height = image.getHeight();
 - منتدى الدعم: [دعم مجتمع Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 الآن بعد أن أصبحت لديك الأدوات والمعرفة، حاول تنفيذ هذا الحل في مشروعك القادم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

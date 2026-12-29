@@ -9,12 +9,6 @@ url: /ko/java/image-conversion-and-optimization/convert-raster-images-to-scalabl
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용한 래스터를 SVG로 변환
 
 Java 환경에서 **convert raster to svg** 를 빠르고 안정적으로 수행해야 한다면, 바로 이곳이 정답입니다. 이 튜토리얼에서는 프로젝트 설정, 래스터 파일 로드, 그리고 각 이미지를 SVG 벡터로 저장하는 전체 과정을 단계별로 안내합니다. 마지막까지 따라오면 **save image as svg** 로 원본 품질을 유지하면서 그래픽을 모든 화면 크기와 인쇄 해상도에 맞게 확장할 수 있게 됩니다.
@@ -143,11 +137,3 @@ A: 이미지 디스플레이를 전시하고 도구도 존재합니다. 하지�
 **Last Updated:** 2025-12-30  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

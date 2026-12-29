@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và lưu hình ảnh bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ A: Theo dõi việc sử dụng tài nguyên, tối ưu hóa logic xử lý hìn
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên con đường thành thạo xử lý hình ảnh bằng Aspose.Imaging trong Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

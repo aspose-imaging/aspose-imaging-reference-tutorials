@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện: Triển khai Aspose.Imaging bằng Java để tạo mặt nạ hình ảnh thủ công và xuất
 
 ## Giới thiệu
@@ -219,11 +214,3 @@ Bắt đầu bằng cách kiểm tra cài đặt cấu hình và đảm bảo t�
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/imaging/java/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

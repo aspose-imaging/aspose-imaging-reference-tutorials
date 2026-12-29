@@ -8,12 +8,6 @@ url: /zh-hant/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 混合 PNG 圖像
 
 混合 PNG 檔案是建立合成圖形、浮水印或動態 UI 元素時的常見任務。在本教學中，您將學習 **如何混合 PNG** 圖像，使用 Aspose.Imaging for Java，並可控制覆蓋圖層的透明度。我們會一步步說明，從環境設定到儲存最終混合圖像，讓您立即開始製作專業外觀的視覺效果。
@@ -148,11 +142,3 @@ A5：有，您可從 [https://releases.aspose.com/](https://releases.aspose.com/
 **最後更新：** 2026-01-09  
 **測試環境：** Aspose.Imaging for Java 24.11（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,11 +10,6 @@ url: /ko/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 PNG 배경 색상 변경 및 밝기 조정하기
 
 우리의 포괄적인 Aspose.Imaging Java 튜토리얼을 통해 색상 및 밝기 조정을 통해 이미지 품질을 향상시키는 방법을 알아보세요. 이 가이드에서는 **PNG 배경 색상 변경**과 함께 밝기, 대비, 감마 값을 프로그래밍 방식으로 조정하는 방법을 배웁니다. 각 튜토리얼은 일반적인 향상 시나리오에 대한 실용적인 Java 코드 예제를 제공하여 이미지 품질과 시각적 매력을 개선하는 보다 효과적인 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -83,11 +78,3 @@ A: 이 라이브러리는 Java 8 및 이후 버전을 지원합니다.
 **마지막 업데이트:** 2026-04-22  
 **테스트 환경:** Aspose.Imaging for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

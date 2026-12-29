@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การแปลงภาพเป็นไบนารีโดยใช้อัลกอริทึม Bradley Threshold กับ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -201,11 +196,3 @@ A5: พิจารณาเพิ่มประสิทธิภาพสภ�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและปรับปรุงโครงการประมวลผลภาพของคุณด้วย Aspose.Imaging สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

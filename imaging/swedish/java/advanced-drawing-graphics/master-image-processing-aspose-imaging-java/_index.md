@@ -65,10 +65,6 @@ url: /sv/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behärska bildbehandling med Aspose.Imaging Java: övervaka laddnings‑ och sparningsframsteg
 
 ## Introduktion
@@ -275,11 +271,3 @@ Nu har du allt du behöver för att övervaka bildladdnings‑ och sparningsfram
 - [Övervaka bildkonverteringsframsteg med Aspose.Imaging för Java](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Java‑bildoptimering med Aspose.Imaging: Ladda, ändra storlek, cache, spara](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging för Java: Avancerade bildbehandlingstekniker](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

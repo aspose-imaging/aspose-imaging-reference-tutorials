@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải hình ảnh SVG bằng Aspose.Imaging Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ Trong hướng dẫn này, bạn đã học cách tải hình ảnh SVG bằng A
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bây giờ bạn đã có kiến thức để tải hình ảnh SVG bằng Aspose.Imaging cho Java, hãy bắt tay vào dự án của mình một cách tự tin và sáng tạo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

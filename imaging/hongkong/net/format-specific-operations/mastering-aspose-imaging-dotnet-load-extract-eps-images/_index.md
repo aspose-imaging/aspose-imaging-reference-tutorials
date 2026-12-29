@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging for .NET：載入並擷取 EPS 影像
 
 ## 介紹
@@ -208,11 +203,3 @@ foreach (var filePath in epsPreviewFiles)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 有了本指南，您就可以在 .NET 應用程式中利用 Aspose.Imaging 有效地管理 EPS 檔案。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

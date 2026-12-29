@@ -9,12 +9,6 @@ url: /ko/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용한 Otsu 임계값 이진화 적용 방법
 
 Java 프로젝트에서 이미지에 **Otsu 임계값을 적용**해야 하는 경우, 이 튜토리얼이 도움이 될 것입니다. 이 튜토리얼에서는 이미지 로드, 빠른 액세스를 위한 캐싱, 최적의 임계값 자동 결정, 그리고 최종적으로 이진화된 출력 저장에 이르는 전체 워크플로를 안내합니다. 이 튜토리얼을 마치면 모든 Java 기반 이미지 처리 파이프라인에 원활하게 통합할 수 있는 바로 사용할 수 있는 코드 조각을 얻게 될 것입니다.
@@ -125,11 +119,3 @@ rasterCachedImage.save("Your Document Directory" + "BinarizationWithOtsuThreshol
 **최종 업데이트:** 2026년 1월 17일
 **테스트 환경:** Aspose.Imaging for Java 24.12
 **개발자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Image Manipulation in Java with Aspose.Imaging: Remove Backgrounds Using Graph Cut
 
 Welcome to this comprehensive guide designed to help you master image manipulation using the powerful Aspose.Imaging library in Java. If you've ever struggled with manual background removal or sought a more automated way to process images, this tutorial is for you. We'll dive into leveraging Aspose.Imaging's auto masking capabilities with the Graph Cut algorithm to seamlessly remove backgrounds from your images.
@@ -222,11 +217,3 @@ To further enhance your skills, consider exploring other features of Aspose.Imag
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Start your journey with Aspose.Imaging today and unlock the full potential of image processing in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

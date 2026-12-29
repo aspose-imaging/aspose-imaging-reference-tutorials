@@ -10,12 +10,6 @@ url: /tr/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java ile Çok Sayfalı TIFF Çerçevelerini Bölme
 
 ## Giriş
@@ -126,11 +120,3 @@ C5: Evet, Aspose.Imaging for Java JPEG, PNG, BMP ve daha fazlası dahil olmak ü
 **Son Güncelleme:** 2026-01-04  
 **Test Edilen Sürüm:** Aspose.Imaging for Java 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare immagini AVIF utilizzando Aspose.Imaging per Java: una guida completa per sviluppatori
 
 ## Introduzione
@@ -201,11 +196,3 @@ Per migliorare ulteriormente le tue competenze e la tua comprensione, esplora qu
 - **Supporto:** Interagisci con la comunità e cerca supporto su [Forum di Aspose](https://forum.aspose.com/c/imaging/14)
 
 Con queste risorse, sarai pronto a sfruttare al meglio la potenza di Aspose.Imaging per Java nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie animierte PNGs aus TIFF-Dateien mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -179,11 +174,3 @@ A: Weitere Informationen finden Sie im Support-Forum. [Hier](https://forum.aspos
 - **Kostenlose Testversion**: [Kostenlos starten](https://releases.aspose.com/imaging/net/)
 - **Temporäre Lizenz**: [Hier bewerben](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

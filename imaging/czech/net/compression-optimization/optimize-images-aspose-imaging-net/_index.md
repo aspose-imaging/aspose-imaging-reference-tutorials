@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte optimalizaci obrazu s Aspose.Imaging .NET: Načítání, ukládání do mezipaměti a ořezávání
 
 ## Zavedení
@@ -126,11 +121,3 @@ public class ExpandOrCropImageFeature
             // Uložte upravený obrázek ve formátu JPEG
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

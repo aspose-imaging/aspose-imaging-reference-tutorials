@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir un fichier CMX en PDF avec Aspose.Imaging pour .NET : guide étape par étape
 
 ## Introduction
@@ -178,11 +173,3 @@ A : Vérifiez vos paramètres de rastérisation et de lissage dans le `PdfOptio
 - **Soutien**: [Forum d'imagerie Aspose](https://forum.aspose.com/c/imaging/14) 
 
 En suivant ce guide, vous êtes bien équipé pour gérer facilement les conversions CMX en PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

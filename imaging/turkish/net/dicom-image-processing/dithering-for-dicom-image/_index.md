@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM Görüntü Dithering Aspose.Imaging for .NET ile Kolaylaştırıldı
 
 Dithering, görsel kaliteyi korurken bir görüntüdeki renk sayısını azaltmak için kullanılan temel bir görüntü işleme tekniğidir. Bu adım adım kılavuzda, Aspose.Imaging for .NET kullanarak bir DICOM görüntüsünde dithering'in nasıl gerçekleştirileceğini inceleyeceğiz. Bu güçlü kitaplık, görüntü düzenleme ve işleme için çok çeşitli özellikler sunarak tıbbi görüntülerle çalışan geliştiriciler için mükemmel bir seçim haline getirir. 
@@ -100,11 +94,3 @@ C4: Aspose.Imaging for .NET'e alternatif olarak ImageMagick, OpenCV ve AForge.NE
 ### S5: Aspose.Imaging for .NET desteğini nasıl alabilirim?
 
 A5: Yardım ve desteği şu adreste bulabilirsiniz: [Aspose.Görüntüleme forumları](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

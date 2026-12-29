@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý SVG trong Java với Aspose.Imaging: Tải, Lưu và Xuất
 
 ## Giới thiệu
@@ -285,11 +280,3 @@ Bằng cách tận dụng Aspose.Imaging Java, bạn có thể quản lý SVG hi
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình với Aspose.Imaging Java ngay hôm nay để mở khóa khả năng xử lý hình ảnh mạnh mẽ trong ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

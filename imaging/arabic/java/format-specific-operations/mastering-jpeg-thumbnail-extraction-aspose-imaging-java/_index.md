@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # العنوان: إتقان Aspose.Imaging Java: تحميل وحفظ الصور المصغرة بتنسيق JPEG
 
 ## مقدمة
@@ -205,11 +200,3 @@ try (JpegImage image = (JpegImage) Image.load("YOUR_DOCUMENT_DIRECTORY/aspose-lo
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 بفضل هذه الموارد، ستتمكن من تحقيق أقصى استفادة من Aspose.Imaging في مشاريع Java الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

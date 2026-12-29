@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java meistern: So öffnen Sie ein Bild mithilfe eines Streams
 
 ## Einführung
@@ -161,11 +156,3 @@ In diesem Tutorial haben wir untersucht, wie man Bilder mithilfe von Streams mit
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Dieser umfassende Leitfaden soll Ihnen dabei helfen, Aspose.Imaging Java für die streambasierte Bildverarbeitung effizient zu implementieren und zu nutzen und so die Leistung und Fähigkeiten Ihrer Anwendungen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

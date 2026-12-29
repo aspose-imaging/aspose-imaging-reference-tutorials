@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して単一の画像からアニメーション PNG (APNG) を作成する
 
 静止画像から動的なビジュアルを作成することで、特に動画ファイルのオーバーヘッドなしでアニメーションを作成したい場合、プロジェクトの質を高めることができます。この包括的なガイドでは、Aspose.Imaging for .NET を使用して、単一の画像からアニメーションPNG（APNG）を生成する方法を詳しく説明します。
@@ -175,11 +170,3 @@ Aspose.Imaging for .NET を使って、1枚の画像からAPNGを作成する方
 - **サポート**ディスカッションに参加したり、質問したり [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
 
 Aspose.Imaging for .NET を使用して魅力的なアニメーションを作成し、技術スキルとプロジェクトの成果の両方を向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

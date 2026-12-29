@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para criar e processar imagens BMP usando Aspose.Imaging para .NET
 
 ## Introdução
@@ -200,11 +195,3 @@ Considere usar técnicas de processamento paralelo e garanta um gerenciamento de
 - **Teste grátis**: [Obtenha uma licença de teste gratuita](https://releases.aspose.com/imaging/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص صور DICOM باستخدام Aspose.Imaging لـ .NET
 
 يُعدّ قصّ الصور الطبية، وخاصةً صور DICOM، مهمةً بالغة الأهمية في قطاع الرعاية الصحية. فهو يُمكّن مُختصّي الرعاية الصحية من التركيز على مجالات اهتمام مُحدّدة، وإزالة العناصر غير المرغوب فيها، وتحسين التمثيل البصري للبيانات التشخيصية. في هذا البرنامج التعليمي، سنستكشف كيفية قصّ صور DICOM باستخدام Aspose.Imaging for .NET، وهي مكتبة فعّالة تُبسّط مهام معالجة الصور في تطبيقات .NET.
@@ -108,11 +102,3 @@ A4: يمكنك طلب الدعم والانضمام إلى المناقشات ح
 ### س5: هل يمكنني استخدام Aspose.Imaging لـ .NET في تطبيقات معالجة الصور غير الطبية؟
 
 ج٥: بالتأكيد! على الرغم من أنه ممتاز للتصوير الطبي، إلا أن Aspose.Imaging for .NET يمكن استخدامه لمجموعة واسعة من مهام معالجة الصور في مجالات مختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

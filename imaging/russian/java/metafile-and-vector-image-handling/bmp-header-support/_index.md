@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка заголовков BMP с Aspose.Imaging для Java
 
 ## Введение
@@ -107,11 +101,3 @@ A4: Aspose.Imaging поддерживает различные форматы и
 ### В5: Как получить временную лицензию на Aspose.Imaging?
 
 A5: Вы можете получить временную лицензию для целей тестирования и разработки у [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

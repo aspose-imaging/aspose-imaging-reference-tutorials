@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el recorte de imágenes en .NET con Aspose.Imaging
 
 ## Introducción
@@ -151,11 +146,3 @@ A5: Las tareas incluyen cambio de tamaño, conversión de formato y edición ava
 - **Prueba gratuita:** Comience con una prueba a través de [aquí](https://releases.aspose.com/imaging/net/).
 - **Licencia temporal:** Solicite uno para realizar pruebas extendidas a través de [este enlace](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Únase al foro de la comunidad en [Soporte de Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /hu/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rasterkép‑keret mentése az Aspose.Imaging for Java segítségével
 
 A képfeldolgozás és manipuláció területén ez a bemutató megmutatja, hogyan **process multi-page tiff java** használva az Aspose.Imaging for Java‑t. Akár tapasztalt fejlesztő vagy, akár most kezded, végigvezetünk a teljes munkafolyamaton – a többoldalas TIFF betöltésétől a **tiff to png conversion** elvégzéséig, majd minden keret mentéséig egy különálló PNG fájlként. A végére készen állsz majd, hogy ezt a rutint bármely Java‑alapú képfeldolgozó megoldásba integráld. Merüljünk el!
@@ -136,11 +130,3 @@ Ebben a bemutatóban azt vizsgáltuk, hogyan **process multi-page tiff java** az
 **Szerző:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

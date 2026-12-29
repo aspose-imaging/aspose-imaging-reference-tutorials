@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Menerapkan Fitur Penyimpanan .NET SVG dengan Gambar Tertanam Menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -167,11 +162,3 @@ A5: Ya, Anda dapat memuat dan memanipulasi lebih lanjut berkas SVG sesuai kebutu
 - **Uji Coba Gratis**: [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/imaging/net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pantone Goe bevonatos paletta elsajátítása Aspose.Imaging for .NET segítségével
 
 Készen állsz belemerülni a színek vibráló világába az Aspose.Imaging for .NET segítségével? Ebben a lépésről lépésre bemutató oktatóanyagban bemutatjuk, hogyan dolgozhatsz a Pantone Goe bevonatos palettával az Aspose.Imaging segítségével. Ez a hatékony könyvtár biztosítja a képek egyszerű kezeléséhez és létrehozásához szükséges eszközöket. 
@@ -100,11 +94,3 @@ A4: Az Aspose.Imaging for .NET licencét a következő címen vásárolhatja meg
 ### 5. kérdés: Hol kaphatok támogatást vagy tehetek fel kérdéseket?
 
 5. válasz: Látogasson el az Aspose.Imaging for .NET közösségi fórumra a következő címen: [Aspose.Imaging támogatás](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé kreslení
-
 
 Pokud jste se někdy chtěli ponořit do podmanivého světa pokročilého kreslení a manipulace s obrázky pomocí Aspose.Imaging pro .NET, jste na správném místě. Tento článek vás provede všemi detaily využití síly Aspose.Imaging k vytváření úžasné grafiky, ať už jste zkušený vývojář, nebo teprve začínáte.
 
@@ -46,11 +39,3 @@ Tak proč čekat? Ponořte se do světa Aspose.Imaging pro .NET a zažijte rados
 Prozkoumejte tvorbu a manipulaci s obrázky pomocí Aspose.Imaging pro .NET. Naučte se snadno kreslit a upravovat obrázky v C#.
 ### [Kreslení pomocí GraphicsPath v Aspose.Imaging pro .NET](./draw-using-graphicspath/)
 Vytvářejte úžasnou grafiku v .NET s Aspose.Imaging. Prozkoumejte podrobné návody a odemkněte sílu zpracování obrazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

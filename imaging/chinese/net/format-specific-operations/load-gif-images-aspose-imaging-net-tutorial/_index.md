@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging 在 .NET 中加载和处理 GIF 图像：完整指南
 
 ## 介绍
@@ -156,11 +151,3 @@ A5：是的，它提供了各种优化技术来有效地管理内存使用。
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 通过掌握 Aspose.Imaging 的图像处理，将您的 .NET 应用程序提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

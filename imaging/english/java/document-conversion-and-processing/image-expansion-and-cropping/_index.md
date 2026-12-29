@@ -36,12 +36,6 @@ schemas:
       for a complete list of classes and methods.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image Manipulation Library Java – Expand and Crop Images Using Aspose.Imaging
 
 Manipulating pictures is a daily need for web developers, designers, and anyone who works with digital media. In this tutorial you’ll learn **how to expand image** files and then crop them efficiently with Aspose.Imaging for Java, a leading **image manipulation library java**. We’ll walk through the complete workflow—from loading the source picture to caching the data, defining a cropping rectangle, and finally saving the cropped result.
@@ -158,17 +152,8 @@ Explore further by experimenting with other transformations such as rotation, wa
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Java Image Processing with Aspose.Imaging: Load, Cache, and Crop](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Master Image Processing with Aspose.Imaging for Java: Load, Save & Remove Backgrounds](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Parallel Image Processing in Java with Aspose.Imaging: Multithreading & Batch Handling](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

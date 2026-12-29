@@ -80,10 +80,6 @@ url: /hu/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többoldalas TIFF és animált GIF Java – Aspose.Imaging animációs útmutatók
 
 Ha **create animated GIF Java** projekteket keres — vagy **create multi page tiff** fájlokra van szüksége jelentésekhez, archiváláshoz vagy kötegelt képfeldolgozáshoz — ez az útmutató mindent lefed. Áttekintjük a lényeges koncepciókat, elmagyarázzuk, miért az Aspose.Imaging a legjobb könyvtár a Java animációhoz és többkeretes képfeldolgozáshoz, és olyan gyakorlati útmutatókat mutatunk be, amelyek a GIF keretvezérléstől a többoldalas TIFF létrehozásáig mindent bemutatnak.
@@ -150,13 +146,13 @@ If you’re wondering how to create a GIF animation from scratch, follow a proce
 5. **Mentse** az animációt lemezre vagy egy kimeneti streambe.
 
 ## További források
-- [Haladó GIF szerkesztés Java-ban az Aspose.Imaging segítségével: keret- és ciklusvezérlés]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [TIFF konvertálása BMP keretekre az Aspose.Imaging Java-val]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Animált GIF-ek létrehozása keretekből az Aspose.Imaging for Java-val (Útmutató)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Animált PNG-k létrehozása Java-ban az Aspose.Imaging segítségével: átfogó útmutató]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Többoldalas TIFF létrehozása az Aspose.Imaging for Java-val: Teljes útmutató]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Animált PNG-k létrehozása Java-ban az Aspose.Imaging segítségével: fejlesztői útmutató]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Hatékony többkeretes TIFF feldolgozás Java-ban az Aspose.Imaging segítségével]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Haladó GIF szerkesztés Java-ban az Aspose.Imaging segítségével: keret- és ciklusvezérlés](./gif-manipulation-java-aspose-imaging-guide/)
+- [TIFF konvertálása BMP keretekre az Aspose.Imaging Java-val](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Animált GIF-ek létrehozása keretekből az Aspose.Imaging for Java-val (Útmutató)](./create-gif-from-frames-aspose-imaging-java/)
+- [Animált PNG-k létrehozása Java-ban az Aspose.Imaging segítségével: átfogó útmutató](./aspose-imaging-java-animated-png-guide/)
+- [Többoldalas TIFF létrehozása az Aspose.Imaging for Java-val: Teljes útmutató](./create-multi-page-tiff-aspose-imaging-java/)
+- [Animált PNG-k létrehozása Java-ban az Aspose.Imaging segítségével: fejlesztői útmutató](./create-animated-png-aspose-imaging-java-guide/)
+- [Hatékony többkeretes TIFF feldolgozás Java-ban az Aspose.Imaging segítségével](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Aspose.Imaging for Java Documentation](https://docs.aspose.com/imaging/java/)
 - [Aspose.Imaging for Java API Reference](https://reference.aspose.com/imaging/java/)
 - [Download Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/)
@@ -198,12 +194,3 @@ A: Igen, menthet `OutputStream`‑be, így elkerülhető a teljes fájl memóri�
 - [Többoldalas TIFF konvertálása BMP-re az Aspose.Imaging for Java-val](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Többoldalas TIFF keretek szétválasztása az Aspose.Imaging for Java-val](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java többoldalas TIFF Ccittfax3 tömörítés Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

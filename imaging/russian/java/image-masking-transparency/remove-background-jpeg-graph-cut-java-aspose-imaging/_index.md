@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер обработки изображений в Java с помощью Aspose.Imaging: удаление фона с помощью Graph Cut
 
 Добро пожаловать в это всеобъемлющее руководство, призванное помочь вам освоить манипуляцию изображениями с помощью мощной библиотеки Aspose.Imaging в Java. Если вы когда-либо испытывали трудности с ручным удалением фона или искали более автоматизированный способ обработки изображений, это руководство для вас. Мы погрузимся в использование возможностей автоматического маскирования Aspose.Imaging с алгоритмом Graph Cut для бесшовного удаления фона с ваших изображений.
@@ -215,11 +210,3 @@ public class RemoveBackgroundGraphCut {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Начните свой путь с Aspose.Imaging сегодня и раскройте весь потенциал обработки изображений в Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

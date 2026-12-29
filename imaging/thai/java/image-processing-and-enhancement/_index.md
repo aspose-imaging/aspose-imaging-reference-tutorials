@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลและการปรับปรุงภาพ
 
 ## การแนะนำ 
@@ -124,11 +118,3 @@
 เรียนรู้วิธีใช้ฟิลเตอร์กับภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ Java ปรับปรุงการถ่ายภาพทางการแพทย์ได้อย่างง่ายดาย
 ### [การแปลงภาพเป็นไบนารี](./bradleys-adaptive-threshold-binarization/)
 เรียนรู้การแปลงภาพเป็นไบนารีด้วย Aspose.Imaging สำหรับ Java แปลงภาพ DICOM ได้อย่างง่ายดาย สำรวจคำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

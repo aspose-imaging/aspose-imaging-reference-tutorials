@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące obrazowania medycznego w języku Java i przetwarzania DICOM dla Aspose.Imaging
 
 Nasze samouczki dotyczące obrazowania medycznego pokazują, jak przetwarzać pliki DICOM za pomocą Aspose.Imaging w Javie. Te specjalistyczne przewodniki omawiają modyfikacje obrazów medycznych, manipulację tagami DICOM, techniki kompresji i konwersje formatów specyficzne dla przepływów pracy obrazowania medycznego. Każdy samouczek zawiera szczegółowe przykłady kodu Java dla scenariuszy obrazowania medycznego, pomagając w tworzeniu aplikacji opieki zdrowotnej, które mogą skutecznie przetwarzać i zarządzać danymi obrazów medycznych, zachowując jednocześnie jakość diagnostyczną.
@@ -90,11 +85,3 @@ Dowiedz się, jak efektywnie ładować, obracać i zapisywać obrazy DICOM przy 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

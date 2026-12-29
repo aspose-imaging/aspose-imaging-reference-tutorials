@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Làm chủ việc thay đổi kích thước hình ảnh DICOM bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử các kỹ thuật này 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn sẽ có khả năng quản lý hiệu quả các tác vụ xử lý hình ảnh DICOM bằng Aspose.Imaging for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

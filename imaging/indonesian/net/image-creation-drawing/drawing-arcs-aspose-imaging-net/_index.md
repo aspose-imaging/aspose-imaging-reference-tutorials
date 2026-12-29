@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Seni Menggambar Lengkung dengan Aspose.Imaging di .NET
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Saat Anda semakin nyaman dengan Aspose.Imaging, pertimbangkan untuk menjelajahi 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Kami harap panduan ini membantu Anda dalam perjalanan Anda dengan Aspose.Imaging untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

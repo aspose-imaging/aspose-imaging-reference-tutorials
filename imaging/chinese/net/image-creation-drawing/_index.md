@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 进行图像创建和绘制教程
 
 我们的图像创建和绘制教程提供了在 .NET 中以编程方式生成图像和图形的全面指导。按照这些分步指南，学习如何从零开始创建图像、绘制基本形状、实现高级图形操作以及如何使用绘图表面。这些实用教程包含完整的图形创建代码示例，可帮助您在 .NET 应用程序中构建强大的图像生成功能。
@@ -63,11 +58,3 @@
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

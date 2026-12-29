@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: DICOM képfeldolgozás elsajátítása Aspose.Imaging Java segítségével: Medián szűrő alkalmazása
 
 ## Bevezetés
@@ -188,11 +183,3 @@ V: Használjon különböző `ImageOptions` Az Aspose.Imaging által biztosítot
 - **Támogatási fórum**: [Aspose.Imaging támogatás](https://forum.aspose.com/c/imaging/14)
 
 Kezdje el felfedezni az Aspose.Imaging for Java hatékony képfeldolgozási képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

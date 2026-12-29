@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 載入和旋轉 DICOM 影像
 
 歡迎閱讀本指南，了解如何使用 **Aspose.Imaging for Java** 有效率地載入、旋轉和保存 DICOM 影像。無論您是醫學影像新手，還是希望增強現有項目，本教學都能幫助您掌握輕鬆操作 DICOM 檔案的必要技能。
@@ -187,11 +182,3 @@ A5：仔細檢查程式碼中的語法錯誤，並確保所有依賴項都已正
 - **支援**尋求幫助 [Aspose 論壇](https://forum。aspose.com/c/imaging/10).
 
 按照本指南操作，您現在就可以自信地使用 Java 處理 DICOM 影像旋轉了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

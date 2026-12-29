@@ -79,10 +79,6 @@ url: /ru/java/format-specific-operations/create-multi-page-tiff-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать многостраничный TIFF с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -226,14 +222,6 @@ A: Да, запишите `Image` в `OutputStream` (например, в отв
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -287,11 +275,3 @@ try (Image multipageImage = Image.create(images.toArray(new Image[0]), true)) {
 - [Создать многостраничный TIFF с сжатием CCITTFAX3 в Java с использованием Aspose.Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
 - [Разделить кадры многостраничного TIFF с помощью Aspose.Imaging для Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Конвертировать многостраничный TIFF в BMP с помощью Aspose.Imaging для Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

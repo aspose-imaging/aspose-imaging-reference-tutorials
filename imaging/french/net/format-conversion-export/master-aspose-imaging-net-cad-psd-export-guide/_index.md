@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET : Guide de conversion de fichiers CAO en PSD
 
 ## Introduction
@@ -176,11 +171,3 @@ Grâce à ce guide, vous maîtriserez le chargement et l'exportation de fichiers
 - **Achat et essai gratuit**Accédez aux versions d'essai ou achetez une licence via [Achat Aspose](https://purchase.aspose.com/buy) et [Essais gratuits](https://releases.aspose.com/imaging/net/).
 - **Permis temporaire**:Demander une licence temporaire à [Licences temporaires Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: Obtenez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

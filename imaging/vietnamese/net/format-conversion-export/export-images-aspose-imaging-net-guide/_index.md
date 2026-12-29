@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về cách xuất hình ảnh bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ A4: Chắc chắn rồi! Bạn có thể xử lý nhiều tệp hiệu quả b�
 
 **Câu hỏi 5: Làm thế nào để tôi có thể khắc phục những sự cố thường gặp với Aspose.Imaging?**
 A5: Kiểm tra [diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14) để giải quyết các vấn đề phổ biến và tham khảo ý kiến rộng rãi [tài liệu](https://reference.aspose.com/imaging/net/) để được hướng dẫn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

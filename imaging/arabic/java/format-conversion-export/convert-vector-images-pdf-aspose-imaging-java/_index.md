@@ -61,11 +61,6 @@ url: /ar/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل الصور المتجهة إلى PDF باستخدام Aspose.Imaging للـ Java
 
 ## مقدمة
@@ -310,11 +305,3 @@ public static void exportToPdf(VectorMultipageImage image, PdfOptions options, S
 - [تحويل الصور المتجهة إلى PDF باستخدام Aspose.Imaging للـ Java: دليل كامل](/imaging/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-java/)
 - [إتقان تحويل الصفحات إلى نقطية باستخدام Aspose.Imaging في Java: دليل الرسومات المتجهة](/imaging/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/)
 - [تحويل الصور النقطية إلى PDF باستخدام Aspose.Imaging للـ Java](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

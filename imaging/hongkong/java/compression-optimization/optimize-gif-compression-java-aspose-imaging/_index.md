@@ -12,11 +12,6 @@ url: /zh-hant/java/compression-optimization/optimize-gif-compression-java-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Imaging 執行有損 GIF 壓縮
 
 ## 簡介
@@ -195,14 +190,6 @@ A5：有，您可以在 [Aspose Imaging Forum](https://forum.aspose.com/c/imagin
 - **支援：** 於 [Aspose Imaging Support Forum](https://forum.aspose.com/c/imaging/14) 參與討論
 
 依照本指南操作，您即可使用 Aspose.Imaging for Java 高效地 **compress animated gif** 檔案，達成更小的檔案尺寸，同時保留使用者期望的視覺品質。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

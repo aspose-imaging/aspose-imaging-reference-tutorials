@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và lưu hình ảnh TIFF với siêu dữ liệu XMP tùy chỉnh bằng Aspose.Imaging .NET
 ## Giới thiệu
 Bạn có muốn quản lý hiệu quả siêu dữ liệu hình ảnh trong khi làm việc về phát triển phần mềm hoặc quản lý tài sản kỹ thuật số không? Xử lý siêu dữ liệu hình ảnh là điều cần thiết để thao tác và tổ chức chính xác. Hướng dẫn này sẽ hướng dẫn bạn cách tạo và lưu hình ảnh TIFF với siêu dữ liệu XMP tùy chỉnh bằng Aspose.Imaging cho .NET, nâng cao quy trình làm việc của bạn và duy trì các bản ghi siêu dữ liệu toàn diện một cách dễ dàng.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## Phần kết luận
 Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và lưu hình ảnh TIFF với siêu dữ liệu XMP tùy chỉnh bằng Aspose.Imaging cho .NET. Bằng cách làm theo các bước được nêu, bạn có thể nâng cao khả năng quản lý hình ảnh của mình và đảm bảo hồ sơ siêu dữ liệu toàn diện. Để hiểu sâu hơn, hãy thử nghiệm thêm với các loại gói siêu dữ liệu khác nhau và khám phá các tính năng bổ sung do Aspose.Imaging cung cấp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

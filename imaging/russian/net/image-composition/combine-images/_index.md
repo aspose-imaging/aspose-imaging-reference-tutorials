@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединяйте изображения с помощью Aspose.Imaging для .NET
 
 В сегодняшнюю цифровую эпоху обработка и манипуляция изображениями являются неотъемлемой частью многих приложений, от веб-разработки до графического дизайна. Aspose.Imaging для .NET — это мощная библиотека, которая позволяет разработчикам .NET выполнять широкий спектр операций с изображениями. В этом пошаговом руководстве мы рассмотрим, как объединять изображения с помощью Aspose.Imaging для .NET. 
@@ -140,11 +134,3 @@ A4: Да, вы можете найти помощь и поддержку в [Ф
 ### В5: Могу ли я использовать Aspose.Imaging для .NET с другими фреймворками .NET, такими как ASP.NET или WinForms?
 
 A5: Абсолютно верно. Aspose.Imaging для .NET совместим с различными фреймворками .NET, что делает его универсальным для различных типов приложений, включая веб-приложения ASP.NET и настольные приложения Windows Forms.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

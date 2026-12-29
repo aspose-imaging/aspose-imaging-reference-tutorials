@@ -13,11 +13,6 @@ url: /ar/java/format-conversion-export/convert-cmx-images-pdf-aspose-imaging-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل صور CMX إلى PDF باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -258,11 +253,3 @@ public class CMXToPDFConverter {
 - [تجربة مجانية](https://releases.aspose.com/imaging/java/)
 - [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

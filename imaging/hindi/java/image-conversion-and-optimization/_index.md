@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि रूपांतरण और अनुकूलन
-
 
 # परिचय
 
@@ -94,11 +87,3 @@ Aspose.Imaging for Java के साथ रास्टर इमेज फ्�
 Aspose.Imaging for Java का उपयोग करके Java में रास्टर छवियों को TIFF प्रारूप में परिवर्तित करना सीखें। छवि हेरफेर के लिए एक व्यापक गाइड।
 ### [TIFF छवि फ़्रेम विभाजन](./tiff-image-frame-splitting/)
 Aspose.Imaging for Java का उपयोग करके TIFF इमेज फ़्रेम को विभाजित करना सीखें। डेवलपर्स के लिए पूर्वापेक्षाएँ, कोड उदाहरण और FAQ के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άλλες επιλογές αλλαγής μεγέθους εικόνας του DICOM στο Aspose.Imaging για .NET
 
 Θέλετε να εργαστείτε με εικόνες DICOM (Ψηφιακή Απεικόνιση και Επικοινωνίες στην Ιατρική) στην εφαρμογή .NET σας; Το Aspose.Imaging για .NET παρέχει ένα ισχυρό σύνολο εργαλείων για τον αποτελεσματικό χειρισμό εικόνων DICOM. Σε αυτό το σεμινάριο, θα εμβαθύνουμε στις "Άλλες επιλογές αλλαγής μεγέθους εικόνας του DICOM" χρησιμοποιώντας το Aspose.Imaging για .NET. Θα καλύψουμε τις προϋποθέσεις, θα εισαγάγουμε χώρους ονομάτων και θα παρέχουμε έναν οδηγό βήμα προς βήμα για να σας βοηθήσουμε να κατανοήσετε και να εφαρμόσετε αποτελεσματικά την αλλαγή μεγέθους εικόνας DICOM.
@@ -115,11 +109,3 @@ A4: Ναι, το Aspose.Imaging για .NET χρησιμοποιείται συ�
 ### Ε5: Μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Imaging για .NET;
 w
 A5: Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια για σκοπούς δοκιμών και αξιολόγησης. Επισκεφθείτε την ιστοσελίδα [Σελίδα Προσωρινής Άδειας Χρήσης της Aspose](https://purchase.aspose.com/temporary-license/) για περισσότερες πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

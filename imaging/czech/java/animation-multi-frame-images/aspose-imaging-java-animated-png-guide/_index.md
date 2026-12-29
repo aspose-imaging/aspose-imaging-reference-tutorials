@@ -65,10 +65,6 @@ url: /cs/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření animovaného PNG v Javě pomocí licence Aspose Imaging
 
 ## Úvod
@@ -244,11 +240,3 @@ A: Naprosto — můžete jej kombinovat se Spring, Apache Commons nebo jakýmk
 - [Jak vytvořit animovaný GIF pomocí Aspose.Imaging Java: Ovládání snímků a smyček](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Jak vytvořit multi‑page TIFF pomocí Aspose.Imaging pro Java – Kompletní průvodce](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Zpracování multi‑frame TIFF v Javě pomocí Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

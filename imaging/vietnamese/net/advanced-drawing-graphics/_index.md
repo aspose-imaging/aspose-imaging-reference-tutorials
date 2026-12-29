@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn vẽ và đồ họa nâng cao .NET cho Aspose.Imaging
 
 Khám phá khả năng đồ họa nâng cao với hướng dẫn vẽ Aspose.Imaging toàn diện của chúng tôi dành cho .NET. Những hướng dẫn chi tiết này bao gồm các hoạt động vẽ phức tạp, thao tác đường dẫn đồ họa, tạo hình dạng nâng cao, kết xuất văn bản với phông chữ tùy chỉnh và triển khai hiệu ứng hình ảnh tinh vi. Mỗi hướng dẫn bao gồm các ví dụ mã C# chi tiết minh họa cách tạo đồ họa chất lượng chuyên nghiệp và các thành phần hình ảnh giúp nâng cao ứng dụng xử lý hình ảnh .NET của bạn.
@@ -54,11 +49,3 @@ Tìm hiểu cách áp dụng gợi ý kết xuất văn bản bằng Aspose.Imag
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /id/java/advanced-drawing-graphics/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial pemrosesan gambar Java – menggambar lanjutan dan grafik dengan Aspose.Imaging
 
 Aspose.Imaging for Java adalah pustaka pemrosesan gambar yang komprehensif yang mendukung **50+** format raster dan vektor serta menyediakan mesin render native berperforma tinggi. Dalam **java image processing tutorial** ini Anda akan belajar cara membuat gambar vektor yang canggih, memanipulasi jalur grafik, dan mengontrol ukuran kanvas untuk output pixel‑perfect. Baik Anda sedang membangun mesin pelaporan, editor grafik khusus, atau menghasilkan aset PNG secara dinamis, teknik di bawah ini memberi Anda kontrol penuh atas setiap piksel.
@@ -78,28 +74,28 @@ Aspose.Imaging menyediakan **mesin menggambar lintas‑format berperforma tinggi
 
 ## Tutorial yang Tersedia
 
-### [Manipulasi gambar lanjutan di java dengan Aspose.Imaging: dimensi & transparansi]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Manipulasi gambar lanjutan di java dengan Aspose.Imaging: dimensi & transparansi](master-image-manipulation-aspose-imaging-java/)
 Pelajari cara menguasai manipulasi gambar di Java menggunakan Aspose.Imaging. Tutorial ini mencakup pemuatan, pengubahan dimensi gambar, data piksel, dan pembuatan PNG transparan.
 
-### [Manipulasi gambar java lanjutan dengan Aspose.Imaging: teknik dan tutorial]({{< relref "advanced-image-manipulation-aspose-imaging-java" >}})
+### [Manipulasi gambar java lanjutan dengan Aspose.Imaging: teknik dan tutorial](advanced-image-manipulation-aspose-imaging-java/)
 Kuasai manipulasi gambar lanjutan di Java menggunakan Aspose.Imaging. Pelajari cara mengatur warna latar, menangani transparansi, dan menyimpan gambar secara efisien.
 
-### [Pemrosesan gambar java lanjutan dengan pustaka Aspose.Imaging]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Pemrosesan gambar java lanjutan dengan pustaka Aspose.Imaging](mastering-image-processing-java-aspose-imaging/)
 Kuasai pemrosesan gambar yang efisien di Java menggunakan pustaka Aspose.Imaging yang kuat. Pelajari cara memuat, memanipulasi, dan menyimpan gambar lintas format dengan mudah.
 
-### [Rendering teks lanjutan di java dengan Aspose.Imaging: panduan lengkap]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Rendering teks lanjutan di java dengan Aspose.Imaging: panduan lengkap](mastering-text-rendering-aspose-imaging-java/)
 Pelajari teknik rendering teks lanjutan di Java menggunakan Aspose.Imaging. Panduan ini mencakup penyiapan, penataan font, dan aplikasi praktis untuk grafik yang ditingkatkan.
 
-### [Aspose.Imaging java: mengonversi jalur TIFF ke GraphicsPath - panduan langkah‑demi‑langkah]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging java: mengonversi jalur TIFF ke GraphicsPath - panduan langkah‑demi‑langkah](aspose-imaging-java-tiff-graphicspath-conversion/)
 Pelajari cara mengonversi sumber daya jalur TIFF menjadi `GraphicsPath` menggunakan Aspose.Imaging untuk Java. Sempurna untuk menangani grafik vektor dalam gambar TIFF dengan mudah.
 
-### [Menggambar kurva Bézier di java dengan Aspose.Imaging - panduan komprehensif]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Menggambar kurva Bézier di java dengan Aspose.Imaging - panduan komprehensif](master-bezier-curves-java-aspose-imaging/)
 Pelajari cara membuat kurva Bézier menakjubkan di Java menggunakan Aspose.Imaging. Panduan ini mencakup penyiapan, konfigurasi, dan aplikasi praktis untuk grafik halus.
 
-### [Binarisasi gambar efisien di java dengan Aspose.Imaging: panduan thresholding Otsu]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Binarisasi gambar efisien di java dengan Aspose.Imaging: panduan thresholding Otsu](aspose-imaging-java-otsu-thresholding-guide/)
 Temukan cara membinarisasi gambar menggunakan Aspose.Imaging untuk Java. Pelajari tentang pemuatan gambar, caching, dan teknik thresholding Otsu. Tingkatkan proyek Java Anda hari ini!
 
-### [Kuasai pemrosesan gambar di java dengan Aspose.Imaging: lacak progres muat & simpan]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Kuasai pemrosesan gambar di java dengan Aspose.Imaging: lacak progres muat & simpan](master-image-processing-aspose-imaging-java/)
 Pelajari cara melacak progres muat dan simpan gambar secara efisien menggunakan Aspose.Imaging untuk Java. Optimalkan aplikasi Java Anda dengan penanganan grafik lanjutan.
 
 ## Sumber Daya Tambahan
@@ -164,11 +160,3 @@ try (Image image = Image.create(options)) {
 - [Pelajari Cara Membuat Gambar Lanjutan dengan Aspose.Imaging untuk Java](/imaging/java/advanced-drawing-graphics/)
 - [Tutorial Pemrosesan Gambar Java: Teknik Manipulasi Gambar Lanjutan](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Tutorial Pemrosesan Gambar Java - Ekspor Gambar Multi-Threaded dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

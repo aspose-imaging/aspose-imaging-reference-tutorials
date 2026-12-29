@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF kép létrehozása AdobeDeflate tömörítéssel az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Tudj meg többet az Aspose.Imagingről ezekkel a forrásokkal:
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével felkészült leszel arra, hogy TIFF képeket hozz létre és kezelj AdobeDeflate tömörítéssel az Aspose.Imaging for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพใน Java ด้วย Aspose.Imaging
 
 **การโหลดและการกรองรูปภาพอย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ Java**
@@ -173,11 +168,3 @@ image.save("YOUR_OUTPUT_DIRECTORY/SampleTiff1.out.tiff");
 - **ฟอรั่มการสนับสนุน:** [ถามคำถาม](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณจะพร้อมรับมือกับงานประมวลผลภาพได้อย่างง่ายดายด้วย Aspose.Imaging สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

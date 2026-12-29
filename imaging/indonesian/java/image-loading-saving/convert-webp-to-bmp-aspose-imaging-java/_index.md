@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi WebP ke BMP Menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Jangan ragu untuk mencoba menerapkan langkah-langkah ini dalam lingkungan pengem
 - **Forum Dukungan:** [Forum Dukungan Pencitraan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Jangan ragu untuk menjelajahi sumber daya ini dan mengintegrasikan Aspose.Imaging ke dalam proyek Anda untuk kemampuan pemrosesan gambar yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java による画像処理の習得: 背景の読み込み、保存、削除
 
 ## 導入
@@ -220,11 +215,3 @@ Aspose.Imaging for JavaはJDK 8以降と互換性があります。開発環境�
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 
 このガイドに従うことで、Aspose.Imaging for Java の強力な画像処理機能をプロジェクトで活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

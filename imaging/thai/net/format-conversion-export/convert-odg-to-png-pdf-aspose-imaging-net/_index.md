@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแปลงไฟล์ ODG เป็น PNG และ PDF โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -213,12 +208,3 @@ foreach (string file in files)
    - พิจารณาการประมวลผลไฟล์เป็นชุดและเพิ่มประสิทธิภาพการใช้หน่วยความจำโดยกำจัดวัตถุทันที
 3. **ฉันสามารถแปลงไฟล์ ODG หลายไฟล์ในครั้งเดียวได้ไหม?**
    - ใช่ คุณสามารถทำซ้ำในคอลเลกชันไฟล์ ODG เพื่อดำเนินการแปลงแบบแบตช์ได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

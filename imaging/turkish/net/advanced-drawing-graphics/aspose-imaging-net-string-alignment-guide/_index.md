@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Kullanarak .NET'te Ana Dize Hizalaması
 
 ## giriiş
@@ -185,11 +180,3 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve y
    - Çeşitli hizalamalarla çizim metni de dahil olmak üzere, görüntüleri işlemek için güçlü bir kütüphane.
 2. **Aspose.Imaging for .NET'i nasıl kurarım?**
    - Kurulum bölümünde anlatıldığı gibi NuGet Paket Yöneticisi veya CLI aracılığıyla kurulumu gerçekleştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

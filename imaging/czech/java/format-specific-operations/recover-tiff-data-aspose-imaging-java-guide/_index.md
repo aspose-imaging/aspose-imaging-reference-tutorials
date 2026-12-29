@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace obnovy dat Java TIFF pomocí Aspose.Imaging: Komplexní průvodce
 
 ## Zavedení
@@ -239,11 +234,3 @@ Dále zvažte prozkoumání pokročilejších funkcí Aspose.Imaging nebo jeho i
 - **Podpora**https://forum.aspose.com/c/imaging/14
 
 Vydejte se na cestu k zvládnutí obnovy obrázků TIFF s Aspose.Imaging pro Javu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

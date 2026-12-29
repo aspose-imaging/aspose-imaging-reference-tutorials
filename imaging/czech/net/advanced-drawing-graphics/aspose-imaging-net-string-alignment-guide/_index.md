@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarovnání hlavních řetězců v .NET pomocí Aspose.Imaging
 
 ## Zavedení
@@ -185,11 +180,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
    - Výkonná knihovna pro zpracování obrázků, včetně kreslení textu s různými zarovnáními.
 2. **Jak nastavím Aspose.Imaging pro .NET?**
    - Nainstalujte pomocí Správce balíčků NuGet nebo rozhraní CLI, jak je popsáno v části nastavení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

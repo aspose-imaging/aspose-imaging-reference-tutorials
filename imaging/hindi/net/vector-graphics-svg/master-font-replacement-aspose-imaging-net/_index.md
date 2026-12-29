@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके मेटाफ़ाइल्स में मास्टर फ़ॉन्ट प्रतिस्थापन: एक व्यापक गाइड
 
 ## परिचय
@@ -200,11 +195,3 @@ A1: चारों ओर try-catch ब्लॉक का उपयोग क�
 
 **प्रश्न 2: क्या मैं लुप्त फ़ॉन्ट प्रतिस्थापन के लिए "कॉमिक सैन्स एमएस" के अलावा अन्य फ़ॉन्ट का उपयोग कर सकता हूँ?**
 A2: हाँ, आप किसी भी स्थापित फ़ॉन्ट को संशोधित करके डिफ़ॉल्ट फ़ॉलबैक फ़ॉन्ट के रूप में सेट कर सकते हैं `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

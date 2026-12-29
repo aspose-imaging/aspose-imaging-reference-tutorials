@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка изображений DICOM с помощью Aspose.Imaging для .NET
-
 
 Хотите освоить искусство обработки изображений DICOM с помощью Aspose.Imaging для .NET? Не ищите дальше! В этой серии руководств мы познакомим вас с различными методами улучшения и обработки медицинских изображений с легкостью. Независимо от того, являетесь ли вы медицинским работником, разработчиком или просто любопытным учеником, эти руководства снабдят вас знаниями и навыками, которые позволят вам максимально эффективно использовать Aspose.Imaging для .NET.
 
@@ -116,11 +109,3 @@ Otsu Thresholding — это мощный метод бинаризации из
 Узнайте, как выполнять преобразование изображений DICOM в оттенки серого с помощью Aspose.Imaging для .NET — мощной библиотеки обработки изображений.
 ### [Поддержка хранения тегов XMP в Aspose.Imaging для .NET](./support-storing-xmp-tags/)
 Узнайте, как добавлять метаданные XMP к изображениям DICOM с помощью Aspose.Imaging для .NET. Оптимизируйте управление и организацию изображений с помощью этого пошагового руководства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

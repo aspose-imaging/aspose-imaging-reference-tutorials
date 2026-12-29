@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการปรับสีและความสว่างของ .NET ด้วย Aspose.Imaging
 
 ค้นพบวิธีการปรับปรุงคุณภาพของภาพผ่านการปรับสีและความสว่างโดยใช้บทช่วยสอน Aspose.Imaging .NET ของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะสอนคุณเกี่ยวกับการปรับความสว่าง คอนทราสต์ และค่าแกมมา การนำการแก้ไขอัตโนมัติมาใช้ และปรับแต่งคุณสมบัติของสีให้เหมาะสมด้วยโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด C# ที่เป็นประโยชน์สำหรับสถานการณ์การปรับปรุงทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีประสิทธิภาพมากขึ้นซึ่งสามารถปรับปรุงคุณภาพของภาพและความน่าสนใจของภาพได้
@@ -39,11 +34,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

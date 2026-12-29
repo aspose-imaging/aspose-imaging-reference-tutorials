@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggambar Gambar Raster pada Kanvas SVG Menggunakan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Siap untuk mencobanya? Terapkan solusinya dalam proyek Anda hari ini!
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda dengan Aspose.Imaging untuk .NET hari ini dan ubah cara Anda menangani gambar dalam aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el procesamiento de imágenes DICOM con Aspose.Imaging Java
 
 ## Introducción
@@ -281,11 +276,3 @@ A5: Verifique que la ruta del archivo sea correcta, asegúrese de tener los perm
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Con esta guía completa, estarás bien preparado para manejar tareas de procesamiento de imágenes DICOM con Aspose.Imaging Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

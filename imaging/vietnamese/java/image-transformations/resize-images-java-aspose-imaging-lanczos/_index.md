@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi kích thước hình ảnh trong Java bằng Aspose.Imaging và phương pháp Lanczos
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Sẵn sàng áp dụng kỹ năng của bạn vào thực tế? Hãy thử áp d
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hãy tự tin bắt đầu hành trình xử lý hình ảnh của bạn bằng cách tận dụng Aspose.Imaging cho Java và phương pháp lấy mẫu lại Lanczos mạnh mẽ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по созданию и рисованию изображений с помощью Aspose.Imaging для .NET
 
 Наши руководства по созданию и рисованию изображений предоставляют исчерпывающее руководство по программному созданию изображений и графики в .NET. Следуйте этим пошаговым руководствам, чтобы научиться создавать изображения с нуля, рисовать базовые фигуры, реализовывать расширенные графические операции и работать с поверхностями рисования. Эти практические руководства включают полные примеры кода для создания графики, помогая вам создавать надежные возможности генерации изображений в ваших приложениях .NET.
@@ -63,11 +58,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

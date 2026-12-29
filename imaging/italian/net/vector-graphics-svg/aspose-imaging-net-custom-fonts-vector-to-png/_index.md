@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: convertire la grafica vettoriale in PNG utilizzando caratteri personalizzati
 
 ## Introduzione
@@ -213,11 +208,3 @@ Prossimi passi? Prova a integrare queste funzionalità in un progetto di esempio
 
 **5. Cosa devo fare se i file PNG esportati appaiono sfocati o pixelati?**
 - Aumentare le impostazioni di risoluzione in `PngOptions` per migliorare la nitidezza dell'immagine.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

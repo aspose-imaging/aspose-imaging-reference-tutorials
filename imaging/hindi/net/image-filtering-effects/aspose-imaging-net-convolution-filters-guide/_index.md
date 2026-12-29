@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ कन्वोल्यूशन फ़िल्टर लागू करना: एक व्यापक गाइड
 
 ## परिचय
@@ -224,11 +219,3 @@ namespace ImageProcessing.Filters
 - छवियों पर उनके प्रभाव देखने के लिए विभिन्न कर्नेल और फ़िल्टर संयोजनों के साथ प्रयोग करें।
 - इन फ़िल्टरिंग तकनीकों को बड़ी परियोजनाओं या अनुप्रयोगों में एकीकृत करें जहाँ छवि हेरफेर की आवश्यकता होती है।
 - अपने टूलकिट को और बेहतर बनाने के लिए Aspose.Imaging की अन्य विशेषताओं, जैसे छवि रूपांतरण और मेटाडेटा संपादन, का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

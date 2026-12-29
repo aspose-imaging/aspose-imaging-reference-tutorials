@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 이미지의 모션 블러를 줄이는 방법
 
 ## 소개
@@ -240,11 +235,3 @@ Aspose.Imaging과 같은 이미지 처리 라이브러리를 사용할 때 다�
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/imaging/14)
 
 이 종합 가이드는 Aspose.Imaging for Java를 사용하여 이미지의 모션 블러를 효과적으로 줄이는 방법을 알려드립니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

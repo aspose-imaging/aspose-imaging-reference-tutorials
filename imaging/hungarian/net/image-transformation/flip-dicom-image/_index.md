@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képek tükrözése az Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -107,11 +101,3 @@ A4: Igen, letöltheti az Aspose.Imaging for .NET ingyenes próbaverzióját a k�
 
 ### 5. kérdés: Milyen egyéb képmanipulációs funkciókat kínál az Aspose.Imaging for .NET?
 V5: Az Aspose.Imaging for .NET számos funkciót kínál, beleértve az átméretezést, a vágást, a szűrést és sok mást. A könyvtár teljes funkcióit a dokumentációban tekintheti meg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

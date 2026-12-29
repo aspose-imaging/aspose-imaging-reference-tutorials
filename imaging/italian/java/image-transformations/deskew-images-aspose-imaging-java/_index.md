@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come raddrizzare le immagini usando Aspose.Imaging in Java
 
 ## Introduzione
@@ -185,11 +180,3 @@ R: Dopo aver acquistato o ottenuto una licenza temporanea, configura l'applicazi
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ci auguriamo che questa guida vi aiuti a implementare in modo efficiente le funzionalità di deskewing nelle vostre applicazioni Java utilizzando Aspose.Imaging. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

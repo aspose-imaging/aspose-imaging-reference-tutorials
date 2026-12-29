@@ -70,10 +70,6 @@ url: /cs/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-c
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání konverze obrázků pomocí Aspose.Imaging Java: převod obrázků do TIFF s kompresí AdobeDeflate
 
 V moderních digitálních pracovních postupech je **how to apply deflate** komprese při převodu obrázků do TIFF častým požadavkem. Ať už archivujete lékařské skeny, připravujete grafiku připravenou k tisku, nebo odesíláte velké dávky fotografií po síti, TIFF v kombinaci s AdobeDeflate vám poskytuje bezztrátovou kvalitu při menší velikosti souboru. Tento tutoriál vás provede celým procesem – od nastavení Aspose.Imaging pro Java po načtení rastrového obrázku, konfiguraci TIFF možností a nakonec uložení komprimovaného souboru.
@@ -229,11 +225,3 @@ Prozkoumejte tyto odkazy, abyste prohloubili své znalosti a získali maximum z 
 - [Naučte se vytvořit vícestránkový TIFF a animovaný GIF v Java – Tutoriály animace Aspose.Imaging](/imaging/java/animation-multi-frame-images/)
 - [aspose imaging java – Převod TIFF na BMP snímky](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Jak převést TIFF na GraphicsPath pomocí Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

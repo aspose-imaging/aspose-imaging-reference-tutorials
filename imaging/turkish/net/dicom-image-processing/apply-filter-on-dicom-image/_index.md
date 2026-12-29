@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Imaging ile DICOM Görüntülerine Filtreler Uygulama
 
 Aspose.Imaging for .NET kullanarak görüntü işleme becerilerinizi geliştirmek istiyorsanız doğru yerdesiniz. Bu adım adım eğitimde, DICOM görüntülerine filtre uygulama sürecinde size rehberlik edeceğiz. Bu güçlü kütüphane, DICOM dahil olmak üzere çeşitli görüntü biçimlerini kolaylıkla düzenlemenizi ve işlemenizi sağlar. Süreci yönetilebilir adımlara bölerek her kavramı iyice kavramanızı sağlayacağız. Hadi başlayalım!
@@ -98,11 +92,3 @@ A4: Belgelere erişebilirsiniz [Burada](https://reference.aspose.com/imaging/net
 ### S5: Aspose.Imaging için geçici lisansı nasıl alabilirim?
 
 A5: Geçici lisansı şu adresten alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

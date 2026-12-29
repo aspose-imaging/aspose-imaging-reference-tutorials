@@ -8,12 +8,6 @@ url: /zh/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Imaging for .NET 中的线条绘制
 
 如果您希望 **create image aspose.imaging** 并在 .NET 应用程序中添加惊艳、精确的线条，Aspose.Imaging for .NET 是一个强大的工具，能够帮助您实现此目标。在本教程中，我们将带您了解使用 Aspose.Imaging for .NET 绘制线条的过程。此一步步指南将涵盖从设置必要的命名空间到创建带有线条的精美图像的全部内容。
@@ -146,14 +140,6 @@ image.Save();
 使用 Aspose.Imaging for .NET 绘制线条是一个简单的过程，如本步骤指南所示。遵循这些步骤，您可以 **create image aspose.imaging** 对象，绘制精确的线条，并根据具体需求进行自定义。
 
 如果您有任何疑问或遇到挑战，可在 [Aspose.Imaging 论坛](https://forum.aspose.com/)寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

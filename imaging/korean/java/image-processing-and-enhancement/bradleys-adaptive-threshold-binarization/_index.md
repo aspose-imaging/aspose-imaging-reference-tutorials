@@ -9,12 +9,6 @@ url: /ko/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용한 이미지 이진화 방법
 
 이미지는 웹사이트, 문서, 다양한 애플리케이션 등 디지털 세계에서 중요한 역할을 합니다. 특히 DICOM과 같은 의료 포맷에 대해 **이미지를 효율적으로 이진화하는 방법**을 찾고 있다면, 여기서 원하는 답을 얻을 수 있습니다. 이미지 이진화는 사진을 흑백 형태로 변환하여 후속 분석, OCR 또는 저장 최적화에 적합하게 만드는 과정입니다. 이번 튜토리얼에서는 Aspose.Imaging for Java의 Bradley 적응형 임계값 이진화를 사용해 전체 과정을 단계별로 살펴보겠습니다.
@@ -129,11 +123,3 @@ image.save(outputFile, new com.aspose.imaging.imageoptions.BmpOptions());
 **마지막 업데이트:** 2026-01-09  
 **테스트 환경:** Aspose.Imaging for Java 24.12 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

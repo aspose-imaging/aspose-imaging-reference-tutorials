@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverbesserung meistern: Histogramm eines Bildes mit Aspose.Imaging Java laden und normalisieren
 
 ## Einführung
@@ -187,11 +182,3 @@ Werden Sie noch heute aktiv und probieren Sie diese Techniken bei Ihren eigenen 
 - **Unterstützung**: [Treten Sie dem Forum bei](https://forum.aspose.com/c/imaging/14)
 
 Wenn Sie diese Richtlinien befolgen, sind Sie bestens gerüstet, Ihre Bilder mit den Histogrammnormalisierungsfunktionen von Aspose.Imaging Java zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

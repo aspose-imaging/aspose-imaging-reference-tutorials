@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastera WMF-grafik med Aspose.Imaging för .NET: Skapa och rita vektorbilder
 
 ## Introduktion
@@ -208,11 +203,3 @@ Den här handledningen gav en omfattande guide till att skapa och manipulera WMF
 - "WMF Grafik"
 - "Aspose.Imaging för .NET"
 - "Vektorbaserade bilder"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

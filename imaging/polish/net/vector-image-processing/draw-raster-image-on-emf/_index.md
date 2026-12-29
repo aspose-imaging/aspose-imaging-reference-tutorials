@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysuj obrazy rastrowe na EMF za pomocą Aspose.Imaging dla .NET
-
 
 ## Wstęp
 
@@ -129,12 +122,3 @@ Tak, za pomocą Aspose.Imaging for .NET można rysować nie tylko obrazy rastrow
 ### 5. Gdzie mogę uzyskać pomoc dotyczącą Aspose.Imaging?
 
 Aby uzyskać wsparcie i pomoc, możesz odwiedzić forum Aspose.Imaging [Tutaj](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

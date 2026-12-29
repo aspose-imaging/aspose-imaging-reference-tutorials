@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images avec Aspose.Imaging .NET : chargement et exportation d'images vers WebP
 
 ## Introduction
@@ -157,11 +152,3 @@ Assurez-vous que vos chemins sont corrects et que le fichier d'entrée existe. R
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dans votre parcours de traitement d'images en toute confiance grâce à Aspose.Imaging .NET et explorez des possibilités infinies en matière d'imagerie numérique.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

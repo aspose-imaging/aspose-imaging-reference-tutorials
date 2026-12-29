@@ -12,11 +12,6 @@ keywords:
 - color adjustments using aspose
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Cache Images and Convert Images to Grayscale with Aspose.Imaging Java
 
 ## Introduction
@@ -180,11 +175,3 @@ A: Regularly check the [Aspose.Imaging releases page](https://releases.aspose.co
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

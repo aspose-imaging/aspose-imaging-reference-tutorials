@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать рисование линий и фигур в Java с помощью Aspose.Imaging
 
 ## Введение
@@ -244,11 +239,3 @@ try (EmfImage image = graphics.endRecording()) {
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Теперь, когда у вас есть полное руководство по реализации функций рисования с помощью Aspose.Imaging для Java, начните экспериментировать и интегрировать эти методы в свои проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

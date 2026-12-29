@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF átméretezése és PNG-vé konvertálása az Aspose.Imaging .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Igen, írd meg ezeket a lépéseket szkriptben, és futtasd őket több fájlon 
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/imaging/14)
 
 Indulj el a képfeldolgozási utadra az Aspose.Imaging for .NET segítségével, és fedezd fel a grafikakezelés végtelen lehetőségeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

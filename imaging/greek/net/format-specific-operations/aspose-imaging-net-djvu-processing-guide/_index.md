@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Imaging .NET για επεξεργασία εικόνας DjVu
 
 ## Εισαγωγή
@@ -200,11 +195,3 @@ A: Εκτός από τα PNG και TIFF, μπορείτε να κάνετε ε
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας δώσει τη δυνατότητα να αξιοποιήσετε το Aspose.Imaging για τις ανάγκες επεξεργασίας εικόνας DjVu σε .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

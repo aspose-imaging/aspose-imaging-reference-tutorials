@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: วิธีการโหลดและบันทึกไฟล์ EMF อย่างง่ายดาย
 
 ## การแนะนำ
@@ -155,11 +150,3 @@ image.Save(outputPath, new EmfOptions());
 - **ฟอรั่มการสนับสนุน:** [ชุมชนอาโพส](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Imaging สำหรับ .NET วันนี้และยกระดับความสามารถในการประมวลผลภาพของแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

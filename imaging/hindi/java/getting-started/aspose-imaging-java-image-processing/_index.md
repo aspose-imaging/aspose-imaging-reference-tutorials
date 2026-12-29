@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ इमेज प्रोसेसिंग में महारत हासिल करना: रैस्टर इमेज को लोड करना और डिथर करना
 
 ## परिचय
@@ -195,11 +190,3 @@ Aspose.Imaging का उपयोग करते समय इष्टतम 
 - **मुफ्त परीक्षण**: सुविधाओं का पता लगाने के लिए एक निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose डाउनलोड](https://releases.aspose.com/imaging/java/).
 - **अस्थायी लाइसेंस**: विस्तारित परीक्षण के लिए अस्थायी लाइसेंस का अनुरोध करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय में शामिल हों और मदद मांगें [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

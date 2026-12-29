@@ -10,12 +10,6 @@ url: /ru/java/image-conversion-and-optimization/raster-image-tiff-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать TIFF‑изображение из растровых файлов в Java с помощью Aspose.Imaging
 
 Если вам нужно **создать TIFF‑изображение** из растровых источников в Java‑приложении, Aspose.Imaging for Java делает эту задачу простой. В этом руководстве мы пройдем весь процесс — от настройки окружения, загрузки растрового изображения, конфигурирования параметров TIFF до сохранения результата в виде TIFF‑файла. К концу вы поймёте не только как **конвертировать растр в TIFF**, но и как точно настроить сжатие, разрешение и другие специфические параметры TIFF.
@@ -151,11 +145,3 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "SampleTiff1.tiff"))
 **Последнее обновление:** 2026-01-04  
 **Тестировано с:** Aspose.Imaging for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

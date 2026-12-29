@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować PNG do TIFF z kanałem alfa za pomocą Aspose.Imaging dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -145,11 +140,3 @@ A5: Inne popularne opcje to ImageSharp i SkiaSharp, ale Aspose.Imaging oferuje k
 - **Bezpłatna wersja próbna**: [Rozpocznij](https://releases.aspose.com/imaging/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

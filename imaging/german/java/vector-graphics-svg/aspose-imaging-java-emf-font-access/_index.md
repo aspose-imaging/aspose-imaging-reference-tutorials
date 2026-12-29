@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java beherrschen: Metadateien laden und auf Schriftdaten zugreifen
 
 ## Einführung
@@ -240,11 +235,3 @@ A5: Obwohl Aspose.Imaging-Operationen nicht grundsätzlich threadsicher sind, k�
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Beginnen Sie Ihre Reise mit Aspose.Imaging für Java noch heute und schöpfen Sie das volle Potenzial der Bildverarbeitung in Ihren Anwendungen aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

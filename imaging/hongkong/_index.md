@@ -50,10 +50,6 @@ tags:
 title: Aspose.Imaging 影像處理指南（適用於 .NET 與 Java）
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging 圖像處理指南（適用於 .NET 與 Java）
 
 Aspose.Imaging 圖像處理讓您能夠使用 **超過 120 種圖像格式**，套用高階濾鏡，並在 .NET 與 Java 平台上執行高吞吐量的批次作業。無論您是要構建醫療影像檢視器、電商縮圖服務，或是提取圖形的文件管理系統，本指南都會示範如何充分發揮此函式庫的功能。
@@ -89,9 +85,8 @@ Aspose.Imaging 圖像處理是一套函式庫，讓您以程式方式操作點�
 
 ## Aspose.Imaging .NET 教程
 
-{{% alert color="primary" %}}
-了解 Aspose.Imaging .NET 如何提升您的圖像處理能力。我們的教學涵蓋從基礎圖像操作到進階圖形程式設計、醫療影像（DICOM）以及高效能批次處理。學會實作複雜濾鏡、處理向量圖形、最佳化記憶體使用，並打造專業的圖像編輯應用程式。
-{{% /alert %}}
+> [!NOTE]
+> 了解 Aspose.Imaging .NET 如何提升您的圖像處理能力。我們的教學涵蓋從基礎圖像操作到進階圖形程式設計、醫療影像（DICOM）以及高效能批次處理。學會實作複雜濾鏡、處理向量圖形、最佳化記憶體使用，並打造專業的圖像編輯應用程式。
 
 ### 必備 .NET 圖像處理教程
 
@@ -126,9 +121,8 @@ Aspose.Imaging 圖像處理是一套函式庫，讓您以程式方式操作點�
 
 ## Aspose.Imaging Java 教程
 
-{{% alert color="primary" %}}
-Aspose.Imaging Java 為開發者提供在企業應用中實作穩健圖像處理解決方案的能力。我們完整的 Java 教學示範如何處理複雜的圖像操作，從基礎格式轉換到進階醫療影像工作流程。掌握圖像增強、濾鏡、壓縮與批次處理的專業技巧，同時在多執行緒環境中維持最佳效能。
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Imaging Java 為開發者提供在企業應用中實作穩健圖像處理解決方案的能力。我們完整的 Java 教學示範如何處理複雜的圖像操作，從基礎格式轉換到進階醫療影像工作流程。掌握圖像增強、濾鏡、壓縮與批次處理的專業技巧，同時在多執行緒環境中維持最佳效能。
 
 ### 必備 Java 圖像處理教程
 
@@ -212,9 +206,3 @@ A: 所有「批次處理與多執行緒」教學皆提供完整、可執行的�
 **最後更新：** 2026-10-24  
 **測試環境：** Aspose.Imaging 24.12 for .NET & Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

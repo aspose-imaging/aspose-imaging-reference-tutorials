@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 中 EMF 到 SVG 的转换
 
 ## 介绍
@@ -208,11 +203,3 @@ try (Image image = Image.load(dataDir + "Picture1.emf")) {
 - **购买：** 直接通过以下方式获取许可证 [Aspose的购买网站](https://purchase。aspose.com/buy).
 - **免费试用：** 从试用许可证开始 [Aspose 的免费试用页面](https://releases。aspose.com/imaging/java/).
 - **临时执照：** 获取扩展评估 [Aspose 的临时许可证页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

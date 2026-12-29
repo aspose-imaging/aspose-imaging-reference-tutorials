@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια ενσωμάτωσης Aspose.Imaging για εφαρμογές Java
 
 Τα εκπαιδευτικά μας σεμινάρια ενσωμάτωσης σάς δείχνουν πώς να συνδυάσετε το Aspose.Imaging με άλλα συστήματα για να δημιουργήσετε ολοκληρωμένες λύσεις επεξεργασίας εικόνας σε Java. Αυτοί οι αναλυτικοί οδηγοί παρουσιάζουν την ενσωμάτωση με άλλα προϊόντα Aspose, βιβλιοθήκες Java τρίτων, πλαίσια ιστού και εξωτερικές υπηρεσίες επεξεργασίας εικόνας. Κάθε σεμινάριο περιλαμβάνει πρακτικά παραδείγματα κώδικα Java για την υλοποίηση ροών εργασίας πολλαπλών μορφών και ανταλλαγή δεδομένων μεταξύ διαφορετικών συστημάτων επεξεργασίας εικόνας, βοηθώντας σας να δημιουργήσετε συνδεδεμένες εφαρμογές που αξιοποιούν πολλαπλές τεχνολογίες.
@@ -27,11 +22,3 @@
 - [Φόρουμ Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

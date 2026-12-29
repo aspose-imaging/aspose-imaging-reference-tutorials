@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv TIFF-bildsammanfogning med Aspose.Imaging .NET: En omfattande guide
 
 ## Introduktion
@@ -239,11 +234,3 @@ Ladda och bearbeta ramar selektivt, och se till att du hanterar minnesanvändnin
 
 **3. Kan den här metoden användas för andra bildformat?**
 Ja, Aspose.Imaging stöder olika format som JPEG, PNG, BMP, etc., med liknande funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

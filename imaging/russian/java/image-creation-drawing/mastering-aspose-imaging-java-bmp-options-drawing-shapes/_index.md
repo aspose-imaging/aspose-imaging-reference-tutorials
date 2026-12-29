@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений с помощью Aspose.Imaging Java: настройка параметров BMP и рисование фигур
 
 ## Введение
@@ -217,11 +212,3 @@ A: Конечно. Он эффективно обрабатывает разли
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Теперь, когда вы вооружены этими знаниями, попробуйте реализовать эти функции в своих приложениях Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Imaging Java: การโหลด Metafile และการเข้าถึงข้อมูลแบบอักษร
 
 ## การแนะนำ
@@ -240,11 +235,3 @@ A5: แม้ว่าการดำเนินการ Aspose.Imaging จะ
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Imaging สำหรับ Java วันนี้และปลดล็อคศักยภาพอย่างเต็มรูปแบบของการประมวลผลภาพในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

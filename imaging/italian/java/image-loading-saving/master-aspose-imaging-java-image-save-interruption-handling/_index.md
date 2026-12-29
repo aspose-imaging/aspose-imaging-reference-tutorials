@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le operazioni di salvataggio delle immagini con gestione delle interruzioni utilizzando Aspose.Imaging Java
 
 ## Introduzione
@@ -240,11 +235,3 @@ Seguendo questo tutorial, hai imparato a implementare Aspose.Imaging in Java per
 - **Acquisto e licenze:** Per acquistare o ottenere licenze di prova, visitare [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) o richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 
 Questa guida completa fornisce le conoscenze necessarie per implementare efficacemente la gestione delle interruzioni nelle attività di elaborazione delle immagini utilizzando Aspose.Imaging Java. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

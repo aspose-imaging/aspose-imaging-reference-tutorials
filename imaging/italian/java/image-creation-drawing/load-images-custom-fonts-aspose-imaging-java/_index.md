@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare immagini con sorgenti di font personalizzate utilizzando Aspose.Imaging Java
 
 ## Introduzione
@@ -196,11 +191,3 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanz
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/imaging/java/)
 
 Ci auguriamo che questa guida sia stata informativa e utile. Per ulteriori domande, non esitate a contattare [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

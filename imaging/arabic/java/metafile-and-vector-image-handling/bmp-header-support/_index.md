@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم رأس BMP مع Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -107,11 +101,3 @@ A3: على الرغم من أن بعض المعرفة البرمجية مفيد�
 ### س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Imaging؟
 
 أ5: يمكنك الحصول على ترخيص مؤقت لأغراض الاختبار والتطوير من [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

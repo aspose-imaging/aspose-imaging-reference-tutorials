@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chargez et enregistrez efficacement des images DICOM avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -127,11 +122,3 @@ A5 : Oui, Aspose.Imaging prend en charge les environnements cloud, permettant l
 - [Obtenez un essai gratuit](https://releases.aspose.com/imaging/net/)
 - [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

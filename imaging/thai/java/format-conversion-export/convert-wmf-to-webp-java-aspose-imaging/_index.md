@@ -59,11 +59,6 @@ url: /th/java/format-conversion-export/convert-wmf-to-webp-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การแปลง WMF เป็น WebP ใน Java ด้วย Aspose.Imaging
 
 ## บทนำ
@@ -245,18 +240,9 @@ A: ไม่, Aspose.Imaging มีตัวเข้ารหัส WebP เน
 **Tested With:** Aspose.Imaging 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Aspose.Imaging Java: การโหลดและบันทึกเฟรมภาพ WebP Tutorial](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 String outFileName = "YOUR_OUTPUT_DIRECTORY/ConvertingWMFtoWebp_out.webp";

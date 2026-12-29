@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 SVG를 SVGZ로 변환: 완전한 가이드
 
 ## 소개
@@ -152,11 +147,3 @@ Aspose.Imaging for .NET을 사용하여 SVG 파일을 압축 SVGZ 형식으로 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET으로 여정을 시작하고 오늘 최적화된 벡터 그래픽의 잠재력을 탐험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

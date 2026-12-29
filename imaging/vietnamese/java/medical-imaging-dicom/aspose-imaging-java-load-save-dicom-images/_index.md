@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging Java: Tải và lưu hình ảnh DICOM
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Trong hướng dẫn này, bạn đã học cách tải và lưu hình ảnh DIC
 - **Diễn đàn hỗ trợ:** [Cộng đồng Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn toàn diện này đã trang bị cho bạn những kỹ năng cần thiết để quản lý hiệu quả hình ảnh DICOM trong các ứng dụng Java bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

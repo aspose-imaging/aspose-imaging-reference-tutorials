@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การกำหนดค่าภาพ BMP ใน .NET ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ A5: โดยการปรับแต่งการตั้งค่าค�
 - **ทดลองใช้งานฟรี**- [ดาวน์โหลด Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนการถ่ายภาพ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

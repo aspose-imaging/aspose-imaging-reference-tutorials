@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a exportovat stránky DjVu jako BMP pomocí Aspose.Imaging .NET - Kompletní průvodce
 
 ### Zavedení
@@ -171,11 +166,3 @@ Jste připraveni ponořit se hlouběji? Implementujte tato řešení ve svých p
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Prozkoumejte tyto zdroje, abyste si lépe porozuměli a lépe využili Aspose.Imaging .NET pro práci se soubory DjVu. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

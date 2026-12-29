@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Imaging के साथ BMP छवियाँ कैसे बनाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -242,11 +237,3 @@ Aspose.Imaging के साथ प्रदर्शन को अनुकू�
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड का पालन करके, अब आपके पास अपने जावा प्रोजेक्ट्स में BMP छवियों को कुशलतापूर्वक बनाने और प्रबंधित करने के लिए Aspose.Imaging का उपयोग करने के लिए एक ठोस आधार होना चाहिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

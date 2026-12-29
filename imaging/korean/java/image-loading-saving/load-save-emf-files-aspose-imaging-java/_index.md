@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용하여 향상된 메타파일(EMF)을 로드하고 저장하는 방법
 
 ## 소개
@@ -199,11 +194,3 @@ EMF는 벡터 그래픽에 확장성과 높은 품질을 제공하므로 인쇄�
 - **지원하다**: 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14).
 
 이 자료들을 활용하면 Aspose.Imaging for Java를 활용한 이미지 처리에 대해 더욱 깊이 있게 이해할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

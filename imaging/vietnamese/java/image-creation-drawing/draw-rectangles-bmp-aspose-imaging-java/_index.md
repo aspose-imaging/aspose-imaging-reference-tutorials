@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách vẽ hình chữ nhật trong tệp BMP bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách sử
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bây giờ bạn đã có đầy đủ các công cụ và kiến thức, hãy bắt đầu thử nghiệm với Aspose.Imaging for Java để phát huy khả năng sáng tạo của bạn trong xử lý hình ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

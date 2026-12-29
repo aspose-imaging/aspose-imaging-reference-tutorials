@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menggambar Gambar BMP dengan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Siap untuk mulai membuat gambar BMP yang menakjubkan? Terapkan langkah-langkah i
 - **Uji Coba Gratis:** [Versi Uji Coba](https://releases.aspose.com/imaging/net/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

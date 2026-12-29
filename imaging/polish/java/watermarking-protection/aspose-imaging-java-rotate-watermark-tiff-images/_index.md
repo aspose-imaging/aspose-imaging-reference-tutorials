@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrzowska manipulacja obrazem: Używanie Aspose.Imaging Java do obracania i dodawania znaków wodnych
 
 ## Wstęp
@@ -261,11 +256,3 @@ A5: Rozważ przetwarzanie większych obrazów w mniejszych fragmentach, wykorzys
 - **Forum wsparcia:** [Wsparcie Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Mamy nadzieję, że ten samouczek wyposażył Cię w umiejętności, które pozwolą Ci udoskonalić zadania przetwarzania obrazu przy użyciu Aspose.Imaging for Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

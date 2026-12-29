@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 활용한 이미지 처리 마스터링: PNG 로드 및 이진화
 
 ## 소개
@@ -165,11 +160,3 @@ A5: 이미지를 순차적으로 처리하고 필요하지 않은 객체를 닫�
 - **지원하다:** [커뮤니티 포럼](https://forum.aspose.com/c/imaging/14)
 
 이러한 리소스를 활용하면 Aspose.Imaging for Java에 대한 이해와 활용 능력을 더욱 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

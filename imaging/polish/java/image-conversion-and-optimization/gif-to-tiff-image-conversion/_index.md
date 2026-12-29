@@ -10,12 +10,6 @@ url: /pl/java/image-conversion-and-optimization/gif-to-tiff-image-conversion/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie GIF do TIFF przy użyciu Aspose.Imaging dla Javy
 
 W wielu projektach będziesz musiał **convert gif to tiff** – niezależnie od tego, czy chodzi o jakość archiwalną, edycję bezstratną, czy kompatybilność z łańcuchami drukowania. Aspose.Imaging for Java ułatwia to zadanie, pozwalając wyodrębnić klatki GIF, dostosować każdą z nich i zapisać jako pliki TIFF o wysokiej rozdzielczości. W tym samouczku przeprowadzimy Cię przez cały proces, od konfiguracji środowiska Java po obsługę każdej klatki osobno.
@@ -167,11 +161,3 @@ try (Image objImage = Image.load(dataDir + "aspose-logo.gif"))
 **Last Updated:** 2026-01-01  
 **Testowano z:** Aspose.Imaging for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

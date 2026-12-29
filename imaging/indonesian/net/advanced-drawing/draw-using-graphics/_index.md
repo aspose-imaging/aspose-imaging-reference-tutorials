@@ -11,12 +11,6 @@ url: /id/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Grafik dengan Aspose.Imaging untuk .NET
 
 Di dunia pemrosesan dan manipulasi gambar, **cara menggambar grafik** menggunakan Aspose.Imaging untuk .NET adalah pertanyaan yang sering muncul di kalangan pengembang .NET. Tutorial ini memandu Anda melalui pembuatan bitmap, pengaturan opsi gambar, membersihkan permukaan gambar, menerapkan gradien linear, dan menggambar bentuk dalam C#. Pada akhir tutorial, Anda akan memiliki contoh praktis yang dapat Anda adaptasi ke proyek Anda sendiri.
@@ -149,14 +143,6 @@ J: Aspose.Imaging untuk .NET menawarkan fitur seperti pembuatan, pengeditan, dan
 Anda kini memiliki contoh lengkap yang siap produksi yang menunjukkan **cara menggambar grafik** dengan Aspose.Imaging untuk .NET. Dengan mengatur opsi gambar, membersihkan permukaan, menerapkan gradien linear, dan menggambar bentuk, Anda dapat membangun apa saja mulai dari diagram sederhana hingga karya seni yang dihasilkan secara programatik yang kompleks. Jika Anda menghadapi tantangan, komunitas Aspose adalah tempat yang bagus untuk meminta bantuan.
 
 Jika Anda menemukan masalah atau memiliki pertanyaan, silakan kunjungi [forum dukungan Aspose.Imaging](https://forum.aspose.com/) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

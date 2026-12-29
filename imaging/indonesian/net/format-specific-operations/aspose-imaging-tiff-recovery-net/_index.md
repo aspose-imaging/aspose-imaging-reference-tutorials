@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Aspose.Imaging untuk Pemulihan TIFF di .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Untuk lebih meningkatkan keterampilan Anda dengan Aspose.Imaging, pertimbangkan 
    - Meskipun Aspose.Imaging hebat, efektivitasnya dapat bervariasi bergantung pada tingkat dan sifat kerusakan.
 3. **Apakah lisensi diperlukan untuk menggunakan Aspose.Imaging?**
    - Lisensi uji coba atau pembelian penuh diperlukan untuk fitur non-evaluasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастеринг пакетного преобразования TIFF в .NET с помощью Aspose.Imaging
 
 ## Введение
@@ -150,11 +145,3 @@ tiffImage.Save(outputFileNameTif);
 - Бесплатная пробная версия: [Попробуйте Aspose.Imaging для .NET](https://releases.aspose.com/imaging/net/)
 - Временная лицензия: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - Поддерживать: [Форумы Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

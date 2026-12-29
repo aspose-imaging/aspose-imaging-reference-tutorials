@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazów Java za pomocą Aspose.Imaging: ładowanie i ulepszanie obrazów
 
 ## Wstęp
@@ -218,11 +213,3 @@ Opanowałeś już podstawy przetwarzania obrazów Java za pomocą Aspose.Imaging
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij przygodę z przetwarzaniem obrazów w Javie dzięki Aspose.Imaging i odkryj nowe możliwości w dziedzinie cyfrowej obróbki obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /el/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτώντας έλεγχο του κειμένου με γραμματοσειρές σε Java χρησιμοποιώντας το Aspose.Imaging
 
 ## Εισαγωγή
@@ -303,11 +299,3 @@ try {
 - [Αποκτώντας έλεγχο γραμματοσειρών & κειμένου EMF σε Java με Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Διανυσματικά γραφικά Java και μαθήματα επεξεργασίας SVG για Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Μάθημα επεξεργασίας εικόνας Java - Πολυνηματική εξαγωγή εικόνας με Aspose.Imaging για Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

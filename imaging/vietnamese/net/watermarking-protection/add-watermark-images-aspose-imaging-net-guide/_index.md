@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm hình mờ vào hình ảnh bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm hình m
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể khám phá và làm chủ thêm thư viện Aspose.Imaging cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

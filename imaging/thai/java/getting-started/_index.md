@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการเริ่มต้นใช้งาน Aspose.Imaging สำหรับนักพัฒนา Java
 
 เริ่มต้นการเดินทางของคุณด้วยบทช่วยสอน Aspose.Imaging ที่จำเป็นเหล่านี้ ซึ่งจะแนะนำคุณเกี่ยวกับการติดตั้ง การกำหนดค่าใบอนุญาต และการสร้างแอปพลิเคชันการประมวลผลภาพแรกของคุณใน Java คำแนะนำสำหรับผู้เริ่มต้นใช้งานของเราจะแสดงวิธีการตั้งค่าสภาพแวดล้อมการพัฒนาของคุณ การเริ่มต้นไลบรารี Aspose.Imaging และการดำเนินการเกี่ยวกับภาพขั้นพื้นฐาน ทำตามบทช่วยสอนเหล่านี้เพื่อเรียนรู้พื้นฐานอย่างรวดเร็วและเตรียมพร้อมสำหรับงานการประมวลผลภาพขั้นสูงในแอปพลิเคชัน Java ของคุณ
@@ -51,11 +46,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java에서 원본 옵션을 사용하여 TIFF 이미지 로드 및 저장
 
 ## 소개
@@ -178,11 +173,3 @@ Aspose.Imaging의 다른 기능을 살펴보거나 기존 프로젝트에 통합
 - **지원하다**: [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드는 Aspose.Imaging을 사용하여 Java에서 TIFF 이미지 작업을 효과적으로 시작하는 데 필요한 모든 것을 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

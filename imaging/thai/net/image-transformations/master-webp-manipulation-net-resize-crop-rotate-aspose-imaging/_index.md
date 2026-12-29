@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การปรับแต่งรูปภาพ WebP ใน .NET: ปรับขนาด ครอบตัด และหมุนด้วย Aspose.Imaging
 
 ## การแนะนำ
@@ -219,11 +214,3 @@ using (MemoryStream ms = new MemoryStream())
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางในการจัดการรูปภาพของคุณด้วยความมั่นใจโดยใช้ Aspose.Imaging สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 中的 Stream 建立映像
 
 您是否希望利用 Aspose.Imaging for .NET 的強大功能輕鬆創建令人驚嘆的圖像？您來對地方了！在本指南中，我們將引導您完成使用 Aspose.Imaging for .NET 建立映像的整個過程。我們將從先決條件開始，然後逐步深入講解整個過程，並分解每個範例，確保您牢牢掌握相關概念。
@@ -116,12 +110,3 @@ A4：您可以在以下位置查看詳細文檔 [此連結](https://reference。
 ### Q5：如何取得 Aspose.Imaging for .NET 的臨時授權？
 
 A5：您可以從 Aspose 網站取得臨時許可證 [此連結](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazu w Javie: kompleksowy przewodnik po Aspose.Imaging Java
 
 ## Wstęp
@@ -185,11 +180,3 @@ Bezpłatna wersja próbna ma ograniczenia ewaluacyjne, takie jak znaki wodne na 
 - **Wsparcie:** [Wsparcie forum Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby zacząć korzystać z Aspose.Imaging for Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

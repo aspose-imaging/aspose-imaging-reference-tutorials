@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen des Ladens und Speicherns von Bildern in .NET mit Fortschrittsereignissen unter Verwendung von Aspose.Imaging
 
 ## Einführung
@@ -214,11 +209,3 @@ Dieses Tutorial hat Sie durch die Implementierung des Ladens und Speicherns von 
    - Es handelt sich um eine leistungsstarke Bibliothek für verschiedene Bildverarbeitungsaufgaben, einschließlich Formatkonvertierung, Bearbeitung und Metadatenmanipulation.
 4. **Kann ich Aspose.Imaging in einem kommerziellen Projekt verwenden?**
    - Ja, nach dem Kauf einer Lizenz können Sie eine temporäre Lizenz zur Evaluierung anfordern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

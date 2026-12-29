@@ -49,10 +49,6 @@ url: /pl/java/format-specific-operations/convert-gif-to-tiff-frames-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie konwersji obrazów: konwersja GIF do klatek TIFF przy użyciu Aspose.Imaging dla Javy
 
 ## Wprowadzenie
@@ -242,7 +238,6 @@ Korzystając z Aspose.Imaging dla Javy, możesz usprawnić przepływy konwersji 
 
 ---
 
-
 **Ostatnia aktualizacja:** 2026-09-07  
 **Testowano z:** Aspose.Imaging 24.9 dla Javy  
 **Autor:** Aspose
@@ -354,11 +349,3 @@ public class FrameConverter {
 
 - [Poradnik Java: Konwersja klatek TIFF do JPEG przy użyciu Aspose.Imaging](/imaging/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/)
 - [Kompletny przewodnik: Aspose.Imaging Java dla przetwarzania i eksportu obrazów](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

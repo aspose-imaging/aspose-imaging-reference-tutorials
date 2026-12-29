@@ -13,11 +13,6 @@ url: /sv/net/animation-multi-frame-images/create-multi-frame-tiff-images-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar JPEG till TIFF och skapar flerbilds‑TIFF‑bilder med Aspose.Imaging för .NET
 
 ## Introduction
@@ -261,14 +256,6 @@ Denna handledning har täckt de väsentliga stegen för **convert JPEG to TIFF**
 - Experimentera med andra komprimeringstyper och färgdjup.  
 - Utforska ytterligare Aspose.Imaging‑funktioner såsom metadata‑hantering eller PDF‑konvertering.  
 - Konsultera den [official documentation](https://reference.aspose.com/imaging/net/) för djupare insikter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

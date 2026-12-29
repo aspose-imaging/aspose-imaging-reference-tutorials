@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل الصور وحفظها بتنسيق PSD باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -196,11 +191,3 @@ try {
 - **منتدى الدعم:** [احصل على المساعدة من المجتمع](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لدمج إمكانيات معالجة الصور الفعّالة في تطبيقات جافا باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

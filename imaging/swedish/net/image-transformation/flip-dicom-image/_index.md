@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vänd DICOM-bilder med Aspose.Imaging för .NET
 
 ## Introduktion
@@ -107,11 +101,3 @@ A4: Ja, du kan få en gratis testversion av Aspose.Imaging för .NET från [här
 
 ### F5: Vilka andra bildmanipuleringsfunktioner erbjuder Aspose.Imaging för .NET?
 A5: Aspose.Imaging för .NET erbjuder ett brett utbud av funktioner, inklusive storleksändring, beskärning, filtrering och mycket mer. Du kan utforska bibliotekets alla funktioner i dokumentationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

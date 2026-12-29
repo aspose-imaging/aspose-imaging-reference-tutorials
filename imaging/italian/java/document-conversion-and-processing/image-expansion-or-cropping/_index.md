@@ -15,12 +15,6 @@ url: /it/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ritagliare un'immagine in un rettangolo con Aspose.Imaging per Java
 
 Nel mondo digitale di oggi, in rapida evoluzione, sapere **come ritagliare un'immagine** in modo rapido e affidabile è un requisito fondamentale per qualsiasi flusso di lavoro di immagini basato su Java. Che tu stia ritagliando foto caricate dagli utenti per un servizio web, generando miniature coerenti per un catalogo e‑commerce o preparando risorse per una campagna di marketing, Aspose.Imaging per Java offre un'API pulita e ad alte prestazioni per svolgere il lavoro. In questo tutorial vedremo come ritagliare un rettangolo da un'immagine e come espandere la tela dell'immagine—perfetto per chi desidera padroneggiare le tecniche di elaborazione immagini in Java.
@@ -136,11 +130,3 @@ Ora sai **come ritagliare un'immagine** in un rettangolo e persino **espandere l
 **Last Updated:** 2026-05-03  
 **Testato con:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

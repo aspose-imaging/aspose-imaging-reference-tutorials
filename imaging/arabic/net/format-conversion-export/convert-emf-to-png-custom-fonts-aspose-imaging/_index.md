@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل EMF إلى PNG باستخدام خطوط مخصصة في Aspose.Imaging لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -193,11 +188,3 @@ using (EmfImage image = (EmfImage)Aspose.Imaging.Image.Load(dataDir + "Picture1.
 
 ## موارد
 - **التوثيق**: [مرجع Aspose.Imaging .NET](https://reference.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

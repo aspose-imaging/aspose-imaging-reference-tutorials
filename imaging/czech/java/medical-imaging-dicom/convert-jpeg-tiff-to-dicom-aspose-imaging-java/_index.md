@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod obrázků JPEG a TIFF do formátu DICOM pomocí Aspose.Imaging pro Javu
 
 oblasti lékařského zobrazování je převod obrazových formátů do standardu DICOM (Digital Imaging and Communications in Medicine) klíčový. Tato příručka vás provede používáním nástroje Aspose.Imaging for Java k převodu jednostránkových obrázků JPEG i vícestránkových souborů TIFF do formátu DICOM – proces, který zajišťuje kompatibilitu se zdravotnickými systémy po celém světě.
@@ -174,11 +169,3 @@ Nyní máte nástroje pro převod obrázků JPEG a TIFF do formátu DICOM pomoc�
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto tutoriálu budete dobře vybaveni pro zvládání úloh konverze obrázků ve vašich projektech lékařského zobrazování pomocí Aspose.Imaging pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

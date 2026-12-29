@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képkezelés elsajátítása Java nyelven: Aspose.Imaging Java oktatóanyag
 
 ## Bevezetés
@@ -181,11 +176,3 @@ V5: Bár az Aspose.Imaging maga nem szab szigorú korlátokat, a nagyon nagy ké
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével most már készen állsz arra, hogy hatékony képkezelést valósíts meg Java alkalmazásaidban az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

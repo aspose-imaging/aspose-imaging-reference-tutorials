@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile Orantılı DICOM Görüntü Yeniden Boyutlandırma: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -86,11 +81,3 @@ string outputDir = "YOUR_OUTPUT_DIRECTORY";
 // Okuma için bir DICOM dosyası açın
 using (var fileStream = new FileStream(dataDir + "/file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e exportar SVG para PDF com eficiência usando Aspose.Imaging Java
 
 No mundo digital de hoje, converter gráficos vetoriais como Scalable Vector Graphics (SVG) para Portable Document Format (PDF) é uma necessidade comum em diversos setores, como publicação, design e desenvolvimento web. Este tutorial guiará você pelo processo de uso do Aspose.Imaging para Java para carregar arquivos SVG e exportá-los como PDF, além de manipular fontes de forma eficaz.
@@ -201,11 +196,3 @@ Você aprendeu a carregar e exportar arquivos SVG para PDF usando o Aspose.Imagi
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Comece a implementar esses recursos em seus projetos hoje mesmo e veja como o Aspose.Imaging for Java pode aprimorar seu fluxo de trabalho!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

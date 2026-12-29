@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách vẽ hình ảnh Raster vào tệp WMF bằng Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Có, bạn có thể tìm kiếm sự giúp đỡ trên [Diễn đàn của Aspo
 - **Mua giấy phép**: Mua giấy phép để tiếp tục sử dụng tại [liên kết này](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Kiểm tra các tính năng bằng cách tải xuống phiên bản dùng thử [đây](https://releases.aspose.com/imaging/net/)
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời để truy cập đầy đủ tính năng [đây](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

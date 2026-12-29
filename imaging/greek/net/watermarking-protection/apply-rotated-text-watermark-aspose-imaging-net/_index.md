@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε ένα περιστρεφόμενο υδατογράφημα κειμένου σε .NET χρησιμοποιώντας το Aspose.Imaging
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ image.Save(outputDir);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Δοκιμάστε να εφαρμόσετε αυτά τα βήματα και δείτε πώς το Aspose.Imaging μπορεί να βελτιστοποιήσει τις εργασίες επεξεργασίας εικόνας σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

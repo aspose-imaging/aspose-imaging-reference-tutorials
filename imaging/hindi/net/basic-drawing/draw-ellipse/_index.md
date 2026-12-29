@@ -9,12 +9,6 @@ url: /hi/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET के साथ एलिप्स कैसे बनाएं
 
 इस ट्यूटोरियल में, हम आपको **एलिप्स कैसे बनाएं** दिखाएंगे Aspose.Imaging for .NET का उपयोग करके। Aspose.Imaging एक शक्तिशाली लाइब्रेरी है जो आपके .NET एप्लिकेशन्स में विभिन्न फ़ॉर्मैट्स में इमेजेज़ को मैनीपुलेट और बनाना संभव बनाती है। हम पहले अवधारणा और पूर्वापेक्षाएँ प्रस्तुत करेंगे, फिर प्रत्येक उदाहरण को कई चरणों में विभाजित करेंगे ताकि स्पष्ट समझ सुनिश्चित हो सके।
@@ -163,14 +157,6 @@ Aspose.Imaging for .NET कई विशेषताएँ प्रदान �
 ### Q5: यदि मुझे समस्याएँ आती हैं तो Aspose.Imaging for .NET के लिए समर्थन कैसे प्राप्त करूँ?
 
 आप Aspose समुदाय से समर्थन ले सकते हैं और [forum](https://forum.aspose.com/) पर जुड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

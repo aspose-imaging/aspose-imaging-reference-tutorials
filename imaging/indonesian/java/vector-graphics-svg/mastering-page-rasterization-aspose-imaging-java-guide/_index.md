@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Rasterisasi Halaman dengan Aspose.Imaging Java: Panduan Lengkap untuk Gambar Vektor Multihalaman
 
 ## Perkenalan
@@ -213,11 +208,3 @@ Siap untuk membawa proyek pencitraan Anda ke tingkat berikutnya? Cobalah menerap
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan panduan ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan Aspose.Imaging Java secara efektif dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

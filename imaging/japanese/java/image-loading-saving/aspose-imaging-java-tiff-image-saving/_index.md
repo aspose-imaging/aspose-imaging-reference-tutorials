@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java で TIFF 画像をオリジナル オプションで読み込み、保存する
 
 ## 導入
@@ -178,11 +173,3 @@ Aspose.Imaging の他の機能を調べたり、既存のプロジェクトに�
 - **サポート**： [Aspose.Imagingフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このガイドは、Aspose.Imaging を使用して Java で TIFF 画像を効果的に操作するために必要なすべての情報を提供することを目的としています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging .NET 建立和儲存 WebP 映像
 
 ## 介紹
@@ -191,11 +186,3 @@ WebP 影像用途廣泛，可用於各種場景：
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 立即踏上 Aspose.Imaging 之旅，釋放 .NET 中影像處理的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

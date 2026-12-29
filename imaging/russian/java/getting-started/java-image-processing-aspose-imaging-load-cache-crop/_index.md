@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений Java с помощью Aspose.Imaging: загрузка, кэширование и обрезка
 
 ## Введение
@@ -193,11 +188,3 @@ public class FeatureCreateRectangleAndSave {
 - **Поддерживать:** [Форум Aspose Imaging](https://forum.aspose.com/c/imaging/14)
 
 Отправьтесь в путешествие по передовой обработке изображений с Aspose.Imaging для Java и раскройте новый потенциал своих приложений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

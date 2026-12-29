@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Название: Освоение растеризации страниц с помощью Aspose.Imaging Java: полное руководство по векторным многостраничным изображениям
 
 ## Введение
@@ -213,11 +208,3 @@ class SinglePageRasterizationOptionsCreator {
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 С этим руководством вы будете хорошо подготовлены к эффективному использованию Aspose.Imaging Java в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

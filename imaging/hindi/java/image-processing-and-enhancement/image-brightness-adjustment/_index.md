@@ -10,12 +10,6 @@ url: /hi/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ छवियों की चमक कैसे समायोजित करें
 
 ## परिचय
@@ -142,11 +136,3 @@ A5: आप मदद प्राप्त कर सकते हैं और 
 **Last Updated:** 2026-01-17  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

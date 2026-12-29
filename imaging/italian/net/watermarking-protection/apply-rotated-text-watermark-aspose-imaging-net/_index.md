@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come applicare una filigrana di testo ruotato in .NET utilizzando Aspose.Imaging
 
 ## Introduzione
@@ -162,11 +157,3 @@ Hai imparato con successo come applicare una filigrana con testo ruotato a un'im
 - [Forum di supporto](https://forum.aspose.com/c/imaging/14)
 
 Prova a mettere in pratica questi passaggi e scopri come Aspose.Imaging può semplificare le tue attività di elaborazione delle immagini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

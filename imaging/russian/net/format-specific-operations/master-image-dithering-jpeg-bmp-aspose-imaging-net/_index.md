@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер сглаживания изображений с помощью Aspose.Imaging .NET: конвертация JPEG в BMP
 
 ## Введение
@@ -153,11 +148,3 @@ A5: Подробную документацию можно найти по ад�
 - **Форум поддержки**: [Поддержка Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Удачного кодирования и приятных экспериментов с Aspose.Imaging для воплощения в жизнь ваших задач по обработке изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

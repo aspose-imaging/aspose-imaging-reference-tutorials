@@ -10,12 +10,6 @@ url: /el/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός Πλαισίων Multi Page TIFF με το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -122,11 +116,3 @@ A5: Ναι, το Aspose.Imaging for Java υποστηρίζει ένα ευρύ 
 **Τελευταία Ενημέρωση:** 2026-01-04  
 **Δοκιμή Με:** Aspose.Imaging for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

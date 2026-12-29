@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ruotare le immagini in .NET utilizzando Aspose.Imaging: una guida completa
 
 ## Introduzione
@@ -159,11 +154,3 @@ Per ulteriori approfondimenti e assistenza:
 - **Supporto**: Visita il [Forum Aspose](https://forum.aspose.com/c/imaging/14) per ricevere aiuto e discutere nella comunità.
 
 Padroneggiando queste tecniche, sarai pronto ad affrontare con sicurezza un'ampia gamma di attività di elaborazione delle immagini. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

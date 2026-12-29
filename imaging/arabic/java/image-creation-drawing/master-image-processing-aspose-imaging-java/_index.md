@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور باستخدام Aspose.Imaging Java: تحميل PNG وتحويله إلى صور ثنائية
 
 ## مقدمة
@@ -165,11 +160,3 @@ A3: تنفيذ كتل try-catch لإدارة الاستثناءات مثل `IOEx
 - **يدعم:** [منتدى المجتمع](https://forum.aspose.com/c/imaging/14)
 
 بالاستفادة من هذه الموارد، يمكنك تعزيز فهمك وتطبيقك لـ Aspose.Imaging في Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tytuł: Opanuj rysowanie ciągów znaków z różnymi wyrównaniami za pomocą Aspose.Imaging Java
 
 ## Wstęp
@@ -207,11 +202,3 @@ Teraz masz wiedzę, jak rysować ciągi znaków z różnymi wyrównaniami na obr
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę i umiejętności w zakresie Aspose.Imaging dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 調整 DICOM 影像對比：逐步指南
 
 ## 介紹
@@ -163,11 +158,3 @@ A5：當然。其強大的功能集和性能優化使其成為小型和大型應
 - **支援**： [Aspose.Imaging 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 有了這些資源和指南，您就能在 .NET 中使用 Aspose.Imaging 處理 DICOM 映像了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

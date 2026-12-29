@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างภาพที่น่าทึ่งด้วย Aspose.Imaging Java: คู่มือที่ครอบคลุมสำหรับการวาดเส้น
 
 ## การแนะนำ
@@ -237,11 +232,3 @@ license.setLicense("path/to/your/license/file.lic");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 การใช้ประโยชน์จากทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจและใช้งาน Aspose.Imaging สำหรับ Java ในโปรเจ็กต์ของคุณได้ดีขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

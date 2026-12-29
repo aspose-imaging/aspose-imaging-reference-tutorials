@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So führen Sie eine Binärisierung mit festem Schwellenwert für DICOM-Bilder mit Aspose.Imaging für Java durch
 
 ## Einführung
@@ -174,11 +169,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute in Ihrem Pr
 - **Kostenlose Testversion und temporäre Lizenz**: Probieren Sie vor dem Kauf bei [Veröffentlichungen](https://releases.aspose.com/imaging/java/) oder erhalten Sie eine temporäre Lizenz von [Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/).
 
 Nach diesem Tutorial sind Sie nun in der Lage, die Binärisierung von DICOM-Bildern mit festem Schwellenwert mithilfe von Aspose.Imaging für Java effektiv zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

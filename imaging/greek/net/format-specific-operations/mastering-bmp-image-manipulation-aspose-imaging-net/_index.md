@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για την επεξεργασία εικόνων BMP με το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -211,11 +206,3 @@ graphics.FillPath(hatchBrush, graphicsPath); // Γεμίστε τη διαδρο
 
 - [Απόδειξη με έγγραφα](https://reference.aspose.com/imaging/net/)
 - [Λήψη βιβλιοθήκης](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

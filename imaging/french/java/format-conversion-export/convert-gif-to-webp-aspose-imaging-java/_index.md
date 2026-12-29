@@ -13,11 +13,6 @@ url: /fr/java/format-conversion-export/convert-gif-to-webp-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir un GIF en WebP avec Aspose.Imaging Java
 
 ## Introduction
@@ -212,11 +207,3 @@ R : Le code d’exemple parcourt déjà chaque trame. Pour des animations trè
 **Dernière mise à jour :** 2026-03-31  
 **Testé avec :** Aspose.Imaging 25.5 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

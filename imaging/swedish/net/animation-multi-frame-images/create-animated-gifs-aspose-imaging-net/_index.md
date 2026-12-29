@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa animerade GIF-filer med Aspose.Imaging .NET: En omfattande guide
 
 Att skapa animerade GIF-filer från flera bildrutor kan avsevärt förbättra dina webb- eller skrivbordsapplikationer. Oavsett om du designar en interaktiv webbplats eller utvecklar programvara som kräver bildanimationer är det avgörande att behärska skapandet av GIF-filer. I den här omfattande guiden utforskar vi hur man genererar animerade GIF-filer med Aspose.Imaging för .NET med fokus på implementering av flera bildrutor.
@@ -156,11 +151,3 @@ Nästa steg inkluderar att experimentera med olika bildsekvenser och utforska yt
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Ta dessa resurser och börja skapa dynamiska GIF-bilder idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

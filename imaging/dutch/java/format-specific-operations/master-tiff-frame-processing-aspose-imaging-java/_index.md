@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers beeldverwerking met Aspose.Imaging Java: TIFF-frames laden en opslaan als PNG
 
 ## Invoering
@@ -168,11 +163,3 @@ Je zou nu een gedegen begrip moeten hebben van hoe je TIFF-afbeeldingen laadt en
 - **Steun**: Neem deel aan discussies en zoek hulp op [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog met het beheersen van Aspose.Imaging in Java en transformeer de manier waarop u beeldverwerkingstaken uitvoert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

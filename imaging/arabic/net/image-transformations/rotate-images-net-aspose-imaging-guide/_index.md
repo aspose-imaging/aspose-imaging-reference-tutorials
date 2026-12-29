@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تدوير الصور في .NET باستخدام Aspose.Imaging: دليل شامل
 
 ## مقدمة
@@ -159,11 +154,3 @@ image.Save(outputDir + "RotatingImageOnSpecificAngle_out.jpg");
 - **يدعم**: قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14) للحصول على المساعدة والمناقشات المجتمعية.
 
 بإتقان هذه التقنيات، ستكون مؤهلاً للتعامل مع مجموعة واسعة من مهام معالجة الصور بثقة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

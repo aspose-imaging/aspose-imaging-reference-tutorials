@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET による DICOM ファイル用画像メタデータ管理の習得
 
 ## 導入
@@ -198,11 +193,3 @@ Aspose.Imaging の機能を責任を持って活用し、不要になったリ�
 - **サポート：** [コミュニティフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このガイドが、Aspose.Imaging for .NET を使用して画像メタデータを自信を持って管理するのに役立つことを願っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

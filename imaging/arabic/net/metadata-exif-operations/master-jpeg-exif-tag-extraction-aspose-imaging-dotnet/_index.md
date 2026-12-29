@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج علامات EXIF من صور JPEG باستخدام Aspose.Imaging .NET: دليل شامل
 
 ## مقدمة
@@ -184,11 +179,3 @@ if (exif != null)
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/imaging/net/)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

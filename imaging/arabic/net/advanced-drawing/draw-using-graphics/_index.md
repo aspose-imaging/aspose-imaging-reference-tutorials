@@ -9,12 +9,6 @@ url: /ar/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم الرسومات باستخدام Aspose.Imaging لـ .NET
 
 في عالم معالجة الصور وتعديلها، **كيفية رسم الرسومات** باستخدام Aspose.Imaging لـ .NET هو سؤال شائع بين مطوري .NET. يوضح هذا الدرس كيفية إنشاء صورة bitmap، ضبط خيارات الصورة، مسح سطح الصورة، تطبيق تدرج لوني خطي، ورسم الأشكال في C#. في النهاية ستحصل على مثال عملي يمكنك تكييفه مع مشاريعك الخاصة.
@@ -147,14 +141,6 @@ image.Save();
 أصبح لديك الآن مثال كامل وجاهز للإنتاج يوضح **كيفية رسم الرسومات** باستخدام Aspose.Imaging لـ .NET. من خلال ضبط خيارات الصورة، مسح السطح، تطبيق تدرج لوني خطي، ورسم الأشكال، يمكنك بناء أي شيء من المخططات البسيطة إلى أعمال فنية معقدة تُنشأ برمجيًا. إذا واجهت أي صعوبات، فإن مجتمع Aspose مكان رائع لطرح الأسئلة.
 
 إذا صادفت أي مشاكل أو كان لديك أسئلة، لا تتردد بزيارة **[منتدى دعم Aspose.Imaging](https://forum.aspose.com/)** للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

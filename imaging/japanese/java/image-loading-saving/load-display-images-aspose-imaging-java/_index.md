@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して画像を読み込み、表示する方法
 
 ## 導入
@@ -176,11 +171,3 @@ A5: 使用 `image.resize(width, height)` 必要に応じて寸法を調整しま
 - **サポート**https://forum.aspose.com/c/imaging/14
 
 このガイドに従えば、Aspose.Imaging を使用して Java アプリケーションで画像を効果的に管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

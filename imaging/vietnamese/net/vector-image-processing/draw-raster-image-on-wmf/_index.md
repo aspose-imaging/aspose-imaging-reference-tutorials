@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ hình ảnh Raster trên WMF trong Aspose.Imaging cho .NET
-
 
 Trong lĩnh vực phát triển .NET, Aspose.Imaging là một công cụ đa năng giúp các nhà phát triển có thể thao tác và làm việc với hình ảnh ở nhiều định dạng khác nhau. Trong số nhiều khả năng của mình, Aspose.Imaging cung cấp tính năng vẽ hình ảnh raster trên các tài liệu Windows Metafile (WMF). Chức năng này cực kỳ có giá trị khi bạn cần phủ hình ảnh lên các tài liệu dạng vector, mở ra một thế giới khả năng sáng tạo.
 
@@ -122,14 +115,4 @@ Hãy nhớ tải thư viện Aspose.Imaging cho .NET từ trang web và đảm b
 ### Tôi có thể tìm thấy hỗ trợ và tài nguyên bổ sung cho Aspose.Imaging cho .NET ở đâu?
    - Bạn có thể tìm thấy tài liệu mở rộng và tìm kiếm sự hỗ trợ từ cộng đồng Aspose.Imaging trên [Diễn đàn hỗ trợ Aspose.Imaging](https://forum.aspose.com/).
 
-
 Bây giờ, bạn đã có kiến thức để tích hợp liền mạch việc vẽ hình ảnh vào các ứng dụng .NET của mình bằng Aspose.Imaging cho .NET. Khả năng sáng tạo này mở ra cánh cửa đến một thế giới khả năng để nâng cao các dự án của bạn bằng lớp phủ hình ảnh. Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm, đừng ngần ngại liên hệ với cộng đồng Aspose.Imaging trên diễn đàn hỗ trợ của họ. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

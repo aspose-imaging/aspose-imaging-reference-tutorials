@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรองรับภาพ FODG ด้วย Aspose.Imaging สำหรับ Java
 
 หากคุณกำลังมองหาวิธีใช้ประโยชน์จากความสามารถของ Aspose.Imaging for Java เพื่อจัดการและแปลงรูปภาพอย่างมีประสิทธิภาพ คุณมาถูกที่แล้ว ในบทช่วยสอนที่ครอบคลุมนี้ เราจะแนะนำคุณตลอดกระบวนการใช้งาน Aspose.Imaging for Java ตั้งแต่ข้อกำหนดเบื้องต้นไปจนถึงการนำเข้าแพ็กเกจ และแบ่งตัวอย่างแต่ละตัวอย่างออกเป็นขั้นตอนที่ทำตามได้ง่ายหลายขั้นตอน
@@ -121,11 +115,3 @@ Aspose.Imaging สำหรับ Java รองรับรูปแบบภ�
 ### คำถามที่ 5: Aspose.Imaging สำหรับ Java เหมาะกับการประมวลผลภาพแบบแบตช์หรือไม่
 
 ใช่ Aspose.Imaging สำหรับ Java เหมาะอย่างยิ่งสำหรับการประมวลผลภาพแบบแบตช์ คุณสามารถใช้โปรแกรมนี้เพื่อจัดการและแปลงภาพหลายภาพได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

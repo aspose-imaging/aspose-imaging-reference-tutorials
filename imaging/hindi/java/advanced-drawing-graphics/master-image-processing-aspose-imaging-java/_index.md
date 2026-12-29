@@ -65,10 +65,6 @@ url: /hi/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज प्रोसेसिंग में महारत हासिल करना Aspose.Imaging जावा के साथ: लोड और सेव प्रोग्रेस की निगरानी
 
 ## परिचय
@@ -277,11 +273,3 @@ static void exportProgressCallback(ProgressEventHandlerInfo info) {
 - [Aspose.Imaging for Java के साथ इमेज कन्वर्ज़न प्रोग्रेस मॉनिटर करें](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Aspose.Imaging के साथ जावा इमेज ऑप्टिमाइज़ेशन: लोड, रिसाइज़, कैश, सेव](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging for Java: उन्नत इमेज प्रोसेसिंग तकनीकें](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

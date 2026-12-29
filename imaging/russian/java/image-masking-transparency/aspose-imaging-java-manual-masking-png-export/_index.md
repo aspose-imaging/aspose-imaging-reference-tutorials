@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подробный учебник: реализация Aspose.Imaging с Java для ручного маскирования изображений и экспорта
 
 ## Введение
@@ -219,11 +214,3 @@ Aspose.Imaging поддерживает различные типы цветов
 - [Бесплатный пробный доступ](https://releases.aspose.com/imaging/java/)
 - [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

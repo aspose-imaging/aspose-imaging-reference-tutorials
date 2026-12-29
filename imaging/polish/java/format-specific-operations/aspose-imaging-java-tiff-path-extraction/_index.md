@@ -76,10 +76,6 @@ url: /pl/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz ścieżkę przycinania w TIFF przy użyciu Aspose.Imaging dla Javy
 
 W tym obszernej przewodniku dowiesz się **jak utworzyć ścieżkę przycinania** w pliku TIFF oraz jak wyodrębnić istniejące ścieżki przy użyciu Aspose.Imaging dla Javy. Po zakończeniu będziesz w stanie konwertować obrazy TIFF na w pełni edytowalne pliki PSD, gotowe do użycia w Photoshopie lub dowolnym edytorze obsługującym wektory.
@@ -281,10 +277,3 @@ A: Złożone kształty mogą wymagać ręcznej korekty po utworzeniu; API obsłu
 - [Konwertuj obraz do PSD przy użyciu Aspose.Imaging dla Javy – przewodnik krok po kroku](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Jak konwertować TIFF na GraphicsPath przy użyciu Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Efektywne ładowanie i zapisywanie obrazów TIFF w Javie z Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

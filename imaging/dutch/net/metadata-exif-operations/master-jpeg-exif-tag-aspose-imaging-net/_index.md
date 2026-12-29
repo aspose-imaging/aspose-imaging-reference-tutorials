@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG EXIF-tags lezen met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -157,11 +152,3 @@ A5: Bezoek de [Aspose.Imaging forum](https://forum.aspose.com/c/imaging/14) voor
 - **Download**: Download de nieuwste versie van [deze pagina](https://releases.aspose.com/imaging/net/).
 - **Aankoop**: Voor het verkrijgen van een licentie, bezoek [De aankoopsite van Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Beschikbaar bij [deze links](https://releases.aspose.com/imaging/net/) En [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

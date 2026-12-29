@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binärisieren Sie DICOM-Bilder mithilfe von Bradleys adaptivem Schwellenwert mit Aspose.Imaging .NET
 
 ## Einführung
@@ -170,11 +165,3 @@ A5: Obwohl effektiv, eignet es sich am besten für Bilder mit starken lokalen Ko
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich mit Aspose.Imaging für .NET auf Ihre Reise und erschließen Sie neue Möglichkeiten der medizinischen Bildgebung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

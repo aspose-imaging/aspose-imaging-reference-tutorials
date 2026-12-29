@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemuatan dan Transmisi Gambar dengan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda. Un
 - **Mendukung**:Dapatkan bantuan melalui [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Dengan memanfaatkan Aspose.Imaging untuk Java, Anda siap menangani tugas pemrosesan gambar yang rumit dengan mudah dan efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

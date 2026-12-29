@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengubahan Ukuran Gambar DICOM dengan Aspose.Imaging Java
 
 Apakah Anda kesulitan mengubah ukuran gambar DICOM secara proporsional dalam aplikasi Java Anda? Anda tidak sendirian. Banyak pengembang menghadapi tantangan saat menangani berkas pencitraan medis seperti DICOM karena formatnya yang khusus dan perlunya presisi. Dalam panduan komprehensif ini, kita akan membahas cara mengubah ukuran gambar DICOM secara efisien menggunakan Aspose.Imaging untuk Java, dengan fokus pada penyesuaian tinggi yang proporsional sambil mempertahankan integritas gambar.
@@ -207,11 +202,3 @@ Dalam panduan ini, kami telah mempelajari cara memuat dan mengubah ukuran gambar
 - **Mendukung**: https://forum.aspose.com/c/imaging/14
 
 Dengan memanfaatkan sumber daya ini, Anda dapat memperdalam pemahaman dan menerapkan Aspose.Imaging secara efektif dalam aplikasi Java Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

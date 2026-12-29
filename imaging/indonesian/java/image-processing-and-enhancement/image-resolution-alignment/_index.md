@@ -11,12 +11,6 @@ url: /id/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java image resolusi – Penyelarasan Resolusi Gambar Master dengan Aspose.Imaging untuk Java
 
 Dalam dunia citra digital yang terus berkembang, penyelarasan **java image resolusi** merupakan langkah penting untuk menghasilkan cetakan yang tajam dan tampilan layar yang sempurna. Baik Anda menangani foto, dokumen yang dikirimkan, atau karya seni vektor, memastikan nilai DPI horizontal dan vertikal cocok mencegah distorsi dan menjamin kualitas yang konsisten. Aspose.Imaging untuk Java menyediakan API yang sederhana untuk menyelaraskan, memverifikasi, dan mengubah DPI gambar. Pada tutorial ini kami akan membahas semua yang Anda perlukan—dari prasyarat hingga contoh kode lengkap yang dapat dijalankan—sehingga Anda dapat menguasai penanganan resolusi gambar java dalam hitungan menit.
@@ -142,11 +136,3 @@ Dengan mengikuti panduan ini Anda telah belajar cara **menyelaraskan resolusi ga
 **Terakhir Diperbarui:** 14-01-2026
 **Diuji Dengan:** Aspose.Imaging untuk Java 24.12
 **Penulis:** Beranggapan 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

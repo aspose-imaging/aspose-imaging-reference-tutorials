@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master String Alignment in .NET met behulp van Aspose.Imaging
 
 ## Invoering
@@ -185,11 +180,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
    - Een krachtige bibliotheek voor het verwerken van afbeeldingen, inclusief het tekenen van tekst met verschillende uitlijningen.
 2. **Hoe stel ik Aspose.Imaging in voor .NET?**
    - Installeer via NuGet Package Manager of CLI zoals beschreven in het installatiegedeelte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

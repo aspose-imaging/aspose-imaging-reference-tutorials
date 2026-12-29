@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Gambar dari Disk Menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 - [Dukungan Komunitas](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan kekuatan Aspose.Imaging untuk Java dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

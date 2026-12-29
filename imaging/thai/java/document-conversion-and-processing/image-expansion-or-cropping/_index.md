@@ -15,12 +15,6 @@ url: /th/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตัดรูปภาพเป็นสี่เหลี่ยมผืนผ้าด้วย Aspose.Imaging สำหรับ Java
 
 ## คำตอบด่วน
@@ -134,11 +128,3 @@ A: มี คุณสามารถสำรวจไลบรารีด้�
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

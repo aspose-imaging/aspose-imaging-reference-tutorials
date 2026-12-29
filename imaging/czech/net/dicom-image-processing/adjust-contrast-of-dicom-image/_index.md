@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava kontrastu obrazu DICOM pomocí Aspose.Imaging pro .NET
 
 Ve světě lékařského zobrazování je přesná kontrola kvality obrazu prvořadá. Aspose.Imaging for .NET poskytuje výkonné řešení pro snadnou manipulaci s DICOM snímky. V tomto podrobném tutoriálu vás provedeme procesem úpravy kontrastu DICOM snímku pomocí Aspose.Imaging for .NET. Tento tutoriál je určen pro ty, kteří chtějí zlepšit viditelnost lékařských snímků pro diagnostické nebo výzkumné účely. 
@@ -120,11 +114,3 @@ A4: Ano, Aspose.Imaging pro .NET nabízí širokou škálu funkcí pro manipulac
 ### Q5: Mohu použít Aspose.Imaging pro .NET pro zpracování obrazu, které není určeno pro lékařské účely?
 
 A5: Rozhodně! Ačkoli je Aspose.Imaging všestranný pro zpracování lékařských obrazů, lze jej použít i pro obecné úlohy manipulace s obrazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải ảnh JPEG và truy cập dữ liệu EXIF của chúng bằng Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng của
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị tốt để xử lý hình ảnh JPEG và siêu dữ liệu của chúng bằng Aspose.Imaging cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

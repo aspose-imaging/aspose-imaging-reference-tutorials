@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق مرشح Wiener على الصور باستخدام Aspose.Imaging لـ Java
-
 
 في عالم معالجة الصور الرقمية، يُعدّ مرشح وينر أداةً فعّالة لتحسين جودة الصور من خلال تقليل التشويش وتحسين وضوحها. تُتيح مكتبة Aspose.Imaging for Java الرائدة في مجال تصوير جافا للمطورين إمكانية تطبيق مرشح وينر على الصور بسهولة. في هذا البرنامج التعليمي المُفصّل، سنرشدك خطوة بخطوة خلال عملية تطبيق مرشح وينر على الصور باستخدام Aspose.Imaging for Java.
 
@@ -113,11 +106,3 @@ image.save("Your Document Directory" + "WienerFiltered_image.jpg");
 ### س5: كيف يمكنني الحصول على الدعم لـ Aspose.Imaging لـ Java؟
 
 ج5: يمكنك العثور على الدعم والمساعدة في [منتديات Aspose.Imaging لـ Java](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

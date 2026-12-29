@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dibujar elipses en imágenes usando Aspose.Imaging para .NET
 
 ## Introducción
@@ -164,11 +159,3 @@ Los próximos pasos podrían incluir la integración de esta función en una apl
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
 
 ¡Pruebe implementar estas técnicas en su próximo proyecto y vea cómo Aspose.Imaging for .NET puede mejorar sus capacidades de procesamiento de imágenes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

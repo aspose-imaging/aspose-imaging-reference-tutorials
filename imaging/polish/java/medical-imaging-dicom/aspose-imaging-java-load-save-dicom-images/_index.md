@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging Java: ładowanie i zapisywanie obrazów DICOM
 
 ## Wstęp
@@ -184,11 +179,3 @@ tym samouczku nauczyłeś się, jak ładować i zapisywać obrazy DICOM przy uż
 - **Forum wsparcia:** [Społeczność Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ten kompleksowy przewodnik wyposażył Cię w umiejętności potrzebne do efektywnego zarządzania obrazami DICOM w aplikacjach Java przy użyciu Aspose.Imaging. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java 支援 FODG 影像
 
 如果您希望利用 Aspose.Imaging for Java 的強大功能來有效地處理和轉換圖像，那麼您來對地方了。在本教程中，我們將指導您完成 Aspose.Imaging for Java 的使用過程，從先決條件到匯入軟體包，並將每個範例分解為多個易於遵循的步驟。
@@ -121,11 +115,3 @@ Aspose.Imaging for Java 支援多種圖片格式，包括 JPEG、PNG 和 BMP 等
 ### Q5：Aspose.Imaging for Java 適合大量影像處理嗎？
 
 是的，Aspose.Imaging for Java 非常適合大量影像處理。您可以使用它來有效地自動化處理和轉換多幅影像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

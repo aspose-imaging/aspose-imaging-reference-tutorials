@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพด้วย Aspose.Imaging สำหรับ Java: โหลด บันทึก และลบพื้นหลัง
 
 ## การแนะนำ
@@ -220,11 +215,3 @@ Aspose.Imaging สำหรับ Java เข้ากันได้กับ J
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ประโยชน์จากความสามารถในการประมวลผลภาพอันทรงพลังของ Aspose.Imaging สำหรับ Java ในโปรเจ็กต์ของคุณได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

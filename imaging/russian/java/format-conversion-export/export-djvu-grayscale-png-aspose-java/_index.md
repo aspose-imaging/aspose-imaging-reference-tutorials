@@ -64,11 +64,6 @@ url: /ru/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать DjVu в градационный PNG с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -276,17 +271,8 @@ image.save(outputPath, exportOptions);
 **Тестировано с:** Aspose.Imaging for Java 25.5  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие учебники
 
 - [Эффективная обработка PNG‑изображений с Aspose.Imaging для Java — пошаговое руководство](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Преобразование изображений в градацию в Java с Aspose.Imaging: полное руководство](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
 - [Эффективное преобразование изображений в Java с Aspose.Imaging: полный гид](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

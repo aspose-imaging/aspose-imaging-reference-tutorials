@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và lưu hình ảnh WebP bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ A5: Mặc dù có khả năng cao, một số tính năng nâng cao có thể y�
 - **Ủng hộ**: [Diễn đàn hình ảnh Aspose](https://forum.aspose.com/c/imaging/14)
 
 Với các tài nguyên và hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu tích hợp hình ảnh WebP vào các dự án Java của mình bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

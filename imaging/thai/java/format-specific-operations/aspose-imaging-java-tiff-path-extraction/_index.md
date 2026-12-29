@@ -74,10 +74,6 @@ url: /th/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างคลิปพาธในไฟล์ TIFF ด้วย Aspose.Imaging สำหรับ Java
 
 ในคู่มือที่ครอบคลุมนี้ คุณจะได้เรียนรู้ **วิธีสร้างคลิปพาธ** ในไฟล์ TIFF และวิธีดึงพาธที่มีอยู่โดยใช้ Aspose.Imaging สำหรับ Java. เมื่อเสร็จแล้ว คุณจะสามารถแปลงภาพ TIFF ให้เป็นไฟล์ PSD ที่สามารถแก้ไขได้เต็มที่ ทำให้พร้อมสำหรับ Photoshop หรือโปรแกรมแก้ไขที่รองรับเวกเตอร์ใด ๆ.
@@ -279,10 +275,3 @@ A: รูปทรงที่ซับซ้อนอาจต้องปร�
 - [แปลงภาพเป็น PSD ด้วย Aspose.Imaging สำหรับ Java – คู่มือขั้นตอนโดยขั้นตอน](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [วิธีแปลง TIFF เป็น GraphicsPath ด้วย Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [โหลดและบันทึกภาพ TIFF อย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

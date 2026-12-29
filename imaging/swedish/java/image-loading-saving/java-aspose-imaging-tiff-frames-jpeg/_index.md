@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildmanipulation i Java med Aspose.Imaging: Ladda och spara TIFF-ramar som JPEG
 
 ### Introduktion
@@ -255,11 +250,3 @@ Utforska fler funktioner i Aspose.Imaging genom att dyka in i dess [dokumentatio
 - **Ladda ner:** Hämta den senaste versionen från [Aspose.Imaging-utgåvor](https://releases.aspose.com/imaging/java/).
 - **Köp och prova:** Få tillgång till köpalternativ eller börja med en gratis provperiod på [Aspose köpsida](https://purchase.aspose.com/buy) och [Gratis provperiod](https://releases.aspose.com/imaging/java/).
 - **Stöd:** För frågor, besök [Aspose-forumet](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

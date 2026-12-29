@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Aspose.Imaging Java: Memuat dan Menyimpan Thumbnail JPEG
 
 ## Perkenalan
@@ -205,11 +200,3 @@ Siap untuk mulai menerapkan? Kunjungi [Dokumentasi Aspose.Imaging](https://refer
 - Mendukung: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan sumber daya ini, Anda siap memanfaatkan Aspose.Imaging secara maksimal dalam proyek Java Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

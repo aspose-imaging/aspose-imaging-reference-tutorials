@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie den Gauss-Wiener-Filter mit Aspose.Imaging .NET auf farbige Bilder an
 
 ## Einführung
@@ -161,11 +156,3 @@ A: Eine Testlizenz ermöglicht den vollständigen Zugriff zum Testen, kann jedoc
 - **Support-Forum:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Bildverarbeitungsprojekte zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

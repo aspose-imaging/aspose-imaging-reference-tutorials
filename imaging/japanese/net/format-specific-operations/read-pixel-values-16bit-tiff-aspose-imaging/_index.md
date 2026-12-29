@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して 16 ビット TIFF 画像からピクセル値を読み取る方法
 ## 導入
 .NETを使って16ビットのTIFF画像からピクセル値を抽出したいとお考えですか？TIFFのような高ビット深度画像を扱うのは複雑になることがあります。 **Aspose.Imaging .NET 版**を使用すると、このプロセスが簡素化され、手動でのビット操作を行わなくても画像データを正確に制御できるようになります。
@@ -136,11 +131,3 @@ using (RasterImage image = (RasterImage)Image.Load(dataDir + fileName, loadOptio
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Aspose.Imaging for .NET を使って画像処理をマスターする旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

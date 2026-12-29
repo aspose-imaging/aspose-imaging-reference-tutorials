@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертация WMF в PDF с помощью Aspose.Imaging для .NET: подробное руководство
 
 ## Введение
@@ -175,11 +170,3 @@ The `Save` Метод выводит преобразованный файл в 
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому руководству, вы теперь готовы эффективно конвертировать файлы WMF в PDF с помощью Aspose.Imaging for .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

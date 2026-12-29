@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg és mérések oktatóanyagok az Aspose.Imaging .NET segítségével
-
 
 Érdekli a képeken belüli szöveg pontos mérésének ötlete? Nos, jó helyen jár! Ebben a cikkben az Aspose.Imaging for .NET használatával elmerülünk a szövegmérés világában. Bemutatjuk ezt a hatékony .NET könyvtárat, amely precíz és hatékony szövegmérési képességeket kínál. Mire befejezed az olvasást, jó úton haladsz afelé, hogy szövegmérés szakértőjévé válj.
 
@@ -36,11 +29,3 @@ Ez a cikk útmutatóként szolgált a szövegmérés elsajátításához az Aspo
 ## Szöveg és mértékegységek oktatóanyagok
 ### [Szöveg mérése az Aspose.Imaging for .NET programban](./measure-text/)
 Képeken lévő szöveg mérése az Aspose.Imaging for .NET segítségével. Egy hatékony .NET könyvtár. Precíz és hatékony szövegmérés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

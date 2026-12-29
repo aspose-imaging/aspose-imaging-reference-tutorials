@@ -76,10 +76,6 @@ url: /hi/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Imaging का उपयोग करके फ़ॉन्ट्स के साथ टेक्स्ट को मास्टर करना
 
 ## परिचय
@@ -280,11 +276,3 @@ A: [Temporary License](https://purchase.aspose.com/temporary-license/) से �
 - [जावा में Aspose.Imaging के साथ EMF फ़ॉन्ट्स और टेक्स्ट में महारत](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Aspose.Imaging के लिए जावा वेक्टर ग्राफिक्स और SVG प्रोसेसिंग ट्यूटोरियल](/imaging/java/vector-graphics-svg/)
 - [जावा इमेज प्रोसेसिंग ट्यूटोरियल - मल्टी‑थ्रेडेड इमेज एक्सपोर्ट Aspose.Imaging for Java के साथ](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

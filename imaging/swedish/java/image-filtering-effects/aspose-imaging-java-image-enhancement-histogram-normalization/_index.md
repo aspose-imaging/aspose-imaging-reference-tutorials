@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildförbättring: Ladda och normalisera histogram för en bild med Aspose.Imaging Java
 
 ## Introduktion
@@ -187,11 +182,3 @@ Gör något idag genom att testa dessa tekniker på dina egna bildprojekt!
 - **Stöd**: [Gå med i forumet](https://forum.aspose.com/c/imaging/14)
 
 Genom att följa dessa riktlinjer kommer du att vara väl rustad för att förbättra dina bilder med hjälp av Aspose.Imaging Javas histogramnormaliseringsfunktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

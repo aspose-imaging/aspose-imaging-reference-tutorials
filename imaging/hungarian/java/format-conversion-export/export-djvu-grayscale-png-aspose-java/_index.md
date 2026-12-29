@@ -64,11 +64,6 @@ url: /hu/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DjVu szürkeárnyalatos PNG-re exportálása Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -269,17 +264,8 @@ Fedezd fel ezeket az erőforrásokat, hogy mélyítsd a tudásodat és a mesters
 **Tesztelve a következővel:** Aspose.Imaging for Java 25.5  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hatékony PNG képfeldolgozás Aspose.Imaging for Java - Lépésről lépésre útmutató](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Szürkeárnyalatos kép konvertálás Java-ban az Aspose.Imaging segítségével: Átfogó útmutató](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
 - [Hatékony képkonvertálás Java-ban az Aspose.Imaging segítségével: Teljes útmutató](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

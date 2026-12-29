@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 将大型 PNG 文件转换为 JPEG
 
 ## 介绍
@@ -141,11 +136,3 @@ using (var image = Aspose.Imaging.Image.Load(dataDir + "/halfGigImage.png"))
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 
 尝试在您的项目中实施此解决方案以利用 Aspose.Imaging for .NET 的强大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιστοποίηση εικόνας: Φόρτωση και κανονικοποίηση ιστογράμματος μιας εικόνας χρησιμοποιώντας το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **Υποστήριξη**: [Γίνετε μέλος του Φόρουμ](https://forum.aspose.com/c/imaging/14)
 
 Ακολουθώντας αυτές τις οδηγίες, θα είστε πλήρως εξοπλισμένοι για να βελτιώσετε τις εικόνες σας χρησιμοποιώντας τις λειτουργίες κανονικοποίησης ιστογράμματος του Aspose.Imaging Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

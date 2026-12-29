@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 中的影像處理：使用 Graph Cut 刪除背景
 
 歡迎閱讀本指南，它旨在幫助您掌握如何使用強大的 Java Aspose.Imaging 程式庫進行映像處理。如果您曾為手動去除背景而苦惱，或尋求更自動化的影像處理方法，那麼本教學正適合您。我們將深入解說如何利用 Aspose.Imaging 的自動遮罩功能和 Graph Cut 演算法，無縫地從影像中移除背景。
@@ -215,11 +210,3 @@ public class RemoveBackgroundGraphCut {
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 立即開始使用 Aspose.Imaging 的旅程並釋放 Java 影像處理的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

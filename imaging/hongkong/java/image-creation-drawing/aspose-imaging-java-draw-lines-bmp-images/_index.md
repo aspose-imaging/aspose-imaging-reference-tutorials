@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 建立令人驚嘆的 BMP 影像：繪製和儲存線條
 
 ## 介紹
@@ -214,11 +209,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 按照本指南操作，您就能將 Aspose.Imaging 整合到您的 Java 專案中，獲得強大的影像處理功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

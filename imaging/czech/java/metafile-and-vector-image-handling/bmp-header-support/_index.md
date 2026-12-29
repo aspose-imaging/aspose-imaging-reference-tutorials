@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora hlaviček BMP s Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -107,11 +101,3 @@ A4: Aspose.Imaging podporuje různé obrazové formáty, včetně JPEG, TIFF, GI
 ### Q5: Jak získám dočasnou licenci pro Aspose.Imaging?
 
 A5: Dočasnou licenci pro účely testování a vývoje můžete získat od [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ phân đoạn hình ảnh với Aspose.Imaging .NET: Hướng dẫn toàn diện về Graph Cut Auto Masking
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ Các bước tiếp theo? Thử nghiệm với các cấu hình khác nhau hoặ
 - **Tải về**: Truy cập các bản phát hành mới nhất qua [Aspose phát hành](https://releases.aspose.com/imaging/net/).
 - **Mua & Dùng thử miễn phí**: Hãy cân nhắc dùng thử hoặc mua thông qua đại lý chính thức [Trang mua hàng Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/imaging/net/).
 - **Ủng hộ**: Nếu có bất kỳ câu hỏi nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

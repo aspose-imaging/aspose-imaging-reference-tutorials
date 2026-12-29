@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งและบันทึกภาพ DICOM เป็น BMP โดยใช้ Aspose.Imaging สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ license.SetLicense("PathToYourLicenseFile.lic");
 - **เอกสารประกอบ**- [เอกสารประกอบ Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **ดาวน์โหลดห้องสมุด**- [การเปิดตัว](https://releases.aspose.com/imaging/net/)
 - **ซื้อใบอนุญาต**- [พอร์ทัลการจัดซื้อ Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

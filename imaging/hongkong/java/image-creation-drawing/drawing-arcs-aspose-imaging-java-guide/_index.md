@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 創建令人驚嘆的點陣圖影像：輕鬆繪製圓弧
 
 ## 介紹
@@ -195,11 +190,3 @@ Aspose.Imaging Java 是一個強大的圖像處理和操作庫，非常適合創
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 探索這些資源，加深您的理解，並在您的專案中擴展 Aspose.Imaging Java 的功能。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

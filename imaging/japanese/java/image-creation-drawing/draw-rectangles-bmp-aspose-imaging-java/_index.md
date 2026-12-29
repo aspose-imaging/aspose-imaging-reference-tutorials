@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して BMP ファイルに四角形を描画する方法
 
 ## 導入
@@ -185,11 +180,3 @@ Aspose.Imaging を最大限に活用するには、ライセンスの取得を�
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/imaging/14)
 
 これですべてのツールと知識が揃ったので、Aspose.Imaging for Java を試して、画像処理における創造性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

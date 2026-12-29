@@ -10,12 +10,6 @@ url: /pl/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie klatek obrazu rastrowego przy użyciu Aspose.Imaging dla Javy
 
 W dziedzinie przetwarzania i manipulacji obrazami, ten samouczek pokazuje, jak **process multi-page tiff java** przy użyciu Aspose.Imaging dla Javy. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz, przeprowadzimy Cię przez cały proces — od wczytania wielostronicowego pliku TIFF, poprzez **tiff to png conversion**, aż po zapisanie każdej klatki jako osobnego pliku PNG. Po zakończeniu będziesz gotowy, aby zintegrować tę procedurę z dowolnym rozwiązaniem obrazowym opartym na Javie. Zanurzmy się od razu!
@@ -136,11 +130,3 @@ W tym samouczku omówiliśmy, jak **process multi-page tiff java** przy użyciu 
 **Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

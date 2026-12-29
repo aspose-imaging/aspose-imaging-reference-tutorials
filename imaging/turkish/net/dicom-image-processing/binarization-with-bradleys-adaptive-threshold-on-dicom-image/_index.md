@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te DICOM Görüntüsünde Bradley'nin Uyarlamalı Eşiği ile Binarizasyon
 
 Bradley'nin Uyarlamalı Eşiğini Aspose.Imaging for .NET kullanarak bir DICOM görüntüsüne uygulamak mı istiyorsunuz? Bu kapsamlı eğitimde, sizi adım adım süreç boyunca yönlendireceğiz. Bu kılavuzun sonunda, DICOM görüntülerinde ikilileştirmeyi verimli bir şekilde gerçekleştirebileceksiniz. Ön koşullardan ad alanlarını içe aktarmaya ve her örneği birden fazla adıma ayırmaya kadar her şeyi ele alacağız.
@@ -32,7 +26,6 @@ Sisteminizde Aspose.Imaging for .NET'in yüklü olduğundan emin olun. Bunu web 
 ## Ad Alanlarını İçe Aktarma
 
 Bu bölümde, Aspose.Imaging for .NET ile çalışmak için gerekli ad alanlarını içe aktaracağız. Bu adım, tüm işlevleri kodunuza sunmak için önemlidir.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Evet, ücretsiz deneme sürümüne erişebilirsiniz [Burada](https://release
 ### S5: Aspose.Imaging for .NET desteğini nasıl alabilirim?
 
 A5: Aspose topluluğuna katılabilir ve diğer geliştiricilerden destek alabilirsiniz. [Aspose Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

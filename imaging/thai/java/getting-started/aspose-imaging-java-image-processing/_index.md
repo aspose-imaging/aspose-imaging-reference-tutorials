@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพด้วย Aspose.Imaging Java: การโหลดและการสั่นภาพแรสเตอร์
 
 ## การแนะนำ
@@ -195,11 +190,3 @@ image.save(output); // บันทึกภาพที่แก้ไขแล
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจฟีเจอร์ต่างๆ ที่ [ดาวน์โหลด Aspose](https://releases-aspose.com/imaging/java/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อการทดสอบขยายเวลาได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: เข้าร่วมชุมชนและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

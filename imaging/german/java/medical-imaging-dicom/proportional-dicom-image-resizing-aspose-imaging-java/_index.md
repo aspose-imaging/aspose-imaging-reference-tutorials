@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der DICOM-Bildgrößenänderung mit Aspose.Imaging Java
 
 Haben Sie Schwierigkeiten, DICOM-Bilder in Ihren Java-Anwendungen proportional zu skalieren? Damit sind Sie nicht allein. Viele Entwickler stehen bei der Verarbeitung medizinischer Bilddateien wie DICOM aufgrund ihres speziellen Formats und der erforderlichen Präzision vor Herausforderungen. In dieser umfassenden Anleitung erfahren Sie, wie Sie DICOM-Bilder mit Aspose.Imaging für Java effizient skalieren können. Dabei liegt der Schwerpunkt auf proportionalen Höhenanpassungen unter Wahrung der Bildintegrität.
@@ -207,11 +202,3 @@ In dieser Anleitung haben wir untersucht, wie Sie DICOM-Bilder mit Aspose.Imagin
 - **Unterstützung**: https://forum.aspose.com/c/imaging/14
 
 Mithilfe dieser Ressourcen können Sie Ihr Verständnis vertiefen und Aspose.Imaging effektiv in Ihren Java-Anwendungen implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,11 +12,6 @@ url: /th/java/format-conversion-export/convert-images-to-dxf-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีแปลงภาพเป็น DXF ด้วย Aspose.Imaging สำหรับ Java
 
 ## บทนำ
@@ -216,10 +211,3 @@ A: ไลเซนส์หนึ่งใบครอบคลุมทุก�
 **ผู้เขียน:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

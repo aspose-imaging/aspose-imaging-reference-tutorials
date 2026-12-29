@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP fejléc támogatás Aspose.Imaging segítségével Java-ban
 
 ## Bevezetés
@@ -107,11 +101,3 @@ A4: Az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, TIFF,
 ### 5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?
 
 V5: Ideiglenes licencet szerezhet tesztelési és fejlesztési célokra a következő címen: [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

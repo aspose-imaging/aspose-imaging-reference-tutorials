@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penanganan Gambar di .NET dengan Aspose.Imaging: Memuat dan Menyimpan File PNG
 
 ## Perkenalan
@@ -97,11 +92,3 @@ Siapkan jalur file tempat Anda ingin menyimpan gambar PNG Anda. Pastikan `"YOUR_
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

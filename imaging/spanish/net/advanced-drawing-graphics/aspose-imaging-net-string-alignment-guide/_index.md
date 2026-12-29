@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alineación de cadenas maestras en .NET mediante Aspose.Imaging
 
 ## Introducción
@@ -185,11 +180,3 @@ En este tutorial, exploramos cómo usar Aspose.Imaging para .NET para dibujar ca
    - Una potente biblioteca para procesar imágenes, incluido el dibujo de texto con diversas alineaciones.
 2. **¿Cómo configuro Aspose.Imaging para .NET?**
    - Instálelo a través del Administrador de paquetes NuGet o CLI como se describe en la sección de configuración.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging .NET для эффективной обработки изображений: загрузка, фильтрация и сохранение
 
 ## Введение
@@ -167,11 +162,3 @@ Aspose.Imaging можно использовать в различных реа�
 - **Лицензия на покупку**: Прямая ссылка на покупку доступна на [Страница покупки Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: Доступно на [Страница релизов](https://releases.aspose.com/imaging/net/) и [Раздел «Временная лицензия»](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: По любым вопросам посетите [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

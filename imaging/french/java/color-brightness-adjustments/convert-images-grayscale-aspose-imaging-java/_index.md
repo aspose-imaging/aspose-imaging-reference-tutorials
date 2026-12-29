@@ -15,11 +15,6 @@ url: /fr/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment mettre en cache les images et les convertir en niveaux de gris avec Aspose.Imaging Java
 
 ## Introduction
@@ -185,11 +180,3 @@ R : Consultez régulièrement la [page des versions Aspose.Imaging](https://re
 **Dernière mise à jour** : 2026-03-15  
 **Testé avec** : Aspose.Imaging 25.5 pour Java  
 **Auteur** : Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

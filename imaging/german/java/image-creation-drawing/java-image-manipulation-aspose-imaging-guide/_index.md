@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-Bildbearbeitung mit Aspose.Imaging meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -246,11 +241,3 @@ A5: Sie können die `setTransparentColor()` -Methode und geben Sie die Farbe an,
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/imaging/14)
 
 Wir hoffen, dieser Leitfaden hat Ihnen bei der Java-Bildbearbeitung mit Aspose.Imaging geholfen. Bei Fragen können Sie sich gerne an das Support-Forum wenden oder in der Dokumentation nach weiteren Informationen suchen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

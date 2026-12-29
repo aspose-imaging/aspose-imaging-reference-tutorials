@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET képfeldolgozás elsajátítása: Módosítási dátumok betöltése és lekérése az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -136,11 +131,3 @@ A: Az Aspose.Imaging támogatja a kötegelt műveleteket ciklusokon és feladatp
 - **Támogatási fórum**: [Kérdéseket tehet fel itt](https://forum.aspose.com/c/imaging/14)
 
 Kezdje el használni az Aspose.Imaging-et még ma, hogy robusztus képfeldolgozási képességekkel fejlessze .NET alkalmazásait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

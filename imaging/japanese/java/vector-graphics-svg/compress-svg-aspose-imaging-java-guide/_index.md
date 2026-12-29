@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用した SVG ファイルの圧縮に関する包括的なガイド
 
 ## 導入
@@ -214,11 +209,3 @@ Aspose.Imaging を使用する際のパフォーマンスの最適化には、�
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 これらのリソースを活用することで、Aspose.Imaging の機能をさらに探求し、強力な画像処理機能で Java アプリケーションを強化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

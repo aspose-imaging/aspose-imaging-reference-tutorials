@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vektorképek exportálása PSD-be az Aspose.Imaging .NET segítségével
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja, hogyan exportálhat vektoros képeket CDR formátumból PSD-be, miközben megőrzi vektoros tulajdonságaikat az Aspose.Imaging .NET használatával.
@@ -169,11 +164,3 @@ Következő lépésként érdemes lehet kipróbálni az Aspose.Imaging által t�
 - **Támogatás**Csatlakozz a közösséghez [Aspose Fórumok](https://forum.aspose.com/c/imaging/14) segítségért és beszélgetésekért.
 
 Reméljük, hogy ez az útmutató segít a vektorkép-exportálási funkció integrálásában a projektjeibe. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

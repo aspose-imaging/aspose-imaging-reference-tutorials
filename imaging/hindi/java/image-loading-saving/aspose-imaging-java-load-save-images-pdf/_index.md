@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में इमेज प्रोसेसिंग में महारत हासिल करना: Aspose.Imaging के साथ छवियों को PDF के रूप में लोड करना और सहेजना
 
 ## परिचय
@@ -163,11 +158,3 @@ A5: उत्पादन परिवेश में निर्बाध उ
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/imaging/14)
 
 अपनी छवि प्रसंस्करण क्षमताओं को बढ़ाने के लिए Aspose.Imaging Java की शक्ति को अपनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

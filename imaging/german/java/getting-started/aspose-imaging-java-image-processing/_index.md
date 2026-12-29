@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung meistern mit Aspose.Imaging Java: Rasterbilder laden und dithern
 
 ## Einführung
@@ -195,11 +190,3 @@ Sind Sie bereit, Ihre Bildverarbeitungsfähigkeiten auf die nächste Stufe zu he
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu erkunden unter [Aspose Downloads](https://releases.aspose.com/imaging/java/).
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz für erweiterte Tests an unter [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Treten Sie der Community bei und suchen Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

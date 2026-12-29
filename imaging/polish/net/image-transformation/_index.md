@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odkryj magię transformacji obrazu dzięki Aspose.Imaging .NET
-
 
 Czy jesteś gotowy, aby zagłębić się w świat transformacji obrazu? Aspose.Imaging for .NET otwiera drzwi do bezproblemowej i wydajnej manipulacji obrazami DICOM, dostosowanej do zastosowań medycznych i nie tylko. W tym kompleksowym samouczku przeprowadzimy Cię przez dwie podstawowe techniki transformacji obrazu: odwracanie i obracanie obrazów DICOM. 
 
@@ -45,11 +38,3 @@ Poznaj obrót obrazu DICOM z Aspose.Imaging dla .NET. Przewodnik krok po kroku d
 ## Wniosek
 
 Aspose.Imaging for .NET pozwala Ci opanować sztukę transformacji obrazu, co czyni go nieocenionym narzędziem zarówno dla profesjonalistów medycznych, jak i deweloperów. Niezależnie od tego, czy musisz odwracać, czy obracać obrazy DICOM, ten samouczek oferuje bezproblemową podróż do świata manipulacji obrazami. Podnieś poziom swoich aplikacji medycznych i przetwarzania obrazu dzięki Aspose.Imaging for .NET już dziś. Odblokuj magię transformacji obrazu już teraz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

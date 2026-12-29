@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging .NET để xử lý hình ảnh DICOM hiệu quả
 
 Trong lĩnh vực hình ảnh y khoa, việc xử lý các tệp Digital Imaging and Communications in Medicine (DICOM) là rất quan trọng để cung cấp dịch vụ chăm sóc sức khỏe hợp lý. Cho dù bạn là nhà phát triển tạo phần mềm y khoa hay chuyên gia CNTT quản lý dữ liệu X quang, việc biết cách tải, sửa đổi và lưu hình ảnh DICOM theo chương trình có thể cải thiện đáng kể quy trình làm việc của bạn. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng Aspose.Imaging cho .NET—một thư viện mạnh mẽ được thiết kế để đơn giản hóa các tác vụ này.
@@ -129,11 +124,3 @@ A: Thao tác này sẽ không thành công, do đó, bạn nên kiểm tra xem t
 - **Ủng hộ**: Để biết thêm thông tin, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Với hướng dẫn toàn diện này, bạn đã sẵn sàng bắt đầu tận dụng Aspose.Imaging cho .NET trong các dự án chỉnh sửa hình ảnh DICOM của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

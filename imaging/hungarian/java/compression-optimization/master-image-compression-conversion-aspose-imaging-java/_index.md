@@ -15,11 +15,6 @@ url: /hu/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan használjuk az Aspose.Imaging Java-t képtömörítéshez és formátumkonverzióhoz
 
 A digitális képfeldolgozás területén a hatékony fájlkezelés kulcsfontosságú, különösen nagy mennyiségű nagy felbontású kép esetén. Akár fejlesztő, akár fotós vagy, az **how to use Aspose** hatékony használata időt és tárhelyet takaríthat meg. Ebben az útmutatóban megtanulja, hogyan tömörítsen egy PNG-t, konvertálja TIFF-re Deflate tömörítéssel, ellenőrizze az alfa csatornát, majd konvertálja vissza a képet PNG-re valódi színű átlátszósággal – mindezt az Aspose.Imaging for Java segítségével.
@@ -194,11 +189,3 @@ A: Elérhető egy ingyenes próba; azonban a teljes funkciókhoz a termeléshez 
 - **Free Trial:** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Support:** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

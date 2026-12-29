@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EMF-afbeeldingen met tekst maken en opslaan met Aspose.Imaging .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -152,11 +147,3 @@ Klaar om aan de slag te gaan? Probeer deze oplossing eens in uw volgende project
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14) 
 
 Ontdek deze bronnen om dieper in te gaan op de mogelijkheden van Aspose.Imaging en uw .NET-toepassingen vandaag nog te verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging Kullanarak DICOM Görüntüsünü Yükleme ve Döndürme
 
 Bu kapsamlı kullanım kılavuzuna hoş geldiniz. **Java için Aspose.Görüntüleme** DICOM görüntülerini verimli bir şekilde yüklemek, döndürmek ve kaydetmek için. Tıbbi görüntüleme konusunda yeniyseniz veya mevcut projelerinizi geliştirmek istiyorsanız, bu eğitim size DICOM dosyalarını zahmetsizce işlemek için gerekli becerileri kazandıracaktır.
@@ -187,11 +182,3 @@ C5: Kodunuzu sözdizimi hataları açısından tekrar kontrol edin ve tüm bağ�
 - **Destek**: Yardım isteyin [Aspose forumu](https://forum.aspose.com/c/imaging/14).
 
 Bu kılavuzu takip ederek artık Java'da DICOM görüntü döndürmelerini güvenle yapabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

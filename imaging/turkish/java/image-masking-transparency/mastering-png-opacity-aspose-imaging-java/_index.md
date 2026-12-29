@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Görüntü Şeffaflığında Ustalaşma: PNG Opaklığını Görüntülemek İçin Aspose.Imaging Java'yı Uygulama
 
 ## giriiş
@@ -180,11 +175,3 @@ Daha fazlasını keşfetmeye hazır mısınız? Bu çözümü uygulamaya çalı�
 - **Destek**: Tartışmalara katılın ve sorular sorun [Aspose forumu](https://forum.aspose.com/c/imaging/14).
 
 Bu kapsamlı kılavuzla artık Aspose.Imaging kullanarak Java'da görüntü şeffaflığında ustalaşmaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

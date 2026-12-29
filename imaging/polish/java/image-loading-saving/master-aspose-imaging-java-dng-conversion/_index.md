@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging Java: ładowanie i konwertowanie obrazów DNG
 
 ## Wstęp
@@ -192,11 +187,3 @@ Tak, Aspose.Imaging można wykorzystywać w zastosowaniach komercyjnych na podst
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij przygodę z Aspose.Imaging for Java już dziś i odkryj pełen potencjał przetwarzania obrazu w swoich aplikacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

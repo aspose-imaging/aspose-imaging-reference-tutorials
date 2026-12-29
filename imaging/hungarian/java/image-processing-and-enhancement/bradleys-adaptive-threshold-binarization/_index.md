@@ -9,12 +9,6 @@ url: /hu/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan binarizáljunk képet az Aspose.Imaging for Java segítségével
 
 A képek kulcsfontosságú szerepet játszanak a digitális világban, legyen szó weboldalakról, dokumentumokról vagy különféle alkalmazásokról. Ha arra vagy kíváncsi, **hogyan binarizáljunk képet** hatékonyan, különösen orvosi formátumok, például a DICOM esetén, jó helyen jársz. A képbinarizálás egyszerűsíti a képet úgy, hogy fekete‑fehér ábrázolássá alakítja, ami ideális a további elemzéshez, OCR-hez vagy a tárolás optimalizálásához. Ebben az útmutatóban végigvezetünk a teljes folyamaton az Aspose.Imaging for Java Bradley adaptív küszöb binarizálásával.
@@ -128,11 +122,3 @@ A mélyebb képmódosítási témákért tekintsd meg a hivatalos dokumentáció
 **Legutóbb frissítve:** 2026-01-09  
 **Tesztelve a következővel:** Aspose.Imaging for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

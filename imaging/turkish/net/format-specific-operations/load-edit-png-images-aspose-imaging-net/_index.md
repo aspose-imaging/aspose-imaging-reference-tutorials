@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak PNG Görüntülerini Yükleme ve Düzenleme: Kapsamlı Bir Kılavuz
 
 Kaldıraçlama hakkında bu ayrıntılı eğitime hoş geldiniz **.NET için Aspose.Görüntüleme** PNG resimlerini verimli bir şekilde yüklemek ve düzenlemek için. İster deneyimli bir geliştirici olun, ister yazılım geliştirme yolculuğunuza yeni başlıyor olun, resim işleme tekniklerinde ustalaşmak projelerinizi önemli ölçüde geliştirebilir. Bu kılavuz, mevcut PNG resimlerinin piksel verilerine erişme ve belirli çözünürlük ayarlarıyla yenilerini oluşturma konusunda size yol gösterecektir.
@@ -151,11 +146,3 @@ Artık Aspose.Imaging for .NET kullanarak PNG dosyalarındaki piksel verilerini 
 - [Ücretsiz Deneme](https://releases.aspose.com/imaging/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Topluluk Destek Forumu](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

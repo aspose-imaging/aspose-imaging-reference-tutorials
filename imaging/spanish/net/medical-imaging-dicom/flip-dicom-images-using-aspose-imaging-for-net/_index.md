@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo voltear imágenes DICOM con Aspose.Imaging para .NET en aplicaciones de imágenes médicas
 
 ## Introducción
@@ -87,11 +82,3 @@ Abra el archivo DICOM usando `FileStream` desde el directorio especificado.
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

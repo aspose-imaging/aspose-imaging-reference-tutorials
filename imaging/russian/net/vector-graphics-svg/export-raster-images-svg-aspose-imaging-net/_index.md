@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте растровые изображения в SVG с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -170,11 +165,3 @@ foreach (string path in paths)
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 С этим всеобъемлющим руководством вы готовы начать использовать Aspose.Imaging для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

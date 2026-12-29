@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Mengekstrak Data JPEG EXIF Menggunakan Aspose.Imaging Java
 
 ## Perkenalan
@@ -222,11 +217,3 @@ A5: Forum komunitas Aspose adalah tempat yang bagus untuk mencari bantuan. Lihat
 - **Uji Coba Gratis**: Uji coba fitur Aspose.Imaging dengan uji coba gratis yang tersedia di [Unduhan Aspose](https://releases.aspose.com/imaging/java/)
 - **Lisensi Sementara**: Ajukan akses tambahan melalui [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**:Berinteraksi dengan komunitas di [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

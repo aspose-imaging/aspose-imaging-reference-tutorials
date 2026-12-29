@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บันทึกเฟรม TIFF เป็น PNG ด้วย Aspose.Imaging ใน .NET
 
 ## เรียนรู้การประมวลผลภาพใน .NET: คู่มือทีละขั้นตอนในการบันทึกเฟรม TIFF เป็นไฟล์ PNG โดยใช้ Aspose.Imaging
@@ -183,11 +178,3 @@ foreach (var tiffFrame in multiImage.Frames)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/imaging/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie ładowania i zapisywania obrazów w .NET z wydarzeniami postępu przy użyciu Aspose.Imaging
 
 ## Wstęp
@@ -214,11 +209,3 @@ Ten samouczek poprowadził Cię przez implementację ładowania i zapisywania ob
    - To potężna biblioteka przeznaczona do różnych zadań przetwarzania obrazu, w tym konwersji formatów, edycji i manipulowania metadanymi.
 4. **Czy mogę używać Aspose.Imaging w projekcie komercyjnym?**
    - Tak, po zakupie licencji. Możesz poprosić o tymczasową licencję do oceny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

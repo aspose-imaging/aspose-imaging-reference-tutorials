@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging 在 .NET 中套用旋轉文字浮水印
 
 ## 介紹
@@ -162,11 +157,3 @@ image.Save(outputDir);
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 嘗試執行這些步驟，看看 Aspose.Imaging 如何簡化您的影像處理任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /tr/java/batch-processing-multi-threading/parallel-image-processing-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java'yı Ustalıkla Kullanma: paralel görüntü işleme ve verimli dosya yönetimi
 
 ## Giriş
@@ -307,11 +303,3 @@ Görüntü iş akışınızı süper hızlandırmaya hazır mısınız? Yukarıd
 - [Java Görüntü İşleme Eğitimi - Aspose.Imaging for Java ile Çok İş Parçacıklı Görüntü Dışa Aktarma](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Aspose.Imaging ile Java'da DJVU'yu PNG'ye Dönüştürme](/imaging/java/image-loading-saving/convert-djvu-to-png-aspose-imaging-java/)
 - [Aspose.Imaging for Java ile DJVU'yu PNG'ye Dönüştürme ve Görüntüleri Optimize Etme](/imaging/java/image-conversion-and-optimization/improve-djvu-image-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

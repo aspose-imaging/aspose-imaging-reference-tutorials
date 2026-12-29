@@ -63,10 +63,6 @@ url: /ja/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Javaで画像処理をマスターする：ロードと保存の進捗を監視する
 
 ## はじめに
@@ -275,11 +271,3 @@ A: はい、Java をサポートする任意のプラットフォーム（Window
 - [Aspose.Imaging for Java で画像変換の進捗を監視する](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Aspose.Imaging を使用した Java 画像最適化：ロード、リサイズ、キャッシュ、保存](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging for Java：高度な画像処理テクニック](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

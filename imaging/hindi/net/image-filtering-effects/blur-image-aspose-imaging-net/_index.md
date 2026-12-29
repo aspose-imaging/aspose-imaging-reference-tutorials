@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके किसी छवि को धुंधला कैसे करें
 
 छवियों को धुंधला करना उनकी सौंदर्य अपील को बढ़ा सकता है या संवेदनशील जानकारी को कुशलतापूर्वक अस्पष्ट कर सकता है - छवि प्रसंस्करण कार्यों में एक सामान्य आवश्यकता। यह व्यापक मार्गदर्शिका आपको दिखाएगी कि गॉसियन ब्लर प्रभाव लागू करने के लिए .NET के लिए Aspose.Imaging लाइब्रेरी का उपयोग कैसे करें।
@@ -154,11 +149,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/imaging/net/)
 - **अस्थायी लाइसेंस**: [अपना अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose.Imaging फ़ोरम](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

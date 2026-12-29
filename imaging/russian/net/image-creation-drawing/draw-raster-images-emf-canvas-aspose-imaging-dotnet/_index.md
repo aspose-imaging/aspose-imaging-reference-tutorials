@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как нарисовать растровое изображение на холсте EMF с помощью Aspose.Imaging .NET
 
 ## Введение
@@ -159,11 +154,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 
 **5. Какие форматы файлов поддерживает Aspose.Imaging для растровых изображений?**
 Aspose.Imaging поддерживает широкий спектр растровых форматов, включая PNG, JPEG, BMP и TIFF, а также другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

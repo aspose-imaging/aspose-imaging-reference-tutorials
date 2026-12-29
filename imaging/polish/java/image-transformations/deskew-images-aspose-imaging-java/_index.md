@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odkształcić obrazy za pomocą Aspose.Imaging w Javie
 
 ## Wstęp
@@ -185,11 +180,3 @@ O: Po zakupieniu lub uzyskaniu tymczasowej licencji skonfiguruj aplikację tak, 
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci skutecznie wdrożyć funkcje deskewing w Twoich aplikacjach Java przy użyciu Aspose.Imaging. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e converter uma imagem JPEG usando Aspose.Imaging .NET
 
 ## Introdução
@@ -162,11 +157,3 @@ Pronto para experimentar? Baixe e teste a solução em seus projetos hoje mesmo!
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Sinta-se à vontade para explorar estes recursos para obter informações e suporte mais aprofundados. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

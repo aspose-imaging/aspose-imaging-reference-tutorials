@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các thao tác lưu hình ảnh với xử lý ngắt bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -240,11 +235,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 - **Mua và cấp phép:** Để mua hoặc lấy giấy phép dùng thử, hãy truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 
 Hướng dẫn toàn diện này trang bị cho bạn kiến thức để triển khai xử lý gián đoạn trong các tác vụ xử lý hình ảnh bằng Aspose.Imaging Java một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

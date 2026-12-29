@@ -8,12 +8,6 @@ url: /zh-hant/java/image-processing-and-enhancement/median-and-wiener-filter-app
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Median Filter Java – 套用 Median 與 Wiener 濾波器
 
 在影像處理的領域中，去除雜訊與提升影像品質是關鍵任務。使用 **median filter java**，您可以透過 Aspose.Imaging for Java 有效清理噪點圖像。在本教學中，我們將一步步說明如何套用 Median 與 Wiener 濾波器來去噪，讓您不必編寫複雜程式碼即可取得專業等級的效果。
@@ -119,11 +113,3 @@ try (Image image = Image.load(dataDir + "your-noisy-image.png"))
 **最後更新：** 2026-01-17  
 **測試環境：** Aspose.Imaging for Java 24.11  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

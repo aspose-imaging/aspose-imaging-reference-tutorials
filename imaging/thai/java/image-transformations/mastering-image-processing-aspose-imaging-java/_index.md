@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การประมวลผลภาพใน Java ให้เชี่ยวชาญ: คู่มือที่ครอบคลุมสำหรับ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ Aspose.Imaging รองรับรูปแบบต่างๆ เช่น 
 - **สนับสนุน:** [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14) 
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วในการเริ่มใช้ Aspose.Imaging สำหรับ Java ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

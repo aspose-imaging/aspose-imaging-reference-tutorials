@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET을 사용하여 APS를 PSD로 변환
 
 벡터 속성을 유지하면서 APS 파일을 PSD 형식으로 손쉽게 변환하고 싶으신가요? Aspose.Imaging for .NET을 사용하면 작업이 훨씬 간편해집니다. 이 단계별 가이드에서는 변환 방법을 안내해 드립니다. 
@@ -110,12 +104,3 @@ A4: 현재 Aspose.Imaging은 텍스처 브러시가 없는 단순 도형이나 �
 ### 질문 5: Aspose.Imaging for .NET과 관련된 지원이나 질문은 어디에서 받을 수 있나요?
 
 A5: 질문이 있거나 지원이 필요한 경우 다음을 방문할 수 있습니다. [Aspose.Imaging 포럼](https://forum.aspose.com/) 도움이 필요하면.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

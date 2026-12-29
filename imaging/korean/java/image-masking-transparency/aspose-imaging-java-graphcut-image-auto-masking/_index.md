@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # GraphCut 메서드를 사용하여 Aspose.Imaging Java로 이미지 자동 마스킹 마스터하기
 
 오늘날 디지털 시대에 이미지 처리 및 조작은 사진 편집 도구부터 객체 감지 및 분할이 필요한 머신 러닝 시스템에 이르기까지 다양한 소프트웨어 애플리케이션의 필수 구성 요소입니다. Aspose.Imaging for Java에서 제공하는 강력한 기능 중 하나는 GraphCut 분할 방식을 이용한 자동 이미지 마스킹입니다. 이 튜토리얼에서는 이 기능을 구현하는 방법을 안내하고 프로젝트에 원활하게 통합할 수 있도록 도와드립니다.
@@ -234,11 +229,3 @@ A: 입력 지점과 사각형의 정확도를 확인하세요. 분할 매개변�
 - **지원하다**: [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging/14)
 
 지금 당장 Aspose.Imaging과 Java를 사용하여 이미지 자동 마스킹을 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس إنشاء الصور ورسمها باستخدام Aspose.Imaging لـ .NET
 
 توفر دروسنا التعليمية لإنشاء الصور ورسمها إرشادات شاملة لإنشاء الصور والرسومات برمجيًا باستخدام .NET. اتبع هذه الإرشادات خطوة بخطوة لتتعلم كيفية إنشاء الصور من الصفر، ورسم الأشكال الأساسية، وتنفيذ عمليات رسومات متقدمة، والعمل مع أسطح الرسم. تتضمن هذه الدروس العملية أمثلة برمجية كاملة لإنشاء الرسومات، مما يساعدك على بناء قدرات قوية لإنشاء الصور في تطبيقات .NET الخاصة بك.
@@ -63,11 +58,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

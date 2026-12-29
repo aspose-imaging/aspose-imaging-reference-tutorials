@@ -65,11 +65,6 @@ url: /ar/java/format-specific-operations/aspose-imaging-java-tiff-lzw-cmyk-conve
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ضغط Lzw في جافا: تحويل TIFF إلى CMYK باستخدام Aspose
 
 ## مقدمة
@@ -295,17 +290,8 @@ try {
 **تم الاختبار مع:** Aspose.Imaging for Java 23.10  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحسين صور TIFF بكفاءة في جافا باستخدام Aspose.Imaging](/imaging/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/)
 - [معالجة TIFF متعددة الإطارات بكفاءة في جافا باستخدام Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [تحويل الصور إلى TIFF باستخدام Aspose.Imaging Java مع ضغط AdobeDeflate](/imaging/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-compression/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

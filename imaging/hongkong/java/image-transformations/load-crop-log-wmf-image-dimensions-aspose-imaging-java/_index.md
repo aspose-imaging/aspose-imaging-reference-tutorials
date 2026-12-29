@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 載入、裁剪和記錄 WMF 影像的尺寸
 
 ## 介紹
@@ -171,11 +166,3 @@ int height = image.getHeight();
 - 支援論壇： [Aspose.Imaging 社區支持](https://forum.aspose.com/c/imaging/14)
 
 現在您已經擁有了工具和知識，請嘗試在下一個專案中實施此解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

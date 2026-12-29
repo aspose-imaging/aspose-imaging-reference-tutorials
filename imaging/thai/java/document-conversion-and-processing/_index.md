@@ -13,12 +13,6 @@ url: /th/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงและประมวลผลเอกสาร
 
 ## บทนำ
@@ -164,11 +158,3 @@ A: ได้, API สามารถคัดลอกเมตาดาต้�
 **อัปเดตล่าสุด:** 2026-05-03  
 **ทดสอบด้วย:** Aspose.Imaging for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как применить повернутый текстовый водяной знак в .NET с помощью Aspose.Imaging
 
 ## Введение
@@ -162,11 +157,3 @@ image.Save(outputDir);
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Попробуйте реализовать эти шаги и посмотрите, как Aspose.Imaging может оптимизировать ваши задачи по обработке изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

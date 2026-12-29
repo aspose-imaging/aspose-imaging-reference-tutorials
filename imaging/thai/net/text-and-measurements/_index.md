@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนเกี่ยวกับข้อความและการวัดด้วย Aspose.Imaging .NET
-
 
 คุณสนใจแนวคิดการวัดข้อความในรูปภาพอย่างแม่นยำหรือไม่? คุณมาถูกที่แล้ว! ในบทความนี้ เราจะเจาะลึกเข้าไปในโลกของการวัดข้อความโดยใช้ Aspose.Imaging สำหรับ .NET เราจะสำรวจไลบรารี .NET ที่ทรงพลังนี้ ซึ่งให้ความสามารถในการวัดข้อความที่แม่นยำและมีประสิทธิภาพ เมื่อคุณอ่านจบ คุณจะก้าวไปสู่การเป็นผู้เชี่ยวชาญในการวัดข้อความได้ไม่ยาก
 
@@ -36,11 +29,3 @@
 ## บทช่วยสอนเกี่ยวกับข้อความและการวัด
 ### [การวัดข้อความใน Aspose.Imaging สำหรับ .NET](./measure-text/)
 วัดข้อความในรูปภาพโดยใช้ Aspose.Imaging สำหรับ .NET ไลบรารี .NET ที่ทรงพลัง การวัดข้อความที่แม่นยำและมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε μια εικόνα TIFF χρησιμοποιώντας το Aspose.Imaging Java: Ένα βήμα προς βήμα σεμινάριο
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ try (TiffImage image = (TiffImage) Image.load(dataDir)) {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να βελτιώσετε περαιτέρω τις δυνατότητες επεξεργασίας εικόνας της εφαρμογής σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

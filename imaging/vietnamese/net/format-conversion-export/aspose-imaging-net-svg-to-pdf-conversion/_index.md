@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi SVG sang PDF hiệu quả bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -235,11 +230,3 @@ public class SvgCallbackFontTest : SvgResourceKeeperCallback
 ### Mẹo để tối ưu hóa hiệu suất
 - Sử dụng các biện pháp xử lý tệp hiệu quả, chẳng hạn như xóa luồng ngay sau khi sử dụng.
 - Giảm thiểu việc sử dụng bộ nhớ bằng cách xóa các đối tượng và thư mục không sử dụng sau khi xử lý hoàn tất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

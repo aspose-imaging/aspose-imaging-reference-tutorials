@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 中的 Aspose.Imaging 旋轉 JPEG 影像：逐步指南
 
 ## 介紹
@@ -177,11 +172,3 @@ public class ImageRotator {
 - **下載 Aspose.Imaging**： [發布頁面](https://releases.aspose.com/imaging/net/)
 - **購買許可選項**： [立即購買](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證**：查看試用選項 [下載部分](https://releases.aspose.com/imaging/net/) 或透過以下方式取得臨時許可證 [許可證申請表](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

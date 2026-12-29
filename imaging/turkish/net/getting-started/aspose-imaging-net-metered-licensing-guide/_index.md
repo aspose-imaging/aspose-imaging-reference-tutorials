@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET'te Ölçülü Lisanslamanın Uygulanması
 
 ## giriiş
@@ -171,11 +166,3 @@ A5: Ziyaret [Aspose'un belgeleri](https://reference.aspose.com/imaging/net/) ve 
 - **Satın almak**: Lisansları şu şekilde satın alın: [Aspose Satın Alma Portalı](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/imaging/net/).
 - **Geçici Lisans**: Geçici bir lisans elde edin [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

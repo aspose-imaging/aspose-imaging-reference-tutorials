@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Imaging'de DICOM Sıkıştırma
 
 Tıbbi görüntüleme dünyasında, DICOM (Tıpta Dijital Görüntüleme ve İletişim) standardı tıbbi görüntüleri depolamak ve paylaşmak için çok önemlidir. Güçlü bir .NET kütüphanesi olan Aspose.Imaging for .NET, DICOM görüntüleriyle çalışmak için kapsamlı destek sağlar. Bu eğitim, Aspose.Imaging for .NET kullanarak DICOM sıkıştırma sürecinde size rehberlik edecektir. Her adımı parçalara ayırıp süreci ayrıntılı olarak açıklayacağız.
@@ -159,11 +153,3 @@ A4: Ziyaret edebilirsiniz [Aspose.Görüntüleme forumları](https://forum.aspos
 ### S5: Aspose.Imaging for .NET'in test amaçlı bir deneme sürümü var mı?
 
 A5: Evet, bir tane alabilirsiniz [ücretsiz deneme lisansı](https://releases.aspose.com/) Satın almadan önce Aspose.Imaging for .NET'i test edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

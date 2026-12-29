@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí Aspose.Imaging v Javě: Načítání a kreslení rastrových obrázků ve WMF
 
 ## Zavedení
@@ -162,11 +157,3 @@ Díky tomuto tutoriálu jste se naučili, jak načítat a kreslit rastrové obr�
 - **Fórum podpory:** https://forum.aspose.com/c/imaging/14
 
 Využitím Aspose.Imaging pro Javu můžete vylepšit své aplikace o pokročilé funkce pro zpracování obrazu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

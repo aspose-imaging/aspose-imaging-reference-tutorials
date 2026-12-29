@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Image Manipulation: Aspose.Imaging Java gebruiken om te roteren en watermerken toe te voegen
 
 ## Invoering
@@ -261,11 +256,3 @@ A5: Overweeg om grote afbeeldingen in kleinere stukken te verwerken en maak daar
 - **Ondersteuningsforum:** [Aspose.Imaging-ondersteuning](https://forum.aspose.com/c/imaging/14)
 
 We hopen dat deze tutorial je de vaardigheden heeft gegeven om je beeldverwerkingstaken met Aspose.Imaging voor Java te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

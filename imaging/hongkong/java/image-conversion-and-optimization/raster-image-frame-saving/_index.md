@@ -8,12 +8,6 @@ url: /zh-hant/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 儲存光柵圖像框架
 
 在圖像處理與操作的領域，本教程將向您展示如何使用 Aspose.Imaging for Java **process multi-page tiff java**。無論您是資深開發者還是剛入門，我們都會帶您完整走過工作流程——從載入多頁 TIFF、執行 **tiff to png conversion**，到最終將每個框架儲存為單獨的 PNG 檔案。完成後，您即可將此流程整合至任何基於 Java 的影像解決方案。讓我們立即開始吧！
@@ -132,11 +126,3 @@ A5：有，例如 Java 內建的函式庫、OpenCV 以及 Java Advanced Imaging 
 **最後更新：** 2026-01-01  
 **測試環境：** Aspose.Imaging for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

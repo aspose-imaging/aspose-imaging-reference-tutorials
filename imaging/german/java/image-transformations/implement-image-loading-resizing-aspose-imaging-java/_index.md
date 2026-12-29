@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie das Laden und Ändern der Bildgröße mit Aspose.Imaging für Java
 
 ## Einführung
@@ -179,11 +174,3 @@ A5: Absolut. Es ist so konzipiert, dass es problemlos integriert und zusammen mi
 - **Unterstützung**: [Community-Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit diesem umfassenden Leitfaden sind Sie nun bestens gerüstet, um das Laden und Ändern der Bildgröße in Java mit Aspose.Imaging zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

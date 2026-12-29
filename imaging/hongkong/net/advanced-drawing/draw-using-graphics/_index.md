@@ -8,12 +8,6 @@ url: /zh-hant/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for .NET 繪製圖形
 
 在影像處理與操作的領域中，**如何繪製圖形** 使用 Aspose.Imaging for .NET 是 .NET 開發者常見的問題。本教學將帶領您建立位圖、設定影像選項、清除影像表面、套用線性漸層，並在 C# 中繪製形狀。完成後，您將擁有一個可直接套用於自己專案的完整實作範例。
@@ -146,14 +140,6 @@ A: 主要功能包括影像建立、編輯與轉換，支援多種影像格式�
 現在您已掌握一個完整、可投入生產環境的範例，說明 **如何使用 Aspose.Imaging for .NET 繪製圖形**。透過設定影像選項、清除表面、套用線性漸層與繪製形狀，您可以從簡單圖表到複雜的程式產生藝術作品皆得以實作。若遇到任何問題，Aspose 社群是尋求協助的好地方。
 
 如有任何疑問或需要協助，歡迎前往 [Aspose.Imaging 支援論壇](https://forum.aspose.com/) 取得支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

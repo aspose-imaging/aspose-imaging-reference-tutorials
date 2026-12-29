@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Aspose.Imaging để phục hồi TIFF trong .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
    - Mặc dù Aspose.Imaging rất mạnh mẽ, nhưng hiệu quả của nó có thể khác nhau tùy thuộc vào mức độ và bản chất của lỗi.
 3. **Tôi có cần giấy phép để sử dụng Aspose.Imaging không?**
    - Cần có giấy phép dùng thử hoặc mua đầy đủ cho các tính năng không phải để đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

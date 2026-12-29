@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So spiegeln Sie DICOM-Bilder mit Aspose.Imaging für .NET in medizinischen Bildgebungsanwendungen
 
 ## Einführung
@@ -87,11 +82,3 @@ string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

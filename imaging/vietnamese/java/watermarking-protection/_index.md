@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn bảo vệ và đóng dấu hình ảnh Java cho Aspose.Imaging
 
 Nắm vững các kỹ thuật bảo vệ hình ảnh với hướng dẫn tạo hình mờ Aspose.Imaging dành cho các nhà phát triển Java. Các hướng dẫn từng bước này trình bày cách thêm hình mờ văn bản và hình ảnh, triển khai hình mờ chéo, tạo chữ ký bảo vệ và áp dụng nhiều chiến lược tạo hình mờ khác nhau. Mỗi hướng dẫn cung cấp các ví dụ mã Java đang hoạt động cho các tình huống bảo vệ phổ biến, giúp bạn xây dựng các ứng dụng có thể bảo mật và gắn nhãn hiệu hiệu quả cho nội dung hình ảnh trong khi vẫn duy trì chất lượng hình ảnh.
@@ -30,11 +25,3 @@ Tìm hiểu cách tạo hình mờ văn bản hiệu quả trong Java bằng Asp
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

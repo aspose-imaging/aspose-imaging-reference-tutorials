@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό εικόνων WebP σε .NET: Αλλαγή μεγέθους, περικοπή και περιστροφή με το Aspose.Imaging
 
 ## Εισαγωγή
@@ -219,11 +214,3 @@ using (MemoryStream ms = new MemoryStream())
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας στην επεξεργασία εικόνων με σιγουριά χρησιμοποιώντας το Aspose.Imaging για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

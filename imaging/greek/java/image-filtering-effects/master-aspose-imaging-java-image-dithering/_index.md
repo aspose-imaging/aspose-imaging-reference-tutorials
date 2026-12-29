@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Imaging Java για Dithering εικόνας και διαμορφώσιμες διαδρομές
 
 ### Εισαγωγή
@@ -206,11 +201,3 @@ configExampleImage.save(YOUR_OUTPUT_DIRECTORY + "ProcessedImage_out.bmp");
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε να εξερευνάτε τις δυνατότητες με το Aspose.Imaging για Java σήμερα και βελτιώστε τα έργα επεξεργασίας εικόνας σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

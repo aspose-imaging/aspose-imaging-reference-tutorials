@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titolo: Padroneggiare il disegno di stringhe con allineamenti diversi utilizzando Aspose.Imaging Java
 
 ## Introduzione
@@ -207,11 +202,3 @@ Ora hai le conoscenze necessarie per disegnare stringhe con diversi allineamenti
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Esplora queste risorse per approfondire la tua conoscenza e le tue capacità con Aspose.Imaging per Java. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /fr/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appliquer la binarisation par seuil Otsu avec Aspose.Imaging pour Java
 
 Si vous devez **appliquer le seuil Otsu** à une image dans un projet Java, vous êtes au bon endroit. Dans ce tutoriel, nous parcourrons l’ensemble du flux de travail — chargement d’une image, mise en cache pour un accès rapide, détermination automatique du seuil optimal, puis enregistrement du résultat binaire. À la fin, vous disposerez d’un extrait prêt à l’emploi qui s’intègre parfaitement à n’importe quel pipeline de traitement d’image basé sur Java.
@@ -116,11 +110,3 @@ R : Absolument. Appliquez des filtres (par ex., `filterGaussianBlur`) avant d�
 **Dernière mise à jour :** 2026-01-17  
 **Testé avec :** Aspose.Imaging for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

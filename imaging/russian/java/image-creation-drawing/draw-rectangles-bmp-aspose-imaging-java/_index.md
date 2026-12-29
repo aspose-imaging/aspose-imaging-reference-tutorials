@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как рисовать прямоугольники в файлах BMP с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -185,11 +180,3 @@ The `BmpOptions` класс позволяет вам настраивать р�
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Теперь, когда у вас есть все инструменты и знания, начните экспериментировать с Aspose.Imaging для Java, чтобы раскрыть свой творческий потенциал в обработке изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

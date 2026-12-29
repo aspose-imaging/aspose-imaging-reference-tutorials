@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET में महारत हासिल करना: इमेज मैनिपुलेशन और वॉटरमार्क हटाने के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -170,11 +165,3 @@ File.Delete(Path.Combine(dataDir, "ball.png")); // यदि आवश्यक 
 - **सहयता मंच**: [प्रश्न पूछें](https://forum.aspose.com/c/imaging/14)
 
 इन संसाधनों का पता लगाने से, आपके पास Aspose.Imaging और इसकी क्षमताओं में महारत हासिल करने के लिए एक ठोस आधार होगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

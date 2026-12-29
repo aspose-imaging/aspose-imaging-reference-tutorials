@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować, przyciąć i zapisać obraz DICOM jako BMP przy użyciu Aspose.Imaging dla Java
 
 ## Wstęp
@@ -223,11 +218,3 @@ W tym samouczku przyjrzeliśmy się sposobowi ładowania, przycinania i zapisywa
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony do implementacji przetwarzania obrazu DICOM w Javie przy użyciu Aspose.Imaging. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

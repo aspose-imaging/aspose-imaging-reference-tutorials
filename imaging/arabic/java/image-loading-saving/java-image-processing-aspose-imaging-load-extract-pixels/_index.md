@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور بلغة جافا باستخدام Aspose.Imaging: تحميل واستخراج وحدات البكسل
 
 في عالمنا الرقمي اليوم، يُعدّ التعامل بكفاءة مع الصور أمرًا بالغ الأهمية للمطورين العاملين في تطوير الويب، وتطبيقات الوسائط المتعددة، وتحليل البيانات. سيرشدك هذا البرنامج التعليمي خلال عملية تحميل صورة واستخراج قيم البكسل باستخدام مكتبة Aspose.Imaging القوية في جافا. سواء كنت مطورًا محترفًا أو مبتدئًا، ستتعلم كيفية استخدام Aspose.Imaging في جافا لمعالجة الصور بدقة.
@@ -207,11 +202,3 @@ for (int y = desiredArea.getTop(); y < bottom; ++y) {
 - **يدعم**:انضم إلى المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14) لأي استفسارات أو مناقشات.
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا للتعامل مع مهام معالجة الصور المعقدة في جافا باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

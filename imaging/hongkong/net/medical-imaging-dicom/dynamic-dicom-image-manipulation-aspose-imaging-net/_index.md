@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 進行動態 DICOM 影像處理
 
 ## 介紹
@@ -220,11 +215,3 @@ image.Save(path);
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 本指南將協助您開始使用 Aspose.Imaging for .NET 繪製和處理 DICOM 影像，為建立更複雜的影像處理應用程式奠定基礎。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

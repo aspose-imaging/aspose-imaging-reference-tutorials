@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie binaryzacji obrazu przy użyciu algorytmu progowego Bradleya z Aspose.Imaging dla języka Java
 
 ## Wstęp
@@ -201,11 +196,3 @@ A5: Rozważ optymalizację środowiska Java pod kątem zarządzania pamięcią i
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć swoje projekty przetwarzania obrazu za pomocą Aspose.Imaging for Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

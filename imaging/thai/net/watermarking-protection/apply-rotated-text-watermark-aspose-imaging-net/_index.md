@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ลายน้ำข้อความที่หมุนใน .NET โดยใช้ Aspose.Imaging
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ image.Save(outputDir);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ลองนำขั้นตอนเหล่านี้ไปปฏิบัติแล้วดูว่า Aspose.Imaging จะช่วยปรับปรุงงานการประมวลผลภาพของคุณได้อย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

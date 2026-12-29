@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres képek rajzolása SVG vászonra az Aspose.Imaging .NET használatával
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a projektedben még ma!
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Indulj el az Aspose.Imaging for .NET segítségével még ma, és alakítsd át a képek kezelését az alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

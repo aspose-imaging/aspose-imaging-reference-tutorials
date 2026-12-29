@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений с помощью Aspose.Imaging Java: полное руководство по рисованию фигур
 
 ## Введение
@@ -240,11 +235,3 @@ image.save("YOUR_OUTPUT_DIRECTORY/sample.bmp");
 ---
 
 Благодаря этому подробному руководству вы будете готовы начать рисовать и обрабатывать изображения как профессионал, используя Aspose.Imaging для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

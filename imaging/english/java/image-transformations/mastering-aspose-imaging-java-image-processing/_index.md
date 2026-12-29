@@ -12,11 +12,6 @@ keywords:
 - image transformations in Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load Image Java Using Aspose.Imaging Library
 
 **Unlock the Power of Aspose.Imaging to Load and Identify Various Image Formats Using Java**  
@@ -211,11 +206,3 @@ A: Yes, Aspose offers a free temporary license for evaluation purposes.
 **Last Updated:** 2026-01-19  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

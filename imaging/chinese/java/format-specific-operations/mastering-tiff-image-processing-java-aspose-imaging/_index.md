@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 标题：使用 Aspose.Imaging Java 掌握 TIFF 图像处理
 
 ## 介绍
@@ -248,11 +243,3 @@ try (TiffImage image = (TiffImage) Image.load("YOUR_DOCUMENT_DIRECTORY" + "TestD
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 按照本指南操作，您现在可以将 TIFF 图像处理无缝集成到 Java 应用程序中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

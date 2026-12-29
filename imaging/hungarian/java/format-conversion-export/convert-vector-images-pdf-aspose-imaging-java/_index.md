@@ -62,11 +62,6 @@ url: /hu/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk vektor képeket PDF-be az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -309,12 +304,3 @@ A: Dolgozzon oldalanként, gyorsan szabadítsa fel a `Image` objektumokat, és c
 - [Vektor képek PDF-be konvertálása az Aspose.Imaging for Java‑val: Teljes útmutató](/imaging/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-java/)
 - [Oldal rasterizálás mestersége az Aspose.Imaging Java‑ban: Vektor grafika útmutató](/imaging/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/)
 - [Raster képek PDF-be konvertálása az Aspose.Imaging for Java‑val](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

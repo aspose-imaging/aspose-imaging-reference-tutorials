@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat dan Memvalidasi APNG dengan Aspose.Imaging di .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -205,11 +200,3 @@ Ya, integrasikan Aspose.Imaging ke dalam skrip build Anda untuk memvalidasi APNG
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda telah memperoleh keterampilan untuk mengelola gambar APNG secara efektif dalam aplikasi .NET Anda menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

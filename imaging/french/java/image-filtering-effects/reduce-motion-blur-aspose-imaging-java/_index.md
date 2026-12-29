@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment réduire le flou de mouvement dans les images avec Aspose.Imaging Java
 
 ## Introduction
@@ -240,11 +235,3 @@ Pour une exploration et un soutien plus approfondis, reportez-vous aux ressource
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ce guide complet devrait vous donner les connaissances nécessaires pour réduire efficacement le flou de mouvement dans vos images avec Aspose.Imaging pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

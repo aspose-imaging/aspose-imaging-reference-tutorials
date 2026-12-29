@@ -14,11 +14,6 @@ url: /hu/java/format-conversion-export/convert-png-to-jpegls-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: Az Aspose Imaging Java képkonverzió mestersége: PNG átalakítása JPEG‑LS-re
 
 ## Bevezetés
@@ -244,11 +239,3 @@ Ezzel az átfogó útmutatóval most fel van vértezve a PNG‑ról JPEG‑LS‑
 **Utoljára frissítve:** 2026-04-05  
 **Tesztelve a következővel:** Aspose Imaging 25.5 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

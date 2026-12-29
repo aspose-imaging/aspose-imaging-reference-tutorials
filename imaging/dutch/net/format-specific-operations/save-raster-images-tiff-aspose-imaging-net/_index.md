@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rasterafbeeldingen opslaan als TIFF met Aspose.Imaging .NET met AdobeDeflate-compressie
 
 ## Invoering
@@ -171,11 +166,3 @@ Klaar om deze technieken te implementeren? Probeer ze eens uit in uw projecten e
 - **Gratis proefperiode:** [Probeer het nu](https://releases.aspose.com/imaging/net/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Stel vragen](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

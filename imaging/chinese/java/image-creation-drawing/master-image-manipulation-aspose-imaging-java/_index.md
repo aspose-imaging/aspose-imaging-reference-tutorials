@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 中的图像处理
 
 **介绍**
@@ -210,11 +205,3 @@ try (Image image = Image.load(dataDir + "sampleTiff1.tiff")) {
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 立即使用 Aspose.Imaging 在您的 Java 项目中开始实现这些强大的图像处理技术！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

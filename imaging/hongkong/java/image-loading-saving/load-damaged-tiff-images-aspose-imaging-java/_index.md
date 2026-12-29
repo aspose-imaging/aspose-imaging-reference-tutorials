@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 載入損壞的 TIFF 影像
 
 **介紹**
@@ -158,11 +153,3 @@ try-with-resources 語句確保資源得到有效管理。
 - **支援論壇**：https://forum.aspose.com/c/imaging/14
 
 本指南將為您提供使用 Aspose.Imaging for Java 處理損壞的 TIFF 影像的知識和工具。立即開始嘗試並將這些功能整合到您的應用程式中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

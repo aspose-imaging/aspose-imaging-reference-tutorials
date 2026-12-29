@@ -67,10 +67,6 @@ url: /zh-hant/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspa
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 從 TIFF 建立 GraphicsPath
 
 **介紹**
@@ -299,11 +295,3 @@ A: 僅載入所需的影格，及時釋放物件，並在可能的情況下簡�
 - [學習使用 Aspose.Imaging for Java 建立進階繪圖](/imaging/java/advanced-drawing-graphics/)  
 - [Aspose.Imaging Java：高效載入與儲存 TIFF 影格](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)  
 - [使用 Aspose.Imaging 建立 Bezier 圖像（Java）— 教學](/imaging/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ tags:
 title: Panduan pemrosesan gambar Aspose.Imaging untuk .NET & Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan pemrosesan gambar Aspose.Imaging untuk .NET & Java
 
 Pemrosesan gambar Aspose.Imaging memungkinkan Anda bekerja dengan **lebih dari 120 format gambar**, menerapkan filter canggih, dan menjalankan pekerjaan batch berkecepatan tinggi pada platform .NET dan Java. Baik Anda membangun penampil gambar medis, layanan thumbnail e‑commerce, atau sistem manajemen dokumen yang mengekstrak grafik, panduan ini menunjukkan cara memanfaatkan perpustakaan secara maksimal.
@@ -92,9 +88,8 @@ Tambahkan dependensi Maven atau unduh JAR, letakkan file lisensi pada classpath,
 
 ## Tutorial Aspose.Imaging untuk .NET
 
-{{% alert color="primary" %}}
-Temukan bagaimana Aspose.Imaging untuk .NET dapat mengubah kemampuan pemrosesan gambar Anda. Tutorial kami mencakup segala hal mulai dari manipulasi gambar dasar hingga pemrograman grafik lanjutan, pemrosesan gambar medis (DICOM), dan pemrosesan batch berperforma tinggi. Pelajari cara menerapkan filter canggih, bekerja dengan grafik vektor, mengoptimalkan penggunaan memori, dan membuat aplikasi pengeditan gambar profesional.
-{{% /alert %}}
+> [!NOTE]
+> Temukan bagaimana Aspose.Imaging untuk .NET dapat mengubah kemampuan pemrosesan gambar Anda. Tutorial kami mencakup segala hal mulai dari manipulasi gambar dasar hingga pemrograman grafik lanjutan, pemrosesan gambar medis (DICOM), dan pemrosesan batch berperforma tinggi. Pelajari cara menerapkan filter canggih, bekerja dengan grafik vektor, mengoptimalkan penggunaan memori, dan membuat aplikasi pengeditan gambar profesional.
 
 ### Tutorial pemrosesan gambar .NET penting
 
@@ -129,9 +124,8 @@ Temukan bagaimana Aspose.Imaging untuk .NET dapat mengubah kemampuan pemrosesan 
 
 ## Tutorial Aspose.Imaging untuk Java
 
-{{% alert color="primary" %}}
-Aspose.Imaging untuk Java memberdayakan pengembang untuk mengimplementasikan solusi pemrosesan gambar yang kuat di seluruh aplikasi perusahaan. Tutorial Java kami yang komprehensif menunjukkan cara menangani tugas manipulasi gambar kompleks, mulai dari konversi format dasar hingga alur kerja pemrosesan gambar medis lanjutan. Kuasai teknik profesional untuk peningkatan gambar, penyaringan, kompresi, dan pemrosesan batch sambil mempertahankan kinerja optimal dalam lingkungan multi‑thread.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Imaging untuk Java memberdayakan pengembang untuk mengimplementasikan solusi pemrosesan gambar yang kuat di seluruh aplikasi perusahaan. Tutorial Java kami yang komprehensif menunjukkan cara menangani tugas manipulasi gambar kompleks, mulai dari konversi format dasar hingga alur kerja pemrosesan gambar medis lanjutan. Kuasai teknik profesional untuk peningkatan gambar, penyaringan, kompresi, dan pemrosesan batch sambil mempertahankan kinerja optimal dalam lingkungan multi‑thread.
 
 ### Tutorial pemrosesan gambar Java penting
 
@@ -217,10 +211,3 @@ A: Setiap tutorial di bawah “Batch Processing & Multi‑threading” menyertak
 **Terakhir Diperbarui:** 2026-10-24  
 **Diuji Dengan:** Aspose.Imaging 24.12 for .NET & Java  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

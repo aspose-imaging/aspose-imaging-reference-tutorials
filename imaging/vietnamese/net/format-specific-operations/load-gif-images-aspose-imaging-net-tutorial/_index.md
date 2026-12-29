@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và xử lý ảnh GIF trong .NET bằng Aspose.Imaging: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ A5: Có, nó cung cấp nhiều kỹ thuật tối ưu hóa khác nhau để qu�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Nâng tầm ứng dụng .NET của bạn bằng cách làm chủ xử lý hình ảnh với Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

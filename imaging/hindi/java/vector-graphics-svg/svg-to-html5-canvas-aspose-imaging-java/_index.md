@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java के साथ SVG को HTML5 कैनवास में बदलना: एक डेवलपर गाइड
 
 ## परिचय
@@ -172,11 +167,3 @@ Aspose.Imaging for Java के साथ काम करते समय, इ�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 इस व्यापक गाइड के साथ, आप SVG को HTML5 कैनवास तत्वों में बदलने में Aspose.Imaging for Java की शक्ति का उपयोग करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # प्रभावी छवि प्रसंस्करण के लिए Aspose.Imaging .NET में महारत हासिल करना: लोड, फ़िल्टर और सेव करें
 
 ## परिचय
@@ -167,11 +162,3 @@ Aspose.Imaging का उपयोग विभिन्न वास्तव�
 - **खरीद लाइसेंस**: प्रत्यक्ष खरीद लिंक उपलब्ध है [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: पर उपलब्ध [विज्ञप्ति पृष्ठ](https://releases.aspose.com/imaging/net/) और [अस्थायी लाइसेंस अनुभाग](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**किसी भी प्रश्न के लिए, पर जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

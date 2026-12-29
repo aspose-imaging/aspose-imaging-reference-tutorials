@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handleiding voor het converteren van DICOM-afbeeldingen naar grijstinten met Aspose.Imaging .NET voor medische beeldvorming
 
 Welkom bij onze gedetailleerde tutorial over het converteren van DICOM-beelden naar grijstinten met behulp van de krachtige Aspose.Imaging-bibliotheek in .NET. Deze handleiding helpt u bij het omgaan met veelvoorkomende uitdagingen met medische beeldgegevens, of u nu grote datasets verwerkt of beeldverwerking integreert in een zorgtoepassing.
@@ -151,11 +146,3 @@ Ontdek de extra functies van Aspose.Imaging of integreer andere beeldverwerkings
 - [Gratis proefperiode](https://releases.aspose.com/imaging/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

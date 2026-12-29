@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा इमेज प्रोसेसिंग में महारत हासिल करना: लोड, कैश और क्रॉप
 
 ## परिचय
@@ -193,11 +188,3 @@ Aspose.Imaging for Java के साथ छवियों को लोड क
 - **सहायता:** [एस्पोज इमेजिंग फोरम](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java के साथ उन्नत छवि प्रसंस्करण के लिए अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में नई क्षमता अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

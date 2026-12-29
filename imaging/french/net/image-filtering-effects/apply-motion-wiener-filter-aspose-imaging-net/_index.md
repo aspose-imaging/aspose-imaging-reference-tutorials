@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment appliquer le filtre Motion Wiener avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -155,11 +150,3 @@ Vous avez appris à appliquer le filtre Motion Wiener avec Aspose.Imaging pour .
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise du traitement d'images avec Aspose.Imaging pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

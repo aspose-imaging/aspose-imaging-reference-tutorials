@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по нанесению водяных знаков и защите изображений .NET для Aspose.Imaging
 
 Освойте методы защиты изображений с нашими руководствами по водяным знакам Aspose.Imaging для разработчиков .NET. Эти пошаговые руководства показывают, как добавлять текстовые и графические водяные знаки, внедрять диагональные водяные знаки, создавать защитные подписи и применять различные стратегии водяных знаков. Каждое руководство содержит рабочие примеры кода C# для распространенных сценариев защиты, помогая вам создавать приложения, которые могут эффективно защищать и брендировать контент изображений, сохраняя визуальное качество.
@@ -36,11 +31,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,12 +16,6 @@ url: /id/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memotong Gambar menjadi Persegi Panjang dengan Aspose.Imaging untuk Java
 
 Di dunia digital yang bergerak cepat saat ini, mengetahui **how to crop image** dengan cepat dan dapat diandalkan merupakan kebutuhan utama untuk alur kerja gambar berbasis Java apa pun. Baik Anda memotong foto yang diunggah pengguna untuk layanan web, menghasilkan thumbnail yang konsisten untuk katalog e‑commerce, atau menyiapkan aset untuk kampanye pemasaran, Aspose.Imaging untuk Java menyediakan API yang bersih dan berperforma tinggi untuk menyelesaikan pekerjaan. Dalam tutorial ini kami akan membahas cara memotong persegi panjang dari gambar dan memperluas kanvas gambar—sempurna bagi siapa saja yang ingin menguasai teknik pemrosesan gambar Java.
@@ -137,11 +131,3 @@ Anda kini telah mempelajari **how to crop image** menjadi persegi panjang dan ba
 **Terakhir Diperbarui:** 2026-05-03  
 **Diuji Dengan:** Aspose.Imaging untuk Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

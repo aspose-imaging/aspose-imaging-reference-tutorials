@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-afbeeldingstransformatie-tutorials voor Aspose.Imaging
 
 Onze tutorials over beeldtransformatie bieden gedetailleerde begeleiding bij het bewerken van de geometrie en afmetingen van afbeeldingen met Java. Volg deze praktische handleidingen om te leren hoe u afbeeldingen proportioneel kunt verkleinen, specifieke gebieden kunt bijsnijden, afbeeldingen onder nauwkeurige hoeken kunt roteren en complexe geometrische transformaties kunt implementeren. Deze tutorials bevatten complete Java-codevoorbeelden voor veelvoorkomende transformatiebewerkingen, waarmee u applicaties kunt bouwen die de weergave en afmetingen van afbeeldingen nauwkeurig kunnen regelen.
@@ -81,11 +76,3 @@ Leer hoe u afbeeldingen in Java kunt verkleinen met Aspose.Imaging en de Lanczos
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

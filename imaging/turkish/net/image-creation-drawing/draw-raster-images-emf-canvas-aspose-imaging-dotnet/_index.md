@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak EMF Tuvali Üzerine Raster Görüntü Nasıl Çizilir
 
 ## giriiş
@@ -159,11 +154,3 @@ Birincil sınırlama Aspose.Imaging'in kendisinden ziyade mevcut sistem kaynakla
 
 **5. Aspose.Imaging raster görüntüler için hangi dosya formatlarını destekler?**
 Aspose.Imaging PNG, JPEG, BMP ve TIFF dahil olmak üzere çok çeşitli raster formatlarını destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

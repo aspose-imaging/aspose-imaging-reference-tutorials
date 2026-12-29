@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de filtres de convolution avec Aspose.Imaging .NET : guide complet
 
 ## Introduction
@@ -224,11 +219,3 @@ En suivant ce guide, vous pourrez implémenter efficacement des filtres de convo
 - Expérimentez avec différents noyaux et combinaisons de filtres pour voir leurs effets sur les images.
 - Intégrez ces techniques de filtrage dans des projets ou des applications plus vastes où la manipulation d’images est requise.
 - Explorez les autres fonctionnalités d'Aspose.Imaging, telles que la conversion d'images et l'édition de métadonnées, pour améliorer encore votre boîte à outils.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

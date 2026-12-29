@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging – Első lépések – Oktatóanyagok .NET fejlesztőknek
 
 Kezdje el ismerkedését ezekkel a nélkülözhetetlen Aspose.Imaging oktatóanyagokkal, amelyek végigvezetik Önt a telepítésen, a licencelési konfiguráción és az első képfeldolgozó alkalmazásai létrehozásán .NET-ben. Kezdőknek szóló útmutatóink bemutatják, hogyan állíthatja be fejlesztői környezetét, hogyan inicializálhatja az Aspose.Imaging könyvtárat, és hogyan hajthatja végre az alapvető képfeldolgozási műveleteket. Kövesse ezeket az oktatóanyagokat, hogy gyorsan elsajátítsa az alapokat, és felkészüljön a .NET-alkalmazásaiban végrehajtandó haladóbb képfeldolgozási feladatokra.
@@ -39,11 +34,3 @@ Tanuld meg, hogyan tölthetsz be hatékonyan, gyorsítótárazhatsz és bináris
 - [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน: วิธีโหลดและบันทึกไฟล์ EMF เป็น BMP โดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ A: Enhanced Metafile (EMF) เป็นรูปแบบไฟล์กรา�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 เมื่อทำตามบทช่วยสอนนี้แล้ว คุณจะพร้อมจัดการไฟล์ EMF ได้อย่างมีประสิทธิภาพ และใช้ประโยชน์จากฟีเจอร์อันทรงพลังของ Aspose.Imaging ในโปรเจ็กต์ Java ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

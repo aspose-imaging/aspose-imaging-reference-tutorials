@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Imaging을 사용하여 이미지를 로드하고 저장하는 방법
 
 ## 소개
@@ -198,11 +193,3 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면:
 - **지원 포럼:** 도움을 받고 통찰력을 공유하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14).
 
 이 튜토리얼을 따라 하면 Aspose.Imaging for Java를 활용한 이미지 처리 기술을 습득하게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ इमेज मैनिपुलेशन में महारत हासिल करना: आकृतियाँ बनाने के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -240,11 +235,3 @@ Aspose.Imaging के साथ काम करते समय इष्टत
 ---
 
 इस व्यापक गाइड के साथ, आप Aspose.Imaging for Java का उपयोग करके एक प्रो की तरह चित्र बनाना और उनमें हेरफेर करना शुरू करने के लिए तैयार हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

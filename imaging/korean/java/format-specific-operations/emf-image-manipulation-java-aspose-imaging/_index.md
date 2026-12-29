@@ -46,10 +46,6 @@ url: /ko/java/format-specific-operations/emf-image-manipulation-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Imaging을 사용한 EMF 이미지 조작 마스터하기
 
 ## 소개
@@ -265,11 +261,3 @@ A: 물론입니다 – 이 라이브러리는 JPEG, TIFF, BMP, WebP 등을 포�
 - [이미지 조작 라이브러리 Java – Aspose.Imaging을 사용한 이미지 확대 및 자르기](/imaging/java/document-conversion-and-processing/image-expansion-and-cropping/)
 - [java 이미지 변환 라이브러리 – JPEG를 CMYK/YCCK로 변환하고 Aspose.Imaging Java로 PNG 저장](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Java에서 Aspose.Imaging 라이브러리를 사용한 효율적인 WebP 이미지 처리](/imaging/java/format-specific-operations/java-webp-image-processing-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

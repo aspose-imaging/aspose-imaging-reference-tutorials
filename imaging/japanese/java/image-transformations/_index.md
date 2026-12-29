@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging の Java 画像変換チュートリアル
 
 画像変換チュートリアルでは、Javaで画像の形状と寸法を操作するための詳細なガイダンスを提供しています。これらの実践的なガイドに従って、画像の縦横比を維持したままサイズを変更したり、特定の領域を切り抜いたり、正確な角度で画像を回転したり、複雑な幾何学的変換を実装したりする方法を学びましょう。これらのチュートリアルには、一般的な変換操作の完全なJavaコードサンプルが含まれており、画像の外観と寸法を正確に制御できるアプリケーションの構築に役立ちます。
@@ -81,11 +76,3 @@ Aspose.ImagingとLanczos法を用いてJavaで画像のサイズを変更し、�
 - [Aspose.Imagingフォーラム](https://forum.aspose.com/c/imaging)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

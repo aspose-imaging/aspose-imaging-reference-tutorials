@@ -12,11 +12,6 @@ url: /it/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come modificare il colore di sfondo PNG e regolare la luminosità con Aspose.Imaging Java
 
 Scopri come migliorare la qualità delle immagini attraverso la regolazione di colore e luminosità utilizzando i nostri tutorial completi su Aspose.Imaging Java. In questa guida **cambierai il colore di sfondo PNG** imparando anche a regolare luminosità, contrasto e valori gamma in modo programmatico. Ogni tutorial fornisce esempi pratici di codice Java per scenari comuni di miglioramento, aiutandoti a creare applicazioni più efficaci che possono migliorare la qualità visiva e l'appeal delle immagini.
@@ -83,11 +78,3 @@ A: La libreria supporta Java 8 e versioni successive.
 **Ultimo aggiornamento:** 2026-04-22  
 **Testato con:** Aspose.Imaging per Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

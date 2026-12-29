@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra flertrådad DJVU-bildbehandling med Aspose.Imaging .NET
 
 ## Introduktion
@@ -192,11 +187,3 @@ Genom att implementera flertrådad DJVU-bearbetning med Aspose.Imaging .NET kan 
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) 
 
 Ge dig ut på din resa mot effektiv bildbehandling med Aspose.Imaging och lås upp den fulla potentialen hos flertrådad DJVU-bildbehandling i .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

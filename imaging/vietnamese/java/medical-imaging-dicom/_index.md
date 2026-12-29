@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về Java Medical Imaging và DICOM Processing cho Aspose.Imaging
 
 Hướng dẫn về hình ảnh y khoa của chúng tôi sẽ chỉ cho bạn cách xử lý các tệp DICOM bằng Aspose.Imaging trong Java. Những hướng dẫn chuyên biệt này sẽ hướng dẫn bạn cách điều chỉnh hình ảnh y khoa, thao tác thẻ DICOM, kỹ thuật nén và chuyển đổi định dạng dành riêng cho quy trình làm việc hình ảnh y khoa. Mỗi hướng dẫn đều bao gồm các ví dụ mã Java chi tiết cho các tình huống hình ảnh y khoa, giúp bạn xây dựng các ứng dụng chăm sóc sức khỏe có thể xử lý và quản lý dữ liệu hình ảnh y khoa hiệu quả trong khi vẫn duy trì chất lượng chẩn đoán.
@@ -90,11 +85,3 @@ Tìm hiểu cách tải, xoay và lưu ảnh DICOM hiệu quả bằng Aspose.Im
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

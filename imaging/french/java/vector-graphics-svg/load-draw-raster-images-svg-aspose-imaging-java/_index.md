@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et dessiner une image raster sur un canevas SVG avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -190,11 +185,3 @@ Dans ce tutoriel, nous avons exploré comment charger et dessiner une image rast
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide, vous serez désormais bien équipé pour intégrer des images raster dans des canevas SVG avec Aspose.Imaging pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

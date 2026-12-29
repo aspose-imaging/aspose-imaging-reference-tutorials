@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像処理と強化
 
 ## 導入 
@@ -124,11 +118,3 @@ Aspose.Imaging for Javaを使って画像の明るさを調整する方法を学
 Aspose.Imaging for Java を使用して DICOM 画像にフィルターを適用する方法を学びましょう。医療画像を簡単に強化できます。
 ### [画像の二値化](./bradleys-adaptive-threshold-binarization/)
 Aspose.Imaging for Javaで画像の2値化を学習しましょう。DICOM画像を簡単に変換できます。コード例を使ったステップバイステップのガイドをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

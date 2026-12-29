@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek átméretezése Java-ban az Aspose.Imaging és a Lanczos-módszer használatával
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Készen állsz arra, hogy a gyakorlatban is alkalmazd a képességeidet? Próbá
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Kezdje magabiztosan a képfeldolgozási folyamatot az Aspose.Imaging for Java és a hatékony Lanczos újramintavételezési módszerének használatával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

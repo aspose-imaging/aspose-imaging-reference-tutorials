@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 将光栅图像加载并绘制到 SVG 画布上
 
 ## 介绍
@@ -190,11 +185,3 @@ try (SvgImage resultImage = graphics.endRecording()) {
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 按照本指南操作，您现在应该能够使用 Aspose.Imaging for Java 将光栅图像集成到 SVG 画布中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

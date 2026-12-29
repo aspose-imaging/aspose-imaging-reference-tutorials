@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG fájlok TIFF fájlokká konvertálása Alpha Channel használatával az Aspose.Imaging for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -145,11 +140,3 @@ V5: További népszerű lehetőségek közé tartozik az ImageSharp és a SkiaSh
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/imaging/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

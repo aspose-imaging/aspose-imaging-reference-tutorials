@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके TIFF छवियों को कैसे लोड और संपीड़ित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -166,11 +161,3 @@ A5: हाँ, Aspose.Imaging JPEG, PNG, BMP, GIF, और अधिक सहि
 - **मुफ्त परीक्षण**: यहां से डाउनलोड करके सुविधाओं का परीक्षण करें [विज्ञप्ति](https://releases.aspose.com/imaging/net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए अनुरोध करें [Aspose लाइसेंसिंग](https://purchase.aspose.com/temporary-license/).
 - **समर्थन और समुदाय**: चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

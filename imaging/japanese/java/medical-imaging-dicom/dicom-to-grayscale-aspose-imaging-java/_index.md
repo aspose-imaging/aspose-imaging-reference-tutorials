@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用して DICOM 画像をグレースケールに変換する
 
 ## 導入
@@ -157,11 +152,3 @@ Aspose.Imaging Java を使った DICOM 画像のグレースケール化は、�
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging Java の旅に乗り出し、Java での画像処理の広大な可能性を探求しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

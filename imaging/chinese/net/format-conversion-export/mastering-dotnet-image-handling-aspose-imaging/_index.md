@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 中的图像处理：加载和保存指南
 
 ## 介绍
@@ -173,11 +168,3 @@ string inputImagePath = Path.Combine(dataDir, "aspose-logo.jpg");
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 按照本指南操作，您现在可以自信地使用 Aspose.Imaging for .NET 进行 .NET 图像处理了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

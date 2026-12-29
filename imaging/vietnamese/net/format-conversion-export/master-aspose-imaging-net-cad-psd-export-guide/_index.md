@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Hướng dẫn chuyển đổi CAD sang PSD
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ Với hướng dẫn này, bạn đã thành thạo việc tải và xuất các
 - **Mua & Dùng thử miễn phí**Truy cập phiên bản dùng thử hoặc mua giấy phép qua [Mua Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/imaging/net/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

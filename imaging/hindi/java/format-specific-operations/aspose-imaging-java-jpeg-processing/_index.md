@@ -78,10 +78,6 @@ url: /hi/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java के साथ इमेज प्रोसेसिंग में महारत: JPEG लोड करना और सेव करना
 
 ## परिचय
@@ -290,10 +286,3 @@ A: संस्करण 25.5 से शुरू होकर, Aspose.Imaging
 - [Aspose.Imaging के साथ Java में इमेज हैंडलिंग में महारत: लोड, रिसाइज़, कैश, और सेव](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)  
 - [Aspose.Imaging के साथ Java में इफ़िशिएंट इमेज प्रोसेसिंग: लोड, फ़िल्टर, सेव](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)  
 - [Aspose.Imaging Java: WebP इमेज फ्रेम्स को लोड और सेव करने का ट्यूटोरियल](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

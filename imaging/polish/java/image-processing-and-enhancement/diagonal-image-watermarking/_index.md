@@ -10,12 +10,6 @@ url: /pl/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać znak wodny – Przerywany znak wodny po przekątnej (Java)
 
 Jeśli chcesz **dodać znak wodny** do swoich zdjęć w stylowej położeniu po przekątnej, Aspose.Imaging for Java robi to bezproblemowo. W tym samouczku krok po kroku pokażemy, jak dodać tekstowy znak wodny obrócony o 45 stopni do obrazu JPG (lub dowolnego obsługiwanego). Nie musisz być mistrzem Javy – każdy fragment jest wyjaśniony prostym językiem, dzięki czemu możesz odtworzyć wynik w kilka minut.
@@ -174,11 +168,3 @@ Po otwarciu `AddDiagonalWatermarkToImage_out.jpg` zobaczysz czerwony, półprzez
 **Ostatnia aktualizacja:** 2026-01-09  
 **Testowano z:** Aspose.Imaging for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

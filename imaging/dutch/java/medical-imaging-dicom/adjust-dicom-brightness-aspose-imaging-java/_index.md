@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking onder de knie krijgen: DICOM-helderheid aanpassen met Aspose.Imaging voor Java
 
 ## Invoering
@@ -186,11 +181,3 @@ Klaar om deze oplossing te implementeren? Duik nu in de code!
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Omarm de kracht van Aspose.Imaging voor Java en verhoog uw beeldverwerkingstaken met gemak en precisie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

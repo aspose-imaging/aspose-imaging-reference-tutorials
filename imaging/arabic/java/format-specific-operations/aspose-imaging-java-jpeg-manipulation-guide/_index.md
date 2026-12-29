@@ -77,11 +77,6 @@ url: /ar/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء jpeg باستخدام Aspose.Imaging للـ Java
 
 ## مقدمة
@@ -235,16 +230,7 @@ Download the latest version from [إصدارات Aspose.Imaging للـ Java](htt
 **تم الاختبار مع:** Aspose.Imaging 24.10 للـ Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 - [معالجة JPEG بكفاءة في Java باستخدام Aspose.Imaging: التحميل، الحفظ، والتحسين](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [دليل شامل لمعالجة الصور في Java باستخدام Aspose.Imaging للـ Java](/imaging/java/)
 - [إتقان معالجة الصور في Java باستخدام Aspose.Imaging: دليل تفصيلي](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

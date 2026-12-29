@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM Görüntülerini Aspose.Imaging Java Kullanarak Gri Tonlamalıya Dönüştürme
 
 ## giriiş
@@ -157,11 +152,3 @@ Daha fazla okuma ve destek için:
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging Java ile yolculuğunuza başlayın ve Java'da görüntü işleme alanının geniş potansiyelini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

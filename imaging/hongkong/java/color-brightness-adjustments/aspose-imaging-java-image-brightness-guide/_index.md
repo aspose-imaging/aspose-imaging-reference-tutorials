@@ -43,10 +43,6 @@ url: /zh-hant/java/color-brightness-adjustments/aspose-imaging-java-image-bright
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 調整亮度
 
 ## 簡介
@@ -262,11 +258,3 @@ A: 忘記設定 `BitsPerSample` 或使用不支援的 `Photometric` 會導致執
 - [在 Java 中使用 Aspose.Imaging 高效載入與儲存 TIFF 影像](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [Java 影像處理與 Aspose.Imaging：載入、增強與儲存影像](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Java 影像處理與 Aspose.Imaging：載入、快取與裁切](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

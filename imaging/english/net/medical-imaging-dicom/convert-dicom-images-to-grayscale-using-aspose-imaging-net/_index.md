@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide to Converting DICOM Images to Grayscale Using Aspose.Imaging .NET for Medical Imaging
 
 Welcome to our detailed tutorial on converting DICOM images to grayscale using the powerful Aspose.Imaging library in .NET. This guide will help you navigate common challenges associated with medical imaging data, whether you're handling large datasets or integrating image processing into a healthcare application.
@@ -156,11 +151,3 @@ Explore additional features of Aspose.Imaging or integrate other image processin
 - [Free Trial](https://releases.aspose.com/imaging/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

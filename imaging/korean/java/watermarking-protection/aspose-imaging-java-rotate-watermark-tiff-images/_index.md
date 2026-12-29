@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 마스터 이미지 조작: Aspose.Imaging Java를 사용하여 워터마크 회전 및 추가
 
 ## 소개
@@ -261,11 +256,3 @@ A5: Aspose.Imaging의 옵션을 활용하여 작업 중 메모리 사용량을 �
 - **지원 포럼:** [Aspose.Imaging 지원](https://forum.aspose.com/c/imaging/14)
 
 이 튜토리얼이 Aspose.Imaging for Java를 사용하여 이미지 처리 작업을 향상시키는 데 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

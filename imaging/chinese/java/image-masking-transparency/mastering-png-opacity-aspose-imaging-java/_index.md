@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握图像透明度：实现 Aspose.Imaging Java 以显示 PNG 不透明度
 
 ## 介绍
@@ -180,11 +175,3 @@ if (opacity == 0) {
 - **支持**：参与讨论并提出问题 [Aspose 论坛](https://forum。aspose.com/c/imaging/10).
 
 有了这份全面的指南，您现在就可以使用 Aspose.Imaging 掌握 Java 中的图像透明度了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Imaging Java: Menggambar Elips dengan Garis Bertitik dan Berkelanjutan
 
 ## Perkenalan
@@ -209,11 +204,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggambar elips denga
 - **Mendukung**: https://forum.aspose.com/c/imaging/14
 
 Kami harap tutorial ini bermanfaat bagi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

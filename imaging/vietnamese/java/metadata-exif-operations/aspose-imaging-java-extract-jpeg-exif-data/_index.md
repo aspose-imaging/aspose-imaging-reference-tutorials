@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và trích xuất dữ liệu JPEG EXIF bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -222,11 +217,3 @@ A5: Diễn đàn cộng đồng Aspose là nơi tuyệt vời để tìm kiếm 
 - **Dùng thử miễn phí**: Kiểm tra các tính năng của Aspose.Imaging với bản dùng thử miễn phí có sẵn tại [Tải xuống Aspose](https://releases.aspose.com/imaging/java/)
 - **Giấy phép tạm thời**: Nộp đơn xin quyền truy cập mở rộng qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia cộng đồng trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

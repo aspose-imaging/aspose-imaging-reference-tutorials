@@ -62,11 +62,6 @@ url: /de/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Beherrschung von Aspose.Imaging Java zum Konvertieren von WebP zu PDF
 
 ## Einleitung
@@ -274,12 +269,3 @@ Falls Sie Hilfe benötigen, besuchen Sie das [Aspose Support Forum](https://foru
 
 - [Convert WebP to GIF in Java with Aspose.Imaging: Step‑By‑Step Guide](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [Convert PNG to PDF in Java with Aspose.Imaging: A Complete Guide](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

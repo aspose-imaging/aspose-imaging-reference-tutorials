@@ -11,11 +11,6 @@ url: /hi/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG बैकग्राउंड रंग बदलें और ब्राइटनेस समायोजित करें Aspose.Imaging Java के साथ
 
 हमारे व्यापक Aspose.Imaging Java ट्यूटोरियल्स का उपयोग करके रंग और ब्राइटनेस समायोजन के माध्यम से इमेज क्वालिटी को कैसे बढ़ाया जाए, जानें। इस गाइड में आप **change PNG background color** करेंगे तथा प्रोग्रामेटिक रूप से ब्राइटनेस, कॉन्ट्रास्ट और गामा वैल्यूज़ को समायोजित करना सीखेंगे। प्रत्येक ट्यूटोरियल सामान्य एन्हांसमेंट परिदृश्यों के लिए व्यावहारिक Java कोड उदाहरण प्रदान करता है, जिससे आप अधिक प्रभावी एप्लिकेशन बना सकते हैं जो इमेज क्वालिटी और दृश्य आकर्षण को सुधारते हैं।
@@ -84,11 +79,3 @@ Aspose.Imaging for Java का उपयोग करके इमेज ब्�
 **अंतिम अपडेट:** 2026-04-22  
 **परीक्षित संस्करण:** Aspose.Imaging for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

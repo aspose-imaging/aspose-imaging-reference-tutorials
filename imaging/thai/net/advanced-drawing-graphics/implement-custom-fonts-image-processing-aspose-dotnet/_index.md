@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ไดเร็กทอรีแบบอักษรที่กำหนดเองและการประมวลผลภาพด้วย Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ image.Save(outputFileName);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 เราหวังว่าบทช่วยสอนนี้จะทำให้คุณได้รับข้อมูลเชิงลึกอันมีค่าเกี่ยวกับการใช้ Aspose.Imaging สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

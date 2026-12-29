@@ -68,10 +68,6 @@ url: /zh-hant/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging 的 Java 平行影像處理
 
 Processing thousands of images one after another quickly becomes a bottleneck in modern Java applications. **Parallel image processing java** spreads the workload across all available CPU cores, cutting execution time dramatically while keeping memory usage predictable. In this tutorial you’ll see how Aspose.Imaging for Java makes batch handling, scaling, and performance tuning straightforward, and you’ll walk through a complete, production‑ready workflow.
@@ -110,16 +106,16 @@ Scaling an image workflow requires more than threading; you must reduce I/O and 
 
 ## 可用教學
 
-### [使用 Aspose.Imaging for Java 批次處理 TIFF 檔案 - 教學]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [使用 Aspose.Imaging for Java 批次處理 TIFF 檔案 - 教學](./batch-process-export-tiff-aspose-imaging-java/)
 Learn how to efficiently batch process and export TIFF images using Aspose.Imaging in Java. Streamline your image processing workflow.
 
-### [掌握使用 Aspose.Imaging 的 Java 影像管理：批次與多執行緒]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [掌握使用 Aspose.Imaging 的 Java 影像管理：批次與多執行緒](./aspose-imaging-java-image-management/)
 Learn how to efficiently load, save, and delete images using Aspose.Imaging for Java. Enhance your Java applications with powerful image management techniques.
 
-### [使用 Aspose.Imaging 的 Java 平行影像處理：多執行緒與批次處理]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [使用 Aspose.Imaging 的 Java 平行影像處理：多執行緒與批次處理](./parallel-image-processing-aspose-imaging-java/)
 Learn how to enhance image processing efficiency using Aspose.Imaging and ExecutorService for parallel tasks in Java. Boost productivity with multithreading techniques.
 
-### [使用 Aspose.Imaging 的 Java 同步串流存取：完整指南]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [使用 Aspose.Imaging 的 Java 同步串流存取：完整指南](./implement-synchronized-stream-access-aspose-imaging-java/)
 Learn how to implement synchronized stream access using Aspose.Imaging for Java. Ensure thread-safe operations and enhance performance in your multi-threaded applications.
 
 ## 其他資源
@@ -152,14 +148,6 @@ Learn how to implement synchronized stream access using Aspose.Imaging for Java.
 **測試環境：** Aspose.Imaging 24.12 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -183,11 +171,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Java 影像處理教學 - 使用 Aspose.Imaging for Java 的多執行緒影像匯出](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [使用 Aspose.Imaging 的 Java 影像處理：高效載入與擷取像素](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [精通 Aspose.Imaging for Java：影像處理技術與最佳化](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดการเส้นทางกราฟิกจากภาพ TIFF โดยใช้ Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ A: แม้ว่าจะมีไลบรารีอื่นๆ อยู�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Imaging สำหรับ .NET วันนี้ และปลดล็อกความเป็นไปได้ใหม่ๆ ในการประมวลผลภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

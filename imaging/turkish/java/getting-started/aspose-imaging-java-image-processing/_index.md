@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile Görüntü İşlemede Ustalaşma: Raster Görüntüleri Yükleme ve Titreşimlendirme
 
 ## giriiş
@@ -195,11 +190,3 @@ Görüntü işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız
 - **Ücretsiz Deneme**: Özellikleri keşfetmek için ücretsiz denemeyle başlayın [Aspose İndirmeleri](https://releases.aspose.com/imaging/java/).
 - **Geçici Lisans**: Genişletilmiş test için geçici bir lisans talep edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

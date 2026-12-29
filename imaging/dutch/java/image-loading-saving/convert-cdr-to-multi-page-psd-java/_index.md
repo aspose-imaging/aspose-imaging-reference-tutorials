@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een CDR-afbeelding laden en opslaan als een PSD met meerdere pagina's met Aspose.Imaging voor Java
 
 ## Invoering
@@ -209,11 +204,3 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.Imaging voor Java kunt gebrui
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u goed toegerust om CDR-images te laden en te converteren in uw Java-applicaties met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

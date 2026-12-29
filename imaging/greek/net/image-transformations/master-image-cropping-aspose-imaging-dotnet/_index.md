@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Croping σε .NET με Aspose.Imaging
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ A5: Οι εργασίες περιλαμβάνουν αλλαγή μεγέθου
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δοκιμή μέσω [εδώ](https://releases.aspose.com/imaging/net/).
 - **Προσωρινή Άδεια:** Ζητήστε ένα για εκτεταμένες δοκιμές μέσω [αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Γίνετε μέλος του φόρουμ της κοινότητας στη διεύθυνση [Υποστήριξη Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

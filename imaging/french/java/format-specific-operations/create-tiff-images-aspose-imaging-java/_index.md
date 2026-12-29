@@ -66,10 +66,6 @@ url: /fr/java/format-specific-operations/create-tiff-images-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un TIFF en Java avec Aspose.Imaging
 
 ## Introduction
@@ -284,11 +280,3 @@ Vous disposez maintenant d’un guide complet, prêt pour la production, pour **
 - [Master TIFF Image Processing in Java with Aspose.Imaging](/imaging/java/image-loading-saving/load-save-tiff-images-aspose-imaging-java/)
 - [Advanced TIFF Image Processing in Java with Aspose.Imaging](/imaging/java/format-specific-operations/mastering-tiff-image-processing-java-aspose-imaging/)
 - [Java Image Processing with Aspose.Imaging: Loading, Enhancing & Saving Images](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

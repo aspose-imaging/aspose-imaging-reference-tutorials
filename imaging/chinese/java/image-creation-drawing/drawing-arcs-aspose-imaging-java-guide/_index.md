@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 创建令人惊叹的位图图像：轻松绘制圆弧
 
 ## 介绍
@@ -195,11 +190,3 @@ Aspose.Imaging Java 是一个强大的图像处理和操作库，非常适合创
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 探索这些资源，加深您的理解，并在您的项目中扩展 Aspose.Imaging Java 的功能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

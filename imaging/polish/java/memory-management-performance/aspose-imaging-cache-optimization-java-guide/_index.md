@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja pamięci podręcznej Aspose.Imaging w Javie: kompleksowy przewodnik
 
 ## Wstęp
@@ -236,11 +231,3 @@ Gotowy do wdrożenia tych rozwiązań? Spróbuj zoptymalizować ustawienia pami�
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony, aby skutecznie optymalizować Aspose.Imaging Cache w Javie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

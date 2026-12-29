@@ -79,10 +79,6 @@ url: /id/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai pemrosesan gambar dengan Aspose.Imaging Java: memuat dan menyimpan JPEG
 
 ## Pendahuluan
@@ -291,10 +287,3 @@ Anda kini memiliki alur kerja lengkap dan siap produksi untuk **cara mengompres 
 - [Menguasai Penanganan Gambar di Java dengan Aspose.Imaging: Memuat, Mengubah Ukuran, Cache, dan Simpan](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Pemrosesan Gambar Efisien di Java dengan Aspose.Imaging: Memuat, Filter, Simpan](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Aspose.Imaging Java: Tutorial Memuat dan Menyimpan Frame Gambar WebP](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

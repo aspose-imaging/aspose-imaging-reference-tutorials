@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 DjVu 페이지를 BMP로 로드하고 내보내는 방법 - 완전한 가이드
 
 ### 소개
@@ -171,11 +166,3 @@ Aspose.Imaging을 사용할 때 성능을 최적화하세요.
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 DjVu 파일 처리를 위한 Aspose.Imaging .NET에 대한 이해와 활용 능력을 향상시켜 줄 다음 자료들을 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

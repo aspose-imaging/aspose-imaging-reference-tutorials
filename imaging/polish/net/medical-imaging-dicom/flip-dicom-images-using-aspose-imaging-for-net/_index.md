@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odwracać obrazy DICOM za pomocą Aspose.Imaging dla .NET w aplikacjach do obrazowania medycznego
 
 ## Wstęp
@@ -87,11 +82,3 @@ Otwórz plik DICOM za pomocą `FileStream` ze wskazanego katalogu.
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

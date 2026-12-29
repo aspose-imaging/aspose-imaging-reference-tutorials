@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazu w Javie z Aspose.Imaging
 
 **Efektywne ładowanie i filtrowanie obrazów przy użyciu Aspose.Imaging dla Java**
@@ -173,11 +168,3 @@ Gotowy, aby przenieść przetwarzanie obrazu na wyższy poziom? Spróbuj wdroży
 - **Forum wsparcia:** [Zadaj pytania](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do obsługi zadań przetwarzania obrazu z łatwością przy użyciu Aspose.Imaging dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmanipuláció elsajátítása Java-ban az Aspose.Imaging segítségével: Ellipszisek rajzolása BMP-opciók használatával
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Következő lépésként érdemes lehet megfontolni a könyvtár által biztosí
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az Aspose.Imaging kihasználásával robusztus képmanipulációs funkciókkal emelheted Java alkalmazásaid színvonalát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图元文件和矢量图像处理
 
 ## 介绍
@@ -63,11 +57,3 @@ Aspose.Imaging for Java 让您轻松将图像转换为 PDF。按照我们的分�
 学习如何使用 Aspose.Imaging for Java 将 SVG 转换为 EMF。轻松保持图像质量和可扩展性。
 ### [同步图像中的根属性](./synchronize-root-property-in-images/)
 了解如何使用 Aspose.Imaging for Java 同步图像中的根属性。本分步指南将帮助您确保线程安全的图像处理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

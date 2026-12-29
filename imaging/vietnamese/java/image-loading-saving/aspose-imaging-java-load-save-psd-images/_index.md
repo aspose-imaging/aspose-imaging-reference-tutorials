@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và lưu hình ảnh dưới dạng PSD bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ Bạn đã sẵn sàng triển khai giải pháp mạnh mẽ này chưa? Hãy kh
 - **Diễn đàn hỗ trợ:** [Nhận sự giúp đỡ từ cộng đồng](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tích hợp các khả năng xử lý hình ảnh mạnh mẽ vào các ứng dụng Java của mình bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ url: /zh-hant/net/animation-multi-frame-images/create-multi-frame-tiff-images-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何將 JPEG 轉換為 TIFF 並使用 Aspose.Imaging for .NET 建立多畫格 TIFF 影像
 
 ## 介紹
@@ -259,14 +254,6 @@ A: 將 `TiffCompressions.CcittFax3` 改為 `TiffCompressions.Lzw` 或 `TiffCompr
 - 嘗試其他壓縮類型與色深設定。  
 - 探索 Aspose.Imaging 的其他功能，例如中繼資料處理或 PDF 轉換。  
 - 參考 [官方文件](https://reference.aspose.com/imaging/net/) 以取得更深入的資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Основная замена шрифтов в метафайлах с использованием Aspose.Imaging для .NET: подробное руководство
 
 ## Введение
@@ -200,11 +195,3 @@ A1: Используйте блоки try-catch вокруг `Image.Load` мет
 
 **В2: Могу ли я использовать другие шрифты, кроме «Comic Sans MS», для замены отсутствующих шрифтов?**
 A2: Да, вы можете установить любой установленный шрифт в качестве резервного шрифта по умолчанию, изменив `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

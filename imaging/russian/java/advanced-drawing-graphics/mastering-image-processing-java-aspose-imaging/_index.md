@@ -69,10 +69,6 @@ url: /ru/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка изображения java с Aspose.Imaging – расширенное руководство
 
 ## Введение
@@ -248,12 +244,3 @@ Aspose.Imaging поддерживает **более 50 входных и вых
 - [Эффективная обработка изображений в Java с Aspose.Imaging: загрузка, фильтрация, сохранение](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Оптимизация изображений Java с Aspose.Imaging: загрузка, изменение размера, кэширование, сохранение](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Продвинутая манипуляция изображениями Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

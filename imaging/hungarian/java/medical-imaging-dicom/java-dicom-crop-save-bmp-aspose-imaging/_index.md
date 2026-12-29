@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM kép betöltése, vágása és mentése BMP formátumban az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -223,11 +218,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet DICOM képeket betöl
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezzel az átfogó útmutatóval most már felkészülhetsz a DICOM képfeldolgozás Java nyelven történő megvalósítására az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

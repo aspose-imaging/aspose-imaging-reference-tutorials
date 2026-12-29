@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh với Aspose.Imaging .NET: Tải và xuất hình ảnh sang WebP
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Hãy cân nhắc các định dạng như JPEG 2000 hoặc AVIF nếu cần kh�
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bắt đầu hành trình xử lý hình ảnh của bạn một cách tự tin bằng cách sử dụng Aspose.Imaging .NET và khám phá những khả năng vô tận trong hình ảnh kỹ thuật số.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

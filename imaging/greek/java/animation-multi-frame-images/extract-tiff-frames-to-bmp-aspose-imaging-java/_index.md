@@ -49,10 +49,6 @@ url: /el/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτώντας τον έλεγχο της εξαγωγής πλαισίων TIFF σε μορφή BMP με χρήση του Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -222,10 +218,3 @@ A: Απόλυτα. Τυλίξτε το απόσπασμα σε βρόχο που
 - [Μετατροπή Multi-Frame TIFF σε JPEG με Aspose.Imaging για Java - Πλήρης Οδηγός](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Διαίρεση Πλαισίων Multi Page TIFF με Aspose.Imaging για Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Επεξεργασία multi frame tiff σε Java χρησιμοποιώντας Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Imaging을 사용하여 SVG 캔버스에 래스터 이미지를 로드하고 그리는 방법
 
 ## 소개
@@ -190,11 +185,3 @@ Aspose.Imaging을 사용하여 Java에서 이미지 처리 작업을 수행하�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따라 하면 이제 Aspose.Imaging for Java를 사용하여 래스터 이미지를 SVG 캔버스에 통합하는 방법을 익힐 수 있을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

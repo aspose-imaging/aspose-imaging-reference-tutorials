@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용하여 Wiener 필터를 사용하여 컬러 이미지 향상
 
 컬러 이미지의 품질을 향상시키고 노이즈를 줄이고 싶다면 Aspose.Imaging for Java가 정답입니다. 이 단계별 튜토리얼에서는 컬러 이미지에 위너 필터를 적용하는 과정을 안내해 드립니다. 위너 필터링은 이미지 품질을 크게 향상시킬 수 있는 강력한 기술입니다. 시작해 볼까요?
@@ -111,11 +105,3 @@ A4: Aspose.Imaging for Java를 사용하는 동안 질문이 있거나 문제가
 ### 질문 5: Aspose.Imaging을 상업적 목적으로 사용할 수 있나요?
 
 A5: 네, Aspose.Imaging for Java를 상업용 프로젝트에 사용할 수 있습니다. 라이선스를 받으려면 다음 웹사이트를 방문하세요. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

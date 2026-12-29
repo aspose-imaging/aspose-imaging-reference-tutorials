@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでDjVu画像変換をマスターする：Aspose.Imagingの使用ガイド
 
 ## 導入
@@ -209,11 +204,3 @@ A5: 訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/imagi
 - **購入：** フルアクセスとサポートを受けるにはライセンスを購入してください [ここ](https://purchase。aspose.com/buy).
 - **無料トライアル:** 無料トライアルで機能をテストしましょう [ここ](https://releases。aspose.com/imaging/java/).
 - **一時ライセンス:** 一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

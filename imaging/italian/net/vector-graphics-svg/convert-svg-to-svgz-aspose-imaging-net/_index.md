@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire SVG in SVGZ utilizzando Aspose.Imaging per .NET: una guida completa
 
 ## Introduzione
@@ -152,11 +147,3 @@ Hai imparato a convertire un file SVG in un formato SVGZ compresso utilizzando A
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Intraprendi il tuo viaggio con Aspose.Imaging per .NET ed esplora subito il potenziale della grafica vettoriale ottimizzata!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

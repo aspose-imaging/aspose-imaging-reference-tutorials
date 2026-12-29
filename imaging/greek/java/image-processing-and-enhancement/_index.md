@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία και Βελτίωση Εικόνας
 
 ## Εισαγωγή 
@@ -124,11 +118,3 @@
 Μάθετε πώς να εφαρμόζετε φίλτρα σε εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging για Java. Βελτιώστε την ιατρική απεικόνιση με ευκολία.
 ### [Δυαδοποίηση εικόνας](./bradleys-adaptive-threshold-binarization/)
 Μάθετε δυαδοποίηση εικόνων με το Aspose.Imaging για Java. Μετασχηματίστε εύκολα εικόνες DICOM. Εξερευνήστε έναν οδηγό βήμα προς βήμα με παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

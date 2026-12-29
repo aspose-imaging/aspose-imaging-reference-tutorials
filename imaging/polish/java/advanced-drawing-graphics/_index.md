@@ -50,10 +50,6 @@ url: /pl/java/advanced-drawing-graphics/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek przetwarzania obrazów w Javie – zaawansowane rysowanie i grafika z Aspose.Imaging
 
 Aspose.Imaging for Java to kompleksowa biblioteka do przetwarzania obrazów, obsługująca **50+** formatów rastrowych i wektorowych oraz zapewniająca wysokowydajny natywny silnik renderujący. W tym **samouczku przetwarzania obrazów w Javie** dowiesz się, jak tworzyć zaawansowane rysunki wektorowe, manipulować ścieżkami graficznymi i kontrolować rozmiar płótna dla perfekcyjnego wyniku piksel po pikselu. Niezależnie od tego, czy budujesz silnik raportowy, własny edytor grafiki, czy generujesz zasoby PNG w locie, poniższe techniki dają pełną kontrolę nad każdym pikselem.
@@ -78,28 +74,28 @@ Aspose.Imaging dostarcza **wysokowydajny, wieloformatowy silnik rysujący**, kt�
 
 ## Dostępne samouczki
 
-### [Zaawansowana manipulacja obrazami w Javie z Aspose.Imaging: wymiary i przezroczystość]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Zaawansowana manipulacja obrazami w Javie z Aspose.Imaging: wymiary i przezroczystość](master-image-manipulation-aspose-imaging-java/)
 Naucz się mistrzowsko manipulować obrazami w Javie przy użyciu Aspose.Imaging. Ten samouczek obejmuje ładowanie, modyfikację wymiarów obrazu, dane pikseli oraz tworzenie przezroczystych PNG.
 
-### [Zaawansowana manipulacja obrazami w Javie z Aspose.Imaging: techniki i samouczki]({{< relref "advanced-image-manipulation-aspose-imaging-java" >}})
+### [Zaawansowana manipulacja obrazami w Javie z Aspose.Imaging: techniki i samouczki](advanced-image-manipulation-aspose-imaging-java/)
 Opanuj zaawansowaną manipulację obrazami w Javie przy użyciu Aspose.Imaging. Naucz się ustawiać kolory tła, obsługiwać przezroczystość i efektywnie zapisywać obrazy.
 
-### [Zaawansowane przetwarzanie obrazów w Javie z biblioteką Aspose.Imaging]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Zaawansowane przetwarzanie obrazów w Javie z biblioteką Aspose.Imaging](mastering-image-processing-java-aspose-imaging/)
 Opanuj wydajne przetwarzanie obrazów w Javie przy użyciu potężnej biblioteki Aspose.Imaging. Dowiedz się, jak ładować, manipulować i zapisywać obrazy w różnych formatach z łatwością.
 
-### [Zaawansowane renderowanie tekstu w Javie z Aspose.Imaging: kompletny przewodnik]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Zaawansowane renderowanie tekstu w Javie z Aspose.Imaging: kompletny przewodnik](mastering-text-rendering-aspose-imaging-java/)
 Poznaj zaawansowane techniki renderowania tekstu w Javie przy użyciu Aspose.Imaging. Ten przewodnik obejmuje konfigurację, stylizację czcionek oraz praktyczne zastosowania dla ulepszonej grafiki.
 
-### [Aspose.Imaging java: konwersja ścieżek TIFF do GraphicsPath – przewodnik krok po kroku]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging java: konwersja ścieżek TIFF do GraphicsPath – przewodnik krok po kroku](aspose-imaging-java-tiff-graphicspath-conversion/)
 Dowiedz się, jak konwertować zasoby ścieżek TIFF na `GraphicsPath` przy użyciu Aspose.Imaging for Java. Idealne do łatwej obsługi grafiki wektorowej w obrazach TIFF.
 
-### [Rysowanie krzywych Bézier w Javie z Aspose.Imaging – kompleksowy przewodnik]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Rysowanie krzywych Bézier w Javie z Aspose.Imaging – kompleksowy przewodnik](master-bezier-curves-java-aspose-imaging/)
 Naucz się tworzyć zachwycające krzywe Bézier w Javie przy użyciu Aspose.Imaging. Ten przewodnik obejmuje konfigurację, ustawienia i praktyczne zastosowania dla płynnej grafiki.
 
-### [Wydajna binaryzacja obrazów w Javie z Aspose.Imaging: przewodnik po progowaniu Otsu]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Wydajna binaryzacja obrazów w Javie z Aspose.Imaging: przewodnik po progowaniu Otsu](aspose-imaging-java-otsu-thresholding-guide/)
 Odkryj, jak binaryzować obrazy przy użyciu Aspose.Imaging for Java. Dowiedz się o ładowaniu obrazów, buforowaniu i technikach progowania Otsu. Ulepsz swoje projekty Java już dziś!
 
-### [Opanuj przetwarzanie obrazów w Javie z Aspose.Imaging: śledzenie postępu ładowania i zapisu]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Opanuj przetwarzanie obrazów w Javie z Aspose.Imaging: śledzenie postępu ładowania i zapisu](master-image-processing-aspose-imaging-java/)
 Naucz się efektywnie śledzić postęp ładowania i zapisu obrazów przy użyciu Aspose.Imaging for Java. Optymalizuj swoje aplikacje Java dzięki zaawansowanej obsłudze grafiki.
 
 ## Dodatkowe zasoby
@@ -162,11 +158,3 @@ try (Image image = Image.create(options)) {
 - [Naucz się tworzyć zaawansowane rysunki z Aspose.Imaging for Java](/imaging/java/advanced-drawing-graphics/)
 - [Samouczek przetwarzania obrazów w Javie: Zaawansowane techniki manipulacji obrazem](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Samouczek przetwarzania obrazów w Javie – wielowątkowy eksport obrazów z Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

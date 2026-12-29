@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 문자열 정렬 마스터하기
 
 ## 소개
@@ -185,11 +180,3 @@ Aspose.Imaging을 사용할 때 다음과 같은 성능 팁을 고려하세요.
    - 다양한 정렬로 텍스트를 그리는 것을 포함하여 이미지 처리를 위한 강력한 라이브러리입니다.
 2. **.NET에 Aspose.Imaging을 설정하려면 어떻게 해야 하나요?**
    - 설정 섹션에 설명된 대로 NuGet 패키지 관리자나 CLI를 통해 설치합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG naar SVGZ converteren met Aspose.Imaging voor .NET: een complete handleiding
 
 ## Invoering
@@ -152,11 +147,3 @@ Je hebt geleerd hoe je een SVG-bestand converteert naar een gecomprimeerd SVGZ-f
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Ga op reis met Aspose.Imaging voor .NET en ontdek vandaag nog de mogelijkheden van geoptimaliseerde vectorafbeeldingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

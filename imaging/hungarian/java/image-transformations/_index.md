@@ -8,11 +8,6 @@ url: /hu/java/image-transformations/
 weight: 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java képek átalakítási oktatóanyagai az Aspose.Imaging-hez
 
 Az image transformation oktatóanyagaink részletes útmutatást nyújtanak arról, hogyan **resize image java**, manipulálják a geometriát, és állítsák be a méreteket az Aspose.Imaging for Java segítségével. Akár **crop image java**, **auto rotate jpeg**, vagy fejlett **image manipulation java** funkcióra van szüksége, ezek a lépésről‑lépésre útmutatók segítenek gyorsan robusztus alkalmazásokat építeni.
@@ -80,11 +75,3 @@ A: Használjon streaming API-kat, korlátozza a memóriahasználatot régió‑a
 A: Igen, az Aspose.Imaging régió‑specifikus betöltési módszereket kínál, amelyekkel közájlb használatáLegutóbb frissítve:** 2026-01-19  
 **Tesztelve:** Aspose.Imaging for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

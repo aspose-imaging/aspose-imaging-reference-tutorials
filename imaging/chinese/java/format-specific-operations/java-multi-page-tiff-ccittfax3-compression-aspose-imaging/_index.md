@@ -47,10 +47,6 @@ url: /zh/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compress
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握使用 Aspose.Imaging 的 ccittfax3 压缩 Java 创建多页 TIFF
 
 ## 简介
@@ -271,12 +267,3 @@ A: Aspose.Imaging 支持 Java 8 至 Java 21，包括 LTS 版本。
 - [如何使用 Aspose.Imaging for Java 创建多页 TIFF – 完整指南](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [如何在 Java 中使用 LZW 压缩减小图像文件大小](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [使用 Aspose.Imaging for Java 拆分多页 TIFF 帧](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

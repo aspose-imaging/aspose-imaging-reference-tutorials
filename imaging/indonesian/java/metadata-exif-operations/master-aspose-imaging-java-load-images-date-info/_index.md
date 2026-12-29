@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Imaging Java: Memuat Gambar dan Mengambil Informasi Tanggal
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Anda kini telah mempelajari cara memuat gambar dan mengambil tanggal terakhir ya
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk mendapatkan informasi dan dukungan yang lebih rinci. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

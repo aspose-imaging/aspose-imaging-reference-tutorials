@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegmérés képekben az Aspose.Imaging for .NET segítségével
 
 Ha .NET fejlesztő vagy, és precízen szeretnél képeket manipulálni és szöveget mérni, az Aspose.Imaging for .NET egy hatékony megoldás. Ebben a lépésről lépésre bemutatjuk, hogyan mérhetsz szöveget az Aspose.Imaging segítségével, kezdve az előfeltételekkel és egy gyakorlati példával zárva. Vágjunk bele azonnal!
@@ -103,11 +97,3 @@ A4: Ha kérdése van vagy segítségre van szüksége, látogassa meg a [Aspose.
 ### 5. kérdés: Hogyan tölthetem le az Aspose.Imaging for .NET programot?
 
 V5: Az Aspose.Imaging for .NET programot letöltheti innen: [letöltési oldal](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó oktatóanyag: DICOM képek betöltése és feldolgozása Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Az Aspose.Imaging további funkcióinak felfedezéséhez érdemes lehet kiprób�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével hatékonyan kezelheted a DICOM képeket az Aspose.Imaging for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

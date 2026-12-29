@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # พลิกภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -107,11 +101,3 @@ A4: ใช่ คุณสามารถรับ Aspose.Imaging รุ่น�
 
 ### คำถามที่ 5: Aspose.Imaging สำหรับ .NET มีฟีเจอร์จัดการรูปภาพอื่น ๆ อะไรอีกบ้าง
 A5: Aspose.Imaging สำหรับ .NET มีคุณสมบัติมากมาย เช่น การปรับขนาด การครอบตัด การกรอง และอื่นๆ อีกมากมาย คุณสามารถสำรวจความสามารถทั้งหมดของไลบรารีได้ในเอกสารประกอบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

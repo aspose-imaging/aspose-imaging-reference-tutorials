@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging .NET : Guide complet sur la manipulation d'images et la suppression des filigranes
 
 ## Introduction
@@ -170,11 +165,3 @@ Dans les prochaines étapes, envisagez d’expérimenter d’autres fonctionnali
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/imaging/14)
 
 En explorant ces ressources, vous disposerez de bases solides pour maîtriser Aspose.Imaging et ses fonctionnalités. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

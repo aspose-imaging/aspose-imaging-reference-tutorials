@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 Java 醫學成像和 DICOM 處理教程
 
 我們的醫學影像教學將向您展示如何使用 Java 中的 Aspose.Imaging 處理 DICOM 檔案。這些專業指南將講解醫學影像調整、DICOM 標籤操作、壓縮技術以及特定於醫學影像工作流程的格式轉換。每個教程都包含針對醫學影像場景的詳細 Java 程式碼範例，可協助您建立能夠有效處理和管理醫學影像資料並保持診斷品質的醫療保健應用程式。
@@ -90,11 +85,3 @@
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

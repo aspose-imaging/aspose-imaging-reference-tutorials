@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải hình ảnh ICO và lưu dưới dạng TIFF bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học
 - [Diễn đàn hỗ trợ và cộng đồng](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể xử lý chuyển đổi định dạng hình ảnh bằng Aspose.Imaging Java một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

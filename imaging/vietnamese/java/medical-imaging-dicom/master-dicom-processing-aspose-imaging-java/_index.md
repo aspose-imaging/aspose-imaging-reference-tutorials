@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh DICOM với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Hãy thử áp dụng giải pháp này ngay hôm nay!
 - **Ủng hộ:** Tham gia thảo luận và tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để xử lý hình ảnh DICOM dễ dàng bằng Aspose.Imaging for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

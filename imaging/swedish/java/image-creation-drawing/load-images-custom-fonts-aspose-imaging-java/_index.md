@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar bilder med anpassade teckensnittskällor med hjälp av Aspose.Imaging Java
 
 ## Introduktion
@@ -196,11 +191,3 @@ Nästa steg kan inkludera att utforska mer avancerade funktioner i Aspose.Imagin
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/imaging/java/)
 
 Vi hoppas att den här guiden har varit informativ och hjälpsam. Om du har ytterligare frågor är du välkommen att kontakta [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

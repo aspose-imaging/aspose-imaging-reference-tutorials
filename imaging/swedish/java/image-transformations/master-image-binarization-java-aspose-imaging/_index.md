@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbinarisering med fast tröskelvärde med Aspose.Imaging Java
 
 **Introduktion**
@@ -194,11 +189,3 @@ A5: Ja, Aspose.Imaging stöder ett brett utbud av bildformat, inklusive JPEG, PN
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Genom att följa den här handledningen har du utrustat dig med färdigheterna för att effektivt hantera bildbinariseringsuppgifter med Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprese BMP RLE4 v Aspose.Imaging pro .NET - tutoriál
 
 Aspose.Imaging pro .NET je výkonná knihovna, která umožňuje vývojářům pracovat s různými obrazovými formáty, včetně BMP. V tomto tutoriálu se seznámíme s technikou komprese BMP RLE4 a s tím, jak ji používat v Aspose.Imaging pro .NET. Tato podrobná příručka vás provede procesem práce s kompresí BMP RLE4, od nastavení prostředí až po vytváření a ukládání komprimovaných obrázků BMP.
@@ -120,11 +114,3 @@ A4: Pokud narazíte na nějaké problémy nebo máte dotazy ohledně Aspose.Imag
 ### Q5: Jak mohu získat dočasnou licenci pro Aspose.Imaging pro .NET?
 
 A5: Dočasnou licenci pro Aspose.Imaging pro .NET můžete získat na adrese [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/) na webových stránkách Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

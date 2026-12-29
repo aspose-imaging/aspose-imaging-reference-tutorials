@@ -11,11 +11,6 @@ url: /cs/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit barvu pozadí PNG a upravit jas pomocí Aspose.Imaging Java
 
 Objevte, jak zlepšit kvalitu obrázku pomocí úprav barev a jasu pomocí našich komplexních tutoriálů Aspose.Imaging Java. V tomto průvodci **změníte barvu pozadí PNG** a zároveň se naučíte programově upravovat jas, kontrast a hodnoty gammy. Každý tutoriál poskytuje praktické příklady kódu v Javě pro běžné scénáře vylepšení, což vám pomůže vytvořit efektivnější aplikace, které mohou zlepšit kvalitu obrázku a vizuální atraktivitu.
@@ -84,11 +79,3 @@ A: Knihovna podporuje Java 8 a novější verze.
 **Poslední aktualizace:** 2026-04-22  
 **Testováno s:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

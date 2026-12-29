@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 进行 DICOM 转换及压缩选项的综合指南
 
 ## 介绍
@@ -208,11 +203,3 @@ JPEG2000 与标准 JPEG 相比具有更好的压缩效率和图像质量，非�
 ## 常见问题解答部分
 1. **我可以免费使用 Aspose.Imaging 吗？**
    - 是的，你可以从 [免费试用](https://purchase.aspose.com/temporary-license/)，让您可以在购买前评估其功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

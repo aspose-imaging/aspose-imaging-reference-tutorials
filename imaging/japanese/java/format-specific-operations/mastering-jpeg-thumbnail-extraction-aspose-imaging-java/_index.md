@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # タイトル: Aspose.Imaging Java をマスターする: JPEG サムネイルの読み込みと保存
 
 ## 導入
@@ -205,11 +200,3 @@ Aspose.Imaging for Javaを使用して、JPEG画像を読み込み、EXIFメタ�
 - サポート： [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 これらのリソースを活用すれば、JavaプロジェクトでAspose.Imagingを最大限に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

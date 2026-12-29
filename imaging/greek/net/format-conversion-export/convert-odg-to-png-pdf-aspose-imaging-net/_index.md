@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε αρχεία ODG σε PNG και PDF χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -213,12 +208,3 @@ foreach (string file in files)
    - Εξετάστε το ενδεχόμενο επεξεργασίας αρχείων σε παρτίδες και βελτιστοποίησης της χρήσης μνήμης απορρίπτοντας τα αντικείμενα άμεσα.
 3. **Μπορώ να μετατρέψω πολλά αρχεία ODG ταυτόχρονα;**
    - Ναι, μπορείτε να επαναλάβετε μια συλλογή αρχείων ODG για να επεξεργαστείτε μαζικά μετατροπές.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG2000-Speicherverwaltung mit Aspose.Imaging Java meistern
 
 ## Einführung
@@ -206,11 +201,3 @@ A5: Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/imaging
 - **Unterstützung**: https://forum.aspose.com/c/imaging/14
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis und Ihre Anwendung von Aspose.Imaging in Java weiter zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

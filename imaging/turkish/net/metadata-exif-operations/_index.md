@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile .NET Görüntü Meta Verileri ve EXIF Eğitimleri
 
 Meta veri ve EXIF eğitimlerimiz, .NET'te Aspose.Imaging kullanarak görüntü bilgilerini yönetmek için kapsamlı rehberlik sağlar. Bu ayrıntılı kılavuzlar, EXIF verilerinin nasıl okunacağını ve yazılacağını, XMP meta verilerinin nasıl yönetileceğini, küçük resim bilgilerinin nasıl işleneceğini ve görüntü işleme sırasında meta veri korumanın nasıl uygulanacağını gösterir. Her eğitim, iş akışları boyunca kritik görüntü bilgilerini koruyan sağlam uygulamalar oluşturmanıza yardımcı olan yaygın meta veri senaryoları için eksiksiz C# kod örnekleri içerir.
@@ -48,11 +43,3 @@ Aspose.Imaging .NET kullanarak JPEG görüntüleri için EXIF verilerini zahmets
 - [Aspose.Görüntüleme Forumu](https://forum.aspose.com/c/imaging)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

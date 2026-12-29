@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка изображений BMP в .NET с помощью Aspose.Imaging: полное руководство
 
 ## Введение
@@ -161,11 +156,3 @@ A5: Оптимизируя параметры конфигурации, эффе
 - **Бесплатная пробная версия**: [Загрузить Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка визуализации Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

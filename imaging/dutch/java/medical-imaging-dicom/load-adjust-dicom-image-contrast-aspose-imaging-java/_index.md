@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM-beeldcontrast laden en aanpassen met Aspose.Imaging Java
 
 ## Invoering
@@ -182,11 +177,3 @@ Klaar om uw medische beeldvormingsprojecten te verbeteren? Begin vandaag nog met
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u goed toegerust om DICOM-beeldverwerkingstaken in uw Java-applicaties uit te voeren met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

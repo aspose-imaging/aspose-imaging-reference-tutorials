@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak DjVu Sayfalarını BMP Olarak Yükleme ve Dışa Aktarma - Eksiksiz Bir Kılavuz
 
 ### giriiş
@@ -171,11 +166,3 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümleri bugün projelerinize u
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 DjVu dosyalarını işlemek için Aspose.Imaging .NET'in anlayışınızı ve uygulamanızı geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

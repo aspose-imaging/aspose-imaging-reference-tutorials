@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание анимированных GIF-файлов с помощью Aspose.Imaging .NET: подробное руководство
 
 Создание анимированных GIF-файлов из нескольких кадров может значительно улучшить ваши веб- или настольные приложения. Независимо от того, разрабатываете ли вы интерактивный веб-сайт или программное обеспечение, требующее анимации изображений, овладение созданием GIF-файлов имеет решающее значение. В этом всеобъемлющем руководстве мы рассмотрим, как создавать анимированные GIF-файлы с помощью Aspose.Imaging для .NET, уделяя особое внимание реализации с несколькими кадрами.
@@ -156,11 +151,3 @@ using (var image = new GifImage(new GifFrameBlock(frames[0])))
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Воспользуйтесь этими ресурсами и начните создавать динамичные GIF-файлы уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

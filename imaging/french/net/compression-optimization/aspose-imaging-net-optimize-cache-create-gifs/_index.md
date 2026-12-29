@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimiser le traitement d'images avec Aspose.Imaging pour .NET : paramètres de cache et palettes GIF personnalisées
 
 ## Introduction
@@ -195,11 +190,3 @@ Découvrez davantage de fonctionnalités offertes par Aspose.Imaging dans leur [
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour maîtriser Aspose.Imaging .NET et débloquez de nouvelles possibilités dans le traitement d'images !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

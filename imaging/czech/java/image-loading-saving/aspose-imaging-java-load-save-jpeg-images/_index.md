@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načítat a ukládat obrázky pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -179,11 +174,3 @@ A: Sledujte využití zdrojů, optimalizujte logiku zpracování obrazu a v př�
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí zpracování obrazu s Aspose.Imaging v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

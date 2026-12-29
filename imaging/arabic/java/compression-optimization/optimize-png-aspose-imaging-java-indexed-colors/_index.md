@@ -13,11 +13,6 @@ url: /ar/java/compression-optimization/optimize-png-aspose-imaging-java-indexed-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل معالجة الصور بجافا – PNG اللون المفهرس
 
 ## المقدمة
@@ -228,11 +223,3 @@ image.save(outDir + "result.png", options);
 **آخر تحديث:** 2026-03-20  
 **تم الاختبار باستخدام:** Aspose.Imaging 25.5 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a compactação de linha de base JPEG com Aspose.Imaging .NET
 
 ## Introdução
@@ -150,11 +145,3 @@ Pronto para levar suas habilidades em processamento de imagens para o próximo n
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Este guia completo o colocará no caminho certo para dominar a compactação de linha de base JPEG com o Aspose.Imaging para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische DICOM-Bildbearbeitung mit Aspose.Imaging .NET
 
 ## Einführung
@@ -220,11 +215,3 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Techniken 
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Dieses Handbuch soll Ihnen den Einstieg in das Zeichnen und Bearbeiten von DICOM-Bildern mit Aspose.Imaging für .NET erleichtern und eine Grundlage für die Erstellung komplexerer Bildverarbeitungsanwendungen bieten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

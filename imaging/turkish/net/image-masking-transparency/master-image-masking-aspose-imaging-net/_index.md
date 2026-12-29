@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Görüntü Maskesi Oluşturmada Ustalaşma
 
 ## giriiş
@@ -198,11 +193,3 @@ Artık, Aspose.Imaging for .NET kullanarak görüntü maskelerinin nasıl oluşt
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, projelerinizde Aspose.Imaging for .NET'in tüm potansiyelinden yararlanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

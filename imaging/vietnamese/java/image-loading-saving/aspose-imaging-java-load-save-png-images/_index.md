@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai Aspose.Imaging Java để tải và lưu hình ảnh PNG
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ Bạn đã sẵn sàng triển khai các giải pháp này chưa? Hãy thử áp
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Triển khai các kỹ thuật này vào các dự án Java của bạn để khai thác toàn bộ tiềm năng của Aspose.Imaging nhằm xử lý và chỉnh sửa hình ảnh liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

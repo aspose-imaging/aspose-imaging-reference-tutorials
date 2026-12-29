@@ -10,12 +10,6 @@ url: /hi/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मीडियन फ़िल्टर जावा – मीडियन और विंर फ़िल्टर लागू करें
 
 ## क्विक आंसर
@@ -119,11 +113,3 @@ A5: हाँ, आप सर्वर‑साइड इमेज प्रो�
 **Last Updated:** 2026-01-17  
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

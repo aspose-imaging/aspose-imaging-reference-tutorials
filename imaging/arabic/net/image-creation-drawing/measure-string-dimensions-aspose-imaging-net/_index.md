@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قياس أبعاد السلسلة باستخدام Aspose.Imaging لـ .NET
 ## مقدمة
 يُعد قياس المساحة التي سيشغلها نص عند عرضه أمرًا بالغ الأهمية لتصميم واجهات المستخدم الديناميكية، أو إنشاء الرسومات، أو إدارة تخطيطات الطباعة. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Imaging لـ .NET لقياس أبعاد النصوص بدقة في تطبيقاتك.
@@ -132,11 +127,3 @@ SizeF size = gr.MeasureString(
 - [نسخة تجريبية مجانية](https://releases.aspose.com/imaging/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

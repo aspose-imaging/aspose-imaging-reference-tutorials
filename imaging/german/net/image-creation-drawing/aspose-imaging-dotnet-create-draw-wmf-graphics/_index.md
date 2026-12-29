@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF-Grafiken meistern mit Aspose.Imaging für .NET: Vektorbilder erstellen und zeichnen
 
 ## Einführung
@@ -208,11 +203,3 @@ Dieses Tutorial bietet eine umfassende Anleitung zum Erstellen und Bearbeiten vo
 - „WMF Graphics“
 - „Aspose.Imaging für .NET“
 - „Vektorbasierte Bilder“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM'un Aspose.Imaging for .NET'teki Diğer Görüntü Yeniden Boyutlandırma Seçenekleri
 
 .NET uygulamanızda DICOM (Tıpta Dijital Görüntüleme ve İletişim) görüntüleriyle mi çalışmak istiyorsunuz? Aspose.Imaging for .NET, DICOM görüntülerini etkili bir şekilde işlemek için güçlü bir araç seti sunar. Bu eğitimde, Aspose.Imaging for .NET kullanarak "DICOM'un Diğer Görüntü Yeniden Boyutlandırma Seçenekleri"ni inceleyeceğiz. Ön koşulları ele alacağız, ad alanlarını içe aktaracağız ve DICOM görüntü yeniden boyutlandırmayı etkili bir şekilde anlamanıza ve uygulamanıza yardımcı olacak adım adım bir kılavuz sunacağız.
@@ -115,11 +109,3 @@ C4: Evet, Aspose.Imaging for .NET, DICOM görüntülerinin işlenmesi için sağ
 ### S5: Aspose.Imaging for .NET için geçici bir lisans alabilir miyim?
 w
 A5: Evet, test ve değerlendirme amaçları için geçici bir lisans alabilirsiniz. Ziyaret edin [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Daha fazla bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /es/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversión y procesamiento de documentos
 
 ## Introducción
@@ -174,11 +168,3 @@ R: Sí, la API puede copiar los metadatos de la imagen origen al documento PDF r
 **Última actualización:** 2026-05-03  
 **Probado con:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

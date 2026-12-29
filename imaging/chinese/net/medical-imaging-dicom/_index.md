@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 .NET 医学成像和 DICOM 处理教程
 
 我们的医学影像教程将向您展示如何使用 .NET 中的 Aspose.Imaging 处理 DICOM 文件。这些专业指南将讲解医学影像调整、DICOM 标签操作、压缩技术以及特定于医学影像工作流程的格式转换。每个教程都包含针对医学影像场景的详细 C# 代码示例，帮助您构建能够有效处理和管理医学影像数据并保持诊断质量的医疗保健应用程序。
@@ -81,11 +76,3 @@
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az SVG fájlok tömörítéséhez az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -214,11 +209,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet betölteni, konfigur�
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezen erőforrások felhasználásával jobban felfedezheti az Aspose.Imaging képességeit, és hatékony képfeldolgozási funkciókkal bővítheti Java-alkalmazásait.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

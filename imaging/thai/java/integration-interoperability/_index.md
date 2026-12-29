@@ -7,11 +7,6 @@ url: /th/java/integration-interoperability/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทเรียนการรวม Aspose Imaging Java สำหรับแอปพลิเคชัน Java
 
 การรวม **aspose imaging java integration** ลงในโครงการ Java ของคุณช่วยให้คุณผสานความสามารถการประมวลผลภาพที่ทรงพลังกับไลบรารี Aspose อื่น ๆ, เฟรมเวิร์กเว็บที่นิยม, และเครื่องมือ Java ของบุคคลที่สาม ในคู่มือนี้เราจะพาคุณผ่านประโยชน์, กรณีการใช้งานทั่วไป, และที่คุณจะพบบทเรียนแบบละเอียดขั้นตอนต่อขั้นตอนที่ทำให้การใช้งานเป็นเรื่องง่าย
@@ -60,11 +55,3 @@ weight: 19
 **อัปเดตล่าสุด:** 2026-01-19  
 **ทดสอบกับ:** Aspose.Imaging 24.12 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging Java : charger, copier et enregistrer des images TIFF
 
 ## Introduction
@@ -212,11 +207,3 @@ Dans ce tutoriel, nous avons abordé les bases du chargement, de la copie et de 
 - **Essai gratuit**: Commencez par un essai gratuit pour tester les fonctionnalités sur [Site Web d'Aspose](https://releases.aspose.com/imaging/java/)
 - **Permis temporaire**:Obtenez une licence temporaire pour une évaluation prolongée auprès de [ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez les discussions ou demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

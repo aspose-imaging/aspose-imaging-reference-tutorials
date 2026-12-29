@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý hình ảnh TIFF với Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Khám phá thêm các tính năng của Aspose.Imaging hoặc tích hợp các k
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn này cung cấp cho bạn các công cụ để thao tác hiệu quả với hình ảnh TIFF bằng Aspose.Imaging .NET. Hãy bắt đầu triển khai các kỹ thuật này trong các dự án của bạn và khám phá thêm nhiều khả năng khác mà thư viện mạnh mẽ này cung cấp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

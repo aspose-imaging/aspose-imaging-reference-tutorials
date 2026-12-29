@@ -9,12 +9,6 @@ url: /hu/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk ellipszist az Aspose.Imaging for .NET segítségével
 
 Ebben az útmutatóban megmutatjuk, **hogyan rajzoljunk ellipszist** az Aspose.Imaging for .NET használatával. Az Aspose.Imaging egy erőteljes könyvtár, amely lehetővé teszi képek manipulálását és létrehozását különböző formátumokban .NET alkalmazásaidban. Először bemutatjuk a koncepciót és az előfeltételeket, majd minden példát több lépésre bontunk, hogy a megértés egyértelmű legyen.
@@ -163,14 +157,6 @@ Részletes dokumentációt az Aspose.Imaging for .NET‑ről a [dokumentációs 
 ### Q5: Hogyan kaphatok támogatást az Aspose.Imaging for .NET‑hez, ha problémába ütközöm?
 
 Támogatást és közösségi segítséget a [fórumban](https://forum.aspose.com/) találhatsz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

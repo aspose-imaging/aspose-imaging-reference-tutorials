@@ -78,10 +78,6 @@ url: /ru/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить цвет кривой Безье в Java с Aspose.Imaging
 
 ## Введение
@@ -270,10 +266,3 @@ image.save();
 - [Изучите создание продвинутых рисунков с Aspose.Imaging для Java](/imaging/java/advanced-drawing-graphics/)
 - [Освойте рисование линий в Java с Aspose.Imaging: пошаговое руководство](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Создание WMF-графики в Java с Aspose.Imaging: полное руководство](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

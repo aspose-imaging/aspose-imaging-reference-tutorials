@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk be a gamma értékét DICOM képeken az Aspose.Imaging .NET használatával
 
 ## Bevezetés
@@ -141,11 +136,3 @@ Tudásod további bővítéséhez fedezd fel az Aspose.Imaging által kínált e
 - **Támogatás**: [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14)
 
 Jó programozást, és élvezd a DICOM képeid javítását az Aspose.Imaging segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

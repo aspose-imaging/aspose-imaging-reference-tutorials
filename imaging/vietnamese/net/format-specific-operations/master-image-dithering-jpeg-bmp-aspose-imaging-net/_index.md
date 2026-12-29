@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Dithering hình ảnh với Aspose.Imaging .NET: Chuyển đổi JPEG sang BMP
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ A5: Tài liệu chi tiết có thể được tìm thấy tại [Tài liệu Asp
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Chúc bạn viết mã vui vẻ và tận hưởng việc thử nghiệm với Aspose.Imaging để biến nhu cầu xử lý hình ảnh của bạn thành hiện thực!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

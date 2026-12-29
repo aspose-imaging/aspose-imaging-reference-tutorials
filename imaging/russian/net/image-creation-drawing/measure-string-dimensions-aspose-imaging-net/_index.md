@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как измерить размеры строки с помощью Aspose.Imaging для .NET
 ## Введение
 Измерение пространства, которое займет фрагмент текста при рендеринге, имеет решающее значение для проектирования динамических пользовательских интерфейсов, создания графики или управления макетами печати. Это руководство проведет вас через использование Aspose.Imaging для .NET для точного измерения размеров строк в ваших приложениях.
@@ -132,11 +127,3 @@ SizeF size = gr.MeasureString(
 - [Бесплатная пробная версия](https://releases.aspose.com/imaging/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

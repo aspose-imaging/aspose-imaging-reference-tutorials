@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 在 EMF Canvas 上載入和繪製光柵圖像
 
 ## 介紹
@@ -194,11 +189,3 @@ try (EmfImage resultImage = graphics.endRecording()) {
 - **支援**：https://forum.aspose.com/c/imaging/14
 
 希望本指南能對您的專案有所幫助。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

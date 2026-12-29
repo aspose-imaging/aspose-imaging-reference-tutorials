@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging 在 .NET 中將 SVG 轉換為 BMP：逐步指南
 
 ## 介紹
@@ -145,11 +140,3 @@ image.Save("@YOUR_OUTPUT_DIRECTORY/test.svg_out.bmp", options);
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 使用 Aspose.Imaging for .NET 開啟您的影像轉換之旅，探索這個強大函式庫提供的各種可能性。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking onder de knie krijgen met Aspose.Imaging Java: FODG-bestanden laden en opslaan als PNG
 
 ## Invoering
@@ -216,11 +211,3 @@ Volgende stappen:
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Door deze technieken onder de knie te krijgen, bent u goed op weg om Aspose.Imaging in te zetten voor geavanceerde beeldverwerkingstaken in Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

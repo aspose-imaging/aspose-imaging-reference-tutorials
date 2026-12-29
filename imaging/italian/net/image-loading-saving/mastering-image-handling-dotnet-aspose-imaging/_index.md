@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione delle immagini in .NET con Aspose.Imaging: caricamento e salvataggio di file PNG
 
 ## Introduzione
@@ -97,11 +92,3 @@ Imposta il percorso del file in cui desideri salvare l'immagine PNG. Assicurati 
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

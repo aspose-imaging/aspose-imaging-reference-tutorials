@@ -11,12 +11,6 @@ url: /pl/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java image resolution – Mistrzowskie dopasowanie rozdzielczości obrazu z Aspose.Imaging dla Java
 
 W nieustannie rozwijającym się świecie grafiki cyfrowej, **java image resolution** jest kluczowym krokiem do uzyskania wyraźnych wydruków i doskonałego wyświetlania na ekranie. Niezależnie od tego, czy pracujesz ze zdjęciami, zeskanowanymi dokumentami, czy grafiką wektorową, zapewnienie, że wartości DPI w poziomie i pionie są zgodne, zapobiega zniekształceniom i gwarantuje stałą jakość. Aspose.Imaging dla Java oferuje prostą API do dopasowywania, weryfikacji i modyfikacji DPI obrazu. W tym samouczku przeprowadzimy Cię przez wszystko – od wymagań wstępnych po kompletny, gotowy do uruchomienia przykład kodu – abyś mógł opanować obsługę **java image resolution** w kilka minut.
@@ -142,11 +136,3 @@ Korzystając z tego przewodnika, nauczyłeś się **dopasowywać java image reso
 **Ostatnia aktualizacja:** 2026-01-14  
 **Testowano z:** Aspose.Imaging dla Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

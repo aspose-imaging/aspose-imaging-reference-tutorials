@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить гамму в изображениях DICOM с помощью Aspose.Imaging .NET
 
 ## Введение
@@ -141,11 +136,3 @@ image.Save(Path.Combine(dataDir, "output_image.bmp"), new BmpOptions());
 - **Поддерживать**: [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Удачного кодирования и получайте удовольствие от улучшения ваших DICOM-изображений с помощью Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

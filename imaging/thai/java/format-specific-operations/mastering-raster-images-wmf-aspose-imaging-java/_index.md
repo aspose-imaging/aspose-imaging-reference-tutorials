@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ชื่อเรื่อง: Mastering Aspose.Imaging Java: โหลดและวาดภาพแรสเตอร์บน WMF
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ try (WmfImage resultImage = graphics.endRecording()) {
 - **ฟอรั่มการสนับสนุน:** ภาษาไทย: https://forum.aspose.com/c/imaging/14
 
 การใช้ประโยชน์จาก Aspose.Imaging สำหรับ Java ช่วยให้คุณสามารถปรับปรุงแอปพลิเคชันของคุณด้วยความสามารถในการประมวลผลภาพขั้นสูง ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

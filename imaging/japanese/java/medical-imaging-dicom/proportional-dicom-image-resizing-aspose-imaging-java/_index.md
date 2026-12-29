@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java で DICOM 画像のサイズ変更をマスターする
 
 JavaアプリケーションでDICOM画像の縦横比を維持したままサイズを変更するのに苦労していませんか？そんな悩みを抱えているのはあなただけではありません。DICOMのような医用画像データを扱う際、その特殊な形式と高い精度が求められるため、多くの開発者が課題に直面しています。この包括的なガイドでは、Aspose.Imaging for Javaを使用してDICOM画像を効率的にサイズ変更する方法を解説します。特に、画像の整合性を維持しながら縦横比を維持したままサイズを調整する方法に焦点を当てます。
@@ -207,11 +202,3 @@ Java メモリ管理と Aspose.Imaging 構成のベスト プラクティスに�
 - **サポート**https://forum.aspose.com/c/imaging/14
 
 これらのリソースを活用することで、Aspose.Imaging の理解を深め、Java アプリケーションに効果的に実装できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

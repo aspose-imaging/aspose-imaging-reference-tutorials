@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So beschneiden Sie WMF-Bilder mit Aspose.Imaging für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -148,11 +143,3 @@ Im nächsten Schritt können Sie weitere Funktionen von Aspose.Imaging erkunden,
 - **Temporäre Lizenz:** Erhalten Sie eine temporäre Lizenz zu Testzwecken unter [Aspose kaufen](https://purchase.aspose.com/temporary-license/)
 
 Mit dieser umfassenden Anleitung sind Sie nun in der Lage, WMF-Bilder effizient in Ihren .NET-Anwendungen zu verarbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

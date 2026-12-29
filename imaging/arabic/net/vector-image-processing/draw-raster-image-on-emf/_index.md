@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم صور نقطية على EMF باستخدام Aspose.Imaging لـ .NET
-
 
 ## مقدمة
 
@@ -129,12 +122,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 ### 5. أين يمكنني الحصول على الدعم لـ Aspose.Imaging؟
 
 للحصول على الدعم والمساعدة، يمكنك زيارة منتدى Aspose.Imaging [هنا](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

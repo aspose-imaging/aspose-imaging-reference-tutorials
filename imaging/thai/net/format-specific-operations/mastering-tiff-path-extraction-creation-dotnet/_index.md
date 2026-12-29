@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแยกและสร้างเส้นทาง TIFF ด้วย .NET โดยใช้ Aspose.Imaging
 
 ## การแนะนำ
@@ -214,11 +209,3 @@ private static VectorPathRecord CreateBezierRecord(PointF point)
 - **ดาวน์โหลด:** [Aspose.Imaging เปิดตัว](https://releases.aspose.com/imaging/net/)
 - **ซื้อ:** [ซื้อ Aspose.Total](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [ลองใช้ Aspose.Imaging สำหรับ .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

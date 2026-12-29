@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 在图像上绘制椭圆
 
 ## 介绍
@@ -164,11 +159,3 @@ using (FileStream stream = new FileStream("YOUR_OUTPUT_DIRECTORY\DrawingEllipse_
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 尝试在您的下一个项目中实施这些技术，看看 Aspose.Imaging for .NET 如何增强您的图像处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

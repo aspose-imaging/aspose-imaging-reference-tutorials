@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come convertire le immagini in JPEG in scala di grigi utilizzando Aspose.Imaging per .NET
 
 ## Introduzione
@@ -164,11 +159,3 @@ Pronti ad approfondire? Provate a mettere in pratica queste tecniche oggi stesso
 - **Prova gratuita:** https://releases.aspose.com/imaging/net/
 - **Licenza temporanea:** https://purchase.aspose.com/licenza-temporanea/
 - **Supporto:** https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

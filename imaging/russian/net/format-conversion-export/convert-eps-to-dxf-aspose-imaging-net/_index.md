@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертация изображений EPS в формат DXF с помощью Aspose.Imaging для .NET: подробное руководство
 
 ## Введение
@@ -132,11 +127,3 @@ File.Delete(Path.Combine("YOUR_OUTPUT_DIRECTORY", "output.dxf"));
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/imaging/net/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

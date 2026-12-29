@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Imaging ile BMP Başlık Desteği
 
 ## giriiş
@@ -107,11 +101,3 @@ A4: Aspose.Imaging, JPEG, TIFF, GIF ve daha fazlası dahil olmak üzere çeşitl
 ### S5: Aspose.Imaging için geçici lisansı nasıl alabilirim?
 
 A5: Test ve geliştirme amaçlı geçici lisansı şu adresten alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /ar/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق Otsu Threshold Binarization باستخدام Aspose.Imaging للـ Java
 
 إذا كنت بحاجة إلى **تطبيق Otsu Threshold** على صورة في مشروع Java، فأنت في المكان الصحيح. في هذا الدرس سنستعرض سير العمل بالكامل—تحميل الصورة، تخزينها مؤقتًا للوصول السريع، تحديد العتبة المثلى تلقائيًا، وأخيرًا حفظ النتيجة الثنائية. في النهاية ستحصل على مقتطف جاهز للاستخدام يندمج بسلاسة في أي خط أنابيب معالجة صور قائم على Java.
@@ -117,11 +111,3 @@ rasterCachedImage.save("Your Document Directory" + "BinarizationWithOtsuThreshol
 **آخر تحديث:** 2026-01-17  
 **تم الاختبار مع:** Aspose.Imaging للـ Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

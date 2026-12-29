@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Evrişim Filtrelerinin Uygulanması: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -224,11 +219,3 @@ Bu kılavuzu takip ederek, Aspose.Imaging .NET kullanarak evrişim filtrelerini 
 - Görüntüler üzerindeki etkilerini görmek için farklı çekirdekler ve filtre kombinasyonları deneyin.
 - Bu filtreleme tekniklerini, görüntü düzenlemenin gerekli olduğu daha büyük projelere veya uygulamalara entegre edin.
 - Araç setinizi daha da geliştirmek için Aspose.Imaging'in görüntü dönüştürme ve meta veri düzenleme gibi diğer özelliklerini keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

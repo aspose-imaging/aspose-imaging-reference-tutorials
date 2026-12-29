@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περιστροφή εικόνων στο .NET χρησιμοποιώντας το Aspose.Imaging: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -159,11 +154,3 @@ image.Save(outputDir + "RotatingImageOnSpecificAngle_out.jpg");
 - **Υποστήριξη**: Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14) για βοήθεια και συζητήσεις στην κοινότητα.
 
 Κατακτώντας αυτές τις τεχνικές, θα είστε άρτια εξοπλισμένοι για να αντιμετωπίσετε ένα ευρύ φάσμα εργασιών επεξεργασίας εικόνας με σιγουριά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

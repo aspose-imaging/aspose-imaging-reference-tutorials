@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da DICOM Görüntü İşlemede Ustalaşma: Aspose.Imaging ile XMP Meta Verilerini Ekleme ve Yönetme
 
 Günümüzün dijital sağlık hizmetleri ortamında, tıbbi görüntüleri verimli bir şekilde yönetmek hayati önem taşır. Daha iyi veri yönetimi için özel meta veriler eklemeniz gerektiğinde, Dijital Görüntüleme ve Tıpta İletişim (DICOM) dosyalarını yönetmek daha da karmaşık hale gelir. Bu eğitim, Java için Aspose.Imaging kullanarak DICOM görüntülerinin nasıl yükleneceğini, değiştirileceğini ve kaydedileceğini inceler. XMP meta verilerini DICOM iş akışınıza sorunsuz bir şekilde nasıl entegre edeceğinizi öğreneceksiniz.
@@ -231,11 +226,3 @@ Bu eğitimde, Aspose.Imaging for Java kullanarak DICOM görüntülerini nasıl y
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu güçlü görüntü işleme yeteneklerini bugün Java uygulamalarınıza entegre etmeye başlayın ve DICOM görüntülerini işleme şeklinizi geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

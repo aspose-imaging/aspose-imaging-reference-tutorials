@@ -87,12 +87,6 @@ url: /sv/java/document-conversion-and-processing/xmp-data-handling-in-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera XMP-data i bilder med Aspose.Imaging för Java
 
 Aspose.Imaging är ett **java image processing library** som låter dig arbeta med dussintals raster- och vektorformat. I den här handledningen kommer du att lära dig hur du bäddar in och hämtar XMP (Extensible Metadata Platform)-data i bilder med Aspose.Imaging för Java. I slutet kommer du att kunna lagra författare, beskrivning och anpassad metadata direkt i dina bildfiler, vilket gör dem sökbara och självbeskrivande.
@@ -279,20 +273,11 @@ I den här handledningen utforskade vi hur man arbetar med XMP‑metadata i bild
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Behärska Java bildbehandling: Ändra EXIF-data med Aspose.Imaging](/imaging/java/metadata-exif-operations/java-image-processing-copy-modify-exif-aspose-imaging/)
 - [Java bildbehandling med Aspose.Imaging: Laddning, förbättring & sparande av bilder](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Avancerad Java bildbehandling med Aspose.Imaging Library](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
         

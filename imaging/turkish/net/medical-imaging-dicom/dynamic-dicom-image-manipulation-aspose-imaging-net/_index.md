@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Dinamik DICOM Görüntü İşleme
 
 ## giriiş
@@ -220,11 +215,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu teknikleri projel
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuz, Aspose.Imaging for .NET kullanarak DICOM görüntüleri çizmeye ve düzenlemeye başlamanıza yardımcı olacak ve daha karmaşık görüntü işleme uygulamaları oluşturmak için bir temel sağlayacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

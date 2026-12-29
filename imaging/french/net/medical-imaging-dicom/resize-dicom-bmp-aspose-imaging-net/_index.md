@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Redimensionner DICOM en BMP à l'aide d'Aspose.Imaging .NET pour l'imagerie médicale
 
 ## Introduction
@@ -150,11 +145,3 @@ Oui, mais vous aurez besoin d’une licence valide pour les environnements de pr
 - **Permis temporaire**:Obtenez une licence temporaire pour des tests prolongés.
 
 Explorez ces ressources pour approfondir votre compréhension et vos compétences dans l'utilisation efficace d'Aspose.Imaging .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

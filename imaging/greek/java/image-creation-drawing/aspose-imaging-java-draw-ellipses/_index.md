@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Σχεδίαση ελλείψεων με διακεκομμένα και συνεχή περιγράμματα
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ try (BmpOptions bmpCreateOptions = new BmpOptions()) {
 - **Υποστήριξη**: https://forum.aspose.com/c/imaging/14
 
 Ελπίζουμε να βρήκατε αυτό το σεμινάριο χρήσιμο. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

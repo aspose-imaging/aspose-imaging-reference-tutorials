@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan töltsünk be és jelenítsünk meg képet az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -176,11 +171,3 @@ A5: Használat `image.resize(width, height)` hogy szükség szerint módosítsa 
 - **Támogatás**https://forum.aspose.com/c/imaging/14
 
 Ezt az útmutatót követve jó úton haladsz a Java-alkalmazásokban található képek hatékony kezeléséhez az Aspose.Imaging segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /java/image-processing-and-enhancement/dicom-image-filter-application/
 date: 2026-01-12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM Image Filtering with Aspise.Imaging for Java
 
 As the field of medical imaging advances, **medical image enhancement** becomes a cornerstone for accurate diagnosis and research. DICOM (Digital Imaging and Communications in Medicine) files contain rich clinical data, but they often need post‑processing—such as applying median filters or other image filters—to improve visual quality, reduce noise, or highlight specific structures. In this comprehensive guide, we’ll walk you through the steps to **apply image filters** to DICOM images using Aspose.Imaging for Java, empowering you to perform effective medical image enhancement with just a few lines of code.
@@ -132,11 +126,3 @@ In this step‑by‑step guide, we demonstrated how to perform **medical image e
 **Last Updated:** 2026-01-12  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

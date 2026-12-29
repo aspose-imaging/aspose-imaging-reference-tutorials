@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Regolazione della luminosità dell'immagine con Aspose.Imaging per .NET
 
 **Introduzione**
@@ -175,11 +170,3 @@ R: Sebbene tecnicamente fattibili, regolazioni estreme potrebbero peggiorare la 
 - **Forum di supporto**: [Comunità Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Questa guida dovrebbe essere una risorsa completa per padroneggiare le regolazioni della luminosità con Aspose.Imaging per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ ضغط GIF مع فقدان البيانات باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -146,11 +141,3 @@ using (Image image = Image.Load("@YOUR_DOCUMENT_DIRECTORY/anim_orig.gif"))
 - **نسخة تجريبية مجانية**: [جربها](https://releases.aspose.com/imaging/net/)
 - **رخصة مؤقتة**: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

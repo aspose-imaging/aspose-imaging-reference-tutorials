@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanarak DICOM Görüntülerini BMP Olarak Ayarlayın ve Kaydedin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -182,11 +177,3 @@ Daha fazla araştırma ve destek için:
 - **Belgeleme**: [Aspose.Görüntüleme Belgeleri](https://reference.aspose.com/imaging/net/)
 - **Kütüphaneyi İndir**: [Sürümler](https://releases.aspose.com/imaging/net/)
 - **Lisans Satın Al**: [Aspose Satınalma Portalı](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

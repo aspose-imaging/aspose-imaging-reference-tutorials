@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Filter Konvolusi dengan Aspose.Imaging .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -224,11 +219,3 @@ Dengan mengikuti panduan ini, Anda dapat menerapkan filter konvolusi secara efek
 - Bereksperimenlah dengan berbagai kernel dan kombinasi filter untuk melihat efeknya pada gambar.
 - Integrasikan teknik penyaringan ini ke dalam proyek atau aplikasi yang lebih besar di mana manipulasi gambar memerlukan.
 - Jelajahi fitur Aspose.Imaging lainnya, seperti konversi gambar dan pengeditan metadata, untuk lebih menyempurnakan peralatan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

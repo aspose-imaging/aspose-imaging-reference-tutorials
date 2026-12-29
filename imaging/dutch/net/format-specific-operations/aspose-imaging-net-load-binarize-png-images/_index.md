@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers beeldverwerking met Aspose.Imaging .NET: PNG-afbeeldingen laden en binariseren
 
 ## Invoering
@@ -153,11 +148,3 @@ In deze tutorial heb je geleerd hoe je de kracht van Aspose.Imaging voor .NET ku
 - **Gratis proefperiode:** [Start een gratis proefperiode](https://releases.aspose.com/imaging/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu s Aspose.Imaging v Javě: Načítání a ukládání souborů FODG jako PNG
 
 ## Zavedení
@@ -216,11 +211,3 @@ Další kroky:
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Zvládnutím těchto technik jste na dobré cestě k využití Aspose.Imaging pro sofistikované úlohy zpracování obrazu v Javě. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

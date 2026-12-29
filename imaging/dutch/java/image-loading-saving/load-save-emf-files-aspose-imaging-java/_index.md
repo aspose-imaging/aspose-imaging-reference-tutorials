@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Enhanced Metafile (EMF) laden en opslaan met Aspose.Imaging voor Java
 
 ## Invoering
@@ -199,11 +194,3 @@ Gebruik altijd try-catch-blokken om mogelijke IOExceptions of andere runtime-uit
 - **Steun**: Doe mee aan de discussie op [Aspose Forum](https://forum.aspose.com/c/imaging/14).
 
 Met deze bronnen bent u goed toegerust om dieper in beeldverwerking te duiken met Aspose.Imaging voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

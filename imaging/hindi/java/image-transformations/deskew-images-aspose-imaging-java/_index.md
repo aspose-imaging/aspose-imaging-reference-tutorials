@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Imaging का उपयोग करके छवियों को कैसे डिस्क्यू करें
 
 ## परिचय
@@ -185,11 +180,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 हमें उम्मीद है कि यह गाइड आपको Aspose.Imaging का उपयोग करके अपने जावा अनुप्रयोगों में डेस्क्यूइंग सुविधाओं को कुशलतापूर्वक लागू करने में मदद करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

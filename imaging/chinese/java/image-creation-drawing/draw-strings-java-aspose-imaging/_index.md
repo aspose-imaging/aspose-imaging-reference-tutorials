@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 标题：掌握使用 Aspose.Imaging Java 绘制具有不同对齐方式的字符串
 
 ## 介绍
@@ -207,11 +202,3 @@ image.save();
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14) 
 
 探索这些资源，进一步加深您对 Aspose.Imaging for Java 的理解和掌握。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

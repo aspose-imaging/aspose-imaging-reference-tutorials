@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG EXIF címkék olvasása az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ A5: Látogassa meg a [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [ez az oldal](https://releases.aspose.com/imaging/net/).
 - **Vásárlás**Licenc beszerzéséhez látogasson el a következő oldalra: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Elérhető itt: [ezek a linkek](https://releases.aspose.com/imaging/net/) és [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

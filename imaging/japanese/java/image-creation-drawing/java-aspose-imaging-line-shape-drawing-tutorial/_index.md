@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用して Java で線と図形の描画を実装する方法
 
 ## 導入
@@ -244,11 +239,3 @@ Aspose.Imagingライブラリを活用して、Javaで線、図形、パター�
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java で描画機能を実装するための包括的なガイドができました。これらのテクニックを試して、プロジェクトに取り入れてみましょう。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po ładowaniu, przycinaniu i zapisywaniu obrazów EMF w Javie przy użyciu Aspose.Imaging
 
 ## Wstęp
@@ -182,11 +177,3 @@ A5: Postępuj zgodnie z instrukcjami podanymi w części dotyczącej nabywania l
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/imaging/14)
 
 Wykorzystując te zasoby, możesz dalej eksplorować możliwości Aspose.Imaging i rozwiązywać wszelkie problemy, jakie napotkasz podczas implementacji. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

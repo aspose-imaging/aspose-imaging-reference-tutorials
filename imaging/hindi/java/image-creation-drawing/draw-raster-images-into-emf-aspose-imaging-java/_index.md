@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging का उपयोग करके EMF में रास्टर छवियां कैसे बनाएं
 
 ## परिचय
@@ -217,11 +212,3 @@ Aspose.Imaging लाइब्रेरी के विस्तृत दस�
 - **सहयता मंच**: [Aspose.Imaging समर्थन](https://forum.aspose.com/c/imaging/14) 
 
 आज ही Aspose.Imaging for Java के साथ अपनी यात्रा शुरू करें और इमेज प्रोसेसिंग में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

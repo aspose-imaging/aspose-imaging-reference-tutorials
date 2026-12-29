@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # निर्बाध पारदर्शिता नियंत्रण के लिए Aspose.Imaging .NET के साथ मैन्युअल इमेज मास्किंग के लिए व्यापक गाइड
 
 ## परिचय
@@ -175,11 +170,3 @@ Aspose.Imaging की क्षमताओं का अन्वेषण ज�
 - **प्रलेखन**: [Aspose.Imaging .NET दस्तावेज़ीकरण](https://reference.aspose.com/imaging/net/)
 - **डाउनलोड करना**: [Aspose.Imaging रिलीज़](https://releases.aspose.com/imaging/net/)
 - **खरीदना**: [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

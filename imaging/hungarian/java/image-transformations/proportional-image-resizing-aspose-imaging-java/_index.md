@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Arányos képátméretezés elsajátítása Aspose.Imaging segítségével Java-ban
 
 ## Bevezetés
@@ -203,11 +198,3 @@ Készen állsz kipróbálni? Látogass el ide: [Aspose.Imaging dokumentáció](h
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Próbáld ki az Aspose.Imaging ingyenes verzióját](https://releases.aspose.com/imaging/java/) és [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Kezdje el magabiztosan a képfeldolgozási útját, tudván, hogy a megfelelő eszközök állnak rendelkezésére!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

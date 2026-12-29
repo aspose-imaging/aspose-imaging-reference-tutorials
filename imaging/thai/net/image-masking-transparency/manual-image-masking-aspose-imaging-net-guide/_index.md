@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมสำหรับการมาสก์ภาพด้วยตนเองด้วย Aspose.Imaging .NET เพื่อการควบคุมความโปร่งใสที่ราบรื่น
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ using (RasterImage image = (RasterImage)Image.Load(sourceFileName))
 - **เอกสารประกอบ**- [เอกสารประกอบ Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **ดาวน์โหลด**- [Aspose.Imaging เปิดตัว](https://releases.aspose.com/imaging/net/)
 - **ซื้อ**- [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

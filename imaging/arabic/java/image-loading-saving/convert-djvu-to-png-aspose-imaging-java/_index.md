@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل وحفظ صور DJVU بتنسيق PNG باستخدام Aspose.Imaging Java
 
 في عصرنا الرقمي، أصبحت إدارة صور المستندات بكفاءة أمرًا بالغ الأهمية لتطبيقات متنوعة، مثل الأرشفة والمشاركة وتحرير المستندات الممسوحة ضوئيًا. يُستخدم تنسيق DJVU بكثرة نظرًا لتوازنه بين جودة الصورة وحجم الملف. ومع ذلك، فإن تحويل هذه الملفات إلى تنسيقات مدعومة على نطاق أوسع، مثل PNG، يُحسّن إمكانية الوصول والاستخدام. سيرشدك هذا البرنامج التعليمي إلى كيفية تحميل صورة DJVU وحفظ كل صفحة كملف PNG مستقل باستخدام Aspose.Imaging for Java، وهي مكتبة قوية مصممة لمعالجة الصور بسهولة.
@@ -216,11 +211,3 @@ public class SaveDjvuPagesAsPng {
 - **منتدى الدعم**:لأي أسئلة، قم بزيارة منتدى دعم Aspose على [منتديات أسبوزي](https://forum.aspose.com/c/imaging/14).
 
 من خلال اتباع هذا الدليل، يمكنك إدارة صور DJVU وتحويلها بكفاءة باستخدام Aspose.Imaging for Java، مما يعزز سير عمل معالجة المستندات لديك بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,11 +7,6 @@ url: /zh/java/image-loading-saving/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 Java 图像加载与保存教程
 
 如果你正在使用 Java 并且需要 **convert CDR to PNG**，你来对地方了。此中心收集了所有 Aspose.Imaging for Java 的必备教程——从基础的图像加载与保存到高级格式转换，如 **convert djvu to pdf**、**optimize webp images**、**convert emf to bmp**、**convert wmf to png** 和 **convert tiff to jpeg**。无论你是构建批处理流水线还是单文件转换器，这些一步步的指南都提供了干净、可维护的代码，直接可嵌入你的项目中。
@@ -79,11 +74,3 @@ weight: 3
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

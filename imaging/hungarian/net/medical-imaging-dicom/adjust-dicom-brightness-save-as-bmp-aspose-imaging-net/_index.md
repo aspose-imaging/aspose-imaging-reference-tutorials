@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM képek módosítása és mentése BMP formátumban az Aspose.Imaging for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -182,11 +177,3 @@ További információkért és támogatásért:
 - **Dokumentáció**: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/)
 - **Letöltési könyvtár**: [Kiadások](https://releases.aspose.com/imaging/net/)
 - **Licenc vásárlása**: [Aspose Beszerzési Portál](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

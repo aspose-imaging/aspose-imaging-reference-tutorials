@@ -13,12 +13,6 @@ url: /ar/java/document-conversion-and-processing/frame-saving-in-different-raste
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff to png java – تحويل TIFF إلى PNG وحفظ الإطارات بصيغ نقطية مختلفة
 
 العمل مع ملفات TIFF متعددة الصفحات هو سيناريو شائع في التطبيقات التي تتعامل مع مستندات كثيرة. إذا كنت بحاجة إلى **convert tiff to png**—أو استخراج الإطارات الفردية وتخزينها بصيغ نقطية أخرى—Aspose.Imaging for Java يجعل العملية بسيطة وعالية الأداء. في هذا الدرس سنستعرض الخطوات الدقيقة لتحميل ملف TIFF، والتكرار عبر إطاراته، وحفظ كل إطار كـ PNG (يمكنك بسهولة التحويل إلى BMP أو GIF لاحقًا). في النهاية ستتعرف أيضًا على **how to convert tiff** إلى أي من الصيغ النقطية المدعومة ببضع أسطر من الشيفرة.
@@ -116,11 +110,3 @@ A: لأي أسئلة أو مشكلات أو مساعدة بخصوص Aspose.Imagi
 **آخر تحديث:** 2026-04-28  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

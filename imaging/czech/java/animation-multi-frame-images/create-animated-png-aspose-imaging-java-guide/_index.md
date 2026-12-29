@@ -56,10 +56,6 @@ url: /cs/java/animation-multi-frame-images/create-animated-png-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření animovaného PNG pomocí Aspose.Imaging v Javě: komplexní průvodce implementací
 
 ## Úvod
@@ -324,11 +320,3 @@ Utils.deleteFile(outputFilePath);
 - [Průvodce animovaným PNG v Aspose Imaging Java](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)
 - [Zpracování PNG v Javě s Aspose.Imaging: Komplexní průvodce](/imaging/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/)
 - [Tutoriál zpracování obrázků v Javě – Vícevláknový export obrázků s Aspose.Imaging pro Javu](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

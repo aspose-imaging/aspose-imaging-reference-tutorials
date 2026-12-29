@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ nhị phân hóa hình ảnh với ngưỡng cố định bằng cách sử dụng Aspose.Imaging Java
 
 **Giới thiệu**
@@ -194,11 +189,3 @@ A5: Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh bao gồm 
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn đã trang bị cho mình các kỹ năng để xử lý các tác vụ nhị phân hóa hình ảnh một cách hiệu quả bằng cách sử dụng Aspose.Imaging cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

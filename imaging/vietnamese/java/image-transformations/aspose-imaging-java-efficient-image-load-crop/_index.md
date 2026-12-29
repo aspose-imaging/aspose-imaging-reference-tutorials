@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging Java: Tải và cắt ảnh hiệu quả
 
 Bạn có muốn đơn giản hóa các tác vụ xử lý hình ảnh của mình trong Java không? Aspose.Imaging Java cung cấp các tính năng mạnh mẽ có thể giúp bạn tải, lưu trữ đệm và cắt hình ảnh hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn triển khai các chức năng này bằng Aspose.Imaging cho Java, nâng cao cả hiệu suất và quy trình làm việc.
@@ -195,11 +190,3 @@ Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để đánh giá thông qua [Trang mua hàng](https://purchase.aspose.com/temporary-license/).
 
 Hãy bắt đầu triển khai các tính năng này ngay hôm nay và trải nghiệm khả năng xử lý hình ảnh nâng cao trong các ứng dụng Java của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

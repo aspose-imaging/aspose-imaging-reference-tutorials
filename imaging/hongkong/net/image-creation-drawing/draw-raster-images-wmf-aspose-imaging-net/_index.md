@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 將光柵影像繪製到 WMF 檔案上
 
 ## 介紹
@@ -190,11 +185,3 @@ Aspose.Imaging 與 .NET Core 和 .NET 5/6+ 完全相容，適合跨平台開發�
 - **購買許可證**：購買許可證以便繼續使用 [此連結](https://purchase.aspose.com/buy)
 - **免費試用**：下載試用版來測試功能 [這裡](https://releases.aspose.com/imaging/net/)
 - **臨時執照**：申請臨時許可證以獲得完整功能訪問 [這裡](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

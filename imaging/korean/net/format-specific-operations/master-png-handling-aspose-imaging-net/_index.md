@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용한 PNG 이미지 처리 마스터하기: 포괄적인 튜토리얼
 
 ## 소개
@@ -101,11 +96,3 @@ string outputDir = @"YOUR_OUTPUT_DIRECTORY";
 // 유지된 옵션으로 이미지 저장
 image.Save(outputDir + "result.png\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

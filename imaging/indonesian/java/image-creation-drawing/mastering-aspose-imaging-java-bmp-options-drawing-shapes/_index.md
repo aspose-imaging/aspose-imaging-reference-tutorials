@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar dengan Aspose.Imaging Java: Mengonfigurasi Opsi BMP dan Menggambar Bentuk
 
 ## Perkenalan
@@ -217,11 +212,3 @@ A: Tentu saja. Program ini menangani berbagai format gambar secara efisien, term
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Sekarang Anda telah dibekali dengan pengetahuan ini, lanjutkan dan coba terapkan fitur-fitur ini dalam aplikasi Java Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

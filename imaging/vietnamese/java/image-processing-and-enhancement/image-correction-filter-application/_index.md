@@ -9,12 +9,6 @@ url: /vi/java/image-processing-and-enhancement/image-correction-filter-applicati
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ứng dụng Bộ lọc Chỉnh sửa Hình ảnh với Aspose.Imaging cho Java
 
 Trong lĩnh vực hình ảnh kỹ thuật số, nhu cầu chỉnh sửa và cải thiện ảnh luôn hiện hữu. Dù bạn là một nhiếp ảnh gia chuyên nghiệp, một nhà thiết kế đồ họa, hay chỉ đơn giản là người thích tinh chỉnh ảnh của mình, việc biết **cách nâng cao ảnh** là điều thiết yếu. Aspose.Imaging cho Java là một thư viện mạnh mẽ có thể giúp bạn đạt được điều đó. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách áp dụng các bộ lọc chỉnh sửa, điều chỉnh độ tương phản, và thậm chí **sharpen image Java** để có được kết quả tốt nhất.
@@ -156,11 +150,3 @@ rasterImage.save("Your Document Directory" + "a1_out.jpg");
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Imaging cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

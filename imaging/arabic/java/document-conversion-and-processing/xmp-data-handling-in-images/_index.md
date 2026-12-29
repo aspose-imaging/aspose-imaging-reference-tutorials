@@ -87,12 +87,6 @@ url: /ar/java/document-conversion-and-processing/xmp-data-handling-in-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة بيانات XMP في الصور باستخدام Aspose.Imaging للـ Java
 
 Aspose.Imaging هي **java image processing library** التي تتيح لك العمل مع العشرات من صيغ الرسوم النقطية والمتجهة. في هذا الدرس ستتعلم كيفية تضمين واسترجاع بيانات XMP (منصة البيانات الوصفية القابلة للتوسيع) في الصور باستخدام Aspose.Imaging للـ Java. في النهاية، ستتمكن من تخزين المؤلف، الوصف، والبيانات الوصفية المخصصة مباشرة داخل ملفات الصور، مما يجعلها قابلة للبحث وتصف نفسها.
@@ -281,20 +275,11 @@ try (TiffImage image = new TiffImage(new TiffFrame(tiffOptions, rect.getWidth(),
 **تم الاختبار مع:** Aspose.Imaging for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إتقان معالجة صور Java: تعديل بيانات EXIF باستخدام Aspose.Imaging](/imaging/java/metadata-exif-operations/java-image-processing-copy-modify-exif-aspose-imaging/)
 - [معالجة صور Java باستخدام Aspose.Imaging: تحميل، تحسين وحفظ الصور](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [معالجة صور Java المتقدمة باستخدام مكتبة Aspose.Imaging](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
         

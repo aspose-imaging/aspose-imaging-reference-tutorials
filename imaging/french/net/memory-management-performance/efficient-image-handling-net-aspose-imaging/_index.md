@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion efficace des images dans .NET avec Aspose.Imaging
 
 ## Introduction
@@ -164,11 +159,3 @@ Pour plus d'informations et d'assistance :
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide complet, vous serez bien équipé pour aborder les tâches de traitement d'images dans vos applications .NET avec confiance et efficacité. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

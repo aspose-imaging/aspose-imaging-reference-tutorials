@@ -6,11 +6,6 @@ weight: 14
 url: "/net/batch-processing-multi-threading/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Multithread Aspose.Imaging in .NET: Batch Processing and Multi-threading Tutorials
 
 In this guide, you'll discover **how to multithread Aspose.Imaging in .NET** so you can speed up batch image workflows, reduce memory pressure, and make the most of modern multi‑core processors. We'll walk through the core concepts, show you why multi‑threaded image processing matters, and point you to ready‑to‑use tutorials that demonstrate the technique in real projects.
@@ -55,7 +50,7 @@ Multithreaded image processing means running several image operations—such as 
 
 ## Available Tutorials
 
-### {{< relref "batch-tiff-conversion-net-aspose-imaging/_index.md" >}}
+### batch-tiff-conversion-net-aspose-imaging/
 Learn how to efficiently **convert multiple TIFF images** using the powerful Aspose.Imaging library with this detailed guide. Enhance your .NET applications now!
 
 ## Common use cases
@@ -94,11 +89,3 @@ A: The temporary license imposes no functional limits on multithreading; it only
 **Last Updated:** 2026-02-12  
 **Tested With:** Aspose.Imaging 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

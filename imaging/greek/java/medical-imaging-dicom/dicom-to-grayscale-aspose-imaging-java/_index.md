@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή εικόνων DICOM σε κλίμακα του γκρι χρησιμοποιώντας Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ image.save(outputFile, new BmpOptions());
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Imaging Java και εξερευνήστε τις τεράστιες δυνατότητες της επεξεργασίας εικόνας σε Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

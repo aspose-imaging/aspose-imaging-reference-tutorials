@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Продвинутый рисунок
-
 
 Если вы когда-либо хотели погрузиться в захватывающий мир продвинутого рисования и обработки изображений с помощью Aspose.Imaging для .NET, вы в правильном месте. Эта статья проведет вас через все тонкости использования мощи Aspose.Imaging для создания потрясающей графики, независимо от того, являетесь ли вы опытным разработчиком или только начинаете.
 
@@ -46,11 +39,3 @@
 Изучите создание и обработку изображений с помощью Aspose.Imaging для .NET. Научитесь рисовать и редактировать изображения в C# с легкостью.
 ### [Рисование с использованием GraphicsPath в Aspose.Imaging для .NET](./draw-using-graphicspath/)
 Создавайте потрясающую графику в .NET с Aspose.Imaging. Изучите пошаговые руководства и откройте для себя мощь обработки изображений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak oříznout a uložit obrázky DICOM pomocí Aspose.Imaging pro .NET: Podrobný návod
 
 ## Zavedení
@@ -185,11 +180,3 @@ Zkuste implementovat řešení ještě dnes a uvidíte, jak se hodí do vašeho 
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence:** [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

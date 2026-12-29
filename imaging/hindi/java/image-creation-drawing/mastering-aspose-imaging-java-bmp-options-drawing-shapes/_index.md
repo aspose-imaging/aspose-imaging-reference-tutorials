@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ इमेज प्रोसेसिंग में महारत हासिल करना: BMP विकल्पों को कॉन्फ़िगर करना और आकृतियाँ बनाना
 
 ## परिचय
@@ -217,11 +212,3 @@ Aspose.Imaging के साथ काम करते समय, निम्�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 अब जब आप इस ज्ञान से लैस हैं, तो आगे बढ़ें और अपने जावा अनुप्रयोगों में इन सुविधाओं को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

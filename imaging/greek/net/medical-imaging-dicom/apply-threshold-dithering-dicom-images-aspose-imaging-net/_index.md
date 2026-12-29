@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε την Threshold Dithering σε εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ image.Save(outputDir + "/DitheringForDICOMImage_out.bmp", new BmpOptions());
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Αυτός ο ολοκληρωμένος οδηγός σας εξοπλίζει με όλα όσα χρειάζεστε για να εφαρμόσετε την πρόσμειξη κατωφλίου σε εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging για .NET, βελτιώνοντας τις δυνατότητες επεξεργασίας εικόνας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar uma imagem SVG com Aspose.Imaging Java: um tutorial abrangente
 
 ## Introdução
@@ -181,11 +176,3 @@ Para explorar mais o Aspose.Imaging, considere explorar outros recursos, como co
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Agora que você está equipado com o conhecimento para carregar imagens SVG usando o Aspose.Imaging para Java, embarque em seus projetos com confiança e criatividade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

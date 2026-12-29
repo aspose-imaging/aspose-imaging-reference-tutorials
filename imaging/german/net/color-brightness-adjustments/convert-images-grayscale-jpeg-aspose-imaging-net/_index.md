@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konvertieren Sie Bilder mit Aspose.Imaging für .NET in Graustufen-JPEG
 
 ## Einführung
@@ -164,11 +159,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Techniken umzusetze
 - **Kostenlose Testversion:** https://releases.aspose.com/imaging/net/
 - **Temporäre Lizenz:** https://purchase.aspose.com/temporary-license/
 - **Unterstützung:** https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

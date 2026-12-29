@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Gamma Gambar DICOM dengan Aspose.Imaging untuk .NET
 
 Saat bekerja dengan gambar medis, penyesuaian yang tepat sering kali diperlukan untuk meningkatkan kualitas dan kejelasannya. Aspose.Imaging for .NET adalah pustaka canggih yang memungkinkan Anda memanipulasi berbagai format gambar, termasuk DICOM (Digital Imaging and Communications in Medicine). Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses penyesuaian gamma gambar DICOM menggunakan Aspose.Imaging for .NET.
@@ -106,11 +100,3 @@ A4: Aspose.Imaging untuk .NET menawarkan berbagai fitur, termasuk pemotongan gam
 ### Q5: Bagaimana saya bisa mendapatkan dukungan teknis untuk Aspose.Imaging for .NET?
 
 A5: Untuk bantuan teknis dan dukungan komunitas, Anda dapat mengunjungi [Forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

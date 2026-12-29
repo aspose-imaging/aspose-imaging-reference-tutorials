@@ -10,12 +10,6 @@ url: /de/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Medianfilter Java – Median‑ und Wiener‑Filter anwenden
 
 In der Bildverarbeitung sind das Entfernen von Rauschen und die Verbesserung der Bildqualität entscheidende Aufgaben. Mit **median filter java** können Sie verrauschte Bilder effektiv mit Aspose.Imaging für Java säubern. In diesem Tutorial führen wir Sie Schritt für Schritt durch das Anwenden von Median‑ und Wiener‑Filtern, um ein Bild zu entrauschen, sodass Sie professionelle Ergebnisse erzielen, ohne komplexen Code schreiben zu müssen.
@@ -121,11 +115,3 @@ A5: Ja, Sie können Aspose.Imaging für Java in Webanwendungen für die serverse
 **Zuletzt aktualisiert:** 2026-01-17  
 **Getestet mit:** Aspose.Imaging für Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

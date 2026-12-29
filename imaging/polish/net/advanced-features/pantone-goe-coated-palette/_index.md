@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie palety kolorów Pantone Goe Coated z Aspose.Imaging dla .NET
 
 Czy jesteś gotowy zanurzyć się w tętniącym życiem świecie kolorów z Aspose.Imaging dla .NET? W tym samouczku krok po kroku pokażemy, jak pracować z paletą Pantone Goe Coated Palette przy użyciu Aspose.Imaging. Ta potężna biblioteka zapewnia narzędzia potrzebne do łatwego manipulowania i tworzenia obrazów. 
@@ -100,11 +94,3 @@ A4: Licencję na Aspose.Imaging dla .NET można nabyć pod adresem [Zakup Aspose
 ### P5: Gdzie mogę uzyskać pomoc lub zadać pytania?
 
 A5: Możesz odwiedzić forum społeczności Aspose.Imaging for .NET pod adresem [Wsparcie Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

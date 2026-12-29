@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके DICOM छवियों को घुमाएँ: एक डेवलपर गाइड
 
 ## परिचय
@@ -148,11 +143,3 @@ Aspose.Imaging .NET मानक के साथ संगत है, जिस
 - **डाउनलोड करना:** Aspose.Imaging का नवीनतम संस्करण यहाँ से प्राप्त करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/imaging/net/).
 - **खरीद और लाइसेंसिंग:** खरीद विकल्पों पर अधिक जानकारी यहां उपलब्ध है [खरीदना](https://purchase.aspose.com/buy) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** प्रश्नों या समस्याओं के लिए कृपया यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

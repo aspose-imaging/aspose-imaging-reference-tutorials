@@ -12,11 +12,6 @@ keywords:
 - Deflate compression in Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Use Aspose.Imaging Java for Image Compression and Format Conversion
 
 In the realm of digital imaging, efficient file management is crucial, especially when dealing with large volumes of high‑resolution images. Whether you're a developer or a photographer, **how to use Aspose** effectively can save both time and storage space. In this tutorial you’ll learn how to compress a PNG, convert it to a TIFF using Deflate compression, verify the alpha channel, and then convert the image back to a PNG with true‑color transparency—all with Aspose.Imaging for Java.
@@ -191,11 +186,3 @@ A: A free trial is available; however, full feature access for production requir
 - **Free Trial:** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Support:** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

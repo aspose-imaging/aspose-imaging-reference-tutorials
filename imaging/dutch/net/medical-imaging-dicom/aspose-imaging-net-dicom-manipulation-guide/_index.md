@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET onder de knie krijgen voor efficiënte DICOM-beeldmanipulatie
 
 In de medische beeldvorming is het verwerken van DICOM-bestanden (Digital Imaging and Communications in Medicine) cruciaal voor een gestroomlijnde zorgverlening. Of u nu een ontwikkelaar bent die medische software maakt of een IT-professional die radiologiegegevens beheert, kennis over het programmatisch laden, wijzigen en opslaan van DICOM-beelden kan uw workflows aanzienlijk verbeteren. Deze uitgebreide handleiding begeleidt u bij het gebruik van Aspose.Imaging voor .NET – een robuuste bibliotheek die is ontworpen om deze taken te vereenvoudigen.
@@ -129,11 +124,3 @@ A: De bewerking zal mislukken. Daarom is het raadzaam om te controleren of de ta
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Met deze uitgebreide handleiding bent u helemaal klaar om Aspose.Imaging voor .NET te gebruiken in uw DICOM-beeldmanipulatieprojecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

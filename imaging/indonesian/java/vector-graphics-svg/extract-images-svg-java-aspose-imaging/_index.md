@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Ekstraksi Gambar dari File SVG di Java menggunakan Aspose.Imaging
 
 Apakah Anda ingin mengelola dan mengekstrak gambar tertanam dalam file SVG secara efisien menggunakan Java? Panduan ini akan memandu Anda memanfaatkan kekuatan Aspose.Imaging untuk Java, pustaka tangguh yang dirancang khusus untuk tugas pemrosesan gambar. Dengan mengikuti tutorial komprehensif ini, Anda akan mempelajari cara memuat file SVG dengan lancar, mengekstrak gambar raster yang tertanam, menyimpannya secara individual, dan membersihkan file sementara setelahnya.
@@ -253,11 +248,3 @@ A: Pertimbangkan untuk menggunakan teknik pemrosesan batch dan mengoptimalkan pe
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Terapkan fitur-fitur ini dalam proyek Java Anda untuk membuka kemampuan baru dan menyederhanakan alur kerja pemrosesan gambar menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

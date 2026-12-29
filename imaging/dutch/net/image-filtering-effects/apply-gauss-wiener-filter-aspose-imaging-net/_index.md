@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het Gauss-Wienerfilter toepassen op gekleurde afbeeldingen met Aspose.Imaging .NET
 
 ## Invoering
@@ -161,11 +156,3 @@ A: Met een proeflicentie hebt u volledige toegang om te testen, maar er kunnen w
 - **Ondersteuningsforum:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Ontdek deze bronnen om je kennis te verdiepen en je beeldverwerkingsprojecten te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

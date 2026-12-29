@@ -12,11 +12,6 @@ url: /nl/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe PNG-achtergrondkleur te wijzigen en helderheid aan te passen met Aspose.Imaging Java
 
 Ontdek hoe u de beeldkwaliteit kunt verbeteren door kleur- en helderheidsaanpassingen te doen met behulp van onze uitgebreide Aspose.Imaging Java‑tutorials. In deze gids **wijzigt u de PNG‑achtergrondkleur** en leert u ook hoe u helderheid, contrast en gamma‑waarden programmatically kunt aanpassen. Elke tutorial biedt praktische Java‑codevoorbeelden voor veelvoorkomende verbeteringsscenario's, zodat u effectievere toepassingen kunt bouwen die de beeldkwaliteit en visuele aantrekkingskracht verbeteren.
@@ -85,11 +80,3 @@ A: De bibliotheek ondersteunt Java 8 en latere versies.
 **Laatst bijgewerkt:** 2026-04-22  
 **Getest met:** Aspose.Imaging for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

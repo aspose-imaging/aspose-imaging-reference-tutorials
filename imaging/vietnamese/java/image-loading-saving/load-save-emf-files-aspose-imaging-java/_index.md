@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và lưu Metafile nâng cao (EMF) bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Luôn sử dụng các khối try-catch để xử lý các IOException tiềm �
 - **Ủng hộ**:Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để tìm hiểu sâu hơn về xử lý hình ảnh với Aspose.Imaging for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

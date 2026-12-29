@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aplikovat Gaussův Wienerův filtr na barevné obrázky pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -161,11 +156,3 @@ A: Zkušební licence umožňuje plný přístup k testování, ale může obsah
 - **Fórum podpory:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a vylepšili své projekty zpracování obrazu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

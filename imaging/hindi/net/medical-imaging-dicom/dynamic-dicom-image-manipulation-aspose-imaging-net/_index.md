@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ गतिशील DICOM छवि हेरफेर
 
 ## परिचय
@@ -220,11 +215,3 @@ Aspose.Imaging के साथ काम करते समय इष्टत
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 यह मार्गदर्शिका आपको .NET के लिए Aspose.Imaging का उपयोग करके DICOM छवियों को आरेखित करने और उनमें हेरफेर करने में मदद करेगी, तथा अधिक जटिल छवि प्रसंस्करण अनुप्रयोगों के निर्माण के लिए आधार प्रदान करेगी।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

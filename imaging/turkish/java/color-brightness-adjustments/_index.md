@@ -11,11 +11,6 @@ url: /tr/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG Arka Plan Rengini Değiştirme ve Parlaklığı Ayarlama Aspose.Imaging Java ile
 
 Renk ve parlaklık ayarlamalarıyla görüntü kalitesini artırmanın yollarını kapsamlı Aspose.Imaging Java eğitimlerimizle keşfedin. Bu rehberde **PNG arka plan rengini değiştirecek** ve aynı zamanda parlaklık, kontrast ve gama değerlerini programlı olarak ayarlamayı öğreneceksiniz. Her eğitim, yaygın iyileştirme senaryoları için pratik Java kod örnekleri sunar ve görüntü kalitesini ve görsel çekiciliği artırabilecek daha etkili uygulamalar oluşturmanıza yardımcı olur.
@@ -82,11 +77,3 @@ A: Kütüphane Java 8 ve sonraki sürümleri destekler.
 **Son Güncelleme:** 2026-04-22  
 **Test Edilen Versiyon:** Aspose.Imaging for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

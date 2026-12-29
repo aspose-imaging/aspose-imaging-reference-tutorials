@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile Java'da DICOM Meta Verilerini Yönetme
 
 Günümüzün dijital sağlık hizmetleri ortamında, tıbbi görüntüleri etkili bir şekilde yönetmek hayati önem taşır. DICOM (Tıpta Dijital Görüntüleme ve İletişim) dosyalarının kullanımının artmasıyla, geliştiricilerin bu görüntüleri etkili bir şekilde ele almak için sağlam çözümlere ihtiyacı vardır; özellikle de meta verileri koruma veya düzenleme söz konusu olduğunda. Bu eğitim, DICOM meta verilerini kolayca yönetmek için Java için Aspose.Imaging'i kullanma konusunda size rehberlik edecektir.
@@ -184,11 +179,3 @@ DICOM meta verilerini Aspose.Imaging for Java ile yönetmek, tıbbi görüntüle
 - **Geçici Lisans**: Test için bir tane edinin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Imaging for Java ile DICOM meta verilerini verimli bir şekilde yönetmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

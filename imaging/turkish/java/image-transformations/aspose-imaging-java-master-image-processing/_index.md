@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging ile Görüntü İşlemede Ustalaşma: Arkaplanı Yükleme, Kaydetme ve Kaldırma
 
 ## giriiş
@@ -220,11 +215,3 @@ Ziyaret etmek [Aspose Desteği](https://forum.aspose.com/c/imaging/14) Toplulukt
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzu takip ederek projelerinizde Aspose.Imaging for Java'nın güçlü görüntü işleme yeteneklerinden yararlanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

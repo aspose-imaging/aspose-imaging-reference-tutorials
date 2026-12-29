@@ -36,12 +36,6 @@ url: /zh/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 图像处理库 – 使用 Aspose.Imaging 扩展和裁剪图像
 
 操作图片是网页开发者、设计师以及所有处理数字媒体的人的日常需求。在本教程中，您将学习 **如何扩展图像** 文件并使用 Aspose.Imaging for Java 高效地裁剪它们，Aspose.Imaging 是领先的 **image manipulation library java**。我们将完整演示工作流程——从加载源图片、缓存数据、定义裁剪矩形，到最终保存裁剪结果。
@@ -158,17 +152,8 @@ A: 请参阅官方文档 **[documentation](https://reference.aspose.com/imaging/
 **测试环境：** Aspose.Imaging for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Java 图像处理使用 Aspose.Imaging：加载、缓存和裁剪](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [使用 Aspose.Imaging for Java 的高级图像处理：加载、保存与去除背景](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Java 中的并行图像处理：多线程与批量处理](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

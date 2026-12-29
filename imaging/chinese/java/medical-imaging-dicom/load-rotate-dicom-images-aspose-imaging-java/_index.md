@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 加载和旋转 DICOM 图像
 
 欢迎阅读本指南，了解如何使用 **Aspose.Imaging for Java** 高效地加载、旋转和保存 DICOM 图像。无论您是医学成像新手，还是希望增强现有项目，本教程都能帮助您掌握轻松操作 DICOM 文件的必要技能。
@@ -187,11 +182,3 @@ A5：仔细检查代码中的语法错误，并确保所有依赖项都已正确
 - **支持**寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/imaging/10).
 
 按照本指南操作，您现在就可以自信地使用 Java 处理 DICOM 图像旋转了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

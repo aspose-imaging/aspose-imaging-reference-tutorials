@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Упрощенное сглаживание изображений DICOM с помощью Aspose.Imaging для .NET
 
 Дизеринг — это фундаментальный метод обработки изображений, используемый для уменьшения количества цветов в изображении с сохранением визуального качества. В этом пошаговом руководстве мы рассмотрим, как выполнить дизеринг на изображении DICOM с помощью Aspose.Imaging для .NET. Эта мощная библиотека предоставляет широкий спектр функций для обработки и обработки изображений, что делает ее отличным выбором для разработчиков, работающих с медицинскими изображениями. 
@@ -100,11 +94,3 @@ A4: Некоторые альтернативы Aspose.Imaging для .NET вк�
 ### В5: Как я могу получить поддержку по Aspose.Imaging для .NET?
 
 A5: Вы можете найти помощь и поддержку на [Форумы Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

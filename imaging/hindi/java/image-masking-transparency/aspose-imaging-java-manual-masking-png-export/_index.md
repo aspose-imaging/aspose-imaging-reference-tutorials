@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # व्यापक ट्यूटोरियल: मैन्युअल इमेज मास्किंग और निर्यात के लिए जावा के साथ Aspose.Imaging को लागू करना
 
 ## परिचय
@@ -219,11 +214,3 @@ Aspose.Imaging विभिन्न रंग प्रकारों का �
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/imaging/java/)
 - [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

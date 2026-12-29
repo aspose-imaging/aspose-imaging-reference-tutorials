@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Imaging Java: การโหลดรูปภาพและการดึงข้อมูลวันที่
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ System.out.println("Last modify date using info from FileInfo and XMP metadata: 
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 โปรดอย่าลังเลที่จะสำรวจแหล่งข้อมูลเหล่านี้เพื่อดูข้อมูลและการสนับสนุนโดยละเอียดเพิ่มเติม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

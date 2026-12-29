@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanarak JPEG Görüntülerden EXIF Etiketleri Nasıl Okunur
 
 ## giriiş
@@ -148,11 +143,3 @@ A5: Mümkün olan durumlarda görüntüleri paralel olarak işleyin ve belleği 
 - **Destek Forumu**: [Sorular Sorun](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET ile yolculuğunuza bugün başlayın ve görüntü meta verilerinin gücünden yararlanmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

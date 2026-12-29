@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تغيير حجم الصور بشكل متناسب باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -203,11 +198,3 @@ import com.aspose.imaging.examples.Utils;
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [جرب Aspose.Imaging مجانًا](https://releases.aspose.com/imaging/java/) و [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلة معالجة الصور الخاصة بك بثقة، مع العلم أنك تمتلك الأدوات المناسبة تحت تصرفك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

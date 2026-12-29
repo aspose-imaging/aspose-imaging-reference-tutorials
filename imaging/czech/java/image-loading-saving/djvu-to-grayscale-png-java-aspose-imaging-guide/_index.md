@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí konverze obrázků DjVu v Javě: Průvodce používáním Aspose.Imaging
 
 ## Zavedení
@@ -209,11 +204,3 @@ A5: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14) o 
 - **Nákup:** Zakupte si licenci pro plný přístup a podporu [zde](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte si funkce [zde](https://releases.aspose.com/imaging/java/).
 - **Dočasná licence:** Získejte dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

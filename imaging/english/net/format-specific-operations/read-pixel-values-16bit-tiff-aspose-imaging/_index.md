@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Read Pixel Values from 16-bit TIFF Images Using Aspose.Imaging for .NET
 ## Introduction
 Are you looking to extract pixel values from a 16-bit TIFF image using .NET? Handling high-bit-depth images like TIFF can be complex. With **Aspose.Imaging for .NET**, you simplify this process, gaining precise control over your image data without delving into manual bit manipulation.
@@ -141,11 +136,3 @@ As your next step, consider exploring additional features of Aspose.Imaging or i
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Embark on your journey to mastering image processing with Aspose.Imaging for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

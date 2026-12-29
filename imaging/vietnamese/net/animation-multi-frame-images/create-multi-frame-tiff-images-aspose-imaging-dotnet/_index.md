@@ -13,11 +13,6 @@ url: /vi/net/animation-multi-frame-images/create-multi-frame-tiff-images-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Chuyển Đổi JPEG sang TIFF và Tạo Hình Ảnh TIFF Đa Khung với Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -261,14 +256,6 @@ Bài hướng dẫn này đã trình bày các bước thiết yếu để **con
 - Thử nghiệm các loại nén và độ sâu màu khác.  
 - Khám phá các tính năng bổ sung của Aspose.Imaging như xử lý metadata hoặc chuyển đổi PDF.  
 - Tham khảo tài liệu chính thức ([official documentation](https://reference.aspose.com/imaging/net/)) để có những hiểu biết sâu hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

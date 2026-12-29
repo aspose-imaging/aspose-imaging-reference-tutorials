@@ -9,14 +9,6 @@ url: /th/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดวงรีด้วย Aspose.Imaging สำหรับ .NET
 
 ในบทแนะนำนี้ เราจะสาธิต **วิธีวาดวงรี** ด้วย Aspose.Imaging สำหรับ .NET. Aspose.Imaging เป็นไลบรารีที่ทรงพลังซึ่งช่วยให้คุณจัดการและสร้างภาพในรูปแบบต่าง ๆ ภายในแอปพลิเคชัน .NET ของคุณ เราจะเริ่มด้วยการแนะนำแนวคิดและข้อกำหนดเบื้องต้น จากนั้นจะแบ่งตัวอย่างแต่ละส่วนออกเป็นหลายขั้นตอนเพื่อให้เข้าใจชัดเจน
@@ -165,14 +157,6 @@ Aspose.Imaging for .NET มีคุณลักษณะหลากหลา�
 ### Q5: ฉันจะขอรับการสนับสนุนสำหรับ Aspose.Imaging สำหรับ .NET หากพบปัญหาได้อย่างไร?
 
 คุณสามารถขอรับการสนับสนุนและเข้าร่วมชุมชน Aspose ได้ที่ [forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İleri Çizim
-
 
 Aspose.Imaging for .NET kullanarak gelişmiş çizim ve görüntü düzenlemenin büyüleyici dünyasına dalmak istediyseniz, doğru yerdesiniz. Bu makale, ister deneyimli bir geliştirici olun ister yeni başlıyor olun, çarpıcı grafikler oluşturmak için Aspose.Imaging'in gücünden yararlanmanın inceliklerini anlatan bir yolculuğa çıkaracak.
 
@@ -46,11 +39,3 @@ Burada sağlanan adım adım eğitimler, GraphicsPath'in potansiyelinden yararla
 Aspose.Imaging for .NET ile görüntü oluşturma ve düzenlemeyi keşfedin. C# dilinde kolaylıkla görüntü çizmeyi ve düzenlemeyi öğrenin.
 ### [Aspose.Imaging for .NET'te GraphicsPath Kullanarak Çizim](./draw-using-graphicspath/)
 Aspose.Imaging ile .NET'te çarpıcı grafikler oluşturun. Adım adım eğitimleri keşfedin ve görüntü işlemenin gücünü açığa çıkarın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /zh-hant/java/document-conversion-and-processing/frame-saving-in-different-
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff to png java – 將 TIFF 轉換為 PNG 並將幀儲存為不同的光柵格式
 
 在文件密集的應用程式中，處理多頁 TIFF 檔案是常見的情況。 如果您需要 **convert tiff to png**——或提取單獨的幀並將其存儲為其他光柵格式——Aspose.Imaging for Java 讓此過程簡單且高效。 在本教學中，我們將逐步說明載入 TIFF、遍歷其幀，並將每個幀儲存為 PNG 的具體步驟（您可以輕鬆切換為 BMP 或 GIF）。 最後，您還將看到如何 **how to convert tiff** 只需幾行程式碼即可轉換為任何受支援的光柵格式。
@@ -115,11 +109,3 @@ A: 若有任何問題、疑慮或需要協助，請前往 [Aspose Imaging forum]
 **最後更新：** 2026-04-28  
 **測試環境：** Aspose.Imaging for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

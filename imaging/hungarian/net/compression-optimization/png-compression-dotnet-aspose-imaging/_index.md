@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG fájlméret optimalizálása .NET-ben az Aspose.Imaging használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ A5: Bár rendkívül sokoldalú, mindig tekintse át a [dokumentáció](https://
 - **Ingyenes próbaverzió**Teszteld az Aspose.Imaging alkalmazást korlátozások nélkül egy letöltéssel [Ingyenes próbaverzió](https://releases.aspose.com/imaging/net/).
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes engedélyt hosszabbított értékelésre a következőtől: [Ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Lépjen kapcsolatba a közösséggel, vagy kérjen segítséget a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

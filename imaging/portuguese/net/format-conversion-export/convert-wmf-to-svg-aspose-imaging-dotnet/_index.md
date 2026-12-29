@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter WMF para SVG usando Aspose.Imaging para .NET: um guia completo
 
 ## Introdução
@@ -175,11 +170,3 @@ Pronto para experimentar? Mergulhe fundo em [Documentação do Aspose.Imaging](h
 - **Teste grátis**: [Comece seu teste gratuito](https://releases.aspose.com/imaging/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte Aspose.Imaging]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง WMF เป็น PDF โดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -206,11 +201,3 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/input.wmf")) {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 การทำตามขั้นตอนเหล่านี้อย่างเชี่ยวชาญจะช่วยให้คุณจัดการการแปลง WMF เป็น PDF ได้อย่างง่ายดาย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

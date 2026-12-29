@@ -16,12 +16,6 @@ url: /fr/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment recadrer une image en rectangle avec Aspose.Imaging pour Java
 
 Dans le monde numérique d'aujourd'hui, en constante évolution, savoir **comment recadrer une image** rapidement et de manière fiable est une exigence fondamentale pour tout flux de travail d'image basé sur Java. Que vous recadriez des photos téléchargées par les utilisateurs pour un service web, que vous génériez des miniatures cohérentes pour un catalogue e‑commerce, ou que vous prépariez des ressources pour une campagne marketing, Aspose.Imaging pour Java offre une API propre et haute performance pour accomplir la tâche. Dans ce tutoriel, nous parcourrons le recadrage d'un rectangle à partir d'une image et l'extension d'un canevas d'image — parfait pour quiconque souhaite maîtriser les techniques de traitement d'image en Java.
@@ -137,11 +131,3 @@ Vous avez maintenant appris **comment recadrer une image** en rectangle et même
 **Dernière mise à jour :** 2026-05-03  
 **Testé avec :** Aspose.Imaging for Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

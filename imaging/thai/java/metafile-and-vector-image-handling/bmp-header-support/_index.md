@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรองรับ BMP Header ด้วย Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -107,11 +101,3 @@ A4: Aspose.Imaging รองรับรูปแบบภาพต่างๆ 
 ### คำถามที่ 5: ฉันจะขอใบอนุญาตชั่วคราวสำหรับ Aspose.Imaging ได้อย่างไร
 
 A5: คุณสามารถรับใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์การทดสอบและการพัฒนาได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

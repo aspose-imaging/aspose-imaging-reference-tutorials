@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a ukládání EMF grafiky s textem pomocí Aspose.Imaging .NET: Komplexní průvodce
 
 ## Zavedení
@@ -152,11 +147,3 @@ Jste připraveni začít? Zkuste toto řešení implementovat ve svém dalším 
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14) 
 
 Prozkoumejte tyto zdroje a ponořte se hlouběji do možností Aspose.Imaging a vylepšete své .NET aplikace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

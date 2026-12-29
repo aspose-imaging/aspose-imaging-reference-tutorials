@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání a oříznutí obrázků WMF pomocí Aspose.Imaging pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -189,11 +184,3 @@ Další kroky by mohly zahrnovat experimentování s různými obrazovými form�
 - **Fórum podpory**: [Podpora zobrazování Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu s Aspose.Imaging ještě dnes a odemkněte plný potenciál zpracování obrazu v .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

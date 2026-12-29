@@ -10,12 +10,6 @@ url: /es/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividir fotogramas TIFF de varias páginas con Aspose.Imaging para Java
 
 ## Introducción
@@ -126,11 +120,3 @@ R5: Sí, Aspose.Imaging para Java admite una amplia gama de formatos de imagen, 
 **Última actualización:** 2026-01-04  
 **Probado con:** Aspose.Imaging para Java 24.12 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

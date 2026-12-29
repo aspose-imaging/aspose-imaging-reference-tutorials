@@ -51,10 +51,6 @@ url: /ru/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить цвет фона java с Aspose.Imaging
 
 ## Введение
@@ -308,11 +304,3 @@ A: Установите `image.getGraphics().setSmoothingMode(SmoothingMode.Anti
 - [Манипуляция изображениями Java: Рисование фигур с Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [Загрузка и сохранение изображений в PDF с Aspose.Imaging в Java: Полное руководство](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [Мастер обработки изображений с Aspose.Imaging для Java: загрузка, сохранение и удаление фонов](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

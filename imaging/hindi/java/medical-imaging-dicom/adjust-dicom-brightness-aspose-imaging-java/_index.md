@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # इमेज प्रोसेसिंग में महारत हासिल करना: Aspose.Imaging for Java के साथ DICOM ब्राइटनेस को समायोजित करें
 
 ## परिचय
@@ -186,11 +181,3 @@ DICOM चमक को समायोजित करने के कई अ�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 आसानी और परिशुद्धता के साथ अपने छवि प्रसंस्करण कार्यों को बढ़ाने के लिए Aspose.Imaging for Java की शक्ति को अपनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

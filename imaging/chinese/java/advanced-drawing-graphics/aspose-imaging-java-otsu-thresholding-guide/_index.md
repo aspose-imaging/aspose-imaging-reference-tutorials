@@ -62,10 +62,6 @@ url: /zh/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Imaging for Java 的 Otsu 二值化图像
 
 ## 介绍
@@ -265,10 +261,3 @@ A: 访问 [Aspose](https://purchase.aspose.com/buy) 了解许可证选项并完�
 - [Bradley 阈值二值化（Aspose.Imaging for Java）：分步指南](/imaging/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/)
 - [综合指南：Aspose.Imaging Java 图像处理与导出](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [在 Java 中使用 Aspose.Imaging 加载和处理图像 – 高级指南](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

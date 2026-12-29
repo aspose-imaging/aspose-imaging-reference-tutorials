@@ -12,12 +12,6 @@ keywords:
 - convert jpg png java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Image Processing Tutorial: Monitor Image Conversion
 
 In this **java image processing tutorial** you’ll discover how to monitor image conversion in Java with Aspose.Imaging. Whether you need to convert JPG to PNG, change image formats, or display real‑time progress for large batch jobs, we’ll walk through each step, explain why each piece matters, and show you how to get live feedback while the conversion runs.
@@ -176,17 +170,8 @@ A: The Aspose [support forum](https://forum.aspose.com/) is a great place to ask
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Complete Java Image Processing Guide with Aspose.Imaging for Java](/imaging/java/)
 - [Parallel Image Processing in Java with Aspose.Imaging&#58; Multithreading & Batch Handling](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
 - [Efficient Image Conversion in Java with Aspose.Imaging&#58; A Complete Guide](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

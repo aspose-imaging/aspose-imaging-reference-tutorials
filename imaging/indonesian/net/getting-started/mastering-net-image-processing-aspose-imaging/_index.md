@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar .NET: Memuat dan Mengambil Tanggal Modifikasi dengan Aspose.Imaging
 
 ## Perkenalan
@@ -136,11 +131,3 @@ A: Aspose.Imaging mendukung operasi batch melalui loop dan paralelisme tugas dal
 - **Forum Dukungan**: [Ajukan Pertanyaan di Sini](https://forum.aspose.com/c/imaging/14)
 
 Mulailah menggunakan Aspose.Imaging hari ini untuk menyempurnakan aplikasi .NET Anda dengan kemampuan pemrosesan gambar yang tangguh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

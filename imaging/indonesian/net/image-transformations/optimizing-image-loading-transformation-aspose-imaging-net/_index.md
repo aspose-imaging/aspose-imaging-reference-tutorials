@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengoptimalkan Pemuatan dan Transformasi Gambar Menggunakan Aspose.Imaging .NET untuk Pemrosesan Media yang Efisien
 
 ## Perkenalan
@@ -183,11 +178,3 @@ A5: Instal pustaka melalui NuGet atau Package Manager dan ikuti langkah-langkah 
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda untuk menguasai pemrosesan gambar dengan Aspose.Imaging untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

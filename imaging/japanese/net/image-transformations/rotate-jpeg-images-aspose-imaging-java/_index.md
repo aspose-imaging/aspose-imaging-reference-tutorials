@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Imagingを使用してJPEG画像を回転する：ステップバイステップガイド
 
 ## 導入
@@ -177,11 +172,3 @@ Aspose.Imaging を Java で使用する場合のパフォーマンスを最適�
 - **Aspose.Imaging をダウンロード**： [リリースページ](https://releases.aspose.com/imaging/net/)
 - **ライセンスオプションの購入**： [今すぐ購入](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス**トライアルオプションをチェックしてください [ダウンロードセクション](https://releases.aspose.com/imaging/net/) または、 [ライセンス申請フォーム](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

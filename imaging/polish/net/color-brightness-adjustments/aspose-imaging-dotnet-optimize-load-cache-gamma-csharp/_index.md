@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja ładowania/buforowania obrazu i dostosowanie gamma za pomocą Aspose.Imaging dla .NET
 
 ## Opanuj techniki języka C#: udoskonalaj swoje aplikacje .NET
@@ -220,11 +215,3 @@ Korzystając z Aspose.Imaging dla .NET, nauczyłeś się, jak efektywnie ładowa
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony do implementacji zaawansowanych funkcji przetwarzania obrazu w swoich aplikacjach .NET przy użyciu Aspose.Imaging. Ciesz się dalszym odkrywaniem i ulepszaniem swoich projektów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

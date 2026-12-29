@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการรูปภาพใน .NET ด้วย Aspose.Imaging สำหรับกราฟิกขั้นสูง
 
 ## การแนะนำ
@@ -152,11 +147,3 @@ Aspose.Imaging นำเสนอแอปพลิเคชันปฏิบ�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 สนุกกับการเขียนโค้ดด้วย Aspose.Imaging สำหรับ .NET! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

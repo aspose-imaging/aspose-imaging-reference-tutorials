@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة بيانات الصور الوصفية باستخدام Aspose.Imaging .NET لملفات DICOM
 
 ## مقدمة
@@ -198,11 +193,3 @@ image.Save(outputPath, exportOptions);
 - **يدعم:** [منتدى المجتمع](https://forum.aspose.com/c/imaging/14)
 
 نأمل أن يُمكّنك هذا الدليل من إدارة بيانات الصور بثقة باستخدام Aspose.Imaging لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

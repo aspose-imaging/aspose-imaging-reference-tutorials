@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG ve TIFF Görüntülerini Aspose.Imaging for Java Kullanarak DICOM'a Dönüştürme
 
 Tıbbi görüntüleme alanında, görüntü formatlarını Dijital Görüntüleme ve Tıpta İletişim (DICOM) standardına dönüştürmek çok önemlidir. Bu kılavuz, hem tek sayfalık JPEG görüntüleri hem de çok sayfalı TIFF dosyalarını DICOM formatına dönüştürmek için Aspose.Imaging for Java'yı kullanma konusunda size yol gösterir; bu işlem, dünya çapındaki sağlık sistemleriyle uyumluluğu garanti eder.
@@ -174,11 +169,3 @@ Artık Aspose.Imaging for Java kullanarak JPEG ve TIFF görüntülerini DICOM fo
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Bu eğitimi takip ederek, Aspose.Imaging for Java'yı kullanarak tıbbi görüntüleme projelerinizde görüntü dönüştürme görevlerini yerine getirmek için gereken donanıma sahip olacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

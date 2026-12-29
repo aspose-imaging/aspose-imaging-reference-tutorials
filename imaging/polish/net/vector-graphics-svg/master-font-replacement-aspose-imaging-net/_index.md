@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zastępowanie głównych czcionek w metaplikach przy użyciu Aspose.Imaging dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -200,11 +195,3 @@ A1: Użyj bloków try-catch wokół `Image.Load` metoda pozwalająca na sprawne 
 
 **P2: Czy mogę użyć innej czcionki niż „Comic Sans MS” w celu zastąpienia brakującej czcionki?**
 A2: Tak, możesz ustawić dowolną zainstalowaną czcionkę jako domyślną czcionkę zapasową, modyfikując ją `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握图像处理：加载和二值化 PNG
 
 ## 介绍
@@ -165,11 +160,3 @@ A5：按顺序处理图像，并在不需要时关闭对象，从而有效地管
 - **支持：** [社区论坛](https://forum.aspose.com/c/imaging/14)
 
 通过利用这些资源，您可以进一步增强对 Aspose.Imaging for Java 的理解和应用。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

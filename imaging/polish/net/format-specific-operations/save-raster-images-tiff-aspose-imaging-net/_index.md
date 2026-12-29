@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zapisywanie obrazów rastrowych jako TIFF przy użyciu Aspose.Imaging .NET z kompresją AdobeDeflate
 
 ## Wstęp
@@ -171,11 +166,3 @@ Gotowy na wdrożenie tych technik? Spróbuj zastosować je w swoich projektach i
 - **Bezpłatna wersja próbna:** [Wypróbuj teraz](https://releases.aspose.com/imaging/net/)
 - **Licencja tymczasowa:** [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Zadaj pytania](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

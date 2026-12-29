@@ -6,11 +6,6 @@ url: /zh/java/medical-imaging-dicom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 Java 医学影像和 DICOM 处理教程
 
 如果您正在使用 Java 构建医疗保健应用程序并且需要 **adjust dicom brightness java**，那么您来对地方了。在此中心我们收集了所有一步步的指南，准确展示如何使用 Aspose.Imaging 操作 DICOM 图像，从简单的亮度调节到高级压缩和元数据处理。无论您是提升诊断图像、为 AI 模型准备数据，还是仅仅保持 PACS 工作流顺畅，这些教程都会提供所需代码并解释每个操作背后的原理。
@@ -92,11 +87,3 @@ A: 是的。Aspose.Imaging 会自动解压缩，应用亮度更改，然后使�
 **最后更新：** 2026-01-24  
 **测试环境：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

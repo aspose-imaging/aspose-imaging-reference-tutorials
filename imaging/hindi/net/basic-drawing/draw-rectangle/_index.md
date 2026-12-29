@@ -10,12 +10,6 @@ url: /hi/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक इमेज Aspose बनाएं – .NET में आयतें बनाएं
 
 .NET अनुप्रयोगों में छवियों को बनाना और संशोधित करना कठिन लग सकता है, लेकिन Aspose.Imaging के साथ आप केवल कुछ पंक्तियों के कोड में **create blank image Aspose** बना सकते हैं और उस पर आकार बना सकते हैं। इस ट्यूटोरियल में हम पूरी प्रक्रिया — ब्लैंक कैनवास सेट करने से लेकर आयतें बनाने तक — को चरणबद्ध रूप से देखेंगे, ताकि आप तुरंत अपने .NET प्रोजेक्ट्स में ग्राफिक्स जोड़ना शुरू कर सकें।
@@ -126,14 +120,6 @@ image.Save();
 
 **प्रश्न: अधिक विस्तृत दस्तावेज़ीकरण कहाँ मिल सकता है?**  
 **उत्तर:** पूर्ण API रेफ़रेंस [यहाँ](https://reference.aspose.com/imaging/net/) प्राप्त करें और [Aspose.Imaging फ़ोरम](https://forum.aspose.com/) पर समुदाय से जुड़ें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

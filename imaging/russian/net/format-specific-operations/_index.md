@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по обработке изображений, специфичные для формата .NET, для Aspose.Imaging
 
 Освойте обработку изображений, специфичную для формата, с помощью наших всесторонних учебных пособий Aspose.Imaging для разработчиков .NET. Эти пошаговые руководства охватывают специализированные операции для основных форматов изображений, включая манипуляцию кадрами TIFF, обработку прозрачности PNG, оптимизацию качества JPEG, создание анимации GIF и управление метаданными. Каждое учебное пособие содержит практические примеры кода C# для сценариев, специфичных для формата, помогая вам создавать приложения, которые используют уникальные возможности различных форматов файлов изображений.
@@ -150,11 +145,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

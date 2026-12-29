@@ -13,12 +13,6 @@ url: /fr/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de documents et traitement
 
 ## Introduction
@@ -174,11 +168,3 @@ R : Oui, l'API peut copier les métadonnées de l'image source vers le documen
 **Dernière mise à jour :** 2026-05-03  
 **Testé avec :** Aspose.Imaging for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

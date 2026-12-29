@@ -8,12 +8,6 @@ url: /net/basic-drawing/draw-arc/
 date: 2026-02-09
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draw an Arc Using Aspose.Imaging for .NET
 
 In the world of image processing, **how to draw arc** is a common task that can add visual flair to any graphic. With Aspose.Imaging for .NET you can generate BMP images, set the image size, and draw an arc with a pen in just a few lines of C#. By the end of this tutorial you’ll know exactly how to draw an arc, set the graphics background, and save the resulting BMP file effortlessly.
@@ -151,11 +145,3 @@ A5: You can visit the Aspose.Imaging support forum [Aspose.Imaging support forum
 **Last Updated:** 2026-02-09  
 **Tested With:** Aspose.Imaging 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

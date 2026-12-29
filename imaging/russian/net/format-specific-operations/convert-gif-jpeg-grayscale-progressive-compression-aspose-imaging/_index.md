@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство: конвертация GIF в JPEG с оттенками серого и прогрессивным сжатием с помощью Aspose.Imaging .NET
 
 ## Введение
@@ -156,11 +151,3 @@ A: Да, он разработан для работы с различными .
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Освоив процесс преобразования с помощью Aspose.Imaging, вы будете готовы эффективно справляться со сложными задачами обработки изображений в своих приложениях .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

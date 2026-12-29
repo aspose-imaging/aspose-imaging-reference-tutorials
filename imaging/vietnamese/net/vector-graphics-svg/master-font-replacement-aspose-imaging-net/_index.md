@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thay thế phông chữ chính trong Metafiles bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ A1: Sử dụng các khối try-catch xung quanh `Image.Load` phương pháp qu�
 
 **Câu hỏi 2: Tôi có thể sử dụng phông chữ khác ngoài "Comic Sans MS" để thay thế phông chữ bị thiếu không?**
 A2: Có, bạn có thể đặt bất kỳ phông chữ nào đã cài đặt làm phông chữ dự phòng mặc định bằng cách sửa đổi `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

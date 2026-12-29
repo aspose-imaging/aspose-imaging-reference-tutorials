@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ chuyển đổi hình ảnh trong Java: Chuyển đổi EMF sang PNG bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ Khám phá thêm nhiều tính năng của Aspose.Imaging hoặc thử chuyển 
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình làm chủ việc chuyển đổi hình ảnh trong Java với Aspose.Imaging ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中使用 Aspose.Imaging 載入和驗證 APNG：開發人員指南
 
 ## 介紹
@@ -205,11 +200,3 @@ Aspose.Imaging 旨在高效管理內存，但始終確保正確處理映像以�
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 透過遵循本指南，您將掌握使用 Aspose.Imaging 在 .NET 應用程式中有效管理 APNG 映像的技能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งภาพด้วย Aspose.Imaging .NET: แปลง JPEG เป็น BMP
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ A5: สามารถดูเอกสารรายละเอียดไ�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 มีความสุขกับการเขียนโค้ด และเพลิดเพลินไปกับการทดลองใช้ Aspose.Imaging เพื่อทำให้ความต้องการในการประมวลผลภาพของคุณเป็นจริง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

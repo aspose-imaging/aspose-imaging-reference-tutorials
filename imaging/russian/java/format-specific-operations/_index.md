@@ -73,10 +73,6 @@ url: /ru/java/format-specific-operations/
 weight: 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебные руководства по обработке изображений в Java для конкретных форматов с Aspose.Imaging
 
 В этом руководстве вы узнаете, как **создавать TIFF** файлы в Java, генерировать многостраничные TIFF‑документы и выполнять **конвертацию PNG в JPEG** с помощью Aspose.Imaging. Независимо от того, нужно ли вам объединить несколько изображений в один TIFF, работать с прозрачностью PNG или **конвертировать PNG в JPEG в Java**, эти пошаговые учебные материалы предоставляют практический код, который можно сразу использовать в ваших проектах.
@@ -195,17 +191,8 @@ A: Нет. Одна лицензия Aspose.Imaging покрывает все п
 **Тестировано с:** Aspose.Imaging 24.11 for Java  
 **Автор:** Aspose
 
-
-
 ## Связанные учебные материалы
 
 - [Создать многостраничный TIFF с сжатием CCITTFAX3 в Java с использованием Aspose.Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
 - [Разделить кадры многостраничного TIFF с Aspose.Imaging для Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Конвертировать многокадровый TIFF в JPEG с Aspose.Imaging для Java — полное руководство](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

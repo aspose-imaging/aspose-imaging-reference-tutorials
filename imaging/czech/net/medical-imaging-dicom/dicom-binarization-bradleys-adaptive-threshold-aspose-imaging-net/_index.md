@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binarizace DICOM obrazů pomocí Bradleyho adaptivního prahu s Aspose.Imaging .NET
 
 ## Zavedení
@@ -170,11 +165,3 @@ A5: I když je efektivní, nejlépe se hodí pro obrázky, kde jsou výrazné lo
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu s Aspose.Imaging pro .NET a odemkněte nové možnosti v lékařském zobrazování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

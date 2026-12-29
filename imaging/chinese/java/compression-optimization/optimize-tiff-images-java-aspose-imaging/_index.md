@@ -12,11 +12,6 @@ url: /zh/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Imaging 高效地调整 TIFF 图像大小
 
 ## 介绍
@@ -215,14 +210,6 @@ Aspose.Imaging 的内存友好加载和高质量调整在众多真实场景中�
 - **临时许可证**：[Request Here](https://purchase.aspose.com/temporary-license/)
 
 通过本指南，您已经掌握了在 Java 中加载、调整大小并保存 TIFF 图像的高效方法，同时保持内存使用在可控范围内。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

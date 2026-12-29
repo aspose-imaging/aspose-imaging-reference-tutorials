@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по преобразованию DICOM с параметрами сжатия с использованием Aspose.Imaging .NET
 
 ## Введение
@@ -208,11 +203,3 @@ JPEG2000 обеспечивает более высокую эффективно
 ## Раздел часто задаваемых вопросов
 1. **Могу ли я использовать Aspose.Imaging бесплатно?**
    - Да, вы можете начать с [бесплатная пробная версия](https://purchase.aspose.com/temporary-license/), что позволяет вам оценить возможности перед покупкой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een TIFF-afbeelding maken met AdobeDeflate-compressie met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -180,11 +175,3 @@ Ontdek meer over Aspose.Imaging met behulp van deze bronnen:
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u goed toegerust om TIFF-afbeeldingen met AdobeDeflate-compressie te maken en te beheren met Aspose.Imaging voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

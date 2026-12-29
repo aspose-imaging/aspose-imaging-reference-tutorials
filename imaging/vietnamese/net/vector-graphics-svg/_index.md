@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xử lý SVG và đồ họa vector .NET cho Aspose.Imaging
 
 Học cách làm việc với đồ họa vector hiệu quả bằng cách sử dụng hướng dẫn SVG Aspose.Imaging của chúng tôi dành cho .NET. Những hướng dẫn toàn diện này sẽ chỉ cho bạn cách tải và xử lý tệp SVG, chuyển đổi giữa các định dạng vector và raster, thao tác các phần tử vector và duy trì khả năng mở rộng trên các độ phân giải khác nhau. Mỗi hướng dẫn đều bao gồm các ví dụ mã C# đang hoạt động để chứng minh cách triển khai các khả năng xử lý đồ họa vector chuyên nghiệp trong các ứng dụng .NET của bạn.
@@ -60,11 +55,3 @@ Tìm hiểu cách thay thế liền mạch các phông chữ bị thiếu trong 
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

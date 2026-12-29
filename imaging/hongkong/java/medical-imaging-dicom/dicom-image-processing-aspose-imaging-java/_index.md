@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握 DICOM 影像處理
 
 在快速發展的醫學成像領域，高效地處理和壓縮影像而不損失品質至關重要。無論您是醫療保健專業人員、軟體開發人員還是資料分析師，了解如何使用 Aspose.Imaging for Java 等強大的工具處理醫學數位影像和通訊 (DICOM) 文件，都能顯著簡化您的工作流程。本教學將指導您使用 Aspose.Imaging for Java 載入和儲存 DICOM 影像，並使用各種壓縮選項。您將學習如何在優化檔案大小的同時管理影像質量，確保更快的處理和儲存速度。
@@ -240,11 +235,3 @@ A5：有免費試用選項，但完整功能需要購買許可證或取得臨時
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 遵循本指南，您將能夠充分運用 Aspose.Imaging for Java 完成 DICOM 處理任務。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

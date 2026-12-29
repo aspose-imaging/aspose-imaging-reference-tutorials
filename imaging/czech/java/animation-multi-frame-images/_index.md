@@ -78,10 +78,6 @@ url: /cs/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vícestránkového TIFF a animovaného GIF v Javě – tutoriály animace Aspose.Imaging
 
 Pokud hledáte **create animated GIF Java** projekty — nebo potřebujete **create multi page tiff** soubory pro reportování, archivaci nebo dávkové zpracování obrázků — tento průvodce vás provede. Projdeme základní koncepty, vysvětlíme, proč je Aspose.Imaging knihovnou číslo jedna pro animaci v Javě a zpracování více‑rámcových obrázků, a nasměrujeme vás na praktické tutoriály, které ukazují vše od řízení rámců GIF až po tvorbu více‑stránkových TIFF.
@@ -148,13 +144,13 @@ If you’re wondering how to create a GIF animation from scratch, follow a proce
 5. **Save** the animation to disk or an output stream.
 
 ## Další zdroje
-- [Pokročilé úpravy GIF v Javě s Aspose.Imaging: řízení rámců a smyček]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [Převod TIFF na BMP snímky pomocí Aspose.Imaging v Javě]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Vytvoření animovaných GIF z rámců pomocí Aspose.Imaging pro Java (Tutoriál)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Vytvoření animovaných PNG v Javě s Aspose.Imaging: komplexní průvodce]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Vytvoření vícestránkového TIFF s Aspose.Imaging pro Java: kompletní průvodce]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Vytváření animovaných PNG v Javě s Aspose.Imaging: průvodce pro vývojáře]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Efektivní zpracování více‑rámcových TIFF v Javě s Aspose.Imaging]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Pokročilé úpravy GIF v Javě s Aspose.Imaging: řízení rámců a smyček](./gif-manipulation-java-aspose-imaging-guide/)
+- [Převod TIFF na BMP snímky pomocí Aspose.Imaging v Javě](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Vytvoření animovaných GIF z rámců pomocí Aspose.Imaging pro Java (Tutoriál)](./create-gif-from-frames-aspose-imaging-java/)
+- [Vytvoření animovaných PNG v Javě s Aspose.Imaging: komplexní průvodce](./aspose-imaging-java-animated-png-guide/)
+- [Vytvoření vícestránkového TIFF s Aspose.Imaging pro Java: kompletní průvodce](./create-multi-page-tiff-aspose-imaging-java/)
+- [Vytváření animovaných PNG v Javě s Aspose.Imaging: průvodce pro vývojáře](./create-animated-png-aspose-imaging-java-guide/)
+- [Efektivní zpracování více‑rámcových TIFF v Javě s Aspose.Imaging](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Dokumentace Aspose.Imaging pro Java](https://docs.aspose.com/imaging/java/)
 - [API reference Aspose.Imaging pro Java](https://reference.aspose.com/imaging/java/)
 - [Stáhnout Aspose.Imaging pro Java](https://releases.aspose.com/imaging/java/)
@@ -196,11 +192,3 @@ A: Yes, you can save to an `OutputStream` to avoid loading the entire file into 
 - [Převod více‑stránkového TIFF na BMP pomocí Aspose.Imaging pro Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Rozdělení rámců více‑stránkového TIFF s Aspose.Imaging pro Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Komprese Java Multi Page Tiff Ccittfax3 Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

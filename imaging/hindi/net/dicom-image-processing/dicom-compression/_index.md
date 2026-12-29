@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging में DICOM संपीड़न
 
 मेडिकल इमेजिंग की दुनिया में, DICOM (डिजिटल इमेजिंग एंड कम्युनिकेशंस इन मेडिसिन) मानक मेडिकल इमेज को स्टोर करने और शेयर करने के लिए सबसे महत्वपूर्ण है। Aspose.Imaging for .NET, एक शक्तिशाली .NET लाइब्रेरी, DICOM इमेज के साथ काम करने के लिए व्यापक सहायता प्रदान करती है। यह ट्यूटोरियल आपको Aspose.Imaging for .NET का उपयोग करके DICOM संपीड़न की प्रक्रिया के माध्यम से मार्गदर्शन करेगा। हम प्रत्येक चरण को तोड़ेंगे और प्रक्रिया को विस्तार से समझाएंगे।
@@ -159,11 +153,3 @@ A4: आप यहां जा सकते हैं [Aspose.Imaging फ़ो�
 ### प्रश्न 5: क्या परीक्षण के लिए Aspose.Imaging for .NET का परीक्षण संस्करण उपलब्ध है?
 
 A5: हाँ, आप प्राप्त कर सकते हैं [निःशुल्क परीक्षण लाइसेंस](https://releases.aspose.com/) खरीदारी करने से पहले Aspose.Imaging for .NET का परीक्षण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

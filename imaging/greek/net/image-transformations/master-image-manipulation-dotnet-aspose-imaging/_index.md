@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια επεξεργασία εικόνας σε .NET: Χρήση του Aspose.Imaging για αρχεία BMP
 
 ## Εισαγωγή
@@ -230,11 +225,3 @@ namespace FeatureDeletingBMPImageFile
    - Το Aspose.Imaging υποστηρίζει πολλές μορφές. Ανατρέξτε στο [Τεκμηρίωση του Aspose](https://reference.aspose.com/imaging/net/) για συγκεκριμένες μεθόδους.
 4. **Είναι η συμπίεση RLE4 κατάλληλη για εικόνες υψηλής ανάλυσης;**  
    - Είναι ιδανικό για εικόνες με περιορισμένες παλέτες χρωμάτων, όπως εικονίδια ή διαγράμματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

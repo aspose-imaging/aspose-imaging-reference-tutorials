@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแบบอักษรที่กำหนดเองใน .NET โดยใช้ Aspose.Imaging และ EMF API
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ using (EmfImage emf = new EmfImage(700, 100))
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ร่วมออกเดินทางกับ Aspose.Imaging วันนี้ และยกระดับแอพพลิเคชั่น .NET ของคุณสู่ระดับใหม่!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /ko/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Imaging을 사용하여 PNG 해상도 설정 방법
 
 ## 소개
@@ -293,11 +289,3 @@ A: 라이브러리는 스레드 안전하므로 서버의 CPU와 메모리만 �
 - [Java와 Aspose.Imaging 라이브러리로 PNG 불투명도 마스터하기](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java 이미지 해상도 – Aspose.Imaging for Java로 이미지 해상도 정렬 마스터](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Java에서 Aspose.Imaging으로 이미지 로드 마스터: 단계별 가이드](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

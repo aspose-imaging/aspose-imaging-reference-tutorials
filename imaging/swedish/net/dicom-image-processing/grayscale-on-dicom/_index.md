@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gråskaliga DICOM-bilder med Aspose.Imaging för .NET
 
 Om du arbetar med medicinska bilddata i DICOM-format och behöver utföra gråskaletransformationer erbjuder Aspose.Imaging för .NET en kraftfull lösning. I den här steg-för-steg-handledningen guidar vi dig genom processen att gråskala en DICOM-bild med hjälp av Aspose.Imaging. Detta bibliotek är ett mångsidigt verktyg som låter dig arbeta med olika bildformat, inklusive DICOM, i en .NET-miljö. Nu sätter vi igång!
@@ -93,11 +87,3 @@ A4: Ja, du kan komma åt en [gratis provperiod av Aspose.Imaging](https://releas
 ### F5: Hur kan jag få support för Aspose.Imaging?
 
 A5: Om du har några frågor eller behöver hjälp kan du besöka [Aspose.Imaging-forum](https://forum.aspose.com/) att söka hjälp från samhället eller kontakta deras supportteam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้างไฟล์ PSD ที่สร้างดัชนีโดยใช้ Aspose.Imaging สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ using (var psd = Image.Create(createOptions, 500, 500))
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางด้านการถ่ายภาพของคุณด้วย Aspose.Imaging วันนี้ และปลดล็อกความเป็นไปได้ใหม่ๆ ในการจัดการภาพดิจิทัล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování metasouborů a vektorových obrázků
 
 ## Zavedení
@@ -63,11 +57,3 @@ Naučte se v tomto podrobném průvodci, jak využít sílu Aspose.Imaging pro J
 Naučte se, jak převést SVG do EMF pomocí Aspose.Imaging pro Javu. Zachovejte kvalitu obrazu a škálovatelnost bez námahy.
 ### [Synchronizace kořenové vlastnosti v obrázcích](./synchronize-root-property-in-images/)
 Naučte se, jak synchronizovat kořenovou vlastnost v obrázcích pomocí Aspose.Imaging pro Javu. Zajistěte bezpečné zpracování obrázků z hlediska vláknů s tímto podrobným návodem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

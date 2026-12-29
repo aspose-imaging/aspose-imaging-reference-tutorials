@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Imaging .NET elsajátítása a hatékony képfeldolgozáshoz: betöltés, szűrés és mentés
 
 ## Bevezetés
@@ -167,11 +162,3 @@ Most már megtanultad, hogyan tölthetsz be, szűrhetsz és menthetsz képeket a
 - **Licenc vásárlása**Közvetlen vásárlási link elérhető a következő címen: [Aspose vásárlási oldala](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**Elérhető a következő címen: [Kiadások oldal](https://releases.aspose.com/imaging/net/) és [Ideiglenes engedély szakasz](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**Bármilyen kérdés esetén látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

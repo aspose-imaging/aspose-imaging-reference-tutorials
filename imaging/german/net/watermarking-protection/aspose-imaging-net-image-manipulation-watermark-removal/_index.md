@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET meistern: Ein umfassender Leitfaden zur Bildbearbeitung und Wasserzeichenentfernung
 
 ## Einführung
@@ -170,11 +165,3 @@ Erwägen Sie als nächste Schritte, mit anderen erweiterten Funktionen von Aspos
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/imaging/14)
 
 Durch die Erkundung dieser Ressourcen verfügen Sie über eine solide Grundlage für die Beherrschung von Aspose.Imaging und seinen Funktionen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

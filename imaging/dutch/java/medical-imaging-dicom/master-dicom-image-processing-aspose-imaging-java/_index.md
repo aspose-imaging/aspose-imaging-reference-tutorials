@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM-beeldverwerking onder de knie krijgen met Aspose.Imaging Java
 
 ## Invoering
@@ -281,11 +276,3 @@ A5: Controleer of het bestandspad correct is, zorg dat u de juiste machtigingen 
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/imaging/14)
 
 Met deze uitgebreide handleiding bent u goed toegerust om DICOM-beeldverwerkingstaken uit te voeren met Aspose.Imaging Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,11 +13,6 @@ url: /ru/java/compression-optimization/advanced-jpeg-compression-java-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение продвинутого сжатия JPEG в Java с Aspose.Imaging
 
 ## Введение
@@ -219,11 +214,3 @@ A: Используйте пользовательские размеры буф
 **Последнее обновление:** 2026-03-15  
 **Тестировано с:** Aspose.Imaging 25.5 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

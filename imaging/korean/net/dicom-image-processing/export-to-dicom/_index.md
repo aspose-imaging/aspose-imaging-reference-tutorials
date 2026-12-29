@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET에서 DICOM으로 이미지 내보내기
 
 의료 영상 분야에서 DICOM(Digital Imaging and Communications in Medicine) 형식은 단연 최고입니다. DICOM 파일은 의료 영상 및 관련 정보를 저장하고 관리하여 다양한 의료 시스템 간에 의료 영상을 원활하게 교환하고 해석할 수 있도록 지원합니다. .NET 애플리케이션에서 DICOM 파일을 사용하고 싶다면, 여기가 바로 정답입니다. 이 튜토리얼에서는 Aspose.Imaging for .NET을 사용하여 이미지를 DICOM으로 내보내는 방법을 자세히 살펴보겠습니다. Aspose.Imaging for .NET은 이 과정을 간소화하는 강력한 라이브러리입니다. 이 가이드를 마치면 Aspose.Imaging for .NET의 잠재력을 활용하고 DICOM 파일을 손쉽게 생성하는 방법을 익힐 수 있을 것입니다.
@@ -114,11 +108,3 @@ A4: Aspose.Imaging for .NET을 사용하면 변환 과정에서 DICOM 메타데�
 ### 질문 5: .NET용 Aspose.Imaging의 평가판이 있나요?
 
 A5: 네, Aspose.Imaging for .NET의 무료 평가판을 통해 기능을 평가해 보실 수 있습니다. 평가판을 다운로드하실 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

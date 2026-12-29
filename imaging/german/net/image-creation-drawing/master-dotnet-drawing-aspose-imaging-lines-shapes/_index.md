@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zeichnen in .NET mit Aspose.Imaging meistern: Linien und Formen
 
 ## Einführung
@@ -258,11 +253,3 @@ Diese Anleitung führt Sie durch das Zeichnen von Linien und Formen und deren Sp
 - Entdecken Sie die gesamte Palette der von Aspose.Imaging angebotenen Funktionen.
 - Erwägen Sie die Integration dieser Zeichenfunktionen in Ihre bestehenden Projekte.
 - Teilen Sie Ihre Kreationen oder holen Sie sich Feedback von Entwickler-Communitys, um Ihre Fähigkeiten zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

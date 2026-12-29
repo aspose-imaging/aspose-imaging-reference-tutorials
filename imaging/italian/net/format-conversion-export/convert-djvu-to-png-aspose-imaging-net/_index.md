@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converti DJVU in PNG con Aspose.Imaging .NET
 
 ## Introduzione
@@ -152,11 +147,3 @@ Hai imparato a caricare immagini DJVU e a convertire le relative pagine in forma
 - **Scarica Aspose.Imaging**: Accedi all'ultima versione da [Qui](https://releases.aspose.com/imaging/net/).
 - **Acquista una licenza**: Ottieni tutte le funzionalità acquistando su [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**Prova o richiedi tramite [questo collegamento](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

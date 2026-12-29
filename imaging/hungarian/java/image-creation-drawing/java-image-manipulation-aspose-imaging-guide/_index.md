@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java képmanipuláció elsajátítása az Aspose.Imaging segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -246,11 +241,3 @@ A5: Használhatja a `setTransparentColor()` metódust, megadva azt a színt, ame
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/imaging/14)
 
 Reméljük, hogy ez az útmutató hasznosnak bizonyult az Aspose.Imaging segítségével végzett Java képmanipuláció során. Ha bármilyen kérdése van, forduljon hozzánk bizalommal a támogatási fórumon keresztül, vagy tekintse meg a dokumentációt részletesebb információkért. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

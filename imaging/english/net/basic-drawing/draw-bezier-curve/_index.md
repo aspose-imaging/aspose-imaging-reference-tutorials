@@ -8,12 +8,6 @@ url: /net/basic-drawing/draw-bezier-curve/
 date: 2026-02-09
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# draw bezier – Drawing Bezier Curves with Aspose.Imaging for .NET
 
 In this **c# draw bezier** tutorial you’ll discover how to create smooth vector shapes by drawing Bezier curves directly onto an image. Whether you’re building a chart, a custom UI element, or any graphics‑intensive .NET application, mastering Bezier curves lets you **create image graphics** with professional‑grade quality. We’ll walk through the entire process—from setting up the project to saving the final bitmap—using Aspose.Imaging’s powerful API.
@@ -140,11 +134,3 @@ You now have a complete, **c# draw bezier** example that shows how to **create i
 **Last Updated:** 2026-02-09  
 **Tested With:** Aspose.Imaging 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

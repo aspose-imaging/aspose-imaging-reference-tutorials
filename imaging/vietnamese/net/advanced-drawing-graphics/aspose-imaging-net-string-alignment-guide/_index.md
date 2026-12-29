@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Căn chỉnh chuỗi chính trong .NET bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
    - Một thư viện mạnh mẽ để xử lý hình ảnh, bao gồm vẽ văn bản với nhiều căn chỉnh khác nhau.
 2. **Làm thế nào để thiết lập Aspose.Imaging cho .NET?**
    - Cài đặt thông qua NuGet Package Manager hoặc CLI như mô tả trong phần thiết lập.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

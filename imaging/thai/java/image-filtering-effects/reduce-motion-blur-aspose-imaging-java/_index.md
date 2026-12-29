@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีลดภาพเบลอจากการเคลื่อนไหวโดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -240,11 +235,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณมีความรู้ในการลดความเบลอของภาพอย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

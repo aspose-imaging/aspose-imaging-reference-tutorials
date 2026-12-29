@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط جاما صورة DICOM باستخدام Aspose.Imaging لـ .NET
 
 عند العمل مع الصور الطبية، غالبًا ما يتطلب الأمر تعديلات دقيقة لتحسين جودتها ووضوحها. Aspose.Imaging for .NET هي مكتبة فعّالة تتيح لك التعامل مع تنسيقات صور متنوعة، بما في ذلك DICOM (التصوير الرقمي والاتصالات في الطب). في هذا الدليل التفصيلي، سنشرح لك عملية ضبط جاما لصورة DICOM باستخدام Aspose.Imaging for .NET.
@@ -106,11 +100,3 @@ A4: يوفر Aspose.Imaging لـ .NET مجموعة واسعة من الميزا�
 ### س5: كيف يمكنني الحصول على الدعم الفني لـ Aspose.Imaging لـ .NET؟
 
 ج5: للحصول على المساعدة الفنية ودعم المجتمع، يمكنك زيارة [منتدى Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

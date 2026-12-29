@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás mesterképzése Aspose.Imaging Java-val: TIFF keretek betöltése és mentése PNG formátumban
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Mostanra már alaposan ismerned kell a TIFF képek betöltésének és az egyes 
 - **Támogatás**Csatlakozz a beszélgetésekhez és kérj segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Kezdj bele az Aspose.Imaging elsajátításába Java nyelven még ma, és alakítsd át a képfeldolgozási feladataid kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

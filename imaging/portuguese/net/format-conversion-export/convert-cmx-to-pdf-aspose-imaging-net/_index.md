@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter CMX para PDF usando Aspose.Imaging para .NET: um guia passo a passo
 
 ## Introdução
@@ -178,11 +173,3 @@ A: Revise suas configurações de rasterização e suavização no `PdfOptions` 
 - **Apoiar**: [Fórum de Imagem Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Seguindo este guia, você estará bem equipado para lidar com conversões de CMX para PDF com facilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

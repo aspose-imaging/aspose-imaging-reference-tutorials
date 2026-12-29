@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el procesamiento de imágenes: Ajuste del brillo DICOM con Aspose.Imaging para Java
 
 ## Introducción
@@ -186,11 +181,3 @@ Explore más funciones de Aspose.Imaging, como el ajuste de contraste y las tran
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Adopte el poder de Aspose.Imaging para Java para mejorar sus tareas de procesamiento de imágenes con facilidad y precisión!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

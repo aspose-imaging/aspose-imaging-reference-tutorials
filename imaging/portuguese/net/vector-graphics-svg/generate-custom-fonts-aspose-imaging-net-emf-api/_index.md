@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerar fontes personalizadas em .NET usando Aspose.Imaging e API EMF
 
 ## Introdução
@@ -184,11 +179,3 @@ Pronto para aprimorar suas habilidades? Implemente estas técnicas e veja como e
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Embarque em sua jornada com a Aspose.Imaging hoje mesmo e eleve seus aplicativos .NET a novos patamares!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa para cargar, recortar y guardar imágenes EMF en Java con Aspose.Imaging
 
 ## Introducción
@@ -182,11 +177,3 @@ A5: Siga los pasos descritos en la sección de adquisición de licencia para obt
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/imaging/14)
 
 Al aprovechar estos recursos, podrá explorar más a fondo las capacidades de Aspose.Imaging y abordar cualquier desafío que encuentre durante la implementación. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

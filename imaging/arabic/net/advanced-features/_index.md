@@ -9,12 +9,6 @@ url: /ar/net/advanced-features/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم ملفات Coreldraw في Aspose.Imaging لـ .NET
 
 Aspose.Imaging لـ .NET هي أداة قوية توفر **coreldraw file support** وقدرات متقدمة لمعالجة الصور لتطبيقاتك على .NET. في هذه المقالة سنستعرض مجموعة من الدروس المتقدمة التي تُظهر لك كيفية استغلال الإمكانات الكاملة لهذه المكتبة المتعددة الاستخدامات، بدءًا من التعامل مع الصيغ المتخصصة إلى تحسين حجم الصورة.
@@ -84,11 +78,3 @@ A: استخدم عمليات `Resize` و `Compress` و `Crop` التي توفر�
 تعلم كيفية تعديل صور BigTiff في تطبيقات .NET باستخدام Aspose.Imaging لـ .NET. اتبع دليلنا خطوة بخطوة للتعامل السلس مع الصور.
 ### [BMP RLE4 في Aspose.Imaging لـ .NET](./bmp-rle4/)
 تعلم كيفية تطبيق ضغط BMP RLE4 في Aspose.Imaging لـ .NET. قلل حجم صور BMP دون فقدان الجودة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

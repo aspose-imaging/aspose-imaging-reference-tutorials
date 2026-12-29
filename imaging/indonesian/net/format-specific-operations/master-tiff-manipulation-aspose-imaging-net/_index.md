@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar TIFF dengan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Jelajahi lebih banyak fitur Aspose.Imaging atau integrasikan kemampuan ini ke da
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tutorial ini telah membekali Anda dengan berbagai alat untuk memanipulasi gambar TIFF secara efisien menggunakan Aspose.Imaging .NET. Mulailah menerapkan teknik-teknik ini dalam proyek Anda dan jelajahi lebih jauh berbagai kemungkinan yang ditawarkan oleh pustaka hebat ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

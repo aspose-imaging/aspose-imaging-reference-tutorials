@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez Aspose.Imaging Java pour le tramage d'images et les chemins configurables
 
 ### Introduction
@@ -206,11 +201,3 @@ Pour une exploration et un soutien plus approfondis :
 - **Forum d'assistance :** [Prise en charge d'Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Commencez dès aujourd’hui à explorer les possibilités avec Aspose.Imaging pour Java et améliorez vos projets de traitement d’images !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

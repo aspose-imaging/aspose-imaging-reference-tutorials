@@ -10,12 +10,6 @@ url: /hu/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Median Filter Java – Apply Median and Wiener Filters
 
 A képfeldolgozás világában a zaj eltávolítása és a képminőség javítása kulcsfontosságú feladatok. A **median filter java** segítségével hatékonyan tisztíthatja a zajos képeket az Aspose.Imaging for Java használatával. Ebben az útmutatóban lépésről‑lépésre bemutatjuk a Median és Wiener szűrők alkalmazását egy kép zajcsökkentésére, így professzionális szintű eredményeket érhet el anélkül, hogy összetett kódot kellene írnia.
@@ -121,11 +115,3 @@ A5: Igen, integrálhatja az Aspose.Imaging for Java‑t webalkalmazásaiba szerv
 **Utolsó frissítés:** 2026-01-17  
 **Tesztelt verzió:** Aspose.Imaging for Java 24.11  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

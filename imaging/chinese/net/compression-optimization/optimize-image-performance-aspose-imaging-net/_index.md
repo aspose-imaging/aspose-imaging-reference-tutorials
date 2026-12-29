@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 优化 .NET 中的图像性能：加载和调整对比度
 
 ## 介绍
@@ -173,11 +168,3 @@ using (Image image = Image.Load(dataDir + "/aspose-logo.jpg"))
 - **支持论坛**： [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14)
 
 通过在您的.NET项目中实施这些优化来采取下一步，并探索Aspose.Imaging如何提升您的图像处理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

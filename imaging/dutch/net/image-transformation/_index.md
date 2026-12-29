@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontdek de magie van beeldtransformatie met Aspose.Imaging .NET
-
 
 Ben je klaar om je te verdiepen in de wereld van beeldtransformatie? Aspose.Imaging voor .NET opent de deur naar naadloze en efficiënte manipulatie van DICOM-beelden, speciaal ontwikkeld voor medische toepassingen en meer. In deze uitgebreide tutorial laten we je kennismaken met twee essentiële technieken voor beeldtransformatie: het spiegelen en roteren van DICOM-beelden. 
 
@@ -45,11 +38,3 @@ Ontdek DICOM-beeldrotatie met Aspose.Imaging voor .NET. Stapsgewijze handleiding
 ## Conclusie
 
 Aspose.Imaging voor .NET stelt u in staat de kunst van beeldtransformatie onder de knie te krijgen, waardoor het een onmisbare tool is voor zowel medische professionals als ontwikkelaars. Of u nu DICOM-afbeeldingen moet spiegelen of roteren, deze tutorial biedt een naadloze reis door de wereld van beeldmanipulatie. Verbeter uw medische toepassingen en beeldverwerking vandaag nog met Aspose.Imaging voor .NET. Ontdek nu de magie van beeldtransformatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 图像处理：加载、缓存和裁剪
 
 ## 介绍
@@ -193,11 +188,3 @@ public class FeatureCreateRectangleAndSave {
 - **支持：** [Aspose 成像论坛](https://forum.aspose.com/c/imaging/14)
 
 使用 Aspose.Imaging for Java 踏上高级图像处理之旅，释放应用程序的新潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

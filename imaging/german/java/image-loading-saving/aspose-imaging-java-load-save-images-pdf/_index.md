@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung in Java meistern: Bilder als PDF laden und speichern mit Aspose.Imaging
 
 ## Einführung
@@ -163,11 +158,3 @@ A5: Für den unterbrechungsfreien Einsatz in Produktionsumgebungen ist eine gül
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/imaging/14)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Imaging Java, um Ihre Bildverarbeitungsfunktionen zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

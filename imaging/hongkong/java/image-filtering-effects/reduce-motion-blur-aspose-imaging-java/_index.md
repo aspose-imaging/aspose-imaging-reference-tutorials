@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 減少影像中的運動模糊
 
 ## 介紹
@@ -240,11 +235,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/imaging/14)
 
 本指南內容全面，將協助您掌握使用 Aspose.Imaging for Java 有效減少影像運動模糊的知識。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

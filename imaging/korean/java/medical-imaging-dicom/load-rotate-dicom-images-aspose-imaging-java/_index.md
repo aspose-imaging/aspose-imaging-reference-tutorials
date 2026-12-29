@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Imaging을 사용하여 DICOM 이미지를 로드하고 회전하는 방법
 
 이 포괄적인 사용 가이드에 오신 것을 환영합니다. **Java용 Aspose.Imaging** DICOM 이미지를 효율적으로 로드, 회전 및 저장하는 방법을 알아보세요. 의료 영상 분야를 처음 접하거나 기존 프로젝트를 개선하려는 분이라면 이 튜토리얼을 통해 DICOM 파일을 손쉽게 조작하는 데 필요한 기술을 익힐 수 있습니다.
@@ -187,11 +182,3 @@ A5: 구문 오류가 있는지 코드를 다시 한 번 확인하고 모든 종�
 - **지원하다**: 도움을 구하세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14).
 
 이 가이드를 따라 하면 이제 Java에서 DICOM 이미지 회전을 자신 있게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

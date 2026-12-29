@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man beskär WMF-bilder med Aspose.Imaging för .NET: En omfattande guide
 
 ## Introduktion
@@ -148,11 +143,3 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.Imaging, som a
 - **Tillfällig licens:** Skaffa en tillfällig licens för utvärderingsändamål på [Köp Aspose](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här omfattande guiden bör du nu vara rustad att hantera WMF-bilder effektivt i dina .NET-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

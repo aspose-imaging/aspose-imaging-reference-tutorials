@@ -8,11 +8,6 @@ url: /fr/java/image-loading-saving/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de chargement et d’enregistrement d’images Java pour Aspose.Imaging
 
 Si vous travaillez avec Java et devez **convertir CDR en PNG**, vous êtes au bon endroit. Ce hub regroupe tous les tutoriels essentiels d’Aspose.Imaging pour Java — du chargement et de l’enregistrement d’images de base aux conversions avancées telles que **convertir djvu en pdf**, **optimiser les images webp**, **convertir emf en bmp**, **convertir wmf en png**, et **convertir tiff en jpeg**. Que vous construisiez un pipeline de traitement par lots ou un convertisseur de fichier unique, ces guides pas‑à‑pas vous fournissent du code propre et maintenable que vous pouvez intégrer directement à votre projet.
@@ -177,11 +172,3 @@ Apprenez à récupérer des images TIFF corrompues avec Aspose.Imaging pour Java
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Support gratuit](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

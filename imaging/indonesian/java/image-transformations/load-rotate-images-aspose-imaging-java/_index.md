@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Load dan Rotate Images dengan Aspose.Imaging untuk Java: Panduan Pengembang
 
 ## Perkenalan
@@ -196,11 +191,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda hari ini dan rasakan kekuatan As
 - **Mendukung:** Bergabunglah dengan komunitas dan dapatkan bantuan di [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda dapat menggabungkan Aspose.Imaging secara efektif ke dalam proyek Java Anda untuk menangani pemuatan dan rotasi gambar dengan mudah. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

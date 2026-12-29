@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van beeldtransparantie: Aspose.Imaging Java implementeren om PNG-dekking weer te geven
 
 ## Invoering
@@ -180,11 +175,3 @@ Klaar om verder te ontdekken? Probeer deze oplossing eens en zie hoe het uw proj
 - **Steun**: Neem deel aan discussies en stel vragen op de [Aspose-forum](https://forum.aspose.com/c/imaging/14).
 
 Met deze uitgebreide handleiding ben je klaar om beeldtransparantie in Java onder de knie te krijgen met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

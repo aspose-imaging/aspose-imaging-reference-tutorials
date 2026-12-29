@@ -79,10 +79,6 @@ url: /hu/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a Bézier-görbe színét Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -277,10 +273,3 @@ Kezdj el még ma görbéket rajzolni, és emeld fel a Java projektjeidet az Aspo
 - [Tanulj meg fejlett rajzokat készíteni az Aspose.Imaging for Java‑val](/imaging/java/advanced-drawing-graphics/)
 - [Mesteri vonalrajzolás Java‑ban az Aspose.Imaging‑kel: Lépés‑ről‑lépésre útmutató](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [WMF grafika létrehozása Java‑ban az Aspose.Imaging‑kel: Átfogó útmutató](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

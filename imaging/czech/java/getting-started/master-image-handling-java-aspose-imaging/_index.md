@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí práce s obrázky v Javě: Tutoriál Aspose.Imaging v Javě
 
 ## Zavedení
@@ -181,11 +176,3 @@ A5: Ačkoli samotný Aspose.Imaging nestanovuje žádná pevná omezení, zpraco
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu jste nyní připraveni implementovat efektivní zpracování obrázků ve vašich Java aplikacích pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

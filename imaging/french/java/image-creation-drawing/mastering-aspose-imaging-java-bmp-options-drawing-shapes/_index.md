@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images avec Aspose.Imaging Java : configuration des options BMP et dessin de formes
 
 ## Introduction
@@ -217,11 +212,3 @@ R : Absolument. Il gère efficacement divers formats d'image, y compris les fich
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Maintenant que vous êtes équipé de ces connaissances, allez-y et essayez d'implémenter ces fonctionnalités dans vos applications Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

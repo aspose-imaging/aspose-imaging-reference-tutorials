@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek betöltése és mentése az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ A: Figyelemmel kell kísérni az erőforrás-felhasználást, optimalizálni kel
 - **Támogatás:** [Aspose Fórum Támogatásért](https://forum.aspose.com/c/imaging/14)
 
 Ezt az útmutatót követve jó úton haladsz a képfeldolgozás elsajátításában az Aspose.Imaging segítségével Java nyelven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

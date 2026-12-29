@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور بلغة جافا: نسخ بيانات EXIF وتعديلها باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -208,11 +203,3 @@ try (Image image = Image.load(workFile)) {
 - **نسخة تجريبية مجانية وترخيص مؤقت**: [البدء مع Aspose](https://releases.aspose.com/imaging/java/)
 
 ابدأ رحلتك لإتقان معالجة الصور باستخدام Java مع Aspose.Imaging اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

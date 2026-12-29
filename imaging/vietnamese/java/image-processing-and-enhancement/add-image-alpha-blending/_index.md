@@ -9,12 +9,6 @@ url: /vi/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trộn Ảnh PNG bằng Aspose.Imaging cho Java
 
 Việc trộn các tệp PNG là một nhiệm vụ phổ biến khi bạn cần tạo đồ họa tổng hợp, dấu watermark, hoặc các thành phần UI động. Trong hướng dẫn này, bạn sẽ học **cách trộn ảnh PNG** bằng Aspose.Imaging cho Java, bao gồm việc chồng ảnh với điều khiển độ trong suốt. Chúng tôi sẽ hướng dẫn từng bước, từ thiết lập môi trường đến lưu ảnh đã trộn cuối cùng, để bạn có thể bắt đầu tạo các hình ảnh chuyên nghiệp ngay lập tức.
@@ -149,11 +143,3 @@ Việc trộn ảnh PNG bằng Aspose.Imaging cho Java rất đơn giản và c�
 **Cập nhật lần cuối:** 2026-01-09  
 **Đã kiểm tra với:** Aspose.Imaging cho Java 24.11 (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

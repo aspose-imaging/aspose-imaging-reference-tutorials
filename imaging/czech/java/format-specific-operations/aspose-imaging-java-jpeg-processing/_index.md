@@ -78,10 +78,6 @@ url: /cs/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání zpracování obrazu s Aspose.Imaging Java: načítání a ukládání JPEGů
 
 ## Úvod
@@ -290,10 +286,3 @@ Nyní máte kompletní, připravený workflow pro **jak komprimovat JPEG** v Jav
 - [Mistrovské zpracování obrázků v Javě s Aspose.Imaging: načtení, změna velikosti, cache a uložení](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)  
 - [Efektivní zpracování obrázků v Javě s Aspose.Imaging: načtení, filtr, uložení](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)  
 - [Aspose.Imaging Java: Načtení a uložení snímků WebP – tutoriál](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

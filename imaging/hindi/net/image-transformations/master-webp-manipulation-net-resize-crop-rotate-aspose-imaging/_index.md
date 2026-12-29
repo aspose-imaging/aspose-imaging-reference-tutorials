@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में WebP इमेज मैनिपुलेशन में महारत हासिल करें: Aspose.Imaging के साथ आकार बदलें, क्रॉप करें और घुमाएँ
 
 ## परिचय
@@ -219,11 +214,3 @@ Aspose.Imaging का उपयोग करते समय इष्टतम 
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET का उपयोग करके आत्मविश्वास के साथ अपनी छवि हेरफेर यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

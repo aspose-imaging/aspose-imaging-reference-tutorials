@@ -12,11 +12,6 @@ keywords:
 - Aspose.Imaging Java tutorial
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # change png bit depth in Java using Aspose.Imaging
 
 ## Introduction
@@ -198,11 +193,3 @@ You now have a complete, production‑ready workflow to **change PNG bit depth**
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

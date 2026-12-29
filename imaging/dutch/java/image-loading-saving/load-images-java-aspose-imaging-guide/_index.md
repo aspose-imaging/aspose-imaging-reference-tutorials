@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een afbeelding laden met Aspose.Imaging voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -164,11 +159,3 @@ Klaar om je Java-ontwikkeling naar een hoger niveau te tillen? Probeer deze oplo
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/imaging/java/)
 
 Voor verdere vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

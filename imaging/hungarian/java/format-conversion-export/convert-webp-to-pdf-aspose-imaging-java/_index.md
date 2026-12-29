@@ -62,11 +62,6 @@ url: /hu/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: Az Aspose.Imaging Java elsajátítása a WebP PDF‑vé konvertálásához
 
 ## Bevezetés
@@ -273,12 +268,3 @@ Ha segítségre van szükséged, látogasd meg az [Aspose támogatási fórumot]
 
 - [WebP GIF‑vé konvertálása Java‑ban az Aspose.Imaging‑kel: Lépés‑ről‑lépésre útmutató](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [PNG PDF‑vé konvertálása Java‑ban az Aspose.Imaging‑kel: Teljes útmutató](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

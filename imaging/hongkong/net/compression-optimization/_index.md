@@ -6,11 +6,6 @@ url: /zh-hant/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 圖像壓縮與優化教學 – Aspose.Imaging
 
 優化圖像對於快速載入的網頁、降低儲存成本以及更流暢的使用者體驗至關重要。在此中心您將**建立自訂 GIF 調色盤**、探索無損與有損壓縮方法，並發掘提升各種格式效能的技巧——全部使用功能強大的 Aspose.Imaging .NET 函式庫。
@@ -61,11 +56,3 @@ Aspose.Imaging 提供高階 API，抽象化 GIF 編碼的底層細節，讓您�
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時授權](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /hu/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A GIF manipuláció elsajátítása az Aspose.Imaging Java-val: egy teljes útmutató
 
 ## Bevezetés
@@ -253,8 +249,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [GIF létrehozása keretekből Aspose Imaging Java](/imaging/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging-java/)
 - [Aspose Imaging Java Animated Png útmutató](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)
 - [GIF konvertálása Tiff keretekre Aspose Imaging Java](/imaging/java/format-specific-operations/convert-gif-to-tiff-frames-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

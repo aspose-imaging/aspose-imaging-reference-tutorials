@@ -8,11 +8,6 @@ url: /tr/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging için .NET Görüntü Sıkıştırma ve Optimizasyon Eğitimleri
 
 Görüntüleri optimize etmek, hızlı yüklenen web sayfaları, düşük depolama maliyetleri ve sorunsuz kullanıcı deneyimleri için gereklidir. Bu merkezde **özel GIF paletleri oluşturacak**, kayıpsız ve kayıplı sıkıştırma yöntemlerini keşfedecek ve çeşitli formatlar için performansı artıran ipuçlarını öğreneceksiniz — tüm bunlar güçlü Aspose.Imaging .NET kütüphanesi kullanılarak.
@@ -72,11 +67,3 @@ Güçlü Aspose.Imaging .NET kütüphanesini kullanarak PNG görüntülerinizi P
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

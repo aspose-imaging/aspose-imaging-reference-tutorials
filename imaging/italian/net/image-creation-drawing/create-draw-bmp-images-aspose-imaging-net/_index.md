@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea e disegna immagini BMP con Aspose.Imaging .NET
 
 ## Introduzione
@@ -157,11 +152,3 @@ Pronti a iniziare a creare splendide immagini BMP? Implementate questi passaggi 
 - **Prova gratuita:** [Versione di prova](https://releases.aspose.com/imaging/net/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Manipulation with Aspose.Imaging Java: En omfattande guide till att rita former
 
 ## Introduktion
@@ -240,11 +235,3 @@ Redo att ta nästa steg? Försök att implementera dessa färdigheter i dina egn
 ---
 
 Med den här omfattande guiden är du redo att börja rita och manipulera bilder som ett proffs med Aspose.Imaging för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

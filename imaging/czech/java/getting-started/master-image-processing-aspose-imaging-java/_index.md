@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zvládnout zpracování obrazu s Aspose.Imaging v Javě: Změna velikosti JPG a vytváření rámců TIFF
 
 ## Zavedení
@@ -210,11 +205,3 @@ Nyní jste zvládli, jak měnit velikost obrázků JPG a vytvářet vícesnímko
    Sloučením více obrázků do jednoho souboru se usnadňuje manipulace a distribuce velkých kolekcí souvisejících obrázků.
 
 Další zdroje naleznete na stránkách Aspose.Imaging. [dokumentace](https://reference.aspose.com/imaging/java/) a prozkoumat jejich [stránka ke stažení](https://releases.aspose.com/imaging/java/) pro nejnovější aktualizace. S případnými dotazy ohledně podpory navštivte [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

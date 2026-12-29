@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung meistern mit Aspose.Imaging Java: PNG laden und binarisieren
 
 ## Einführung
@@ -165,11 +160,3 @@ A5: Verarbeiten Sie Bilder sequenziell und verwalten Sie den Speicher effizient,
 - **Unterstützung:** [Community-Forum](https://forum.aspose.com/c/imaging/14)
 
 Durch die Nutzung dieser Ressourcen können Sie Ihr Verständnis und Ihre Anwendung von Aspose.Imaging für Java weiter verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ar/java/metafile-and-vector-image-handling/otg-file-format-support/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل OTG إلى PDF باستخدام Aspose.Imaging للـ Java
 
 إذا كنت بحاجة إلى **تحويلكتبة معالجة سريعة
@@ -161,11 +155,3 @@ image.save("Your Document Directory" + "output" + fileExt, item);
 **آخر تحديث:** 2026-01-24  
 **تم الاختبار مع:** Aspose.Imaging للـ Java 24.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

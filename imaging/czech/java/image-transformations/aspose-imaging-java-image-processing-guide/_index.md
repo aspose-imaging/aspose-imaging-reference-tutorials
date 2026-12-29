@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu v Javě s knihovnou Aspose.Imaging
 
 ## Zavedení
@@ -267,11 +262,3 @@ Prozkoumejte další zdroje a možnosti podpory na adrese:
 - **Podpora:** https://forum.aspose.com/c/imaging/14
 
 Posuňte zpracování obrazu v Javě na další úroveň využitím výkonných funkcí Aspose.Imaging ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

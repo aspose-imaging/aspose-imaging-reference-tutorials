@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτώντας την Τμηματοποίηση Εικόνας με το Aspose.Imaging .NET: Ένας Πλήρης Οδηγός για την Αυτόματη Μασκάρισμα Αποκοπής Γραφήματος
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ File.Delete(Path.Combine("YOUR_OUTPUT_DIRECTORY", "output.png"));
 - **Λήψη**: Πρόσβαση στις πιο πρόσφατες κυκλοφορίες μέσω [Aspose Κυκλοφορίες](https://releases.aspose.com/imaging/net/).
 - **Αγορά & Δωρεάν Δοκιμή**Σκεφτείτε να δοκιμάσετε ή να αγοράσετε μέσω του επίσημου [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy) και [Δωρεάν Δοκιμές](https://releases.aspose.com/imaging/net/).
 - **Υποστήριξη**: Για οποιεσδήποτε ερωτήσεις, επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

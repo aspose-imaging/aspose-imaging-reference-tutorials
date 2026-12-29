@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WebP-afbeeldingen maken met Aspose.Imaging voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -192,11 +187,3 @@ Aspose.Imaging is geoptimaliseerd voor efficiënt geheugenbeheer en snelle verwe
 - **Ondersteuningsforum:** Bezoek [Aspose Community Support](https://forum.aspose.com/c/imaging/14) voor vragen of problemen.
 
 Door deze uitgebreide handleiding te volgen, bent u nu in staat om efficiënt en effectief WebP-afbeeldingen te maken met Aspose.Imaging voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

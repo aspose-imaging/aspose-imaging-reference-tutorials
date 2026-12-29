@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disegno avanzato
-
 
 Se hai sempre desiderato immergerti nell'affascinante mondo del disegno avanzato e della manipolazione delle immagini con Aspose.Imaging per .NET, sei nel posto giusto. Questo articolo ti accompagnerà in un viaggio attraverso i dettagli di come sfruttare la potenza di Aspose.Imaging per creare grafiche straordinarie, che tu sia uno sviluppatore esperto o alle prime armi.
 
@@ -46,11 +39,3 @@ Allora, perché aspettare? Immergiti nel mondo di Aspose.Imaging per .NET e scop
 Esplora la creazione e la manipolazione di immagini con Aspose.Imaging per .NET. Impara a disegnare e modificare immagini in C# con facilità.
 ### [Disegna utilizzando GraphicsPath in Aspose.Imaging per .NET](./draw-using-graphicspath/)
 Crea grafiche straordinarie in .NET con Aspose.Imaging. Esplora tutorial passo passo e scopri la potenza dell'elaborazione delle immagini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

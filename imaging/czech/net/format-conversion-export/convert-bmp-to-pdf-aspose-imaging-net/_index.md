@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod obrázků BMP do PDF pomocí Aspose.Imaging .NET
 
 dnešním digitálním světě je převod souborů BMP do PDF klíčovým úkolem pro zajištění konzistence a kompatibility napříč platformami. Ať už archivujete, sdílíte nebo distribuujete média v univerzálně dostupném formátu, tento tutoriál vás provede používáním výkonné knihovny Aspose.Imaging v .NET.
@@ -145,11 +140,3 @@ A5: Mezi další knihovny patří ImageMagick a Ghostscript, i když ve srovnán
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Doufáme, že vám tento průvodce pomohl. Proč se tedy neodvážit a nezkusit převést soubory BMP do PDF pomocí Aspose.Imaging for .NET?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

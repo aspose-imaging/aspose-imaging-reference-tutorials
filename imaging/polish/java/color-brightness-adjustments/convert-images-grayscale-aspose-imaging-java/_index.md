@@ -15,11 +15,6 @@ url: /pl/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak buforować obrazy i konwertować obrazy na odcienie szarości przy użyciu Aspose.Imaging Java
 
 ## Wprowadzenie
@@ -185,11 +180,3 @@ A: Regularnie sprawdzaj [stronę wydań Aspose.Imaging](https://releases.aspose.
 **Ostatnia aktualizacja:** 2026-03-15  
 **Testowano z:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

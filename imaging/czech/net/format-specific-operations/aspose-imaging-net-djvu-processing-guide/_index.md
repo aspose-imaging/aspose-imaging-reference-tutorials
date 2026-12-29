@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Imaging .NET pro zpracování obrazu DjVu
 
 ## Zavedení
@@ -200,11 +195,3 @@ A: Ano, lze jej integrovat do aplikací ASP.NET a dalších serverových framewo
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Doufáme, že vám tento průvodce pomůže využít Aspose.Imaging pro vaše potřeby zpracování obrázků DjVu v .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

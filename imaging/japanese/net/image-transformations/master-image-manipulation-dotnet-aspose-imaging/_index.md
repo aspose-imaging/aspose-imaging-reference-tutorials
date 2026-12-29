@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET での画像操作のマスター: BMP ファイルに Aspose.Imaging を使用する
 
 ## 導入
@@ -230,11 +225,3 @@ Aspose.Imaging の追加機能を調べたり、他のライブラリと統合�
    - Aspose.Imagingは多数のフォーマットをサポートしています。 [Asposeのドキュメント](https://reference.aspose.com/imaging/net/) 具体的な方法については。
 4. **RLE4 圧縮は高解像度画像に適していますか?**  
    - アイコンや図など、カラーパレットが制限された画像に最適です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर इमेज मैनिपुलेशन: घुमाने और वॉटरमार्क जोड़ने के लिए Aspose.Imaging Java का उपयोग करना
 
 ## परिचय
@@ -261,11 +256,3 @@ A5: बड़े चित्रों को छोटे-छोटे टु�
 - **सहयता मंच:** [Aspose.Imaging समर्थन](https://forum.aspose.com/c/imaging/14)
 
 हमें उम्मीद है कि इस ट्यूटोरियल ने आपको Aspose.Imaging for Java का उपयोग करके अपने इमेज प्रोसेसिंग कार्यों को बेहतर बनाने के कौशल से लैस किया है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

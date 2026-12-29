@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีดำเนินการไบนารีด้วยเกณฑ์คงที่บนภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ image.save(outputFile, new BmpOptions());
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ลองก่อนซื้อได้ที่ [การเปิดตัว](https://releases.aspose.com/imaging/java/) หรือรับใบอนุญาตชั่วคราวจาก [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 
 หากทำตามบทช่วยสอนนี้ คุณก็พร้อมที่จะนำการแปลงไบนารีแบบเกณฑ์คงที่ไปใช้กับภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ Java ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

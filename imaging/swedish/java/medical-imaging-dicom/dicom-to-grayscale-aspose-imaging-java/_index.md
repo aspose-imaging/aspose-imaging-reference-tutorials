@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Omvandla DICOM-bilder till gråskala med Aspose.Imaging Java
 
 ## Introduktion
@@ -157,11 +152,3 @@ För vidare läsning och stöd:
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din resa med Aspose.Imaging Java och utforska den enorma potentialen för bildbehandling i Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

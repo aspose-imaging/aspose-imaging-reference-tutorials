@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: Különböző illesztésű sztringek rajzolásának mesteri elsajátítása Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -207,11 +202,3 @@ Most már rendelkezel azzal a tudással, hogy különböző igazítású karakte
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) 
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Imaging for Java ismereteit és képességeit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

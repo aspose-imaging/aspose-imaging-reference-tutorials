@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Java nyelven az Aspose.Imaging segítségével
 
 **Képek hatékony betöltése és szűrése az Aspose.Imaging for Java használatával**
@@ -173,11 +168,3 @@ Készen állsz arra, hogy a képfeldolgozásodat a következő szintre emeld? Pr
 - **Támogatási fórum:** [Kérdések feltevése](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével könnyedén kezelheted a képfeldolgozási feladatokat az Aspose.Imaging for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

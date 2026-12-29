@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác hình ảnh: Chuyển đổi SVG sang PNG và vẽ trên hình ảnh bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -239,11 +234,3 @@ Hãy cân nhắc khám phá thêm các tính năng của Aspose.Imaging để m�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn toàn diện này sẽ giúp bạn tích hợp Aspose.Imaging for Java vào các dự án của mình một cách liền mạch, cho phép khả năng xử lý hình ảnh hiệu quả và linh hoạt. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

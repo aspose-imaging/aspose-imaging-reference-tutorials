@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply a Rotated Text Watermark in .NET Using Aspose.Imaging
 
 ## Introduction
@@ -167,11 +162,3 @@ You've successfully learned how to apply a rotated text watermark to an image us
 - [Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Try implementing these steps and see how Aspose.Imaging can streamline your image processing tasks!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

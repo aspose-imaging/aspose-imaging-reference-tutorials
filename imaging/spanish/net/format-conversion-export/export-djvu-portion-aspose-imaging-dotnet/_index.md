@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportar partes de DjVu a PNG usando Aspose.Imaging para .NET
 
 ## Introducción
@@ -139,11 +134,3 @@ R: Empieza con una prueba gratuita o solicita una licencia temporal. Adquiere un
 - **Prueba gratuita:** [Empezar](https://releases.aspose.com/imaging/net/)
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Comunidad Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

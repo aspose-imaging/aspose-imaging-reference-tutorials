@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képvágás elsajátítása .NET-ben az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -151,11 +146,3 @@ A5: A feladatok közé tartozik az átméretezés, a formátumkonverzió és a s
 - **Ingyenes próbaverzió:** Kezdje próbaverzióval a következőn keresztül: [itt](https://releases.aspose.com/imaging/net/).
 - **Ideiglenes engedély:** Kérjen egyet hosszabb tesztelésre a következő címen: [ez a link](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Csatlakozz a közösségi fórumhoz a következő címen: [Aspose támogatás](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

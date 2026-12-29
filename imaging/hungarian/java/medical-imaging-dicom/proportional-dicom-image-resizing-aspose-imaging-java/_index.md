@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM képek átméretezésének elsajátítása Aspose.Imaging Java segítségével
 
 Nehezen tudja arányosan átméretezni a DICOM képeket Java alkalmazásaiban? Nem Ön az egyetlen. Sok fejlesztő szembesül kihívásokkal, amikor orvosi képalkotó fájlokat, például DICOM-ot kezel, mivel azok speciális formátumúak és precízek. Ebben az átfogó útmutatóban megvizsgáljuk, hogyan lehet hatékonyan átméretezni a DICOM képeket az Aspose.Imaging for Java segítségével, a kép integritásának megőrzése mellett, az arányos magasságállításra összpontosítva.
@@ -207,11 +202,3 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan lehet a DICOM képeket arány
 - **Támogatás**https://forum.aspose.com/c/imaging/14
 
 Ezen források felhasználásával elmélyítheted a megértésedet, és hatékonyan megvalósíthatod az Aspose.Imaging-et a Java alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

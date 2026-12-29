@@ -9,12 +9,6 @@ url: /ko/java/image-processing-and-enhancement/dicom-image-gamma-adjustment/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM을 BMP로 변환 – Aspose.Imaging for Java를 사용한 감마 보정
 
 이미지 대비를 미세 조정하면서 **DICOM을 BMP로 변환**해야 한다면, 올바른 곳에 오셨습니다. 이 튜토리얼에서는 DICOM 파일을 로드하고, 감마 보정을 적용한 뒤, Aspose.Imaging for Java를 사용해 결과를 BMP 이미지로 저장하는 정확한 단계를 안내합니다. 끝까지 진행하면 **DICOM을 프로그래밍 방식으로 처리**하고, 의료 영상 워크플로우에 사용할 고품질 비트맵 출력을 생성하는 방법을 이해하게 됩니다.
@@ -133,11 +127,3 @@ A: 추가 가이드, API 레퍼런스 및 샘플 프로젝트는 [Aspose.Imaging
 **마지막 업데이트:** 2026-01-14  
 **테스트 환경:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

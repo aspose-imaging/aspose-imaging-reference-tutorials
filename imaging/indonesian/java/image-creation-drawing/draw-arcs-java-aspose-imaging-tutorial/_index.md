@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Menggambar Lengkung dengan Aspose.Imaging Java
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Dalam tutorial ini, kami telah membahas cara menggambar busur pada gambar menggu
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Jangan ragu untuk mempelajari sumber daya ini untuk mendapatkan informasi dan dukungan yang lebih rinci. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

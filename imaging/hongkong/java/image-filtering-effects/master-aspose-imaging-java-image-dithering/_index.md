@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java 的圖像抖動和可配置路徑
 
 ### 介紹
@@ -206,11 +201,3 @@ Aspose.Imaging 的抖動功能可應用於各種場景，包括：
 - **支援論壇：** [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14)
 
 立即開始探索 Aspose.Imaging for Java 的可能性並增強您的影像處理專案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

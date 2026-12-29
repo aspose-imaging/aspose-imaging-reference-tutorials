@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini con Aspose.Imaging per Java: caricare, salvare e rimuovere lo sfondo
 
 ## Introduzione
@@ -220,11 +215,3 @@ Visita [Supporto Aspose](https://forum.aspose.com/c/imaging/14) per cercare aiut
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Seguendo questa guida, sarai pronto a sfruttare al meglio le potenti funzionalità di elaborazione delle immagini di Aspose.Imaging per Java nei tuoi progetti. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

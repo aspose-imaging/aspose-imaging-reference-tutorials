@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Pemuatan dan Pengubahan Ukuran Gambar dengan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -179,11 +174,3 @@ A5: Tentu saja. Ia dirancang agar mudah diintegrasikan dan digunakan bersama pus
 - **Mendukung**: [Forum Komunitas](https://forum.aspose.com/c/imaging/14)
 
 Dengan panduan lengkap ini, Anda kini siap menguasai pemuatan dan pengubahan ukuran gambar di Java menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

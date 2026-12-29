@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des images dans .NET avec Aspose.Imaging : Guide de chargement et d'enregistrement
 
 ## Introduction
@@ -173,11 +168,3 @@ Grâce à ce tutoriel, vous avez appris les bases du chargement et de l'enregist
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide, vous serez désormais équipé pour gérer le traitement d'images .NET en toute confiance grâce à Aspose.Imaging pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

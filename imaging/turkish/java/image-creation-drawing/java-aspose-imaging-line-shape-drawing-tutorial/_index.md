@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Imaging ile Çizgi ve Şekil Çizimi Nasıl Uygulanır
 
 ## giriiş
@@ -244,11 +239,3 @@ Java'da çizgiler, şekiller ve desenler çizmek için Aspose.Imaging kitaplığ
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Artık Aspose.Imaging for Java ile çizim özelliklerini uygulamak için kapsamlı bir kılavuza sahip olduğunuza göre, bu teknikleri denemeye ve projelerinize entegre etmeye başlayın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

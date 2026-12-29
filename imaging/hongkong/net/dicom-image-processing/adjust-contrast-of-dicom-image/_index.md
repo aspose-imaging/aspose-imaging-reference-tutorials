@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 調整 DICOM 影像對比度
 
 在醫學成像領域，精確控制影像品質至關重要。 Aspose.Imaging for .NET 提供了一個強大的解決方案，可輕鬆處理 DICOM 映像。在本逐步教學中，我們將引導您完成使用 Aspose.Imaging for .NET 調整 DICOM 影像對比度的過程。本教程專為希望增強醫學影像視覺性以用於診斷或研究目的的使用者而設計。 
@@ -120,11 +114,3 @@ A4：是的，Aspose.Imaging for .NET 提供了廣泛的影像處理功能，包
 ### 問題5：我可以使用 Aspose.Imaging for .NET 進行非醫學影像處理嗎？
 
 A5：當然！ Aspose.Imaging 不僅在醫學影像處理方面功能強大，也適用於一般的影像處理任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

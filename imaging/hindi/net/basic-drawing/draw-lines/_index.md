@@ -9,12 +9,6 @@ url: /hi/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET में लाइन ड्रॉइंग में महारत हासिल करें
 
 यदि आप अपनी .NET एप्लिकेशन में **create image aspose.imaging** बनाकर शानदार, सटीक लाइनों को जोड़ना चाहते हैं, तो Aspose.Imaging for .NET एक शक्तिशाली टूल है जो इसमें आपकी मदद कर सकता है। इस ट्यूटोरियल में, हम Aspose.Imaging for .NET का उपयोग करके लाइनों को ड्रॉ करने की प्रक्रिया को चरण‑दर‑चरण समझाएंगे। यह गाइड आवश्यक नेमस्पेस सेट करने से लेकर लाइनों के साथ सुंदर इमेज बनाने तक सब कुछ कवर करेगा।
@@ -147,14 +141,6 @@ image.Save();
 Aspose.Imaging for .NET के साथ लाइनों को ड्रॉ करना इस चरण‑दर‑चरण गाइड में दिखाए अनुसार एक सरल प्रक्रिया है। इन चरणों का पालन करके आप **create image aspose.imaging** ऑब्जेक्ट्स बना सकते हैं, सटीक लाइनों को ड्रॉ कर सकते हैं, और उन्हें अपनी विशिष्ट आवश्यकताओं के अनुसार कस्टमाइज़ कर सकते हैं।
 
 यदि आपके कोई प्रश्न हैं या किसी चुनौती का सामना कर रहे हैं, तो आप [Aspose.Imaging फ़ोरम](https://forum.aspose.com/) पर सहायता ले सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

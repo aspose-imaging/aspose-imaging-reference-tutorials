@@ -79,10 +79,6 @@ url: /vi/java/color-brightness-adjustments/aspose-imaging-java-image-color-manag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý màu ảnh chính với Aspose.Imaging Java
 
 ## Giới thiệu
@@ -294,11 +290,3 @@ Bắt đầu quản lý ảnh của bạn với độ chính xác màu ngay hôm
 - [Cách sử dụng Aspose.Imaging: Tải và đặt hồ sơ ICC trong Java](/imaging/java/color-brightness-adjustments/master-image-processing-aspose-imaging-java-icc-profiles/)
 - [Thư viện chuyển đổi ảnh java – Chuyển JPEG sang CMYK/YCCK và lưu dưới dạng PNG với Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Quản lý ảnh Aspose Imaging Java](/imaging/java/batch-processing-multi-threading/aspose-imaging-java-image-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

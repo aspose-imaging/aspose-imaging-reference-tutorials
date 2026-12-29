@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # GIF-keretek TIFF-fájlokká konvertálása az Aspose.Imaging .NET használatával
 
 ## Bevezetés
@@ -155,11 +150,3 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz GIF-fájlok egyes k
 - [Aspose licencelési lehetőségek vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/imaging/net/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

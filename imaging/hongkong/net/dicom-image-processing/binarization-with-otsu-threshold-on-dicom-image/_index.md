@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Imaging for .NET 中對 DICOM 影像進行 Otsu 閾值二值化
 
 在影像處理和處理領域，高效的工具和庫至關重要。 Aspose.Imaging for .NET 就是這樣一個強大的函式庫，它使開發人員能夠處理各種影像格式，包括 DICOM（醫學數位成像和通訊）檔案。在本指南中，我們將探索使用 Aspose.Imaging for .NET 對 DICOM 影像進行 Otsu 閾值二值化的過程。我們將流程分解為易於遵循的步驟，確保您能夠在專案中無縫地實現此功能。
@@ -98,11 +92,3 @@ A4：如需文檔，請訪問 [Aspose.Imaging for .NET 文檔](https://reference
 ### 問題5：我可以在購買之前試用 Aspose.Imaging for .NET 嗎？
 
 A5：是的，您可以透過下載免費試用版來探索 Aspose.Imaging for .NET 的功能 [此連結](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här använder du Motion Wiener-filtret med Aspose.Imaging för .NET
 
 ## Introduktion
@@ -155,11 +150,3 @@ Du har lärt dig hur du använder Motion Wiener Filter med Aspose.Imaging för .
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din resa mot att bemästra bildbehandling med Aspose.Imaging för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 優化圖片載入和轉換，實現高效率的媒體處理
 
 ## 介紹
@@ -183,11 +178,3 @@ A5：透過 NuGet 或套件管理器安裝庫，並按照本指南中概述的�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 立即開始使用 Aspose.Imaging for .NET 掌握影像處理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

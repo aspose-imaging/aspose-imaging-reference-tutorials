@@ -67,10 +67,6 @@ url: /ko/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging을 사용한 Java 이미지 로드 – 고급 가이드
 
 ## 소개
@@ -253,11 +249,3 @@ A: 이미지 스트림을 닫지 않거나 형식별 특성(예: 색 프로파�
 - [Aspose.Imaging을 사용한 Java 효율적인 이미지 처리: 로드, 필터링, 저장](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Aspose.Imaging을 사용한 Java 이미지 최적화: 로드, 리사이즈, 캐시, 저장](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose Imaging Java 고급 이미지 조작](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพแคช Aspose.Imaging ใน Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -236,11 +231,3 @@ try (RasterImage image = (RasterImage) Image.create(options, 100, 100)) {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะเพิ่มประสิทธิภาพ Aspose.Imaging Cache ใน Java ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

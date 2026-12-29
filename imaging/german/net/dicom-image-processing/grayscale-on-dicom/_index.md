@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graustufen-DICOM-Bilder mit Aspose.Imaging für .NET
 
 Wenn Sie mit medizinischen Bilddaten im DICOM-Format arbeiten und Graustufentransformationen durchführen müssen, bietet Aspose.Imaging für .NET eine leistungsstarke Lösung. In diesem Schritt-für-Schritt-Tutorial führen wir Sie durch den Prozess der Graustufentransformation eines DICOM-Bildes mit Aspose.Imaging. Diese Bibliothek ist ein vielseitiges Tool, mit dem Sie in einer .NET-Umgebung mit verschiedenen Bildformaten, einschließlich DICOM, arbeiten können. Los geht's!
@@ -93,11 +87,3 @@ A4: Ja, Sie können auf eine [kostenlose Testversion von Aspose.Imaging](https:/
 ### F5: Wie kann ich Support für Aspose.Imaging erhalten?
 
 A5: Wenn Sie Fragen haben oder Hilfe benötigen, können Sie die [Aspose.Imaging-Forum](https://forum.aspose.com/) um Hilfe von der Community zu suchen oder sich an das Support-Team zu wenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

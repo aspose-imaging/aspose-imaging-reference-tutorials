@@ -65,10 +65,6 @@ url: /pl/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie TIFF na JPEG w Javie z Aspose.Imaging
 
 W nowoczesnych aplikacjach Java często trzeba **konwertować TIFF na JPEG** — szczególnie przy pracy z wieloklatkowymi plikami TIFF pochodzącymi ze skanerów, urządzeń medycznych lub archiwów. Ten samouczek przeprowadzi Cię przez ładowanie wieloklatkowego TIFF, wyodrębnianie poszczególnych klatek oraz zapisywanie ich jako obrazy JPEG przy użyciu Aspose.Imaging dla Javy. Zobaczysz także, jak skonfigurować zależność Maven, obsłużyć licencjonowanie i zoptymalizować zużycie pamięci przy dużych partiach.
@@ -221,14 +217,6 @@ A: Aspose.Imaging automatycznie dekompresuje obsługiwane schematy kompresji TIF
 **Testowano z:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -246,11 +234,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Aspose.Imaging Java: Ładowanie i zapisywanie klatek TIFF efektywnie](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
 - [Wyodrębnianie klatek TIFF do BMP w Aspose Imaging Java](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [przetwarzanie wieloklatkowego TIFF w Javie przy użyciu Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

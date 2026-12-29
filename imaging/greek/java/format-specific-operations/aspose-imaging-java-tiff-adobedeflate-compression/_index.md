@@ -71,10 +71,6 @@ url: /el/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-c
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση δεξιοτήτων μετατροπής εικόνων με Aspose.Imaging Java: μετατροπή εικόνων σε TIFF χρησιμοποιώντας συμπίεση AdobeDeflate
 
 ## Γρήγορες απαντήσεις
@@ -215,10 +211,3 @@ A: Το Aspose.Imaging for Java υποστηρίζει JDK 8 και νεότ
 - [Μάθετε να δημιουργείτε Multi Page TIFF και Animated GIF Java – Aspose.Imaging Animation Tutorials](/imaging/java/animation-multi-frame-images/)
 - [aspose imaging java – Μετατροπή TIFF σε BMP Frames](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Πώς να μετατρέψετε TIFF σε GraphicsPath με Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

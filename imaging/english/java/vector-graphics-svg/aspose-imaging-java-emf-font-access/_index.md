@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Loading Metafiles and Accessing Font Data
 
 ## Introduction
@@ -247,11 +242,3 @@ A5: While Aspose.Imaging operations are not inherently thread-safe, you can mana
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Start your journey with Aspose.Imaging for Java today and unlock the full potential of image processing in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

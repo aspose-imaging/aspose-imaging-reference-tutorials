@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging Java: Cách mở hình ảnh bằng cách sử dụng Stream
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách mở và xử lý h
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn toàn diện này sẽ giúp bạn triển khai và sử dụng hiệu quả Aspose.Imaging Java để xử lý hình ảnh theo luồng, nâng cao hiệu suất và khả năng của ứng dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET képmaszkolási és átlátszósági oktatóanyagok az Aspose.Imaginghez
 
 Képmaszkolási és átlátszósági oktatóanyagaink bemutatják, hogyan valósíthat meg fejlett kijelölési és maszkolási technikákat az Aspose.Imaging használatával .NET-ben. Ezek a gyakorlati útmutatók bemutatják, hogyan hozhat létre automatikus és manuális maszkokat, hogyan valósíthat meg varázspálca-kijelölő eszközöket, hogyan dolgozhat alfa-csatornákkal és hogyan alkalmazhat átlátszósági effektusokat. Minden oktatóanyag részletes C# kódpéldákat tartalmaz a gyakori maszkolási forgatókönyvekhez, segítve a kifinomult képszerkesztő alkalmazások professzionális szintű kijelölési képességekkel történő létrehozásában.
@@ -45,11 +40,3 @@ Tanuld meg, hogyan állíthatod be az átlátszóságot raszteres képeken az As
 - [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /vi/java/color-brightness-adjustments/aspose-imaging-java-image-brightness-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách điều chỉnh độ sáng với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -264,12 +260,3 @@ void saveAsTiff(RasterImage rasterImage) {
 - [Tải và lưu ảnh TIFF hiệu quả trong Java với Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [Xử lý ảnh Java với Aspose.Imaging: Tải, Nâng cao & Lưu ảnh](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Xử lý ảnh Java với Aspose.Imaging: Tải, Bộ nhớ đệm và Cắt](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

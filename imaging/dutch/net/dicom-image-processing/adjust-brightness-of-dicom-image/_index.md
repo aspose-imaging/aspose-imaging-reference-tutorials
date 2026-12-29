@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas de helderheid van DICOM-afbeeldingen aan met Aspose.Imaging voor .NET
 
 In de wereld van medische beeldvorming is het werken met DICOM-bestanden (Digital Imaging and Communications in Medicine) van het grootste belang. Deze bestanden bevatten essentiële medische gegevens en soms is het nodig om de beelden erin aan te passen, zoals de helderheid ervan. In deze stapsgewijze handleiding laten we u zien hoe u de helderheid van een DICOM-afbeelding kunt aanpassen met Aspose.Imaging voor .NET.
@@ -103,11 +97,3 @@ A4: U kunt ondersteuning krijgen en contact opnemen met de Aspose.Imaging-commun
 ### V5: Welke andere beeldmanipulatiefuncties biedt Aspose.Imaging?
 
 A5: Aspose.Imaging biedt een breed scala aan functies voor beeldmanipulatie, waaronder formaat wijzigen, bijsnijden, roteren en diverse filteropties. Daarmee is het een uitgebreide oplossing voor het werken met medische beelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

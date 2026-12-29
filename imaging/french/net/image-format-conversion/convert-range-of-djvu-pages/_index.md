@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une plage de pages DJVU dans Aspose.Imaging pour .NET
-
 
 Si vous souhaitez convertir plusieurs pages DJVU dans un autre format, Aspose.Imaging pour .NET est l'outil idéal. Ce guide étape par étape vous explique comment réaliser cette tâche efficacement. Que vous soyez un développeur expérimenté ou un novice dans l'univers d'Aspose.Imaging, nous vous expliquerons le processus. 
 
@@ -113,11 +106,3 @@ Aspose.Imaging pour .NET prend en charge un large éventail de formats d'image, 
 ### Q5 : Puis-je utiliser Aspose.Imaging pour le traitement par lots d’images ?
 
 Oui, Aspose.Imaging pour .NET offre de puissantes fonctionnalités pour le traitement par lots d'images, ce qui le rend adapté à diverses tâches d'automatisation et de manipulation d'images.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

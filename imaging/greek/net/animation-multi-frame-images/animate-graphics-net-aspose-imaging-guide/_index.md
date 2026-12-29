@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κίνηση γραφικών σε .NET με το Aspose.Imaging: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -195,11 +190,3 @@ public class LinearAnimation : IAnimation {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να δημιουργείτε δυναμικά κινούμενα γραφικά στις εφαρμογές .NET σας με το Aspose.Imaging. Εξερευνήστε και καινοτομήστε ενσωματώνοντας αυτές τις τεχνικές στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

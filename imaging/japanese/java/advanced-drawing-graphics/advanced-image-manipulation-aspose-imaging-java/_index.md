@@ -49,10 +49,6 @@ url: /ja/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging を使用した Java の背景色設定方法
 
 ## はじめに
@@ -306,10 +302,3 @@ A: 背景色を適用する前に `image.getGraphics().setSmoothingMode(Smoothin
 - [Java 画像操作：Aspose.Imaging で図形を描く](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [Java で Aspose.Imaging を使用して画像を PDF として読み込み・保存する包括的ガイド](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [Aspose.Imaging for Java で画像処理をマスター：読み込み、保存、背景除去](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

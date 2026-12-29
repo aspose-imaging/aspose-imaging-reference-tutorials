@@ -52,10 +52,6 @@ url: /hi/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java को लागू करने का तरीका: लोडिंग, सहेजना और हटाना
 
 ## परिचय
@@ -223,11 +219,3 @@ A: Visit the [Aspose purchase page](https://purchase.aspose.com/buy) to buy a fu
 - [जावा में Aspose.Imaging के साथ कुशल इमेज प्रोसेसिंग: लोड, फ़िल्टर, सहेजें](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [जावा इमेज प्रोसेसिंग ट्यूटोरियल: Aspose.Imaging का उपयोग करके JPEG से PNG](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [जावा इमेज प्रोसेसिंग ट्यूटोरियल - Aspose.Imaging for Java के साथ मल्टी-थ्रेडेड इमेज एक्सपोर्ट](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

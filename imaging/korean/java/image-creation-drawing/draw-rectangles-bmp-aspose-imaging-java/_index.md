@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용하여 BMP 파일에 사각형을 그리는 방법
 
 ## 소개
@@ -185,11 +180,3 @@ Aspose.Imaging을 최대한 활용하려면 라이선스 취득을 고려하세�
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/imaging/14)
 
 이제 모든 도구와 지식을 갖추었으니 Aspose.Imaging for Java를 사용하여 이미지 처리 분야에서 창의력을 마음껏 발휘해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

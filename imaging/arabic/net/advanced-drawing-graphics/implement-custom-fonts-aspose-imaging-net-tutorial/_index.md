@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ الخطوط المخصصة في الصور باستخدام Aspose.Imaging .NET
 ## مقدمة
 حسّن تطبيقات .NET لديك بدمج الخطوط المخصصة في معالجة الصور باستخدام Aspose.Imaging for .NET. يقدم هذا البرنامج التعليمي دليلاً شاملاً حول تكوين مصادر الخطوط المخصصة واستخدامها لتحقيق عرض نص غني ومخرجات بصرية مصقولة.
@@ -151,11 +146,3 @@ public static CustomFontData[] GetFontSource(params object[] args)
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 استمتع بقوة Aspose.Imaging لـ .NET وقم بترقية قدرات معالجة الصور لديك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

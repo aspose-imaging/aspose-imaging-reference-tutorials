@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stringafmetingen meten met Aspose.Imaging voor .NET
 ## Invoering
 Het meten van de ruimte die een stuk tekst inneemt wanneer het wordt gerenderd, is cruciaal voor het ontwerpen van dynamische gebruikersinterfaces, het maken van afbeeldingen of het beheren van afdruklay-outs. Deze tutorial begeleidt je bij het gebruik van Aspose.Imaging voor .NET om stringafmetingen in je applicaties nauwkeurig te meten.
@@ -132,11 +127,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u stringafmetingen kunt mete
 - [Gratis proefperiode](https://releases.aspose.com/imaging/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

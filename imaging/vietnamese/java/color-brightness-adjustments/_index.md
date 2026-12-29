@@ -11,11 +11,6 @@ url: /vi/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thay Đổi Màu Nền PNG và Điều Chỉnh Độ Sáng với Aspose.Imaging Java
 
 Khám phá cách cải thiện chất lượng hình ảnh thông qua việc điều chỉnh màu và độ sáng bằng các hướng dẫn toàn diện về Aspose.Imaging Java của chúng tôi. Trong hướng dẫn này, bạn sẽ **thay đổi màu nền PNG** đồng thời học cách điều chỉnh độ sáng, độ tương phản và giá trị gamma một cách lập trình. Mỗi hướng dẫn cung cấp các ví dụ mã Java thực tế cho các kịch bản nâng cao phổ biến, giúp bạn xây dựng các ứng dụng hiệu quả hơn có thể cải thiện chất lượng hình ảnh và sức hấp dẫn trực quan.
@@ -82,11 +77,3 @@ A: Thư viện hỗ trợ Java 8 và các phiên bản sau.
 **Cập nhật lần cuối:** 2026-04-22  
 **Đã kiểm tra với:** Aspose.Imaging for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titolo: Padroneggiare l'elaborazione delle immagini DICOM con Aspose.Imaging Java: applicazione di un filtro mediano
 
 ## Introduzione
@@ -188,11 +183,3 @@ A: Usa diversi `ImageOptions` classi fornite da Aspose.Imaging per salvare in va
 - **Forum di supporto**: [Supporto Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Inizia subito a scoprire le potenti funzionalità di elaborazione delle immagini di Aspose.Imaging per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

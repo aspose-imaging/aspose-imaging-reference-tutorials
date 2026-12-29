@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách làm chủ xử lý hình ảnh với Aspose.Imaging Java: Thay đổi kích thước JPG và tạo khung TIFF
 
 ## Giới thiệu
@@ -210,11 +205,3 @@ Bây giờ bạn đã thành thạo cách thay đổi kích thước hình ảnh
    Bằng cách hợp nhất nhiều hình ảnh thành một tệp duy nhất, giúp xử lý và phân phối nhiều bộ sưu tập hình ảnh liên quan dễ dàng hơn.
 
 Để biết thêm tài nguyên, hãy tham khảo Aspose.Imaging [tài liệu](https://reference.aspose.com/imaging/java/) và khám phá chúng [trang tải xuống](https://releases.aspose.com/imaging/java/) để biết thông tin cập nhật mới nhất. Đối với bất kỳ thắc mắc hỗ trợ nào, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

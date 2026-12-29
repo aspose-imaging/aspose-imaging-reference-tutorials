@@ -18,12 +18,6 @@ We need to keep the initial shortcodes lines unchanged.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать дугу с помощью Aspose.Imaging для .NET
 
 В мире обработки изображений **как нарисовать дугу** — это распространённая задача, которая может добавить визуальный акцент любой графике. С Aspose.Imaging для .NET вы можете создавать BMP‑изображения, задавать их размер и рисовать дугу карандашом (pen) всего в несколько строк C#. К концу этого руководства вы точно будете знать, как нарисовать дугу, задать фон графики и без труда сохранить полученный BMP‑файл.
@@ -161,11 +155,3 @@ using (FileStream stream = new FileStream(dataDir + "DrawingArc_out.bmp", FileMo
 **Последнее обновление:** 2026-02-09  
 **Тестировано с:** Aspose.Imaging 24.11 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

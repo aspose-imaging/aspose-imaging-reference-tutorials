@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji obrazami WebP w .NET: zmiana rozmiaru, przycinanie i obracanie za pomocą Aspose.Imaging
 
 ## Wstęp
@@ -219,11 +214,3 @@ Wdróż te rozwiązania w swoich projektach już dziś!
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij przygodę z obróbką obrazu z pewnością siebie, korzystając z Aspose.Imaging dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε μια εικόνα DICOM χρησιμοποιώντας το Aspose.Imaging Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ try (DicomImage image = (DicomImage) Image.load(inputFile)) {
 - **Υποστήριξη:** Γίνετε μέλος της κοινότητας Aspose στο φόρουμ υποστήριξής τους για βοήθεια.
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε να αξιοποιείτε τις δυνατότητες του Aspose.Imaging στις εφαρμογές Java σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

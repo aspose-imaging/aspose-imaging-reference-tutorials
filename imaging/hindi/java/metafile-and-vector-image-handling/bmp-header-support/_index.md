@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Imaging के साथ BMP हेडर समर्थन
 
 ## परिचय
@@ -107,11 +101,3 @@ A4: Aspose.Imaging विभिन्न छवि प्रारूपों �
 ### प्रश्न 5: मैं Aspose.Imaging के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 
 A5: आप परीक्षण और विकास उद्देश्यों के लिए अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

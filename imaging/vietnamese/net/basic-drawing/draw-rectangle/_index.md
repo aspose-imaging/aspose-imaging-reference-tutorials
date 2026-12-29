@@ -10,12 +10,6 @@ url: /vi/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Ảnh Trống Aspose – Vẽ Hình Chữ Nhật trong .NET
 
 Việc tạo và thao tác với ảnh trong các ứng dụng .NET có thể cảm thấy khó khăn, nhưng với Aspose.Imaging bạn có thể **create blank image Aspose** chỉ trong vài dòng mã và sau đó vẽ các hình dạng lên đó. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình — từ việc thiết lập một canvas trống đến vẽ các hình chữ nhật—để bạn có thể bắt đầu thêm đồ họa vào các dự án .NET ngay lập tức.
@@ -126,14 +120,6 @@ Gọi `Save` sẽ ghi bitmap vào hệ thống tệp theo các tùy chọn đã 
 
 **H: Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**  
 Đ: Truy cập đầy đủ tham chiếu API [tại đây](https://reference.aspose.com/imaging/net/) và tham gia cộng đồng trên [diễn đàn Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Τίτλος: Κύρια σχεδίαση συμβολοσειρών με διαφορετικές ευθυγραμμίσεις χρησιμοποιώντας το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -207,11 +202,3 @@ image.save();
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Εξερευνήστε αυτούς τους πόρους για να διευρύνετε την κατανόησή σας και τις δυνατότητές σας με το Aspose.Imaging για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

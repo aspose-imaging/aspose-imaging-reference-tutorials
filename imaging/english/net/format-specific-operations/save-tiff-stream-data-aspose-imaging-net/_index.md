@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Save TIFF Stream Data Using Aspose.Imaging in .NET
 
 ## Introduction
@@ -156,11 +151,3 @@ Utilize buffered streams and ensure proper disposal of resources to maintain opt
 - **Support:** [Aspose Forum Support](https://forum.aspose.com/c/imaging/14)
 
 This guide is designed to help you harness the full potential of Aspose.Imaging for your .NET projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

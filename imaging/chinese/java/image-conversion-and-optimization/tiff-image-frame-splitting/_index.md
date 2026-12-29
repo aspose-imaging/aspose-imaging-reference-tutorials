@@ -8,12 +8,6 @@ url: /zh/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 拆分多页 TIFF 帧
 
 ## 介绍
@@ -124,11 +118,3 @@ A5：是的，Aspose.Imaging for Java 支持多种图像格式，包括 JPEG、P
 **最后更新：** 2026-01-04  
 **测试环境：** Aspose.Imaging for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

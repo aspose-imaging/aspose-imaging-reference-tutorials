@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como mesclar imagens usando Aspose.Imaging Java: um tutorial completo
 
 ## Introdução
@@ -213,11 +208,3 @@ R: Certifique-se de que as imagens de sobreposição e de fundo sejam de alta re
 - **Fórum de Suporte**: [Suporte de imagem Aspose](https://forum.aspose.com/c/imaging/14)
 
 Com este guia, você estará bem equipado para começar a mesclar imagens usando o Aspose.Imaging para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

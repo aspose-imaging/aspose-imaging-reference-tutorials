@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de imágenes DICOM con Aspose.Imaging para .NET
-
 
 ¿Desea dominar el procesamiento de imágenes DICOM con Aspose.Imaging para .NET? ¡No busque más! En esta serie de tutoriales, le guiaremos a través de diversas técnicas para mejorar y manipular imágenes médicas fácilmente. Ya sea profesional médico, desarrollador o simplemente un estudiante curioso, estos tutoriales le proporcionarán los conocimientos y las habilidades para sacar el máximo provecho de Aspose.Imaging para .NET.
 
@@ -116,11 +109,3 @@ Aprenda a exportar imágenes a formato DICOM en .NET con Aspose.Imaging. Convier
 Aprenda a realizar escalas de grises en imágenes DICOM con Aspose.Imaging para .NET, una potente biblioteca de procesamiento de imágenes.
 ### [Admite el almacenamiento de etiquetas XMP en Aspose.Imaging para .NET](./support-storing-xmp-tags/)
 Aprenda a añadir metadatos XMP a imágenes DICOM con Aspose.Imaging para .NET. Optimice la gestión y organización de imágenes con esta guía paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

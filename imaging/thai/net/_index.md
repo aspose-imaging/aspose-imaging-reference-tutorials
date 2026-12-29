@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการประมวลผลภาพ .NET ฉบับสมบูรณ์ด้วย Aspose.Imaging
 
 ## เพิ่มประสิทธิภาพแอปพลิเคชัน .NET ของคุณด้วยการประมวลผลภาพระดับมืออาชีพ
@@ -196,11 +190,3 @@ Aspose.Imaging สำหรับ .NET ถือเป็นตัวเลื�
 
 ### [การจัดการหน่วยความจำและประสิทธิภาพการทำงาน](./memory-management-performance/)
 สร้างแอปพลิเคชันประมวลผลภาพประสิทธิภาพสูงด้วย Aspose.Imaging สำหรับ .NET เรียนรู้การจัดการหน่วยความจำที่มีประสิทธิภาพ การเพิ่มประสิทธิภาพแคช และเทคนิคการตรวจสอบประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

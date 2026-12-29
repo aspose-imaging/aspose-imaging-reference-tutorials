@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและบันทึกภาพ SVG โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ image.Save(fs);
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 ร่วมออกเดินทางไปกับ Aspose.Imaging วันนี้ และปลดล็อกศักยภาพใหม่ในการประมวลผลภาพสำหรับแอปพลิเคชัน .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

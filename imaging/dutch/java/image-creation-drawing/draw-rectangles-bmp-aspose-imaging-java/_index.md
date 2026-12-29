@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rechthoeken tekenen in BMP-bestanden met Aspose.Imaging voor Java
 
 ## Invoering
@@ -185,11 +180,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Imaging voor Java e
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/imaging/14)
 
 Nu u over alle hulpmiddelen en kennis beschikt, kunt u beginnen met experimenteren met Aspose.Imaging voor Java en uw creativiteit op het gebied van beeldverwerking de vrije loop laten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ritar rektanglar i BMP-filer med hjälp av Aspose.Imaging för Java
 
 ## Introduktion
@@ -185,11 +180,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt använder Asp
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/imaging/14)
 
 Nu när du har alla verktyg och kunskaper kan du börja experimentera med Aspose.Imaging för Java för att släppa lös din kreativitet inom bildbehandling!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

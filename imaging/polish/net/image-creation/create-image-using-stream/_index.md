@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obraz za pomocą strumienia w Aspose.Imaging dla .NET
 
 Czy chcesz wykorzystać moc Aspose.Imaging dla .NET, aby bez wysiłku tworzyć oszałamiające obrazy? Jesteś we właściwym miejscu! W tym kompleksowym przewodniku przeprowadzimy Cię przez proces tworzenia obrazów przy użyciu Aspose.Imaging dla .NET. Zaczniemy od wymagań wstępnych, a następnie przejdziemy do procesu krok po kroku, rozbijając każdy przykład, aby upewnić się, że masz solidne zrozumienie koncepcji.
@@ -116,12 +110,3 @@ A4: Szczegółową dokumentację można znaleźć pod adresem [ten link](https:/
 ### P5: Jak uzyskać tymczasową licencję na Aspose.Imaging dla platformy .NET?
 
 A5: Licencję tymczasową można uzyskać na stronie internetowej Aspose pod adresem [ten link](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

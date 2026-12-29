@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi dan Optimasi Gambar
-
 
 # Perkenalan
 
@@ -94,11 +87,3 @@ Kuasai seni penyimpanan bingkai gambar raster dengan Aspose.Imaging untuk Java. 
 Pelajari cara mengonversi gambar raster ke format TIFF di Java menggunakan Aspose.Imaging untuk Java. Panduan lengkap untuk manipulasi gambar.
 ### [Pemisahan Bingkai Gambar TIFF](./tiff-image-frame-splitting/)
 Pelajari cara membagi bingkai gambar TIFF menggunakan Aspose.Imaging untuk Java. Panduan langkah demi langkah dengan prasyarat, contoh kode, dan Tanya Jawab Umum untuk pengembang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

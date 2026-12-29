@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة قيم البكسل من صور TIFF ذات 16 بت باستخدام Aspose.Imaging لـ .NET
 ## مقدمة
 هل ترغب في استخراج قيم البكسل من صورة TIFF بدقة ١٦ بت باستخدام .NET؟ قد يكون التعامل مع صور عالية الدقة مثل TIFF معقدًا. مع **Aspose.Imaging لـ .NET**، يمكنك تبسيط هذه العملية، والحصول على تحكم دقيق في بيانات صورتك دون الخوض في التلاعب اليدوي بالبت.
@@ -136,11 +131,3 @@ using (RasterImage image = (RasterImage)Image.Load(dataDir + fileName, loadOptio
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك لإتقان معالجة الصور باستخدام Aspose.Imaging لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

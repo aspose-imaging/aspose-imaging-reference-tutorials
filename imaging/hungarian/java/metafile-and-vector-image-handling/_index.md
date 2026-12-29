@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metafájlok és vektorképek kezelése
 
 ## Bevezetés
@@ -63,11 +57,3 @@ Tanuld meg, hogyan használhatod ki az Aspose.Imaging for Java erejét ebben a l
 Tanuld meg, hogyan konvertálhatsz SVG-t EMF-be az Aspose.Imaging for Java segítségével. Őrizd meg a képminőséget és a skálázhatóságot könnyedén.
 ### [Gyökértulajdonság szinkronizálása képekben](./synchronize-root-property-in-images/)
 Ismerd meg, hogyan szinkronizálhatod a képek root tulajdonságát az Aspose.Imaging for Java használatával. Gondoskodj a szálbiztos képfeldolgozásról ezzel a lépésről lépésre szóló útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

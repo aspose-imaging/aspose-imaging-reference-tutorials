@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh với Aspose.Imaging .NET: Tạo tệp TIFF nhiều trang
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Sau đây là một số câu hỏi thường gặp mà bạn có thể có:
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn toàn diện này sẽ trang bị cho bạn kiến thức để sử dụng hiệu quả Aspose.Imaging cho .NET trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

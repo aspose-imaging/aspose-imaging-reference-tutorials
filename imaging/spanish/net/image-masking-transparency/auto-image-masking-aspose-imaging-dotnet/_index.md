@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enmascaramiento automático de imágenes con Aspose.Imaging para .NET: guía paso a paso
 ## Introducción
 En la era digital actual, la manipulación eficiente de imágenes es crucial para la creación y presentación de contenido. Automatizar tareas como el enmascaramiento de imágenes puede ahorrar tiempo y mejorar la calidad. **Aspose.Imaging para .NET** Simplifica las funciones avanzadas de procesamiento de imágenes, como el enmascaramiento automático de imágenes mediante el método Graph Cut.
@@ -159,11 +154,3 @@ Explora más funciones de Aspose.Imaging, como la conversión y manipulación de
    El enmascaramiento automático de imágenes ayuda a separar el primer plano del fondo, ideal para imágenes de productos de comercio electrónico.
 2. **¿Cómo optimizo el rendimiento al utilizar Aspose.Imaging para .NET?**
    Administre los recursos de manera eficiente y considere el procesamiento paralelo para manejar múltiples tareas simultáneamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

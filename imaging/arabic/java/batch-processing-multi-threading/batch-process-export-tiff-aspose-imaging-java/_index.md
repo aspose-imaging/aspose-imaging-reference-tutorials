@@ -65,10 +65,6 @@ url: /ar/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تدوير صفحات TIFF في Java وتصديرها باستخدام Aspose
 
 ### مقدمة
@@ -240,12 +236,3 @@ license.setLicense("path_to_your_license_file.lic");
 - [معالجة TIFF متعدد الصفحات في Java باستخدام Aspose.Imaging](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [تقسيم إطارات TIFF متعددة الصفحات باستخدام Aspose.Imaging لـ Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [معالجة إطارات TIFF بكفاءة في Java باستخدام Aspose.Imaging](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

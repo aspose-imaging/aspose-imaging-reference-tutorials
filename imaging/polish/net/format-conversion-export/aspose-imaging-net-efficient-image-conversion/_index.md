@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Poznaj efektywną konwersję obrazów dzięki Aspose.Imaging dla .NET: eksport do formatów JPEG, PNG, TIFF
 
 ## Wstęp
@@ -140,11 +135,3 @@ Poznaj bardziej zaawansowane funkcje Aspose.Imaging, takie jak przetwarzanie wsa
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć implementacje za pomocą Aspose.Imaging .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

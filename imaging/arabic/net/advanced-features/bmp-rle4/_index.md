@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج تعليمي حول ضغط BMP RLE4 في Aspose.Imaging لـ .NET
 
 Aspose.Imaging for .NET مكتبة فعّالة تُمكّن المطورين من العمل مع تنسيقات صور متنوعة، بما في ذلك BMP. في هذا البرنامج التعليمي، سنستكشف تقنية ضغط BMP RLE4 وكيفية استخدامها في Aspose.Imaging for .NET. سيرشدك هذا الدليل خطوة بخطوة خلال عملية ضغط BMP RLE4، بدءًا من إعداد البيئة وحتى إنشاء وحفظ صور BMP المضغوطة.
@@ -120,11 +114,3 @@ A4: إذا واجهت أي مشكلات أو كانت لديك أسئلة حول
 ### س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Imaging لـ .NET؟
 
 A5: يمكنك الحصول على ترخيص مؤقت لـ Aspose.Imaging لـ .NET من خلال زيارة [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/) على موقع Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 인터럽트 처리를 통한 이미지 저장 작업 마스터하기
 
 ## 소개
@@ -240,11 +235,3 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면 몇 가지 모범 �
 - **구매 및 라이센스:** 평가판 라이센스를 구매하거나 취득하려면 다음을 방문하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 또는 임시 면허를 요청하세요 [여기](https://purchase.aspose.com/temporary-license/).
 
 이 종합 가이드는 Aspose.Imaging Java를 사용하여 이미지 처리 작업에서 인터럽트 처리를 효과적으로 구현하는 방법을 설명합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

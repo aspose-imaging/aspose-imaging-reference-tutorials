@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Geanimeerde PNG's maken van TIFF-bestanden met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -179,11 +174,3 @@ A: Raadpleeg het ondersteuningsforum [hier](https://forum.aspose.com/c/imaging/1
 - **Gratis proefperiode**: [Gratis starten](https://releases.aspose.com/imaging/net/)
 - **Tijdelijke licentie**: [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение сегментации изображений с помощью Aspose.Imaging .NET: полное руководство по автоматической маскировке графических разрезов
 
 ## Введение
@@ -179,11 +174,3 @@ File.Delete(Path.Combine("YOUR_OUTPUT_DIRECTORY", "output.png"));
 - **Скачать**: Доступ к последним выпускам через [Релизы Aspose](https://releases.aspose.com/imaging/net/).
 - **Покупка и бесплатная пробная версия**: Рассмотрите возможность попробовать или приобрести через официального представителя [Страница покупки Aspose](https://purchase.aspose.com/buy) и [Бесплатные пробные версии](https://releases.aspose.com/imaging/net/).
 - **Поддерживать**: По любым вопросам посетите [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

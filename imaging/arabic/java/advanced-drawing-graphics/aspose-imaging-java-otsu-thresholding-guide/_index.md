@@ -64,10 +64,6 @@ url: /ar/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصور إلى ثنائية باستخدام أوتسو باستخدام Aspose Imaging للـ Java
 
 ## المقدمة
@@ -267,11 +263,3 @@ class FeatureSaveProcessedImage {
 - [تحويل عتبة برادلي إلى ثنائية باستخدام Aspose.Imaging للـ Java: دليل خطوة بخطوة](/imaging/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/)
 - [دليل شامل: Aspose.Imaging Java لمعالجة الصور والتصدير](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [تحميل ومعالجة الصور في Java باستخدام Aspose.Imaging – دليل متقدم](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

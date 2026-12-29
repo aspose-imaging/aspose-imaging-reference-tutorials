@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET ile Görüntülerde Metin Ölçümü
 
 Görüntüleri işlemek ve metni hassas bir şekilde ölçmek isteyen bir .NET geliştiricisiyseniz, .NET için Aspose.Imaging güçlü bir çözümdür. Bu adım adım kılavuzda, ön koşullarla başlayıp pratik bir örnekle sonuçlanacak şekilde Aspose.Imaging kullanarak metni nasıl ölçeceğinizi keşfedeceğiz. Hemen başlayalım!
@@ -103,11 +97,3 @@ A4: Sorularınız varsa veya yardıma ihtiyacınız varsa, şu adresi ziyaret ed
 ### S5: Aspose.Imaging for .NET'i nasıl indirebilirim?
 
 A5: Aspose.Imaging for .NET'i şu adresten indirebilirsiniz: [indirme sayfası](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

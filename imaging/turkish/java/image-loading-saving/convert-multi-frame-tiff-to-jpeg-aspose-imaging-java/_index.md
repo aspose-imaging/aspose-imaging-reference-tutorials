@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Çok Çerçeveli TIFF Görüntülerini Aspose.Imaging for Java Kullanarak JPEG'e Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -259,11 +254,3 @@ Bu çözümü uygulamaya hazır mısınız? Deneyin ve görüntü işleme görev
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kaynaklar ve yeni bilgilerinizle, Aspose.Imaging for Java kullanarak TIFF görüntülerini JPEG'e dönüştürmeye başlamak için gereken donanıma sahip olacaksınız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

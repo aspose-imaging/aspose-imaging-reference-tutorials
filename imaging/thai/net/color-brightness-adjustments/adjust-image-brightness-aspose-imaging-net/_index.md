@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับความสว่างของภาพด้วย Aspose.Imaging สำหรับ .NET
 
 **การแนะนำ**
@@ -175,11 +170,3 @@ A: แม้จะทำได้ในทางเทคนิค แต่ก�
 - **ฟอรั่มสนับสนุน**- [ชุมชน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 คู่มือนี้ควรเป็นแหล่งข้อมูลที่ครอบคลุมสำหรับการเรียนรู้การปรับความสว่างด้วย Aspose.Imaging สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

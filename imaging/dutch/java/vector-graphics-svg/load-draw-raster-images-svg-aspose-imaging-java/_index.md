@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een rasterafbeelding laden en tekenen op een SVG-canvas met Aspose.Imaging voor Java
 
 ## Invoering
@@ -190,11 +185,3 @@ In deze tutorial hebben we uitgelegd hoe je een rasterafbeelding laadt en tekent
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u nu goed toegerust om rasterafbeeldingen te integreren in SVG-canvas met Aspose.Imaging voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie proporcjonalnej zmiany rozmiaru obrazu za pomocą Aspose.Imaging dla Java
 
 ## Wstęp
@@ -203,11 +198,3 @@ Gotowy, żeby to wypróbować? Przejdź do [Dokumentacja Aspose.Imaging](https:/
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Wypróbuj Aspose.Imaging za darmo](https://releases.aspose.com/imaging/java/) I [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij przygodę z przetwarzaniem obrazu pewnie, wiedząc, że masz do dyspozycji odpowiednie narzędzia!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

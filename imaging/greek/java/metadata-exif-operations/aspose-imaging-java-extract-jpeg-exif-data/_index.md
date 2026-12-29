@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να εξαγάγετε δεδομένα EXIF JPEG χρησιμοποιώντας το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -222,11 +217,3 @@ A5: Το φόρουμ της κοινότητας Aspose είναι ένα εξ�
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες Aspose.Imaging με δωρεάν δοκιμαστική περίοδο διαθέσιμη στη διεύθυνση [Λήψεις Aspose](https://releases.aspose.com/imaging/java/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για εκτεταμένη πρόσβαση μέσω [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Αλληλεπιδράστε με την κοινότητα στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

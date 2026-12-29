@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Φόρτωση, Αυτόματη Περιστροφή και Αποθήκευση Εικόνων JPEG
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo.jpg")) {
 - **Υποστήριξη**Γίνετε μέλος του φόρουμ της κοινότητας για βοήθεια στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14). 
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε άρτια εξοπλισμένοι για να αντιμετωπίσετε την επεξεργασία εικόνων JPEG με το Aspose.Imaging για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # معالجة صور DICOM الديناميكية باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -220,11 +215,3 @@ image.Save(path);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 يجب أن يساعدك هذا الدليل في البدء في رسم صور DICOM ومعالجتها باستخدام Aspose.Imaging لـ .NET، مما يوفر الأساس لبناء تطبيقات معالجة الصور الأكثر تعقيدًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

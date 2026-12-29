@@ -14,11 +14,6 @@ url: /es/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo redimensionar imágenes TIFF de forma eficiente en Java con Aspose.Imaging
 
 ## Introducción
@@ -217,14 +212,6 @@ R: Visita el [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) para 
 - **Licencia temporal**: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 Con esta guía, estás listo para cargar, redimensionar y guardar imágenes TIFF de manera eficiente en Java mientras mantienes el uso de memoria bajo control. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

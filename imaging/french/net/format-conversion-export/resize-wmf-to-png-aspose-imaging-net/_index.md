@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Redimensionner et convertir un fichier WMF en PNG avec Aspose.Imaging .NET : Guide complet
 
 ## Introduction
@@ -165,11 +160,3 @@ Oui, écrivez ces étapes et exécutez-les sur plusieurs fichiers à l'aide des 
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dans votre parcours de traitement d'images avec Aspose.Imaging pour .NET et explorez des possibilités infinies dans la gestion des graphiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

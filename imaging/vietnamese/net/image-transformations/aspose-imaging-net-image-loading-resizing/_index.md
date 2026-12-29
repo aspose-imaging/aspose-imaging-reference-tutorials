@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tải và thay đổi kích thước hình ảnh hiệu quả trong .NET với Aspose.Imaging
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Sẵn sàng áp dụng những kỹ năng này? Hãy thử triển khai giải p
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hãy khám phá Aspose.Imaging dành cho .NET và nâng cao khả năng xử lý hình ảnh của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

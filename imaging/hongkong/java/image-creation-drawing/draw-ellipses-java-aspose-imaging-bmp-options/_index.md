@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 中的影像處理：使用 BMP 選項繪製橢圓
 
 ## 介紹
@@ -194,11 +189,3 @@ Aspose.Imaging 的功能不僅限於簡單的任務，還提供各種實際應�
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 利用 Aspose.Imaging，您可以利用強大的圖像處理功能來提升您的 Java 應用程式。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

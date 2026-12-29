@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل جزء محدد من صفحة DJVU في Aspose.Imaging لـ .NET
 
 إذا كنت ترغب في معالجة صور DJVU في تطبيقات .NET، فإن Aspose.Imaging for .NET يوفر مجموعة أدوات فعّالة لإنجاز هذه المهمة. في هذا الدليل التفصيلي، سنوضح لك كيفية تحويل جزء معين من صفحة DJVU إلى تنسيق مختلف باستخدام Aspose.Imaging for .NET.
@@ -119,11 +113,3 @@ A3: نعم، يمكنك الحصول على نسخة تجريبية مجانية
 ### س5: أين يمكنني الحصول على الدعم أو طرح الأسئلة المتعلقة بـ Aspose.Imaging لـ .NET؟
 
 ج5: يمكنك الحصول على الدعم وطرح الأسئلة في [منتدى Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

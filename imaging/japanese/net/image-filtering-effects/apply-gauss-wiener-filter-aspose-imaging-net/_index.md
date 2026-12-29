@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET を使用してカラー画像にガウスウィーナーフィルターを適用する方法
 
 ## 導入
@@ -161,11 +156,3 @@ A: 試用ライセンスではテスト用にフルアクセスが許可され�
 - **サポートフォーラム:** [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 これらのリソースを活用して理解を深め、画像処理プロジェクトを強化しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

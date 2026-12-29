@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में Aspose.Imaging का उपयोग करके TIFF स्ट्रीम डेटा सहेजें
 
 ## परिचय
@@ -151,11 +146,3 @@ Aspose.Imaging for .NET एक लाइब्रेरी है जो छव�
 - **सहायता:** [Aspose फ़ोरम समर्थन](https://forum.aspose.com/c/imaging/14)
 
 यह गाइड आपकी .NET परियोजनाओं के लिए Aspose.Imaging की पूरी क्षमता का उपयोग करने में आपकी मदद करने के लिए डिज़ाइन की गई है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

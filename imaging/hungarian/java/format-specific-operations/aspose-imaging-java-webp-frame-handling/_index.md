@@ -71,10 +71,6 @@ url: /hu/java/format-specific-operations/aspose-imaging-java-webp-frame-handling
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Imaging Java elsajátítása: WebP képkockák betöltése és mentése
 
 Üdvözöljük egy átfogó útmutatóban, amely a **Aspose.Imaging for Java** használatával **webp képkockák kinyerését** és BMP fájlokként történő tárolását mutatja be. Akár egy web‑optimalizációs csővezetéket, akár egy asztali konverziós eszközt épít, ez a tutorial minden lépésen végigvezet, a környezet beállításától a végső kódvégrehajtásig.
@@ -251,11 +247,3 @@ A: A hivatalos referenciaoldal több tucat kódrészletet sorol fel a WebP kezel
 - [Aspose Imaging Maven függőség: WebP konvertálása GIF‑be Java‑ban – Lépésről‑lépésre útmutató](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [WebP konvertálása PDF‑be Aspose.Imaging használatával Java‑ban – Lépésről‑lépésre útmutató](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
 - [Aspose.Imaging Java&#58; TIFF képkockák hatékony betöltése és mentése](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 将图像转换为灰度
 
 ## 介绍
@@ -160,11 +155,3 @@ Aspose.Imaging for .NET 功能多样，可让您将其功能集成到各种场�
 - **免费试用：** [试用 Aspose.Imaging 免费试用版](https://releases.aspose.com/imaging/net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 成像论坛](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل صور DICOM إلى صور ثنائية باستخدام عتبة برادلي التكيفية مع Aspose.Imaging .NET
 
 ## مقدمة
@@ -170,11 +165,3 @@ A1: إنها تقنية معالجة الصور التي تضبط العتبة �
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك مع Aspose.Imaging لـ .NET واكتشف إمكانيات جديدة في التصوير الطبي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

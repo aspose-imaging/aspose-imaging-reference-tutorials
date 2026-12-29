@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ritar ellipser på bilder med Aspose.Imaging för .NET
 
 ## Introduktion
@@ -164,11 +159,3 @@ Nästa steg kan innefatta att integrera den här funktionen i en större applika
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Försök att implementera dessa tekniker i ditt nästa projekt och se hur Aspose.Imaging för .NET kan förbättra dina bildbehandlingsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

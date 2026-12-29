@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi khung GIF sang tệp TIFF bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -155,11 +150,3 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi từng khung h
 - [Mua Tùy chọn cấp phép Aspose](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/imaging/net/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

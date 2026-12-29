@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi JPEG ke CMYK Lossless dengan Aspose.Imaging untuk .NET
 ## Perkenalan
 Apakah Anda ingin mengonversi gambar JPEG ke format CMYK tanpa kehilangan kualitas sambil mempertahankan hasil berkualitas tinggi? Hal ini terutama penting dalam industri percetakan, di mana representasi warna yang akurat sangatlah penting. Dalam panduan lengkap ini, kami akan memandu Anda tentang cara menggunakan Aspose.Imaging untuk .NET guna mencapai konversi yang lancar dengan upaya pengkodean yang minimal.
@@ -138,11 +133,3 @@ Lihat dokumentasi resmi dan tautan unduhan di bagian Sumber Daya untuk panduan l
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 Kami harap panduan ini bermanfaat dalam menguasai pemrosesan gambar dengan Aspose.Imaging untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

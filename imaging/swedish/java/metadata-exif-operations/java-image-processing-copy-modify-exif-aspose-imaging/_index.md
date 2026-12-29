@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Java Image Processing: Kopiering och modifiering av EXIF-data med Aspose.Imaging
 
 ## Introduktion
@@ -208,11 +203,3 @@ Experimentera med olika EXIF-fält och utforska mer avancerade funktioner som er
 - **Gratis provperiod och tillfällig licens**: [Kom igång med Aspose](https://releases.aspose.com/imaging/java/)
 
 Ge dig ut på din resa mot att bemästra Java-bildbehandling med Aspose.Imaging idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 在 .NET 中掌握字符串对齐
 
 ## 介绍
@@ -185,11 +180,3 @@ File.Delete(outputFileName);
    - 一个强大的图像处理库，包括绘制具有各种对齐方式的文本。
 2. **如何设置 Aspose.Imaging for .NET？**
    - 按照安装部分所述，通过 NuGet 包管理器或 CLI 安装。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

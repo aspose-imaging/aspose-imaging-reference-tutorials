@@ -74,11 +74,6 @@ url: /vi/java/format-conversion-export/dng-to-jpeg-conversion-aspose-imaging-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Sử Dụng Aspose.Imaging cho Java: Chuyển Đổi DNG sang JPEG – Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -271,17 +266,8 @@ Sẵn sàng áp dụng? Hãy thử thay đổi đường dẫn nguồn bằng c�
 **Kiểm tra với:** Aspose.Imaging cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Hướng Dẫn Toàn Diện: Aspose.Imaging Java cho Xử Lý Ảnh & Xuất File](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Chuyển JPEG sang PNG bằng Aspose.Imaging Java: Hướng Dẫn Nhà Phát Triển](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Chuyển PNG sang JPEG trong Java với Aspose.Imaging: Hướng Dẫn Toàn Diện](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

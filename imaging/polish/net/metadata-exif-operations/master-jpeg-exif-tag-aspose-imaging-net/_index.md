@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak czytać znaczniki JPEG EXIF za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -157,11 +152,3 @@ A5: Odwiedź [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) o wsp
 - **Pobierać**:Pobierz najnowszą wersję z [ta strona](https://releases.aspose.com/imaging/net/).
 - **Zakup**Aby uzyskać licencję, odwiedź stronę [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**Dostępne w [te linki](https://releases.aspose.com/imaging/net/) I [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

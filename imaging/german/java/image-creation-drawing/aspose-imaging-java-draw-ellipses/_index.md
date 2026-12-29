@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java meistern: Ellipsen mit gepunkteten und durchgezogenen Umrissen zeichnen
 
 ## Einführung
@@ -209,11 +204,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Imaging für Java Elli
 - **Unterstützung**: https://forum.aspose.com/c/imaging/14
 
 Wir hoffen, dieses Tutorial war hilfreich für Sie. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

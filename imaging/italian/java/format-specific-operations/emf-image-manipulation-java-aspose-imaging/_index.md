@@ -46,10 +46,6 @@ url: /it/java/format-specific-operations/emf-image-manipulation-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare la manipolazione di immagini EMF in Java con Aspose.Imaging
 
 ## Introduzione
@@ -265,11 +261,3 @@ A: Assolutamente – la libreria supporta oltre 50 formati di output, inclusi JP
 - [Libreria di manipolazione immagini Java – Espandi e ritaglia immagini usando Aspose.Imaging](/imaging/java/document-conversion-and-processing/image-expansion-and-cropping/)
 - [Libreria di conversione immagini java – Converti JPEG in CMYK/YCCK e salva come PNG con Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Elaborazione efficiente di immagini WebP in Java con la libreria Aspose.Imaging](/imaging/java/format-specific-operations/java-webp-image-processing-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

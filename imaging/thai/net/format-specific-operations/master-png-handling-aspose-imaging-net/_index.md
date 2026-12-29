@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การจัดการรูปภาพ PNG ด้วย Aspose.Imaging สำหรับ .NET: บทช่วยสอนที่ครอบคลุม
 
 ## การแนะนำ
@@ -101,11 +96,3 @@ string outputDir = @"YOUR_OUTPUT_DIRECTORY";
 // บันทึกภาพด้วยตัวเลือกที่คงไว้
 image.Save(outputDir + "result.png\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

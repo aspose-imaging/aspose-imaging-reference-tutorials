@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar Java dengan Aspose.Imaging: Memuat, Menyimpan, dan Memotong
 
 ## Perkenalan
@@ -193,11 +188,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur tambahan sepe
 - **Mendukung:** [Forum Pencitraan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda menuju pemrosesan gambar tingkat lanjut dengan Aspose.Imaging untuk Java dan buka potensi baru dalam aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

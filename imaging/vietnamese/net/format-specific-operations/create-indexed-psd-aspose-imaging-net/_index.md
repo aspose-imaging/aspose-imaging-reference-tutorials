@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo tệp PSD được lập chỉ mục bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ Sẵn sàng khám phá thêm? Hãy thử triển khai giải pháp trong một t
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình chụp ảnh của bạn với Aspose.Imaging ngay hôm nay và mở ra những khả năng mới trong việc chỉnh sửa hình ảnh kỹ thuật số!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Mengonversi Gambar JPEG Menggunakan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Siap untuk mencobanya? Unduh dan uji solusinya dalam proyek Anda hari ini!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk mendapatkan informasi dan dukungan yang lebih mendalam. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

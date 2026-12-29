@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع صور TIFF باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -196,11 +191,3 @@ image.Save(outputPath, new TiffOptions(TiffExpectedFormat.Default));
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك لتحسين التعامل مع TIFF باستخدام Aspose.Imaging في .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

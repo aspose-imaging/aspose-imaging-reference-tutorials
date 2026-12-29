@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 将 EMF 文件导出为栅格格式：完整指南
 
 ## 介绍
@@ -178,11 +173,3 @@ image.Save(outputfile + ".webp", new WebPOptions { VectorRasterizationOptions = 
 - **购买**：如需完整许可证，请访问 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用**：立即免费试用 Aspose.Imaging，评估方式如下： [Aspose 免费试用](https://releases。aspose.com/imaging/net/).
 - **临时执照**：获取临时许可证，以便通过 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

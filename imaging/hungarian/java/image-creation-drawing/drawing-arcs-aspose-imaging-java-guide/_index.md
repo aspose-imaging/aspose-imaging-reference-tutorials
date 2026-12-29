@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lenyűgöző bitképek létrehozása az Aspose.Imaging Java segítségével: Ívek rajzolása egyszerűen
 
 ## Bevezetés
@@ -195,11 +190,3 @@ Fedezd fel a Graphics osztályt az API dokumentációjában, amely metódusokat 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Imaging Java megértését és bővítsd annak képességeit a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

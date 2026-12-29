@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging .NET 进行有效图像处理：加载、过滤和保存
 
 ## 介绍
@@ -167,11 +162,3 @@ Aspose.Imaging 可用于各种实际场景，例如：
 - **购买许可证**：可直接在以下网址购买 [Aspose 的购买页面](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证**：可在 [发布页面](https://releases.aspose.com/imaging/net/) 和 [临时许可证部分](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**如有任何疑问，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

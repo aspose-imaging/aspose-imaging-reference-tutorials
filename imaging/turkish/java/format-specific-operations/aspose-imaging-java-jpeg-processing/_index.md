@@ -78,10 +78,6 @@ url: /tr/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java ile Görüntü İşleme Uzmanlığı: JPEG'leri Yükleme ve Kaydetme
 
 ## Giriş
@@ -290,10 +286,3 @@ Artık Aspose.Imaging kullanarak Java'da **JPEG sıkıştırmanın nasıl yapıl
 - [Master Image Handling in Java with Aspose.Imaging: Load, Resize, Cache, and Save](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Efficient Image Processing in Java with Aspose.Imaging: Load, Filter, Save](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Aspose.Imaging Java: Load and Save WebP Image Frames Tutorial](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

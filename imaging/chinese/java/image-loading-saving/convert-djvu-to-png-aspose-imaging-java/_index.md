@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 将 DJVU 图像加载并保存为 PNG
 
 在当今的数字时代，高效管理文档图像对于各种应用（例如存档、共享或编辑扫描文档）至关重要。DJVU 格式因其在图像质量和文件大小之间的平衡而经常被使用。然而，将这些文件转换为 PNG 等更广泛支持的格式可以增强可访问性和可用性。本教程将指导您使用 Aspose.Imaging for Java（一个旨在轻松处理图像处理任务的强大库）加载 DJVU 图像并将每个页面保存为单独的 PNG 文件。
@@ -216,11 +211,3 @@ public class SaveDjvuPagesAsPng {
 - **支持论坛**：如有任何疑问，请访问 Aspose 支持论坛 [Aspose 论坛](https://forum。aspose.com/c/imaging/10).
 
 通过遵循本指南，您可以使用 Aspose.Imaging for Java 高效地管理和转换 DJVU 图像，轻松增强您的文档处理工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

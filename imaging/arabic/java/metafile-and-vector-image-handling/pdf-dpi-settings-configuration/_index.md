@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصور إلى PDF باستخدام Aspose.Imaging لـ Java
 
 في عصرنا الرقمي، تُعدّ القدرة على معالجة الصور وتحويلها مهارةً قيّمة. سواءً كنت تعمل على مشروع تصميم جرافيكي، أو تُؤرشف مستندات، أو تحتاج ببساطة إلى تحويل الصور إلى صيغة أسهل في الاستخدام، فإن Aspose.Imaging for Java يُعدّ حلاً فعّالاً. في هذا الدليل المُفصّل، سنستكشف كيفية تحويل الصور إلى ملفات PDF باستخدام Aspose.Imaging for Java.
@@ -102,11 +96,3 @@ image.save(outFileName, pdfOptions);
 ### س5: هل يمكنني تخصيص إعدادات PDF بشكل أكبر عند تحويل الصور؟
 
 ج٥: بالتأكيد! يمكنك تعديل خيارات PDF لتناسب احتياجاتك، مثل ضبط الضغط، وإعداد البيانات الوصفية، وغيرها. راجع الوثائق للاطلاع على الخيارات المفصلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

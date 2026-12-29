@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений с помощью Aspose.Imaging Java: загрузка и бинаризация PNG
 
 ## Введение
@@ -165,11 +160,3 @@ A5: Обрабатывайте изображения последователь
 - **Поддерживать:** [Форум сообщества](https://forum.aspose.com/c/imaging/14)
 
 Используя эти ресурсы, вы сможете еще больше улучшить свое понимание и применение Aspose.Imaging для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

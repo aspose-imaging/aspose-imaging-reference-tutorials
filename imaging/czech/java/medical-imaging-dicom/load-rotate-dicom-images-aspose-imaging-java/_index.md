@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a otočit obrázek DICOM pomocí Aspose.Imaging pro Javu
 
 Vítejte v tomto komplexním průvodci používáním **Aspose.Imaging pro Javu** efektivně načítat, otáčet a ukládat snímky DICOM. Ať už jste v lékařském zobrazování nováčkem, nebo chcete vylepšit své stávající projekty, tento tutoriál vás vybaví potřebnými dovednostmi pro snadnou manipulaci se soubory DICOM.
@@ -187,11 +182,3 @@ A5: Zkontrolujte kód dvakrát, zda neobsahuje syntaktické chyby, a ujistěte s
 - **Podpora**Vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Dodržováním tohoto návodu jste nyní vybaveni k tomu, abyste s jistotou zvládli rotaci obrázků DICOM v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

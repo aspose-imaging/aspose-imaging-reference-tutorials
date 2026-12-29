@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ TIFF छवि हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Imaging की अधिक सुविधाएँ देखें य�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 इस ट्यूटोरियल ने आपको Aspose.Imaging .NET का उपयोग करके TIFF छवियों को कुशलतापूर्वक हेरफेर करने के लिए उपकरणों से सुसज्जित किया है। अपनी परियोजनाओं में इन तकनीकों को लागू करना शुरू करें और इस शक्तिशाली लाइब्रेरी द्वारा पेश की गई आगे की संभावनाओं का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

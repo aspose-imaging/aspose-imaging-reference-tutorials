@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dessin de courbes de Bézier dans Aspose.Imaging pour .NET
 
 Aspose.Imaging pour .NET est une bibliothèque puissante offrant une prise en charge complète de la manipulation et du traitement d'images. Dans ce tutoriel, nous vous guiderons dans le dessin de courbes de Bézier avec Aspose.Imaging pour .NET. Les courbes de Bézier sont essentielles pour créer des graphiques fluides et attrayants dans vos applications .NET.
@@ -134,11 +128,3 @@ A4 : Oui, Aspose.Imaging pour .NET prend en charge une large gamme de formats d
 ### Q5 : Où puis-je trouver des ressources et une assistance supplémentaires pour Aspose.Imaging pour .NET ?
 
 A5 : Vous pouvez explorer le [documentation](https://reference.aspose.com/imaging/net/) pour Aspose.Imaging pour .NET et recherchez de l'aide dans le [Forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

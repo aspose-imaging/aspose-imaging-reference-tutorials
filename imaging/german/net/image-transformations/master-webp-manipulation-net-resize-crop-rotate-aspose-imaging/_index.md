@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WebP-Bildbearbeitung in .NET meistern: Größe ändern, zuschneiden und drehen mit Aspose.Imaging
 
 ## Einführung
@@ -219,11 +214,3 @@ Implementieren Sie diese Lösungen noch heute in Ihren Projekten!
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich mit Zuversicht auf Ihre Reise zur Bildbearbeitung mit Aspose.Imaging für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

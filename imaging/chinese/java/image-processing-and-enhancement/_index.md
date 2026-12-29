@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图像处理与增强
 
 ## 介绍 
@@ -124,11 +118,3 @@
 学习如何使用 Aspose.Imaging for Java 将滤镜应用于 DICOM 图像。轻松增强医学成像。
 ### [图像二值化](./bradleys-adaptive-threshold-binarization/)
 学习使用 Aspose.Imaging for Java 进行图像二值化。轻松转换 DICOM 图像。探索包含代码示例的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

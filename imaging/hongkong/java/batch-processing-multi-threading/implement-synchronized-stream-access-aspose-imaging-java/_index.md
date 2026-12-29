@@ -66,10 +66,6 @@ url: /zh-hant/java/batch-processing-multi-threading/implement-synchronized-strea
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 建立同步串流
 
 ## 簡介
@@ -230,11 +226,3 @@ public class SyncRootPropertyExample {
 - [Java 圖像處理教學 - 使用 Aspose.Imaging for Java 的多執行緒圖像匯出](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [完整指南&#58; Aspose.Imaging Java 圖像處理與匯出](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [在 Java 中使用 Aspose.Imaging 建立 BMP 圖像&#58; 步驟說明](/imaging/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

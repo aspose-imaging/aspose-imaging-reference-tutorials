@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gabungkan Gambar dengan Aspose.Imaging untuk .NET
 
 Di era digital saat ini, pemrosesan dan manipulasi gambar merupakan bagian penting dalam banyak aplikasi, mulai dari pengembangan web hingga desain grafis. Aspose.Imaging for .NET adalah pustaka canggih yang memungkinkan pengembang .NET untuk melakukan berbagai operasi gambar. Dalam panduan langkah demi langkah ini, kita akan mempelajari cara menggabungkan gambar menggunakan Aspose.Imaging for .NET. 
@@ -140,11 +134,3 @@ A4: Ya, Anda dapat menemukan bantuan dan dukungan di [Forum komunitas Aspose.Ima
 ### Q5: Dapatkah saya menggunakan Aspose.Imaging untuk .NET dengan framework .NET lainnya, seperti ASP.NET atau WinForms?
 
 A5: Tentu saja. Aspose.Imaging for .NET kompatibel dengan berbagai kerangka kerja .NET, sehingga serbaguna untuk berbagai jenis aplikasi, termasuk aplikasi web ASP.NET dan aplikasi desktop Windows Forms.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

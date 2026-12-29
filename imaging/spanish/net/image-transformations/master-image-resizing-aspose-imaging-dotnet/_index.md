@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar el redimensionamiento de imágenes en .NET con Aspose.Imaging: una guía completa
 
 ## Introducción
@@ -151,11 +146,3 @@ Como próximos pasos, considere explorar otras funciones de Aspose.Imaging o pro
 - **Apoyo**: https://forum.aspose.com/c/imaging/14
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio del procesamiento de imágenes con Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

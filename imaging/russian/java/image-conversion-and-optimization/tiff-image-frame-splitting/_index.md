@@ -10,12 +10,6 @@ url: /ru/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение многостраничных TIFF‑кадров с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -124,11 +118,3 @@ Aspose.Imaging for Java делает процесс **разделения мн�
 **Последнее обновление:** 2026-01-04  
 **Тестировано с:** Aspose.Imaging for Java 24.12 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

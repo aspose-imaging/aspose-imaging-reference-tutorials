@@ -12,11 +12,6 @@ url: /zh-hant/java/compression-optimization/optimize-png-aspose-imaging-java-ind
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java 圖像處理教學 – PNG 索引色
 
 ## 簡介
@@ -227,11 +222,3 @@ A: 過度壓縮可能產生條帶；在調整 `CompressionLevel` 或 `FilterType
 **最後更新：** 2026-03-20  
 **測試環境：** Aspose.Imaging 25.5 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

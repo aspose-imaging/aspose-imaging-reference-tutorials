@@ -49,10 +49,6 @@ url: /ru/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compress
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение создания многостраничных TIFF с использованием ccittfax3 compression java с Aspose.Imaging
 
 ## Введение
@@ -273,12 +269,3 @@ A: Aspose.Imaging поддерживает Java 8 до Java 21, включа
 - [Как создать многостраничный TIFF с Aspose.Imaging для Java – Полное руководство](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Как уменьшить размер файлов изображений с помощью сжатия LZW в Java](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Разделение кадров многостраничного TIFF с Aspose.Imaging для Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

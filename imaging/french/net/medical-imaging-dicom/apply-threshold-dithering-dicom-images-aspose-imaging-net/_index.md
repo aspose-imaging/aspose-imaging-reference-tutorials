@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment appliquer le tramage de seuil aux images DICOM avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -157,11 +152,3 @@ Prêt à approfondir vos compétences en traitement d'images DICOM ? Adoptez la
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Ce guide complet vous fournit tout ce dont vous avez besoin pour appliquer le tramage de seuil aux images DICOM à l'aide d'Aspose.Imaging pour .NET, améliorant ainsi vos capacités de traitement d'image.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

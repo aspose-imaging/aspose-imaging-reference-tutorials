@@ -49,10 +49,6 @@ url: /ar/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين لون الخلفية في جافا باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -304,10 +300,3 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "aspose_logo.png")) 
 - [معالجة صور جافا: رسم أشكال باستخدام Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [تحميل وحفظ الصور كملف PDF باستخدام Aspose.Imaging في جافا: دليل شامل](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [إتقان معالجة الصور باستخدام Aspose.Imaging لجافا: تحميل، حفظ وإزالة الخلفيات](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

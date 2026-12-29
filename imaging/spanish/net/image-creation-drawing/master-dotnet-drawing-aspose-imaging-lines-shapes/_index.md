@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el dibujo en .NET con Aspose.Imaging: Líneas y formas
 
 ## Introducción
@@ -258,11 +253,3 @@ Esta guía le ha guiado a través del proceso de dibujar líneas y formas, y gua
 - Explore la gama completa de funciones que ofrece Aspose.Imaging.
 - Considere integrar estas capacidades de dibujo en sus proyectos existentes.
 - Comparte tus creaciones o busca comentarios de las comunidades de desarrolladores para mejorar tus habilidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

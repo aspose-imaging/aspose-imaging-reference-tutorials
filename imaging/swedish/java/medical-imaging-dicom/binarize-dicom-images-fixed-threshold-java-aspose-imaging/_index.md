@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man utför binarisering med fast tröskelvärde på DICOM-bilder med hjälp av Aspose.Imaging för Java
 
 ## Introduktion
@@ -174,11 +169,3 @@ Redo att testa det? Implementera den här lösningen i ditt projekt idag!
 - **Gratis provperiod och tillfällig licens**Prova innan du köper hos [Utgåvor](https://releases.aspose.com/imaging/java/) eller skaffa ett tillfälligt körkort från [Tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 
 Genom att följa den här handledningen bör du nu vara rustad att effektivt implementera binärisering med fast tröskelvärde på DICOM-bilder med hjälp av Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

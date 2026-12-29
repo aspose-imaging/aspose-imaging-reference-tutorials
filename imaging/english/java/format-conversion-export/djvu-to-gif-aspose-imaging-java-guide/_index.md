@@ -46,11 +46,6 @@ schemas:
       is thread‑safe when each thread works with its own `Image` instance.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Convert DjVu to GIF Using Aspose.Imaging for Java
 
 ## Introduction
@@ -277,12 +272,3 @@ A: Absolutely—each conversion can run in its own thread because the library is
 - [Convert DjVu to BMP with Aspose.Imaging in Java: Comprehensive Guide](/imaging/java/format-conversion-export/export-djvu-to-bmp-aspose-imaging-java/)
 - [Convert DjVu to PDF using Aspose.Imaging for Java - Step-by-Step Guide](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [Comprehensive Guide: Aspose.Imaging Java for Image Processing & Exporting](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

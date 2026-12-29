@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enregistrer les données de flux TIFF avec Aspose.Imaging dans .NET
 
 ## Introduction
@@ -151,11 +146,3 @@ Utilisez des flux tamponnés et assurez-vous d’une élimination appropriée de
 - **Soutien:** [Assistance du forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ce guide est conçu pour vous aider à exploiter tout le potentiel d'Aspose.Imaging pour vos projets .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

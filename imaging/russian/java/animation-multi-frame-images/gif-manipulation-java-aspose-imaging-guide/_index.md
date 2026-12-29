@@ -62,10 +62,6 @@ url: /ru/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение работы с GIF с помощью Aspose.Imaging Java: полное руководство
 
 ## Введение
@@ -246,10 +242,6 @@ image.save("YOUR_OUTPUT_DIRECTORY/output.gif", new GifOptions() {
 </dependency>
 ```
 
-
-
-
-
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 ```
@@ -259,11 +251,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Создать GIF из кадров Aspose Imaging Java](/imaging/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging-java/)
 - [Руководство по анимированному PNG Aspose Imaging Java](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)
 - [Конвертировать GIF в TIFF-кадры Aspose Imaging Java](/imaging/java/format-specific-operations/convert-gif-to-tiff-frames-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

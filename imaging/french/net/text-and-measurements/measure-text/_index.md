@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesure de texte dans les images avec Aspose.Imaging pour .NET
 
 Si vous êtes un développeur .NET souhaitant manipuler des images et mesurer du texte avec précision, Aspose.Imaging pour .NET est une solution puissante. Dans ce guide étape par étape, nous allons explorer comment mesurer du texte avec Aspose.Imaging, en commençant par les prérequis et en terminant par un exemple pratique. C'est parti !
@@ -103,11 +97,3 @@ A4 : Si vous avez des questions ou avez besoin d'aide, visitez le [Forum Aspose.
 ### Q5 : Comment télécharger Aspose.Imaging pour .NET ?
 
 A5 : Vous pouvez télécharger Aspose.Imaging pour .NET à partir du [page de téléchargement](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

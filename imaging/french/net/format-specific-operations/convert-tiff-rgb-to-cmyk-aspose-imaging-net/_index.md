@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des images TIFF RVB en CMJN avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -143,11 +138,3 @@ Vous avez appris à convertir des images TIFF RVB en CMJN avec Aspose.Imaging po
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide, vous serez bien équipé pour maîtriser la conversion de l'espace colorimétrique des images avec Aspose.Imaging pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

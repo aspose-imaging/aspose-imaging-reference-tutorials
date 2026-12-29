@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET でカスタムフォントディレクトリと画像処理を実装する方法
 
 ## 導入
@@ -163,11 +158,3 @@ Aspose.Imaging for .NET を活用してカスタムフォントを設定し、�
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このチュートリアルが、Aspose.Imaging for .NET を効果的に活用するための貴重な情報を提供できたことを願っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

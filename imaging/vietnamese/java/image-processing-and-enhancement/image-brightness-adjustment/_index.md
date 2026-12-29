@@ -10,12 +10,6 @@ url: /vi/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Điều Chỉnh Độ Sáng của Hình Ảnh với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Trong **java image processing tutorial** này, chúng tôi đã trình diễn **
 **Cập nhật lần cuối:** 2026-01-17  
 **Kiểm tra với:** Aspose.Imaging for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /zh-hant/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通使用 Aspose.Imaging Java 將 TIFF 框架提取為 BMP 格式
 
 ## 簡介
@@ -229,10 +225,3 @@ A: 當然可以。將程式碼片段包在迴圈中，掃描資料夾並依序�
 - [使用 Aspose.Imaging for Java 將多框架 TIFF 轉換為 JPEG - 完整指南](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [使用 Aspose.Imaging for Java 分割多頁 TIFF 框架](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [在 Java 中使用 Aspose.Imaging 處理多框架 TIFF](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

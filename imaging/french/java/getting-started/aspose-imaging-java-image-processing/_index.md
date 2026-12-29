@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images avec Aspose.Imaging Java : chargement et tramage d'images raster
 
 ## Introduction
@@ -195,11 +190,3 @@ Prêt à améliorer vos compétences en traitement d'images ? Essayez d'intégr
 - **Essai gratuit**: Commencez par un essai gratuit pour explorer les fonctionnalités de [Téléchargements d'Aspose](https://releases.aspose.com/imaging/java/).
 - **Permis temporaire**: Demandez une licence temporaire pour des tests prolongés à [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez la communauté et demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

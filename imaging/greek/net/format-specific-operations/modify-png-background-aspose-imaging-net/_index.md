@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να τροποποιήσετε αποτελεσματικά το φόντο μιας εικόνας PNG χρησιμοποιώντας το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ A: Το Aspose.Imaging υποστηρίζει διάφορες μορφές. Α�
 - **Δωρεάν δοκιμή**: [Ξεκινήστε δωρεάν](https://releases.aspose.com/imaging/net/)
 - **Προσωρινή Άδεια**: [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

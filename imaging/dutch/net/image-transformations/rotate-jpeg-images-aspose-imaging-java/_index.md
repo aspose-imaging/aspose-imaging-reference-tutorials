@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG-afbeeldingen roteren met Aspose.Imaging in Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -177,11 +172,3 @@ Voor meer informatie en om verder te verkennen:
 - **Download Aspose.Imaging**: [Releases-pagina](https://releases.aspose.com/imaging/net/)
 - **Aankooplicentieopties**: [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: Bekijk de proefopties op de [Downloads-sectie](https://releases.aspose.com/imaging/net/) of een tijdelijke licentie verkrijgen via de [Licentieaanvraagformulier](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

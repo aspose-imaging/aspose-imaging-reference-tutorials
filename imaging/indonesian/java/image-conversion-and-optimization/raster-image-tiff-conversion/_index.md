@@ -10,12 +10,6 @@ url: /id/java/image-conversion-and-optimization/raster-image-tiff-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar tiff dari file raster di Java menggunakan Aspose.Imaging
 
 Jika Anda perlu **membuat gambar tiff** dari sumber raster di dalam aplikasi Java, Aspose.Imaging untuk Java membuat pekerjaan ini menjadi mudah. Pada tutorial ini kami akan membahas seluruh proses—mulai dari menyiapkan lingkungan, memuat gambar raster, mengonfigurasi opsi TIFF, hingga akhirnya menyimpan hasilnya sebagai file TIFF. Pada akhir tutorial Anda akan memahami tidak hanya cara **mengonversi raster ke tiff**, tetapi juga cara menyesuaikan kompresi, resolusi, dan pengaturan khusus TIFF lainnya.
@@ -151,11 +145,3 @@ Untuk detail lebih lanjut, kunjungi dokumentasi resmi di [Aspose.Imaging for Jav
 **Terakhir Diperbarui:** 2026-01-04  
 **Diuji Dengan:** Aspose.Imaging untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java'da Ustalaşma: JPEG Görüntülerini Yükleme, Otomatik Döndürme ve Kaydetme
 
 ## giriiş
@@ -187,11 +182,3 @@ Bir sonraki zorluğa hazır mısınız? Bu teknikleri uygulayın ve üretkenliğ
 - **Destek**: Yardım için topluluk forumuna katılın [Aspose Forum](https://forum.aspose.com/c/imaging/14). 
 
 Bu kapsamlı kılavuzla, Aspose.Imaging for Java ile JPEG görüntü işlemeyi ele almak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,11 +13,6 @@ url: /ko/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용한 이미지 캐시 및 그레이스케일 변환 방법
 
 ## Introduction
@@ -181,11 +176,3 @@ A: 정기적으로 [Aspose.Imaging releases page](https://releases.aspose.com/im
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

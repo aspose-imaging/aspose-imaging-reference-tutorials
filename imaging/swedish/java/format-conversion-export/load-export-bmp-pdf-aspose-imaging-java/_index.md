@@ -57,11 +57,6 @@ url: /sv/java/format-conversion-export/load-export-bmp-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och exporterar en BMP-bild som PDF med Aspose.Imaging för Java
 
 ## Introduktion
@@ -243,17 +238,8 @@ A: Använd SDK:erna för din molnleverantör (t.ex. AWS S3, Azure Blob Storage) 
 **Testad med:** Aspose.Imaging for Java 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Aspose.Imaging Java: Konfigurera BMP-alternativ för optimal bildbehandling](/imaging/java/format-specific-operations/aspose-imaging-java-set-bmp-options/)
 - [Effektiv bildkonvertering i Java med Aspose.Imaging: En komplett guide](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
 - [Fullständig guide för Java-bildbehandling med Aspose.Imaging för Java](/imaging/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

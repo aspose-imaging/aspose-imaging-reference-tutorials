@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een DICOM-afbeelding laden, bijsnijden en opslaan als BMP met Aspose.Imaging voor Java
 
 ## Invoering
@@ -223,11 +218,3 @@ In deze tutorial hebben we uitgelegd hoe je DICOM-afbeeldingen kunt laden, bijsn
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Met deze uitgebreide handleiding bent u nu klaar om DICOM-beeldverwerking in Java te implementeren met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

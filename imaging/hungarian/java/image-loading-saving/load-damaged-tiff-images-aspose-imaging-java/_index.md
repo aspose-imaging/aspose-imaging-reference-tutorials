@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sérült TIFF kép betöltése Aspose.Imaging Java használatával
 
 **Bevezetés**
@@ -158,11 +153,3 @@ Próbálja meg ezt a megoldást megvalósítani a projektjeiben még ma!
 - **Támogatási fórum**https://forum.aspose.com/c/imaging/14
 
 Ez az útmutató felvértezi Önt a sérült TIFF képek Aspose.Imaging for Java használatával történő kezelésének ismereteivel és eszközeivel. Kezdje el kísérletezni és integrálja ezeket a képességeket alkalmazásaiba még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

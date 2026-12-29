@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penyelarasan String Master di .NET Menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat
    - Pustaka yang canggih untuk memproses gambar, termasuk menggambar teks dengan berbagai perataan.
 2. **Bagaimana cara mengatur Aspose.Imaging untuk .NET?**
    - Instal melalui NuGet Package Manager atau CLI seperti yang dijelaskan di bagian pengaturan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

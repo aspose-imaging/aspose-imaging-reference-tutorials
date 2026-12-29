@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging Kullanarak Görüntüler Nasıl Yüklenir ve Kaydedilir
 
 ## giriiş
@@ -198,11 +193,3 @@ Sonraki adımlar arasında Aspose.Imaging'in daha gelişmiş özelliklerini keş
 - **Destek Forumu:** Yardım alın ve fikirlerinizi paylaşın [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14).
 
 Bu eğitimi takip ederek, Aspose.Imaging for Java kullanarak görüntü işleme konusunda değerli becerilerle kendinizi donattınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

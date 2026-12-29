@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora ukládání XMP tagů v Aspose.Imaging pro .NET
 
 Aspose.Imaging pro .NET je výkonná knihovna, která umožňuje pracovat s různými formáty obrázků v prostředí .NET. V tomto tutoriálu se podíváme na to, jak podporovat ukládání tagů XMP (Extensible Metadata Platform) v Aspose.Imaging pro .NET. Tagy XMP jsou nezbytné pro přidávání metadat k obrázkům, což usnadňuje organizaci a správu vašich digitálních zdrojů. Rozdělíme proces do několika kroků, abyste pochopili, jak toho dosáhnout.
@@ -122,12 +116,3 @@ A4: Můžete navštívit [Fórum Aspose.Imaging pro .NET](https://forum.aspose.c
 ### Q5: Jak mohu získat dočasnou licenci pro Aspose.Imaging pro .NET?
 
 A5: Dočasnou licenci pro Aspose.Imaging pro .NET můžete získat na adrese [tento odkaz](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /cs/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak implementovat Aspose.Imaging Java: načítání, ukládání a mazání obrázků
 
 ## Úvod
@@ -221,12 +217,3 @@ Podle tohoto průvodce máte nyní solidní základ pro **load images aspose.ima
 - [Efektivní zpracování obrázků v Javě s Aspose.Imaging: načtení, filtr, uložení](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Tutoriál zpracování obrázků v Javě: JPEG na PNG pomocí Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Tutoriál zpracování obrázků v Javě – vícevláknový export obrázků s Aspose.Imaging pro Javu](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

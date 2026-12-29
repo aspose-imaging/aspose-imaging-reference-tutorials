@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van metered licenties in Aspose.Imaging voor .NET
 
 ## Invoering
@@ -171,11 +166,3 @@ A5: Bezoek [Aspose's documentatie](https://reference.aspose.com/imaging/net/) en
 - **Aankoop**: Koop licenties via [Aspose Aankoopportaal](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/imaging/net/).
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie via [De website van Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

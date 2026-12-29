@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET für effektive Bildverarbeitung meistern: Laden, Filtern und Speichern
 
 ## Einführung
@@ -167,11 +162,3 @@ Sie haben nun gelernt, wie Sie Bilder mit Aspose.Imaging .NET laden, filtern und
 - **Lizenz erwerben**: Direkter Kauflink verfügbar auf [Asposes Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz**: Erhältlich bei der [Seite „Veröffentlichungen“](https://releases.aspose.com/imaging/net/) Und [Abschnitt „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: Bei Fragen besuchen Sie [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

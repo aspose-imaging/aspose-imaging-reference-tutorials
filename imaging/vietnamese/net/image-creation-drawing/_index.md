@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tạo và vẽ hình ảnh với Aspose.Imaging cho .NET
 
 Hướng dẫn tạo hình ảnh và vẽ của chúng tôi cung cấp hướng dẫn toàn diện để tạo hình ảnh và đồ họa theo chương trình trong .NET. Thực hiện theo các hướng dẫn từng bước này để tìm hiểu cách tạo hình ảnh từ đầu, vẽ các hình dạng cơ bản, triển khai các hoạt động đồ họa nâng cao và làm việc với các bề mặt vẽ. Các hướng dẫn thực tế này bao gồm các ví dụ mã hoàn chỉnh để tạo đồ họa, giúp bạn xây dựng các khả năng tạo hình ảnh mạnh mẽ trong các ứng dụng .NET của mình.
@@ -63,11 +58,3 @@ Tìm hiểu cách tạo và thao tác đồ họa Windows Metafile (WMF) bằng 
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

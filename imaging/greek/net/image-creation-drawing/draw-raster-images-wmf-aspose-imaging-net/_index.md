@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να σχεδιάσετε εικόνες ράστερ σε αρχεία WMF χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -190,11 +185,3 @@ using (WmfImage resultImage = graphics.EndRecording())
 - **Αγορά Άδειας Χρήσης**Αγοράστε μια άδεια χρήσης για συνεχή χρήση στη διεύθυνση [αυτός ο σύνδεσμος](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: Δοκιμάστε τις λειτουργίες κατεβάζοντας μια δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/imaging/net/)
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας χρήσης για πρόσβαση σε πλήρεις λειτουργίες [εδώ](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

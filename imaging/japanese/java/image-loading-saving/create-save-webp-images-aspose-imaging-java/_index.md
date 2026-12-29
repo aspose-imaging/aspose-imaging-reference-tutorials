@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用して WebP 画像を作成し保存する
 
 ## 導入
@@ -189,11 +184,3 @@ A5: 非常に高性能ですが、一部の高度な機能には商用ライセ�
 - **サポート**： [Aspose Imagingフォーラム](https://forum.aspose.com/c/imaging/14)
 
 これらのリソースとこのガイドがあれば、Aspose.Imaging を使用して WebP 画像を Java プロジェクトに統合する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

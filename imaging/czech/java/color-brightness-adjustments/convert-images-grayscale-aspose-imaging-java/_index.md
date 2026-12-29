@@ -14,11 +14,6 @@ url: /cs/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ukládat obrázky do mezipaměti a převádět obrázky na odstíny šedi s Aspose.Imaging Java
 
 ## Úvod
@@ -182,11 +177,3 @@ A: Pravidelně kontrolujte [stránku vydání Aspose.Imaging](https://releases.a
 **Poslední aktualizace:** 2026-03-15  
 **Testováno s:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

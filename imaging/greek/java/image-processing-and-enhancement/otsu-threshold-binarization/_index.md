@@ -11,12 +11,6 @@ url: /el/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εφαρμόσετε τη δυαδικοποίηση κατωφλίου Otsu με το Aspose.Imaging για Java
 
 Αν χρειάζεστε **να εφαρμόσετε το κατώφλι Otsu** σε μια εικόνα σε ένα έργο Java, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα περάσουμε από όλη τη ροή εργασίας — φόρτωση εικόνας, προσωρινή αποθήκευση για γρήγορη πρόσβαση, αυτόματη καθορισμός του βέλτιστου κατωφλίου και, τέλος, αποθήκευση του δυαδικοποιημένου αποτελέσματος. Στο τέλος, θα έχετε ένα έτοιμο προς χρήση snippet που ενσωματώνεται άψογα σε οποιοδήποτε pipeline επεξεργασίας εικόνας βασισμένο σε Java.
@@ -118,11 +112,3 @@ A: Απόλυτα. Εφαρμόστε φίλτρα (π.χ., `filterGaussianBlur`
 **Τελευταία Ενημέρωση:** 2026-01-17  
 **Δοκιμή Με:** Aspose.Imaging for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

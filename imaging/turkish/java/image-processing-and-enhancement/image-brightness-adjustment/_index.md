@@ -10,12 +10,6 @@ url: /tr/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerin Parlaklığını Aspose.Imaging for Java ile Nasıl Ayarlarsınız
 
 ## Giriş
@@ -142,11 +136,3 @@ Bu **java image processing tutorial**’da Aspose.Imaging for Java kullanarak **
 **Son Güncelleme:** 2026-01-17  
 **Test Edilen Versiyon:** Aspose.Imaging for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

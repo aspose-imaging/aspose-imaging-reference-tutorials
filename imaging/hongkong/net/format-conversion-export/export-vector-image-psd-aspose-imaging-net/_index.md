@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 將向量圖像匯出為 PSD
 
 歡迎閱讀本綜合指南，了解如何使用 Aspose.Imaging .NET 將向量圖像從 CDR 格式匯出為 PSD，同時保留其向量屬性。
@@ -169,11 +164,3 @@ File.Delete(outputDir + "result.psd");
 - **支援**：加入社區 [Aspose 論壇](https://forum.aspose.com/c/imaging/14) 尋求幫助和討論。
 
 希望本指南能幫助您將向量影像匯出功能整合到專案中。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

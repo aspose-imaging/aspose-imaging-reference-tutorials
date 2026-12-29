@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνων .NET: Φόρτωση και ανάκτηση ημερομηνιών τροποποίησης με το Aspose.Imaging
 
 ## Εισαγωγή
@@ -136,11 +131,3 @@ Console.WriteLine("Last modified date from XMP metadata: " + modifyDateXmp);
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις εδώ](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε να χρησιμοποιείτε το Aspose.Imaging σήμερα για να βελτιώσετε τις εφαρμογές .NET σας με ισχυρές δυνατότητες επεξεργασίας εικόνας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

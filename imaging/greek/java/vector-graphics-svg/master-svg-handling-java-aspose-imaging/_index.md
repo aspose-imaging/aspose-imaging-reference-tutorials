@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό SVG σε Java με το Aspose.Imaging: Φόρτωση, Αποθήκευση και Εξαγωγή
 
 ## Εισαγωγή
@@ -285,11 +280,3 @@ public String onImageResourceReady(byte[] imageData, int imageType, String sugge
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας με την Aspose.Imaging Java σήμερα για να ξεκλειδώσετε ισχυρές δυνατότητες επεξεργασίας εικόνας στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

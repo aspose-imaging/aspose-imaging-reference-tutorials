@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Usta Görüntü İşleme: BMP Dosyaları için Aspose.Imaging Kullanımı
 
 ## giriiş
@@ -230,11 +225,3 @@ Aspose.Imaging'in ek özelliklerini keşfedin veya görüntü işleme yetenekler
    - Aspose.Imaging çok sayıda formatı destekler; bkz. [Aspose'un belgeleri](https://reference.aspose.com/imaging/net/) Belirli yöntemler için.
 4. **RLE4 sıkıştırması yüksek çözünürlüklü görüntüler için uygun mudur?**  
    - Simgeler veya diyagramlar gibi sınırlı renk paletlerine sahip görseller için en uygunudur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

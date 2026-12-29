@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Convertir gráficos vectoriales a PNG usando fuentes personalizadas
 
 ## Introducción
@@ -213,11 +208,3 @@ Ya domina la configuración de fuentes personalizadas y la exportación de gráf
 
 **5. ¿Qué debo hacer si mis archivos PNG exportados aparecen borrosos o pixelados?**
 - Aumente la configuración de resolución en `PngOptions` para mejorar la claridad de la imagen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

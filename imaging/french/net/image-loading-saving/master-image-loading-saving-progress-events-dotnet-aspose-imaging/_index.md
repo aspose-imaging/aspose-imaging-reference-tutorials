@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le chargement et l'enregistrement d'images dans .NET avec les événements de progression à l'aide d'Aspose.Imaging
 
 ## Introduction
@@ -214,11 +209,3 @@ Ce tutoriel vous a guidé dans la mise en œuvre du chargement et de l'enregistr
    - Il s'agit d'une bibliothèque puissante pour diverses tâches de traitement d'images, notamment la conversion de format, l'édition et la manipulation des métadonnées.
 4. **Puis-je utiliser Aspose.Imaging dans un projet commercial ?**
    - Oui, après l'achat d'une licence, vous pouvez demander une licence temporaire pour évaluation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

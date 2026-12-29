@@ -77,10 +77,6 @@ url: /ko/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java로 이미지 처리 마스터하기: JPEG 로드 및 저장
 
 ## 소개
@@ -289,10 +285,3 @@ A: 버전 25.5부터 Aspose.Imaging은 실험적 JPEG‑XL 지원을 포함하
 - [Aspose.Imaging을 사용한 Java 이미지 처리 마스터: 로드, 리사이즈, 캐시 및 저장](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging을 사용한 Java 효율적인 이미지 처리: 로드, 필터, 저장](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Aspose.Imaging Java: WebP 이미지 프레임 로드 및 저장 튜토리얼](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

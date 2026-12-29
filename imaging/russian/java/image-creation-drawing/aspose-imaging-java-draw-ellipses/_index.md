@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Java Aspose.Imaging: рисование эллипсов с пунктирными и непрерывными контурами
 
 ## Введение
@@ -209,11 +204,3 @@ try (BmpOptions bmpCreateOptions = new BmpOptions()) {
 - **Поддерживать**: https://forum.aspose.com/c/imaging/14
 
 Надеемся, этот урок оказался для вас полезным. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

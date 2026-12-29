@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать индексированные PSD-файлы с помощью Aspose.Imaging для .NET: пошаговое руководство
 
 ## Введение
@@ -153,11 +148,3 @@ using (var psd = Image.Create(createOptions, 500, 500))
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/imaging/14)
 
 Отправьтесь в путешествие по миру визуализации с Aspose.Imaging уже сегодня и откройте для себя новые возможности в области цифровой обработки изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

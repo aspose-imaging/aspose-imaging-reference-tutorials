@@ -63,10 +63,6 @@ url: /zh-hant/java/format-specific-operations/create-tiff-images-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Imaging 建立 TIFF
 
 ## 介紹
@@ -279,10 +275,3 @@ A: 可前往 **[Aspose Support Forum](https://forum.aspose.com/c/imaging/14)** �
 - [掌握 Java 中的 TIFF 影像處理與 Aspose.Imaging](/imaging/java/image-loading-saving/load-save-tiff-images-aspose-imaging-java/)
 - [進階 Java TIFF 影像處理與 Aspose.Imaging](/imaging/java/format-specific-operations/mastering-tiff-image-processing-java-aspose-imaging/)
 - [Java 影像處理與 Aspose.Imaging：載入、增強與儲存影像](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

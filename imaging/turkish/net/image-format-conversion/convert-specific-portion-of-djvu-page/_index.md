@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te DJVU Sayfasının Belirli Bir Bölümünü Dönüştürme
 
 .NET uygulamalarınızda DJVU görüntülerini düzenlemek istiyorsanız, Aspose.Imaging for .NET işi halletmek için güçlü bir araç seti sunar. Bu adım adım kılavuzda, Aspose.Imaging for .NET kullanarak bir DJVU sayfasının belirli bir bölümünü farklı bir biçime nasıl dönüştüreceğinizi göstereceğiz.
@@ -119,11 +113,3 @@ A4: Geçici lisans almak için şu adresi ziyaret edin: [bu bağlantı](https://
 ### S5: Aspose.Imaging for .NET ile ilgili desteği nereden alabilirim veya sorularımı nereden sorabilirim?
 
 A5: Destek alabilir ve sorularınızı sorabilirsiniz. [Aspose.Görüntüleme forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

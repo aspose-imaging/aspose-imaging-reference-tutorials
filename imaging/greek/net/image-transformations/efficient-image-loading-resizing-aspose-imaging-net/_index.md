@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική φόρτωση και αλλαγή μεγέθους εικόνων με το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ imageHeight.Save(outputDirHeight + "/ResizeHeight_out.png");
    - Ναι, επιλέγοντας κατάλληλες μεθόδους αναδειγματοληψίας όπως Lanczos ή Nearest Neighbor με βάση τις ανάγκες σας.
 3. **Υπάρχει κάποιο κόστος που σχετίζεται με τη χρήση του Aspose.Imaging για .NET;**
    - Ενώ προσφέρει δωρεάν δοκιμαστική περίοδο, η μακροχρόνια χρήση απαιτεί την αγορά άδειας χρήσης από τον ιστότοπό τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

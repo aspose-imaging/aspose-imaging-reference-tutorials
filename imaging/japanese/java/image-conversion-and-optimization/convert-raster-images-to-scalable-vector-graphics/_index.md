@@ -8,12 +8,6 @@ url: /ja/java/image-conversion-and-optimization/convert-raster-images-to-scalabl
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java を使用したラスター画像の SVG 変換
 
 Java 環境で **ラスター画像を SVG に変換** したい場合、ここが最適な場所です。このチュートリアルでは、プロジェクトのセットアップ、ラスター画像の読み込み、最終的に各画像を SVG ベクターとして保存するまでの全工程を解説します。最後まで読むと、**画像を SVG として保存** し、元の品質を保ったまま任意の画面サイズや印刷解像度にスケーラブルにできるようになります。
@@ -142,11 +136,3 @@ A: 他にも画像変換用のライブラリやツールは存在しますが�
 **最終更新日:** 2025-12-30  
 **テスト環境:** Aspose.Imaging for Java 24.12（執筆時点での最新バージョン）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile Çarpıcı Bitmap Görüntüleri Oluşturun: Yay Çizmek Kolaylaştırıldı
 
 ## giriiş
@@ -195,11 +190,3 @@ API belgelerinde, çizgiler, dikdörtgenler ve elipsler dahil olmak üzere çeş
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Projelerinizde Aspose.Imaging Java'nın yeteneklerini daha derin anlamak ve genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

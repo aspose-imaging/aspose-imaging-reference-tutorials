@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het laden en opslaan van afbeeldingen in .NET met voortgangsgebeurtenissen onder de knie krijgen met behulp van Aspose.Imaging
 
 ## Invoering
@@ -214,11 +209,3 @@ Deze tutorial heeft je begeleid bij het implementeren van het laden en opslaan v
    - Het is een krachtige bibliotheek voor verschillende beeldverwerkingstaken, waaronder formaatconversie, bewerking en metagegevensmanipulatie.
 4. **Kan ik Aspose.Imaging gebruiken in een commercieel project?**
    - Ja, na aankoop van een licentie kunt u een tijdelijke licentie ter evaluatie aanvragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

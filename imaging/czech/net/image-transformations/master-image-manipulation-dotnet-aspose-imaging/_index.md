@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky v .NET: Použití Aspose.Imaging pro soubory BMP
 
 ## Zavedení
@@ -230,11 +225,3 @@ Prozkoumejte další funkce knihovny Aspose.Imaging nebo ji integrujte s další
    - Aspose.Imaging podporuje řadu formátů; viz [Dokumentace společnosti Aspose](https://reference.aspose.com/imaging/net/) pro specifické metody.
 4. **Je komprese RLE4 vhodná pro obrázky s vysokým rozlišením?**  
    - Nejlépe se hodí pro obrázky s omezenými barevnými paletami, jako jsou ikony nebo diagramy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

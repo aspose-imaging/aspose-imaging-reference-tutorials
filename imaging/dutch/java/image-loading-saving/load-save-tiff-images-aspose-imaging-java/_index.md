@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF-afbeeldingen laden en opslaan met Aspose.Imaging Java
 
 ## Invoering
@@ -174,11 +169,3 @@ In deze tutorial hebben we onderzocht hoe je TIFF-afbeeldingen effectief kunt la
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Deze tutorial geeft je de kennis om TIFF-beeldverwerking efficiënt te implementeren in je Java-applicaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

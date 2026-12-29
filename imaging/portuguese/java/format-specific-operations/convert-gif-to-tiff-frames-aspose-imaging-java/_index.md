@@ -49,10 +49,6 @@ url: /pt/java/format-specific-operations/convert-gif-to-tiff-frames-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando a conversão de imagens: converter GIF em quadros TIFF usando Aspose.Imaging para Java
 
 ## Introdução
@@ -353,11 +349,3 @@ public class FrameConverter {
 
 - [Guia Java: Converter quadros TIFF em JPEG com Aspose.Imaging](/imaging/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/)
 - [Guia abrangente: Aspose.Imaging Java para Processamento e Exportação de Imagens](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

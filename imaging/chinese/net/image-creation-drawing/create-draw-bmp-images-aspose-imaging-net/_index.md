@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 创建和绘制 BMP 图像
 
 ## 介绍
@@ -157,11 +152,3 @@ using (Image image = Image.Create(saveOptions, 100, 100))
 - **免费试用：** [试用版](https://releases.aspose.com/imaging/net/)
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

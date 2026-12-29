@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemuatan dan Penyimpanan Gambar di .NET dengan Progress Events Menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -214,11 +209,3 @@ Tutorial ini memandu Anda dalam mengimplementasikan pemuatan dan penyimpanan gam
    - Ini adalah pustaka yang hebat untuk berbagai tugas pemrosesan gambar, termasuk konversi format, pengeditan, dan manipulasi metadata.
 4. **Dapatkah saya menggunakan Aspose.Imaging dalam proyek komersial?**
    - Ya, setelah membeli lisensi. Anda dapat meminta lisensi sementara untuk evaluasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

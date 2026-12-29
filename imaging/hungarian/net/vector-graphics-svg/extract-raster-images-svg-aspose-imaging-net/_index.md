@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres képek kinyerése SVG-ből az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -144,11 +139,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/imaging/14)
 
 Ez az oktatóanyag bemutatja az Aspose.Imaging for .NET hatékony használatát, biztosítva, hogy a legtöbbet hozhasd ki ebből a hatékony könyvtárból. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

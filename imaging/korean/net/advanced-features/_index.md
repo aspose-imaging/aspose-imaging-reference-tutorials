@@ -9,12 +9,6 @@ url: /ko/net/advanced-features/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET의 Coreldraw 파일 지원
 
 Aspose.Imaging for .NET은 **coreldraw 파일 지원**과 고급 이미지 처리 기능을 .NET 애플리케이션에 제공하는 강력한 도구입니다. 이 기사에서는 특수 포맷 처리부터 이미지 크기 최적화까지 이 다재다능한 라이브러리의 전체 잠재력을 활용하는 방법을 보여주는 고급 기능 튜토리얼 모음을 살펴보겠습니다.
@@ -84,11 +78,3 @@ Aspose.Imaging for .NET의 CDR 포맷 지원을 살펴봅니다. CorelDRAW 파�
 Aspose.Imaging for .NET을 사용해 .NET 애플리케이션에서 BigTiff 이미지를 조작하는 방법을 배우세요. 원활한 이미지 처리를 위한 단계별 가이드를 제공합니다.
 ### [Aspose.Imaging for .NET의 BMP RLE4](./bmp-rle4/)
 Aspose.Imaging for .NET에서 BMP RLE4 압축을 적용하는 방법을 배우세요. 품질 손실 없이 BMP 이미지 크기를 줄입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

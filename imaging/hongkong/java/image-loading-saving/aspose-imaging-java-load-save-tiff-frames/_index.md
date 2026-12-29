@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：載入、複製和儲存 TIFF 幀
 
 ## 介紹
@@ -212,11 +207,3 @@ public class SaveConcatenatedTIFFImages {
 - **免費試用**：開始免費試用，測試以下功能 [Aspose的網站](https://releases.aspose.com/imaging/java/)
 - **臨時執照**：從以下位置取得臨時許可證以進行擴展評估 [這裡](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入討論或尋求協助 [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

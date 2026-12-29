@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác hình ảnh Java với Aspose.Imaging: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -216,11 +211,3 @@ A5: Aspose.Imaging tương thích với hầu hết các khung Java. Bạn có t
 - **Ủng hộ**:Tham gia thảo luận trong [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu thử nghiệm và mở khóa những khả năng sáng tạo mới với Aspose.Imaging cho Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

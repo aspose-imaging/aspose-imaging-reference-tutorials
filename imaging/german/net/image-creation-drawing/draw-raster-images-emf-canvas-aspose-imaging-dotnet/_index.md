@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So zeichnen Sie mit Aspose.Imaging .NET ein Rasterbild auf einer EMF-Leinwand
 
 ## Einführung
@@ -159,11 +154,3 @@ Die Haupteinschränkung liegt eher bei den verfügbaren Systemressourcen als bei
 
 **5. Welche Dateiformate unterstützt Aspose.Imaging für Rasterbilder?**
 Aspose.Imaging unterstützt eine Vielzahl von Rasterformaten, darunter unter anderem PNG, JPEG, BMP und TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

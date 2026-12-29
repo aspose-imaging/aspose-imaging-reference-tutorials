@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 加载和保存 BigTIFF 图像
 
 ## 介绍
@@ -193,11 +188,3 @@ try {
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 探索这些资源可以加深您对 Aspose.Imaging for Java 的理解，确保您能够满足任何 BigTIFF 图像处理需求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

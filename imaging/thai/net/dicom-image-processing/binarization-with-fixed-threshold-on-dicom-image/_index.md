@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไบนารีด้วยเกณฑ์คงที่บนภาพ DICOM ใน Aspose.Imaging สำหรับ .NET
 
 คุณพร้อมที่จะก้าวเข้าสู่โลกแห่งการประมวลผลภาพดิจิทัลโดยใช้ Aspose.Imaging สำหรับ .NET แล้วหรือยัง ในบทช่วยสอนทีละขั้นตอนนี้ เราจะมาสำรวจวิธีการแปลงไบนารีด้วยเกณฑ์คงที่บนภาพ DICOM การแปลงไบนารีเป็นเทคนิคการประมวลผลภาพพื้นฐานที่แปลงภาพระดับสีเทาเป็นภาพไบนารี ทำให้เป็นเครื่องมือสำคัญสำหรับแอปพลิเคชันต่างๆ ตั้งแต่การถ่ายภาพทางการแพทย์ไปจนถึงการวิเคราะห์เอกสาร
@@ -114,12 +108,3 @@ DICOM ย่อมาจาก Digital Imaging and Communications in Medicine �
 ### คำถามที่ 5: มี Aspose.Imaging เวอร์ชันทดลองใช้งานสำหรับ .NET หรือไม่
 
 ใช่ คุณสามารถลองใช้ Aspose.Imaging สำหรับ .NET ได้โดยดาวน์โหลดเวอร์ชันทดลองใช้จาก [ที่นี่](https://releases.aspose.com/)ช่วยให้คุณสามารถสำรวจคุณสมบัติและฟังก์ชันต่างๆ ได้ก่อนตัดสินใจซื้อ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

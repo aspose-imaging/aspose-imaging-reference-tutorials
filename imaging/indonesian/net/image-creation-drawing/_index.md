@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pembuatan Gambar dan Menggambar dengan Aspose.Imaging untuk .NET
 
 Tutorial pembuatan gambar dan menggambar kami menyediakan panduan lengkap untuk membuat gambar dan grafik secara terprogram dalam .NET. Ikuti panduan langkah demi langkah ini untuk mempelajari cara membuat gambar dari awal, menggambar bentuk dasar, menerapkan operasi grafik tingkat lanjut, dan bekerja dengan permukaan gambar. Tutorial praktis ini mencakup contoh kode lengkap untuk pembuatan grafik, yang membantu Anda membangun kemampuan pembuatan gambar yang tangguh dalam aplikasi .NET Anda.
@@ -63,11 +58,3 @@ Pelajari cara membuat dan memanipulasi grafik Windows Metafile (WMF) menggunakan
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /hu/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezzük át a képet Java-ban az Aspose Imaging segítségével és olvassuk ki a méretet
 
 ## Bevezetés
@@ -334,11 +330,3 @@ Ezeknek az erőforrásoknak a felhasználásával tovább mélyítheted az Aspos
 - [Java képfeldolgozási oktatóanyag: JPEG PNG-re konvertálás Aspose.Imaging használatával](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Kép betöltés mestersége Java-ban az Aspose.Imaging segítségével: Lépés‑ről‑lépésre útmutató](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [Képmanipuláció mestersége Java-ban az Aspose.Imaging segítségével: Teljes útmutató](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /hu/java/format-conversion-export/convert-wmf-svg-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk WMF-et SVG-re Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -267,15 +262,7 @@ Következő lépésként kísérletezzen különböző `WmfRasterizationOptions`
 **Tesztelve a következővel:** Aspose.Imaging 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Konvertálja a WMF-et WebP-re az Aspose.Imaging Java‑ban: Lépésről‑lépésre útmutató](/imaging/java/format-conversion-export/convert-wmf-webp-aspose-imaging-java-guide/)
 - [Konvertálja az EMF-et SVG-re az Aspose.Imaging for Java‑val: Teljes útmutató](/imaging/java/format-conversion-export/convert-emf-to-svg-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Оптимизация производительности изображений в .NET с помощью Aspose.Imaging: загрузка и настройка контрастности
 
 ## Введение
@@ -173,11 +168,3 @@ using (Image image = Image.Load(dataDir + "/aspose-logo.jpg"))
 - **Форум поддержки**: [Поддержка Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Сделайте следующий шаг, внедрив эти оптимизации в свои проекты .NET и узнайте, как Aspose.Imaging может вывести ваши задачи по обработке изображений на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar di .NET dengan Aspose.Imaging: Memuat dan Menerapkan Smoothing
 
 Di era digital saat ini, manajemen yang efisien terhadap beragam format gambar sangat penting bagi pengembang di berbagai industri seperti desain grafis, penerbitan, dan pengembangan perangkat lunak. Tutorial ini menunjukkan cara memuat berbagai jenis gambar dan menerapkan teknik penghalusan menggunakan Aspose.Imaging untuk .NET.
@@ -172,11 +167,3 @@ Dengan menguasai teknik-teknik ini, Anda dapat menyederhanakan alur kerja pemros
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan kekuatan Aspose.Imaging untuk .NET dalam tugas pemrosesan gambar Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

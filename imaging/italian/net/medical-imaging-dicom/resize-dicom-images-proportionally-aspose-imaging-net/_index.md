@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ridimensionamento proporzionale delle immagini DICOM con Aspose.Imaging per .NET: una guida completa
 
 ## Introduzione
@@ -86,11 +81,3 @@ string outputDir = "YOUR_OUTPUT_DIRECTORY";
 // Aprire un file DICOM per la lettura
 using (var fileStream = new FileStream(dataDir + "/file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

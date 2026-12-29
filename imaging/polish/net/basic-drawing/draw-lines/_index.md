@@ -10,12 +10,6 @@ url: /pl/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie rysowania linii w Aspose.Imaging dla .NET
 
 Jeśli chcesz **create image aspose.imaging** i dodać oszałamiające, precyzyjne linie w swojej aplikacji .NET, Aspose.Imaging dla .NET jest potężnym narzędziem, które może Ci w tym pomóc. W tym samouczku przeprowadzimy Cię przez proces rysowania linii przy użyciu Aspose.Imaging dla .NET. Ten przewodnik krok po kroku obejmie wszystko, od skonfigurowania niezbędnych przestrzeni nazw po tworzenie pięknych obrazów z liniami.
@@ -148,14 +142,6 @@ O: Tak, możesz wypróbować Aspose.Imaging dla .NET, pobierając darmową wersj
 Rysowanie linii przy użyciu Aspose.Imaging dla .NET jest prostym procesem, jak pokazano w tym przewodniku krok po kroku. Postępując zgodnie z tymi krokami, możesz **create image aspose.imaging** obiekty, rysować precyzyjne linie i dostosowywać je do swoich konkretnych wymagań.
 
 Jeśli masz jakiekolwiek pytania lub napotkasz problemy, możesz uzyskać pomoc na [forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

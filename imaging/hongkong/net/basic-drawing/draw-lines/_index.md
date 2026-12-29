@@ -8,12 +8,6 @@ url: /zh-hant/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Imaging for .NET 的線條繪製
 
 如果您想 **create image aspose.imaging** 並在 .NET 應用程式中加入驚豔且精確的線條，Aspose.Imaging for .NET 是一個能協助您達成目標的強大工具。在本教學中，我們將一步步帶您了解如何使用 Aspose.Imaging for .NET 繪製線條。此步驟指南將涵蓋從設定必要的命名空間到建立帶有線條的精美影像的全部流程。
@@ -146,14 +140,6 @@ A：有，您可從[此處](https://releases.aspose.com/)下載免費試用版�
 如本步驟指南所示，使用 Aspose.Imaging for .NET 繪製線條是一個簡單直接的流程。依照上述步驟，您即可 **create image aspose.imaging** 物件、繪製精確線條，並依需求自訂樣式。
 
 如有任何疑問或遇到挑戰，歡迎前往 [Aspose.Imaging 論壇](https://forum.aspose.com/)尋求協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

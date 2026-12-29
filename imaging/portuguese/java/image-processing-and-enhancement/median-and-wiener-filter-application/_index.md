@@ -10,12 +10,6 @@ url: /pt/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtro Mediano Java – Aplicar Filtros Mediano e Wiener
 
 No mundo do processamento de imagens, remover ruído e melhorar a qualidade da imagem são tarefas essenciais. Com **median filter java**, você pode limpar efetivamente imagens ruidosas usando Aspose.Imaging for Java. Neste tutorial, vamos guiá‑lo pelo processo de aplicação dos filtros Mediano e Wiener para remover ruído de uma imagem, permitindo que você obtenha resultados de nível profissional sem escrever código complexo.
@@ -121,11 +115,3 @@ A5: Sim, você pode integrar Aspose.Imaging for Java nas suas aplicações web p
 **Última atualização:** 2026-01-17  
 **Testado com:** Aspose.Imaging for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

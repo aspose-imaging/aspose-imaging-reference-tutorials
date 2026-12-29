@@ -65,10 +65,6 @@ url: /ar/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PNG متحرك في Java باستخدام ترخيص Aspose Imaging
 
 ## مقدمة
@@ -242,12 +238,3 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/img4.tif")) {
 - [كيفية إنشاء GIF متحرك باستخدام Aspose.Imaging Java: التحكم في الإطار والحلقة](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [كيفية إنشاء TIFF متعدد الصفحات باستخدام Aspose.Imaging for Java – دليل كامل](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [معالجة TIFF متعدد الإطارات في Java باستخدام Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

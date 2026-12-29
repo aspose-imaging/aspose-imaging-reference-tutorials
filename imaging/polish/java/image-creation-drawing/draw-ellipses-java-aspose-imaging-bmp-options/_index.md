@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji obrazami w Javie z Aspose.Imaging: Rysowanie elips przy użyciu opcji BMP
 
 ## Wstęp
@@ -194,11 +189,3 @@ kolejnym kroku rozważ zapoznanie się z innymi funkcjami rysowania udostępnian
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Wykorzystując Aspose.Imaging, możesz podnieść poziom swoich aplikacji Java dzięki solidnym funkcjom manipulacji obrazami. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

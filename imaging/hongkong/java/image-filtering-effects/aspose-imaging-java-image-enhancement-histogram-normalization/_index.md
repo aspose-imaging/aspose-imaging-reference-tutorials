@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握影像增強：使用 Aspose.Imaging Java 載入並規範影像直方圖
 
 ## 介紹
@@ -187,11 +182,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **支援**： [加入論壇](https://forum.aspose.com/c/imaging/14)
 
 遵循這些指南，您將能夠使用 Aspose.Imaging Java 的直方圖歸一化功能來增強您的影像。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

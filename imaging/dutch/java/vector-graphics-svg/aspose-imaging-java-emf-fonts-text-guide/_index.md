@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor het maken van EMF-lettertypen en tekst met Aspose.Imaging voor Java
 
 ## Invoering
@@ -247,11 +242,3 @@ In deze tutorial leer je hoe je Aspose.Imaging voor Java instelt en gebruikt om 
 - **Steun**: [Aspose.Imaging Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Met Aspose.Imaging voor Java kunt u naadloos hoogwaardige EMF-lettertypen en tekstrendering integreren in uw toepassingen, waardoor zowel de functionaliteit als de visuele aantrekkingskracht worden verbeterd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

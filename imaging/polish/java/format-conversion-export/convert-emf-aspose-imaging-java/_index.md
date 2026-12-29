@@ -71,11 +71,6 @@ url: /pl/java/format-conversion-export/convert-emf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj EMF na BMP i inne formaty przy użyciu Aspose.Imaging Java
 
 ## Wprowadzenie
@@ -285,11 +280,3 @@ try (EmfImage image = (EmfImage) Image.load("YOUR_DOCUMENT_DIRECTORY" + filePath
 - [Konwertuj JPEG na PNG przy użyciu Aspose.Imaging Java: Przewodnik dla programisty](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Aspose.Imaging Java: Kompresja i konwersja PNG do TIFF z użyciem Deflate](/imaging/java/compression-optimization/master-image-compression-conversion-aspose-imaging-java/)
 - [Konwersja TIFF na BMP przy użyciu Aspose.Imaging dla Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

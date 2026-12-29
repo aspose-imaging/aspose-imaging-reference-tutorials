@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 제목: Aspose.Imaging Java 마스터하기: 손쉽게 이미지 로드 및 자르기
 
 ## 소개
@@ -158,11 +153,3 @@ Aspose.Imaging을 사용하여 Java에서 이미지를 로드하고 자르는 �
 - **무료 체험판 및 임시 라이센스:** 체험판으로 시작하거나 임시 라이센스를 요청하세요. [Aspose 시험](https://releases.aspose.com/imaging/java/) 그리고 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/)
 
 이 포괄적인 가이드를 따라가면 이제 Aspose.Imaging for Java를 사용하여 이미지 처리 과제를 쉽게 해결할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

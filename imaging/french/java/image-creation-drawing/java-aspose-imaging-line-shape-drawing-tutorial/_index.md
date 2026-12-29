@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter le dessin de lignes et de formes en Java avec Aspose.Imaging
 
 ## Introduction
@@ -244,11 +239,3 @@ Vous avez appris à utiliser la bibliothèque Aspose.Imaging pour dessiner des l
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Maintenant que vous disposez d'un guide complet pour implémenter les fonctionnalités de dessin avec Aspose.Imaging pour Java, commencez à expérimenter et à intégrer ces techniques à vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

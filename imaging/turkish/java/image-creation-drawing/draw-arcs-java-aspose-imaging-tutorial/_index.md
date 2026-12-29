@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Başlık: Aspose.Imaging Java ile Yay Çiziminde Ustalaşın
 
 ## giriiş
@@ -185,11 +180,3 @@ Bu eğitimde, Java için Aspose.Imaging kullanarak resimlere yay çizmeyi ele al
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Daha detaylı bilgi ve destek için bu kaynaklara göz atmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

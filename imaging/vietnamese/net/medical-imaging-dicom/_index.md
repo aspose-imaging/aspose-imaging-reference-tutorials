@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xử lý hình ảnh y khoa và DICOM .NET cho Aspose.Imaging
 
 Hướng dẫn về hình ảnh y tế của chúng tôi sẽ chỉ cho bạn cách xử lý các tệp DICOM bằng Aspose.Imaging trong .NET. Các hướng dẫn chuyên biệt này sẽ hướng dẫn bạn cách điều chỉnh hình ảnh y tế, thao tác thẻ DICOM, kỹ thuật nén và chuyển đổi định dạng dành riêng cho quy trình làm việc hình ảnh y tế. Mỗi hướng dẫn đều bao gồm các ví dụ mã C# chi tiết cho các tình huống hình ảnh y tế, giúp bạn xây dựng các ứng dụng chăm sóc sức khỏe có thể xử lý và quản lý dữ liệu hình ảnh y tế hiệu quả trong khi vẫn duy trì chất lượng chẩn đoán.
@@ -81,11 +76,3 @@ Làm chủ nghệ thuật xoay hình ảnh DICOM với Aspose.Imaging .NET. Hư�
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

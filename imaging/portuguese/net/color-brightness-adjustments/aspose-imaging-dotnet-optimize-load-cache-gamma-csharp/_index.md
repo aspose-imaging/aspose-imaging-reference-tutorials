@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otimize o carregamento/cache de imagens e ajuste o gama com Aspose.Imaging para .NET
 
 ## Dominando técnicas de C#: aprimore seus aplicativos .NET
@@ -220,11 +215,3 @@ Ao utilizar o Aspose.Imaging para .NET, você aprendeu a carregar e armazenar im
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia, você estará preparado para implementar recursos avançados de processamento de imagens em seus aplicativos .NET usando o Aspose.Imaging. Divirta-se explorando e aprimorando seus projetos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,11 +8,6 @@ url: /hu/net/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET animációs és többkeretes képtutorialok az Aspose.Imaging számára
 
 Dinamikus vizuális tartalom létrehozása gyakori követelmény a modern .NET alkalmazások számára—akár figyelemfelkeltő animált PNG‑eket (APNG), ismétlődő GIF‑eket vagy többkeretes TIFF‑eket kell készíteni. Ebben az útmutatóban megtanulja, **hogyan kell APNG** fájlokat létrehozni az Aspose.Imaging segítségével, és megismerhet kapcsolódó technikákat is, mint a **GIF ismétlési szám beállítása**, **TIFF konvertálása APNG‑vé**, valamint **animált GIF‑ek létrehozása .NET‑ben**. Az alábbi tutorialok valós példán keresztül vezetnek végig, kész C# kóddal, így azonnal elkezdhet vonzó grafikákat készíteni.
@@ -86,11 +81,3 @@ A: A teljes kereskedelmi licenc eltávolítja a kiértékelési korlátozásokat
 **Legutóbb frissítve:** 2026-02-06  
 **Tesztelve a következővel:** Aspose.Imaging 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم صورة نقطية على WMF في Aspose.Imaging لـ .NET
-
 
 في مجال تطوير .NET، يُعد Aspose.Imaging أداةً متعددة الاستخدامات تُمكّن المطورين من التعامل مع الصور بتنسيقات متنوعة والعمل عليها. من بين إمكانياته العديدة، يُتيح Aspose.Imaging رسم صور نقطية على مستندات Windows Metafile (WMF). تُعد هذه الوظيفة قيّمة للغاية عند الحاجة إلى تراكب الصور على مستندات متجهة، مما يفتح آفاقًا واسعة من الإبداع.
 
@@ -122,14 +115,4 @@ using (WmfImage resultImage = graphics.EndRecording())
 ### أين يمكنني العثور على الدعم والموارد الإضافية لـ Aspose.Imaging لـ .NET؟
    - يمكنك العثور على وثائق موسعة وطلب المساعدة من مجتمع Aspose.Imaging على [منتدى دعم Aspose.Imaging](https://forum.aspose.com/).
 
-
 الآن، أصبحت لديك المعرفة اللازمة لدمج رسم الصور بسلاسة في تطبيقات .NET باستخدام Aspose.Imaging for .NET. تفتح هذه الإمكانية الإبداعية آفاقًا واسعة لتحسين مشاريعك باستخدام تراكبات الصور. إذا كانت لديك أي أسئلة أو كنت بحاجة إلى مزيد من المساعدة، فلا تتردد في التواصل مع مجتمع Aspose.Imaging عبر منتدى الدعم. نتمنى لك برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

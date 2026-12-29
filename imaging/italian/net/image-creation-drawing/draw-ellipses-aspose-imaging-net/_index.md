@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come disegnare ellissi sulle immagini usando Aspose.Imaging per .NET
 
 ## Introduzione
@@ -164,11 +159,3 @@ I prossimi passi potrebbero includere l'integrazione di questa funzionalità in 
 - [Forum di supporto](https://forum.aspose.com/c/imaging/14)
 
 Prova a implementare queste tecniche nel tuo prossimo progetto e scopri come Aspose.Imaging per .NET può migliorare le tue capacità di elaborazione delle immagini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

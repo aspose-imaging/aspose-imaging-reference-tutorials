@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking onder de knie krijgen met Aspose.Imaging Java: BMP-opties configureren en vormen tekenen
 
 ## Invoering
@@ -217,11 +212,3 @@ A: Absoluut. Het verwerkt efficiënt verschillende afbeeldingsformaten, waaronde
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Nu u over deze kennis beschikt, kunt u deze functies gaan implementeren in uw Java-toepassingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกรูปภาพไปยัง DICOM ใน Aspose.Imaging สำหรับ .NET
 
 ในแวดวงของการถ่ายภาพทางการแพทย์ รูปแบบ Digital Imaging and Communications in Medicine (DICOM) ถือเป็นราชาที่ไม่มีใครโต้แย้งได้ ไฟล์ DICOM จัดเก็บและจัดการภาพทางการแพทย์และข้อมูลที่เกี่ยวข้อง ช่วยให้แลกเปลี่ยนและตีความภาพทางการแพทย์ได้อย่างราบรื่นในระบบการดูแลสุขภาพต่างๆ หากคุณต้องการใช้ไฟล์ DICOM ในแอปพลิเคชัน .NET คุณมาถูกที่แล้ว ในบทช่วยสอนนี้ เราจะเจาะลึกถึงวิธีการส่งออกภาพไปยัง DICOM โดยใช้ Aspose.Imaging for .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนของกระบวนการ เมื่ออ่านคู่มือนี้จบ คุณจะมีความรู้ในการใช้ศักยภาพของ Aspose.Imaging for .NET และสร้างไฟล์ DICOM ได้อย่างง่ายดาย
@@ -114,11 +108,3 @@ A4: Aspose.Imaging สำหรับ .NET ช่วยให้คุณสา�
 ### คำถามที่ 5: มี Aspose.Imaging เวอร์ชันทดลองใช้งานสำหรับ .NET หรือไม่
 
 A5: ใช่ คุณสามารถเข้าถึงรุ่นทดลองใช้งานฟรีของ Aspose.Imaging สำหรับ .NET เพื่อประเมินความสามารถของมันได้ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งาน [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

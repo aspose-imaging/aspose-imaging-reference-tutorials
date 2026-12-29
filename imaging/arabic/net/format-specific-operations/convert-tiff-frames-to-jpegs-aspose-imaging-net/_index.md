@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل إطارات TIFF إلى صور JPEG باستخدام Aspose.Imaging .NET: برنامج تعليمي شامل
 
 ## مقدمة
@@ -227,11 +222,3 @@ license.SetLicense("path_to_your_license.lic");
    - إنها مكتبة قوية تعمل على تبسيط عملية معالجة الصور، بما في ذلك مهام التحويل والتحرير.
 2. **هل يمكنني تحويل صور TIFF إلى تنسيقات أخرى غير JPEG باستخدام Aspose.Imaging؟**
    - نعم، يدعم Aspose.Imaging مجموعة واسعة من تنسيقات الصور للتحويل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 调整 DICOM 图像对比度
 
 在医学成像领域，精确控制图像质量至关重要。Aspose.Imaging for .NET 提供了一个强大的解决方案，可轻松处理 DICOM 图像。在本分步教程中，我们将引导您完成使用 Aspose.Imaging for .NET 调整 DICOM 图像对比度的过程。本教程专为希望增强医学图像可视性以用于诊断或研究目的的用户而设计。 
@@ -120,11 +114,3 @@ A4：是的，Aspose.Imaging for .NET 提供了广泛的图像处理功能，包
 ### 问题5：我可以使用 Aspose.Imaging for .NET 进行非医学图像处理吗？
 
 A5：当然！Aspose.Imaging 不仅在医学图像处理方面功能强大，而且也适用于一般的图像处理任务。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

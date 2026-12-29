@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a conversão de EMF para SVG em Java com Aspose.Imaging
 
 ## Introdução
@@ -208,11 +203,3 @@ Experimente implementar esta solução em um projeto hoje mesmo e veja como ela 
 - **Comprar:** Adquira licenças diretamente através de [Site de compras da Aspose](https://purchase.aspose.com/buy).
 - **Teste gratuito:** Comece com uma licença de teste em [Página de teste gratuito do Aspose](https://releases.aspose.com/imaging/java/).
 - **Licença temporária:** Obtenha uma avaliação estendida de [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

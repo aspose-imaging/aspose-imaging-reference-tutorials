@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG-beeldverwerking in Java onder de knie krijgen met Aspose.Imaging
 
 ## Invoering
@@ -205,11 +200,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossingen vandaag
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/imaging/14)
 
 Met deze uitgebreide handleiding bent u nu klaar om PNG-beeldverwerking in Java onder de knie te krijgen met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

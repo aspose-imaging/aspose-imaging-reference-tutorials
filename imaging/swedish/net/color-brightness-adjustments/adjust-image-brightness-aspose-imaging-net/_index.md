@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Justera bildens ljusstyrka med Aspose.Imaging för .NET
 
 **Introduktion**
@@ -175,11 +170,3 @@ A: Även om det är tekniskt möjligt kan extrema justeringar försämra bildkva
 - **Supportforum**: [Aspose.Imaging-gemenskapen](https://forum.aspose.com/c/imaging/14)
 
 Den här guiden bör fungera som en omfattande resurs för att bemästra ljusstyrkejusteringar med Aspose.Imaging för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /th/java/color-brightness-adjustments/aspose-imaging-java-image-color-manag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการสีของภาพหลักด้วย Aspose.Imaging Java
 
 ## บทนำ
@@ -302,10 +298,3 @@ A: Use parallel streams, recycle `Image` objects with try‑with‑resources, an
 - [วิธีใช้ Aspose.Imaging: โหลดและตั้งค่า ICC Profiles ใน Java](/imaging/java/color-brightness-adjustments/master-image-processing-aspose-imaging-java-icc-profiles/)
 - [ไลบรารีแปลงภาพ Java – แปลง JPEG เป็น CMYK/YCCK และบันทึกเป็น PNG ด้วย Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [การจัดการภาพ Aspose Imaging Java](/imaging/java/batch-processing-multi-threading/aspose-imaging-java-image-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

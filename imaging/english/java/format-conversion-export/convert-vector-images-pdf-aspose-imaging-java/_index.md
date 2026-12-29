@@ -60,11 +60,6 @@ schemas:
       increasing the JVM heap only when necessary.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Convert Vector Images to PDF Using Aspose.Imaging for Java
 
 ## Introduction
@@ -309,12 +304,3 @@ A: Process pages individually, dispose of `Image` objects promptly, and consider
 - [Convert Vector Images to PDF with Aspose.Imaging for Java&#58; A Complete Guide](/imaging/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-java/)
 - [Master Page Rasterization with Aspose.Imaging in Java&#58; Vector Graphics Guide](/imaging/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/)
 - [Convert Raster Images to PDF with Aspose.Imaging for Java](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

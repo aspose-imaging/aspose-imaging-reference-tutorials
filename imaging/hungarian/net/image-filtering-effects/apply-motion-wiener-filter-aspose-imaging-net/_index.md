@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A Motion Wiener szűrő alkalmazása Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -155,11 +150,3 @@ Megtanultad, hogyan alkalmazd a Motion Wiener szűrőt az Aspose.Imaging for .NE
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Kezdje el a képfeldolgozás elsajátításának útját még ma az Aspose.Imaging for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

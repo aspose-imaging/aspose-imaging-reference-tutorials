@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके DICOM छवि को कैसे लोड और आकार दें
 
 ## परिचय
@@ -202,11 +197,3 @@ image.save(outputFile, new BmpOptions());
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 यह ट्यूटोरियल आपको Aspose.Imaging Java का उपयोग करके DICOM छवियों में हेरफेर करने के ज्ञान से लैस करता है, जिससे यह सुनिश्चित होता है कि आपके अनुप्रयोग कुशल और स्केलेबल दोनों हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

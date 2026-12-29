@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le chargement et la conversion d'images avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -170,11 +165,3 @@ Nous vous encourageons à essayer d'implémenter ces solutions dans vos projets.
 - **Soutien**: Obtenez de l'aide via le [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 En utilisant Aspose.Imaging pour Java, vous serez en mesure de gérer des tâches complexes de traitement d'images avec facilité et efficacité. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

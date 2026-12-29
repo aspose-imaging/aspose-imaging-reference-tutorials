@@ -65,10 +65,6 @@ url: /vi/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG động trong Java bằng giấy phép Aspose Imaging
 
 ## Giới thiệu
@@ -245,11 +241,3 @@ A: Chắc chắn—bạn có thể kết hợp nó với Spring, Apache Commons,
 - [Cách tạo gif động với Aspose.Imaging Java: Kiểm soát khung và vòng lặp](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Cách tạo TIFF đa trang với Aspose.Imaging cho Java – Hướng dẫn đầy đủ](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Xử lý TIFF đa khung trong Java bằng Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

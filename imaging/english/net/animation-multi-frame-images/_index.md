@@ -6,11 +6,6 @@ url: "/net/animation-multi-frame-images/"
 date: 2026-02-06
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Animation and Multi-frame Image Tutorials for Aspose.Imaging
 
 Creating dynamic visual content is a common requirement for modern .NET applications—whether you need eye‑catching animated PNGs (APNG), looping GIFs, or multi‑frame TIFFs. In this guide you’ll learn **how to create APNG** files with Aspose.Imaging, and you’ll also discover related techniques such as **setting GIF loop count**, **converting TIFF to APNG**, and **creating animated GIFs in .NET**. Each tutorial below walks you through a real‑world scenario with ready‑to‑run C# code, so you can start building engaging graphics right away.
@@ -36,25 +31,25 @@ Aspose.Imaging abstracts the low‑level details of image encoding, giving you a
 
 ## Available Tutorials
 
-### [Animating Graphics in .NET with Aspose.Imaging: A Complete Guide]({{< relref "animate-graphics-net-aspose-imaging-guide/_index.md" >}})
+### [Animating Graphics in .NET with Aspose.Imaging: A Complete Guide](animate-graphics-net-aspose-imaging-guide/)
 Learn how to animate graphics in your .NET applications using Aspose.Imaging. This guide covers everything from setting up scenes to implementing animations for UI/UX enhancement.
 
-### [Create animated GIFs using Aspose.Imaging .NET: a comprehensive guide]({{< relref "create-animated-gifs-aspose-imaging-net/_index.md" >}})
+### [Create animated GIFs using Aspose.Imaging .NET: a comprehensive guide](create-animated-gifs-aspose-imaging-net/)
 Learn how to create animated GIFs with Aspose.Imaging for .NET, ideal for web and desktop applications. Enhance your skills in image processing with this detailed guide.
 
-### [Create animated PNGs from single images using Aspose.Imaging for .NET]({{< relref "create-animated-png-aspose-imaging-net/_index.md" >}})
+### [Create animated PNGs from single images using Aspose.Imaging for .NET](create-animated-png-aspose-imaging-net/)
 Learn how to create animated PNGs (APNG) from a single image using Aspose.Imaging for .NET. Enhance your projects with dynamic visuals without the overhead of video files.
 
-### [Create animated PNGs from TIFF files using Aspose.Imaging for .NET]({{< relref "create-animated-png-from-tiff-aspose-imaging-net/_index.md" >}})
+### [Create animated PNGs from TIFF files using Aspose.Imaging for .NET](create-animated-png-from-tiff-aspose-imaging-net/)
 Learn how to convert multipage TIFF images into animated PNG (APNG) files using Aspose.Imaging for .NET. This guide includes installation, code examples, and performance tips.
 
-### [How to Create Multi-Frame TIFF Images with Aspose.Imaging for .NET]({{< relref "create-multi-frame-tiff-images-aspose-imaging-dotnet/_index.md" >}})
+### [How to Create Multi-Frame TIFF Images with Aspose.Imaging for .NET](create-multi-frame-tiff-images-aspose-imaging-dotnet/)
 Learn how to create multi-frame TIFF images using Aspose.Imaging in .NET. Master setting up your environment, configuring TiffOptions, resizing JPEGs, and adding frames.
 
-### [How to Load and Access Frames in WebP Images Using Aspose.Imaging .NET]({{< relref "load-access-frames-webp-images-aspose-imaging-net/_index.md" >}})
+### [How to Load and Access Frames in WebP Images Using Aspose.Imaging .NET](load-access-frames-webp-images-aspose-imaging-net/)
 Learn how to efficiently load and manipulate frames from multi-frame WebP images using Aspose.Imaging for .NET. This guide provides step-by-step instructions and best practices.
 
-### [How to Set GIF Frame Duration and Loop Count Using Aspose.Imaging for .NET]({{< relref "aspose-imaging-net-set-gif-frame-duration-loop-count/_index.md" >}})
+### [How to Set GIF Frame Duration and Loop Count Using Aspose.Imaging for .NET](aspose-imaging-net-set-gif-frame-duration-loop-count/)
 Learn how to set GIF frame duration and loop count with Aspose.Imaging for .NET. Master GIF animation control in your projects.
 
 ## How to Set GIF Loop Count Using Aspose.Imaging for .NET
@@ -126,10 +121,3 @@ A: A full commercial license removes evaluation limitations and provides priorit
 **Last Updated:** 2026-02-06  
 **Tested With:** Aspose.Imaging 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

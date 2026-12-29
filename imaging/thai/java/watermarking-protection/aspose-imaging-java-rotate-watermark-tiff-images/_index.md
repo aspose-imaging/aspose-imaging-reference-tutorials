@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการรูปภาพระดับปรมาจารย์: การใช้ Aspose.Imaging Java เพื่อหมุนและเพิ่มลายน้ำ
 
 ## การแนะนำ
@@ -261,11 +256,3 @@ A5: พิจารณาการประมวลผลภาพขนาด�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณมีทักษะในการปรับปรุงงานประมวลผลภาพของคุณโดยใช้ Aspose.Imaging สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking in Java onder de knie krijgen: afbeeldingen laden en opslaan als PDF met Aspose.Imaging
 
 ## Invoering
@@ -163,11 +158,3 @@ A5: Een geldige licentie is vereist voor ononderbroken gebruik in productieomgev
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/imaging/14)
 
 Omarm de kracht van Aspose.Imaging Java en verbeter uw beeldverwerkingsmogelijkheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

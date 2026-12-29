@@ -12,11 +12,6 @@ url: /zh-hant/java/color-brightness-adjustments/master-image-processing-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 精通影像處理：使用 Aspose.Imaging Java 載入與設定 ICC 配置檔
 
 ## 簡介
@@ -210,14 +205,6 @@ A: 不行——影像應僅包含一個與其預期輸出媒介相符的配置�
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 探索以上資源，深入了解並擴充使用 Aspose.Imaging for Java 的影像處理工具箱。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

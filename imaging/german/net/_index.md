@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vollständiges .NET-Bildverarbeitungshandbuch mit Aspose.Imaging
 
 ## Stärken Sie Ihre .NET-Anwendungen mit professioneller Bildverarbeitung
@@ -196,11 +190,3 @@ Konvertieren Sie Bilder nahtlos zwischen verschiedenen Formaten mit Aspose.Imagi
 
 ### [Speicherverwaltung und Leistung](./memory-management-performance/)
 Erstellen Sie leistungsstarke Bildverarbeitungsanwendungen mit Aspose.Imaging für .NET. Lernen Sie effiziente Speicherverwaltung, Cache-Optimierung und Leistungsüberwachungstechniken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

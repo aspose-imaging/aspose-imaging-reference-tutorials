@@ -14,11 +14,6 @@ url: /it/java/compression-optimization/advanced-jpeg-compression-java-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la compressione JPEG avanzata in Java con Aspose.Imaging
 
 ## Introduzione
@@ -220,11 +215,3 @@ R: Utilizza dimensioni di buffer personalizzate tramite `LoadOptions.setBufferSi
 **Ultimo aggiornamento:** 2026-03-15  
 **Testato con:** Aspose.Imaging 25.5 for Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

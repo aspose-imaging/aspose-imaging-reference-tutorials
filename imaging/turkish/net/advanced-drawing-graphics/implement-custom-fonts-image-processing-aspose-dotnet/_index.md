@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile Özel Yazı Tipleri Dizinleri ve Görüntü İşleme Nasıl Uygulanır
 
 ## giriiş
@@ -163,11 +158,3 @@ Artık Aspose.Imaging for .NET'i kullanarak özel yazı tipleri ayarlamayı ve g
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu eğitimin size Aspose.Imaging for .NET'i etkili bir şekilde kullanma konusunda değerli içgörüler sağladığını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان ضغط خط الأساس لملفات JPEG باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -150,11 +145,3 @@ image.Save(outputFile, new JpegOptions { CompressionType = JpegCompressionMode.B
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 سيرشدك هذا الدليل الشامل إلى الطريق الصحيح لإتقان ضغط JPEG الأساسي باستخدام Aspose.Imaging لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

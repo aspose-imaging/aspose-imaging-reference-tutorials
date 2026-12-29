@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kreslit obdélníky v souborech BMP pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -185,11 +180,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně používat Aspose
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Nyní, když máte všechny nástroje a znalosti, začněte experimentovat s Aspose.Imaging pro Javu a uvolněte svou kreativitu ve zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

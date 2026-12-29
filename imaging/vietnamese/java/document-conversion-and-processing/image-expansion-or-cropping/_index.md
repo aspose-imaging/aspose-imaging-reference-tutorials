@@ -15,12 +15,6 @@ url: /vi/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cắt Ảnh Thành Hình Chữ Nhật với Aspose.Imaging cho Java
 
 Trong thế giới kỹ thuật số ngày nay, việc biết **cách cắt ảnh** nhanh chóng và đáng tin cậy là một yêu cầu cốt lõi cho bất kỳ quy trình xử lý ảnh dựa trên Java nào. Cho dù bạn đang cắt bớt các ảnh do người dùng tải lên cho một dịch vụ web, tạo các thumbnail đồng nhất cho danh mục thương mại điện tử, hay chuẩn bị tài nguyên cho chiến dịch marketing, Aspose.Imaging cho Java cung cấp một API sạch sẽ, hiệu suất cao để thực hiện công việc. Trong hướng dẫn này, chúng tôi sẽ trình bày cách cắt một hình chữ nhật từ ảnh và mở rộng canvas ảnh — hoàn hảo cho bất kỳ ai muốn thành thạo các kỹ thuật xử lý ảnh bằng Java.
@@ -136,11 +130,3 @@ Bạn đã học được **cách cắt ảnh** thành hình chữ nhật và th
 **Cập nhật lần cuối:** 2026-05-03  
 **Kiểm tra với:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

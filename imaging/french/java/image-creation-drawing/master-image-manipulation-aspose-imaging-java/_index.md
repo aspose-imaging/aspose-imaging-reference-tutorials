@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation d'images en Java avec Aspose.Imaging
 
 **Introduction**
@@ -210,11 +205,3 @@ Félicitations ! Vous avez appris à charger, manipuler et enregistrer des imag
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Commencez dès aujourd’hui à implémenter ces puissantes techniques de manipulation d’images dans vos projets Java avec Aspose.Imaging !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

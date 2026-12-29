@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 활용한 이미지 조작 마스터링: EMF 로드, 자르기, PNG로 변환
 
 ## 소개
@@ -212,11 +207,3 @@ Aspose.Imaging을 사용할 때 다음 팁을 고려하세요.
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging Java의 힘을 오늘부터 활용해 이미지 처리 역량을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

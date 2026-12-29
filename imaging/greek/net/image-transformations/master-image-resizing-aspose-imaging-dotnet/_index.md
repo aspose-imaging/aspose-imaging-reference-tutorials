@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την αλλαγή μεγέθους εικόνας σε .NET με το Aspose.Imaging: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ image.Save(outputDir);
 - **Υποστήριξη**: https://forum.aspose.com/c/imaging/14
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε την επεξεργασία εικόνας με το Aspose.Imaging σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

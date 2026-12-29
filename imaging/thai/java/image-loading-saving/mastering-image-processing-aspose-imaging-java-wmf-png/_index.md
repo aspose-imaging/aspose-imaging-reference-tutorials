@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพด้วย Aspose.Imaging Java: โหลดและแปลง WMF เป็น PNG
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ A5: ใช้ประโยชน์จากหลากหลายวิธ�
 - **สนับสนุน**: สำหรับคำถามหรือความช่วยเหลือ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/imaging/10).
 
 เริ่มต้นการเดินทางการประมวลผลภาพของคุณวันนี้และปลดล็อกศักยภาพทั้งหมดของ Aspose.Imaging ใน Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Τίτλος: Mastering Aspose.Imaging Java: Φόρτωση και περικοπή εικόνων χωρίς κόπο
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ image.crop(new Rectangle(92, 179, 260, 197));
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Ξεκινήστε με μια δοκιμαστική περίοδο ή ζητήστε μια προσωρινή άδεια χρήσης στη διεύθυνση [Δοκιμές Άσπο](https://releases.aspose.com/imaging/java/) και [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να αντιμετωπίσετε εύκολα τις προκλήσεις επεξεργασίας εικόνας χρησιμοποιώντας το Aspose.Imaging για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

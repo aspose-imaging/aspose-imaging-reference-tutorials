@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lật hình ảnh DICOM với Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -107,11 +101,3 @@ A4: Có, bạn có thể nhận phiên bản dùng thử miễn phí của Aspos
 
 ### Câu hỏi 5: Aspose.Imaging for .NET còn cung cấp những tính năng chỉnh sửa hình ảnh nào khác?
 A5: Aspose.Imaging for .NET cung cấp nhiều tính năng, bao gồm thay đổi kích thước, cắt, lọc và nhiều tính năng khác. Bạn có thể khám phá đầy đủ các khả năng của thư viện trong tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

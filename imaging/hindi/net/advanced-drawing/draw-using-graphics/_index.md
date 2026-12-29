@@ -11,12 +11,6 @@ url: /hi/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET के साथ ग्राफ़िक्स कैसे ड्रॉ करें
 
 इमेज प्रोसेसिंग और मैनीपुलेशन की दुनिया में, Aspose.Imaging for .NET का उपयोग करके **ग्राफ़िक्स कैसे ड्रॉ करें** अक्सर .NET डेवलपर्स के बीच पूछे जाने वाला प्रश्न है। यह ट्यूटोरियल आपको बिटमैप बनाने, इमेज विकल्प सेट करने, इमेज सतह को साफ़ करने, लीनियर ग्रेडिएंट लागू करने, और C# में शैप्स ड्रॉ करने की प्रक्रिया से परिचित कराता है। अंत तक, आपके पास एक ठोस, हैंड‑ऑन उदाहरण होगा जिसे आप अपने प्रोजेक्ट्स में अनुकूलित कर सकते हैं।
@@ -149,14 +143,6 @@ A: Aspose.Imaging for .NET इमेज क्रिएशन, एडिटि�
 अब आपके पास एक पूर्ण, प्रोडक्शन‑रेडी उदाहरण है जो **Aspose.Imaging for .NET के साथ ग्राफ़िक्स कैसे ड्रॉ करें** को दर्शाता है। इमेज विकल्प सेट करके, सतह को साफ़ करके, लीनियर ग्रेडिएंट लागू करके, और शैप्स ड्रॉ करके आप साधारण डायग्राम से लेकर जटिल, प्रोग्रामेटिकली जेनरेटेड आर्टवर्क तक कुछ भी बना सकते हैं। यदि आपको कोई चुनौती मिलती है, तो Aspose कम्युनिटी मदद के लिए एक बेहतरीन जगह है।
 
 यदि आप किसी समस्या का सामना करते हैं या प्रश्न हैं, तो सहायता के लिए [Aspose.Imaging support forum](https://forum.aspose.com/) पर जाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

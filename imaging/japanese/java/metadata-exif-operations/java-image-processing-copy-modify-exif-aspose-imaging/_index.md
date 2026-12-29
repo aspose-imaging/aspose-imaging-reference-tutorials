@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java画像処理をマスターする：Aspose.ImagingによるEXIFデータのコピーと変更
 
 ## 導入
@@ -208,11 +203,3 @@ Aspose.Imaging for Javaを使用してJPEG画像をコピーおよび変更す�
 - **無料トライアルと一時ライセンス**： [Asposeを使い始める](https://releases.aspose.com/imaging/java/)
 
 今すぐ Aspose.Imaging を使用して Java 画像処理を習得する旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

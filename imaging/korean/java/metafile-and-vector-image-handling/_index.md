@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메타파일 및 벡터 이미지 처리
 
 ## 소개
@@ -63,11 +57,3 @@ Aspose.Imaging for Java를 사용하여 이미지를 PDF로 변환하는 방법�
 Aspose.Imaging for Java를 사용하여 SVG를 EMF로 변환하는 방법을 알아보세요. 이미지 품질과 확장성을 손쉽게 유지하세요.
 ### [이미지의 루트 속성 동기화](./synchronize-root-property-in-images/)
 Aspose.Imaging for Java를 사용하여 이미지의 루트 속성을 동기화하는 방법을 알아보세요. 이 단계별 가이드를 통해 스레드로부터 안전한 이미지 처리를 보장하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

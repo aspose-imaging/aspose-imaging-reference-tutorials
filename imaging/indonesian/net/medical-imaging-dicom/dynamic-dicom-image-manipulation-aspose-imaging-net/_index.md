@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulasi Gambar DICOM Dinamis dengan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -220,11 +215,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan teknik
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Panduan ini akan membantu Anda memulai menggambar dan memanipulasi gambar DICOM menggunakan Aspose.Imaging untuk .NET, menyediakan dasar untuk membangun aplikasi pemrosesan gambar yang lebih kompleks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

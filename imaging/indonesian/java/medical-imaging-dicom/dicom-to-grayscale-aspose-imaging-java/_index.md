@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Gambar DICOM ke Skala Abu-abu menggunakan Aspose.Imaging Java
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Untuk bacaan lebih lanjut dan dukungan:
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda dengan Aspose.Imaging Java dan jelajahi potensi luas pemrosesan gambar di Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare un'immagine utilizzando Aspose.Imaging Java: una guida passo passo
 
 ## Introduzione
@@ -178,11 +173,3 @@ Vi invitiamo a provare a implementare questa soluzione ed esplorare le funzional
 - **Scaricamento**: Ottieni l'ultima libreria Aspose.Imaging da [Rilasci di Aspose](https://releases.aspose.com/imaging/java/).
 - **Acquisto e prova gratuita**: Scopri di più sull'acquisizione di una licenza su [pagina di acquisto](https://purchase.aspose.com/buy) oppure inizia con una prova gratuita.
 - **Supporto**: Per domande, vai a [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

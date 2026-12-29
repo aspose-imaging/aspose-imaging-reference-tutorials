@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de masquage et de transparence d'images Java pour Aspose.Imaging
 
 Nos tutoriels sur le masquage et la transparence d'images vous expliquent comment mettre en œuvre des techniques avancées de sélection et de masquage avec Aspose.Imaging en Java. Ces guides pratiques expliquent comment créer des masques automatiques et manuels, implémenter des outils de sélection par baguette magique, utiliser les canaux alpha et appliquer des effets de transparence. Chaque tutoriel inclut des exemples de code Java détaillés pour des scénarios de masquage courants, vous aidant à créer des applications de retouche d'images sophistiquées avec des fonctionnalités de sélection de niveau professionnel.
@@ -36,11 +31,3 @@ Apprenez à supprimer facilement l'arrière-plan d'une image en Java grâce à l
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके DICOM छवियों पर थ्रेशोल्ड डिथरिंग कैसे लागू करें
 
 ## परिचय
@@ -157,11 +152,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 यह व्यापक गाइड आपको .NET के लिए Aspose.Imaging का उपयोग करके DICOM छवियों पर थ्रेशोल्ड डिथरिंग लागू करने के लिए आवश्यक सभी चीजों से लैस करता है, जिससे आपकी छवि प्रसंस्करण क्षमताएं बढ़ जाती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

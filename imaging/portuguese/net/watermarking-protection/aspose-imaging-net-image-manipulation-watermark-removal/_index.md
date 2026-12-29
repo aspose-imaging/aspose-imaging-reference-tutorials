@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Imaging .NET: Um guia completo para manipulação de imagens e remoção de marcas d'água
 
 ## Introdução
@@ -170,11 +165,3 @@ Como próximos passos, considere experimentar outros recursos avançados do Aspo
 - **Fórum de Suporte**: [Fazer perguntas](https://forum.aspose.com/c/imaging/14)
 
 Ao explorar esses recursos, você terá uma base sólida para dominar o Aspose.Imaging e seus recursos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

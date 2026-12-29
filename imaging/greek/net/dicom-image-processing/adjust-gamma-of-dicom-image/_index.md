@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση γάμμα εικόνας DICOM με το Aspose.Imaging για .NET
 
 Όταν εργάζεστε με ιατρικές εικόνες, συχνά απαιτούνται ακριβείς προσαρμογές για τη βελτίωση της ποιότητας και της ευκρίνειάς τους. Το Aspose.Imaging για .NET είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να χειρίζεστε διάφορες μορφές εικόνας, συμπεριλαμβανομένου του DICOM (Digital Imaging and Communications in Medicine). Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία προσαρμογής του γάμμα μιας εικόνας DICOM χρησιμοποιώντας το Aspose.Imaging για .NET.
@@ -106,11 +100,3 @@ A4: Το Aspose.Imaging για .NET προσφέρει ένα ευρύ φάσμ�
 ### Ε5: Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Imaging για .NET;
 
 A5: Για τεχνική βοήθεια και υποστήριξη από την κοινότητα, μπορείτε να επισκεφθείτε την ιστοσελίδα [Φόρουμ Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

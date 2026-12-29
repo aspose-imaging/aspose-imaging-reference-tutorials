@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء ملفات PSD مفهرسة باستخدام Aspose.Imaging لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -153,11 +148,3 @@ using (var psd = Image.Create(createOptions, 500, 500))
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك في التصوير مع Aspose.Imaging اليوم، واكتشف إمكانيات جديدة في معالجة الصور الرقمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

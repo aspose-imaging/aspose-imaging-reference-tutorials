@@ -78,10 +78,6 @@ url: /vi/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tiff đa trang và gif động java – Hướng dẫn hoạt ảnh Aspose.Imaging
 
 Nếu bạn đang muốn **create animated GIF Java** dự án—hoặc cần **create multi page tiff** tệp cho việc báo cáo, lưu trữ, hoặc xử lý ảnh hàng loạt—hướng dẫn này sẽ đáp ứng nhu cầu của bạn. Chúng tôi sẽ đi qua các khái niệm thiết yếu, giải thích lý do tại sao Aspose.Imaging là thư viện hàng đầu cho hoạt ảnh Java và xử lý ảnh đa khung, và chỉ dẫn bạn tới các bài hướng dẫn thực hành thể hiện mọi thứ từ việc điều khiển khung GIF đến việc tạo TIFF đa trang.
@@ -148,13 +144,13 @@ Nếu bạn đang thắc mắc cách tạo hoạt ảnh GIF từ đầu, hãy l�
 5. **Save** hoạt ảnh vào đĩa hoặc luồng đầu ra.
 
 ## Tài nguyên bổ sung
-- [Chỉnh sửa GIF nâng cao trong java với Aspose.Imaging: điều khiển khung và vòng lặp]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [Chuyển đổi TIFF sang khung BMP bằng Aspose.Imaging trong Java]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Tạo Animated GIF từ các khung với Aspose.Imaging cho Java (Hướng dẫn)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Tạo pNG động trong java với Aspose.Imaging: hướng dẫn toàn diện]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Tạo Multi‑Page TIFF với Aspose.Imaging cho Java: Hướng dẫn đầy đủ]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Tạo pNG động trong java với Aspose.Imaging: hướng dẫn dành cho nhà phát triển]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Xử lý Multi‑frame TIFF hiệu quả trong Java với Aspose.Imaging]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Chỉnh sửa GIF nâng cao trong java với Aspose.Imaging: điều khiển khung và vòng lặp](./gif-manipulation-java-aspose-imaging-guide/)
+- [Chuyển đổi TIFF sang khung BMP bằng Aspose.Imaging trong Java](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Tạo Animated GIF từ các khung với Aspose.Imaging cho Java (Hướng dẫn)](./create-gif-from-frames-aspose-imaging-java/)
+- [Tạo pNG động trong java với Aspose.Imaging: hướng dẫn toàn diện](./aspose-imaging-java-animated-png-guide/)
+- [Tạo Multi‑Page TIFF với Aspose.Imaging cho Java: Hướng dẫn đầy đủ](./create-multi-page-tiff-aspose-imaging-java/)
+- [Tạo pNG động trong java với Aspose.Imaging: hướng dẫn dành cho nhà phát triển](./create-animated-png-aspose-imaging-java-guide/)
+- [Xử lý Multi‑frame TIFF hiệu quả trong Java với Aspose.Imaging](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Tài liệu Aspose.Imaging cho Java](https://docs.aspose.com/imaging/java/)
 - [Tham chiếu API Aspose.Imaging cho Java](https://reference.aspose.com/imaging/java/)
 - [Tải xuống Aspose.Imaging cho Java](https://releases.aspose.com/imaging/java/)
@@ -194,11 +190,3 @@ A: Có, bạn có thể lưu vào `OutputStream` để tránh tải toàn bộ t
 - [Chuyển đổi Multi Page TIFF sang BMP bằng Aspose.Imaging cho Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Tách các khung Multi Page TIFF với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java Multi Page Tiff nén Ccittfax3 Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

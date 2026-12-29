@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de protection et de filigrane d'images Java pour Aspose.Imaging
 
 Maîtrisez les techniques de protection des images grâce à nos tutoriels de tatouage Aspose.Imaging pour développeurs Java. Ces guides pas à pas expliquent comment ajouter des filigranes de texte et d'image, implémenter un tatouage diagonal, créer des signatures de protection et appliquer diverses stratégies de tatouage. Chaque tutoriel fournit des exemples de code Java fonctionnels pour des scénarios de protection courants, vous aidant à créer des applications capables de sécuriser efficacement le contenu et de valoriser l'image de marque tout en préservant la qualité visuelle.
@@ -30,11 +25,3 @@ Apprenez à créer des filigranes textuels efficaces en Java avec Aspose.Imaging
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

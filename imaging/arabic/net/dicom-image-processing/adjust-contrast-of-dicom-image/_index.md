@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط تباين صور DICOM باستخدام Aspose.Imaging لـ .NET
 
 في عالم التصوير الطبي، يُعدّ التحكم الدقيق بجودة الصورة أمرًا بالغ الأهمية. يوفر Aspose.Imaging for .NET حلاً فعّالاً لمعالجة صور DICOM بسهولة. في هذا البرنامج التعليمي المُفصّل، سنشرح لك عملية ضبط تباين صورة DICOM باستخدام Aspose.Imaging for .NET. صُمّم هذا البرنامج التعليمي لمن يرغبون في تحسين وضوح الصور الطبية لأغراض التشخيص أو البحث. 
@@ -120,11 +114,3 @@ A3: Aspose.Imaging for .NET هي مكتبة تجارية، ولكن يمكنك �
 ### س5: هل يمكنني استخدام Aspose.Imaging لـ .NET لمعالجة الصور غير الطبية؟
 
 ج٥: بالتأكيد! مع أن Aspose.Imaging متعدد الاستخدامات لمعالجة الصور الطبية، إلا أنه يمكن استخدامه أيضًا لمهام معالجة الصور العامة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

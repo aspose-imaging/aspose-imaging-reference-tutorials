@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Processing med Aspose.Imaging Java: Konfigurera BMP-alternativ och rita former
 
 ## Introduktion
@@ -217,11 +212,3 @@ A: Absolut. Den hanterar effektivt olika bildformat, inklusive högupplösta BMP
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Nu när du är utrustad med denna kunskap kan du börja implementera dessa funktioner i dina Java-applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

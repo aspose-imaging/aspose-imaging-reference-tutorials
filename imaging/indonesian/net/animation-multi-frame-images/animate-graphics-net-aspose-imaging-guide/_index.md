@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animasi Grafik di .NET dengan Aspose.Imaging: Panduan Lengkap
 
 ## Perkenalan
@@ -195,11 +190,3 @@ Anda telah mempelajari cara membuat grafik animasi menggunakan Aspose.Imaging un
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda kini siap membuat grafik animasi dinamis dalam aplikasi .NET Anda dengan Aspose.Imaging. Jelajahi dan berinovasi dengan memadukan teknik-teknik ini ke dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

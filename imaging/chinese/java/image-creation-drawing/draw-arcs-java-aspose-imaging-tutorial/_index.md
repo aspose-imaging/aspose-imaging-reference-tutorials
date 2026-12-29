@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 标题：使用 Aspose.Imaging Java 掌握绘制弧线
 
 ## 介绍
@@ -185,11 +180,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 欢迎深入研究这些资源，获取更多详细信息和支持。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

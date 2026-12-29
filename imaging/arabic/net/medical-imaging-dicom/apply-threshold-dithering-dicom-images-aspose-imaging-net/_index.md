@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تطبيق تقنية Dithering العتبة على صور DICOM باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -157,11 +152,3 @@ image.Save(outputDir + "/DitheringForDICOMImage_out.bmp", new BmpOptions());
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 يزودك هذا الدليل الشامل بكل ما تحتاجه لتطبيق تقنية dithering العتبة على صور DICOM باستخدام Aspose.Imaging لـ .NET، مما يعزز قدرات معالجة الصور لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

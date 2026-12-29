@@ -7,12 +7,6 @@ weight: 11
 url: /java/metafile-and-vector-image-handling/bmp-header-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP Header Support with Aspose.Imaging for Java
 
 ## Introduction
@@ -107,11 +101,3 @@ A4: Aspose.Imaging supports various image formats, including JPEG, TIFF, GIF, an
 ### Q5: How do I obtain a temporary license for Aspose.Imaging?
 
 A5: You can get a temporary license for testing and development purposes from [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

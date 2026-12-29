@@ -80,10 +80,6 @@ url: /pl/java/format-specific-operations/create-multi-page-tiff-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wielostronicowy TIFF przy użyciu Aspose.Imaging dla Javy
 
 ## Wprowadzenie
@@ -218,14 +214,6 @@ W razie potrzeby odwiedź [Aspose Support Forum](https://forum.aspose.com/c/imag
 **Testowano z:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -279,11 +267,3 @@ try (Image multipageImage = Image.create(images.toArray(new Image[0]), true)) {
 - [Utwórz wielostronicowy TIFF z kompresją CCITTFAX3 w Javie przy użyciu Aspose.Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
 - [Podziel ramki wielostronicowego TIFF przy użyciu Aspose.Imaging dla Javy](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Konwertuj wielostronicowy TIFF na BMP przy użyciu Aspose.Imaging dla Javy](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

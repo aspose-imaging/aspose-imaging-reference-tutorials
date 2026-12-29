@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java elsajátítása: JPEG képek betöltése, automatikus forgatása és mentése
 
 ## Bevezetés
@@ -187,11 +182,3 @@ Készen állsz a következő kihívásra? Alkalmazd ezeket a technikákat, és n
 - **Támogatás**Csatlakozzon a közösségi fórumhoz segítségért a következő címen: [Aspose Fórum](https://forum.aspose.com/c/imaging/14). 
 
 Ezzel az átfogó útmutatóval felkészülhetsz a JPEG képfeldolgozásra az Aspose.Imaging for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding: GIF naar JPEG converteren met grijstinten en progressieve compressie met Aspose.Imaging .NET
 
 ## Invoering
@@ -156,11 +151,3 @@ A: Ja, het is ontworpen om te werken met verschillende .NET Frameworks en Core-v
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/imaging/14)
 
 Door het conversieproces met Aspose.Imaging onder de knie te krijgen, bent u in staat om complexe beeldverwerkingstaken efficiënt uit te voeren in uw .NET-applicaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

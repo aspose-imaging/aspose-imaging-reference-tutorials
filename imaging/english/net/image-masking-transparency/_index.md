@@ -5,11 +5,6 @@ weight: 7
 url: "/net/image-masking-transparency/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Image Masking and Transparency Tutorials for Aspose.Imaging
 
 Our image masking and transparency tutorials show you how to implement advanced selection and masking techniques using Aspose.Imaging in .NET. These practical guides demonstrate how to create automatic and manual masks, implement magic wand selection tools, work with alpha channels, and apply transparency effects. Each tutorial includes detailed C# code examples for common masking scenarios, helping you build sophisticated image editing applications with professional-grade selection capabilities.
@@ -45,11 +40,3 @@ Learn how to set transparency in raster images with Aspose.Imaging for .NET. Thi
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

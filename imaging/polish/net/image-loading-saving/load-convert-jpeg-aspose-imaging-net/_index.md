@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować i przekonwertować obraz JPEG za pomocą Aspose.Imaging .NET
 
 ## Wstęp
@@ -162,11 +157,3 @@ Gotowy, aby to wypróbować? Pobierz i przetestuj rozwiązanie w swoich projekta
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Zapraszamy do zapoznania się z tymi zasobami, aby uzyskać bardziej szczegółowe informacje i wsparcie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

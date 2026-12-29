@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van Aspose.Imaging voor TIFF-herstel in .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -199,11 +194,3 @@ Om je vaardigheden met Aspose.Imaging verder te verbeteren, kun je extra functie
    - Hoewel Aspose.Imaging krachtig is, kan de effectiviteit ervan variëren afhankelijk van de omvang en aard van de corruptie.
 3. **Is er een licentie vereist om Aspose.Imaging te gebruiken?**
    - Voor niet-evaluatiefuncties is een proeflicentie of volledige aankoop vereist.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

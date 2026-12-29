@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Gambar dengan Sumber Font Kustom Menggunakan Aspose.Imaging Java
 
 ## Perkenalan
@@ -196,11 +191,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Imaging yang lebih 
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/imaging/java/)
 
 Kami harap panduan ini informatif dan bermanfaat. Jika Anda memiliki pertanyaan lebih lanjut, jangan ragu untuk menghubungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

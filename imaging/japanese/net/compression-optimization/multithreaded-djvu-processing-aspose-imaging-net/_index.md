@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET によるマルチスレッド DJVU 画像処理の習得
 
 ## 導入
@@ -192,11 +187,3 @@ Aspose.Imaging .NET でマルチスレッド DJVU 処理を実装することで
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14) 
 
 Aspose.Imaging を使用して効率的な画像処理への道を歩み、.NET でのマルチスレッド DJVU 画像処理の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Imaging ile APS'yi PSD'ye dönüştürün
 
 Vektör özelliklerini koruyarak APS dosyalarını zahmetsizce PSD formatına dönüştürmek mi istiyorsunuz? Aspose.Imaging for .NET işinizi kolaylaştırmak için burada. Bu adım adım kılavuzda, bu dönüşümü nasıl başaracağınızı göstereceğiz. 
@@ -110,12 +104,3 @@ A4: Şu anda Aspose.Imaging, doku fırçaları olmayan çok karmaşık olmayan �
 ### S5: Aspose.Imaging for .NET ile ilgili desteği nereden alabilirim veya sorularımı nereden sorabilirim?
 
 A5: Herhangi bir sorunuz varsa veya desteğe ihtiyacınız varsa, şu adresi ziyaret edebilirsiniz: [Aspose.Görüntüleme forumları](https://forum.aspose.com/) yardım için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

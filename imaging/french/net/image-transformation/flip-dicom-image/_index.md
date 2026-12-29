@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retourner des images DICOM avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -107,11 +101,3 @@ A4 : Oui, vous pouvez obtenir une version d’essai gratuite d’Aspose.Imaging
 
 ### Q5 : Quelles autres fonctionnalités de manipulation d’images Aspose.Imaging pour .NET propose-t-il ?
 A5 : Aspose.Imaging pour .NET offre un large éventail de fonctionnalités, notamment le redimensionnement, le recadrage, le filtrage et bien plus encore. Vous pouvez explorer toutes les fonctionnalités de la bibliothèque dans la documentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

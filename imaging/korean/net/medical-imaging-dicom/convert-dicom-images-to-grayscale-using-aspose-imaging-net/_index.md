@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 의료 영상용 DICOM 이미지를 회색조로 변환하는 방법 가이드
 
 .NET의 강력한 Aspose.Imaging 라이브러리를 사용하여 DICOM 이미지를 회색조로 변환하는 방법에 대한 자세한 튜토리얼에 오신 것을 환영합니다. 이 가이드는 대규모 데이터 세트를 처리하거나 의료 애플리케이션에 이미지 처리를 통합하는 등 의료 영상 데이터와 관련된 일반적인 과제를 해결하는 데 도움을 드립니다.
@@ -151,11 +146,3 @@ Aspose.Imaging의 추가 기능을 살펴보거나 다른 이미지 처리 기�
 - [무료 체험](https://releases.aspose.com/imaging/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

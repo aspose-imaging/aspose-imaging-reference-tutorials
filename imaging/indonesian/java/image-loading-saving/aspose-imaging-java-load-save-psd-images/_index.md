@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Gambar sebagai PSD Menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -196,11 +191,3 @@ Siap menerapkan solusi hebat ini? Pelajari Aspose.Imaging untuk Java hari ini!
 - **Forum Dukungan:** [Dapatkan bantuan dari komunitas](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengintegrasikan kemampuan pemrosesan gambar yang canggih ke dalam aplikasi Java Anda menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

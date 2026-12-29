@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل ورسم صورة نقطية على لوحة EMF باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -194,11 +189,3 @@ try (EmfImage resultImage = graphics.endRecording()) {
 - **يدعم**: https://forum.aspose.com/c/imaging/14
 
 نأمل أن تجدوا هذا الدليل مفيدًا لمشاريعكم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

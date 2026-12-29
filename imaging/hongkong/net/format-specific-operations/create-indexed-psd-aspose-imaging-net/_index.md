@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 建立索引 PSD 檔案：逐步指南
 
 ## 介紹
@@ -153,11 +148,3 @@ using (var psd = Image.Create(createOptions, 500, 500))
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/imaging/14)
 
 立即與 Aspose.Imaging 一起踏上您的成像之旅，開啟數位影像處理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

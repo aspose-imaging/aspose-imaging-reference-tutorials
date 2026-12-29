@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 翻轉 DICOM 影像
 
 ## 介紹
@@ -107,11 +101,3 @@ A4：是的，您可以從以下位置取得 Aspose.Imaging for .NET 的免費�
 
 ### 問題5：Aspose.Imaging for .NET 還提供哪些其他影像處理功能？
 A5：Aspose.Imaging for .NET 提供了豐富的功能，包括調整大小、裁剪、過濾等等。您可以在文件中探索該庫的全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

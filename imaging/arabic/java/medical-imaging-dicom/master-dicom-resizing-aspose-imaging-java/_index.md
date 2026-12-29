@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # العنوان: إتقان تغيير حجم صور DICOM باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -183,11 +178,3 @@ image.save(outputFile, new BmpOptions());
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 من خلال اتباع هذا الدليل الشامل، يجب أن تكون الآن مجهزًا لإدارة مهام معالجة صور DICOM بكفاءة باستخدام Aspose.Imaging for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

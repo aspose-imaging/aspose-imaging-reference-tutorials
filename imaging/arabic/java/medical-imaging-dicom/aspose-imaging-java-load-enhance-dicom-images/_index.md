@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging Java: تحميل صور DICOM وتحسينها
 
 ## مقدمة
@@ -206,11 +201,3 @@ try (FileInputStream fis = new FileInputStream(file)) {
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 بفضل هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا لتحسين تطبيقات جافا لديك باستخدام إمكانيات معالجة صور فعّالة باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

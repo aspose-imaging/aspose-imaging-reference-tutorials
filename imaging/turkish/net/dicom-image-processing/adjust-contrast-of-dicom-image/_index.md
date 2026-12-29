@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Imaging ile DICOM Görüntü Kontrast Ayarlaması
 
 Tıbbi görüntüleme dünyasında, görüntü kalitesi üzerinde hassas kontrol çok önemlidir. Aspose.Imaging for .NET, DICOM görüntülerini kolaylıkla düzenlemek için güçlü bir çözüm sunar. Bu adım adım eğitimde, Aspose.Imaging for .NET kullanarak bir DICOM görüntüsünün kontrastını ayarlama sürecinde size yol göstereceğiz. Bu eğitim, teşhis veya araştırma amaçları için tıbbi görüntülerin görünürlüğünü artırmak isteyenler için tasarlanmıştır. 
@@ -120,11 +114,3 @@ C4: Evet, Aspose.Imaging for .NET yeniden boyutlandırma, kırpma ve filtreleme 
 ### S5: Tıbbi olmayan görüntü işleme için Aspose.Imaging for .NET'i kullanabilir miyim?
 
 C5: Kesinlikle! Aspose.Imaging tıbbi görüntü işleme için çok yönlü olsa da genel görüntü işleme görevleri için de kullanılabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

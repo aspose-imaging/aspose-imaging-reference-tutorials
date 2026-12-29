@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Menggambar String dengan Penyelarasan Berbeda Menggunakan Aspose.Imaging Java
 
 ## Perkenalan
@@ -207,11 +202,3 @@ Kini Anda memiliki pengetahuan untuk menggambar string dengan perataan berbeda p
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Jelajahi sumber daya ini untuk meningkatkan pemahaman dan kemampuan Anda dengan Aspose.Imaging untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

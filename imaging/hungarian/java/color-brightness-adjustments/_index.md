@@ -12,11 +12,6 @@ url: /hu/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan változtassuk meg a PNG háttérszínt és állítsuk be a fényerőt az Aspose.Imaging Java-val
 
 Fedezze fel, hogyan javíthatja a képek minőségét a szín- és fényerő-beállításokkal a részletes Aspose.Imaging Java oktatóanyagaink segítségével. Ebben az útmutatóban **megváltoztatja a PNG háttérszínét**, miközben megtanulja a fényerő, kontraszt és gamma értékek programozott módosítását. Minden oktatóanyag gyakorlati Java kódrészleteket nyújt a gyakori javítási forgatókönyvekhez, segítve, hogy hatékonyabb alkalmazásokat építsen, amelyek javítják a képminőséget és a vizuális megjelenést.
@@ -85,11 +80,3 @@ V: A könyvtár a Java 8 és újabb verziókat támogatja.
 **Utolsó frissítés:** 2026-04-22  
 **Tesztelve:** Aspose.Imaging for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

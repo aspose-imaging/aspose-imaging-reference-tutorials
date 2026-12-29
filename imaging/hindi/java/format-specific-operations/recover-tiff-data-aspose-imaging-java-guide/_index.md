@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ Java TIFF डेटा रिकवरी को क्रियान्वित करना: एक व्यापक गाइड
 
 ## परिचय
@@ -239,11 +234,3 @@ TIFF डेटा रिकवरी के साथ काम करते स
 - **सहायता**: https://forum.aspose.com/c/imaging/14
 
 आज ही Aspose.Imaging for Java के साथ TIFF इमेज रिकवरी में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

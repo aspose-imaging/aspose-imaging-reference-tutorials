@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging ile Tam .NET Görüntü İşleme Kılavuzu
 
 ## .NET Uygulamalarınızı Profesyonel Görüntü İşleme ile Güçlendirin
@@ -196,11 +190,3 @@ Aspose.Imaging for .NET ile görüntüleri çeşitli formatlar arasında sorunsu
 
 ### [Bellek Yönetimi ve Performans](./memory-management-performance/)
 Aspose.Imaging for .NET ile yüksek performanslı görüntü işleme uygulamaları oluşturun. Verimli bellek yönetimi, önbellek optimizasyonu ve performans izleme tekniklerini öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

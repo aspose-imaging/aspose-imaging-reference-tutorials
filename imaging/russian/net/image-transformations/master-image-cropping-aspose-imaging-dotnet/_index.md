@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обрезки изображений в .NET с помощью Aspose.Imaging
 
 ## Введение
@@ -151,11 +146,3 @@ A5: Задачи включают изменение размера, преоб�
 - **Бесплатная пробная версия:** Начните с пробной версии через [здесь](https://releases.aspose.com/imaging/net/).
 - **Временная лицензия:** Запросите один для расширенного тестирования через [эта ссылка](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Присоединяйтесь к форуму сообщества по адресу [Поддержка Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений: применение фильтра Гаусса-Винера с Aspose.Imaging для Java
 
 ## Введение
@@ -185,11 +180,3 @@ A: Приобретите подписку у [Страница покупки A
 - **Лицензия на покупку:** Посещать [Покупка Aspose](https://purchase.aspose.com/buy) для вариантов лицензирования.
 - **Бесплатная пробная версия и временная лицензия:** Начните с бесплатной пробной версии или получите временную лицензию по адресу [Бесплатная пробная версия и лицензирование Aspose](https://releases.aspose.com/imaging/java/).
 - **Форум поддержки:** Взаимодействуйте с сообществом [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

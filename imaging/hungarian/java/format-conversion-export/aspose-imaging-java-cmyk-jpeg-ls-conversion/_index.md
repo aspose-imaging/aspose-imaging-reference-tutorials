@@ -15,11 +15,6 @@ url: /hu/java/format-conversion-export/aspose-imaging-java-cmyk-jpeg-ls-conversi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Title: Mesteri Aspose.Imaging Java: JPEG képek konvertálása és kezelése CMYK JPEG-LS formátumban
 
 ## Bevezetés
@@ -203,11 +198,3 @@ A: Látogassa meg a közösségi fórumot a [Aspose's Support Forum](https://for
 **Legutóbb frissítve:** 2026-03-26  
 **Tesztelve a következővel:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

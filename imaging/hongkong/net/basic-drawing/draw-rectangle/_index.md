@@ -8,12 +8,6 @@ url: /zh-hant/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立空白圖像 Aspose – 在 .NET 中繪製矩形
 
 在 .NET 應用程式中建立與操作圖像可能讓人感到困難，但使用 Aspose.Imaging 您只需幾行程式碼即可 **建立空白圖像 Aspose**，然後在其上繪製形狀。在本教學中，我們將完整說明從設定空白畫布到繪製矩形的每個步驟，讓您立即在 .NET 專案中加入圖形。
@@ -124,14 +118,6 @@ image.Save();
 
 **問：在哪裡可以找到更詳細的文件說明？**  
 **答：** 參閱完整 API 參考 [here](https://reference.aspose.com/imaging/net/) 並加入 [Aspose.Imaging forum](https://forum.aspose.com/) 社群。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 在 .NET 中製作動畫圖形：完整指南
 
 ## 介紹
@@ -195,11 +190,3 @@ public class LinearAnimation : IAnimation {
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 按照本指南，您現在就可以使用 Aspose.Imaging 在 .NET 應用程式中建立動態動畫圖形了。將這些技術融入您的專案中，探索創新！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

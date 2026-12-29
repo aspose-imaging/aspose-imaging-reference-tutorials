@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binarisatie uitvoeren met een vaste drempelwaarde op DICOM-afbeeldingen met Aspose.Imaging voor Java
 
 ## Invoering
@@ -174,11 +169,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog in uw proj
 - **Gratis proefversie en tijdelijke licentie**: Probeer het voordat u het koopt bij [Uitgaven](https://releases.aspose.com/imaging/java/) of een tijdelijke licentie verkrijgen van [Tijdelijke licenties](https://purchase.aspose.com/temporary-license/).
 
 Na het volgen van deze tutorial bent u nu in staat om binarisatie met een vaste drempelwaarde effectief te implementeren op DICOM-images met Aspose.Imaging voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

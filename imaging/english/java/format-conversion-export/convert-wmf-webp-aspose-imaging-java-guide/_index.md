@@ -66,11 +66,6 @@ schemas:
       For production, purchase a permanent **aspose imaging license**.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert WMF to Webp Using Aspose.Imaging Java: A Comprehensive Guide
 
 ## Introduction
@@ -287,17 +282,8 @@ A: A free trial is available with full API access but limited to evaluation. For
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Optimize Web Performance: Convert GIF to WebP with Aspose.Imaging Java](/imaging/java/format-conversion-export/convert-gif-to-webp-aspose-imaging-java/)
 - [Convert Images to WebP with Aspose.Imaging Java: A Step-by-Step Guide](/imaging/java/format-conversion-export/image-processing-aspose-imaging-java-webp-conversion/)
 - [Aspose.Imaging Java: Load and Save WebP Image Frames Tutorial](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

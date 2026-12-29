@@ -12,11 +12,6 @@ url: /zh-hant/java/format-conversion-export/convert-cmx-images-pdf-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 將 CMX 圖像轉換為 PDF
 
 ## 介紹
@@ -256,11 +251,3 @@ A: 請參閱官方 Aspose.Imaging 文件以及 Aspose GitHub 倉庫中的範例�
 - [免費試用](https://releases.aspose.com/imaging/java/)
 - [臨時授權](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

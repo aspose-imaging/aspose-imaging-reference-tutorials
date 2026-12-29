@@ -10,12 +10,6 @@ url: /ar/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة علامة مائية – وضع علامة مائية مائلة على الصورة (Java)
 
 إذا كنت تبحث عن **كيفية إضافة علامة مائية** إلى صورك بزاوية مائلة أنيقة، فإن Aspose.Imaging for Java يجعل العملية سهلة. في هذا الدليل خطوة‑بخطوة سنستعرض إضافة علامة مائية نصية مائلة بزاوية 45 درجة إلى صورة JPG (أو أي صيغة مدعومة). لا تحتاج إلى أن تكون خبيرًا في Java – كل جزء مشروح بلغة بسيطة حتى تتمكن من تكرار النتيجة في دقائق.
@@ -174,11 +168,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **آخر تحديث:** 2026-01-09  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

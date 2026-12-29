@@ -70,11 +70,6 @@ url: /hu/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-convers
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan tömörítsük a PNG-t JPEG-re Java-ban az Aspose.Imaging használatával
 
 ## Bevezetés
@@ -276,17 +271,8 @@ You now have a complete, production‑ready workflow for **how to compress PNG**
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hatékony PNG képfeldolgozás Aspose.Imaging for Java - Lépésről‑lépésre útmutató](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Hatékony JPEG feldolgozás Java‑ban az Aspose.Imaging‑kel: Betöltés, mentés és optimalizálás](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Hatékony képkonverzió Java‑ban az Aspose.Imaging‑kel: Teljes útmutató](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

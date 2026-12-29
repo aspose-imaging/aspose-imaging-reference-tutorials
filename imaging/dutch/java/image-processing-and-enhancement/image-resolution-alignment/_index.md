@@ -11,12 +11,6 @@ url: /nl/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java beeldresolutie – Master Image Resolution Alignment met Aspose.Imaging voor Java
 
 In het voortdurend evoluerende domein van digitale afbeeldingen is **java beeldresolutie**-uitlijning een cruciale stap om scherpe afdrukken en foutloze weergave op het scherm te bereiken. Of je nu foto's maakt, gescande documenten van vectorillustraties verwerkt, zorgt ervoor dat de horizontale en verticale DPI-waarden waardoor vervorming en homogene consistente kwaliteit voorkomen. Aspose.Imaging voor Java biedt een eenvoudige API om de DPI van een afbeelding uit te lijnen, te verifiëren en te wijzigen. In deze tutorial lopen we alles door wat je nodig hebt – van vereisten tot een compleet, uitvoerbaar codevoorbeeld – zodat je binnen enkele minuten de verwerking van java-beeldresolutie onder de knie krijgt.
@@ -147,11 +141,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u **de resolutie van Java-af
 **Laatst bijgewerkt:** 14-01-2026
 **Getest met:** Aspose.Imaging voor Java 24.12
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 이미지에 타원을 그리는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ using (FileStream stream = new FileStream("YOUR_OUTPUT_DIRECTORY\DrawingEllipse_
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 다음 프로젝트에서 이러한 기술을 구현해보고 Aspose.Imaging for .NET이 어떻게 이미지 처리 기능을 향상시킬 수 있는지 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

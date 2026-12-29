@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握图像处理：应用高斯维纳滤波器
 
 ## 介绍
@@ -215,11 +210,3 @@ if (image != null) {
 - **支持论坛**： [Aspose.Imaging 社区](https://forum.aspose.com/c/imaging/14)
 
 我们希望本指南能够帮助您利用先进的图像处理功能增强您的项目。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

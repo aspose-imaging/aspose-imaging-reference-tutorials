@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Menggambar Gambar dengan Aspose.Imaging untuk .NET
 
 Dalam tutorial ini, kita akan menjelajahi cara membuat gambar grafis yang memukau menggunakan Aspose.Imaging untuk .NET. Aspose.Imaging adalah pustaka canggih yang menyediakan berbagai fitur untuk bekerja dengan gambar dan grafik dalam aplikasi .NET. Kita akan fokus pada menggambar menggunakan kelas GraphicsPath, menguraikan setiap langkah untuk membantu Anda membuat grafik yang menarik secara visual dengan mudah.
@@ -129,11 +123,3 @@ A4: Ya, Anda dapat mencoba Aspose.Imaging untuk .NET dengan mengunduh versi uji 
 ### Q5: Bagaimana cara membeli lisensi Aspose.Imaging untuk .NET?
 
 A5: Anda dapat membeli lisensi untuk Aspose.Imaging untuk .NET dari situs web di [tautan ini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

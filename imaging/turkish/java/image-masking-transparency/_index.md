@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging için Java Görüntü Maskeleme ve Saydamlık Eğitimleri
 
 Görüntü maskeleme ve şeffaflık eğitimlerimiz, Java'da Aspose.Imaging kullanarak gelişmiş seçim ve maskeleme tekniklerini nasıl uygulayacağınızı gösterir. Bu pratik kılavuzlar, otomatik ve manuel maskelerin nasıl oluşturulacağını, sihirli değnek seçim araçlarının nasıl uygulanacağını, alfa kanallarıyla nasıl çalışılacağını ve şeffaflık efektlerinin nasıl uygulanacağını gösterir. Her eğitim, profesyonel düzeyde seçim yeteneklerine sahip karmaşık görüntü düzenleme uygulamaları oluşturmanıza yardımcı olan yaygın maskeleme senaryoları için ayrıntılı Java kod örnekleri içerir.
@@ -36,11 +31,3 @@ Java'da Aspose.Imaging'in güçlü Graph Cut yöntemi ile görüntü arka planla
 - [Aspose.Görüntüleme Forumu](https://forum.aspose.com/c/imaging)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging .NET을 사용하여 이미지 변환의 마법을 풀어보세요
-
 
 이미지 변환의 세계로 뛰어들 준비가 되셨나요? Aspose.Imaging for .NET은 의료 분야를 비롯한 다양한 분야에 맞춰 DICOM 이미지를 원활하고 효율적으로 조작할 수 있는 문을 열어줍니다. 이 포괄적인 튜토리얼에서는 DICOM 이미지 뒤집기와 회전이라는 두 가지 필수적인 이미지 변환 기술을 안내합니다. 
 
@@ -45,11 +38,3 @@ Aspose.Imaging for .NET을 사용하여 DICOM 이미지 회전을 살펴보세�
 ## 결론
 
 Aspose.Imaging for .NET은 이미지 변환 기술을 완벽하게 구현하여 의료 전문가와 개발자 모두에게 매우 유용한 도구입니다. DICOM 이미지를 뒤집거나 회전해야 하는 경우, 이 튜토리얼을 통해 이미지 조작의 세계로 완벽하게 안내해 드립니다. 지금 바로 Aspose.Imaging for .NET으로 의료 애플리케이션과 이미지 처리의 수준을 한 단계 높여 보세요. 이미지 변환의 마법을 지금 바로 경험해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

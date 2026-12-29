@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM metaadatok kezelése Java nyelven az Aspose.Imaging segítségével
 
 mai digitális egészségügyi környezetben az orvosi képek hatékony kezelése kulcsfontosságú. A DICOM (Digital Imaging and Communications in Medicine) fájlok egyre növekvő használatával a fejlesztőknek robusztus megoldásokra van szükségük ezeknek a képeknek a hatékony kezeléséhez – különösen a metaadatok megőrzése vagy kezelése terén. Ez az oktatóanyag végigvezeti Önt az Aspose.Imaging for Java használatán a DICOM metaadatok egyszerű kezeléséhez.
@@ -184,11 +179,3 @@ Az Aspose.Imaging for Java segítségével a DICOM metaadatok kezelése egy hat�
 - **Ideiglenes engedély**Szerezzen be egyet tesztelésre a következő címen: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Merülj el a DICOM metaadatok hatékony kezelésében az Aspose.Imaging for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة صور DICOM باستخدام Aspose.Imaging Java
 
 في عالم التصوير الطبي سريع التطور، يُعدّ التعامل مع الصور وضغطها بكفاءة دون فقدان الجودة أمرًا بالغ الأهمية. سواء كنتَ متخصصًا في الرعاية الصحية، أو مطور برامج، أو محلل بيانات، فإن فهم كيفية التعامل مع ملفات التصوير الرقمي والاتصالات في الطب (DICOM) باستخدام أدوات فعّالة مثل Aspose.Imaging for Java يُسهّل سير عملك بشكل كبير. سيرشدك هذا البرنامج التعليمي خلال تحميل صور DICOM وحفظها مع خيارات ضغط متنوعة باستخدام Aspose.Imaging for Java. ستتعلم كيفية إدارة جودة الصورة مع تحسين حجم الملف، مما يضمن معالجة وتخزينًا أسرع.
@@ -240,11 +235,3 @@ A1: إنها مكتبة شاملة تدعم تحميل الصور وحفظها �
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لاستخدام Aspose.Imaging لـ Java في مهام معالجة DICOM. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

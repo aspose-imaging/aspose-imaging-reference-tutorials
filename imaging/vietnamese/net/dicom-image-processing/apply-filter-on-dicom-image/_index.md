@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng bộ lọc cho hình ảnh DICOM với Aspose.Imaging cho .NET
 
 Nếu bạn đang muốn nâng cao kỹ năng xử lý hình ảnh của mình bằng Aspose.Imaging for .NET, bạn đã đến đúng nơi rồi. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình áp dụng bộ lọc cho hình ảnh DICOM. Thư viện mạnh mẽ này cho phép bạn dễ dàng thao tác và xử lý nhiều định dạng hình ảnh, bao gồm cả DICOM. Chúng tôi sẽ chia nhỏ quy trình thành các bước dễ quản lý, đảm bảo rằng bạn nắm bắt được từng khái niệm một cách kỹ lưỡng. Hãy cùng tìm hiểu nhé!
@@ -98,11 +92,3 @@ A4: Bạn có thể truy cập tài liệu [đây](https://reference.aspose.com/
 ### Câu hỏi 5: Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Imaging?
 
 A5: Bạn có thể xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

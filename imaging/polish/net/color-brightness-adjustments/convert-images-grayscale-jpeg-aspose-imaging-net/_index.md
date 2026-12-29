@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować obrazy do formatu JPEG w skali szarości za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -164,11 +159,3 @@ Gotowy na głębsze nurkowanie? Spróbuj wdrożyć te techniki już dziś!
 - **Bezpłatna wersja próbna:** https://releases.aspose.com/imaging/net/
 - **Licencja tymczasowa:** https://purchase.aspose.com/temporary-license/
 - **Wsparcie:** https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

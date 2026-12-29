@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ تحميل الصور وتغيير حجمها باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -179,11 +174,3 @@ A3: يوفر تقنيات فعالة لإدارة الذاكرة، ولكن تأ
 - **يدعم**: [منتدى المجتمع](https://forum.aspose.com/c/imaging/14)
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا لإتقان تحميل الصور وتغيير حجمها في جافا باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

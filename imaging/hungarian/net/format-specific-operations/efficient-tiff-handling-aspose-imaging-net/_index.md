@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF képkezelés elsajátítása Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -196,11 +191,3 @@ Próbálja meg alkalmazni ezeket a megoldásokat a projektjeiben még ma!
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Kezdje el a TIFF-kezelés optimalizálásának útját még ma az Aspose.Imaging segítségével .NET-ben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

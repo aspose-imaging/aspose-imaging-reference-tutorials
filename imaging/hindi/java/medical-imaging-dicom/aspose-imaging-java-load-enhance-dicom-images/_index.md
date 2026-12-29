@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java में महारत हासिल करना: DICOM इमेज लोड करना और बढ़ाना
 
 ## परिचय
@@ -206,11 +201,3 @@ try (FileInputStream fis = new FileInputStream(file)) {
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 इस ट्यूटोरियल के साथ, अब आप Aspose.Imaging का उपयोग करके शक्तिशाली इमेज प्रोसेसिंग क्षमताओं के साथ अपने जावा अनुप्रयोगों को बढ़ाने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

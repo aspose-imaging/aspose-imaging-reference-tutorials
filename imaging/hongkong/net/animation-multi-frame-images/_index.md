@@ -7,11 +7,6 @@ url: /zh-hant/net/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 動畫與多影格影像教學 – Aspose.Imaging
 
 在現代 .NET 應用程式中，建立動態視覺內容是常見需求——無論您需要吸睛的動畫 PNG（APNG）、循環 GIF，或是多影格 TIFF。本指南將教您 **如何使用 Aspose.Imaging 建立 APNG** 檔案，並介紹相關技巧，如 **設定 GIF 迴圈次數**、**將 TIFF 轉換為 APNG**，以及 **在 .NET 中建立動畫 GIF**。以下每篇教學皆提供實作情境與可直接執行的 C# 程式碼，讓您立即開始製作引人入勝的圖形。
@@ -98,11 +93,3 @@ A: 完整商業授權可移除評估限制並提供優先支援。臨時授權�
 **最後更新：** 2026-02-06  
 **測試環境：** Aspose.Imaging 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

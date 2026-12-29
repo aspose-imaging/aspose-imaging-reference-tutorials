@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة علامات EXIF من صور JPEG باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -148,11 +143,3 @@ A3: تنفيذ معالجة الأخطاء للتحقق مما إذا كان `Ex
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك مع Aspose.Imaging لـ .NET اليوم وابدأ في الاستفادة من قوة بيانات الصورة التعريفية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

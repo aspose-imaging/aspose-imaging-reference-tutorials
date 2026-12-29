@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera Ladda och Rotera Bilder med Aspose.Imaging för Java: En Utvecklarguide
 
 ## Introduktion
@@ -196,11 +191,3 @@ Försök att implementera dessa tekniker i dina projekt idag och upplev kraften 
 - **Stöd:** Gå med i gemenskapen och få hjälp med [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Genom att följa den här guiden kan du effektivt integrera Aspose.Imaging i dina Java-projekt för att enkelt hantera bildinläsning och rotation. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

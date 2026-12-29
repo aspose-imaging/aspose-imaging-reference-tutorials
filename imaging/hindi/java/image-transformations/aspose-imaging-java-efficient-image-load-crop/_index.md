@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java में महारत हासिल करना: कुशल छवि लोड और क्रॉप
 
 क्या आप Java में अपने इमेज प्रोसेसिंग कार्यों को सुव्यवस्थित करना चाहते हैं? Aspose.Imaging Java शक्तिशाली सुविधाएँ प्रदान करता है जो आपको छवियों को कुशलतापूर्वक लोड, कैश और क्रॉप करने में मदद कर सकती हैं। यह ट्यूटोरियल आपको Java के लिए Aspose.Imaging का उपयोग करके इन कार्यक्षमताओं को लागू करने के माध्यम से मार्गदर्शन करेगा, जिससे प्रदर्शन और वर्कफ़्लो दोनों में वृद्धि होगी।
@@ -195,11 +190,3 @@ Aspose.Imaging JPEG, PNG, GIF, BMP, TIFF, आदि सहित कई प्�
 - **अस्थायी लाइसेंस**: के माध्यम से मूल्यांकन के लिए एक अस्थायी लाइसेंस प्राप्त करें [खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/).
 
 आज ही इन सुविधाओं को लागू करना शुरू करें और अपने जावा अनुप्रयोगों में उन्नत छवि प्रसंस्करण क्षमताओं का अनुभव करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # معالجة الصور بكفاءة في .NET باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -164,11 +159,3 @@ image.Save(outputPath);
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا لمعالجة مهام معالجة الصور في تطبيقات .NET الخاصة بك بثقة وكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

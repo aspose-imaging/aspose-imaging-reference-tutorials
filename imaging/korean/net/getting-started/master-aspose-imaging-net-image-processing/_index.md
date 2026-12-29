@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 효과적인 이미지 처리를 위한 Aspose.Imaging .NET 마스터하기: 로드, 필터링 및 저장
 
 ## 소개
@@ -167,11 +162,3 @@ Aspose.Imaging은 다음과 같은 다양한 실제 시나리오에서 활용할
 - **라이센스 구매**: 직접 구매 링크는 다음에서 제공됩니다. [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: 에서 사용 가능 [릴리스 페이지](https://releases.aspose.com/imaging/net/) 그리고 [임시 면허 섹션](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: 문의사항은 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

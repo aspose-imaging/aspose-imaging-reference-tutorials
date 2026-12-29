@@ -78,10 +78,6 @@ url: /vi/java/format-specific-operations/java-webp-image-processing-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ xử lý ảnh WebP trong Java với thư viện Aspose.Imaging
 
 ## Giới thiệu
@@ -306,11 +302,3 @@ A: Chắc chắn—chỉ cần bao gồm phụ thuộc Maven/Gradle và tiêm lo
 - [Aspose Imaging Maven Dependency: Convert WebP to GIF in Java – Hướng dẫn từng bước](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [Cách chuyển đổi WebP sang PDF bằng Aspose.Imaging trong Java – Hướng dẫn từng bước](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
 - [Tải ảnh và thay đổi kích thước với Aspose.Imaging cho Java - Hướng dẫn đầy đủ](/imaging/java/image-transformations/implement-image-loading-resizing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

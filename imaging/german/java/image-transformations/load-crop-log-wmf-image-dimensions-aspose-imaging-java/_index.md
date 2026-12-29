@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden, beschneiden und protokollieren Sie die Abmessungen eines WMF-Bildes mit Aspose.Imaging Java
 
 ## Einführung
@@ -171,11 +166,3 @@ Nächste Schritte könnten die Erkundung anderer von Aspose.Imaging unterstützt
 - Support-Forum: [Unterstützung der Aspose.Imaging-Community](https://forum.aspose.com/c/imaging/14)
 
 Jetzt, da Sie über die Werkzeuge und das Wissen verfügen, versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a komprimovat obrázky TIFF pomocí Aspose.Imaging .NET: Komplexní průvodce
 
 ## Zavedení
@@ -166,11 +161,3 @@ A5: Ano, Aspose.Imaging podporuje širokou škálu formátů včetně JPEG, PNG,
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce stažením z [Vydání](https://releases.aspose.com/imaging/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci na adrese [Licencování Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora a komunita**Zapojte se do diskusí nebo vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

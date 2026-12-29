@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Imaging ile Yay Çizim Sanatında Ustalaşma
 
 ## giriiş
@@ -184,11 +179,3 @@ Aspose.Imaging ile daha rahat hale geldikçe, görüntü dönüştürme veya gel
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzun Aspose.Imaging for .NET yolculuğunuzda size yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

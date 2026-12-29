@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak Hasarlı Bir TIFF Görüntüsü Nasıl Yüklenir
 
 **giriiş**
@@ -158,11 +153,3 @@ Bu çözümü bugün projelerinize uygulamayı deneyin!
 - **Destek Forumu**: https://forum.aspose.com/c/görüntüleme/10
 
 Bu kılavuz, Aspose.Imaging for Java kullanarak hasarlı TIFF görüntülerini işlemek için gereken bilgi ve araçları sağlar. Bu yetenekleri bugünden itibaren denemeye ve uygulamalarınıza entegre etmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

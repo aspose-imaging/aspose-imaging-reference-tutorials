@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster la luminosité de l'image DICOM avec Aspose.Imaging pour .NET
 
 Dans le monde de l'imagerie médicale, la gestion des fichiers DICOM (Digital Imaging and Communications in Medicine) est primordiale. Ces fichiers contiennent des données médicales essentielles et il est parfois nécessaire d'y apporter des modifications, comme la luminosité. Dans ce guide étape par étape, nous vous montrerons comment ajuster la luminosité d'une image DICOM avec Aspose.Imaging pour .NET.
@@ -103,11 +97,3 @@ A4 : Vous pouvez obtenir de l'aide et vous connecter avec la communauté Aspose
 ### Q5 : Quelles autres fonctionnalités de manipulation d'images Aspose.Imaging propose-t-il ?
 
 A5 : Aspose.Imaging fournit une large gamme de fonctionnalités pour la manipulation d'images, notamment le redimensionnement, le recadrage, la rotation et diverses options de filtrage, ce qui en fait une solution complète pour travailler avec des images médicales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

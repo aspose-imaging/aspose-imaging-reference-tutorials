@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας Multithreaded DJVU με το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -192,11 +187,3 @@ Task.WaitAll(tasks.ToArray());
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Ξεκινήστε το ταξίδι σας προς την αποτελεσματική επεξεργασία εικόνας με το Aspose.Imaging και ξεκλειδώστε όλες τις δυνατότητες της πολυνηματικής επεξεργασίας εικόνας DJVU σε .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

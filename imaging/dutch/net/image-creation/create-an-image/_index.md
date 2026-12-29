@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen maken met Aspose.Imaging voor .NET
 
 In het huidige digitale tijdperk is het maken en bewerken van afbeeldingen een veelvoorkomende vereiste voor diverse applicaties. Aspose.Imaging voor .NET is een krachtige tool die je hierbij kan helpen. In deze tutorial leiden we je door het proces van het maken van een afbeelding met Aspose.Imaging voor .NET. Voordat we de stappen doorlopen, controleren we of je aan alle vereisten voldoet.
@@ -32,7 +26,6 @@ Nu u aan de vereisten voldoet, gaan we verder met de stappen voor het maken van 
 ## Naamruimten importeren
 
 Eerst moet je de benodigde naamruimten importeren om met Aspose.Imaging te kunnen werken. Voeg de volgende naamruimten bovenaan je C#-bestand toe:
-
 
 ```csharp
 using Aspose.Imaging;
@@ -108,11 +101,3 @@ A4: Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.
 ### V5: Welke ondersteuningsopties zijn beschikbaar voor Aspose.Imaging voor .NET?
 
 A5: U kunt ondersteuning zoeken en uw vragen beantwoord krijgen in het Aspose-communityforum [hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

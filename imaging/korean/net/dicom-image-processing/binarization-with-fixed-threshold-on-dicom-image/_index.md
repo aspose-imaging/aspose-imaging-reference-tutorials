@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET에서 DICOM 이미지에 고정 임계값을 적용한 이진화
 
 Aspose.Imaging for .NET을 사용하여 디지털 이미지 처리의 세계로 뛰어들 준비가 되셨나요? 이 단계별 튜토리얼에서는 DICOM 이미지에 고정 임계값을 적용하여 이진화를 수행하는 방법을 살펴보겠습니다. 이진화는 회색조 이미지를 이진 이미지로 변환하는 기본적인 이미지 처리 기술로, 의료 영상부터 문서 분석까지 다양한 분야에 필수적인 도구입니다.
@@ -114,12 +108,3 @@ DICOM은 Digital Imaging and Communications in Medicine의 약자로, 의료 영
 ### 질문 5: .NET용 Aspose.Imaging의 평가판이 있나요?
 
 예, Aspose.Imaging for .NET을 사용해보려면 다음에서 평가판을 다운로드하세요. [여기](https://releases.aspose.com/)구매하기 전에 기능과 성능을 미리 살펴볼 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memadukan Gambar Menggunakan Aspose.Imaging Java: Tutorial Lengkap
 
 ## Perkenalan
@@ -213,11 +208,3 @@ J: Pastikan gambar overlay dan latar belakang beresolusi tinggi. Periksa juga pe
 - **Forum Dukungan**: [Dukungan Pencitraan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan panduan ini, Anda akan siap untuk mulai memadukan gambar menggunakan Aspose.Imaging untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

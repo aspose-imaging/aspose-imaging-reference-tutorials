@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: DICOM-beeldverwerking onder de knie krijgen met Aspose.Imaging Java: een mediaanfilter toepassen
 
 ## Invoering
@@ -188,11 +183,3 @@ A: Gebruik verschillende `ImageOptions` klassen die door Aspose.Imaging worden a
 - **Ondersteuningsforum**: [Aspose.Imaging-ondersteuning](https://forum.aspose.com/c/imaging/14)
 
 Ontdek vandaag nog de krachtige beeldverwerkingsmogelijkheden van Aspose.Imaging voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

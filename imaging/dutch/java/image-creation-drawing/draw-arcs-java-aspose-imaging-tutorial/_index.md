@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Meestertekenen van bogen met Aspose.Imaging Java
 
 ## Invoering
@@ -185,11 +180,3 @@ In deze tutorial hebben we behandeld hoe je bogen op afbeeldingen tekent met Asp
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Duik gerust in deze bronnen voor meer gedetailleerde informatie en ondersteuning. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：如何使用流打开图像
 
 ## 介绍
@@ -161,11 +156,3 @@ image.close();
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 本综合指南可以帮助您有效地实现和利用 Aspose.Imaging Java 进行基于流的图像处理，从而增强应用程序的性能和功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

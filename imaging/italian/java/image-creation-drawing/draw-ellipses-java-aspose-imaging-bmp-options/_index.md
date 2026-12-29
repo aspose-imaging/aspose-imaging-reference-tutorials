@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione delle immagini in Java con Aspose.Imaging: disegnare ellissi usando le opzioni BMP
 
 ## Introduzione
@@ -194,11 +189,3 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzioni di 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Sfruttando Aspose.Imaging, puoi arricchire le tue applicazioni Java con robuste funzionalità di manipolazione delle immagini. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

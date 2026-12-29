@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging في Java: تحميل صور TIFF وحفظها
 
 **مقدمة**
@@ -169,11 +164,3 @@ outputSettings.setPalette(ColorPaletteHelper.create4BitGrayscale(false));
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل الشامل، يمكنك الاستفادة القصوى من إمكانات Aspose.Imaging لجافا لإدارة صور TIFF بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

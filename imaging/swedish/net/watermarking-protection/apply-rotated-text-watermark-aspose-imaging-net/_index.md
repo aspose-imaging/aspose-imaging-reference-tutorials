@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man använder ett roterat textvattenmärke i .NET med hjälp av Aspose.Imaging
 
 ## Introduktion
@@ -162,11 +157,3 @@ Du har framgångsrikt lärt dig hur man applicerar en roterad textvattenstämpel
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Försök att implementera dessa steg och se hur Aspose.Imaging kan effektivisera dina bildbehandlingsuppgifter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

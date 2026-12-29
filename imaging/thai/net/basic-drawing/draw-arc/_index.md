@@ -10,12 +10,6 @@ url: /th/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดโค้ง (Arc) ด้วย Aspose.Imaging สำหรับ .NET
 
 ในโลกของการประมวลผลภาพ, **วิธีวาดโค้ง** เป็นงานทั่วไปที่สามารถเพิ่มความสวยงามให้กับกราฟิกใด ๆ ได้ ด้วย Aspose.Imaging สำหรับ .NET คุณสามารถสร้างภาพ BMP, ตั้งค่าขนาดภาพ, และวาดโค้งด้วยปากกาได้เพียงไม่กี่บรรทัดของ C# โดยตอนท้ายของบทเรียนนี้คุณจะรู้วิธีวาดโค้ง, ตั้งค่าพื้นหลังกราฟิก, และบันทึกไฟล์ BMP ที่ได้อย่างง่ายดาย
@@ -153,11 +147,3 @@ A5: คุณสามารถเยี่ยมชมฟอรั่ม Aspose
 **Last Updated:** 2026-02-09  
 **Tested With:** Aspose.Imaging 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

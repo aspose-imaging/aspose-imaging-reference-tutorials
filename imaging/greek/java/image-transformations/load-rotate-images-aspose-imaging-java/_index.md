@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση Φόρτωσης και Περιστροφής Εικόνων με το Aspose.Imaging για Java: Οδηγός Προγραμματιστή
 
 ## Εισαγωγή
@@ -196,11 +191,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **Υποστήριξη:** Γίνετε μέλος της κοινότητας και λάβετε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να ενσωματώσετε αποτελεσματικά το Aspose.Imaging στα έργα σας Java για να χειρίζεστε εύκολα τη φόρτωση και την περιστροφή εικόνων. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

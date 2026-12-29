@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking in .NET onder de knie krijgen met Aspose.Imaging: Smoothing laden en toepassen
 
 In het huidige digitale tijdperk is efficiënt beheer van diverse afbeeldingsformaten essentieel voor ontwikkelaars in sectoren zoals grafisch ontwerp, uitgeverijen en softwareontwikkeling. Deze tutorial laat zien hoe u verschillende soorten afbeeldingen kunt laden en smoothing-technieken kunt toepassen met Aspose.Imaging voor .NET.
@@ -172,11 +167,3 @@ Door deze technieken onder de knie te krijgen, kunt u uw beeldverwerkingsworkflo
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u goed toegerust om de kracht van Aspose.Imaging voor .NET te benutten bij uw beeldverwerkingstaken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

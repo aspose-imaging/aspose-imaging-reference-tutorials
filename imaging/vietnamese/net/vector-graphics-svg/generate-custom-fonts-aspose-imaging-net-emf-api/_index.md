@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo phông chữ tùy chỉnh trong .NET bằng Aspose.Imaging và EMF API
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy triển khai các kỹ thuậ
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình cùng Aspose.Imaging ngay hôm nay và đưa các ứng dụng .NET của bạn lên tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

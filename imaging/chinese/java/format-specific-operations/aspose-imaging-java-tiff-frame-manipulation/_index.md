@@ -62,10 +62,6 @@ url: /zh/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握使用 Aspose.Imaging Java 进行 TIFF 图像帧操作
 
 ## 介绍
@@ -265,10 +261,3 @@ A: Aspose.Imaging 在遵循推荐模式的前提下，可在典型服务器上�
 - [使用 Aspose.Imaging for Java 将多帧 TIFF 转换为 JPEG - 完整指南](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [使用 Aspose.Imaging for Java 拆分多页 TIFF 帧](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [在 Java 中使用 Aspose.Imaging 处理多帧 TIFF](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

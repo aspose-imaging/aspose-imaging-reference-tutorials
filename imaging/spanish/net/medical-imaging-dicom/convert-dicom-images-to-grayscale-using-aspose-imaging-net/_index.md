@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía para convertir imágenes DICOM a escala de grises con Aspose.Imaging .NET para imágenes médicas
 
 Bienvenido a nuestro tutorial detallado sobre la conversión de imágenes DICOM a escala de grises con la potente biblioteca Aspose.Imaging en .NET. Esta guía le ayudará a superar los desafíos comunes asociados con los datos de imágenes médicas, tanto si gestiona grandes conjuntos de datos como si integra el procesamiento de imágenes en una aplicación sanitaria.
@@ -151,11 +146,3 @@ Explore características adicionales de Aspose.Imaging o integre otras técnicas
 - [Prueba gratuita](https://releases.aspose.com/imaging/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

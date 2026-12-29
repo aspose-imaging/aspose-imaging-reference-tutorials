@@ -46,10 +46,6 @@ url: /zh-hant/java/advanced-drawing-graphics/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 圖像處理教學 – 使用 Aspose.Imaging 的進階繪圖與圖形
 
 Aspose.Imaging for Java 是一個功能完整的圖像處理函式庫，支援 **50+** 點陣與向量格式，並提供高效能的原生渲染引擎。在本 **Java 圖像處理教學** 中，您將學習如何建立複雜的向量圖形、操作 GraphicsPath、以及控制畫布尺寸以達到像素完美的輸出。無論您是要構建報表引擎、客製化圖形編輯器，或是即時產生 PNG 資產，下列技巧都能讓您完整掌控每一個像素。
@@ -74,28 +70,28 @@ Aspose.Imaging 提供一個 **高效能、跨格式的繪圖引擎**，能在一
 
 ## 可用的教學
 
-### [使用 Aspose.Imaging 的 Java 進階影像操作：尺寸與透明度]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的 Java 進階影像操作：尺寸與透明度](master-image-manipulation-aspose-imaging-java/)
 學習如何使用 Aspose.Imaging 在 Java 中掌握影像操作。本教學涵蓋載入、修改圖像尺寸、像素資料，以及建立透明 PNG。
 
-### [使用 Aspose.Imaging 的 Java 進階影像操作：技術與教學]({{< relref "advanced-image-manipulation-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的 Java 進階影像操作：技術與教學](advanced-image-manipulation-aspose-imaging-java/)
 精通使用 Aspose.Imaging 在 Java 中的進階影像操作。學習設定背景顏色、處理透明度，以及高效儲存圖像。
 
-### [使用 Aspose.Imaging 函式庫的 Java 進階影像處理]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [使用 Aspose.Imaging 函式庫的 Java 進階影像處理](mastering-image-processing-java-aspose-imaging/)
 使用功能強大的 Aspose.Imaging 函式庫，精通在 Java 中高效的影像處理。學習如何輕鬆載入、操作與跨格式儲存圖像。
 
-### [使用 Aspose.Imaging 的 Java 進階文字渲染：完整指南]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的 Java 進階文字渲染：完整指南](mastering-text-rendering-aspose-imaging-java/)
 學習在 Java 中使用 Aspose.Imaging 的進階文字渲染技術。本指南涵蓋設定、字型樣式以及提升圖形的實務應用。
 
-### [Aspose.Imaging Java：將 TIFF 路徑轉換為 GraphicsPath 的步驟指南]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging Java：將 TIFF 路徑轉換為 GraphicsPath 的步驟指南](aspose-imaging-java-tiff-graphicspath-conversion/)
 學習如何使用 Aspose.Imaging for Java 將 TIFF 路徑資源轉換為 `GraphicsPath`。輕鬆處理 TIFF 圖像中的向量圖形。
 
-### [使用 Aspose.Imaging 在 Java 中繪製貝茲曲線：完整指南]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [使用 Aspose.Imaging 在 Java 中繪製貝茲曲線：完整指南](master-bezier-curves-java-aspose-imaging/)
 學習如何使用 Aspose.Imaging 在 Java 中建立驚豔的貝茲曲線。本指南涵蓋設定、配置以及平滑圖形的實務應用。
 
-### [使用 Aspose.Imaging 的 Java 高效影像二值化：Otsu 閾值指南]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [使用 Aspose.Imaging 的 Java 高效影像二值化：Otsu 閾值指南](aspose-imaging-java-otsu-thresholding-guide/)
 探索如何使用 Aspose.Imaging for Java 進行影像二值化。了解圖像載入、快取與 Otsu 閾值技術。立即提升您的 Java 專案！
 
-### [使用 Aspose.Imaging 的 Java 影像處理精通：追蹤載入與儲存進度]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的 Java 影像處理精通：追蹤載入與儲存進度](master-image-processing-aspose-imaging-java/)
 學習如何使用 Aspose.Imaging for Java 高效追蹤圖像載入與儲存進度。以進階圖形處理優化您的 Java 應用程式。
 
 ## 其他資源
@@ -136,8 +132,6 @@ A: 可以。將 `ImageCreateOptions` 的格式設定為 `Png` 並啟用 `Transpa
 **測試環境：** Aspose.Imaging for Java 24.11  
 **作者：** Aspose  
 
-
-
 ```java
 // Set image dimensions using Aspose.Imaging
 ImageCreateOptions options = new PngOptions();
@@ -162,11 +156,3 @@ try (Image image = Image.create(options)) {
 - [學習使用 Aspose.Imaging for Java 建立進階繪圖](/imaging/java/advanced-drawing-graphics/)
 - [Java 圖像處理教學：進階影像操作技術](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java 圖像處理教學 - 使用 Aspose.Imaging for Java 的多執行緒影像匯出](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

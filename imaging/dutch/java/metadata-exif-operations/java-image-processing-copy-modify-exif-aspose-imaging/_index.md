@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-beeldverwerking onder de knie krijgen: EXIF-gegevens kopiëren en wijzigen met Aspose.Imaging
 
 ## Invoering
@@ -208,11 +203,3 @@ Experimenteer met verschillende EXIF-velden en ontdek de geavanceerdere functies
 - **Gratis proefversie en tijdelijke licentie**: [Aan de slag met Aspose](https://releases.aspose.com/imaging/java/)
 
 Begin vandaag nog met het beheersen van Java-beeldverwerking met Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

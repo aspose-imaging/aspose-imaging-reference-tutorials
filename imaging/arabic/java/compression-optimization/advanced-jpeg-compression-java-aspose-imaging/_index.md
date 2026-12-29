@@ -13,11 +13,6 @@ url: /ar/java/compression-optimization/advanced-jpeg-compression-java-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان ضغط JPEG المتقدم في Java باستخدام Aspose.Imaging
 
 ## Introduction
@@ -219,11 +214,3 @@ image.save(outDir + "outputFile_JpegLs.jpg", jpegOptionsJpegLs);
 **آخر تحديث:** 2026-03-15  
 **تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

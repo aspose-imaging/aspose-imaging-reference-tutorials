@@ -39,11 +39,6 @@ url: /ru/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сжать JPEG‑изображения с помощью Aspose.Imaging для Java
 
 В этом руководстве вы узнаете, **как эффективно сжимать JPEG**‑файлы, сохраняя визуальное качество, а также увидите, как **оптимизировать JPEG‑изображения**, **сократить размер файлов изображений** и выполнить связанные преобразования, такие как **как конвертировать PNG** в другие форматы или **как создавать изображения WebP**. Aspose.Imaging for Java предоставляет богатый API, который обрабатывает пакетную обработку, прогрессивное кодирование и без потерь — без необходимости внешних нативных библиотек.
@@ -134,17 +129,8 @@ A: A free temporary license removes evaluation limits for testing; a full licens
 **Тестировано с:** Aspose.Imaging 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Конвертация JPEG в PNG с помощью Aspose.Imaging Java: Руководство разработчика](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Сжатие TIFF‑изображений в Java с Aspose.Imaging: Руководство по LZW‑сжатию](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Оптимизация JPEG2000‑изображений с Aspose.Imaging для Java](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

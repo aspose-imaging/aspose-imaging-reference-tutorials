@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce manipulací s obrázky BMP pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -211,11 +206,3 @@ Jako další krok prozkoumejte pokročilejší funkce v [oficiální dokumentace
 
 - [Dokumentace](https://reference.aspose.com/imaging/net/)
 - [Stáhnout knihovnu](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

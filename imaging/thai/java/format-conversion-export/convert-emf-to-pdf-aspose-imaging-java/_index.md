@@ -13,11 +13,6 @@ url: /th/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง EMF เป็น PDF ด้วย Aspose.Imaging Java - คู่มือขั้นตอนต่อขั้นตอน
 
 ### บทนำ
@@ -247,11 +242,3 @@ A: ใช่, Aspose.Imaging สามารถแปลง EMF ไปยัง�
 **อัปเดตล่าสุด:** 2026-03-28  
 **ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

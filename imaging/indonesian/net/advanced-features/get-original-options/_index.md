@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Aspose.Imaging untuk .NET Panduan untuk Mendapatkan Opsi Gambar Asli
 
 Jika Anda seorang pengembang .NET yang ingin meningkatkan kemampuan pemrosesan gambar, Aspose.Imaging for .NET adalah solusi yang tepat untuk Anda. Pustaka yang hebat ini menyediakan beragam fitur, dan salah satu langkah pertama untuk memanfaatkan potensinya secara penuh adalah memahami cara mendapatkan opsi asli dari sebuah gambar. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses mendapatkan opsi asli di Aspose.Imaging for .NET, dengan membaginya menjadi beberapa langkah sederhana dan mudah diikuti.
@@ -121,11 +115,3 @@ A4: Jika Anda memerlukan lisensi sementara untuk tujuan evaluasi atau pengujian,
 ### Q5: Apakah Aspose.Imaging untuk .NET cocok untuk pemula dan developer berpengalaman?
 
 A5: Ya, Aspose.Imaging for .NET dirancang untuk memenuhi kebutuhan pengembang pemula dan berpengalaman. API yang mudah digunakan dan dokumentasi yang lengkap membuatnya dapat diakses oleh pengembang dari semua tingkat keahlian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

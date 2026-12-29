@@ -8,12 +8,6 @@ url: /fr/net/compression-optimization/
 weight: 13
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels .NET sur la compression et l'optimisation d'images pour Aspose.Imaging
 
 Optimiser les images est essentiel pour des pages Web à chargement rapide, réduire les coûts de stockage et offrir des expériences utilisateur plus fluides. Dans ce hub, vous **créerez des palettes GIF personnalisées**, explorerez les méthodes de compression sans perte et avec perte, et découvrirez des astuces d'amélioration des performances pour un large éventail de formats — le tout en utilisant la puissante bibliothèque Aspose.Imaging pour .NET.
@@ -64,11 +58,3 @@ Aspose.Imaging fournit une API de haut niveau qui abstrait les détails de bas n
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Support gratuit](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

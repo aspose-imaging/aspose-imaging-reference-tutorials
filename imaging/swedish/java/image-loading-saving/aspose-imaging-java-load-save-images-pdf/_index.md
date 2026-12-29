@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbehandling i Java: Ladda och spara bilder som PDF med Aspose.Imaging
 
 ## Introduktion
@@ -163,11 +158,3 @@ A5: En giltig licens krävs för oavbruten användning i produktionsmiljöer. Ö
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/imaging/14)
 
 Omfamna kraften i Aspose.Imaging Java för att höja dina bildbehandlingsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

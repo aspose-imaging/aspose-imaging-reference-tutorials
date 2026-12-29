@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ρύθμιση φωτεινότητας εικόνας με το Aspose.Imaging για .NET
 
 **Εισαγωγή**
@@ -175,11 +170,3 @@ rasterImage.Save("YOUR_OUTPUT_DIRECTORY/AdjustBrightness_out.tiff", tiffOptions)
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Αυτός ο οδηγός θα πρέπει να χρησιμεύσει ως ένας ολοκληρωμένος πόρος για την εξοικείωση με τις ρυθμίσεις φωτεινότητας με το Aspose.Imaging για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

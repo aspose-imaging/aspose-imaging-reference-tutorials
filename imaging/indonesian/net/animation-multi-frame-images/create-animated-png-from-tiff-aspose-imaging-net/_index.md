@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat PNG Animasi dari File TIFF Menggunakan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -179,11 +174,3 @@ A: Lihat forum dukungan [Di Sini](https://forum.aspose.com/c/imaging/14) untuk b
 - **Uji Coba Gratis**: [Mulai Gratis](https://releases.aspose.com/imaging/net/)
 - **Lisensi Sementara**: [Daftar di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

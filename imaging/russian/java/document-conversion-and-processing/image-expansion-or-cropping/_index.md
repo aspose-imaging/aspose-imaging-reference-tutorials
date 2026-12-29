@@ -15,10 +15,6 @@ url: /ru/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрезать изображение до прямоугольника с помощью Aspose.Imaging для Java
 
 В современном быстро меняющемся цифровом мире умение **как обрезать изображение** быстро и надёжно является ключевым требованием для любого Java‑ориентированного рабочего процесса с изображениями. Будь то обрезка пользовательских фотографий для веб‑сервиса, создание одинаковых миниатюр для каталога электронной коммерции или подготовка материалов для маркетинговой кампании, Aspose.Imaging для Java предоставляет чистый, высокопроизводительный API для решения задачи. В этом руководстве мы пройдём процесс обрезки прямоугольника из изображения и расширения холста — идеально для тех, кто хочет освоить техники обработки изображений в Java.
@@ -134,8 +130,3 @@ A: Да, вы можете изучить библиотеку с бесплат
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

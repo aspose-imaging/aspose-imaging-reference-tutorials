@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 효율적인 CMX-TIFF 변환
 
 디지털 이미징에서 형식 간 변환은 복잡하고 시간이 많이 소요되는 빈번한 작업입니다. 이미지를 보관하거나 출판을 준비할 때 CMX(Continuous Media eXchange)와 같은 여러 페이지로 구성된 이미지 파일을 업계 표준 TIFF 형식으로 변환하면 공유 및 품질 유지에 새로운 가능성을 열어줍니다. 이 튜토리얼에서는 Aspose.Imaging .NET을 사용하여 CMX 파일을 원활하게 변환하는 동시에 페이지 래스터화 옵션을 사용자 지정하여 최적의 결과를 얻는 방법을 안내합니다.
@@ -190,11 +185,3 @@ image.Save(outputFilePath, tiffOptions);
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 액세스](https://releases.aspose.com/imaging/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

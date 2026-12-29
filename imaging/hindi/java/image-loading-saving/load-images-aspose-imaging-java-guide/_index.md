@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging का उपयोग करके एक छवि कैसे लोड करें: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -180,11 +175,3 @@ Aspose.Imaging for Java को विभिन्न वास्तविक-�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड के साथ, आप अपनी परियोजनाओं में Aspose.Imaging for Java का उपयोग शुरू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

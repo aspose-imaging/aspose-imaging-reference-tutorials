@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging for .NET：图像加载和二值化技术
 ## 介绍
 在数字时代，高效的图像处理对于 Web 开发和数据分析等各种应用至关重要。本教程将指导您使用 **Aspose.Imaging for .NET** 使用 Otsu 阈值来加载、缓存和二值化图像——这是一种增强图像处理任务清晰度的强大方法。
@@ -128,11 +123,3 @@ Otsu 阈值将灰度图像转换为二进制格式，增强对比度以便更好
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose.Imaging 支持论坛](https://forum.aspose.com/c/imaging/14)
 按照本指南操作，您将能够顺利使用 Aspose.Imaging 在 .NET 应用程序中实现高效的图像处理。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

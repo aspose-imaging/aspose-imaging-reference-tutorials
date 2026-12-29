@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Memanipulasi Gambar GIF di .NET Menggunakan Aspose.Imaging: Panduan Lengkap
 
 ## Perkenalan
@@ -156,11 +151,3 @@ A5: Ya, ia menawarkan berbagai teknik pengoptimalan untuk mengelola penggunaan m
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Tingkatkan aplikasi .NET Anda ke tingkat berikutnya dengan menguasai pemrosesan gambar dengan Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

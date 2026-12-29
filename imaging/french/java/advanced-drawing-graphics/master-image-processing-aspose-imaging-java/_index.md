@@ -68,10 +68,6 @@ url: /fr/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser le traitement d'images avec Aspose.Imaging Java : suivi du chargement et de l'enregistrement
 
 ## Introduction
@@ -280,10 +276,3 @@ Vous avez maintenant tout ce qu’il faut pour surveiller la progression du char
 - [Surveiller la progression de la conversion d'image avec Aspose.Imaging pour Java](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Optimisation d'image Java avec Aspose.Imaging : charger, redimensionner, mettre en cache, enregistrer](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging pour Java : techniques avancées de traitement d'image](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

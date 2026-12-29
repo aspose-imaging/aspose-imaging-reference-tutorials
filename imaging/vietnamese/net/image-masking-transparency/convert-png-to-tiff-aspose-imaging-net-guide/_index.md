@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi PNG sang TIFF bằng Alpha Channel sử dụng Aspose.Imaging cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ A5: Các tùy chọn phổ biến khác bao gồm ImageSharp và SkiaSharp, như
 - **Dùng thử miễn phí**: [Bắt đầu](https://releases.aspose.com/imaging/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

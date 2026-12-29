@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java का उपयोग करके DICOM इमेज को BMP के रूप में कैसे लोड, क्रॉप और सेव करें
 
 ## परिचय
@@ -223,11 +218,3 @@ public class SaveCroppedDicomAsBmp {
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 इस व्यापक गाइड के साथ, अब आप Aspose.Imaging का उपयोग करके जावा में DICOM इमेज प्रोसेसिंग को लागू करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

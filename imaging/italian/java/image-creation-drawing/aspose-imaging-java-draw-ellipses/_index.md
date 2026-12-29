@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Imaging Java: disegnare ellissi con contorni punteggiati e continui
 
 ## Introduzione
@@ -209,11 +204,3 @@ Seguendo questa guida, hai imparato a disegnare ellissi con contorni sia puntegg
 - **Supporto**: https://forum.aspose.com/c/imaging/14
 
 Speriamo che questo tutorial ti sia stato utile. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

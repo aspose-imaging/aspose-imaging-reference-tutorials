@@ -67,10 +67,6 @@ url: /el/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτώντας έλεγχο στην επεξεργασία εικόνας με Aspose.Imaging Java: παρακολούθηση προόδου φόρτωσης και αποθήκευσης
 
 ## Εισαγωγή
@@ -279,11 +275,3 @@ static void exportProgressCallback(ProgressEventHandlerInfo info) {
 - [Παρακολούθηση προόδου μετατροπής εικόνας με Aspose.Imaging για Java](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Βελτιστοποίηση εικόνας Java με Aspose.Imaging: Φόρτωση, Αλλαγή μεγέθους, Cache, Αποθήκευση](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging για Java: Προηγμένες τεχνικές επεξεργασίας εικόνας](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

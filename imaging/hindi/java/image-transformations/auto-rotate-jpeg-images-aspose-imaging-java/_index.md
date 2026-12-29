@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java में महारत हासिल करना: JPEG इमेज लोड करना, ऑटो-रोटेट करना और सेव करना
 
 ## परिचय
@@ -187,11 +182,3 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo.jpg")) {
 - **सहायता**: सहायता के लिए सामुदायिक मंच से जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14). 
 
 इस व्यापक गाइड के साथ, आप Aspose.Imaging for Java के साथ JPEG इमेज प्रोसेसिंग से निपटने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

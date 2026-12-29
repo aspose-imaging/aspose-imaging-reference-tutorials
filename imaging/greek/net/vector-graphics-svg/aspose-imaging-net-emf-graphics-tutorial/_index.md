@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και αποθήκευση γραφικών EMF με κείμενο χρησιμοποιώντας το Aspose.Imaging .NET: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -152,11 +147,3 @@ using (EmfImage image = new EmfRecorderGraphics2D().EndRecording())
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14) 
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε στις δυνατότητες του Aspose.Imaging και να βελτιώσετε τις εφαρμογές .NET σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

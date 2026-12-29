@@ -80,10 +80,6 @@ url: /hu/java/batch-processing-multi-threading/parallel-image-processing-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesteri Aspose.Imaging Java: párhuzamos képfeldolgozás és hatékony fájlkezelés
 
 ## Bevezetés
@@ -291,10 +287,3 @@ Készen áll, hogy felgyorsítsa a képfeldolgozási csővezetékét? Valósíts
 - [Java képfeldolgozási oktatóanyag – több szálas képexportálás az Aspose.Imaging for Java‑val](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [DJVU konvertálása PNG‑re az Aspose.Imaging Java‑val](/imaging/java/image-loading-saving/convert-djvu-to-png-aspose-imaging-java/)
 - [DJVU konvertálása PNG‑re és képek optimalizálása az Aspose.Imaging for Java‑val](/imaging/java/image-conversion-and-optimization/improve-djvu-image-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

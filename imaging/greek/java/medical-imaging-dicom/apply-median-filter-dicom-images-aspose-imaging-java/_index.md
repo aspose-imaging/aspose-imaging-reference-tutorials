@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Τίτλος: Mastering Επεξεργασία Εικόνας DICOM με Aspose.Imaging Java: Εφαρμογή Φίλτρου Διάμεσου
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ image.save(outputFile, new BmpOptions());
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε να εξερευνάτε τις ισχυρές δυνατότητες επεξεργασίας εικόνας του Aspose.Imaging για Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

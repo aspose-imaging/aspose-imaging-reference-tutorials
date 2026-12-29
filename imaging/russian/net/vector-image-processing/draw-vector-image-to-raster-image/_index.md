@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Нарисовать векторное изображение в растровое в Aspose.Imaging для .NET
-
 
 Хотите ли вы преобразовать векторные изображения в растровые без особых усилий в своих приложениях .NET? Aspose.Imaging для .NET предлагает эффективное решение для этой задачи. В этом пошаговом руководстве мы проведем вас через процесс рисования векторных изображений в растровые с помощью Aspose.Imaging для .NET. 
 
@@ -119,12 +112,3 @@ Aspose.Imaging для .NET — это библиотека .NET, которая 
 
 ### Где я могу получить поддержку по Aspose.Imaging для .NET?
 Для любой поддержки или вопросов вы можете посетить [Форум Aspose.Imaging](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Imaging Java: Φόρτωση και αποθήκευση εικόνων DICOM
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ Utils.deleteFile("YOUR_OUTPUT_DIRECTORY/SupportDicomYBR422.png");
 - **Φόρουμ υποστήριξης:** [Κοινότητα Άσποζ](https://forum.aspose.com/c/imaging/14)
 
 Αυτός ο ολοκληρωμένος οδηγός σας έχει εξοπλίσει με τις δεξιότητες που απαιτούνται για την αποτελεσματική διαχείριση εικόνων DICOM σε εφαρμογές Java χρησιμοποιώντας το Aspose.Imaging. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

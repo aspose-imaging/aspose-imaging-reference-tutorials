@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo corregir la alineación de imágenes con Aspose.Imaging en Java
 
 ## Introducción
@@ -185,11 +180,3 @@ R: Después de comprar u obtener una licencia temporal, configure su aplicación
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que esta guía te ayude a implementar funciones de corrección de sesgo eficientemente en tus aplicaciones Java con Aspose.Imaging. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

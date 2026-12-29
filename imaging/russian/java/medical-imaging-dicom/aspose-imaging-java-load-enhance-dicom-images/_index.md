@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging Java: загрузка и улучшение изображений DICOM
 
 ## Введение
@@ -206,11 +201,3 @@ try (FileInputStream fis = new FileInputStream(file)) {
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 С помощью этого руководства вы теперь готовы улучшить свои приложения Java с помощью мощных возможностей обработки изображений с помощью Aspose.Imaging. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

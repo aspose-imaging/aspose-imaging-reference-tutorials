@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreslení rastrového obrázku na WMF v Aspose.Imaging pro .NET
-
 
 V oblasti vývoje v .NET je Aspose.Imaging všestranným nástrojem, který vývojářům umožňuje manipulovat a pracovat s obrázky v různých formátech. Mezi jeho mnoha možnostmi nabízí Aspose.Imaging také funkci kreslení rastrových obrázků v dokumentech Windows Metafile (WMF). Tato funkce je mimořádně cenná, když potřebujete překrýt obrázky s vektorovými dokumenty, což otevírá svět kreativních možností.
 
@@ -122,14 +115,4 @@ Nezapomeňte si z webových stránek stáhnout knihovnu Aspose.Imaging pro .NET 
 ### Kde najdu podporu a další zdroje pro Aspose.Imaging pro .NET?
    - Rozsáhlou dokumentaci a pomoc od komunity Aspose.Imaging naleznete na [Fórum podpory Aspose.Imaging](https://forum.aspose.com/).
 
-
 Nyní máte znalosti, jak bezproblémově integrovat kreslení obrázků do vašich .NET aplikací pomocí Aspose.Imaging pro .NET. Tato kreativní schopnost otevírá dveře do světa možností, jak vylepšit vaše projekty pomocí obrazových překryvů. Máte-li jakékoli dotazy nebo potřebujete další pomoc, neváhejte se obrátit na komunitu Aspose.Imaging na jejich fóru podpory. Přeji vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

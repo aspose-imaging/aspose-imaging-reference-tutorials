@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod WMF do PDF pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -206,11 +201,3 @@ V tomto tutoriálu jste se naučili, jak převádět soubory WMF do PDF pomocí 
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Zvládnutím těchto kroků budete dobře vybaveni k snadnému zvládání konverzí WMF do PDF. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

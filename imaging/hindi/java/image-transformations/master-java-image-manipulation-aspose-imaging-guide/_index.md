@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा इमेज मैनिपुलेशन में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -216,11 +211,3 @@ A5: Aspose.Imaging अधिकांश जावा फ्रेमवर्�
 - **सहायता**: चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging for Java के साथ प्रयोग करना शुरू करें और नई रचनात्मक संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

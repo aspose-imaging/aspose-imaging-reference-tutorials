@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε εικόνες με προσαρμοσμένες πηγές γραμματοσειράς χρησιμοποιώντας το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -196,11 +191,3 @@ img.save(outputPath + "/" + fileName + ".png", new PngOptions() {
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/imaging/java/)
 
 Ελπίζουμε ότι αυτός ο οδηγός ήταν κατατοπιστικός και χρήσιμος. Εάν έχετε περαιτέρω ερωτήσεις, μη διστάσετε να επικοινωνήσετε με τον/την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi EMF sang WMF bằng Aspose.Imaging .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi tệp EMF sang
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Imaging cho .NET ngay hôm nay và mở ra những khả năng mới trong xử lý hình ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

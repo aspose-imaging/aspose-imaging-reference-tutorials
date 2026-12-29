@@ -47,10 +47,6 @@ url: /ar/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان استخراج إطارات TIFF إلى تنسيق BMP باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -220,10 +216,3 @@ A: بالتأكيد. غلف المقتطف بحلقة تقوم بمسح مجلد
 - [تحويل TIFF متعدد الإطارات إلى JPEG باستخدام Aspose.Imaging للـ Java - دليل كامل](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)  
 - [تقسيم إطارات TIFF متعددة الصفحات باستخدام Aspose.Imaging للـ Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)  
 - [معالجة TIFF متعدد الإطارات في Java باستخدام Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

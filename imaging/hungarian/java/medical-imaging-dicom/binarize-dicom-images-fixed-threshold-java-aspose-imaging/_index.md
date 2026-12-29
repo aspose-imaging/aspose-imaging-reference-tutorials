@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan végezzünk binarizálást fix küszöbértékkel DICOM képeken az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektedben még ma!
 - **Ingyenes próbaverzió és ideiglenes licenc**Vásárlás előtt próbáld ki itt: [Kiadások](https://releases.aspose.com/imaging/java/) vagy szerezzen ideiglenes jogosítványt [Ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 
 Ennek az oktatóanyagnak a követésével most már képes leszel fix küszöbértékű binarizálást megvalósítani DICOM képeken az Aspose.Imaging for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

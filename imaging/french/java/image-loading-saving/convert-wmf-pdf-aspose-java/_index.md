@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir un fichier WMF en PDF avec Aspose.Imaging Java
 
 ## Introduction
@@ -206,11 +201,3 @@ Dans ce tutoriel, vous avez appris à convertir des fichiers WMF en PDF avec Asp
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 En maîtrisant ces étapes, vous serez prêt à convertir facilement des fichiers WMF en PDF. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ko/java/document-conversion-and-processing/monitor-document-conversion-pro
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지 변환 모니터링
 
 이 튜토리얼에서는 Aspose.Imaging을 사용하여 **Java에서 이미지 변환을 모니터링하는 방법**을 알아봅니다. **JPG를 PNG로 변환**하거나 이미지 형식을 변경하거나 단순히 로딩 진행 상황을 추적하고 싶을 때, 단계별로 안내하고 각 요소가 왜 중요한지 설명하며 변환이 진행되는 동안 실시간 피드백을 얻는 방법을 보여드립니다.
@@ -164,11 +158,3 @@ A: Aspose [지원 포럼](https://forum.aspose.com/)은 질문을 하고 해결�
 **마지막 업데이트:** 2025-12-20  
 **테스트 환경:** Aspose.Imaging for Java 24.12 (latest)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

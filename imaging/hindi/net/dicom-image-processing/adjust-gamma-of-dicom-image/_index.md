@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM इमेज गामा को समायोजित करना
 
 चिकित्सा छवियों के साथ काम करते समय, उनकी गुणवत्ता और स्पष्टता को बेहतर बनाने के लिए अक्सर सटीक समायोजन की आवश्यकता होती है। Aspose.Imaging for .NET एक शक्तिशाली लाइब्रेरी है जो आपको DICOM (डिजिटल इमेजिंग और चिकित्सा में संचार) सहित विभिन्न छवि प्रारूपों में हेरफेर करने की अनुमति देती है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Imaging for .NET का उपयोग करके DICOM छवि के गामा को समायोजित करने की प्रक्रिया से अवगत कराएँगे।
@@ -106,11 +100,3 @@ A4: Aspose.Imaging for .NET कई प्रकार की सुविधा�
 ### प्रश्न 5: मैं Aspose.Imaging for .NET के लिए तकनीकी सहायता कैसे प्राप्त कर सकता हूं?
 
 A5: तकनीकी सहायता और सामुदायिक समर्थन के लिए, आप यहां जा सकते हैं [Aspose.Imaging फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

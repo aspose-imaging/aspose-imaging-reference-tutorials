@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # शीर्षक: Aspose.Imaging Java के साथ DICOM इमेज प्रोसेसिंग में महारत हासिल करना: एक मीडियन फ़िल्टर लागू करना
 
 ## परिचय
@@ -188,11 +183,3 @@ Aspose.Imaging Java को उन्नत चिकित्सा इमेज
 - **सहयता मंच**: [Aspose.Imaging समर्थन](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging for Java की शक्तिशाली छवि प्रसंस्करण क्षमताओं का अन्वेषण करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načítat a manipulovat s obrázky GIF v .NET pomocí Aspose.Imaging: Kompletní průvodce
 
 ## Zavedení
@@ -156,11 +151,3 @@ A5: Ano, nabízí různé optimalizační techniky pro efektivní správu využi
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Posuňte své .NET aplikace na další úroveň zvládnutím zpracování obrazu s Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

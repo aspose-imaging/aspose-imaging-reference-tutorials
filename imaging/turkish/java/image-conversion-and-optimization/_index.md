@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Dönüştürme ve Optimizasyon
-
 
 # giriiş
 
@@ -94,11 +87,3 @@ Aspose.Imaging for Java ile raster görüntü kare kaydetme sanatında ustalaş�
 Java'da Aspose.Imaging for Java kullanarak raster görüntüleri TIFF formatına nasıl dönüştüreceğinizi öğrenin. Görüntü düzenleme için kapsamlı bir kılavuz.
 ### [TIFF Görüntü Çerçeve Bölme](./tiff-image-frame-splitting/)
 Aspose.Imaging for Java kullanarak TIFF resim karelerini nasıl böleceğinizi öğrenin. Geliştiriciler için ön koşullar, kod örneği ve SSS içeren adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

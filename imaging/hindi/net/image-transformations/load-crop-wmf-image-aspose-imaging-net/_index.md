@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके WMF छवियों को लोड और क्रॉप करें: एक व्यापक गाइड
 
 ## परिचय
@@ -189,11 +184,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - **सहयता मंच**: [एस्पोज इमेजिंग सहायता](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging के साथ अपनी यात्रा शुरू करें और .NET में इमेज प्रोसेसिंग की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

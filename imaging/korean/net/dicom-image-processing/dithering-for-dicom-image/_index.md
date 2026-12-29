@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET을 사용하여 DICOM 이미지 디더링을 간편하게
 
 디더링은 시각적 품질을 유지하면서 이미지의 색상 수를 줄이는 데 사용되는 기본적인 이미지 처리 기술입니다. 이 단계별 가이드에서는 Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 디더링을 수행하는 방법을 살펴보겠습니다. 이 강력한 라이브러리는 이미지 조작 및 처리를 위한 다양한 기능을 제공하므로 의료 이미지 작업 개발자에게 탁월한 선택입니다. 
@@ -100,11 +94,3 @@ A4: .NET용 Aspose.Imaging의 대안으로는 ImageMagick, OpenCV, AForge.NET �
 ### 질문 5: Aspose.Imaging for .NET에 대한 지원을 받으려면 어떻게 해야 하나요?
 
 A5: 도움말과 지원은 다음에서 찾을 수 있습니다. [Aspose.Imaging 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

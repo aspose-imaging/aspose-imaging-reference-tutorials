@@ -58,11 +58,6 @@ url: /ru/java/format-conversion-export/convert-wmf-svg-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как конвертировать WMF в SVG на Java с помощью Aspose.Imaging
 
 ## Введение
@@ -261,16 +256,7 @@ image.save("YOUR_OUTPUT_DIRECTORY/ConvertWMFMetaFileToSVG_out.svg", new SvgOptio
 **Тестировано с:** Aspose.Imaging 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Конвертировать WMF в WebP с Aspose.Imaging на Java: пошаговое руководство](/imaging/java/format-conversion-export/convert-wmf-webp-aspose-imaging-java-guide/)
 - [Конвертировать EMF в SVG с Aspose.Imaging для Java: полное руководство](/imaging/java/format-conversion-export/convert-emf-to-svg-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

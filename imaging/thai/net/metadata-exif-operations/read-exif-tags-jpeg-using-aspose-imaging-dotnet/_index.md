@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านแท็ก EXIF จากภาพ JPEG โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -148,11 +143,3 @@ A5: ประมวลผลภาพแบบขนานหากเป็น�
 - **ฟอรั่มสนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Imaging สำหรับ .NET วันนี้ และเริ่มใช้ประโยชน์จากพลังของข้อมูลเมตาของภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

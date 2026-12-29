@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie oszałamiających obrazów za pomocą Aspose.Imaging Java: kompleksowy przewodnik po rysowaniu linii
 
 ## Wstęp
@@ -237,11 +232,3 @@ W tym samouczku przyjrzeliśmy się, jak skonfigurować opcje bitmapy i rysować
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Wykorzystując te zasoby, możesz zwiększyć swoje zrozumienie i wykorzystanie Aspose.Imaging for Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

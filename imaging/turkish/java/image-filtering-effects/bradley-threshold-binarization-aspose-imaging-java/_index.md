@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bradley Eşik Algoritmasını Kullanarak Görüntü İkilileştirmede Aspose.Imaging for Java ile Ustalaşma
 
 ## giriiş
@@ -201,11 +196,3 @@ C5: Bellek yönetimi için Java ortamınızı optimize etmeyi düşünün ve top
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Anlayışınızı derinleştirmek ve görüntü işleme projelerinizi Aspose.Imaging for Java ile geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

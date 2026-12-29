@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 마스터 이미지 최적화: 로드, 캐시 및 자르기
 
 ## 소개
@@ -126,11 +121,3 @@ public class ExpandOrCropImageFeature
             // 수정된 이미지를 JPEG 형식으로 저장합니다.
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

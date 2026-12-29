@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 實現高效的映像載入和裁剪：逐步指南
 
 ## 介紹
@@ -183,11 +178,3 @@ rasterImage.Save(outputDir + "CroppingByRectangle_out.jpg");
 - **支援論壇：** https://forum.aspose.com/c/imaging/14
 
 立即開始將這些影像處理技術整合到您的專案中，看看效能和效率的差異！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

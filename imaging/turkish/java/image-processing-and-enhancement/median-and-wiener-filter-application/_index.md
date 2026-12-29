@@ -10,12 +10,6 @@ url: /tr/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Medyan Filtre Java – Medyan ve Wiener Filtrelerini Uygulama
 
 Görüntü işleme dünyasında, gürültüyü ortaya çıkaran ve görüntüdeki genişlemeyi artıran kritik renklerdir. **median filter java** ile Aspose.Imaging for Java kullanarak resimleri etkili bir şekilde temizleyebilirsiniz. Bu öğretirken, bir parlaklığı gürültüsüzleştirmek için Median ve Wiener filtrelerini uygulama sürecini adım adım gösterirz, bu sayede karmaşık kod yazmadan profesyonel düzeyde sonuçlar elde edebilirsiniz.
@@ -121,11 +115,3 @@ C5: Evet, Aspose.Imaging for Java'ı sunucu‑tarafı görüntü işleme için w
 **Son Güncelleme:** 2026-01-17  
 **Test Edilen:** Aspose.Imaging for Java 24.11  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

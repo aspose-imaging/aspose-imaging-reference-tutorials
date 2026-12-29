@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 활용한 Java 이미지 조작 마스터하기: 종합 가이드
 
 ## 소개
@@ -246,11 +241,3 @@ A5: 다음을 사용할 수 있습니다. `setTransparentColor()` 이 방법은 
 - **지원 포럼**: [질문하기](https://forum.aspose.com/c/imaging/14)
 
 이 가이드가 Aspose.Imaging을 활용한 Java 이미지 조작 여정에 도움이 되었기를 바랍니다. 궁금한 점이 있으시면 지원 포럼을 통해 문의하시거나 설명서를 확인하여 자세한 정보를 확인하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

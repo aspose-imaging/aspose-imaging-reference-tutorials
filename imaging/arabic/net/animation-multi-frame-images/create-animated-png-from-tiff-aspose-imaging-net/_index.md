@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء صور PNG متحركة من ملفات TIFF باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -179,11 +174,3 @@ string outputFile = Path.Combine(outDir, "img4.tif.500ms.png");
 - **نسخة تجريبية مجانية**: [ابدأ مجانًا](https://releases.aspose.com/imaging/net/)
 - **رخصة مؤقتة**: [تقدم هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

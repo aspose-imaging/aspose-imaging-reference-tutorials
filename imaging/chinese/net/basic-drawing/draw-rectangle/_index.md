@@ -8,12 +8,6 @@ url: /zh/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建空白图像 Aspose – 在 .NET 中绘制矩形
 
 在 .NET 应用程序中创建和操作图像可能令人望而生畏，但使用 Aspose.Imaging，您只需几行代码即可 **create blank image Aspose** 并在其上绘制形状。在本教程中，我们将完整演示整个过程——从设置空白画布到绘制矩形——让您能够立即在 .NET 项目中添加图形。
@@ -124,14 +118,6 @@ A: 将 `BmpOptions` 替换为 `PngOptions`，并相应地更改文件扩展名�
 
 **Q: 在哪里可以找到更详细的文档？**  
 A: 在[此处](https://reference.aspose.com/imaging/net/)访问完整的 API 参考，并在[Aspose.Imaging 论坛](https://forum.aspose.com/)加入社区。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -5,11 +5,6 @@ weight: 6
 url: "/net/image-filtering-effects/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Image Filtering and Effects Tutorials for Aspose.Imaging
 
 Learn how to apply professional image effects with our Aspose.Imaging .NET filtering tutorials. These detailed guides demonstrate how to implement various filter types, apply blur and sharpening effects, reduce noise with Wiener and Gaussian filters, and create custom image enhancement algorithms. Each tutorial includes working C# code examples that show how to create visually stunning images with advanced filtering capabilities that enhance your .NET image processing applications.
@@ -45,11 +40,3 @@ Learn how to apply Otsu thresholding binarization to DICOM images using Aspose.I
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

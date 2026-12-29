@@ -48,10 +48,6 @@ url: /ko/java/format-specific-operations/master-jpeg-processing-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging을 사용한 이미지 조작 Java 튜토리얼
 
 오늘날 디지털 시대에 이미지 파일을 효율적으로 처리하는 것은 다양한 산업에서 일하는 개발자에게 필수적입니다. 동적 이미지 처리가 필요한 웹 애플리케이션을 구축하든, 이미지 품질과 성능이 중요한 데스크톱 도구를 만들든, **image manipulation Java**를 마스터하면 프로젝트가 돋보일 수 있습니다. 이 가이드는 Aspose.Imaging for Java를 사용하여 JPEG 이미지를 로드하고 디코드하며 옵션을 읽고 PNG 형식으로 변환하는 방법을 단계별로 안내합니다. 튜토리얼을 마치면 이러한 기능을 효과적으로 구현하는 방법을 확실히 이해하게 됩니다.
@@ -182,8 +178,6 @@ A: 예, 서로 다른 `Image` 인스턴스를 별도 스레드에서 안전하�
 **테스트 환경:** Aspose.Imaging 23.12 for Java  
 **작성자:** Aspose  
 
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -242,11 +236,3 @@ jpegImage.save(outputPngRectFileName, new PngOptions(), quarter);
 - [Aspose.Imaging for Java를 사용한 이미지 로딩 마스터: 궁극 가이드](/imaging/java/image-loading-saving/load-images-aspose-imaging-java-guide/)
 - [Aspose.Imaging으로 Java에서 이미지 조작 마스터: 상세 가이드](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
 - [java 이미지 변환 라이브러리 – JPEG를 CMYK/YCCK로 변환하고 Aspose.Imaging Java로 PNG 저장](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

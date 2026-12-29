@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering DICOM Image Resizing with Aspose.Imaging Java
 
 Are you struggling to resize DICOM images proportionally in your Java applications? You're not alone. Many developers face challenges when handling medical imaging files like DICOM due to their specialized format and the need for precision. In this comprehensive guide, we’ll explore how to efficiently resize DICOM images using Aspose.Imaging for Java, focusing on proportional height adjustments while maintaining image integrity.
@@ -214,11 +209,3 @@ In this guide, we’ve explored how to load and resize DICOM images proportional
 - **Support**: https://forum.aspose.com/c/imaging/14
 
 By leveraging these resources, you can deepen your understanding and effectively implement Aspose.Imaging in your Java applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

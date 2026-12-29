@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat File PSD Terindeks Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -153,11 +148,3 @@ Siap untuk mengeksplorasi lebih jauh? Cobalah menerapkan solusinya dalam skenari
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan pencitraan Anda dengan Aspose.Imaging hari ini, dan buka kemungkinan baru dalam manipulasi gambar digital!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके टेक्स्ट के साथ EMF ग्राफ़िक्स बनाएं और सहेजें: एक व्यापक गाइड
 
 ## परिचय
@@ -152,11 +147,3 @@ Aspose.Imaging के साथ काम करते समय इष्टत
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14) 
 
 Aspose.Imaging की क्षमताओं में गहराई से गोता लगाने और अपने .NET अनुप्रयोगों को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

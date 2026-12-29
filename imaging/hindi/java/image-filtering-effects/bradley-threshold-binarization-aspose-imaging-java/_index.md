@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java के साथ ब्रैडली थ्रेशोल्ड एल्गोरिदम का उपयोग करके इमेज बाइनरीकरण में महारत हासिल करना
 
 ## परिचय
@@ -201,11 +196,3 @@ A5: मेमोरी प्रबंधन के लिए अपने ज�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 अपनी समझ को गहरा करने और Aspose.Imaging for Java के साथ अपनी इमेज प्रोसेसिंग परियोजनाओं को बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Gambar TIFF Menggunakan Aspose.Imaging Java
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Dalam tutorial ini, kami mengeksplorasi cara memuat dan menyimpan gambar TIFF se
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tutorial ini membekali Anda dengan pengetahuan untuk mengimplementasikan pemrosesan gambar TIFF dalam aplikasi Java Anda secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

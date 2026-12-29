@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 加载 TIFF 图像：分步教程
 
 ## 介绍
@@ -199,11 +194,3 @@ try-with-resources 语句确保资源在使用后自动释放。此步骤初始�
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 探索这些资源，加深您的理解，并进一步提升应用程序的图像处理能力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

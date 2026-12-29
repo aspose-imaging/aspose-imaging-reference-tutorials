@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 SVG 이미지를 로드하고 저장하는 방법
 
 ## 소개
@@ -193,11 +188,3 @@ Aspose.Imaging의 기능을 더 자세히 알아보려면 광범위한 문서를
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 지금 Aspose.Imaging과 함께 여정을 시작하고 .NET 애플리케이션을 위한 이미지 처리의 새로운 잠재력을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

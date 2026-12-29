@@ -77,11 +77,6 @@ url: /pl/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć jpeg przy użyciu Aspose.Imaging dla Javy
 
 ## Wprowadzenie
@@ -246,17 +241,8 @@ Rzeczywiste scenariusze, w których możesz potrzebować **jak utworzyć jpeg** 
 **Testowano z:** Aspose.Imaging 24.10 dla Javy  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Efektywne przetwarzanie JPEG w Javie z Aspose.Imaging: wczytywanie, zapisywanie i optymalizacja](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Kompletny przewodnik przetwarzania obrazów w Javie z Aspose.Imaging dla Javy](/imaging/java/)
 - [Mistrzowska manipulacja obrazami w Javie z Aspose.Imaging: szczegółowy przewodnik](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

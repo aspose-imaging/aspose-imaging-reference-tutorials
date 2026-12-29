@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET ट्यूटोरियल के लिए Aspose.Imaging में BMP RLE4 संपीड़न
 
 Aspose.Imaging for .NET एक शक्तिशाली लाइब्रेरी है जो डेवलपर्स को BMP सहित विभिन्न छवि प्रारूपों के साथ काम करने में सक्षम बनाती है। इस ट्यूटोरियल में, हम BMP RLE4 संपीड़न तकनीक और Aspose.Imaging for .NET में इसका उपयोग करने के तरीके का पता लगाएंगे। यह चरण-दर-चरण मार्गदर्शिका आपको BMP RLE4 संपीड़न के साथ काम करने की प्रक्रिया से गुजारेगी, जिसमें पर्यावरण को सेट करने से लेकर संपीड़ित BMP छवियों को बनाने और सहेजने तक शामिल है।
@@ -120,11 +114,3 @@ A4: यदि आपको कोई समस्या आती है या 
 ### प्रश्न 5: मैं Aspose.Imaging for .NET के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 
 A5: आप Aspose.Imaging for .NET के लिए अस्थायी लाइसेंस प्राप्त कर सकते हैं। [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/) Aspose वेबसाइट पर.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

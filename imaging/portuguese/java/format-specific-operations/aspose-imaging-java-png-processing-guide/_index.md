@@ -50,11 +50,6 @@ url: /pt/java/format-specific-operations/aspose-imaging-java-png-processing-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia de Processamento de Imagens: PNG com Aspose.Imaging para Java
 
 **Introdução**
@@ -218,12 +213,3 @@ A: Absolutamente – defina tipos de filtro diferentes na mesma instância `PngO
 - [Processamento de Imagem Java com Aspose.Imaging: Carregando, Melhorando e Salvando Imagens](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Converter PNG para JPEG em Java com Aspose.Imaging: Um Guia Abrangente](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
 - [Converter PNG para PDF em Java com Aspose.Imaging: Um Guia Completo](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,11 +14,6 @@ url: /ar/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل الصور وتغيير حجمها وتخزينها مؤقتًا وحفظها بكفاءة باستخدام Aspose.Imaging للـ Java
 
 ## مقدمة
@@ -271,14 +266,6 @@ try (Image image = Image.load(dataDir + "aspose-logo.jpg")) {
 - **Support**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) 
 
 مع هذا الدليل الشامل، أنت الآن مجهز للبدء في دمج Aspose.Imaging في مشاريع Java الخاصة بك لإدارة الصور بكفاءة. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

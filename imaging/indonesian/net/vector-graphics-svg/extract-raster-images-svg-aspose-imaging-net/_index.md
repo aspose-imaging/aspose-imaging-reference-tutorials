@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Gambar Raster dari SVG Menggunakan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -144,11 +139,3 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tutorial ini dirancang untuk memandu Anda menggunakan Aspose.Imaging for .NET secara efektif, memastikan Anda mendapatkan hasil maksimal dari pustaka yang hebat ini. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

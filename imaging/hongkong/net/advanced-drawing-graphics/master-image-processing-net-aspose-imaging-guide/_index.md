@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 中的影像處理：全面的開發人員指南
 
 ## 介紹
@@ -182,11 +177,3 @@ A5：訪問 [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14) 尋求 
 - **下載：** 從以下位置取得 Aspose.Imaging 的最新版本 [這裡](https://releases。aspose.com/imaging/net/).
 - **購買：** 透過以下方式購買商業用途許可證 [Aspose 的購買門戶](https://purchase。aspose.com/buy).
 - **免費試用：** 使用臨時許可證試用以下功能： [Aspose 的試用頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildkonvertierung und -optimierung
-
 
 # Einführung
 
@@ -94,11 +87,3 @@ Meistern Sie die Kunst des Rasterbild-Speicherns mit Aspose.Imaging für Java. L
 Erfahren Sie, wie Sie Rasterbilder mit Aspose.Imaging für Java in das TIFF-Format konvertieren. Eine umfassende Anleitung zur Bildbearbeitung.
 ### [TIFF-Bildrahmenaufteilung](./tiff-image-frame-splitting/)
 Erfahren Sie, wie Sie TIFF-Bildrahmen mit Aspose.Imaging für Java teilen. Schritt-für-Schritt-Anleitung mit Voraussetzungen, Codebeispiel und FAQs für Entwickler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

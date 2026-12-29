@@ -72,11 +72,6 @@ url: /hu/java/format-conversion-export/convert-svg-to-png-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Imaging for Java elsajátítása: SVG konvertálása és átméretezése PNG-re
 
 ## Bevezetés
@@ -323,17 +318,8 @@ A: Nagy SVG‑k jelentős memóriát fogyaszthatnak; állíts be megfelelő DPI�
 - [Licenc vásárlása vagy ingyenes próba megszerzése](https://purchase.aspose.com/buy)  
 - [Közösségi fórum támogatásának elérése](https://forum.aspose.com/c/imaging/14)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hatékony SVG betöltés és mentés Aspose.Imaging for Java-val – Teljes útmutató](/imaging/java/vector-graphics-svg/aspose-imaging-java-svg-guide/)
 - [Képkezelés mestere Java-ban az Aspose.Imaging segítségével: betöltés, átméretezés, gyorsítótárazás és mentés](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [JPEG PNG-re konvertálása Aspose.Imaging Java-val: Fejlesztői útmutató](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

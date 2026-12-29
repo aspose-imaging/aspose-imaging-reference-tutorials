@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titre : Maîtriser la rastérisation des pages avec Aspose.Imaging Java : Guide complet des images vectorielles multipages
 
 ## Introduction
@@ -213,11 +208,3 @@ Prêt à donner une nouvelle dimension à vos projets d'imagerie ? Essayez ces 
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Grâce à ce guide, vous serez parfaitement équipé pour exploiter efficacement Aspose.Imaging Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

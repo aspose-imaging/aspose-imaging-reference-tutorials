@@ -74,10 +74,6 @@ url: /ar/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مسار قص في TIFF باستخدام Aspose.Imaging للـ Java
 
 في هذا الدليل الشامل ستتعلم **كيفية إنشاء مسار قص** في ملف TIFF وكيفية استخراج المسارات الموجودة باستخدام Aspose.Imaging للـ Java. في النهاية، ستكون قادرًا على تحويل صور TIFF إلى ملفات PSD قابلة للتحرير بالكامل، مما يجعلها جاهزة لبرنامج Photoshop أو أي محرر يدعم المتجهات.
@@ -279,10 +275,3 @@ private static VectorPathRecord createBezierRecord(PointF point) {
 - [تحويل الصورة إلى PSD باستخدام Aspose.Imaging للـ Java – دليل خطوة بخطوة](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [كيفية تحويل TIFF إلى GraphicsPath باستخدام Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [تحميل وحفظ صور TIFF بفعالية في Java باستخدام Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

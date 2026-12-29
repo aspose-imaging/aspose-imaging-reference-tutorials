@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajustando o brilho da imagem com Aspose.Imaging para .NET
 
 **Introdução**
@@ -175,11 +170,3 @@ R: Embora tecnicamente viáveis, ajustes extremos podem degradar a qualidade da 
 - **Fórum de Suporte**: [Comunidade Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Este guia deve servir como um recurso abrangente para dominar os ajustes de brilho com o Aspose.Imaging para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

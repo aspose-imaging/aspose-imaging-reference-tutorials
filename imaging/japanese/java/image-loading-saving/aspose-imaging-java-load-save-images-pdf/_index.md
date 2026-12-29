@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaで画像処理をマスターする：Aspose.Imagingで画像をPDFとして読み込み保存する
 
 ## 導入
@@ -163,11 +158,3 @@ A5: 本番環境で中断なく使用するには、有効なライセンスが�
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging Java のパワーを活用して、画像処理機能を向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

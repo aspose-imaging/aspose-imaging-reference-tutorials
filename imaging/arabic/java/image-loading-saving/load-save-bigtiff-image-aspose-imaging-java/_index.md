@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل وحفظ صورة BigTIFF باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -193,11 +188,3 @@ try {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Imaging for Java، والتأكد من أنك مجهز للتعامل مع أي احتياجات لمعالجة صور BigTIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

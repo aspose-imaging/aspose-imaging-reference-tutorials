@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ BMP छवियाँ बनाएँ और आरेखित करें
 
 ## परिचय
@@ -157,11 +152,3 @@ using (Image image = Image.Create(saveOptions, 100, 100))
 - **मुफ्त परीक्षण:** [परीक्षण संस्करण](https://releases.aspose.com/imaging/net/)
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

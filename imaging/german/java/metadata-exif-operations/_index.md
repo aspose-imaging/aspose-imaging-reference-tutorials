@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-Bildmetadaten- und EXIF-Tutorials mit Aspose.Imaging
 
 Unsere Metadaten- und EXIF-Tutorials bieten umfassende Anleitungen zur Verwaltung von Bildinformationen mit Aspose.Imaging in Java. Diese detaillierten Anleitungen zeigen, wie Sie EXIF-Daten lesen und schreiben, XMP-Metadaten verwalten, Miniaturbildinformationen verarbeiten und die Metadatenkonservierung während der Bildverarbeitung implementieren. Jedes Tutorial enthält vollständige Java-Codebeispiele für gängige Metadatenszenarien und unterstützt Sie beim Erstellen robuster Anwendungen, die kritische Bildinformationen während der gesamten Verarbeitungsabläufe erhalten.
@@ -42,11 +37,3 @@ Erfahren Sie, wie Sie JPEG-Bildmetadaten mit Aspose.Imaging für Java effizient 
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

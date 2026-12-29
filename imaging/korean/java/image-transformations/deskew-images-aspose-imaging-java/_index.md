@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Imaging을 사용하여 이미지 기울기를 조정하는 방법
 
 ## 소개
@@ -185,11 +180,3 @@ A: JPEG, PNG, GIF, BMP 등 다양한 이미지 형식을 지원합니다. [선�
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드가 Aspose.Imaging을 사용하여 Java 애플리케이션에서 기울기 보정 기능을 효율적으로 구현하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

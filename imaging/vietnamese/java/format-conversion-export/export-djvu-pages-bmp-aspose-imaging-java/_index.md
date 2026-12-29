@@ -65,11 +65,6 @@ url: /vi/java/format-conversion-export/export-djvu-pages-bmp-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng Dẫn Toàn Diện: Sử Dụng Aspose.Imaging Java Để Xuất Các Trang DJVU Thành Tệp BMP
 
 ## Giới thiệu
@@ -269,12 +264,3 @@ A: Tham khảo [Aspose.Imaging documentation](https://reference.aspose.com/imagi
 - [Chuyển Đổi DjVu sang PNG Đen‑Trắng với Aspose.Imaging cho Java | Hướng Dẫn Chuyển Đổi Định Dạng](/imaging/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/)
 - [Chuyển Đổi DjVu sang TIFF trong Java với Aspose.Imaging: Hướng Dẫn Từng Bước](/imaging/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging-java/)
 - [Chuyển Đổi DjVu sang PDF bằng Aspose.Imaging cho Java - Hướng Dẫn Từng Bước](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إخفاء الصور تلقائيًا باستخدام Aspose.Imaging Java باستخدام طريقة GraphCut
 
 في عصرنا الرقمي، تُعدّ معالجة الصور ومعالجتها جزءًا أساسيًا من العديد من تطبيقات البرمجيات، بدءًا من أدوات تحرير الصور وصولًا إلى أنظمة التعلم الآلي التي تتطلب كشف الكائنات وتجزئتها. ومن الميزات الفعّالة المتاحة في Aspose.Imaging لـ Java، الإخفاء التلقائي للصور باستخدام أسلوب التجزئة GraphCut. سيرشدك هذا البرنامج التعليمي خلال عملية تطبيق هذه الميزة، ويساعدك على دمجها بسلاسة في مشاريعك.
@@ -234,11 +229,3 @@ class LEIntegerReader {
 - **يدعم**: [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك لإتقان إخفاء الصور تلقائيًا باستخدام Aspose.Imaging وJava اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

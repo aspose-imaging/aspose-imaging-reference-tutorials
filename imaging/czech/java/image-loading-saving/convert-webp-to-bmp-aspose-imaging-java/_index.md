@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést WebP do BMP pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -176,11 +171,3 @@ Neváhejte a zkuste implementovat tyto kroky ve svém vlastním vývojovém pros
 - **Fórum podpory:** [Fórum podpory pro zobrazovací technologie Aspose](https://forum.aspose.com/c/imaging/14)
 
 Neváhejte prozkoumat tyto zdroje a integrovat Aspose.Imaging do svých projektů pro bezproblémové zpracování obrazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

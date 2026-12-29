@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging の .NET 画像変換チュートリアル
 
 画像変換チュートリアルでは、.NET で画像の形状と寸法を操作するための詳細なガイダンスを提供しています。これらの実践的なガイドに従って、画像の縦横比を維持したままサイズを変更する方法、特定の領域をトリミングする方法、正確な角度で画像を回転する方法、複雑な幾何学的変換を実装する方法などを学習できます。これらのチュートリアルには、一般的な変換操作の完全な C# コード例が含まれており、画像の外観と寸法を正確に制御できるアプリケーションの構築に役立ちます。
@@ -66,11 +61,3 @@ Aspose.Imaging for Javaを使用してJPEG画像を270度回転させる方法�
 - [Aspose.Imagingフォーラム](https://forum.aspose.com/c/imaging)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /el/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πολυσελίδων tiff και animated gif java – Aspose.Imaging animation tutorials
 
 Αν ψάχνετε να **create animated GIF Java** projects—ή χρειάζεστε **create multi page tiff** αρχεία για αναφορές, αρχειοθέτηση ή επεξεργασία εικόνων σε batch—αυτός ο οδηγός καλύπτει τις ανάγκες σας. Θα περάσουμε από τις βασικές έννοιες, θα εξηγήσουμε γιατί το Aspose.Imaging είναι η βιβλιοθήκη‑πρώτος επιλογή για Java animation και multi‑frame image handling, και θα σας κατευθύνουμε σε πρακτικά tutorials που δείχνουν τα πάντα από τον έλεγχο πλαισίων GIF μέχρι τη δημιουργία multi‑page TIFF.
@@ -149,13 +145,13 @@ public class CreateMultiPageTiff {
 5. **Save** την κίνηση σε δίσκο ή σε ροή εξόδου.
 
 ## Πρόσθετοι πόροι
-- [Προηγμένη επεξεργασία GIF σε java με Aspose.Imaging: έλεγχος πλαισίου και επανάληψης]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [Μετατροπή TIFF σε BMP Frames χρησιμοποιώντας Aspose.Imaging σε Java]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Δημιουργία Animated GIFs από Frames με Aspose.Imaging for Java (Tutorial)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Δημιουργία animated pNGs σε java με Aspose.Imaging: ολοκληρωμένος οδηγός]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Δημιουργία Multi‑Page TIFF με Aspose.Imaging for Java: Πλήρης Οδηγός]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Δημιουργία animated pNGs σε java με Aspose.Imaging: οδηγός προγραμματιστή]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Αποτελεσματική επεξεργασία Multi‑frame TIFF σε Java με Aspose.Imaging]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Προηγμένη επεξεργασία GIF σε java με Aspose.Imaging: έλεγχος πλαισίου και επανάληψης](./gif-manipulation-java-aspose-imaging-guide/)
+- [Μετατροπή TIFF σε BMP Frames χρησιμοποιώντας Aspose.Imaging σε Java](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Δημιουργία Animated GIFs από Frames με Aspose.Imaging for Java (Tutorial)](./create-gif-from-frames-aspose-imaging-java/)
+- [Δημιουργία animated pNGs σε java με Aspose.Imaging: ολοκληρωμένος οδηγός](./aspose-imaging-java-animated-png-guide/)
+- [Δημιουργία Multi‑Page TIFF με Aspose.Imaging for Java: Πλήρης Οδηγός](./create-multi-page-tiff-aspose-imaging-java/)
+- [Δημιουργία animated pNGs σε java με Aspose.Imaging: οδηγός προγραμματιστή](./create-animated-png-aspose-imaging-java-guide/)
+- [Αποτελεσματική επεξεργασία Multi‑frame TIFF σε Java με Aspose.Imaging](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Τεκμηρίωση Aspose.Imaging for Java](https://docs.aspose.com/imaging/java/)
 - [Αναφορά API Aspose.Imaging for Java](https://reference.aspose.com/imaging/java/)
 - [Λήψη Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/)
@@ -195,11 +191,3 @@ A: Ναι, μπορείτε να αποθηκεύσετε σε `OutputStream` γ
 - [Μετατροπή Multi Page TIFF σε BMP χρησιμοποιώντας Aspose.Imaging for Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Διαίρεση Multi Page TIFF Frames με Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java Multi Page Tiff Ccittfax3 Συμπίεση Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

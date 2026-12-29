@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 載入並儲存 TIFF 影像的指南
 
 ## 介紹
@@ -158,11 +153,3 @@ A5：訪問 [Aspose 文檔](https://reference.aspose.com/imaging/net/) 獲得全
 - **免費試用：** [試用版下載](https://releases.aspose.com/imaging/net/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

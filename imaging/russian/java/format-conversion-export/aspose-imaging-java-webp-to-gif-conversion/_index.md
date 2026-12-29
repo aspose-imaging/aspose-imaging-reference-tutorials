@@ -15,11 +15,6 @@ url: /ru/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение конвертации изображений: использование Aspose.Imaging Java для преобразования WebP в GIF
 
 ## Введение
@@ -230,11 +225,3 @@ A: Да, библиотека может работать с анимирова�
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

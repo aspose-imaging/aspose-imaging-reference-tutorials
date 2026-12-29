@@ -65,11 +65,6 @@ url: /th/java/format-conversion-export/export-odp-to-png-aspose-imaging-java-cus
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีแปลง ODP เป็น PNG ด้วย Aspose.Imaging สำหรับ Java – ฟอนต์กำหนดเองและคู่มือการส่งออก
 
 ในแอปพลิเคชัน Java สมัยใหม่ การแปลงไฟล์ OpenDocument Presentation (ODP) ให้เป็นภาพ PNG คุณภาพสูงเป็นความต้องการทั่วไป—โดยเฉพาะเมื่อคุณต้องการรักษาแบรนด์ผ่านฟอนต์กำหนดเอง บทเรียนนี้จะแสดง **วิธีแปลง ODP** เป็น PNG ด้วย Aspose.Imaging สำหรับ Java, แนะนำการตั้งค่าโฟลเดอร์ฟอนต์กำหนดเอง, การปิดการใช้งานฟอนต์สำรองของระบบ, และการปรับแต่งตัวเลือกการเรสเตอร์ไลซ์เพื่อประสิทธิภาพที่ดีที่สุด
@@ -246,12 +241,3 @@ A: Explore the official [Aspose.Imaging documentation](https://reference.aspose.
 
 - [Convert ODG to PNG with Aspose.Imaging for Java: A Complete Guide](/imaging/java/format-conversion-export/convert-odg-to-png-aspose-imaging-java/)  
 - [Efficient Image Conversion in Java with Aspose.Imaging: A Complete Guide](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

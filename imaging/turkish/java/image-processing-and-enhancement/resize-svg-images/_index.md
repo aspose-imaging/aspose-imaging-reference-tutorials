@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java ile SVG Görüntülerini Yeniden Boyutlandırın
 
 Java kullanarak SVG resimlerini etkili ve verimli bir şekilde yeniden boyutlandırmak mı istiyorsunuz? Aspose.Imaging for Java bunu başarmanıza yardımcı olacak güçlü bir çözüm sunar. Bu kapsamlı kılavuzda, ön koşullardan başlayarak, paketleri içe aktararak ve her örneği ayrıntılı adımlara ayırarak sizi adım adım süreçte yönlendireceğiz.
@@ -43,7 +37,6 @@ import com.aspose.imaging.imageoptions.SvgRasterizationOptions;
 ```
 
 Artık gerekli paketleri içe aktardığımıza göre, örneği birden fazla adıma bölelim ve bir SVG resmini adım adım yeniden boyutlandıralım.
-
 
 ## Adım 1: Dizin Yollarını Tanımlayın
 
@@ -121,11 +114,3 @@ C4: Evet, Aspose.Imaging görüntü kırpma, döndürme ve farklı formatlar ara
 ### S5: Aspose.Imaging'i ticari projelerde kullanabilir miyim?
 
 C5: Evet, Aspose.Imaging ticari projelerde kullanılabilir. Lisanslama bilgilerini Aspose web sitesinde bulabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

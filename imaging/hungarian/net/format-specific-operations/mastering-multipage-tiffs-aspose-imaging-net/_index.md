@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása az Aspose.Imaging .NET segítségével: Többoldalas TIFF fájlok létrehozása
 
 ## Bevezetés
@@ -161,11 +156,3 @@ Próbáld meg megvalósítani ezt a megoldást a következő projektedben, hogy 
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ez az átfogó útmutató felvértezi Önt az Aspose.Imaging for .NET hatékony használatához a projektjeiben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

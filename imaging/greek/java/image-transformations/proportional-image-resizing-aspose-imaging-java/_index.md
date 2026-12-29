@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της αναλογικής αλλαγής μεγέθους εικόνας με το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -203,11 +198,3 @@ import com.aspose.imaging.examples.Utils;
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** [Δοκιμάστε το Aspose.Imaging δωρεάν](https://releases.aspose.com/imaging/java/) και [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας στην επεξεργασία εικόνων με σιγουριά, γνωρίζοντας ότι έχετε στη διάθεσή σας τα κατάλληλα εργαλεία!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Gambar ke PDF dengan Aspose.Imaging untuk Java
 
 Di era digital saat ini, kemampuan untuk memanipulasi dan mengonversi gambar merupakan keterampilan yang berharga. Baik Anda sedang mengerjakan proyek desain grafis, mengarsipkan dokumen, atau sekadar perlu mengonversi gambar ke format yang lebih mudah diakses, Aspose.Imaging for Java merupakan solusi yang hebat. Dalam panduan langkah demi langkah ini, kita akan membahas cara mengonversi gambar ke PDF menggunakan Aspose.Imaging for Java.
@@ -102,11 +96,3 @@ A4: Aspose.Imaging untuk Java mendukung berbagai format gambar, termasuk BMP, JP
 ### Q5: Dapatkah saya menyesuaikan pengaturan PDF lebih lanjut saat mengonversi gambar?
 
 A5: Tentu saja! Anda dapat mengubah opsi PDF sesuai kebutuhan, seperti menyesuaikan kompresi, mengatur metadata, dan banyak lagi. Lihat dokumentasi untuk opsi terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

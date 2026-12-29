@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images en Java : guide complet sur Aspose.Imaging Java
 
 ## Introduction
@@ -185,11 +180,3 @@ L'essai gratuit comporte des limitations d'évaluation, telles que l'apparition 
 - **Soutien:** [Assistance du forum Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Grâce à ce guide complet, vous êtes prêt à utiliser Aspose.Imaging pour Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

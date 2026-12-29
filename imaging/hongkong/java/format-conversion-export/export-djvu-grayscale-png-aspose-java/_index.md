@@ -60,11 +60,6 @@ url: /zh-hant/java/format-conversion-export/export-djvu-grayscale-png-aspose-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 將 DjVu 匯出為灰階 PNG
 
 ## 簡介
@@ -272,17 +267,8 @@ A: 絕對可以。將範例程式碼放入 `for` 迴圈或使用平行串流，�
 **測試環境：** Aspose.Imaging for Java 25.5  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Efficient PNG Image Processing with Aspose.Imaging for Java - Step-by-Step Guide](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Grayscale Image Conversion in Java with Aspose.Imaging: A Comprehensive Guide](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
 - [Efficient Image Conversion in Java with Aspose.Imaging: A Complete Guide](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

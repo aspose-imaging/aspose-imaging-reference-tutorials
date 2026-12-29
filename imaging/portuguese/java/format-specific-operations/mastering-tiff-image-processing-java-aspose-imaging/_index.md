@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Título: Dominando o processamento de imagens TIFF com Aspose.Imaging Java
 
 ## Introdução
@@ -248,11 +243,3 @@ Você aprendeu a aproveitar o poder do Aspose.Imaging para Java para processar i
 - **Apoiar:** [Fóruns Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia, você estará preparado para integrar o processamento de imagens TIFF aos seus aplicativos Java sem problemas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมสำหรับการแปลง DICOM พร้อมตัวเลือกการบีบอัดโดยใช้ Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ Run-Length Encoding (RLE) เป็นวิธีการบีบอัดข
 ## ส่วนคำถามที่พบบ่อย
 1. **ฉันสามารถใช้ Aspose.Imaging ได้ฟรีหรือไม่?**
    - ใช่ คุณสามารถเริ่มต้นด้วย [ทดลองใช้งานฟรี](https://purchase.aspose.com/temporary-license/)ซึ่งทำให้คุณสามารถประเมินคุณสมบัติต่างๆ ก่อนการซื้อได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

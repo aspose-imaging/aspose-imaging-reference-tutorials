@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënte WMF naar PNG-conversie met Aspose.Imaging in .NET
 
 ## Invoering
@@ -132,11 +127,3 @@ Je hebt met succes geleerd hoe je een WMF-bestand naar PNG converteert met Aspos
 - **Licentie kopen:** Koop een licentie voor volledige toegang via [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Start met de gratis proefperiode van Aspose om functies te testen.
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan als u het product wilt evalueren met het oog op aankoop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

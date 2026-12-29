@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل معالجة الصور .NET الكامل مع Aspose.Imaging
 
 ## قم بتمكين تطبيقات .NET الخاصة بك باستخدام معالجة الصور الاحترافية
@@ -196,11 +190,3 @@
 
 ### [إدارة الذاكرة والأداء](./memory-management-performance/)
 أنشئ تطبيقات معالجة صور عالية الأداء باستخدام Aspose.Imaging لـ .NET. تعلّم أساليب إدارة الذاكرة بكفاءة، وتحسين ذاكرة التخزين المؤقت، ومراقبة الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

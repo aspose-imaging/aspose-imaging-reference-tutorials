@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Görüntü Bölümlendirmesinde Ustalaşma: Grafik Kesim Otomatik Maskeleme için Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -179,11 +174,3 @@ Sonraki adımlar? Farklı yapılandırmaları deneyin veya bu özelliği tam pot
 - **İndirmek**: En son sürümlere şu şekilde erişin: [Aspose Sürümleri](https://releases.aspose.com/imaging/net/).
 - **Satın Al ve Ücretsiz Deneme**: Resmi mağazadan denemeyi veya satın almayı düşünün [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy) Ve [Ücretsiz Denemeler](https://releases.aspose.com/imaging/net/).
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

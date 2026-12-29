@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lọc hình ảnh DICOM với Aspose.Imaging cho Java
 
 Khi lĩnh vực hình ảnh y khoa phát triển, khả năng xử lý hình ảnh DICOM (Hình ảnh kỹ thuật số và truyền thông trong y khoa) ngày càng trở nên quan trọng. Hình ảnh DICOM chứa nhiều thông tin y khoa, nhưng đôi khi, chúng cần được cải tiến và lọc để nâng cao chất lượng hoặc trích xuất các tính năng cụ thể. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình áp dụng bộ lọc cho hình ảnh DICOM bằng Aspose.Imaging for Java. Thư viện mạnh mẽ này cung cấp nhiều tính năng để xử lý và chỉnh sửa hình ảnh, khiến nó trở thành một công cụ vô giá đối với các chuyên gia chăm sóc sức khỏe, nhà nghiên cứu và nhà phát triển.
@@ -117,11 +111,3 @@ A4: Có, Aspose.Imaging for Java cung cấp nhiều bộ lọc và tùy chọn �
 ### Câu hỏi 5: Tôi có thể nhận hỗ trợ cho Aspose.Imaging cho Java ở đâu?
 
 A5: Bạn có thể truy cập diễn đàn cộng đồng Aspose.Imaging [đây](https://forum.aspose.com/) để đặt câu hỏi, tìm kiếm sự giúp đỡ và tham gia vào cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

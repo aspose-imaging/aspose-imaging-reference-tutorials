@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa xử lý hình ảnh với Aspose.Imaging cho .NET: Cài đặt bộ nhớ đệm và bảng màu GIF tùy chỉnh
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ Khám phá thêm nhiều tính năng được cung cấp bởi Aspose.Imaging tr
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Imaging .NET ngay hôm nay và mở ra những khả năng mới trong xử lý hình ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

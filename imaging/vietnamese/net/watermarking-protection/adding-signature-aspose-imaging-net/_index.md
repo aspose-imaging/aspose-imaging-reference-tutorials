@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm chữ ký vào hình ảnh bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Bây giờ bạn đã học cách sử dụng Aspose.Imaging cho .NET để ph�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để khám phá sâu hơn và khai thác toàn bộ tiềm năng của Aspose.Imaging cho nhu cầu xử lý hình ảnh của bạn. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

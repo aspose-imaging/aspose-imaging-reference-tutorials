@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować obrazy z niestandardowymi źródłami czcionek za pomocą Aspose.Imaging Java
 
 ## Wstęp
@@ -196,11 +191,3 @@ Kolejne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji paki
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/imaging/java/)
 
 Mamy nadzieję, że ten przewodnik był pouczający i pomocny. Jeśli masz dalsze pytania, skontaktuj się z nami [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14). Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

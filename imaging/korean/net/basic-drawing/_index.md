@@ -9,12 +9,6 @@ url: /ko/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET을 사용한 기본 그리기
 
 디지털 그래픽의 아름다움에 감탄하고 그것을 어떻게 만들 수 있는지 궁금해 본 적이 있다면, 여기가 바로 맞는 곳입니다. **이 가이드에서는 Aspose.Imaging for .NET을 사용하여 타원을 만드는 방법**을 배우면서 다른 필수 그리기 기본 요소도 마스터하게 됩니다. Aspose.Imaging for .NET은 가능성의 세계를 열어주어 그림을 통해 창의성을 발휘할 수 있게 합니다. 숙련된 개발자이든 .NET 그래픽 세계에 이제 막 발을 들인 사람이든, 이 단계별 가이드는 과정을 쉽고 즐겁게 만들어 줍니다.
@@ -89,11 +83,3 @@ A: 위에 나열된 상세한 하위 튜토리얼을 확인하거나 공식 Aspo
 **마지막 업데이트:** 2026-02-09  
 **테스트 환경:** Aspose.Imaging for .NET (latest release)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Imaging v Javě pro dithering obrázků a konfigurovatelné cesty
 
 ### Zavedení
@@ -206,11 +201,3 @@ Pro další zkoumání a podporu:
 - **Fórum podpory:** [Podpora Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Začněte ještě dnes prozkoumávat možnosti s Aspose.Imaging pro Javu a vylepšete své projekty zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

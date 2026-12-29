@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ इमेज प्रोसेसिंग में महारत हासिल करना: PNG लोड और बाइनरीज़ करना
 
 ## परिचय
@@ -165,11 +160,3 @@ A5: छवियों को क्रमिक रूप से संसा�
 - **सहायता:** [सामुदायिक मंच](https://forum.aspose.com/c/imaging/14)
 
 इन संसाधनों का लाभ उठाकर, आप Aspose.Imaging for Java की अपनी समझ और अनुप्रयोग को और बेहतर बना सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

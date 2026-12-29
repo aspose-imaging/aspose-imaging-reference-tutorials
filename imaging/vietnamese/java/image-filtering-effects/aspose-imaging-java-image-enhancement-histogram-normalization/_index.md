@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc nâng cao hình ảnh: Tải và chuẩn hóa biểu đồ Histogram của hình ảnh bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Hãy hành động ngay hôm nay bằng cách thử nghiệm những kỹ thuậ
 - **Ủng hộ**: [Tham gia Diễn đàn](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo các hướng dẫn này, bạn sẽ được trang bị tốt để cải thiện hình ảnh của mình bằng các tính năng chuẩn hóa biểu đồ của Aspose.Imaging Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

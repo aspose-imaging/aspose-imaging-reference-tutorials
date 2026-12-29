@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och ändrar storlek på en DICOM-bild med Aspose.Imaging Java
 
 ## Introduktion
@@ -202,11 +197,3 @@ Redo att prova? Implementera dessa lösningar och utforska mer om Aspose.Imaging
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Den här handledningen ger dig kunskapen för att manipulera DICOM-bilder med Aspose.Imaging Java, vilket säkerställer att dina applikationer är både effektiva och skalbara. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

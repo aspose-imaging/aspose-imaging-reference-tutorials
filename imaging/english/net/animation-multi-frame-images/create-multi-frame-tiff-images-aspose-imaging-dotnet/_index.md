@@ -10,11 +10,6 @@ keywords:
 - configure TiffOptions in .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Learn to Convert JPEG to TIFF and Create Multi-Frame TIFF Images Using Aspose.Imaging for .NET
 
 ## Introduction
@@ -261,14 +256,6 @@ This tutorial covered the essential steps for **convert JPEG to TIFF** and creat
 
 ---
 
-
 **Last Updated:** 2026-02-09  
 **Tested With:** Aspose.Imaging for .NET (latest stable version)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java による画像処理の習得: ラスター画像の読み込みとディザリング
 
 ## 導入
@@ -195,11 +190,3 @@ Aspose.Imaging for Javaを使用してラスター画像を読み込み、処理
 - **無料トライアル**まずは無料トライアルで機能をご確認ください [Aspose ダウンロード](https://releases。aspose.com/imaging/java/).
 - **一時ライセンス**延長テストのための一時ライセンスを申請するには [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティに参加して助けを求めましょう [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

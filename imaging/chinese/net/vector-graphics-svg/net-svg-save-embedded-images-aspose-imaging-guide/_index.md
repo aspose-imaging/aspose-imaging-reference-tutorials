@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 实现嵌入图像的 .NET SVG 保存功能的综合指南
 
 ## 介绍
@@ -167,11 +162,3 @@ A5：是的，您可以根据需要加载并进一步操作 SVG 文件。只需�
 - **免费试用**： [从免费试用开始](https://releases.aspose.com/imaging/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

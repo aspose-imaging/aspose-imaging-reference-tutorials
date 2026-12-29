@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst- en meethandleidingen met Aspose.Imaging .NET
-
 
 Ben je geïntrigeerd door het idee om tekst in afbeeldingen nauwkeurig te meten? Dan ben je hier aan het juiste adres! In dit artikel duiken we in de wereld van tekstmeting met Aspose.Imaging voor .NET. We verkennen deze krachtige .NET-bibliotheek, die nauwkeurige en efficiënte mogelijkheden voor tekstmeting biedt. Tegen de tijd dat je dit artikel hebt gelezen, ben je goed op weg om een expert in tekstmeting te worden.
 
@@ -36,11 +29,3 @@ Dit artikel was uw gids voor het beheersen van tekstmeting met Aspose.Imaging vo
 ## Tekst- en meethandleidingen
 ### [Tekst meten in Aspose.Imaging voor .NET](./measure-text/)
 Meet tekst in afbeeldingen met Aspose.Imaging voor .NET. Een krachtige .NET-bibliotheek. Nauwkeurige en efficiënte tekstmeting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

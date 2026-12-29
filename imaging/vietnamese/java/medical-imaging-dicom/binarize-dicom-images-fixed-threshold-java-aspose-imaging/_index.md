@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thực hiện nhị phân hóa với ngưỡng cố định trên hình ảnh DICOM bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Hãy thử trước khi mua tại [Phát hành](https://releases.aspose.com/imaging/java/) hoặc xin giấy phép tạm thời từ [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn sẽ được trang bị để triển khai nhị phân ngưỡng cố định trên hình ảnh DICOM bằng Aspose.Imaging for Java một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

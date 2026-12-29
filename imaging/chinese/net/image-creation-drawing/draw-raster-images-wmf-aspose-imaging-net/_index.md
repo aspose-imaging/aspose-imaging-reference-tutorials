@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 将光栅图像绘制到 WMF 文件上
 
 ## 介绍
@@ -190,11 +185,3 @@ Aspose.Imaging 与 .NET Core 和 .NET 5/6+ 完全兼容，适合跨平台开发�
 - **购买许可证**：购买许可证以便继续使用 [此链接](https://purchase.aspose.com/buy)
 - **免费试用**：下载试用版来测试功能 [这里](https://releases.aspose.com/imaging/net/)
 - **临时执照**：申请临时许可证以获得完整功能访问 [这里](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

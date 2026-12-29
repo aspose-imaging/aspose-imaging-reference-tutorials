@@ -77,10 +77,6 @@ url: /ja/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java を使用した画像処理のマスタリング：JPEG の読み込みと保存
 
 ## はじめに
@@ -289,10 +285,3 @@ A: バージョン 25.5 以降、Aspose.Imaging は実験的に JPEG‑XL をサ
 - [Aspose.Imaging を使用した Java の画像処理マスター：読み込み、リサイズ、キャッシュ、保存](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging を使用した Java の効率的な画像処理：読み込み、フィルタ、保存](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Aspose.Imaging Java：WebP 画像フレームの読み込みと保存チュートリアル](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

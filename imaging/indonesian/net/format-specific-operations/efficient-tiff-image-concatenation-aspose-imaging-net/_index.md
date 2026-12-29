@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penggabungan Gambar TIFF yang Efisien dengan Aspose.Imaging .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -239,11 +234,3 @@ Muat dan proses frame secara selektif, pastikan Anda mengelola penggunaan memori
 
 **3. Apakah metode ini dapat digunakan untuk format gambar lain?**
 Ya, Aspose.Imaging mendukung berbagai format seperti JPEG, PNG, BMP, dll., dengan fungsionalitas yang serupa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

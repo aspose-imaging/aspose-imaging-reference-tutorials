@@ -65,10 +65,6 @@ url: /ru/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение манипуляций с кадрами TIFF‑изображений с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -269,10 +265,3 @@ A: Aspose.Imaging может потоково обрабатывать до 1 
 - [Конвертация многокадрового TIFF в JPEG с Aspose.Imaging для Java — Полное руководство](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Разделение кадров многостраничного TIFF с Aspose.Imaging для Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Обработка многокадрового TIFF в Java с использованием Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

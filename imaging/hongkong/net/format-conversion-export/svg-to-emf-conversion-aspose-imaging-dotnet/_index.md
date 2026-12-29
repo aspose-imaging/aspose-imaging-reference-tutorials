@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 將 SVG 轉換為 EMF：逐步指南
 
 ## 介紹
@@ -163,11 +158,3 @@ A5：檢查檔案路徑，確保 Aspose.Imaging 已正確安裝，並查看錯�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 在實施解決方案的過程中，歡迎隨意瀏覽這些資源，以獲得更詳細的指導和支援。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

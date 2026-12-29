@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obracanie obrazów JPEG za pomocą Aspose.Imaging w Javie: przewodnik krok po kroku
 
 ## Wstęp
@@ -177,11 +172,3 @@ Aby uzyskać więcej informacji i poznać szczegóły:
 - **Pobierz Aspose.Imaging**: [Strona wydań](https://releases.aspose.com/imaging/net/)
 - **Opcje zakupu licencji**: [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Sprawdź opcje próbne na [Sekcja pobierania](https://releases.aspose.com/imaging/net/) lub uzyskać tymczasową licencję za pośrednictwem [Formularz wniosku o licencję](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

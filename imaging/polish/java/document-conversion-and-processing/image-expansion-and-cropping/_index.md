@@ -38,12 +38,6 @@ url: /pl/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biblioteka manipulacji obrazami Java – Rozszerzanie i przycinanie obrazów przy użyciu Aspose.Imaging
 
 Manipulowanie obrazami jest codzienną potrzebą programistów webowych, projektantów i każdego, kto pracuje z mediami cyfrowymi. W tym samouczku nauczysz się **jak rozszerzyć obraz** oraz jak efektywnie go przyciąć przy użyciu Aspose.Imaging dla Javy, wiodącej **biblioteki manipulacji obrazami java**. Przejdziemy przez cały proces — od wczytania obrazu źródłowego, przez buforowanie danych, definiowanie prostokąta przycinania, aż po zapisanie przyciętego wyniku.
@@ -160,17 +154,8 @@ Eksperymentuj dalej, wypróbowując inne transformacje, takie jak obrót, znak w
 **Testowano z:** Aspose.Imaging for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Przetwarzanie obrazów w Javie z Aspose.Imaging: Ładowanie, buforowanie i przycinanie](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Mistrzowskie przetwarzanie obrazów z Aspose.Imaging dla Javy: Ładowanie, zapisywanie i usuwanie tła](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Równoległe przetwarzanie obrazów w Javie z Aspose.Imaging: Wielowątkowość i przetwarzanie wsadowe](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

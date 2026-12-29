@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 支持在 Aspose.Imaging for .NET 中存储 XMP 标签
 
 Aspose.Imaging for .NET 是一个功能强大的库，允许您在 .NET 环境中处理各种图像格式。在本教程中，我们将探讨如何在 Aspose.Imaging for .NET 中支持存储 XMP（可扩展元数据平台）标签。XMP 标签对于向图像添加元数据信息至关重要，它使您的数字资产组织和管理更加轻松。我们将该过程分解为多个步骤，以帮助您了解如何实现这一点。
@@ -122,12 +116,3 @@ A4：您可以访问 [Aspose.Imaging for .NET论坛](https://forum.aspose.com/) 
 ### 问题5：如何获得 Aspose.Imaging for .NET 的临时许可证？
 
 A5：您可以通过访问获取 Aspose.Imaging for .NET 的临时许可证 [此链接](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

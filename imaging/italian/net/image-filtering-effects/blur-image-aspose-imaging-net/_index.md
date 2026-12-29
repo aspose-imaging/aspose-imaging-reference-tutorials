@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come sfocare un'immagine usando Aspose.Imaging per .NET
 
 Sfocare le immagini può migliorarne l'aspetto estetico o oscurare efficacemente informazioni sensibili: un'esigenza comune nelle attività di elaborazione delle immagini. Questa guida completa vi mostrerà come utilizzare la libreria Aspose.Imaging per .NET per applicare effetti di sfocatura gaussiana.
@@ -154,11 +149,3 @@ Hai imparato come sfocare un'immagine utilizzando Aspose.Imaging per .NET, con i
 - **Prova gratuita**: [Inizia una prova gratuita](https://releases.aspose.com/imaging/net/)
 - **Licenza temporanea**: [Ottieni la tua patente temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

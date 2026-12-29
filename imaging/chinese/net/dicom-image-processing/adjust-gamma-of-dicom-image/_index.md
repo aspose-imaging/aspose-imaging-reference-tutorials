@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 调整 DICOM 图像伽玛
 
 处理医学图像时，通常需要进行精确的调整以提高其质量和清晰度。Aspose.Imaging for .NET 是一个功能强大的库，可让您处理各种图像格式，包括 DICOM（医学数字成像和通信）。在本分步指南中，我们将引导您完成使用 Aspose.Imaging for .NET 调整 DICOM 图像伽玛值的过程。
@@ -106,11 +100,3 @@ A4：Aspose.Imaging for .NET 提供广泛的功能，包括图像裁剪、调整
 ### 问题5：如何获得 Aspose.Imaging for .NET 的技术支持？
 
 A5：如需技术协助和社区支持，您可以访问 [Aspose.Imaging 论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

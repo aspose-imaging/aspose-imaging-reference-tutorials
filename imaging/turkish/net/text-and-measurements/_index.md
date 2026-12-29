@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging .NET ile Metin ve Ölçüm Eğitimleri
-
 
 Görsellerdeki metni doğru bir şekilde ölçme fikri ilginizi çekti mi? Doğru yerdesiniz! Bu makalede, .NET için Aspose.Imaging kullanarak metin ölçümü dünyasına dalacağız. Hassas ve etkili metin ölçümü yetenekleri sunan bu güçlü .NET kütüphanesini keşfedeceğiz. Okumayı bitirdiğinizde, bir metin ölçümü uzmanı olma yolunda ilerlemiş olacaksınız.
 
@@ -36,11 +29,3 @@ Bu makale, Aspose.Imaging for .NET kullanarak metin ölçümünde ustalaşmanız
 ## Metin ve Ölçüm Eğitimleri
 ### [Aspose.Imaging for .NET'te Metni Ölçme](./measure-text/)
 Aspose.Imaging for .NET kullanarak resimlerdeki metni ölçün. Güçlü bir .NET kütüphanesi. Kesin ve etkili metin ölçümü.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

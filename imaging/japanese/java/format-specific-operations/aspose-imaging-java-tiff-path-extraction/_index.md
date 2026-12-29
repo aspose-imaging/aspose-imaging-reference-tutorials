@@ -74,10 +74,6 @@ url: /ja/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java を使用した TIFF のクリッピングパス作成
 
 この包括的なガイドでは、TIFF ファイルで **クリッピングパスを作成する方法** と、Aspose.Imaging for Java を使用して既存のパスを抽出する方法を学びます。最後には、TIFF 画像を完全に編集可能な PSD ファイルに変換でき、Photoshop やベクター対応エディタで使用できるようになります。
@@ -277,10 +273,3 @@ A: 複雑な形状は作成後に手動で調整が必要になる場合があ�
 - [Aspose.Imaging for Java を使用した画像の PSD 変換 – ステップバイステップガイド](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Aspose.Imaging Java で TIFF を GraphicsPath に変換する方法](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Aspose.Imaging を使用した Java での TIFF 画像の効率的なロードと保存](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

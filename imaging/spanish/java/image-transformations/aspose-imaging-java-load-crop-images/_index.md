@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Título: Dominando Aspose.Imaging Java: Carga y recorta imágenes sin esfuerzo
 
 ## Introducción
@@ -158,11 +153,3 @@ continuación, considere explorar otras características de Aspose.Imaging o int
 - **Prueba gratuita y licencia temporal:** Comience con una prueba o solicite una licencia temporal en [Ensayos de Aspose](https://releases.aspose.com/imaging/java/) y [Página de licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Siguiendo esta guía completa, ya estás preparado para afrontar fácilmente los retos del procesamiento de imágenes con Aspose.Imaging para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

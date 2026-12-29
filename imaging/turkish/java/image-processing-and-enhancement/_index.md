@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü İşleme ve Geliştirme
 
 ## giriiş 
@@ -124,11 +118,3 @@ Java için Aspose.Imaging'i kullanarak görüntü parlaklığını nasıl ayarla
 Java için Aspose.Imaging'i kullanarak DICOM görüntülerine filtrelerin nasıl uygulanacağını öğrenin. Tıbbi görüntülemeyi kolaylıkla geliştirin.
 ### [Görüntü İkilileştirme](./bradleys-adaptive-threshold-binarization/)
 Java için Aspose.Imaging ile görüntü ikilileştirmeyi öğrenin. DICOM görüntülerini kolayca dönüştürün. Kod örnekleriyle adım adım kılavuzu keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 在 .NET 中优化 PNG 文件大小
 
 ## 介绍
@@ -157,11 +152,3 @@ A5：虽然它用途广泛，但一定要回顾一下 [文档](https://reference
 - **免费试用**：通过下载 [免费试用](https://releases。aspose.com/imaging/net/).
 - **临时执照**：从以下位置获取临时许可证以进行扩展评估 [临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：联系社区或寻求帮助 [Aspose 支持论坛](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

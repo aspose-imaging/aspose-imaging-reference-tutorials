@@ -15,12 +15,6 @@ url: /es/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recortar una imagen a un rectángulo con Aspose.Imaging for Java
 
 En el mundo digital de hoy, saber **cómo recortar una imagen** de forma rápida y fiable es un requisito esencial para cualquier flujo de trabajo de imágenes basado en Java. Ya sea que estés recortando fotos subidas por usuarios para un servicio web, generando miniaturas consistentes para un catálogo de comercio electrónico, o preparando recursos para una campaña de marketing, Aspose.Imaging for Java ofrece una API limpia y de alto rendimiento para lograrlo. En este tutorial recorreremos el recorte de un rectángulo de una imagen y la expansión del lienzo de la imagen—perfecto para quien quiera dominar las técnicas de procesamiento de imágenes en Java.
@@ -136,11 +130,3 @@ Ahora sabes **cómo recortar una imagen** a un rectángulo e incluso **expandir 
 **Última actualización:** 2026-05-03  
 **Probado con:** Aspose.Imaging for Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

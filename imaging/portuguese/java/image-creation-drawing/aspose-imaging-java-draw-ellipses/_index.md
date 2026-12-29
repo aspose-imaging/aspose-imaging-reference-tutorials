@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Imaging Java: Desenhando Elipses com Contornos Pontilhados e Contínuos
 
 ## Introdução
@@ -209,11 +204,3 @@ Seguindo este guia, você aprendeu a desenhar elipses com contornos pontilhados 
 - **Apoiar**: https://forum.aspose.com/c/imaging/14
 
 Esperamos que este tutorial tenha sido útil. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

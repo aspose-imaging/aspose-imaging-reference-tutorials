@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιστοποίηση εικόνας με το Aspose.Imaging .NET: Φόρτωση, προσωρινή αποθήκευση και περικοπή
 
 ## Εισαγωγή
@@ -126,11 +121,3 @@ public class ExpandOrCropImageFeature
             // Αποθηκεύστε την τροποποιημένη εικόνα σε μορφή JPEG
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

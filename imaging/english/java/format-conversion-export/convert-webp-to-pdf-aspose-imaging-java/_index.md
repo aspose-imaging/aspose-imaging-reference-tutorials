@@ -60,10 +60,6 @@ schemas:
       date, and custom XMP metadata fields.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Title: Mastering Aspose.Imaging Java to Convert WebP to PDF
 
 ## Introduction
@@ -273,12 +269,3 @@ If you need help, visit the [Aspose Support Forum](https://forum.aspose.com/c/im
 
 - [Convert WebP to GIF in Java with Aspose.Imaging: Step‑By‑Step Guide](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [Convert PNG to PDF in Java with Aspose.Imaging: A Complete Guide](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في .NET باستخدام Aspose.Imaging للرسومات المتقدمة
 
 ## مقدمة
@@ -152,11 +147,3 @@ going (Image image = Image.Load(dataDir + "/sample.dib"))
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 استمتع بالبرمجة مع Aspose.Imaging لـ .NET! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

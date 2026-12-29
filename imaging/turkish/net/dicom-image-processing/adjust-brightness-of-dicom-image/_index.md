@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM Görüntü Parlaklığını Aspose.Imaging for .NET ile Ayarlayın
 
 Tıbbi görüntüleme dünyasında, DICOM (Tıpta Dijital Görüntüleme ve İletişim) dosyalarının kullanımı son derece önemlidir. Bu dosyalar hayati tıbbi veriler içerir ve bazen, parlaklıklarını değiştirmek gibi, içlerindeki görüntülerde ayarlamalar yapmak gerekir. Bu adım adım kılavuzda, Aspose.Imaging for .NET kullanarak bir DICOM görüntüsünün parlaklığını nasıl ayarlayacağınızı göstereceğiz.
@@ -103,11 +97,3 @@ A4: Aspose.Imaging topluluğuyla bağlantı kurabilir ve destek alabilirsiniz. [
 ### S5: Aspose.Imaging başka hangi görüntü düzenleme özelliklerini sunuyor?
 
 C5: Aspose.Imaging, yeniden boyutlandırma, kırpma, döndürme ve çeşitli filtreleme seçenekleri de dahil olmak üzere görüntü düzenleme için geniş bir özellik yelpazesi sunarak tıbbi görüntülerle çalışmak için kapsamlı bir çözüm haline geliyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

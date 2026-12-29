@@ -76,10 +76,6 @@ url: /fr/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un chemin de détourage dans un TIFF avec Aspose.Imaging pour Java
 
 Dans ce guide complet, vous apprendrez **comment créer un chemin de détourage** dans un fichier TIFF et comment extraire les chemins existants en utilisant Aspose.Imaging pour Java. À la fin, vous pourrez convertir des images TIFF en fichiers PSD entièrement éditables, les rendant prêts pour Photoshop ou tout éditeur compatible vecteur.
@@ -280,11 +276,3 @@ R : Les formes complexes peuvent nécessiter un ajustement manuel après créa
 - [Convertir une image en PSD avec Aspose.Imaging pour Java – Guide étape par étape](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Comment convertir un TIFF en GraphicsPath avec Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Charger et enregistrer efficacement des images TIFF en Java avec Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

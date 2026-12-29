@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung in .NET mit Aspose.Imaging meistern: Glättung laden und anwenden
 
 Im digitalen Zeitalter ist die effiziente Verwaltung verschiedener Bildformate für Entwickler in Branchen wie Grafikdesign, Verlagswesen und Softwareentwicklung unerlässlich. Dieses Tutorial zeigt, wie Sie verschiedene Bildtypen laden und Glättungstechniken mit Aspose.Imaging für .NET anwenden.
@@ -172,11 +167,3 @@ Durch die Beherrschung dieser Techniken können Sie Ihre Bildverarbeitungs-Workf
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, die Leistungsfähigkeit von Aspose.Imaging für .NET für Ihre Bildverarbeitungsaufgaben zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

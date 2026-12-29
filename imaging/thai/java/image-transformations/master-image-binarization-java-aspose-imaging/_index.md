@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแปลงภาพเป็นไบนารีด้วยเกณฑ์คงที่โดยใช้ Aspose.Imaging Java
 
 **การแนะนำ**
@@ -194,11 +189,3 @@ A5: ใช่ Aspose.Imaging รองรับรูปแบบภาพต่
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 เมื่อทำตามบทช่วยสอนนี้แล้ว คุณจะมีทักษะในการจัดการงานการแปลงภาพเป็นไบนารีอย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

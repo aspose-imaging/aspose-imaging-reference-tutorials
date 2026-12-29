@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Aspose.Imaging Java segítségével: WMF betöltése és konvertálása PNG-vé
 
 ## Bevezetés
@@ -192,11 +187,3 @@ A5: Használja az Aspose.Imaging által biztosított különféle módszereket a
 - **Támogatás**Kérdés vagy segítség esetén látogassa meg a következőt: [Aspose támogatói fórum](https://forum.aspose.com/c/imaging/14).
 
 Kezdje el képfeldolgozási útját még ma, és tárja fel az Aspose.Imaging teljes potenciálját Java nyelven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und skalieren Sie ein DICOM-Bild mit Aspose.Imaging Java
 
 ## Einführung
@@ -202,11 +197,3 @@ Bereit, es auszuprobieren? Implementieren Sie diese Lösungen und erfahren Sie m
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Dieses Tutorial vermittelt Ihnen das Wissen zur Bearbeitung von DICOM-Bildern mit Aspose.Imaging Java und stellt sicher, dass Ihre Anwendungen sowohl effizient als auch skalierbar sind. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

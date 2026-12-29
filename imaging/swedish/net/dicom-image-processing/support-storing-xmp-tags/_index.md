@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöd för lagring av XMP-taggar i Aspose.Imaging för .NET
 
 Aspose.Imaging för .NET är ett kraftfullt bibliotek som låter dig arbeta med olika bildformat i .NET-miljön. I den här handledningen kommer vi att utforska hur man stöder lagring av XMP-taggar (Extensible Metadata Platform) i Aspose.Imaging för .NET. XMP-taggar är viktiga för att lägga till metadatainformation till bilder, vilket gör det enklare att organisera och hantera dina digitala tillgångar. Vi kommer att dela upp processen i flera steg för att hjälpa dig att förstå hur du uppnår detta.
@@ -122,12 +116,3 @@ A4: Du kan besöka [Aspose.Imaging för .NET-forum](https://forum.aspose.com/) f
 ### F5: Hur kan jag få en tillfällig licens för Aspose.Imaging för .NET?
 
 A5: Du kan få en tillfällig licens för Aspose.Imaging för .NET genom att besöka [den här länken](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

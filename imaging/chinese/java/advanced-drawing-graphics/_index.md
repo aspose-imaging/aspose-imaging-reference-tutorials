@@ -46,10 +46,6 @@ url: /zh/java/advanced-drawing-graphics/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 图像处理教程 – 使用 Aspose.Imaging 的高级绘图和图形
 
 Aspose.Imaging for Java 是一个全面的图像处理库，支持 **50+** 位图和矢量格式，并提供高性能的本地渲染引擎。在本 **Java 图像处理教程** 中，您将学习如何创建复杂的矢量绘图、操作 graphics paths 并控制画布尺寸以实现像素完美的输出。无论您是在构建报表引擎、定制图形编辑器，还是实时生成 PNG 资产，下面的技术都能让您对每个像素拥有完整控制。
@@ -77,28 +73,28 @@ Aspose.Imaging 提供 **高性能、跨格式的绘图引擎**，能够在典型
 
 ## 可用教程
 
-### [使用 Aspose.Imaging 的 Java 高级图像处理：尺寸与透明度]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的 Java 高级图像处理：尺寸与透明度](master-image-manipulation-aspose-imaging-java/)
 Learn to master image manipulation in Java using Aspose.Imaging. This tutorial covers loading, modifying image dimensions, pixel data, and creating transparent PNGs.
 
-### [使用 Aspose.Imaging 的高级 Java 图像处理：技术与教程]({{< relref "advanced-image-manipulation-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的高级 Java 图像处理：技术与教程](advanced-image-manipulation-aspose-imaging-java/)
 Master advanced image manipulation in Java using Aspose.Imaging. Learn to set background colors, handle transparency, and save images efficiently.
 
-### [使用 Aspose.Imaging 库的高级 Java 图像处理]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [使用 Aspose.Imaging 库的高级 Java 图像处理](mastering-image-processing-java-aspose-imaging/)
 Master efficient image processing in Java using the powerful Aspose.Imaging library. Learn how to load, manipulate, and save images across formats with ease.
 
-### [使用 Aspose.Imaging 的 Java 高级文本渲染：完整指南]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 的 Java 高级文本渲染：完整指南](mastering-text-rendering-aspose-imaging-java/)
 Learn advanced text rendering techniques in Java using Aspose.Imaging. This guide covers setup, font styling, and practical applications for enhanced graphics.
 
-### [Aspose.Imaging java：将 TIFF 路径转换为 graphicsPath - 步骤指南]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging java：将 TIFF 路径转换为 graphicsPath - 步骤指南](aspose-imaging-java-tiff-graphicspath-conversion/)
 Learn how to convert TIFF path resources into `GraphicsPath` using Aspose.Imaging for Java. Perfect for handling vector graphics in TIFF images with ease.
 
-### [使用 Aspose.Imaging 在 java 中绘制贝塞尔曲线 - 综合指南]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [使用 Aspose.Imaging 在 java 中绘制贝塞尔曲线 - 综合指南](master-bezier-curves-java-aspose-imaging/)
 Learn how to create stunning Bézier curves in Java using Aspose.Imaging. This guide covers setup, configuration, and practical applications for smooth graphics.
 
-### [使用 Aspose.Imaging 在 java 中高效图像二值化：Otsu 阈值指南]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [使用 Aspose.Imaging 在 java 中高效图像二值化：Otsu 阈值指南](aspose-imaging-java-otsu-thresholding-guide/)
 Discover how to binarize images using Aspose.Imaging for Java. Learn about image loading, caching, and Otsu thresholding techniques. Enhance your Java projects today!
 
-### [使用 Aspose.Imaging 在 java 中掌握图像处理：跟踪加载与保存进度]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [使用 Aspose.Imaging 在 java 中掌握图像处理：跟踪加载与保存进度](master-image-processing-aspose-imaging-java/)
 Learn how to efficiently track image load and save progress using Aspose.Imaging for Java. Optimize your Java applications with advanced graphics handling.
 
 ## 其他资源
@@ -139,8 +135,6 @@ A: 可以。将 `ImageCreateOptions` 的格式设置为 `Png` 并启用 `Transpa
 **测试环境：** Aspose.Imaging for Java 24.11  
 **作者：** Aspose  
 
-
-
 ```java
 // Set image dimensions using Aspose.Imaging
 ImageCreateOptions options = new PngOptions();
@@ -165,11 +159,3 @@ try (Image image = Image.create(options)) {
 - [学习使用 Aspose.Imaging for Java 创建高级绘图](/imaging/java/advanced-drawing-graphics/)
 - [Java 图像处理教程：高级图像处理技术](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java 图像处理教程 - 使用 Aspose.Imaging for Java 的多线程图像导出](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

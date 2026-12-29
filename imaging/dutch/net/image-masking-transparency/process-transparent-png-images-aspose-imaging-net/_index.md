@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Transparante PNG-afbeeldingen verwerken en maken met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -166,11 +161,3 @@ Probeer deze functies in uw volgende project te implementeren om te zien hoe Asp
 - [Gratis proeftoegang](https://releases.aspose.com/imaging/net/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Ondersteunings- en communityforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

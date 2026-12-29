@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดภาพ ICO และบันทึกเป็น TIFF โดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ license.setLicense("path/to/your/license/file.lic");
 - [การสนับสนุนและฟอรั่มชุมชน](https://forum.aspose.com/c/imaging/14)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมสำหรับการแปลงรูปแบบภาพโดยใช้ Aspose.Imaging Java อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

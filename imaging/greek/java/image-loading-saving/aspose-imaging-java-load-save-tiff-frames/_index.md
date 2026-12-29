@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Φόρτωση, Αντιγραφή & Αποθήκευση Πλαισίων TIFF
 
 ## Εισαγωγή
@@ -212,11 +207,3 @@ public class SaveConcatenatedTIFFImages {
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμαστική περίοδο για να δοκιμάσετε λειτουργίες στο [Ιστότοπος του Aspose](https://releases.aspose.com/imaging/java/)
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια για εκτεταμένη αξιολόγηση από [εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

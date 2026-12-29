@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanuj rysowanie obrazów za pomocą Aspose.Imaging dla .NET
 
 tym samouczku pokażemy, jak tworzyć oszałamiające rysunki graficzne przy użyciu Aspose.Imaging dla .NET. Aspose.Imaging to potężna biblioteka, która oferuje szeroki zakres funkcji do pracy z obrazami i grafikami w aplikacjach .NET. Skupimy się na rysowaniu przy użyciu klasy GraphicsPath, rozbijając każdy krok, aby pomóc Ci z łatwością tworzyć atrakcyjne wizualnie grafiki.
@@ -129,11 +123,3 @@ A4: Tak, możesz wypróbować Aspose.Imaging dla .NET, pobierając bezpłatną w
 ### P5: Jak mogę kupić licencję na Aspose.Imaging dla platformy .NET?
 
 A5: Licencję na Aspose.Imaging dla .NET można zakupić na stronie internetowej pod adresem [ten link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

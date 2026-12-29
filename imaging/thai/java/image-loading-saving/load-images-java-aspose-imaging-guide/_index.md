@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดภาพโดยใช้ Aspose.Imaging สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ try (Image image = Image.load(inputFileName)) {
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/imaging/java/)
 
 หากมีคำถามเพิ่มเติม โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14). สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

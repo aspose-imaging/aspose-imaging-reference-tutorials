@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een rasterafbeelding tekenen op SVG in Aspose.Imaging voor .NET
-
 
 In de wereld van .NET-programmering staat Aspose.Imaging bekend als een betrouwbare en veelzijdige bibliotheek voor het verwerken van diverse beeldgerelateerde taken. Een fascinerende mogelijkheid is de mogelijkheid om een rasterafbeelding op een SVG-canvas te tekenen. In deze stapsgewijze handleiding leiden we je door het proces van het tekenen van een rasterafbeelding op een SVG met Aspose.Imaging voor .NET.
 
@@ -106,14 +99,3 @@ Voor meer informatie en gedetailleerde documentatie, bezoek de [Aspose.Imaging v
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Imaging voor .NET verkrijgen?
    U kunt een tijdelijke vergunning krijgen van [hier](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

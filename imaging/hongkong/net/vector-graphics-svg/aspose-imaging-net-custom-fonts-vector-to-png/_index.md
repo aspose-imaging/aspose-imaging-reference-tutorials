@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET：使用自訂字體將向量圖轉換為 PNG
 
 ## 介紹
@@ -213,11 +208,3 @@ Aspose.Imaging for .NET 功能多樣，適用於多種工作流程。以下是�
 
 **5. 如果我匯出的 PNG 檔案顯得模糊或像素化，該怎麼辦？**
 - 增加解析度設定 `PngOptions` 以提高影像清晰度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

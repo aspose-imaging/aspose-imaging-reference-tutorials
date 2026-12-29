@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Chuyển đổi đồ họa vector sang PNG bằng phông chữ tùy chỉnh
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ Bước tiếp theo? Hãy thử tích hợp các tính năng này vào một d�
 
 **5. Tôi phải làm gì nếu tệp PNG xuất ra của tôi bị mờ hoặc vỡ hình?**
 - Tăng cài đặt độ phân giải trong `PngOptions` để tăng cường độ rõ nét của hình ảnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

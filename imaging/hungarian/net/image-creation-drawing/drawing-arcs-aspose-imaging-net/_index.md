@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az ívek rajzolásának művészetének elsajátítása az Aspose.Imaging segítségével .NET-ben
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Ahogy egyre jobban megismered az Aspose.Imaging használatát, érdemes lehet m�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Reméljük, hogy ez az útmutató segít az Aspose.Imaging for .NET használatában. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

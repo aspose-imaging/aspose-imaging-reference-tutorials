@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение рисования в .NET с помощью Aspose.Imaging: линии и фигуры
 
 ## Введение
@@ -258,11 +253,3 @@ using (EmfImage image = graphics.EndRecording())
 - Изучите полный спектр функций, предлагаемых Aspose.Imaging.
 - Рассмотрите возможность интеграции этих возможностей рисования в ваши существующие проекты.
 - Поделитесь своими творениями или обратитесь за отзывами к сообществам разработчиков, чтобы улучшить свои навыки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

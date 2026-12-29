@@ -47,11 +47,6 @@ url: /ko/java/format-conversion-export/djvu-to-gif-aspose-imaging-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용하여 DjVu를 GIF로 변환하는 방법
 
 ## 소개
@@ -278,12 +273,3 @@ A: 물론입니다—각 변환을 별도의 스레드에서 실행할 수 있�
 - [Aspose.Imaging을 사용하여 Java에서 DjVu를 BMP로 변환하기: 종합 가이드](/imaging/java/format-conversion-export/export-djvu-to-bmp-aspose-imaging-java/)
 - [Aspose.Imaging for Java를 사용하여 DjVu를 PDF로 변환하기 - 단계별 가이드](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [종합 가이드: Aspose.Imaging Java 이미지 처리 및 내보내기](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

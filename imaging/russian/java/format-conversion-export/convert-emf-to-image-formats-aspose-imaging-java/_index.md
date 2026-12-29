@@ -14,11 +14,6 @@ url: /ru/java/format-conversion-export/convert-emf-to-image-formats-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как конвертировать EMF в несколько форматов изображений с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -289,11 +284,3 @@ A6: Используйте `JpegOptions` для установки свойст�
 - **Free Trial**: [Get a Free Trial of Aspose.Imaging](https://releases.aspose.com/imaging/java/)  
 - **Temporary License**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Support**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

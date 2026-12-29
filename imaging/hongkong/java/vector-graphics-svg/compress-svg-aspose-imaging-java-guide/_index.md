@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 壓縮 SVG 檔案的綜合指南
 
 ## 介紹
@@ -214,11 +209,3 @@ image.save("YOUR_OUTPUT_DIRECTORY" + "/Sample.svgz", svgOptions);
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 透過利用這些資源，您可以進一步探索 Aspose.Imaging 的功能，並使用強大的映像處理功能來增強您的 Java 應用程式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

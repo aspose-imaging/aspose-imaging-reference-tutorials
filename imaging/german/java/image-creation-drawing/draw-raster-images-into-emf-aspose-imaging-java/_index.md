@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So zeichnen Sie Rasterbilder in EMF mit Aspose.Imaging für Java
 
 ## Einführung
@@ -217,11 +212,3 @@ Bereit, das Gelernte anzuwenden? Versuchen Sie, diese Techniken in Ihrem nächst
 - **Support-Forum**: [Aspose.Imaging-Unterstützung](https://forum.aspose.com/c/imaging/14) 
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Imaging für Java und erschließen Sie neue Potenziale in der Bildverarbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

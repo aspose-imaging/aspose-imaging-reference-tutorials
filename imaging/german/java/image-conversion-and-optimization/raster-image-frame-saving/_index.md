@@ -10,12 +10,6 @@ url: /de/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern von Rasterbild-Frames mit Aspose.Imaging für Java
 
 ## Schnelle Antworten
@@ -132,11 +126,3 @@ In diesem Tutorial haben wir untersucht, wie man **process multi-page tiff java*
 **Zuletzt aktualisiert:** 2026-01-01  
 **Getestet mit:** Aspose.Imaging for Java 24.12 (zuletzt zum Zeitpunkt des Schreibens)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

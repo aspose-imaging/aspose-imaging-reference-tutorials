@@ -48,10 +48,6 @@ url: /cs/java/format-specific-operations/master-jpeg-processing-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriál Java pro manipulaci s obrázky pomocí Aspose.Imaging
 
 ## Rychlé odpovědi
@@ -180,8 +176,6 @@ A: Ano, můžete bezpečně zpracovávat různé instance `Image` na samostatný
 **Testováno s:** Aspose.Imaging 23.12 pro Java  
 **Autor:** Aspose  
 
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -240,11 +234,3 @@ jpegImage.save(outputPngRectFileName, new PngOptions(), quarter);
 - [Mistrovské načítání obrázků s Aspose.Imaging pro Java: Kompletní průvodce](/imaging/java/image-loading-saving/load-images-aspose-imaging-java-guide/)
 - [Mistrovská manipulace s obrázky v Javě pomocí Aspose.Imaging: Detailní průvodce](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
 - [java knihovna pro konverzi obrázků – Převod JPEG na CMYK/YCCK a uložení jako PNG s Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

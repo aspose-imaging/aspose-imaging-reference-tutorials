@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير حجم الصور بشكل متناسب باستخدام Aspose.Imaging لـ .NET
 ## مقدمة
 يُعد تغيير حجم الصور مع الحفاظ على أبعادها الأصلية أمرًا بالغ الأهمية في تطبيقات متنوعة، مثل تحسين محركات البحث، وإنشاء الصور المصغرة، وتجهيز الطباعة. مع Aspose.Imaging for .NET، يمكنك تغيير حجم الصور بشكل متناسب بسهولة، مما يضمن بقاء صورك واضحة واحترافية.
@@ -129,11 +124,3 @@ image.Save("YOUR_OUTPUT_DIRECTORY/SimpleResizeImageProportionally_out.png");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/imaging/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

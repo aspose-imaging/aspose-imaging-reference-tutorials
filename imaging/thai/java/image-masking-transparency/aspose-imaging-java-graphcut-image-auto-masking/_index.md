@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างภาพอัตโนมัติด้วย Aspose.Imaging Java โดยใช้เมธอด GraphCut
 
 ในยุคดิจิทัลทุกวันนี้ การประมวลผลและปรับแต่งภาพถือเป็นส่วนประกอบสำคัญของแอปพลิเคชันซอฟต์แวร์มากมาย ตั้งแต่เครื่องมือแก้ไขภาพไปจนถึงระบบการเรียนรู้ของเครื่องที่ต้องมีการตรวจจับและแบ่งส่วนวัตถุ ฟีเจอร์อันทรงพลังอย่างหนึ่งที่มีอยู่ใน Aspose.Imaging สำหรับ Java คือการมาส์กภาพอัตโนมัติโดยใช้เมธอดการแบ่งส่วน GraphCut บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้งานฟีเจอร์นี้ และช่วยให้คุณผสานรวมเข้ากับโปรเจ็กต์ของคุณได้อย่างราบรื่น
@@ -234,11 +229,3 @@ A: การทดลองใช้ฟรีช่วยให้คุณท�
 - **สนับสนุน**- [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการสร้างภาพอัตโนมัติด้วย Aspose.Imaging และ Java วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

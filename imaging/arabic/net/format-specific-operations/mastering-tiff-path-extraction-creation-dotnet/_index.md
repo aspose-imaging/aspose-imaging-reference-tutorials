@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخراج مسار TIFF وإنشائه باستخدام .NET باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -214,11 +209,3 @@ private static VectorPathRecord CreateBezierRecord(PointF point)
 - **تحميل:** [إصدارات Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **شراء:** [شراء Aspose.Total](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [جرب Aspose.Imaging لـ .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu s Aspose.Imaging pro Javu: Načtení, uložení a odstranění pozadí
 
 ## Zavedení
@@ -220,11 +215,3 @@ Návštěva [Podpora Aspose](https://forum.aspose.com/c/imaging/14) vyhledat pom
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto návodu budete dobře vybaveni k využití výkonných funkcí zpracování obrazu v Aspose.Imaging pro Javu ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

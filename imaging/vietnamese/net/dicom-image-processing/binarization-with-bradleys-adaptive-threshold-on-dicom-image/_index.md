@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhị phân hóa với ngưỡng thích ứng của Bradley trên hình ảnh DICOM trong Aspose.Imaging cho .NET
 
 Bạn có muốn áp dụng Bradley's Adaptive Threshold cho hình ảnh DICOM bằng Aspose.Imaging cho .NET không? Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn từng bước trong quy trình. Đến cuối hướng dẫn này, bạn sẽ có thể thực hiện nhị phân hóa trên hình ảnh DICOM một cách hiệu quả. Chúng tôi sẽ đề cập đến mọi thứ từ các điều kiện tiên quyết đến việc nhập không gian tên và chia nhỏ từng ví dụ thành nhiều bước.
@@ -32,7 +26,6 @@ Chuẩn bị hình ảnh DICOM mà bạn muốn nhị phân hóa. Bạn phải c
 ## Nhập không gian tên
 
 Trong phần này, chúng ta sẽ nhập các không gian tên cần thiết để làm việc với Aspose.Imaging cho .NET. Bước này rất cần thiết để cung cấp tất cả các chức năng cho mã của bạn.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Có, bạn có thể truy cập phiên bản dùng thử miễn phí [đây]
 ### Câu hỏi 5: Làm thế nào tôi có thể nhận được hỗ trợ cho Aspose.Imaging cho .NET?
 
 A5: Bạn có thể tham gia cộng đồng Aspose và nhận được sự hỗ trợ từ các nhà phát triển khác trên [Diễn đàn Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

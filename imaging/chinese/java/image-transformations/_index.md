@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 Java 图像转换教程
 
 我们的图像转换教程提供了使用 Java 处理图像几何形状和尺寸的详细指南。遵循这些实用指南，学习如何按比例调整图像大小、裁剪特定区域、以精确角度旋转图像以及实现复杂的几何变换。这些教程包含常见转换操作的完整 Java 代码示例，可帮助您构建能够精确控制图像外观和尺寸的应用程序。
@@ -81,11 +76,3 @@
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

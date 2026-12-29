@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le tramage d'images avec Aspose.Imaging .NET : conversion de fichiers JPEG en fichiers BMP
 
 ## Introduction
@@ -153,11 +148,3 @@ A5 : Une documentation détaillée est disponible à l'adresse [Documentation d'
 - **Forum d'assistance**: [Prise en charge d'Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Bon codage et profitez de vos expériences avec Aspose.Imaging pour donner vie à vos besoins de traitement d'image !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

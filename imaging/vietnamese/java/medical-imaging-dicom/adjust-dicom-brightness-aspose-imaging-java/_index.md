@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh: Điều chỉnh độ sáng DICOM bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Sẵn sàng triển khai giải pháp này chưa? Hãy tìm hiểu mã ngay!
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tận dụng sức mạnh của Aspose.Imaging for Java để nâng cao khả năng xử lý hình ảnh của bạn một cách dễ dàng và chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

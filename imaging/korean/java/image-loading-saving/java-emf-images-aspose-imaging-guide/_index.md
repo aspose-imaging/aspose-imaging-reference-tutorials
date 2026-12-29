@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 Java에서 EMF 이미지를 로드, 자르기 및 저장하는 방법에 대한 포괄적인 가이드
 
 ## 소개
@@ -182,11 +177,3 @@ A5: 무료 평가판이든 구매 버전이든 라이선스를 얻고 활성화�
 - **지원하다**: [커뮤니티 포럼](https://forum.aspose.com/c/imaging/14)
 
 이러한 리소스를 활용하면 Aspose.Imaging의 기능을 더욱 자세히 살펴보고 구현 과정에서 발생하는 문제를 해결할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

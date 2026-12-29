@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile Görüntü İşlemede Ustalaşma: Şekil Çizimine İlişkin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -240,11 +235,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu becerileri kendi projelerinizde
 ---
 
 Bu kapsamlı kılavuzla, Aspose.Imaging for Java'yı kullanarak bir profesyonel gibi resim çizmeye ve düzenlemeye başlamaya hazırsınız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

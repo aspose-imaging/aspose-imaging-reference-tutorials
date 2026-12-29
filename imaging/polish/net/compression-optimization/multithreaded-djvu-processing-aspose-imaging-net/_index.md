@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wielowątkowego przetwarzania obrazu DJVU za pomocą Aspose.Imaging .NET
 
 ## Wstęp
@@ -192,11 +187,3 @@ Dzięki wdrożeniu wielowątkowego przetwarzania DJVU z Aspose.Imaging .NET moż
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Rozpocznij przygodę z wydajnym przetwarzaniem obrazów dzięki Aspose.Imaging i odkryj pełen potencjał wielowątkowego przetwarzania obrazów DJVU w środowisku .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách điều chỉnh độ tương phản hình ảnh DICOM bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ A5: Hoàn toàn đúng. Bộ tính năng mạnh mẽ và khả năng tối ưu h
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Với các tài nguyên và hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu làm việc với hình ảnh DICOM bằng Aspose.Imaging trong .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

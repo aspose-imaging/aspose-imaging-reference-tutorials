@@ -49,11 +49,6 @@ url: /tr/java/format-specific-operations/aspose-imaging-java-bmpoptions-configur
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging BmpOptions ile Java'da BMP Görüntüsü Oluşturma
 
 ## Giriş
@@ -247,12 +242,3 @@ C: PNG'yi 32‑bit BMP'ye dönüştürün; alfa kanalı korunur ve yarı şeffaf
 - [Aspose.Imaging for Java ile BMP Görüntüsü Oluşturma: Tam Kılavuz](/imaging/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/)  
 - [Kapsamlı Kılavuz: Aspose.Imaging Java ile Görüntü İşleme ve Dışa Aktarma](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)  
 - [Aspose.Imaging for Java ile Verimli PNG Görüntü İşleme - Adım Adım Kılavuz](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

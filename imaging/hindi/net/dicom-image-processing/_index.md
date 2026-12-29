@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM इमेज प्रोसेसिंग
-
 
 क्या आप Aspose.Imaging for .NET के साथ DICOM इमेज प्रोसेसिंग की कला में महारत हासिल करने के लिए उत्सुक हैं? आगे मत देखो! ट्यूटोरियल की इस श्रृंखला में, हम आपको आसानी से मेडिकल इमेज को बढ़ाने और हेरफेर करने के लिए विभिन्न तकनीकों के बारे में मार्गदर्शन करेंगे। चाहे आप एक मेडिकल पेशेवर हों, एक डेवलपर हों, या बस एक जिज्ञासु शिक्षार्थी हों, ये ट्यूटोरियल आपको Aspose.Imaging for .NET का अधिकतम लाभ उठाने के लिए ज्ञान और कौशल से लैस करेंगे।
 
@@ -116,11 +109,3 @@ Aspose.Imaging का उपयोग करके .NET में DICOM प्�
 Aspose.Imaging for .NET, एक शक्तिशाली इमेज प्रोसेसिंग लाइब्रेरी के साथ DICOM छवियों पर ग्रेस्केलिंग करना सीखें।
 ### [.NET के लिए Aspose.Imaging में XMP टैग संग्रहीत करने का समर्थन करें](./support-storing-xmp-tags/)
 जानें कि .NET के लिए Aspose.Imaging का उपयोग करके DICOM छवियों में XMP मेटाडेटा कैसे जोड़ें। इस चरण-दर-चरण मार्गदर्शिका के साथ छवि प्रबंधन और संगठन को अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

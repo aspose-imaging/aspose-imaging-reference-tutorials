@@ -10,12 +10,6 @@ url: /sv/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till vattenstämpel – Diagonal bildvattenmärkning (Java)
 
 Om du vill **how to add watermark** till dina bilder med en stilfull diagonal orientering, gör Aspose.Imaging for Java det enkelt. I den här steg‑för‑steg‑handledningen går vi igenom hur man lägger till en 45‑grad roterad textvattenstämpel på en JPG (eller någon annan stödd) bild. Du behöver inte vara ett Java‑geni – varje block förklaras på enkel svenska så att du kan reproducera resultatet på några minuter.
@@ -174,11 +168,3 @@ När du öppnar `AddDiagonalWatermarkToImage_out.jpg` kommer du att se den röda
 **Senast uppdaterad:** 2026-01-09  
 **Testat med:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

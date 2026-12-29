@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging के साथ छवि लोड/कैशिंग को अनुकूलित करें और गामा को समायोजित करें
 
 ## C# तकनीक में निपुणता प्राप्त करें: अपने .NET अनुप्रयोगों को बेहतर बनाएँ
@@ -220,11 +215,3 @@ rasterImageForSaving.Save(outputDir + "/AdjustGamma_out.tiff", tiffOptions);
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड का पालन करके, अब आप Aspose.Imaging का उपयोग करके अपने .NET अनुप्रयोगों में उन्नत छवि प्रसंस्करण सुविधाओं को लागू करने के लिए सुसज्जित हैं। आगे की खोज और अपनी परियोजनाओं को बढ़ाने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

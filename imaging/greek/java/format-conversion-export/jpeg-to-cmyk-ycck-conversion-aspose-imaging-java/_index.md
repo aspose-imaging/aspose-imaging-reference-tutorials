@@ -60,11 +60,6 @@ url: /el/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτώντας τη Μετατροπή Εικόνων με τη βιβλιοθήκη java image conversion: Aspose.Imaging Java για JPEG σε CMYK και YCCK
 
 ## Εισαγωγή
@@ -268,17 +263,8 @@ try {
 **Δοκιμασμένο Με:** Aspose.Imaging for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Convert JPEG to PNG Using Aspose.Imaging Java: A Developer's Guide](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Convert JPEG to CMYK JPEG-LS with Aspose.Imaging Java](/imaging/java/format-conversion-export/aspose-imaging-java-cmyk-jpeg-ls-conversion/)
 - [JPEG CMYK Conversion Java – Aspose.Imaging Format Tutorials](/imaging/java/format-conversion-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

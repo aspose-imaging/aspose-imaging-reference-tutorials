@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس الرسم والرسومات المتقدمة في .NET لـ Aspose.Imaging
 
 استكشف إمكانيات الرسومات المتقدمة مع دروسنا الشاملة للرسم باستخدام Aspose.Imaging لـ .NET. تغطي هذه الأدلة التفصيلية عمليات الرسم المعقدة، ومعالجة مسارات الرسومات، وإنشاء الأشكال المتقدمة، وعرض النصوص باستخدام خطوط مخصصة، وتطبيق تأثيرات بصرية متطورة. يتضمن كل درس أمثلة مفصلة لأكواد C# توضح كيفية إنشاء رسومات وعناصر بصرية بجودة احترافية تُحسّن تطبيقات معالجة الصور .NET.
@@ -54,11 +49,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

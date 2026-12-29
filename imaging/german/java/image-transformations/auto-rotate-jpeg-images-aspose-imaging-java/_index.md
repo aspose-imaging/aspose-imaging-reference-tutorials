@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java meistern: JPEG-Bilder laden, automatisch drehen und speichern
 
 ## Einführung
@@ -187,11 +182,3 @@ Bereit für die nächste Herausforderung? Setzen Sie diese Techniken um und erle
 - **Unterstützung**: Treten Sie dem Community-Forum bei, um Hilfe zu erhalten unter [Aspose Forum](https://forum.aspose.com/c/imaging/14). 
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet für die JPEG-Bildverarbeitung mit Aspose.Imaging für Java. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

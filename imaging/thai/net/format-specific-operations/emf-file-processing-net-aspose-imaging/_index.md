@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การประมวลผลไฟล์ EMF ที่มีประสิทธิภาพด้วย Aspose.Imaging ใน .NET
 
 ## การแนะนำ
@@ -145,11 +140,3 @@ A: แน่นอนครับ ใช้ `Save` วิธีการที�
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและปรับปรุงการใช้งานของคุณโดยใช้ Aspose.Imaging สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

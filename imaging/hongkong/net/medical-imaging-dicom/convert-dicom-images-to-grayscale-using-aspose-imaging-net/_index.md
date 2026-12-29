@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 將 DICOM 影像轉換為灰階的指南
 
 歡迎閱讀我們關於如何使用 .NET 中強大的 Aspose.Imaging 庫將 DICOM 影像轉換為灰階影像的詳細教學。無論您是處理大型資料集還是將影像處理整合到醫療保健應用程式中，本指南都將幫助您應對與醫學影像資料相關的常見挑戰。
@@ -151,11 +146,3 @@ DICOM 灰階轉換在這些應用程式和其他應用程式中至關重要，�
 - [免費試用](https://releases.aspose.com/imaging/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

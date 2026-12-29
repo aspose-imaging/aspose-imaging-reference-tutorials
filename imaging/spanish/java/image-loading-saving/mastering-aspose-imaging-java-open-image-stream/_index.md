@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Imaging Java: Cómo abrir una imagen usando un flujo
 
 ## Introducción
@@ -161,11 +156,3 @@ En este tutorial, exploramos cómo abrir y procesar imágenes mediante secuencia
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esta guía completa debería ayudarle a implementar y utilizar de manera eficiente Aspose.Imaging Java para el procesamiento de imágenes basado en transmisiones, mejorando el rendimiento y las capacidades de sus aplicaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

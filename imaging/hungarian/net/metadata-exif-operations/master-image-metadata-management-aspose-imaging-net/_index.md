@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmetaadat-kezelés elsajátítása az Aspose.Imaging .NET segítségével DICOM fájlokhoz
 
 ## Bevezetés
@@ -198,11 +193,3 @@ A következő lépések közé tartozik ezen megoldások integrálása nagyobb p
 - **Támogatás:** [Közösségi fórum](https://forum.aspose.com/c/imaging/14)
 
 Reméljük, hogy ez az útmutató segít abban, hogy magabiztosan kezelhesd a képmetaadatokat az Aspose.Imaging for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

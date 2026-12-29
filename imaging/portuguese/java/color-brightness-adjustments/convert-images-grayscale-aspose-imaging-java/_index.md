@@ -14,11 +14,6 @@ url: /pt/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como armazenar em cache imagens e convertê‑las para escala de cinza com Aspose.Imaging Java
 
 ## Introdução
@@ -184,11 +179,3 @@ A: Verifique regularmente a [Aspose.Imaging releases page](https://releases.aspo
 **Última atualização:** 2026-03-15  
 **Testado com:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

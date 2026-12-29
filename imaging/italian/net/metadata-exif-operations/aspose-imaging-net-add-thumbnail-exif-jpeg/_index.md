@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungere miniatura a EXIF in JPEG utilizzando Aspose.Imaging .NET: una guida passo passo
 
 ## Introduzione
@@ -173,11 +168,3 @@ Pronti a provarla? Implementate questa soluzione nel vostro progetto e scoprite 
 - [Versione di prova gratuita](https://releases.aspose.com/imaging/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

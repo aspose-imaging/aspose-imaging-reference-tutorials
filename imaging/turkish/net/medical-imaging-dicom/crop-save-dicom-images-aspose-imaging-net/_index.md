@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanılarak DICOM Görüntüleri Nasıl Kırpılır ve Kaydedilir: Adım Adım Kılavuz
 
 ## giriiş
@@ -185,11 +180,3 @@ Bir DICOM görüntüsünü kaydırma değerlerini kullanarak nasıl kırpacağı
 - **Ücretsiz Deneme:** [Aspose.Imaging Ücretsiz Denemeler](https://releases.aspose.com/imaging/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

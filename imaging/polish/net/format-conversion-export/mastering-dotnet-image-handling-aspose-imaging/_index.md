@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie obsługi obrazów w .NET z Aspose.Imaging: przewodnik ładowania i zapisywania
 
 ## Wstęp
@@ -173,11 +168,3 @@ Dzięki temu samouczkowi poznałeś podstawy ładowania i zapisywania obrazów z
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony do obsługi przetwarzania obrazów .NET z pewnością siebie, używając Aspose.Imaging dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

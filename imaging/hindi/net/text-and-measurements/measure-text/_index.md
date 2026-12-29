@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ छवियों में पाठ मापन
 
 यदि आप .NET डेवलपर हैं और छवियों में हेरफेर करना चाहते हैं और सटीकता के साथ टेक्स्ट को मापना चाहते हैं, तो Aspose.Imaging for .NET एक शक्तिशाली समाधान है। इस चरण-दर-चरण मार्गदर्शिका में, हम Aspose.Imaging का उपयोग करके टेक्स्ट को मापने का तरीका जानेंगे, जो कि आवश्यक शर्तों से शुरू होकर एक व्यावहारिक उदाहरण में समाप्त होगा। चलिए सीधे शुरू करते हैं!
@@ -103,11 +97,3 @@ A4: यदि आपके कोई प्रश्न हों या आप�
 ### प्रश्न 5: मैं .NET के लिए Aspose.Imaging कैसे डाउनलोड करूं?
 
 A5: आप Aspose.Imaging for .NET को यहाँ से डाउनलोड कर सकते हैं। [डाउनलोड पृष्ठ](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

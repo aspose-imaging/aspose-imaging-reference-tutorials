@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: Ívek rajzolásának mesteri elsajátítása Aspose.Imaging Java segítségével
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan rajzolhatunk íveket képekre a
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Merülj el ezekben az anyagokban részletesebb információkért és támogatásért. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Aspose.Imaging Java: Memuat dan Memotong Gambar dengan Mudah
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Siap menerapkan solusi ini? Mulailah bereksperimen dengan berbagai jenis dan kon
 - **Uji Coba Gratis & Lisensi Sementara:** Mulailah dengan uji coba atau minta lisensi sementara di [Uji Coba Aspose](https://releases.aspose.com/imaging/java/) Dan [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan lengkap ini, Anda kini siap menghadapi tantangan pemrosesan gambar dengan mudah menggunakan Aspose.Imaging untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

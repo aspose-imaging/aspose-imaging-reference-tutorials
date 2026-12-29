@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF kép betöltése Aspose.Imaging Java használatával: lépésről lépésre bemutató
 
 ## Bevezetés
@@ -199,11 +194,3 @@ Következő lépésként próbálja meg integrálni ezt a funkciót egy meglév�
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd a tudásodat és továbbfejleszd alkalmazásad képfeldolgozási képességeit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

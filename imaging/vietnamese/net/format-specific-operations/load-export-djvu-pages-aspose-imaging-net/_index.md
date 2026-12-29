@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và xuất trang DjVu dưới dạng BMP bằng Aspose.Imaging .NET - Hướng dẫn đầy đủ
 
 ### Giới thiệu
@@ -171,11 +166,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai các giải pháp này và
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Khám phá các tài nguyên này để nâng cao hiểu biết và ứng dụng của bạn về Aspose.Imaging .NET để xử lý các tệp DjVu. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

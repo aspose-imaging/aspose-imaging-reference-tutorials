@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar: Menyesuaikan Kecerahan DICOM dengan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Siap menerapkan solusi ini? Pelajari kodenya sekarang!
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Manfaatkan kekuatan Aspose.Imaging untuk Java untuk meningkatkan tugas pemrosesan gambar Anda dengan mudah dan tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

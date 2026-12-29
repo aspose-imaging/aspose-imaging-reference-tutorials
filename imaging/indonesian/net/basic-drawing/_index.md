@@ -10,12 +10,6 @@ url: /id/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar Dasar dengan Aspose.Imaging untuk .NET
 
 Jika Anda pernah terkagum-kagum dengan keindahan grafik digital dan bertanya-tanya bagaimana cara membuatnya, Anda berada di tempat yang tepat. **Dalam panduan ini Anda akan belajar cara membuat ellipse dengan Aspose.Imaging untuk .NET** sekaligus menguasai primitif menggambar penting lainnya. Aspose.Imaging untuk .NET membuka dunia kemungkinan, memungkinkan Anda melepaskan kreativitas melalui menggambar. Baik Anda pengembang berpengalaman maupun baru memulai di dunia grafik .NET, panduan langkah‑demi‑langkah ini akan membuat prosesnya mudah dan menyenangkan.
@@ -86,11 +80,3 @@ A: Periksa sub‑tutorial terperinci yang tercantum di atas atau kunjungi dokume
 **Terakhir Diperbarui:** 2026-02-09  
 **Diuji Dengan:** Aspose.Imaging for .NET (latest release)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

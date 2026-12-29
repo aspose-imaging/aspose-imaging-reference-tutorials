@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Làm chủ Aspose.Imaging Java: Tải và lưu hình thu nhỏ JPEG
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Sẵn sàng để bắt đầu thực hiện? Hãy đến [Tài liệu Aspose.Im
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Với những tài nguyên này, bạn sẽ được trang bị để tận dụng tối đa Aspose.Imaging trong các dự án Java của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

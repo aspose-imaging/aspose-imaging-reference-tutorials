@@ -9,12 +9,6 @@ url: /ko/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 이미지 Aspose 만들기 – .NET에서 사각형 그리기
 
 Creating and manipulating images in .NET applications can feel daunting, but with Aspose.Imaging you can **create blank image Aspose** in just a few lines of code and then draw shapes on it. In this tutorial we’ll walk through the entire process — from setting up a blank canvas to drawing rectangles—so you can start adding graphics to your .NET projects right away.
@@ -125,14 +119,6 @@ A: `BmpOptions`를 `PngOptions`로 교체하고 파일 확장자를 적절히 �
 
 **Q: 자세한 문서는 어디에서 찾을 수 있나요?**  
 A: 전체 API 레퍼런스는 [여기](https://reference.aspose.com/imaging/net/)에서 확인하고, [Aspose.Imaging 포럼](https://forum.aspose.com/)에서 커뮤니티에 참여하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

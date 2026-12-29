@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Memuat, Memotong, dan Menyimpan Gambar EMF di Java Menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -182,11 +177,3 @@ A5: Ikuti langkah-langkah yang diuraikan dalam perolehan lisensi untuk mendapatk
 - **Mendukung**: [Forum Komunitas](https://forum.aspose.com/c/imaging/14)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat lebih mengeksplorasi kemampuan Aspose.Imaging dan mengatasi tantangan apa pun yang Anda hadapi selama implementasi. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

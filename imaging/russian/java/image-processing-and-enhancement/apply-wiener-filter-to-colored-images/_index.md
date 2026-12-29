@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Улучшение цветных изображений с помощью фильтра Винера с помощью Aspose.Imaging для Java
 
 Если вы хотите улучшить качество цветных изображений и уменьшить шум, Aspose.Imaging for Java поможет вам. В этом пошаговом руководстве мы проведем вас через процесс применения фильтра Винера к цветным изображениям. Фильтрация Винера — это мощный метод, который может значительно улучшить качество изображения. Давайте начнем!
@@ -111,11 +105,3 @@ A4: Если у вас возникли вопросы или проблемы �
 ### В5: Могу ли я использовать Aspose.Imaging в коммерческих целях?
 
 A5: Да, вы можете использовать Aspose.Imaging for Java для коммерческих проектов. Чтобы получить лицензию, вы можете посетить [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

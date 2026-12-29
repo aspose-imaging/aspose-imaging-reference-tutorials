@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET-Tutorials zur Bildmaskierung und Transparenz für Aspose.Imaging
 
 Unsere Tutorials zu Bildmaskierung und Transparenz zeigen Ihnen, wie Sie erweiterte Auswahl- und Maskierungstechniken mit Aspose.Imaging in .NET implementieren. Diese praktischen Anleitungen zeigen Ihnen, wie Sie automatische und manuelle Masken erstellen, Zauberstab-Auswahlwerkzeuge implementieren, mit Alphakanälen arbeiten und Transparenzeffekte anwenden. Jedes Tutorial enthält detaillierte C#-Codebeispiele für gängige Maskierungsszenarien und unterstützt Sie bei der Erstellung anspruchsvoller Bildbearbeitungsanwendungen mit professionellen Auswahlfunktionen.
@@ -45,11 +40,3 @@ Erfahren Sie, wie Sie mit Aspose.Imaging für .NET Transparenz in Rasterbildern 
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

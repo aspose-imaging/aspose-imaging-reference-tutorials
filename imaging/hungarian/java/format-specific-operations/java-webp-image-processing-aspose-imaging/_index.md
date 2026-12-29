@@ -78,10 +78,6 @@ url: /hu/java/format-specific-operations/java-webp-image-processing-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A WebP képfeldolgozás elsajátítása Java-ban az Aspose.Imaging könyvtárral
 
 ## Bevezetés
@@ -301,11 +297,3 @@ A: Természetesen – csak adja hozzá a Maven/Gradle függőséget, és injekt�
 - [Aspose Imaging Maven függőség: WebP konvertálása GIF-re Java‑ban – Lépésről‑lépésre útmutató](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [Hogyan konvertáljunk WebP-t PDF‑re az Aspose.Imaging használatával Java‑ban – Lépésről‑lépésre útmutató](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
 - [Képek betöltése és átméretezése az Aspose.Imaging for Java‑val – Teljes útmutató](/imaging/java/image-transformations/implement-image-loading-resizing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

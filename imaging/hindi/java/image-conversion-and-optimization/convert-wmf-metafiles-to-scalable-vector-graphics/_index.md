@@ -10,12 +10,6 @@ url: /hi/java/image-conversion-and-optimization/convert-wmf-metafiles-to-scalabl
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WMF को SVG में बदलें – WMF मेटा‑फ़ाइलों को स्केलेबल वेक्टर ग्राफ़िक्स में बदलें
 
 ## परिचय
@@ -128,11 +122,3 @@ image.save("Your Document Directory" + "ConvertWMFMetaFileToSVG_out.svg", new Sv
 **अंतिम अपडेट:** 2025-12-30  
 **टेस्टेड विथ:** Aspose.Imaging for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

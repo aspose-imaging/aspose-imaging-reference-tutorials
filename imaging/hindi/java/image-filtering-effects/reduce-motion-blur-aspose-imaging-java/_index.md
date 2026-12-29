@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके छवियों में मोशन ब्लर को कैसे कम करें
 
 ## परिचय
@@ -240,11 +235,3 @@ Aspose.Imaging जैसी इमेज प्रोसेसिंग ला�
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/imaging/14)
 
 यह व्यापक गाइड आपको Aspose.Imaging for Java का उपयोग करके अपनी छवियों में गति धुंधलापन को प्रभावी ढंग से कम करने के ज्ञान से लैस करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

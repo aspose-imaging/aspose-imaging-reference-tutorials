@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Основная обработка изображений с помощью Aspose.Imaging Java: загрузка и сохранение кадров TIFF в формате PNG
 
 ## Введение
@@ -168,11 +163,3 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 - **Поддерживать**: Присоединяйтесь к обсуждениям и обращайтесь за помощью по адресу [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Начните свой путь к освоению Aspose.Imaging на Java уже сегодня и измените свой подход к обработке изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java 마스터링: CDR 파일을 PNG로 로드 및 저장
 
 디지털 이미징 분야에서는 벡터 그래픽을 효율적으로 처리하는 것이 매우 중요합니다. 이 튜토리얼에서는 Aspose.Imaging for Java를 사용하여 CorelDRAW(CDR) 파일을 불러와 고품질 PNG 이미지로 저장하는 방법을 안내합니다. 프로젝트에 그래픽 조작 기능을 통합하려는 개발자든, 자동화 솔루션을 찾는 디자이너든, 이 단계별 가이드는 여러분을 위해 특별히 제작되었습니다.
@@ -200,11 +195,3 @@ A5: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14
 - **지원 포럼:** 도움을 받으려면 커뮤니티에 참여하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 지금 Aspose.Imaging Java 여정을 시작하고 디지털 이미징 프로젝트를 현실로 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

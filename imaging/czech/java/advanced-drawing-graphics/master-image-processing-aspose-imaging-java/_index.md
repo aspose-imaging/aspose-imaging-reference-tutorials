@@ -65,10 +65,6 @@ url: /cs/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání zpracování obrazu s Aspose.Imaging Java: sledování průběhu načítání a ukládání
 
 ## Úvod
@@ -277,11 +273,3 @@ Nyní máte vše potřebné k sledování průběhu načítání a ukládání o
 - [Sledovat průběh konverze obrázku s Aspose.Imaging pro Java](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Optimalizace obrázků v Javě s Aspose.Imaging: načtení, změna velikosti, cache, uložení](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging pro Java: Pokročilé techniky zpracování obrazu](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

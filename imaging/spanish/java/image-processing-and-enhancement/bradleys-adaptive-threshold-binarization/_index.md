@@ -10,12 +10,6 @@ url: /es/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo binarizar una imagen con Aspose.Imaging para Java
 
 Las imágenes juegan un papel crucial en el mundo digital, ya sea en sitios web, en documentos o como parte de diversas aplicaciones. Si te preguntas **cómo binarizar una imagen** de manera eficiente, especialmente para formatos médicos como DICOM, has llegado al lugar correcto. La binarización de imágenes simplifica una foto al convertirla en una representación en blanco y negro, lo que es ideal para análisis posteriores, OCR o optimización del almacenamiento. En este tutorial recorreremos todo el proceso usando la binarización por umbral adaptativo de Bradley de Aspose.Imaging para Java.
@@ -129,11 +123,3 @@ Para profundizar en la manipulación de imágenes, consulta la documentación of
 **Última actualización:** 2026-01-09  
 **Probado con:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

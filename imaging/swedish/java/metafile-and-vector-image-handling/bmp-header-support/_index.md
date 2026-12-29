@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöd för BMP-header med Aspose.Imaging för Java
 
 ## Introduktion
@@ -107,11 +101,3 @@ A4: Aspose.Imaging stöder olika bildformat, inklusive JPEG, TIFF, GIF med flera
 ### F5: Hur får jag en tillfällig licens för Aspose.Imaging?
 
 A5: Du kan få en tillfällig licens för test- och utvecklingsändamål från [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

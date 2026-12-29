@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 활용한 이미지 처리 마스터링: FODG 파일을 PNG로 로드 및 저장
 
 ## 소개
@@ -216,11 +211,3 @@ Java로 이미지 처리를 할 때 다음 팁을 고려하세요.
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 이러한 기술을 익히면 Java에서 Aspose.Imaging을 활용하여 정교한 이미지 처리 작업을 수행하는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

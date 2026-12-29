@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание пользовательских шрифтов в .NET с использованием Aspose.Imaging и EMF API
 
 ## Введение
@@ -184,11 +179,3 @@ using (EmfImage emf = new EmfImage(700, 100))
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Начните свое путешествие с Aspose.Imaging сегодня и поднимите свои .NET-приложения на новую высоту!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

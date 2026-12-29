@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по векторной графике .NET и обработке SVG для Aspose.Imaging
 
 Научитесь эффективно работать с векторной графикой, используя наши руководства Aspose.Imaging SVG для .NET. Эти исчерпывающие руководства покажут вам, как загружать и обрабатывать файлы SVG, конвертировать между векторными и растровыми форматами, манипулировать векторными элементами и поддерживать масштабируемость в разных разрешениях. Каждое руководство включает рабочие примеры кода C#, которые демонстрируют, как реализовать профессиональные возможности обработки векторной графики в ваших приложениях .NET.
@@ -60,11 +55,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

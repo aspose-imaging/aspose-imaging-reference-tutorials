@@ -10,12 +10,6 @@ url: /ru/java/image-processing-and-enhancement/apply-wiener-filter-to-motion-ima
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по обработке изображений на Java: фильтр Винера
 
 В этом **java image processing tutorial** мы покажем, как улучшить фотографии с размытием движения, применив фильтр Винера с помощью Aspose.Imaging for Java. Вы увидите пошаговый код, узнаете, почему фильтр работает, и обнаружите, как **convert image grayscale java** при необходимости. К концу у вас будет чистое, резкое изображение, готовое к дальнейшему использованию.
@@ -142,11 +136,3 @@ try (Image image = Image.load(dataDir + "your-motion-image.png"))
 **Последнее обновление:** 2026-01-09  
 **Тестировано с:** Aspose.Imaging for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

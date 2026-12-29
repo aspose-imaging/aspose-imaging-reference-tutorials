@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging में मीटर्ड लाइसेंसिंग का क्रियान्वयन
 
 ## परिचय
@@ -171,11 +166,3 @@ A5: विजिट करें [Aspose का दस्तावेज़ी�
 - **खरीदना**: लाइसेंस खरीदें [Aspose खरीद पोर्टल](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: यहां निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/imaging/net/).
 - **अस्थायी लाइसेंस**: के माध्यम से एक अस्थायी लाइसेंस प्राप्त करें [Aspose की वेबसाइट](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

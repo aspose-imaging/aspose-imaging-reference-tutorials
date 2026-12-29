@@ -59,11 +59,6 @@ url: /vi/java/format-conversion-export/export-emf-text-svg-shapes-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xuất văn bản EMF dưới dạng SVG Shapes hoặc Văn bản thuần bằng Aspose.Imaging cho Java  
 
 Nếu bạn cần **aspose imaging convert emf** các tệp thành đồ họa SVG sạch hoặc văn bản có thể chỉnh sửa, bạn đã đến đúng nơi. Trong hướng dẫn này, bạn sẽ thấy cách tải một EMF, chọn đầu ra dạng vector‑shape hoặc văn bản thuần, và lưu kết quả chỉ với một vài lời gọi API ngắn gọn. Dù bạn đang xây dựng dịch vụ chuyển đổi hàng loạt hay tiện ích một tệp, các bước dưới đây sẽ giúp bạn nhanh chóng khởi động.
@@ -262,20 +257,11 @@ A: Đăng câu hỏi trên **[Aspose forum](https://forum.aspose.com/c/imaging/1
 **Đã kiểm tra với:** Aspose.Imaging for Java 25.5  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi EMF sang PDF với Aspose.Imaging Java - Hướng dẫn từng bước](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
 - [Chuyển đổi EMF sang SVG với Aspose.Imaging cho Java: Hướng dẫn đầy đủ](/imaging/java/format-conversion-export/convert-emf-to-svg-aspose-imaging-java/)
 - [Chuyển đổi EMF sang nhiều định dạng với Aspose.Imaging Java: Hướng dẫn đầy đủ](/imaging/java/format-conversion-export/convert-emf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Save the SVG with text as plain text

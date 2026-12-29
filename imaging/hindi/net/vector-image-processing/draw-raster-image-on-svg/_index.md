@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging में SVG पर रास्टर छवि कैसे बनाएं
-
 
 .NET प्रोग्रामिंग की दुनिया में, Aspose.Imaging विभिन्न छवि-संबंधी कार्यों को संभालने के लिए एक विश्वसनीय और बहुमुखी लाइब्रेरी के रूप में खड़ा है। यह जो एक आकर्षक क्षमता प्रदान करता है वह है SVG कैनवास पर रास्टर छवि बनाने की क्षमता। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको .NET के लिए Aspose.Imaging का उपयोग करके SVG पर रास्टर छवि बनाने की प्रक्रिया से परिचित कराएँगे।
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### मैं Aspose.Imaging for .NET के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
    आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

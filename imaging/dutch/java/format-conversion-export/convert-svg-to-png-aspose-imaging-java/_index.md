@@ -71,11 +71,6 @@ url: /nl/java/format-conversion-export/convert-svg-to-png-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersen van Aspose.Imaging voor Java: SVG converteren en verkleinen naar PNG
 
 ## Inleiding
@@ -310,16 +305,7 @@ A: Grote SVG‑bestanden kunnen veel geheugen verbruiken; stel een geschikt DPI 
 - [Koop een licentie of verkrijg een gratis proefversie](https://purchase.aspose.com/buy)  
 - [Krijg ondersteuning via het community‑forum](https://forum.aspose.com/c/imaging/14)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 - [Efficiënt SVG laden en opslaan met Aspose.Imaging voor Java - Complete gids](/imaging/java/vector-graphics-svg/aspose-imaging-java-svg-guide/)
 - [Beheer afbeeldingverwerking in Java met Aspose.Imaging: Laden, verkleinen, cachen en opslaan](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [JPEG naar PNG converteren met Aspose.Imaging Java: Een ontwikkelaarsgids](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

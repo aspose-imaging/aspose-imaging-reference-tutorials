@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memutar Gambar DICOM dengan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -102,11 +96,3 @@ A4: Tentu saja! Aspose.Imaging for .NET ditujukan untuk pengembang dari semua ti
 ### Q5: Apakah ada opsi lisensi untuk Aspose.Imaging untuk .NET?
 
 A5: Ya, Anda dapat menjelajahi opsi lisensi, termasuk uji coba gratis dan pembelian, di [Halaman pembelian Aspose.Imaging](https://purchase.aspose.com/buy) Dan [lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

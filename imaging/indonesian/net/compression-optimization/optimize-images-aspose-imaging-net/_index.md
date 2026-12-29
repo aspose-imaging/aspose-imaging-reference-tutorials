@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Optimasi Gambar dengan Aspose.Imaging .NET: Memuat, Menyimpan, dan Memangkas
 
 ## Perkenalan
@@ -126,11 +121,3 @@ public class ExpandOrCropImageFeature
             // Simpan gambar yang dimodifikasi dalam format JPEG
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

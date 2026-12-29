@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az SVG képek betöltéséhez és mentéséhez az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -202,11 +197,3 @@ Készen állsz, hogy Java projektjeidet a következő szintre emeld? Merülj el 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Kezdje el az Aspose.Imaging Java-ba való integrálását még ma, és egyszerűsítse képfeldolgozási munkafolyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

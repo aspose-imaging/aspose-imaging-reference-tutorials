@@ -12,11 +12,6 @@ url: /ru/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить цвет фона PNG и отрегулировать яркость с помощью Aspose.Imaging Java
 
 Узнайте, как улучшить качество изображений с помощью регулировки цвета и яркости, используя наши подробные руководства по Aspose.Imaging Java. В этом руководстве вы **измените цвет фона PNG**, а также научитесь программно регулировать яркость, контраст и значения гаммы. Каждый урок предоставляет практические примеры кода на Java для типичных сценариев улучшения, помогая создавать более эффективные приложения, способные повысить качество изображений и их визуальную привлекательность.
@@ -85,11 +80,3 @@ A: Библиотека поддерживает Java 8 и более новы
 **Последнее обновление:** 2026-04-22  
 **Тестировано с:** Aspose.Imaging for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

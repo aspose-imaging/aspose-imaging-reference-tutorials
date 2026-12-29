@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل JPEG إلى CMYK JPEG-LS باستخدام Aspose.Imaging لـ .NET: دليل شامل
 
 ## مقدمة
@@ -189,11 +184,3 @@ finally
 - **يدعم:** [منتدى دعم Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 يُمكّنك هذا الدليل من تنفيذ تحويلات JPEG-LS CMYK بفعالية في تطبيقات .NET، مما يُحسّن الجودة والكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

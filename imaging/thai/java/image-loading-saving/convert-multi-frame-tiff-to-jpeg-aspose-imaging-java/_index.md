@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแปลงรูปภาพ TIFF หลายเฟรมเป็น JPEG โดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -259,11 +254,3 @@ license.setLicense("path_to_your_license.lic");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ด้วยทรัพยากรเหล่านี้และความรู้ใหม่ของคุณ คุณก็พร้อมที่จะเริ่มแปลงรูปภาพ TIFF เป็น JPEG โดยใช้ Aspose.Imaging สำหรับ Java แล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la manipulación de imágenes en Java con Aspose.Imaging: elimine fondos mediante Graph Cut
 
 Bienvenido a esta guía completa diseñada para ayudarte a dominar la manipulación de imágenes con la potente biblioteca Aspose.Imaging en Java. Si alguna vez has tenido dificultades con la eliminación manual del fondo o has buscado una forma más automatizada de procesar imágenes, este tutorial es para ti. Profundizaremos en cómo aprovechar las funciones de enmascaramiento automático de Aspose.Imaging con el algoritmo Graph Cut para eliminar el fondo de tus imágenes sin problemas.
@@ -215,11 +210,3 @@ Para mejorar tus habilidades, considera explorar otras funciones de Aspose.Imagi
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Comience hoy su viaje con Aspose.Imaging y descubra todo el potencial del procesamiento de imágenes en Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

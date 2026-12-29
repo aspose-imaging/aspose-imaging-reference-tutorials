@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โหลดและแก้ไขรูปภาพ PNG โดยใช้ Aspose.Imaging .NET: คู่มือที่ครอบคลุม
 
 ยินดีต้อนรับสู่บทช่วยสอนโดยละเอียดเกี่ยวกับการใช้ประโยชน์ **Aspose.Imaging สำหรับ .NET** เพื่อโหลดและแก้ไขรูปภาพ PNG อย่างมีประสิทธิภาพ ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้นเส้นทางการพัฒนาซอฟต์แวร์ การเชี่ยวชาญเทคนิคการจัดการรูปภาพสามารถปรับปรุงโครงการของคุณได้อย่างมาก คู่มือนี้จะแนะนำคุณเกี่ยวกับการเข้าถึงข้อมูลพิกเซลของรูปภาพ PNG ที่มีอยู่และการสร้างรูปภาพใหม่ด้วยการตั้งค่าความละเอียดที่เฉพาะเจาะจง
@@ -151,11 +146,3 @@ png.Save("YOUR_OUTPUT_DIRECTORY/SettingResolution_output.png", options);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/imaging/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,12 +15,6 @@ url: /vi/java/document-conversion-and-processing/frame-saving-in-different-raste
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff to png java – Chuyển đổi TIFF sang PNG và Lưu các khung trong các định dạng raster khác
 
 Làm việc với các tệp TIFF đa trang là một kịch bản phổ biến trong các ứng dụng xử lý tài liệu. Nếu bạn cần **convert tiff to png**—hoặc trích xuất các khung riêng lẻ và lưu chúng ở các định dạng raster khác—Aspose.Imaging for Java giúp quá trình này trở nên đơn giản và hiệu quả. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để tải một TIFF, lặp qua các khung của nó, và lưu mỗi khung dưới dạng PNG (bạn có thể dễ dàng chuyển sang BMP hoặc GIF sau này). Khi kết thúc, bạn cũng sẽ thấy cách **how to convert tiff** sang bất kỳ định dạng raster được hỗ trợ chỉ với vài dòng mã.
@@ -116,11 +110,3 @@ A: Đối với bất kỳ câu hỏi, vấn đề hoặc trợ giúp nào liên
 **Cập nhật lần cuối:** 2026-04-28  
 **Được kiểm tra với:** Aspose.Imaging for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

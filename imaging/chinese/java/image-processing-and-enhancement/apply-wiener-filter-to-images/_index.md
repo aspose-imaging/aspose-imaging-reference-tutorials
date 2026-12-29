@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 将维纳滤波器应用于图像
-
 
 在数字图像处理领域，维纳滤波器是一种强大的工具，可以通过降低噪点和提高清晰度来增强图像质量。Aspose.Imaging for Java 是一个领先的 Java 图像处理库，它为开发人员提供了轻松将维纳滤波器应用于图像的功能。在本分步教程中，我们将指导您使用 Aspose.Imaging for Java 将维纳滤波器应用于图像的过程。
 
@@ -113,11 +106,3 @@ A4: Aspose.Imaging for Java 的设计理念是方便初学者使用，同时为�
 ### 问题5：如何获得 Aspose.Imaging for Java 的支持？
 
 A5：您可以在 [Aspose.Imaging for Java 论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

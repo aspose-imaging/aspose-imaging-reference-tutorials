@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporto dell'intestazione BMP con Aspose.Imaging per Java
 
 ## Introduzione
@@ -107,11 +101,3 @@ R4: Aspose.Imaging supporta vari formati immagine, tra cui JPEG, TIFF, GIF e alt
 ### D5: Come posso ottenere una licenza temporanea per Aspose.Imaging?
 
 A5: È possibile ottenere una licenza temporanea per scopi di test e sviluppo da [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

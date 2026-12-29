@@ -8,12 +8,6 @@ url: /th/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีผสมภาพ PNG ด้วย Aspose.Imaging สำหรับ Java
 
 การผสมไฟล์ PNG เป็นงานทั่วไปเมื่อคุณต้องการสร้างกราฟิกแบบคอมโพสิต, ลายน้ำ, หรือองค์ประกอบ UI แบบไดนามิก ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีผสมภาพ PNG** ด้วย Aspose.Imaging สำหรับ Java พร้อมการควบคุมความทึบของภาพซ้อน เราจะเดินผ่านแต่ละขั้นตอน ตั้งแต่การตั้งค่าสภาพแวดล้อมจนถึงการบันทึกรูปภาพที่ผสมเสร็จ เพื่อให้คุณสามารถสร้างภาพที่ดูเป็นมืออาชีพได้ทันที
@@ -148,11 +142,3 @@ A5: มี คุณสามารถรับการทดลองใช้
 **Last Updated:** 2026-01-09  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

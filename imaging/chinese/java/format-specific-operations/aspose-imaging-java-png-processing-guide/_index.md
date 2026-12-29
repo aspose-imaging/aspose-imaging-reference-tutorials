@@ -46,11 +46,6 @@ url: /zh/java/format-specific-operations/aspose-imaging-java-png-processing-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 图像处理指南：使用 Aspose.Imaging 进行 Java PNG 处理
 
 **简介**
@@ -212,12 +207,3 @@ A: 完全可以——在调用 `save` 之前，在同一个 `PngOptions` 实例�
 - [使用 Aspose.Imaging 的 Java 图像处理：加载、增强与保存图像](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [使用 Aspose.Imaging 将 PNG 转换为 JPEG 的 Java 完整指南](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
 - [使用 Aspose.Imaging 将 PNG 转换为 PDF 的 Java 完整指南](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

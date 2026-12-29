@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een afbeelding van een schijf laden met Aspose.Imaging voor Java
 
 ## Invoering
@@ -185,11 +180,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing eens in j
 - [Gemeenschapsondersteuning](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u goed toegerust om de kracht van Aspose.Imaging voor Java in uw projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

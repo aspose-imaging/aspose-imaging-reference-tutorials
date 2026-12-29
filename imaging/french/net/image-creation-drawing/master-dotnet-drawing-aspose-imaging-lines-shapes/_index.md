@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le dessin en .NET avec Aspose.Imaging : Lignes et formes
 
 ## Introduction
@@ -258,11 +253,3 @@ Ce guide vous explique comment dessiner des lignes et des formes, puis les enreg
 - Découvrez la gamme complète des fonctionnalités offertes par Aspose.Imaging.
 - Envisagez d’intégrer ces fonctionnalités de dessin dans vos projets existants.
 - Partagez vos créations ou sollicitez les commentaires des communautés de développeurs pour améliorer vos compétences.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

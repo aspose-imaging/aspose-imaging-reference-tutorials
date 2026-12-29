@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โหลดและตรวจสอบ APNG ด้วย Aspose.Imaging ใน .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -205,11 +200,3 @@ Aspose.Imaging ได้รับการออกแบบมาเพื่�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 เมื่อปฏิบัติตามคู่มือนี้ คุณจะได้รับทักษะในการจัดการรูปภาพ APNG ภายในแอปพลิเคชัน .NET ของคุณอย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

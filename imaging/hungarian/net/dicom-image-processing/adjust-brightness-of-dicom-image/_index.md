@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM kép fényerejének beállítása az Aspose.Imaging for .NET segítségével
 
 Az orvosi képalkotás világában a DICOM (Digital Imaging and Communications in Medicine) fájlok kezelése rendkívül fontos. Ezek a fájlok létfontosságú orvosi adatokat tartalmaznak, és néha szükség van a bennük lévő képek módosítására, például a fényerő megváltoztatására. Ebben a lépésről lépésre bemutatjuk, hogyan állíthatja be egy DICOM kép fényerejét az Aspose.Imaging for .NET segítségével.
@@ -103,11 +97,3 @@ A4: Támogatást kaphat és kapcsolatba léphet az Aspose.Imaging közösséggel
 ### 5. kérdés: Milyen egyéb képmanipulációs funkciókat kínál az Aspose.Imaging?
 
 A5: Az Aspose.Imaging számos képmanipulációs funkciót kínál, beleértve az átméretezést, a vágást, az forgatást és a különféle szűrési lehetőségeket, így átfogó megoldást kínál az orvosi képekkel való munkához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

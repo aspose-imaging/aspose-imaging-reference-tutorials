@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der TIFF-Pfadextraktion und -Erstellung mit .NET mithilfe von Aspose.Imaging
 
 ## Einführung
@@ -214,11 +209,3 @@ Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um zu
 - **Herunterladen:** [Aspose.Imaging-Veröffentlichungen](https://releases.aspose.com/imaging/net/)
 - **Kaufen:** [Aspose.Total kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Testen Sie Aspose.Imaging für .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

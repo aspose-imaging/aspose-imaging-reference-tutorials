@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के लिए .NET मेडिकल इमेजिंग और DICOM प्रोसेसिंग ट्यूटोरियल
 
 हमारे मेडिकल इमेजिंग ट्यूटोरियल आपको दिखाते हैं कि .NET में Aspose.Imaging का उपयोग करके DICOM फ़ाइलों को कैसे प्रोसेस किया जाए। ये विशेष गाइड मेडिकल इमेज एडजस्टमेंट, DICOM टैग हेरफेर, कम्प्रेशन तकनीक और मेडिकल इमेजिंग वर्कफ़्लो के लिए विशिष्ट प्रारूप रूपांतरणों के बारे में बताते हैं। प्रत्येक ट्यूटोरियल में मेडिकल इमेजिंग परिदृश्यों के लिए विस्तृत C# कोड उदाहरण शामिल हैं, जो आपको ऐसे हेल्थकेयर एप्लिकेशन बनाने में मदद करते हैं जो डायग्नोस्टिक गुणवत्ता बनाए रखते हुए मेडिकल इमेज डेटा को प्रभावी ढंग से प्रोसेस और प्रबंधित कर सकते हैं।
@@ -81,11 +76,3 @@ Aspose.Imaging .NET के साथ DICOM छवियों को घुम�
 - [Aspose.Imaging फ़ोरम](https://forum.aspose.com/c/imaging)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging Java : chargement des métafichiers et accès aux données de polices
 
 ## Introduction
@@ -240,11 +235,3 @@ A5 : Bien que les opérations Aspose.Imaging ne soient pas intrinsèquement thr
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Commencez votre voyage avec Aspose.Imaging pour Java dès aujourd'hui et libérez tout le potentiel du traitement d'images dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

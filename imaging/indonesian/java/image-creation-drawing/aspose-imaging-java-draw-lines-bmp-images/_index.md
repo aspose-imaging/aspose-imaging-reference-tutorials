@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Gambar BMP yang Menakjubkan dengan Aspose.Imaging Java: Menggambar dan Menyimpan Garis
 
 ## Perkenalan
@@ -214,11 +209,3 @@ Langkah selanjutnya termasuk mengeksplorasi fitur-fitur yang lebih canggih seper
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengintegrasikan Aspose.Imaging ke dalam proyek Java Anda untuk kemampuan manipulasi gambar yang tangguh. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

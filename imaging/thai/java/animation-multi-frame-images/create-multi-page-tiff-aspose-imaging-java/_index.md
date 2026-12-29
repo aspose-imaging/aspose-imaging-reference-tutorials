@@ -74,10 +74,6 @@ url: /th/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพ TIFF แบบหลายหน้าโดยใช้ Aspose.Imaging สำหรับ Java
 
 ## บทนำ
@@ -304,13 +300,6 @@ A: ประมวลผลหน้าเป็นชุดและเรี�
 **ทดสอบกับ:** Aspose.Imaging for Java 25.5  
 **ผู้เขียน:** Aspose
 
-
-
-
-
-
-
-
 ```java
 // Example: load and save a TIFF
 Image img = Image.load("input.png");
@@ -322,11 +311,3 @@ img.save("output.tiff");
 - [โหลดภาพ TIFF ใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์](/imaging/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/)
 - [ประมวลผล TIFF หลายเฟรมใน Java ด้วย Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [แปลง TIFF หลายเฟรมเป็น JPEG ด้วย Aspose.Imaging for Java - คู่มือฉบับสมบูรณ์](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

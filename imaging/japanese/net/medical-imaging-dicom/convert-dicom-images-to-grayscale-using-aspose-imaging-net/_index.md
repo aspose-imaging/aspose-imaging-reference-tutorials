@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET for Medical Imaging を使用して DICOM 画像をグレースケールに変換するガイド
 
 .NETの強力なAspose.Imagingライブラリを使用してDICOM画像をグレースケールに変換する詳細なチュートリアルへようこそ。このガイドは、大規模なデータセットを扱う場合でも、画像処理を医療アプリケーションに統合する場合でも、医用画像データに関連する一般的な課題を解決するのに役立ちます。
@@ -151,11 +146,3 @@ Aspose.Imaging の追加機能を調べたり、他の画像処理技術を統�
 - [無料トライアル](https://releases.aspose.com/imaging/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

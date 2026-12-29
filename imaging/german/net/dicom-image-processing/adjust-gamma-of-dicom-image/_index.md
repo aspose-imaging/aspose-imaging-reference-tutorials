@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassen des DICOM-Bildgammas mit Aspose.Imaging für .NET
 
 Bei der Arbeit mit medizinischen Bildern sind oft präzise Anpassungen erforderlich, um deren Qualität und Klarheit zu verbessern. Aspose.Imaging für .NET ist eine leistungsstarke Bibliothek zur Bearbeitung verschiedener Bildformate, einschließlich DICOM (Digital Imaging and Communications in Medicine). In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die Anpassung des Gammas eines DICOM-Bildes mit Aspose.Imaging für .NET.
@@ -106,11 +100,3 @@ A4: Aspose.Imaging für .NET bietet eine breite Palette an Funktionen, darunter 
 ### F5: Wie erhalte ich technischen Support für Aspose.Imaging für .NET?
 
 A5: Für technische Unterstützung und Community-Support besuchen Sie bitte die [Aspose.Imaging-Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

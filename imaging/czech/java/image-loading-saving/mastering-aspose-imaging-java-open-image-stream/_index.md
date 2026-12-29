@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Imaging v Javě: Jak otevřít obrázek pomocí streamu
 
 ## Zavedení
@@ -161,11 +156,3 @@ V tomto tutoriálu jsme prozkoumali, jak otevírat a zpracovávat obrázky pomoc
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tato komplexní příručka by vám měla pomoci efektivně implementovat a využívat Aspose.Imaging Java pro zpracování obrazu na bázi streamů, a tím zlepšit výkon a možnosti vašich aplikací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

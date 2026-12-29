@@ -9,12 +9,6 @@ url: /sv/java/image-conversion-and-optimization/convert-raster-images-to-scalabl
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera raster till SVG med Aspose.Imaging för Java
 
 Om du behöver **convert raster to svg** snabbt och pålitligt i en Java-miljö, har du kommit till rätt ställe. I den här handledningen går vi igenom hela processen—från att sätta upp ditt projekt, ladda rasterfiler, och slutligen spara varje bild som en SVG-vektor. I slutet kommer du att kunna **save image as svg** samtidigt som du bevarar den ursprungliga kvaliteten, vilket gör dina grafik skalbar för alla skärmstorlekar eller utskriftsupplösningar.
@@ -143,11 +137,3 @@ I den här handledningen har vi utforskat hur man **convert raster to svg** med 
 **Last Updated:** 2025-12-30  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

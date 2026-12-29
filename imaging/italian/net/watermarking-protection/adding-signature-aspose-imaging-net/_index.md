@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere una firma alle immagini utilizzando Aspose.Imaging .NET
 
 ## Introduzione
@@ -164,11 +159,3 @@ Per continuare a esplorare, valuta la possibilità di sperimentare altre funzion
 - [Forum di supporto](https://forum.aspose.com/c/imaging/14)
 
 Con queste risorse, sarai pronto per esplorare ulteriormente e sfruttare appieno il potenziale di Aspose.Imaging per le tue esigenze di elaborazione delle immagini. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

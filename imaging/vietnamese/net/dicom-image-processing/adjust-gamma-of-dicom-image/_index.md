@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh Gamma hình ảnh DICOM bằng Aspose.Imaging cho .NET
 
 Khi làm việc với hình ảnh y tế, thường cần phải điều chỉnh chính xác để cải thiện chất lượng và độ rõ nét của chúng. Aspose.Imaging for .NET là một thư viện mạnh mẽ cho phép bạn thao tác nhiều định dạng hình ảnh khác nhau, bao gồm DICOM (Hình ảnh kỹ thuật số và Truyền thông trong Y học). Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình điều chỉnh gamma của hình ảnh DICOM bằng Aspose.Imaging for .NET.
@@ -106,11 +100,3 @@ A4: Aspose.Imaging cho .NET cung cấp nhiều tính năng, bao gồm cắt ản
 ### Câu hỏi 5: Tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Imaging cho .NET như thế nào?
 
 A5: Để được hỗ trợ kỹ thuật và hỗ trợ cộng đồng, bạn có thể truy cập [Diễn đàn Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

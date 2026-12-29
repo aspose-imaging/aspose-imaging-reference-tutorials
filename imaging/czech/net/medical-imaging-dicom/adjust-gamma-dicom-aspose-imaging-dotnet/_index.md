@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak upravit gama v DICOM obrázcích pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -141,11 +136,3 @@ Chcete-li si dále rozšířit znalosti, prozkoumejte další funkce nabízené 
 - **Podpora**: [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Přeji vám příjemné programování a vylepšování vašich DICOM snímků pomocí Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

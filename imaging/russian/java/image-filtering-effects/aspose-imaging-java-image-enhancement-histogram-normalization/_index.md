@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение улучшения изображений: загрузка и нормализация гистограммы изображения с помощью Aspose.Imaging Java
 
 ## Введение
@@ -187,11 +182,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **Поддерживать**: [Присоединяйтесь к форуму](https://forum.aspose.com/c/imaging/14)
 
 Следуя этим рекомендациям, вы будете хорошо подготовлены к улучшению изображений с помощью функций нормализации гистограмм Java Aspose.Imaging. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

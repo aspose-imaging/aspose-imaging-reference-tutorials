@@ -9,12 +9,6 @@ url: /ru/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как смешивать PNG‑изображения с помощью Aspose.Imaging для Java
 
 Смешивание PNG‑файлов — распространённая задача, когда нужно создавать составные графики, водяные знаки или динамические элементы интерфейса. В этом руководстве вы узнаете **как смешивать PNG**‑изображения с помощью Aspose.Imaging для Java, включая наложение изображения с управлением непрозрачностью. Мы пройдём каждый шаг, от настройки окружения до сохранения финального смешанного изображения, чтобы вы могли сразу начинать создавать профессиональные визуальные материалы.
@@ -147,11 +141,3 @@ A5: Да, вы можете получить бесплатную пробную
 **Последнее обновление:** 2026-01-09  
 **Тестировано с:** Aspose.Imaging for Java 24.11 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

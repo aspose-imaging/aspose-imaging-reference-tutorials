@@ -58,12 +58,6 @@ url: /ar/java/document-conversion-and-processing/convert-png-images-to-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من صور PNG باستخدام Aspose.Imaging للـ Java
 
 في التطبيقات الحديثة غالبًا ما تحتاج إلى **إنشاء PDF من PNG** للملفات لأغراض التقارير أو الأرشفة أو المشاركة. تجعل Aspose.Imaging للـ Java هذا التحويل بسيطًا، حيث يتعامل مع الرسومات عالية الدقة ويحافظ على الشفافية دون تبعيات إضافية. بنهاية هذا الدرس ستعرف المتطلبات الدقيقة، وتعليمات الاستيراد، وكل خطوة مطلوبة لتحويل صورة PNG إلى مستند PDF برمجيًا.
@@ -181,11 +175,3 @@ pngImage.save(dataDir + "output.pdf", exportOptions);
 - [تحويل الصور النقطية إلى PDF باستخدام Aspose.Imaging للـ Java](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
 - [معالجة صور PNG في Java باستخدام Aspose.Imaging: دليل شامل](/imaging/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/)
 - [تحويل WebP إلى PDF باستخدام Aspose.Imaging في Java: دليل خطوة بخطوة](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

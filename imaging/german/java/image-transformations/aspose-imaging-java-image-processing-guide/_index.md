@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung in Java mit der Aspose.Imaging-Bibliothek meistern
 
 ## Einführung
@@ -267,11 +262,3 @@ Weitere Ressourcen und Supportoptionen finden Sie unter:
 - **Unterstützung:** https://forum.aspose.com/c/imaging/14
 
 Bringen Sie Ihre Java-Bildverarbeitung auf die nächste Stufe, indem Sie noch heute die leistungsstarken Funktionen von Aspose.Imaging nutzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Konversi Gambar Java: Muat CDR dan Simpan sebagai PNG dengan Aspose.Imaging
 
 Apakah Anda ingin mengonversi file CDR ke format PNG dengan mudah menggunakan Java? Jika ya, Anda berada di tempat yang tepat! Panduan lengkap ini akan memandu Anda tentang cara menggunakan Aspose.Imaging untuk Java untuk menyelesaikan tugas ini secara efisien. Apakah Anda seorang pengembang yang ingin meningkatkan keterampilan pemrosesan gambar atau mencari pustaka yang andal untuk konversi file, tutorial ini dirancang khusus untuk Anda.
@@ -246,11 +241,3 @@ Siap membawa kemampuan konversi gambar Anda ke tingkat berikutnya? Cobalah mener
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda akan siap menangani tugas konversi gambar dengan mudah menggunakan Aspose.Imaging untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

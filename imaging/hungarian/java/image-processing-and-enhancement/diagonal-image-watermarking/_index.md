@@ -10,12 +10,6 @@ url: /hu/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá vízjelet – átlós képi vízjel (Java)
 
 Ha **hogyan adjunk hozzá vízjelet** a képeidhez egy elegáns átlós elrendezéssel, az Aspose.Imaging for Java egyszerű megoldást kínál. Ebben a lépésről‑lépésre útmutatóban bemutatjuk, hogyan adhatunk hozzá 45‑fokban elforgatott szöveges vízjelet egy JPG (vagy bármely támogatott) képhez. Nem kell Java‑varázslónak lenned – minden blokkot egyszerű nyelven magyarázunk, így percek alatt reprodukálhatod az eredményt.
@@ -174,11 +168,3 @@ Amikor megnyitod a `AddDiagonalWatermarkToImage_out.jpg` fájlt, a piros, félig
 **Utoljára frissítve:** 2026-01-09  
 **Tesztelve a következővel:** Aspose.Imaging for Java 24.11 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

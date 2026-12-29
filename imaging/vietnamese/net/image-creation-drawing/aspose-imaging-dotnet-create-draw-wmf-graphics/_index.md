@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ đồ họa WMF với Aspose.Imaging cho .NET: Tạo và vẽ hình ảnh vector
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ Hướng dẫn này cung cấp hướng dẫn toàn diện về cách tạo và 
 - "Đồ họa WMF"
 - "Aspose.Imaging cho .NET"
 - "Hình ảnh dựa trên Vector"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

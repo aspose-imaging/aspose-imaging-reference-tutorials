@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildmanipulation med Aspose.Imaging Java: Ladda, beskär EMF och konvertera till PNG
 
 ## Introduktion
@@ -212,11 +207,3 @@ Du har nu bemästrat hur man laddar, beskär EMF-filer och konverterar dem till 
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Omfamna kraften i Aspose.Imaging Java för att höja dina bildbehandlingsmöjligheter idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

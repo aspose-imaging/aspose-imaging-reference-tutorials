@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar, beskär och loggar dimensioner för en WMF-bild med Aspose.Imaging Java
 
 ## Introduktion
@@ -171,11 +166,3 @@ Nästa steg kan vara att utforska andra bildformat som stöds av Aspose.Imaging 
 - Supportforum: [Aspose.Imaging Community Support](https://forum.aspose.com/c/imaging/14)
 
 Nu när du har verktygen och kunskapen kan du försöka implementera den här lösningen i ditt nästa projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

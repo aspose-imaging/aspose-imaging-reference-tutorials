@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji obrazami DICOM w Javie: dodawanie i zarządzanie metadanymi XMP za pomocą Aspose.Imaging
 
 W dzisiejszym cyfrowym środowisku opieki zdrowotnej efektywne zarządzanie obrazami medycznymi ma kluczowe znaczenie. Obsługa plików Digital Imaging and Communications in Medicine (DICOM) staje się jeszcze bardziej złożona, gdy trzeba dodać niestandardowe metadane w celu lepszego zarządzania danymi. Ten samouczek omawia, jak ładować, modyfikować i zapisywać obrazy DICOM przy użyciu Aspose.Imaging for Java. Dowiesz się, jak bezproblemowo integrować metadane XMP z przepływem pracy DICOM.
@@ -231,11 +226,3 @@ W tym samouczku nauczyłeś się, jak ładować, modyfikować i zapisywać obraz
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Zacznij już dziś integrować te potężne funkcje przetwarzania obrazu ze swoimi aplikacjami Java i usprawnij obsługę obrazów DICOM!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 將 JPEG 轉換為無損 CMYK
 ## 介紹
 您是否希望將 JPEG 影像轉換為無損 CMYK 格式，同時保持高品質的輸出？這在印刷業尤其重要，因為準確的色彩呈現至關重要。在本指南中，我們將引導您了解如何使用 Aspose.Imaging for .NET 以最少的編碼工作實現無縫轉換。
@@ -138,11 +133,3 @@ Aspose.Imaging 的無損 CMYK 轉換功能有利於：
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14)
 希望本指南能幫助您掌握使用 Aspose.Imaging for .NET 進行影像處理的方法。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

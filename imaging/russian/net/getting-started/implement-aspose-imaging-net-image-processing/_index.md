@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging для .NET: методы загрузки и бинаризации изображений
 ## Введение
 В цифровую эпоху эффективная обработка изображений имеет важное значение для различных приложений, таких как веб-разработка и анализ данных. Это руководство проведет вас через использование **Aspose.Imaging для .NET** загружать, кэшировать и преобразовывать изображения в двоичную форму с помощью порогового значения Otsu — мощного метода, повышающего четкость задач обработки изображений.
@@ -128,11 +123,3 @@ Aspose.Imaging для .NET — это надежная библиотека, п�
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 Следуя этому руководству, вы будете на пути к реализации эффективной обработки изображений в ваших .NET-приложениях с использованием Aspose.Imaging. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

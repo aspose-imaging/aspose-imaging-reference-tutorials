@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nahrazení hlavního písma v metasouborech pomocí Aspose.Imaging pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -200,11 +195,3 @@ A1: Použijte bloky try-catch kolem `Image.Load` metoda pro elegantní řešení
 
 **Q2: Mohu pro nahrazení chybějícího písma použít jiná písma než „Comic Sans MS“?**
 A2: Ano, libovolné nainstalované písmo můžete nastavit jako výchozí záložní písmo úpravou `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

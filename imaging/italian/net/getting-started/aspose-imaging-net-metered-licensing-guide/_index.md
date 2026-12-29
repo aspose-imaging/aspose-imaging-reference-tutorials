@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementazione delle licenze a consumo in Aspose.Imaging per .NET
 
 ## Introduzione
@@ -171,11 +166,3 @@ A5: Visita [Documentazione di Aspose](https://reference.aspose.com/imaging/net/)
 - **Acquistare**: Acquista le licenze tramite [Portale di acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Inizia con una prova gratuita su [Prove gratuite di Aspose](https://releases.aspose.com/imaging/net/).
 - **Licenza temporanea**: Ottieni una licenza temporanea tramite [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

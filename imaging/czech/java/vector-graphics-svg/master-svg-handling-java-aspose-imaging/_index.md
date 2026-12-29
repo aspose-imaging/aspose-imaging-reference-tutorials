@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí práce se SVG v Javě s Aspose.Imaging: Načtení, uložení a export
 
 ## Zavedení
@@ -285,11 +280,3 @@ Využitím Aspose.Imaging v Javě můžete efektivně a snadno spravovat SVG obr
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu s Aspose.Imaging Java ještě dnes a odemkněte si výkonné funkce pro zpracování obrazu ve svých aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

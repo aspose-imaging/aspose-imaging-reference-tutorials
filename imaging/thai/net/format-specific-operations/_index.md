@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการประมวลผลภาพเฉพาะรูปแบบ .NET สำหรับ Aspose.Imaging
 
 เรียนรู้การประมวลผลภาพเฉพาะรูปแบบด้วยบทช่วยสอน Aspose.Imaging ของเราสำหรับนักพัฒนา .NET คำแนะนำทีละขั้นตอนเหล่านี้ครอบคลุมถึงการทำงานเฉพาะสำหรับรูปแบบภาพหลักๆ รวมถึงการจัดการเฟรม TIFF การจัดการความโปร่งใสของ PNG การปรับปรุงคุณภาพ JPEG การสร้างแอนิเมชั่น GIF และการจัดการข้อมูลเมตา บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด C# ในทางปฏิบัติสำหรับสถานการณ์เฉพาะรูปแบบ ช่วยให้คุณสร้างแอปพลิเคชันที่ใช้ประโยชน์จากความสามารถเฉพาะตัวของรูปแบบไฟล์ภาพต่างๆ
@@ -150,11 +145,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

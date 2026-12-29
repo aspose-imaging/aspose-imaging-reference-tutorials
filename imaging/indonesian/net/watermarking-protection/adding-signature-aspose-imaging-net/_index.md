@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Tanda Tangan ke Gambar Menggunakan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Untuk terus menjelajah, pertimbangkan untuk bereksperimen dengan fitur-fitur lai
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Dengan sumber daya ini, Anda diperlengkapi dengan baik untuk menjelajah lebih jauh dan memanfaatkan potensi penuh Aspose.Imaging untuk kebutuhan pemrosesan gambar Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

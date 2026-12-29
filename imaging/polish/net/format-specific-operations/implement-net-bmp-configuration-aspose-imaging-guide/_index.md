@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konfigurowanie obrazów BMP w .NET z Aspose.Imaging: kompletny przewodnik
 
 ## Wstęp
@@ -161,11 +156,3 @@ A5: Poprzez optymalizację ustawień konfiguracji, efektywne zarządzanie pamię
 - **Bezpłatna wersja próbna**: [Pobierz Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie obrazowania Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

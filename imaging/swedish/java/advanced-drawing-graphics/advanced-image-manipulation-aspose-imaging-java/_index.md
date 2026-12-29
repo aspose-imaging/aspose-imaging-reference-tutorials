@@ -50,10 +50,6 @@ url: /sv/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in bakgrundsfärg java med Aspose.Imaging
 
 ## Introduktion
@@ -307,11 +303,3 @@ A: Sätt `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` innan d
 - [Java‑bildmanipulering: Rita former med Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [Ladda och spara bilder som PDF med Aspose.Imaging i Java: En omfattande guide](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [Behärska bildbehandling med Aspose.Imaging för Java: Ladda, spara & ta bort bakgrunder](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /ja/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET を使用した楕円の描画方法
 
 このチュートリアルでは、Aspose.Imaging for .NET を使用して **楕円の描画方法** をご紹介します。Aspose.Imaging は、.NET アプリケーション内でさまざまな形式の画像を操作・作成できる強力なライブラリです。まず概念と前提条件を説明し、続いて各例を複数のステップに分けて解説します。
@@ -162,14 +156,6 @@ Aspose.Imaging for .NET は、画像の作成、操作、変換、レンダリ�
 ### Q5: Aspose.Imaging for .NET で問題が発生した場合、どのようにサポートを受けられますか？
 
 [forum](https://forum.aspose.com/) でサポートを求め、Aspose コミュニティと交流できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

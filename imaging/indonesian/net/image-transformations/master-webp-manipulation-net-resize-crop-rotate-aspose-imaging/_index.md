@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar WebP di .NET: Ubah Ukuran, Pangkas, dan Putar dengan Aspose.Imaging
 
 ## Perkenalan
@@ -219,11 +214,3 @@ Terapkan solusi ini dalam proyek Anda hari ini!
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan manipulasi gambar Anda dengan percaya diri menggunakan Aspose.Imaging untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

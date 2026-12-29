@@ -14,11 +14,6 @@ url: /hu/net/animation-multi-frame-images/create-multi-frame-tiff-images-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk JPEG-et TIFF-re és hozzunk létre többkeretes TIFF képeket az Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -262,14 +257,6 @@ Ez az oktatóanyag bemutatta a **convert JPEG to TIFF** folyamatának alapvető 
 - Kísérletezzen más tömörítési típusokkal és színmélységekkel.  
 - Fedezze fel az Aspose.Imaging további funkcióit, például a metaadat-kezelést vagy a PDF konvertálást.  
 - Tekintse meg a [official documentation](https://reference.aspose.com/imaging/net/) részletes útmutatóját.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

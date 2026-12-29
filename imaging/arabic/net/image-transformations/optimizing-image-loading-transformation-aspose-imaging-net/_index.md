@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين تحميل الصور وتحويلها باستخدام Aspose.Imaging .NET لمعالجة الوسائط بكفاءة
 
 ## مقدمة
@@ -183,11 +178,3 @@ A5: قم بتثبيت المكتبة عبر NuGet أو Package Manager واتب�
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك لإتقان معالجة الصور باستخدام Aspose.Imaging لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

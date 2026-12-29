@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu: Aplikace Gaussova Wienerova filtru s Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -185,11 +180,3 @@ A: Zakupte si předplatné od [Nákupní stránka Aspose](https://purchase.aspos
 - **Licence k zakoupení:** Návštěva [Nákup Aspose](https://purchase.aspose.com/buy) pro možnosti licencování.
 - **Bezplatná zkušební verze a dočasná licence:** Začněte s bezplatnou zkušební verzí nebo si získejte dočasnou licenci na [Bezplatná zkušební verze a licence Aspose](https://releases.aspose.com/imaging/java/).
 - **Fórum podpory:** Zapojte se do komunity na [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

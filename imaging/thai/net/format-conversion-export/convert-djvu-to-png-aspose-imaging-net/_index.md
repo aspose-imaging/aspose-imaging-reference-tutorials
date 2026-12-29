@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง DJVU เป็น PNG ด้วย Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -152,11 +147,3 @@ for (int pageNum = 0; pageNum < pageNumber; pageNum++) {
 - **ดาวน์โหลด Aspose.Imaging**: เข้าถึงเวอร์ชั่นล่าสุดได้จาก [ที่นี่](https://releases-aspose.com/imaging/net/).
 - **ซื้อใบอนุญาต**:รับคุณสมบัติครบถ้วนโดยการซื้อที่ [หน้าการซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**ทดลองใช้หรือขอใช้บริการได้ทาง [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

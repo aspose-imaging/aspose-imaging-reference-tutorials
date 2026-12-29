@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Imaging .NET 进行 TIFF 图像处理
 
 ## 介绍
@@ -171,11 +166,3 @@ using (TiffImage image1 = (TiffImage)Image.Load(dataDir + "/sample.tif"))
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 本教程为您提供了使用 Aspose.Imaging .NET 高效处理 TIFF 图像的工具。立即在您的项目中运用这些技术，探索这个强大库提供的更多可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

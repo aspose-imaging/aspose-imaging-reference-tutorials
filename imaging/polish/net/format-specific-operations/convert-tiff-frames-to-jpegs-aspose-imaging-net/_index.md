@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja ramek TIFF do JPEG za pomocą Aspose.Imaging .NET: kompleksowy samouczek
 
 ## Wstęp
@@ -227,11 +222,3 @@ Teraz wiesz, jak skutecznie konwertować klatki TIFF na JPEG za pomocą Aspose.I
    - To potężna biblioteka, która upraszcza manipulację obrazami, w tym zadania związane z konwersją i edycją.
 2. **Czy mogę konwertować obrazy TIFF do formatów innych niż JPEG za pomocą Aspose.Imaging?**
    - Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów na potrzeby konwersji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

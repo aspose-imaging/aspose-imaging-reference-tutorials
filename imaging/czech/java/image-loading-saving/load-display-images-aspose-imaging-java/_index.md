@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a zobrazit obrázek pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -176,11 +171,3 @@ A5: Použití `image.resize(width, height)` upravit rozměry dle potřeby.
 - **Podpora**https://forum.aspose.com/c/imaging/14
 
 Dodržováním tohoto návodu budete na dobré cestě k efektivní správě obrázků ve vašich Java aplikacích pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

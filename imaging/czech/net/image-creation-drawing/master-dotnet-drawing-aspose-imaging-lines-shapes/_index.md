@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí kreslení v .NET s Aspose.Imaging: Čáry a tvary
 
 ## Zavedení
@@ -258,11 +253,3 @@ Tato příručka vás provedl procesem kreslení čar, tvarů a jejich ukládán
 - Prozkoumejte celou řadu funkcí, které nabízí Aspose.Imaging.
 - Zvažte integraci těchto kreslicích funkcí do vašich stávajících projektů.
 - Sdílejte své výtvory nebo si vyžádejte zpětnou vazbu od komunit vývojářů, abyste si zlepšili své dovednosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

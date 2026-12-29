@@ -71,11 +71,6 @@ url: /pt/java/format-specific-operations/aspose-imaging-java-set-bmp-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converter imagem para BMP usando Aspose.Imaging para Java
 
 ## Introdução
@@ -253,17 +248,8 @@ A: Existem outras bibliotecas, mas Aspose.Imaging oferece suporte abrangente a f
 **Testado com:** Aspose.Imaging 25.5 para Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais relacionados
 
 - [Converter TIFF para BMP Frames usando Aspose.Imaging em Java](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Implementar compressão RLE4 em Java com Aspose.Imaging para imagens BMP](/imaging/java/compression-optimization/aspose-imaging-java-rle4-compression-bmp-images/)
 - [Converter DICOM para BMP em Java com Aspose.Imaging: Guia Completo](/imaging/java/format-conversion-export/aspose-imaging-java-dicom-to-bmp-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

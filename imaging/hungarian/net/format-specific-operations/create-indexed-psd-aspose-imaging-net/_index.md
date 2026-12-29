@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Indexelt PSD fájlok létrehozása az Aspose.Imaging for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Készen állsz a további felfedezésre? Próbáld ki a megoldást egy valós he
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/imaging/14)
 
 Indulj el képalkotási utazásodra még ma az Aspose.Imaging segítségével, és tárd fel a digitális képmanipuláció új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการรูปภาพอย่างมืออาชีพใน Java ด้วย Aspose.Imaging: ลบพื้นหลังโดยใช้ Graph Cut
 
 ยินดีต้อนรับสู่คู่มือฉบับสมบูรณ์ที่ออกแบบมาเพื่อช่วยให้คุณเชี่ยวชาญการจัดการรูปภาพโดยใช้ไลบรารี Aspose.Imaging ที่ทรงพลังใน Java หากคุณเคยประสบปัญหาในการลบพื้นหลังด้วยตนเองหรือต้องการวิธีการประมวลผลรูปภาพที่เป็นระบบอัตโนมัติมากขึ้น บทช่วยสอนนี้เหมาะสำหรับคุณ เราจะเจาะลึกถึงการใช้ประโยชน์จากความสามารถในการปิดบังอัตโนมัติของ Aspose.Imaging ร่วมกับอัลกอริทึม Graph Cut เพื่อลบพื้นหลังออกจากรูปภาพของคุณได้อย่างราบรื่น
@@ -215,11 +210,3 @@ public class RemoveBackgroundGraphCut {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณกับ Aspose.Imaging วันนี้และปลดล็อคศักยภาพเต็มรูปแบบของการประมวลผลภาพใน Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

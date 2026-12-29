@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 활용한 DICOM 이미지 처리 마스터하기
 
 ## 소개
@@ -281,11 +276,3 @@ A5: 파일 경로가 올바른지 확인하고, 적절한 권한이 있는지 �
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 포괄적인 가이드를 통해 Aspose.Imaging Java를 사용하여 DICOM 이미지 처리 작업을 효과적으로 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

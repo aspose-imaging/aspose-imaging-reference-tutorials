@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับค่า Gamma ของภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET
 
 เมื่อทำงานกับภาพทางการแพทย์ มักต้องมีการปรับแต่งอย่างแม่นยำเพื่อปรับปรุงคุณภาพและความชัดเจนของภาพ Aspose.Imaging สำหรับ .NET เป็นไลบรารีอันทรงพลังที่ช่วยให้คุณสามารถจัดการรูปแบบภาพต่างๆ รวมถึง DICOM (การสร้างภาพดิจิทัลและการสื่อสารในทางการแพทย์) ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการปรับแกมมาของภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET
@@ -106,11 +100,3 @@ A4: Aspose.Imaging สำหรับ .NET นำเสนอคุณลัก�
 ### คำถามที่ 5: ฉันจะได้รับการสนับสนุนด้านเทคนิคสำหรับ Aspose.Imaging สำหรับ .NET ได้อย่างไร
 
 A5: สำหรับความช่วยเหลือด้านเทคนิคและการสนับสนุนชุมชน คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose.Imaging](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

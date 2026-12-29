@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 載入 ICO 映像並將其儲存為 TIFF
 
 ## 介紹
@@ -184,11 +179,3 @@ license.setLicense("path/to/your/license/file.lic");
 - [支援和社區論壇](https://forum.aspose.com/c/imaging/14)
 
 按照本指南操作，您現在能夠使用 Aspose.Imaging Java 有效地處理影像格式轉換。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

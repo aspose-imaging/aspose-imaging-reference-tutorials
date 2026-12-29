@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ajustar gama em imagens DICOM usando Aspose.Imaging .NET
 
 ## Introdução
@@ -141,11 +136,3 @@ Para aprimorar ainda mais seu conhecimento, explore outros recursos oferecidos p
 - **Apoiar**: [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Boa codificação e divirta-se aprimorando suas imagens DICOM com o Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل الصور باستخدام مصادر الخطوط المخصصة باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -196,11 +191,3 @@ img.save(outputPath + "/" + fileName + ".png", new PngOptions() {
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/imaging/java/)
 
 نأمل أن يكون هذا الدليل مفيدًا وغنيًا بالمعلومات. إذا كانت لديك أي أسئلة أخرى، فلا تتردد في التواصل مع [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14).برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

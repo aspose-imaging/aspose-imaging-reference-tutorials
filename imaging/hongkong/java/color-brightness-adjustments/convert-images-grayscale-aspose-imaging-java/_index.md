@@ -12,14 +12,6 @@ url: /zh-hant/java/color-brightness-adjustments/convert-images-grayscale-aspose-
 weight: 1
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何快取影像並將影像轉換為灰階（使用 Aspose.Imaging Java）
 
 ## 簡介
@@ -185,11 +177,3 @@ A: 定期檢查 [Aspose.Imaging releases page](https://releases.aspose.com/imagi
 **最後更新：** 2026-03-15  
 **測試環境：** Aspose.Imaging 25.5 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

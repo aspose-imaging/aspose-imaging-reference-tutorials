@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la binarizzazione delle immagini utilizzando l'algoritmo di soglia Bradley con Aspose.Imaging per Java
 
 ## Introduzione
@@ -201,11 +196,3 @@ A5: Valuta l'ottimizzazione dell'ambiente Java per la gestione della memoria ed 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esplora queste risorse per approfondire la tua conoscenza e migliorare i tuoi progetti di elaborazione delle immagini con Aspose.Imaging per Java. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking in .NET onder de knie krijgen met Aspose.Imaging: een uitgebreide handleiding voor ontwikkelaars
 
 ## Invoering
@@ -182,11 +177,3 @@ A5: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14
 - **Downloaden:** Download de nieuwste versie van Aspose.Imaging van [hier](https://releases.aspose.com/imaging/net/).
 - **Aankoop:** Koop licenties voor commercieel gebruik via [Het inkoopportaal van Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Probeer functies uit met een tijdelijke licentie die beschikbaar is op [De proefpagina van Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

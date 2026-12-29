@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging Kullanılarak DICOM Görüntülerinde Sabit Eşik Değeriyle Binarizasyon Nasıl Gerçekleştirilir
 
 ## giriiş
@@ -174,11 +169,3 @@ Denemeye hazır mısınız? Bu çözümü bugün projenize uygulayın!
 - **Ücretsiz Deneme ve Geçici Lisans**: Satın almadan önce deneyin [Sürümler](https://releases.aspose.com/imaging/java/) veya geçici bir lisans alın [Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
 
 Bu öğreticiyi takip ederek, artık Aspose.Imaging for Java'yı kullanarak DICOM görüntülerinde sabit eşikli ikilileştirmeyi etkili bir şekilde uygulamak için donanımlı olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging में DICOM इमेज पर Otsu थ्रेशोल्ड के साथ बाइनरीकरण
 
 इमेज प्रोसेसिंग और हेरफेर की दुनिया में, कुशल उपकरण और लाइब्रेरी आवश्यक हैं। Aspose.Imaging for .NET एक ऐसी शक्तिशाली लाइब्रेरी है जो डेवलपर्स को DICOM (डिजिटल इमेजिंग और मेडिसिन में संचार) फ़ाइलों सहित विभिन्न छवि प्रारूपों के साथ काम करने में सक्षम बनाती है। इस व्यापक गाइड में, हम Aspose.Imaging for .NET का उपयोग करके DICOM छवि पर Otsu Threshold के साथ बाइनरीकरण की प्रक्रिया का पता लगाएंगे। हम इस प्रक्रिया को आसान चरणों में विभाजित करेंगे, यह सुनिश्चित करते हुए कि आप इस सुविधा को अपनी परियोजनाओं में सहजता से लागू कर सकते हैं।
@@ -98,11 +92,3 @@ A4: दस्तावेज़ीकरण के लिए, यहां ज�
 ### प्रश्न 5: क्या मैं खरीदने से पहले Aspose.Imaging for .NET आज़मा सकता हूँ?
 
 A5: हाँ, आप यहाँ से एक निःशुल्क परीक्षण डाउनलोड करके Aspose.Imaging for .NET की क्षमताओं का पता लगा सकते हैं। [इस लिंक](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

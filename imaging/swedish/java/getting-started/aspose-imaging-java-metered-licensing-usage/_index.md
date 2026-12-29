@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Mätad licensiering och användning
 
 ## Introduktion
@@ -209,11 +204,3 @@ Nästa steg inkluderar att utforska ytterligare funktioner i Aspose.Imaging-bibl
 - **Köp och gratis provperiod**Kom igång med en gratis provperiod på [Aspose inköpssida](https://purchase.aspose.com/buy).
 
 Med den här omfattande guiden är du nu rustad att effektivt implementera Aspose.Imagings mätlicensiering i dina Java-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

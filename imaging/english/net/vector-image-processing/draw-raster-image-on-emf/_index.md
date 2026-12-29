@@ -7,14 +7,7 @@ weight: 10
 url: /net/vector-image-processing/draw-raster-image-on-emf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draw Raster Images on EMF with Aspose.Imaging for .NET
-
 
 ## Introduction
 
@@ -129,12 +122,3 @@ Yes, you can draw vector graphics and shapes in addition to raster images using 
 ### 5. Where can I get support for Aspose.Imaging?
 
 For support and assistance, you can visit the Aspose.Imaging forum [here](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

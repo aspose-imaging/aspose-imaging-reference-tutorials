@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dibujar imágenes rasterizadas en un lienzo SVG usando Aspose.Imaging .NET
 
 ## Introducción
@@ -190,11 +185,3 @@ Ya dominas el arte de dibujar imágenes rasterizadas en lienzos SVG con Aspose.I
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Imaging para .NET y transforme el modo en que maneja las imágenes en sus aplicaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

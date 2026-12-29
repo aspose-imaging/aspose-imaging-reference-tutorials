@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ इमेज सेगमेंटेशन में महारत हासिल करना: ग्राफ कट ऑटो मास्किंग के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -179,11 +174,3 @@ Aspose.Imaging का उपयोग करते समय इष्टतम 
 - **डाउनलोड करना**: नवीनतम रिलीज तक पहुंचें [एस्पोज रिलीज](https://releases.aspose.com/imaging/net/).
 - **खरीदें और निःशुल्क परीक्षण करें**: आधिकारिक के माध्यम से आज़माने या खरीदने पर विचार करें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy) और [निःशुल्क परीक्षण](https://releases.aspose.com/imaging/net/).
 - **सहायता**किसी भी प्रश्न के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar, beskär och sparar en DICOM-bild som BMP med Aspose.Imaging för Java
 
 ## Introduktion
@@ -223,11 +218,3 @@ I den här handledningen utforskade vi hur man laddar, beskär och sparar DICOM-
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Med den här omfattande guiden är du nu rustad att implementera DICOM-bildbehandling i Java med hjälp av Aspose.Imaging. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

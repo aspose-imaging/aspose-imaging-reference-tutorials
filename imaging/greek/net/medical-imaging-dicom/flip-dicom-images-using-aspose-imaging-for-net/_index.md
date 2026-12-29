@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αντιστρέψετε εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging για .NET σε εφαρμογές ιατρικής απεικόνισης
 
 ## Εισαγωγή
@@ -87,11 +82,3 @@ string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

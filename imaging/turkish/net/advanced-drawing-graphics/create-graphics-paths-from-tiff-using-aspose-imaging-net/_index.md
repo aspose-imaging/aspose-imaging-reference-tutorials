@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak TIFF Görüntülerinden Grafik Yolları Nasıl Oluşturulur ve İşlenir
 
 ## giriiş
@@ -179,11 +174,3 @@ C: Başka kütüphaneler de mevcut olsa da Aspose.Imaging, özellikle yüksek ka
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET ile yolculuğunuza bugün başlayın ve görüntü işlemede yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

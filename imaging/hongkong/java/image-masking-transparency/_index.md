@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 Java 圖像遮罩和透明度教程
 
 我們的圖像遮罩和透明度教學將向您展示如何使用 Java 中的 Aspose.Imaging 實現進階選擇和蒙版技術。這些實用指南示範如何建立自動和手動蒙版、實現魔棒選擇工具、使用 Alpha 通道以及應用透明效果。每個教學課程都包含常見蒙版場景的詳細 Java 程式碼範例，可協助您建立具有專業級選擇功能的複雜影像編輯應用程式。
@@ -36,11 +31,3 @@
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل الصور وتغيير حجمها بكفاءة باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -199,11 +194,3 @@ imageHeight.Save(outputDirHeight + "/ResizeHeight_out.png");
    - نعم، عن طريق اختيار طرق إعادة العينة المناسبة مثل Lanczos أو Nearest Neighbor بناءً على احتياجاتك.
 3. **هل هناك أي تكلفة مرتبطة باستخدام Aspose.Imaging لـ .NET؟**
    - على الرغم من أنه يقدم نسخة تجريبية مجانية، إلا أن الاستخدام طويل الأمد يتطلب شراء ترخيص من موقعه الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

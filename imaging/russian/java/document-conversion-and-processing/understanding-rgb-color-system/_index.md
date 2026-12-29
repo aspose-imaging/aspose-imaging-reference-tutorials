@@ -45,12 +45,6 @@ url: /ru/java/document-conversion-and-processing/understanding-rgb-color-system/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по обработке изображений на Java: Понимание цветовой системы RGB
 
 В современном быстро меняющемся программном ландшафте **Java image processing tutorial** являются незаменимыми для разработчиков, которым необходимо программно манипулировать визуальными данными. Независимо от того, создаёте ли вы веб‑сервис, который изменяет размер загруженных пользователями файлов, мобильное приложение, применяющее фильтры, или настольную утилиту, конвертирующую устаревшие форматы, освоение работы с изображениями с помощью Aspose.Imaging for Java предоставляет надёжную, высокопроизводительную основу. В этом руководстве мы пройдёмся по предварительным требованиям, импортируем необходимые пакеты и покажем реальный пример, преобразующий TIFF‑изображение в версию CMYK.
@@ -155,12 +149,3 @@ A5: Временные лицензии предназначены только 
 - [Мастер обработки изображений в Java с Aspose.Imaging: загрузка и техники дизеринга](/imaging/java/getting-started/aspose-imaging-java-image-processing/)
 - [Управление цветом изображений в Java: мастерство ICC‑профилей с Aspose.Imaging](/imaging/java/color-brightness-adjustments/aspose-imaging-java-image-color-management/)
 - [Конвертация изображений в градации серого в Java с Aspose.Imaging: всестороннее руководство](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

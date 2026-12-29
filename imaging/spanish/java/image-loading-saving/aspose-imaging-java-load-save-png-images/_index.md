@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar Aspose.Imaging en Java para cargar y guardar imágenes PNG
 
 ## Introducción
@@ -181,11 +176,3 @@ En este tutorial, aprendiste a cargar y guardar imágenes PNG con Aspose.Imaging
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
 
 Implemente estas técnicas en sus proyectos Java para aprovechar todo el potencial de Aspose.Imaging para el procesamiento y la manipulación de imágenes sin inconvenientes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

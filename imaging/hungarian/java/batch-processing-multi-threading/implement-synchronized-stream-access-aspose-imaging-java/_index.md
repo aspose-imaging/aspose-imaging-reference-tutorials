@@ -71,10 +71,6 @@ url: /hu/java/batch-processing-multi-threading/implement-synchronized-stream-acc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre szinkronizált adatfolyamot az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -206,14 +202,6 @@ A: Tekintse meg a hivatalos [Aspose.Imaging dokumentációt](https://reference.a
 **Tesztelve:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.imaging.StreamContainer;
 
@@ -243,11 +231,3 @@ public class SyncRootPropertyExample {
 - [Java képfeldolgozási oktatóanyag – Többszálú képexportálás az Aspose.Imaging for Java segítségével](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Átfogó útmutató: Aspose.Imaging Java képfeldolgozáshoz és exportáláshoz](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [BMP képek létrehozása Java-ban az Aspose.Imaging segítségével: Lépésről lépésre útmutató](/imaging/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

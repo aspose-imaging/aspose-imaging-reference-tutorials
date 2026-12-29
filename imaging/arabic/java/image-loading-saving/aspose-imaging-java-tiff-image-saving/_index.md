@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل وحفظ صورة TIFF مع الخيارات الأصلية في Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -178,11 +173,3 @@ Utils.deleteFile(output1);
 - **يدعم**: [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 يهدف هذا الدليل إلى تزويدك بكل ما تحتاجه لبدء العمل بفعالية مع صور TIFF في جافا باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

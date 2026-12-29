@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET-Bildverarbeitung meistern: Änderungsdaten laden und abrufen mit Aspose.Imaging
 
 ## Einführung
@@ -136,11 +131,3 @@ A: Aspose.Imaging unterstützt Stapelverarbeitungsvorgänge durch Schleifen und 
 - **Support-Forum**: [Stellen Sie hier Fragen](https://forum.aspose.com/c/imaging/14)
 
 Beginnen Sie noch heute mit der Verwendung von Aspose.Imaging, um Ihre .NET-Anwendungen mit robusten Bildverarbeitungsfunktionen zu erweitern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

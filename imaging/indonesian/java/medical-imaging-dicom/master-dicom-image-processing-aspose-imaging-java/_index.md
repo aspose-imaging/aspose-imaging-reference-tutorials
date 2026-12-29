@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar DICOM dengan Aspose.Imaging Java
 
 ## Perkenalan
@@ -281,11 +276,3 @@ A5: Verifikasi apakah jalur berkas sudah benar, pastikan Anda memiliki izin yang
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan panduan lengkap ini, Anda akan siap menangani tugas pemrosesan gambar DICOM menggunakan Aspose.Imaging Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

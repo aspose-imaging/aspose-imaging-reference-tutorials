@@ -60,12 +60,6 @@ url: /ru/java/document-conversion-and-processing/recovering-tiff-image-data/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как восстановить TIFF‑изображения с помощью Aspose.Imaging для Java
 
 Когда вам нужно **как восстановить TIFF** файлы, которые стали нечитаемыми, не обязательно начинать с нуля. Независимо от того, работаете ли вы с фотографиями высокого разрешения, отсканированными архивами или большими многостраничными документами, Aspose.Imaging для Java предоставляет решение полностью на Java без нативных зависимостей, которое может прочитать повреждённый поток, восстановить недостающие пиксельные данные и предоставить вам пригодное изображение всего в несколько строк кода. В этом руководстве мы пройдём весь процесс восстановления, объясним, почему эта библиотека является самым надёжным выбором, и покажем, как настроить процесс под ваши проекты.
@@ -184,17 +178,8 @@ A: После загрузки вызовите `image.save("RecoveredImage.tiff
 **Тестировано с:** Aspose.Imaging для Java 24.11 (последняя на момент написания)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Сжатие TIFF‑изображений в Java с Aspose.Imaging: руководство по LZW‑сжатию](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Объединение TIFF‑изображений в Java с Aspose.Imaging: полное руководство](/imaging/java/format-specific-operations/concatenate-tiff-images-java-aspose-imaging/)
 - [Продвинутая обработка TIFF‑изображений в Java с Aspose.Imaging](/imaging/java/format-specific-operations/mastering-tiff-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

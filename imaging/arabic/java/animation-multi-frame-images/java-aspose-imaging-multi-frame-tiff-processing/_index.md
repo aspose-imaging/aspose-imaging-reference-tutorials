@@ -65,10 +65,6 @@ url: /ar/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل TIFF إلى JPEG في Java باستخدام Aspose.Imaging
 
 في تطبيقات Java الحديثة غالبًا ما تحتاج إلى **تحويل TIFF إلى JPEG**—خاصةً عند التعامل مع ملفات TIFF متعددة الإطارات من الماسحات الضوئية أو الأجهزة الطبية أو الأرشيفات. يشرح هذا الدرس كيفية تحميل ملف TIFF متعدد الإطارات، استخراج كل إطار، وحفظ هذه الإطارات كصور JPEG باستخدام Aspose.Imaging for Java. ستتعرف أيضًا على كيفية إعداد اعتماد Maven، التعامل مع الترخيص، وتحسين استخدام الذاكرة للدفعات الكبيرة.
@@ -216,14 +212,6 @@ for (TiffFrame frame : frames) {
 **تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -241,11 +229,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Aspose.Imaging Java: Load and Save TIFF Frames Efficiently](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
 - [Extract Tiff Frames To Bmp Aspose Imaging Java](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [process multi frame tiff in Java using Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

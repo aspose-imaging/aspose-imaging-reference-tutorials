@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM átméretezése BMP-vé az Aspose.Imaging .NET használatával orvosi képalkotáshoz
 
 ## Bevezetés
@@ -150,11 +145,3 @@ Igen, de érvényes licencre lesz szüksége az éles környezetekhez.
 - **Ideiglenes engedély**: Szerezzen be ideiglenes engedélyt meghosszabbított tesztelésre.
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd az Aspose.Imaging .NET hatékony használatában szerzett ismereteidet és készségeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

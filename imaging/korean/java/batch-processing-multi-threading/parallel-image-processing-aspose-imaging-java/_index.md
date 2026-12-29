@@ -78,10 +78,6 @@ url: /ko/java/batch-processing-multi-threading/parallel-image-processing-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java 마스터하기: 병렬 이미지 처리 및 효율적인 파일 관리
 
 ## 소개
@@ -305,10 +301,3 @@ A: 무료 체험판은 개발 및 테스트에 사용할 수 있지만, 프로�
 - [Java 이미지 처리 튜토리얼 - Aspose.Imaging for Java를 사용한 다중 스레드 이미지 내보내기](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Java에서 Aspose.Imaging을 사용해 DJVU를 PNG로 변환](/imaging/java/image-loading-saving/convert-djvu-to-png-aspose-imaging-java/)
 - [Aspose.Imaging for Java로 DJVU를 PNG로 변환하고 이미지 최적화](/imaging/java/image-conversion-and-optimization/improve-djvu-image-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

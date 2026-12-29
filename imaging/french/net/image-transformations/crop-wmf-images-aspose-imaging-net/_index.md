@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment recadrer des images WMF avec Aspose.Imaging pour .NET : guide complet
 
 ## Introduction
@@ -148,11 +143,3 @@ Ensuite, envisagez d'explorer d'autres fonctionnalités d'Aspose.Imaging, comme 
 - **Licence temporaire :** Obtenez une licence temporaire à des fins d'évaluation à [Acheter Aspose](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide complet, vous serez désormais en mesure de gérer efficacement les images WMF dans vos applications .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

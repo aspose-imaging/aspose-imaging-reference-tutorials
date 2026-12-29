@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera Java TIFF-dataåterställning med Aspose.Imaging: En omfattande guide
 
 ## Introduktion
@@ -239,11 +234,3 @@ I den här handledningen utforskade vi hur man återställer och hanterar TIFF-b
 - **Stöd**: https://forum.aspose.com/c/imaging/14
 
 Ge dig ut på din resa för att bemästra TIFF-bildåterställning med Aspose.Imaging för Java idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

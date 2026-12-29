@@ -14,11 +14,6 @@ url: /id/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat, Mengubah Ukuran, Menyimpan Cache, dan Menyimpan Gambar Secara Efisien dengan Aspose.Imaging untuk Java
 
 ## Pendahuluan
@@ -271,14 +266,6 @@ Kami telah membahas cara mengelola gambar secara efisien dalam aplikasi Java men
 - **Dukungan**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) 
 
 Dengan panduan komprehensif ini, Anda siap untuk mulai mengintegrasikan Aspose.Imaging ke dalam proyek Java Anda untuk manajemen gambar yang efisien. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

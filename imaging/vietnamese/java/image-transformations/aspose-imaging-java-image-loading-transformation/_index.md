@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tải và chuyển đổi hình ảnh với Aspose.Imaging Java
 
 Bạn đang muốn tối ưu hóa việc tải hình ảnh và thực hiện các chuyển đổi nâng cao bằng thư viện Aspose.Imaging mạnh mẽ trong Java? Hướng dẫn này sẽ hướng dẫn bạn cách quản lý bộ nhớ hiệu quả trong quá trình tải hình ảnh và thực hiện nhiều thao tác hình ảnh khác nhau như xoay và lật. Khám phá cách tận dụng các chức năng này cho các dự án của bạn.
@@ -186,11 +181,3 @@ A5: Có, nó được thiết kế để tích hợp liền mạch trên nhiều
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Khám phá các tài nguyên này để hiểu rõ hơn và ứng dụng Aspose.Imaging trong Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

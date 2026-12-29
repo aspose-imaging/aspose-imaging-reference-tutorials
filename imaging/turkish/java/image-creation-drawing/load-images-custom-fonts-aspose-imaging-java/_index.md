@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak Özel Yazı Tipi Kaynaklarıyla Görüntüler Nasıl Yüklenir
 
 ## giriiş
@@ -196,11 +191,3 @@ Sonraki adımlar arasında Aspose.Imaging'in daha gelişmiş özelliklerini keş
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/imaging/java/)
 
 Bu kılavuzun bilgilendirici ve yararlı olmasını umuyoruz. Başka sorularınız varsa, bizimle iletişime geçmekten çekinmeyin [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14). Keyifli kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

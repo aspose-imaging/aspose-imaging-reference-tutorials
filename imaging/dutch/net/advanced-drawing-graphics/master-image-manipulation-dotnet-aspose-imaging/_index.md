@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers beeldmanipulatie in .NET met Aspose.Imaging voor geavanceerde grafische toepassingen
 
 ## Invoering
@@ -152,11 +147,3 @@ Klaar om te implementeren? Duik in Aspose.Imaging en benut het volledige potenti
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Veel plezier met coderen met Aspose.Imaging voor .NET! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

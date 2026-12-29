@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod ODG do PNG a PDF pomocí Aspose.Imaging pro Javu
 
 Ve světě konverze dokumentů vyniká Aspose.Imaging pro Javu jako výkonný nástroj, který umožňuje snadno převádět soubory ODG (OpenDocument Graphics) do formátů PNG a PDF. Tento tutoriál vás krok za krokem provede procesem používání Aspose.Imaging pro Javu. Ať už jste vývojář nebo jen někdo, kdo chce převádět soubory ODG, tento článek vám pomůže dosáhnout vašeho cíle.
@@ -123,11 +117,3 @@ A4: Aspose.Imaging pro Javu podporuje širokou škálu formátů obrázků a dok
 ### Q5: Mohu použít Aspose.Imaging pro Javu ve svých komerčních projektech?
 
 A5: Ano, Aspose.Imaging pro Javu můžete používat v komerčních projektech po zakoupení příslušné licence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

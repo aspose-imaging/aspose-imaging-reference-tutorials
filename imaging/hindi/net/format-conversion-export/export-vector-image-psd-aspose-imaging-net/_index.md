@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ वेक्टर छवियों को PSD में निर्यात करें
 
 Aspose.Imaging .NET का उपयोग करके वेक्टर छवियों के गुणों को बनाए रखते हुए CDR प्रारूप से PSD में निर्यात करने के बारे में इस व्यापक गाइड में आपका स्वागत है।
@@ -169,11 +164,3 @@ Aspose.Imaging का उपयोग करते समय इष्टतम 
 - **सहायता**: समुदाय में शामिल हों [Aspose फ़ोरम](https://forum.aspose.com/c/imaging/14) सहायता और चर्चा के लिए.
 
 हमें उम्मीद है कि यह गाइड आपको अपनी परियोजनाओं में वेक्टर छवि निर्यात कार्यक्षमता को एकीकृत करने में मदद करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

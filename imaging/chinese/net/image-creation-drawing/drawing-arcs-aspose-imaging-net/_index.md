@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 .NET 中的 Aspose.Imaging 绘制圆弧的艺术
 
 ## 介绍
@@ -184,11 +179,3 @@ image.Save();
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 希望本指南能帮助您顺利使用 Aspose.Imaging for .NET。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по созданию шрифтов и текста EMF с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -247,11 +242,3 @@ new File("YOUR_OUTPUT_DIRECTORY/result.png").delete();
 - **Поддерживать**: [Форум поддержки Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Используя Aspose.Imaging для Java, вы можете легко интегрировать высококачественную визуализацию шрифтов и текста EMF в свои приложения, улучшая как функциональность, так и визуальную привлекательность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

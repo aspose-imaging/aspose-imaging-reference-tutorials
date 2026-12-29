@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar gráficos WMF usando Aspose.Imaging para Java
 
 Deseja aprimorar seus aplicativos Java adicionando recursos de gráficos vetoriais? Seja para gerar relatórios, criar imagens dinâmicas ou criar ilustrações personalizadas, dominar a criação de gráficos Windows Metafile (WMF) pode aprimorar significativamente seu projeto. Este tutorial o guiará pela implementação de gráficos WMF usando o Aspose.Imaging para Java — uma biblioteca poderosa que simplifica as tarefas de processamento de imagens.
@@ -298,11 +293,3 @@ Sinta-se à vontade para experimentar e aplicar esses métodos em seus próximos
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Sinta-se à vontade para explorar estes recursos para aprendizado e suporte adicionais. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

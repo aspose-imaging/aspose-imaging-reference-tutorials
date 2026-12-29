@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM kép betöltése Aspose.Imaging Java használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/imaging/14) támog
 - **Támogatás:** Csatlakozz az Aspose közösségéhez a támogatási fórumukon segítségért.
 
 Az útmutató követésével minden szükséges eszközzel elkezdheted kihasználni az Aspose.Imaging képességeit Java alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка векторных изображений
-
 
 ## Раскройте свой творческий потенциал с помощью обработки векторных изображений
 
@@ -49,11 +42,3 @@ Aspose.Imaging для .NET позволяет вам с легкостью ри�
 ## Заключение
 
 Aspose.Imaging для .NET позволяет вам взять под контроль обработку векторных изображений, делая ее доступной и эффективной для ваших проектов. Независимо от того, являетесь ли вы веб-разработчиком, графическим дизайнером или тем, кто стремится улучшить свои приложения .NET, эти руководства предоставляют ценный ресурс. Начните свое путешествие в мир обработки векторных изображений и повысьте свои творческие возможности с Aspose.Imaging для .NET уже сегодня.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

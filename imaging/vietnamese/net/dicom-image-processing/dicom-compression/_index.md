@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nén DICOM trong Aspose.Imaging cho .NET
 
 Trong thế giới hình ảnh y khoa, tiêu chuẩn DICOM (Digital Imaging and Communications in Medicine) là tối quan trọng để lưu trữ và chia sẻ hình ảnh y khoa. Aspose.Imaging for .NET, một thư viện .NET mạnh mẽ, cung cấp hỗ trợ toàn diện để làm việc với hình ảnh DICOM. Hướng dẫn này sẽ hướng dẫn bạn qua quy trình nén DICOM bằng Aspose.Imaging for .NET. Chúng tôi sẽ chia nhỏ từng bước và giải thích chi tiết quy trình.
@@ -159,11 +153,3 @@ A4: Bạn có thể ghé thăm [Diễn đàn Aspose.Imaging](https://forum.aspos
 ### Câu hỏi 5: Có phiên bản dùng thử của Aspose.Imaging dành cho .NET để thử nghiệm không?
 
 A5: Có, bạn có thể có được một [giấy phép dùng thử miễn phí](https://releases.aspose.com/) để kiểm tra Aspose.Imaging cho .NET trước khi mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

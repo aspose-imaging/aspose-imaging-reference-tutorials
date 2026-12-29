@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # इमेज डिथरिंग और कॉन्फ़िगर करने योग्य पथों के लिए मास्टर Aspose.Imaging जावा
 
 ### परिचय
@@ -206,11 +201,3 @@ Aspose.Imaging का उपयोग करते समय इष्टतम 
 - **सहयता मंच:** [Aspose.Imaging समर्थन](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging for Java के साथ संभावनाओं की खोज शुरू करें और अपनी इमेज प्रोसेसिंग परियोजनाओं को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

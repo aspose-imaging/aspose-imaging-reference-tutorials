@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji obrazami w Javie za pomocą Aspose.Imaging: kompleksowy przewodnik
 
 ## Wstęp
@@ -246,11 +241,3 @@ A5: Możesz użyć `setTransparentColor()` metodę, określając kolor, który c
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/imaging/14)
 
 Mamy nadzieję, że ten przewodnik był pomocny w Twojej podróży z manipulacją obrazami Java przy użyciu Aspose.Imaging. Jeśli masz jakieś pytania, skontaktuj się z nami za pośrednictwem forum wsparcia lub sprawdź dokumentację, aby uzyskać bardziej szczegółowe informacje. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

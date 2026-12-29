@@ -50,10 +50,6 @@ url: /ko/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java 구현 방법: 이미지 로드, 저장 및 삭제
 
 ## 소개
@@ -221,12 +217,3 @@ A: [Aspose 구매 페이지](https://purchase.aspose.com/buy)에서 정식 라�
 - [Java에서 Aspose.Imaging을 사용한 효율적인 이미지 처리: 로드, 필터링, 저장](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Java 이미지 처리 튜토리얼: Aspose.Imaging을 사용한 JPEG에서 PNG로 변환](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Java 이미지 처리 튜토리얼 - Aspose.Imaging for Java를 사용한 멀티스레드 이미지 내보내기](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

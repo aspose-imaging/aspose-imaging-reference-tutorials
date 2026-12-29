@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen in Java formaat wijzigen met Aspose.Imaging en de Lanczos-methode
 
 ## Invoering
@@ -190,11 +185,3 @@ Klaar om je vaardigheden in de praktijk te brengen? Probeer deze oplossing eens 
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Begin vol vertrouwen aan uw beeldverwerkingsreis door gebruik te maken van Aspose.Imaging voor Java en de krachtige Lanczos-resamplingmethode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

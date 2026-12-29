@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java'da Ustalaşma: Ölçülü Lisanslama ve Kullanım
 
 ## giriiş
@@ -209,11 +204,3 @@ Sonraki adımlar arasında Aspose.Imaging kütüphanesinin ek işlevlerinin keş
 - **Satın al ve Ücretsiz Deneme**: Ücretsiz denemeye başlamak için tıklayın [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 
 Bu kapsamlı kılavuzla artık Aspose.Imaging'in ölçülü lisanslamasını Java uygulamalarınızda etkili bir şekilde uygulamak için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

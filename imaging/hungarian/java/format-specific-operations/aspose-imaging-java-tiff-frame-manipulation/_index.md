@@ -66,10 +66,6 @@ url: /hu/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A TIFF képkocka manipulációjának elsajátítása az Aspose.Imaging Java-val
 
 ## Bevezetés
@@ -270,10 +266,3 @@ Ezekkel a forrásokkal fel van vértezve, hogy hatékonyan kinyerje a TIFF képk
 - [Többkeretes TIFF átalakítása JPEG-re az Aspose.Imaging for Java segítségével – Teljes útmutató](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Többoldalas TIFF képkockák szétválasztása az Aspose.Imaging for Java segítségével](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Többkeretes TIFF feldolgozása Java-ban az Aspose.Imaging használatával](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

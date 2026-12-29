@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET を使用してカスタム XMP メタデータを含む TIFF 画像を作成し保存する
 ## 導入
 ソフトウェア開発やデジタルアセット管理の業務で、画像メタデータを効果的に管理したいとお考えですか？画像メタデータの取り扱いは、正確な操作と整理に不可欠です。このチュートリアルでは、Aspose.Imaging for .NET を使用して、カスタム XMP メタデータを含む TIFF 画像を作成・保存する方法を解説します。これにより、ワークフローが強化され、包括的なメタデータレコードを簡単に維持できます。
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## 結論
 このチュートリアルでは、Aspose.Imaging for .NET を使用して、カスタム XMP メタデータを含む TIFF 画像を作成し、保存する方法を説明しました。ここで説明した手順に従うことで、画像管理機能を強化し、包括的なメタデータ記録を確保できます。理解を深めるには、さまざまな種類のメタデータパッケージを試し、Aspose.Imaging が提供するその他の機能についてもご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

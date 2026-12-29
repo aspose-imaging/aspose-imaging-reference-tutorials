@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar di Java dengan Aspose.Imaging
 
 **Membuka Kekuatan Aspose.Imaging untuk Memuat dan Mengidentifikasi Berbagai Format Gambar Menggunakan Java**
@@ -190,11 +185,3 @@ Untuk informasi dan sumber daya lebih lanjut, jelajahi [Dokumentasi Aspose.Imagi
    - Kunjungi [Repositori GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) untuk contoh kode dan kasus penggunaan yang komprehensif.
 
 Jelajahi sumber daya ini lebih lanjut untuk memperdalam pemahaman Anda dan meningkatkan aplikasi Java Anda dengan kemampuan pemrosesan gambar yang hebat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

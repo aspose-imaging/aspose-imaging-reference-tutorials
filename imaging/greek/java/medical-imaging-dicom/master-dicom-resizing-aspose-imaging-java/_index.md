@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Τίτλος: Εξοικείωση με την αλλαγή μεγέθους εικόνας DICOM με το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -183,11 +178,3 @@ image.save(outputFile, new BmpOptions());
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, θα πρέπει πλέον να είστε σε θέση να διαχειρίζεστε αποτελεσματικά τις εργασίες επεξεργασίας εικόνας DICOM χρησιμοποιώντας το Aspose.Imaging για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

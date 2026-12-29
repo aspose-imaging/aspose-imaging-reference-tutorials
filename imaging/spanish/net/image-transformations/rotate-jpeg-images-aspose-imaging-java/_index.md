@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rotar imágenes JPEG con Aspose.Imaging en Java: guía paso a paso
 
 ## Introducción
@@ -177,11 +172,3 @@ Para obtener más información y explorar más a fondo:
 - **Descargar Aspose.Imaging**: [Página de lanzamientos](https://releases.aspose.com/imaging/net/)
 - **Opciones de licencia de compra**: [Comprar ahora](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal**:Consulta las opciones de prueba en [Sección de descargas](https://releases.aspose.com/imaging/net/) o adquirir una licencia temporal a través de la [Formulario de solicitud de licencia](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

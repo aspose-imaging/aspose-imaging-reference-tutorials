@@ -69,11 +69,6 @@ schemas:
       provides deeper insights.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert EMF to BMP and Other Formats with Aspose.Imaging Java
 
 ## Introduction
@@ -283,11 +278,3 @@ try (EmfImage image = (EmfImage) Image.load("YOUR_DOCUMENT_DIRECTORY" + filePath
 - [Convert JPEG to PNG Using Aspose.Imaging Java: A Developer's Guide](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Aspose.Imaging Java: Compress & Convert PNG to TIFF with Deflate](/imaging/java/compression-optimization/master-image-compression-conversion-aspose-imaging-java/)
 - [TIFF to BMP Conversion with Aspose.Imaging for Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

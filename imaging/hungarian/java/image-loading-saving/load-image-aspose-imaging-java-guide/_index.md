@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kép betöltése Aspose.Imaging Java használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Javasoljuk, hogy próbáld ki ennek a megoldásnak a megvalósítását, és fed
 - **Letöltés**Szerezd meg a legújabb Aspose.Imaging könyvtárat innen: [Aspose kiadások](https://releases.aspose.com/imaging/java/).
 - **Vásárlás és ingyenes próbaverzió**További információ a licenc beszerzéséről a következő címen: [vásárlási oldal](https://purchase.aspose.com/buy) vagy kezdje egy ingyenes próbaverzióval.
 - **Támogatás**Kérdések esetén látogasson el a következő oldalra: [Aspose Fórum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

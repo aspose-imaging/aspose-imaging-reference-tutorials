@@ -8,11 +8,6 @@ url: /id/java/image-loading-saving/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Memuat dan Menyimpan Gambar Java untuk Aspose.Imaging
 
 Jika Anda bekerja dengan Java dan perlu **mengonversi CDR ke PNG**, Anda berada di tempat yang tepat. Pusat ini mengumpulkan semua tutorial penting Aspose.Imaging untuk Java—dari memuat dan menyimpan gambar dasar hingga konversi format lanjutan seperti **convert djvu to pdf**, **optimize webp images**, **convert emf to bmp**, **convert wmf to png**, dan **convert tiff to jpeg**. Baik Anda membangun pipeline pemrosesan batch atau konverter satu‑file, panduan langkah‑demi‑langkah ini memberikan kode yang bersih dan dapat dipelihara yang dapat langsung Anda gunakan dalam proyek Anda.
@@ -80,11 +75,3 @@ Mengonversi file CorelDRAW (CDR) ke PNG adalah tugas umum ketika Anda memerlukan
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

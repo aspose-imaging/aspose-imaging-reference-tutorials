@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh trong .NET với Aspose.Imaging
 ## Giới thiệu
 Trong thời đại kỹ thuật số ngày nay, việc xử lý hình ảnh hiệu quả là rất quan trọng đối với các nhà phát triển làm việc trên các ứng dụng liên quan đến thiết kế đồ họa, quản lý tài liệu hoặc xử lý phương tiện. Cho dù bạn cần tải hình ảnh, xác định loại hình ảnh, thực hiện thao tác cắt xén hay lưu hình ảnh ở định dạng cụ thể, Aspose.Imaging for .NET cung cấp các công cụ mạnh mẽ để thực hiện các tác vụ này một cách dễ dàng.
@@ -174,11 +169,3 @@ Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Hãy khám phá t
    - Có, bạn có thể tự động tải, xử lý và lưu nhiều hình ảnh trong một vòng lặp hoặc bằng cách sử dụng các tác vụ song song.
 4. **Thực hành tốt nhất để quản lý bộ nhớ với Aspose.Imaging là gì?**
    - Loại bỏ các đối tượng hình ảnh ngay sau khi sử dụng để giải phóng tài nguyên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

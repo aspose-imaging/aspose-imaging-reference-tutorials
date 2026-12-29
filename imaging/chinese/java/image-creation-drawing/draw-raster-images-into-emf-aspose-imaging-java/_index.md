@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 将光栅图像绘制到 EMF 中
 
 ## 介绍
@@ -217,11 +212,3 @@ try (EmfImage emfMetafileImage = emfRecorderGraphics.endRecording()) {
 - **支持论坛**： [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14) 
 
 立即踏上 Aspose.Imaging for Java 之旅，释放图像处理的新潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

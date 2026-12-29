@@ -74,10 +74,6 @@ url: /ko/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Imaging을 사용한 폰트 텍스트 마스터링
 
 ## 소개
@@ -305,12 +301,3 @@ A: [Temporary License](https://purchase.aspose.com/temporary-license/)에서 무
 - [Java에서 Aspose.Imaging을 사용한 EMF 폰트 및 텍스트 마스터링](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Java 벡터 그래픽 및 SVG 처리 튜토리얼 for Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Java 이미지 처리 튜토리얼 - Aspose.Imaging for Java를 이용한 다중 스레드 이미지 내보내기](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

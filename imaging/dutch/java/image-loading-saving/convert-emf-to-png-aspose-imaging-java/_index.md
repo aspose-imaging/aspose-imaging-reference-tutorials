@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldconversie in Java onder de knie krijgen: EMF naar PNG converteren met Aspose.Imaging
 
 ## Invoering
@@ -189,11 +184,3 @@ Ontdek meer functies van Aspose.Imaging of probeer andere afbeeldingsformaten te
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog met het beheersen van beeldconversie in Java met Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور DJVU متعددة الخيوط باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -192,11 +187,3 @@ Task.WaitAll(tasks.ToArray());
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14) 
 
 ابدأ رحلتك نحو معالجة الصور بكفاءة مع Aspose.Imaging واكتشف الإمكانات الكاملة لمعالجة الصور DJVU متعددة الخيوط في .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

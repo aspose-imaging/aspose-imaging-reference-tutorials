@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animazione grafica in .NET con Aspose.Imaging: una guida completa
 
 ## Introduzione
@@ -195,11 +190,3 @@ Hai imparato a creare grafiche animate utilizzando Aspose.Imaging per .NET. Impo
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguendo questa guida, sarai ora in grado di creare grafiche animate dinamiche nelle tue applicazioni .NET con Aspose.Imaging. Esplora e innova integrando queste tecniche nei tuoi progetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

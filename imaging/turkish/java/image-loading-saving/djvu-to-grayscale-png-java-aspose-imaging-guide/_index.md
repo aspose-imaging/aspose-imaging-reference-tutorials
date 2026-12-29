@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da DjVu Görüntü Dönüştürmede Ustalaşma: Aspose.Imaging'i Kullanma Kılavuzu
 
 ## giriiş
@@ -209,11 +204,3 @@ A5: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) T
 - **Satın almak:** Tam erişim ve destek için bir lisans satın alın [Burada](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Özellikleri test etmek için ücretsiz denemeyle başlayın [Burada](https://releases.aspose.com/imaging/java/).
 - **Geçici Lisans:** Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рисование кривых Безье в Aspose.Imaging для .NET
 
 Aspose.Imaging для .NET — это мощная библиотека, которая обеспечивает комплексную поддержку для обработки и обработки изображений. В этом руководстве мы проведем вас через процесс рисования кривых Безье с помощью Aspose.Imaging для .NET. Кривые Безье необходимы для создания плавной и визуально привлекательной графики в ваших приложениях .NET.
@@ -134,11 +128,3 @@ A4: Да, Aspose.Imaging для .NET поддерживает широкий с�
 ### В5: Где я могу найти дополнительные ресурсы и поддержку для Aspose.Imaging для .NET?
 
 A5: Вы можете исследовать [документация](https://reference.aspose.com/imaging/net/) для Aspose.Imaging для .NET и обратитесь за помощью в [Форум Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

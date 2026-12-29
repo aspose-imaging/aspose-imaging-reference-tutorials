@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledningar för .NET-bildfiltrering och effekter för Aspose.Imaging
 
 Lär dig hur du använder professionella bildeffekter med våra Aspose.Imaging .NET-filtreringshandledningar. Dessa detaljerade guider visar hur du implementerar olika filtertyper, tillämpar oskärpa och skärpningseffekter, minskar brus med Wiener- och Gauss-filter och skapar anpassade bildförbättringsalgoritmer. Varje handledning innehåller fungerande C#-kodexempel som visar hur du skapar visuellt fantastiska bilder med avancerade filtreringsfunktioner som förbättrar dina .NET-bildbehandlingsprogram.
@@ -45,11 +40,3 @@ Lär dig hur du tillämpar Otsu-tröskelvärdesbinarisering på DICOM-bilder med
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

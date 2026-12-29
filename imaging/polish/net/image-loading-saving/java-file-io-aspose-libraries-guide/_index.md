@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Java File I/O z bibliotekami Aspose: kompleksowy samouczek
 
 ## Wstęp
@@ -159,11 +154,3 @@ Zbadaj tę tajniki, integrując te techniki ze swoimi projektami lub eksperyment
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Opanowując te koncepcje, jesteś na dobrej drodze do tworzenia potężnych aplikacji Java, które skutecznie zarządzają operacjami wejścia/wyjścia plików. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

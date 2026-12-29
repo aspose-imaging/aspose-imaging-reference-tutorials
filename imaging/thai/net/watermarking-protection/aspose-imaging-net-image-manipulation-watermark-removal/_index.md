@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Imaging .NET: คู่มือที่ครอบคลุมเกี่ยวกับการปรับแต่งรูปภาพและการลบลายน้ำ
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ File.Delete(Path.Combine(dataDir, "ball.png")); // ล้างไฟล์ต�
 - **ฟอรั่มสนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/imaging/14)
 
 การสำรวจทรัพยากรเหล่านี้จะช่วยให้คุณมีพื้นฐานที่มั่นคงในการเชี่ยวชาญ Aspose.Imaging และความสามารถของมัน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

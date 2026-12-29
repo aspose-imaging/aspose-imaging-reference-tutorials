@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握固定阈值图像二值化
 
 **介绍**
@@ -194,11 +189,3 @@ A5：是的，Aspose.Imaging 支持多种图像格式，包括 JPEG、PNG、BMP 
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 通过学习本教程，您将掌握使用 Aspose.Imaging for Java 有效处理图像二值化任务的技能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod EMF na WMF pomocí Aspose.Imaging .NET: Podrobný návod
 
 ## Zavedení
@@ -175,11 +170,3 @@ Pro další zkoumání zvažte experimentování s jinými obrazovými formáty 
 - **Fórum podpory:** [Podpora Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na svou cestu s Aspose.Imaging pro .NET ještě dnes a odemkněte nové možnosti ve zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

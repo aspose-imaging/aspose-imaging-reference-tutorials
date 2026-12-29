@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassen der Bildhelligkeit mit Aspose.Imaging für .NET
 
 **Einführung**
@@ -175,11 +170,3 @@ A: Obwohl technisch möglich, können extreme Anpassungen die Bildqualität beei
 - **Support-Forum**: [Aspose.Imaging Gemeinschaft](https://forum.aspose.com/c/imaging/14)
 
 Dieser Leitfaden soll als umfassende Ressource für die Beherrschung der Helligkeitsanpassung mit Aspose.Imaging für .NET dienen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

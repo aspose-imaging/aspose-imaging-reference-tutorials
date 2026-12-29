@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Proporcionální změna velikosti obrazu DICOM pomocí Aspose.Imaging pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -86,11 +81,3 @@ string outputDir = "YOUR_OUTPUT_DIRECTORY";
 // Otevření souboru DICOM pro čtení
 using (var fileStream = new FileStream(dataDir + "/file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

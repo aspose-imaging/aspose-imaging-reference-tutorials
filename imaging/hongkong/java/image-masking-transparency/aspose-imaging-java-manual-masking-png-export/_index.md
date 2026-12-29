@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 綜合教學：使用 Java 實作 Aspose.Imaging 進行手動圖像遮罩和匯出
 
 ## 介紹
@@ -219,11 +214,3 @@ Aspose.Imaging 支援各種顏色類型，包括 `TruecolorWithAlpha`，支援�
 - [免費試用](https://releases.aspose.com/imaging/java/)
 - [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

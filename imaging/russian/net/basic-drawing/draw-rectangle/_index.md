@@ -10,13 +10,6 @@ url: /ru/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого изображения Aspose – Рисование прямоугольников в .NET
 
 Создание и манипулирование изображениями в приложениях .NET может показаться сложным, но с Aspose.Imaging вы можете **create blank image Aspose** всего в несколько строк кода, а затем рисовать на нём фигуры. В этом руководстве мы пройдем весь процесс — от создания пустого холста до рисования прямоугольников—чтобы вы могли сразу начать добавлять графику в свои проекты .NET.
@@ -127,14 +120,6 @@ A: Замените `BmpOptions` на `PngOptions` и соответственн
 
 **Q: Где можно найти более подробную документацию?**  
 A: Доступ к полной справке API [здесь](https://reference.aspose.com/imaging/net/) и присоединяйтесь к сообществу на [форуме Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

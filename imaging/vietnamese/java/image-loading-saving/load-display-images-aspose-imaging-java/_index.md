@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và hiển thị hình ảnh bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ A5: Sử dụng `image.resize(width, height)` để điều chỉnh kích thư�
 - **Ủng hộ**: https://forum.aspose.com/c/imaging/14
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ có thể quản lý hình ảnh hiệu quả trong các ứng dụng Java của mình bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

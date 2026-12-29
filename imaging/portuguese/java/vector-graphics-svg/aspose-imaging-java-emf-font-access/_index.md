@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Imaging Java: Carregando Metaarquivos e Acessando Dados de Fontes
 
 ## Introdução
@@ -240,11 +235,3 @@ R5: Embora as operações Aspose.Imaging não sejam inerentemente seguras para t
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Comece sua jornada com o Aspose.Imaging para Java hoje mesmo e libere todo o potencial do processamento de imagens em seus aplicativos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak rozmazat obrázek pomocí Aspose.Imaging pro .NET
 
 Rozmazání obrázků může zvýšit jejich estetickou přitažlivost nebo efektivně zakrýt citlivé informace – což je běžný požadavek při zpracování obrazu. Tato komplexní příručka vám ukáže, jak používat knihovnu Aspose.Imaging pro .NET k aplikaci efektů gaussovského rozmazání.
@@ -154,11 +149,3 @@ Naučili jste se, jak rozmazat obrázek pomocí knihovny Aspose.Imaging pro .NET
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence**: [Získejte dočasný řidičský průkaz](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

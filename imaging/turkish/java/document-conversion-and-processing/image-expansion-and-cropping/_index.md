@@ -39,12 +39,6 @@ url: /tr/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Görüntü İşleme Kütüphanesi – Aspose.Imaging Kullanarak Görüntüleri Genişletme ve Kırpma
 
 Görselleri işlemek, web geliştiricileri, tasarımcılar ve dijital medya ile çalışan herkes için günlük bir ihtiyaçtır. Bu öğreticide **görüntüyü genişletme** dosyalarını nasıl yapacağınızı ve ardından Aspose.Imaging for Java ile verimli bir şekilde nasıl kırpacağınızı öğreneceksiniz; bu, önde gelen bir **image manipulation library java**dır. Tam iş akışını adım adım inceleyeceğiz—kaynak resmi yüklemekten veri önbelleğe almaya, kırpma dikdörtgeni tanımlamaya ve sonunda kırpılmış sonucu kaydetmeye kadar.
@@ -157,17 +151,8 @@ Dönme, filigran ekleme veya toplu yeniden boyutlandırma gibi diğer dönüşü
 **Test Edilen Versiyon:** Aspose.Imaging for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Imaging ile Java Görüntü İşleme: Yükleme, Önbellekleme ve Kırpma](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Aspose.Imaging for Java ile Görüntü İşlemede Ustalık: Yükleme, Kaydetme ve Arka Planları Kaldırma](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Aspose.Imaging ile Java'da Paralel Görüntü İşleme: Çoklu İş Parçacığı ve Toplu İşleme](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezproblemowe przetwarzanie obrazów dzięki Aspose.Imaging dla Java
 
 Czy chcesz wykorzystać moc Aspose.Imaging for Java, aby z łatwością obsługiwać zadania związane z obrazami? Nie szukaj dalej! W tym kompleksowym przewodniku przeprowadzimy Cię przez niezbędne kroki, aby rozpocząć pracę z Aspose.Imaging for Java, od wymagań wstępnych po importowanie pakietów i rozbijanie przykładów. Zanurzmy się i odblokujmy potencjał tej wszechstronnej biblioteki Java.
@@ -144,11 +138,3 @@ A4: Licencję tymczasową Aspose.Imaging dla Java można uzyskać, odwiedzając 
 ### P5: Gdzie mogę szukać wsparcia i pomocy w zakresie Aspose.Imaging dla Java?
 
 A5: Jeśli masz jakieś pytania lub napotkasz problemy, możesz odwiedzić forum pomocy technicznej Aspose.Imaging for Java pod adresem [Forum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

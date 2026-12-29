@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET で画像の明るさを調整する
 
 **導入**
@@ -175,11 +170,3 @@ A: 技術的には可能ですが、極端な調整を行うと画質が低下�
 - **サポートフォーラム**： [Aspose.Imaging コミュニティ](https://forum.aspose.com/c/imaging/14)
 
 このガイドは、Aspose.Imaging for .NET を使った明るさ調整をマスターするための包括的なリソースとして役立ちます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

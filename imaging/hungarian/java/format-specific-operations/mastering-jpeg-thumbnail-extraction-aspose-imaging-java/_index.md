@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: Aspose.Imaging Java elsajátítása: JPEG bélyegképek betöltése és mentése
 
 ## Bevezetés
@@ -205,11 +200,3 @@ Készen állsz a megvalósításra? Látogass el a [Aspose.Imaging dokumentáci�
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezekkel az anyagokkal felkészülhetsz arra, hogy a legtöbbet hozd ki az Aspose.Imagingből a Java projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

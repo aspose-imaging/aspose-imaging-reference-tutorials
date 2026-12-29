@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حفظ بيانات تدفق TIFF باستخدام Aspose.Imaging في .NET
 
 ## مقدمة
@@ -151,11 +146,3 @@ Aspose.Imaging for .NET هي مكتبة توفر دعمًا واسع النطا�
 - **يدعم:** [دعم منتدى Aspose](https://forum.aspose.com/c/imaging/14)
 
 صُمم هذا الدليل لمساعدتك على الاستفادة القصوى من إمكانات Aspose.Imaging في مشاريع .NET الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

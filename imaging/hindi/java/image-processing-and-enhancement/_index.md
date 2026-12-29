@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि प्रसंस्करण और संवर्द्धन
 
 ## परिचय 
@@ -124,11 +118,3 @@ Aspose.Imaging for Java का उपयोग करके छवि की च
 Aspose.Imaging for Java का उपयोग करके DICOM छवियों पर फ़िल्टर लागू करना सीखें। आसानी से मेडिकल इमेजिंग को बेहतर बनाएँ।
 ### [छवि बाइनरीकरण](./bradleys-adaptive-threshold-binarization/)
 Aspose.Imaging for Java के साथ इमेज बाइनरीकरण सीखें। DICOM इमेज को आसानी से ट्रांसफ़ॉर्म करें। कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

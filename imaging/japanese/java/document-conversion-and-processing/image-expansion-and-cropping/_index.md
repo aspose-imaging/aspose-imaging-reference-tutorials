@@ -36,12 +36,6 @@ url: /ja/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 用画像操作ライブラリ – Aspose.Imaging を使用した画像の拡張とクロップ
 
 画像の操作は、ウェブ開発者、デザイナー、そしてデジタルメディアを扱うすべての人にとって日常的な必要です。このチュートリアルでは、**how to expand image** ファイルを効率的に拡張し、Aspose.Imaging for Java を使用してクロップする方法を学びます。Aspose.Imaging は主要な **image manipulation library java** です。ロードした元画像からデータのキャッシュ、クロップ矩形の定義、最終的なクロップ結果の保存まで、完全なワークフローを順に解説します。
@@ -154,17 +148,8 @@ A: 公式ドキュメント **[documentation](https://reference.aspose.com/imagi
 **テスト環境:** Aspose.Imaging for Java 24.11  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Imaging を使用した Java 画像処理: ロード、キャッシュ、クロップ](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Aspose.Imaging for Java による画像処理のマスター: ロード、保存、背景除去](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Aspose.Imaging を使用した Java の並列画像処理: マルチスレッドとバッチ処理](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,12 +8,6 @@ url: /zh/java/image-conversion-and-optimization/convert-raster-images-to-scalabl
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 将光栅图像转换为 SVG
 
 如果您需要在 Java 环境中 **convert raster to svg** 快速且可靠地进行转换，您来对地方了。在本教程中，我们将完整演示整个过程——从项目设置、加载光栅文件，到最终将每张图像保存为 SVG 矢量。完成后，您将能够 **save image as svg**，同时保留原始质量，使图形在任何屏幕尺寸或打印分辨率下都能保持可伸缩性。
@@ -142,11 +136,3 @@ for (String path : paths)
 **最后更新：** 2025-12-30  
 **测试环境：** Aspose.Imaging for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용하여 이미지에 Wiener 필터 적용
-
 
 디지털 이미지 처리 분야에서 위너 필터는 노이즈를 줄이고 선명도를 높여 이미지 품질을 향상시키는 강력한 도구입니다. 선도적인 Java 이미징 라이브러리인 Aspose.Imaging for Java는 개발자에게 위너 필터를 이미지에 쉽게 적용할 수 있는 기능을 제공합니다. 이 단계별 튜토리얼에서는 Aspose.Imaging for Java를 사용하여 이미지에 위너 필터를 적용하는 과정을 안내합니다.
 
@@ -113,11 +106,3 @@ A4: Aspose.Imaging for Java는 초보자에게는 사용자 친화적인 동시�
 ### 질문 5: Java용 Aspose.Imaging에 대한 지원은 어떻게 받을 수 있나요?
 
 A5: 지원 및 도움을 찾을 수 있습니다. [Java 포럼용 Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

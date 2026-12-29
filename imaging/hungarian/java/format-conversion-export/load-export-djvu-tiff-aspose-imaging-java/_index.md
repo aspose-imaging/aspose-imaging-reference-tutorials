@@ -58,11 +58,6 @@ url: /hu/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan exportáljunk TIFF-et – DjVu oldalak betöltése és exportálása Java-val az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -234,17 +229,8 @@ A fenti lépések elsajátításával megbízhatóan **how to export TIFF**-et t
 **Tesztelve a következővel:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Többoldalas TIFF létrehozása Aspose.Imaging for Java-val: Teljes útmutató](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [DjVu konvertálása PDF-re az Aspose.Imaging for Java segítségével – Lépésről‑lépésre útmutató](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [DJVU konvertálása BMP-be Java-ban az Aspose.Imaging segítségével: Lépésről‑lépésre útmutató](/imaging/java/format-conversion-export/export-djvu-pages-bmp-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

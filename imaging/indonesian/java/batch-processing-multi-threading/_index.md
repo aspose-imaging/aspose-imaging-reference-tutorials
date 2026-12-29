@@ -70,10 +70,6 @@ url: /id/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan gambar paralel java dengan Aspose.Imaging
 
 Memproses ribuan gambar satu per satu dengan cepat menjadi hambatan dalam aplikasi Java modern. **Parallel image processing java** menyebarkan beban kerja ke semua inti CPU yang tersedia, memotong waktu eksekusi secara dramatis sambil menjaga penggunaan memori tetap dapat diprediksi. Dalam tutorial ini Anda akan melihat bagaimana Aspose.Imaging untuk Java mempermudah penanganan batch, penskalaan, dan penyetelan kinerja, serta Anda akan menjalani alur kerja lengkap yang siap produksi.
@@ -111,16 +107,16 @@ Menskalakan alur kerja gambar memerlukan lebih dari sekadar threading; Anda haru
 
 ## Tutorial yang Tersedia
 
-### [Proses Batch File TIFF dengan Aspose.Imaging untuk Java - Tutorial]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [Proses Batch File TIFF dengan Aspose.Imaging untuk Java - Tutorial](./batch-process-export-tiff-aspose-imaging-java/)
 Pelajari cara memproses batch dan mengekspor gambar TIFF secara efisien menggunakan Aspose.Imaging di Java. Permudah alur kerja pemrosesan gambar Anda.
 
-### [Menguasai manajemen gambar di java dengan Aspose.Imaging: batch & multi-threading]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [Menguasai manajemen gambar di java dengan Aspose.Imaging: batch & multi-threading](./aspose-imaging-java-image-management/)
 Pelajari cara memuat, menyimpan, dan menghapus gambar secara efisien menggunakan Aspose.Imaging untuk Java. Tingkatkan aplikasi Java Anda dengan teknik manajemen gambar yang kuat.
 
-### [Pemrosesan gambar paralel di java dengan Aspose.Imaging: multithreading & batch handling]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [Pemrosesan gambar paralel di java dengan Aspose.Imaging: multithreading & batch handling](./parallel-image-processing-aspose-imaging-java/)
 Pelajari cara meningkatkan efisiensi pemrosesan gambar menggunakan Aspose.Imaging dan ExecutorService untuk tugas paralel di Java. Tingkatkan produktivitas dengan teknik multithreading.
 
-### [Akses stream tersinkronisasi di java dengan Aspose.Imaging: panduan lengkap]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [Akses stream tersinkronisasi di java dengan Aspose.Imaging: panduan lengkap](./implement-synchronized-stream-access-aspose-imaging-java/)
 Pelajari cara mengimplementasikan akses stream tersinkronisasi menggunakan Aspose.Imaging untuk Java. Pastikan operasi yang thread‑safe dan tingkatkan kinerja dalam aplikasi multi‑thread Anda.
 
 ## Sumber Daya Tambahan
@@ -155,14 +151,6 @@ A: Tutorial “Pemrosesan gambar paralel di java dengan Aspose.Imaging : multi
 **Diuji Dengan:** Aspose.Imaging 24.12 untuk Java  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -186,11 +174,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Tutorial Pemrosesan Gambar Java - Ekspor Gambar Multi-Threaded dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Pemrosesan Gambar Java dengan Aspose.Imaging: Muat & Ekstrak Piksel Secara Efisien](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Menguasai Aspose.Imaging untuk Java: Teknik & Optimasi Pemrosesan Gambar](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

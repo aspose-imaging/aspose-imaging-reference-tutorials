@@ -9,12 +9,6 @@ url: /id/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggabungkan Gambar PNG dengan Aspose.Imaging untuk Java
 
 Menggabungkan file PNG adalah tugas umum ketika Anda perlu membuat grafik komposit, watermark, atau elemen UI dinamis. Dalam tutorial ini Anda akan belajar **cara menggabungkan PNG** menggunakan Aspose.Imaging untuk Java, lengkap dengan gambar overlay yang dapat mengatur opasitas. Kami akan membimbing Anda melalui setiap langkah, mulai dari menyiapkan lingkungan hingga menyimpan gambar hasil gabungan, sehingga Anda dapat langsung membuat visual berpenampilan profesional.
@@ -149,11 +143,3 @@ Menggabungkan gambar PNG dengan Aspose.Imaging untuk Java sangat mudah dan dapat
 **Terakhir Diperbarui:** 2026-01-09  
 **Diuji Dengan:** Aspose.Imaging untuk Java 24.11 (terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

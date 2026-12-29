@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte zpracování obrazu s Aspose.Imaging v Javě: Načítání a ukládání TIFF snímků jako PNG
 
 ## Zavedení
@@ -168,11 +163,3 @@ Nyní byste měli mít solidní znalosti o tom, jak načítat obrázky TIFF a uk
 - **Podpora**Zapojte se do diskusí a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu k zvládnutí Aspose.Imaging v Javě ještě dnes a transformujte způsob, jakým zvládáte úlohy zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

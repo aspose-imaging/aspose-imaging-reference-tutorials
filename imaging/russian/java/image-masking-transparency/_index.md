@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по маскированию и прозрачности изображений Java для Aspose.Imaging
 
 Наши руководства по маскированию и прозрачности изображений покажут вам, как реализовать расширенные методы выделения и маскирования с помощью Aspose.Imaging в Java. Эти практические руководства показывают, как создавать автоматические и ручные маски, реализовывать инструменты выделения «волшебная палочка», работать с альфа-каналами и применять эффекты прозрачности. Каждое руководство содержит подробные примеры кода Java для распространенных сценариев маскирования, помогая вам создавать сложные приложения для редактирования изображений с возможностями выделения профессионального уровня.
@@ -36,11 +31,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-Bildverarbeitung mit Aspose.Imaging meistern: Laden, Zwischenspeichern und Zuschneiden
 
 ## Einführung
@@ -193,11 +188,3 @@ Als nächste Schritte sollten Sie zusätzliche Funktionen wie Größenänderung,
 - **Unterstützung:** [Aspose Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich mit Aspose.Imaging für Java auf Ihre Reise zur fortgeschrittenen Bildverarbeitung und erschließen Sie neues Potenzial in Ihren Anwendungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

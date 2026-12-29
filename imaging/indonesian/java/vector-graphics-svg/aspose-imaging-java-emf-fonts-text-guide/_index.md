@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Membuat Font dan Teks EMF dengan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -247,11 +242,3 @@ Tutorial ini membahas cara menyiapkan dan menggunakan Aspose.Imaging untuk Java 
 - **Mendukung**: [Forum Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Dengan memanfaatkan Aspose.Imaging untuk Java, Anda dapat dengan mudah mengintegrasikan font EMF dan rendering teks berkualitas tinggi ke dalam aplikasi Anda, meningkatkan fungsionalitas dan daya tarik visual.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

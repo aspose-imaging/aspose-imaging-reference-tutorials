@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java で画像処理をマスターする方法: JPG のサイズ変更と TIFF フレームの作成
 
 ## 導入
@@ -210,11 +205,3 @@ Aspose.Imaging for Javaを使用してJPG画像のサイズ変更とマルチフ
    複数の画像を 1 つのファイルに統合することで、関連する画像の大規模なコレクションの処理と配布が容易になります。
 
 詳しいリソースについては、Aspose.Imagingの [ドキュメント](https://reference.aspose.com/imaging/java/) そして、彼らの [ダウンロードページ](https://releases.aspose.com/imaging/java/) 最新情報については、 [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

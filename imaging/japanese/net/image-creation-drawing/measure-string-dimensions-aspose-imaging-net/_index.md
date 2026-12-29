@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET で文字列のサイズを測定する方法
 ## 導入
 テキストがレンダリング時に占めるスペースを測定することは、動的なUIの設計、グラフィックの作成、印刷レイアウトの管理において非常に重要です。このチュートリアルでは、Aspose.Imaging for .NETを使用して、アプリケーション内の文字列のサイズを正確に測定する方法を説明します。
@@ -132,11 +127,3 @@ SizeF size = gr.MeasureString(
 - [無料トライアル](https://releases.aspose.com/imaging/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

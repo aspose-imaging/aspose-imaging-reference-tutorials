@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và nén hình ảnh TIFF bằng Aspose.Imaging .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ A5: Có, Aspose.Imaging hỗ trợ nhiều định dạng bao gồm JPEG, PNG, B
 - **Dùng thử miễn phí**: Kiểm tra các tính năng bằng cách tải xuống từ [Phát hành](https://releases.aspose.com/imaging/net/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời tại [Cấp phép Aspose](https://purchase.aspose.com/temporary-license/).
 - **Hỗ trợ và cộng đồng**: Tham gia thảo luận hoặc tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

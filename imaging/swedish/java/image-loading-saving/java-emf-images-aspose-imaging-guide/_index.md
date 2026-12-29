@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Omfattande guide till att ladda, beskära och spara EMF-bilder i Java med Aspose.Imaging
 
 ## Introduktion
@@ -182,11 +177,3 @@ A5: Följ stegen som beskrivs under licensförvärv för att hämta och aktivera
 - **Stöd**: [Gemenskapsforum](https://forum.aspose.com/c/imaging/14)
 
 Genom att utnyttja dessa resurser kan du utforska Aspose.Imagings möjligheter ytterligare och ta itu med eventuella utmaningar du stöter på under implementeringen. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

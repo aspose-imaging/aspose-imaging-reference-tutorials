@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java में महारत हासिल करना: DNG इमेज लोड करना और परिवर्तित करना
 
 ## परिचय
@@ -192,11 +187,3 @@ Aspose.Imaging और बड़ी छवि फ़ाइलों के सा
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging for Java के साथ अपनी यात्रा शुरू करें, और अपने अनुप्रयोगों में इमेज प्रोसेसिंग की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

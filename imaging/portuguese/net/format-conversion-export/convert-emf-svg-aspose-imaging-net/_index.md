@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converta EMF para SVG sem esforço com Aspose.Imaging para .NET
 
 ## Introdução
@@ -192,11 +187,3 @@ Pronto para colocar suas novas habilidades em prática? Experimente implementar 
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia, você estará bem equipado para lidar com conversões complexas de imagens usando o Aspose.Imaging .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

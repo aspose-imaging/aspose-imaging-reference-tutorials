@@ -8,11 +8,6 @@ url: /pl/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Tutoriale kompresji i optymalizacji obrazów dla Aspose.Imaging
 
 Optymalizacja obrazów jest niezbędna dla szybko ładujących się stron internetowych, zmniejszonych kosztów przechowywania i płynniejszych doświadczeń użytkowników. W tym centrum **stworzysz własne palety GIF**, poznasz metody kompresji bezstratnej i stratnej oraz odkryjesz triki zwiększające wydajność dla szerokiej gamy formatów — wszystko przy użyciu potężnej biblioteki Aspose.Imaging dla .NET.
@@ -72,11 +67,3 @@ Learn how to effectively optimize your PNG images using the powerful Aspose.Imag
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

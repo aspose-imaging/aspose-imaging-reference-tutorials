@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la compressione di base JPEG con Aspose.Imaging .NET
 
 ## Introduzione
@@ -150,11 +145,3 @@ Pronti a portare le vostre competenze di elaborazione delle immagini a un livell
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Questa guida completa ti guiderà sulla strada giusta per padroneggiare la compressione base JPEG con Aspose.Imaging per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

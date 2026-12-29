@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion de la mémoire JPEG2000 avec Aspose.Imaging Java
 
 ## Introduction
@@ -206,11 +201,3 @@ A5 : Visitez le [Documentation Aspose](https://reference.aspose.com/imaging/java
 - **Soutien**: https://forum.aspose.com/c/imaging/14
 
 Explorez ces ressources pour approfondir votre compréhension et votre application d'Aspose.Imaging en Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

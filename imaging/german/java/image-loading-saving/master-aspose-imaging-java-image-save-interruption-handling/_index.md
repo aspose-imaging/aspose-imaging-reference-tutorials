@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildspeichervorgänge mit Unterbrechungsbehandlung mit Aspose.Imaging Java meistern
 
 ## Einführung
@@ -240,11 +235,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Imaging Java zum Speichern 
 - **Kauf und Lizenzen:** Um Testlizenzen zu erwerben oder zu erhalten, besuchen Sie [Asposes Kaufseite](https://purchase.aspose.com/buy) oder fordern Sie eine temporäre Lizenz an [Hier](https://purchase.aspose.com/temporary-license/).
 
 Dieser umfassende Leitfaden vermittelt Ihnen das Wissen, um die Unterbrechungsbehandlung in Bildverarbeitungsaufgaben mit Aspose.Imaging Java effektiv zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

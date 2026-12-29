@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Poznaj przetwarzanie obrazu za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -168,11 +163,3 @@ Odkryj dodatkowe możliwości, zagłębiając się w [Dokumentacja Aspose](https
 - **Bezpłatna wersja próbna:** [Wypróbuj bezpłatną ocenę](https://releases.aspose.com/imaging/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

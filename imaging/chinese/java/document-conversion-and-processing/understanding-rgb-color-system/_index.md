@@ -43,12 +43,6 @@ url: /zh/java/document-conversion-and-processing/understanding-rgb-color-system/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 图像处理教程：了解 RGB 颜色系统
 
 在当今快速发展的软件环境中，**Java image processing tutorial** 指南对于需要以编程方式操作视觉内容的开发者至关重要。无论您是构建用于调整用户上传尺寸的 Web 服务、实现滤镜功能的移动应用，还是将旧版格式转换的桌面工具，掌握使用 Aspose.Imaging for Java 进行图像处理都能为您提供可靠且高性能的基础。本指南将带您了解前置条件、导入所需包，并通过一个将 TIFF 图像转换为 CMYK 版本的真实案例进行演示。
@@ -151,12 +145,3 @@ A5: 临时许可证仅用于评估目的，可能会有一些限制。建议在�
 - [Master Image Processing in Java with Aspose.Imaging: Loading and Dithering Techniques](/imaging/java/getting-started/aspose-imaging-java-image-processing/)
 - [Java Image Color Management: Master ICC Profiles with Aspose.Imaging](/imaging/java/color-brightness-adjustments/aspose-imaging-java-image-color-management/)
 - [Grayscale Image Conversion in Java with Aspose.Imaging: A Comprehensive Guide](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -76,10 +76,6 @@ url: /de/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bild in Java mit Aspose Imaging skaliert und Größe liest
 
 ## Einführung
@@ -323,11 +319,3 @@ Durch die Nutzung dieser Ressourcen können Sie Ihr Verständnis und Ihre Anwend
 - [Java Bildverarbeitungs‑Tutorial: JPEG zu PNG mit Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Bildladen in Java mit Aspose.Imaging meistern: Schritt‑für‑Schritt‑Leitfaden](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [Bildmanipulation in Java mit Aspose.Imaging meistern: Vollständiger Leitfaden](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

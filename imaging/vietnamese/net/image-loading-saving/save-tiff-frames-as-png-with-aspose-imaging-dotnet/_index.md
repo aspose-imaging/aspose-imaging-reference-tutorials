@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lưu khung TIFF dưới dạng PNG với Aspose.Imaging trong .NET
 
 ## Làm chủ xử lý hình ảnh trong .NET: Hướng dẫn từng bước để lưu khung TIFF dưới dạng tệp PNG bằng Aspose.Imaging
@@ -183,11 +178,3 @@ Hãy thực hiện bước tiếp theo và bắt đầu triển khai giải phá
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/imaging/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

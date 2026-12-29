@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع الصور في .NET باستخدام Aspose.Imaging: دليل التحميل والحفظ
 
 ## مقدمة
@@ -173,11 +168,3 @@ string inputImagePath = Path.Combine(dataDir, "aspose-logo.jpg");
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لمعالجة صور .NET بثقة باستخدام Aspose.Imaging لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

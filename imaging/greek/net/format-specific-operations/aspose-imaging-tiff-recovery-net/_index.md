@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση του Aspose.Imaging για ανάκτηση TIFF σε .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ namespace AsposeImagingSetup
    - Ενώ το Aspose.Imaging είναι ισχυρό, η αποτελεσματικότητά του μπορεί να ποικίλλει ανάλογα με την έκταση και τη φύση της αλλοίωσης.
 3. **Απαιτείται άδεια χρήσης για τη χρήση του Aspose.Imaging;**
    - Απαιτείται δοκιμαστική άδεια χρήσης ή πλήρης αγορά για λειτουργίες που δεν αποτελούν αντικείμενο αξιολόγησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

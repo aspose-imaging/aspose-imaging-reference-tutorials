@@ -9,12 +9,6 @@ url: /ar/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان رسم الخطوط في Aspose.Imaging لـ .NET
 
 إذا كنت تبحث عن **create image aspose.imaging** وإضافة خطوط مذهلة ودقيقة في تطبيق .NET الخاص بك، فإن Aspose.Imaging لـ .NET أداة قوية يمكنها مساعدتك في تحقيق ذلك. في هذا البرنامج التعليمي، سنرشدك خلال عملية رسم الخطوط باستخدام Aspose.Imaging لـ .NET. سيغطي هذا الدليل خطوة بخطوة كل شيء بدءًا من إعداد المساحات الاسمية اللازمة وحتى إنشاء صور جميلة بالخطوط.
@@ -147,14 +141,6 @@ image.Save();
 رسم الخطوط باستخدام Aspose.Imaging لـ .NET عملية بسيطة، كما هو موضح في هذا الدليل خطوة‑بخطوة. باتباع هذه الخطوات، يمكنك **إنشاء صورة aspose.imaging**، رسم خطوط دقيقة، وتخصيصها لتلبية متطلباتك الخاصة.
 
 إذا كان لديك أي أسئلة أو واجهت أي تحديات، يمكنك طلب المساعدة في [منتدى Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

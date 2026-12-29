@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Büyük PNG Dosyalarını Aspose.Imaging .NET ile JPEG'e Dönüştürün
 
 ## giriiş
@@ -141,11 +136,3 @@ A: Ziyaret [Aspose'un destek forumu](https://forum.aspose.com/c/imaging/14) yard
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Imaging for .NET'in gücünden yararlanmak için bu çözümü projelerinize uygulamayı deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

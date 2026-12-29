@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la modifica EXIF JPEG con Aspose.Imaging .NET: una guida completa
 
 ## Introduzione
@@ -158,11 +153,3 @@ In questa guida hai imparato come modificare i dati EXIF JPEG utilizzando Aspose
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Inizia oggi stesso il tuo viaggio per padroneggiare la modifica EXIF dei JPEG con Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

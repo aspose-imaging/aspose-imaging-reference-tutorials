@@ -75,10 +75,6 @@ url: /hi/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF में क्लिपिंग पाथ बनाएं Aspose.Imaging for Java के साथ
 
 इस व्यापक गाइड में आप सीखेंगे **कैसे क्लिपिंग पाथ बनाएं** TIFF फ़ाइल में और Aspose.Imaging for Java का उपयोग करके मौजूदा पाथ को कैसे निकालें। अंत तक, आप TIFF इमेज को पूरी तरह से संपादन योग्य PSD फ़ाइलों में बदल सकेंगे, जिससे वे Photoshop या किसी भी वेक्टर‑सक्षम संपादक के लिए तैयार हो जाएँगे।
@@ -276,10 +272,3 @@ A: जटिल आकारों को निर्माण के बाद
 - [Aspose.Imaging for Java के साथ इमेज को PSD में बदलें – चरण‑दर‑चरण गाइड](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Aspose.Imaging Java के साथ TIFF को GraphicsPath में कैसे बदलें](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Aspose.Imaging के साथ Java में TIFF इमेज को कुशलतापूर्वक लोड और सेव करें](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

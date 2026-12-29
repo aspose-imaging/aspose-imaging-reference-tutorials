@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как обрезать изображения WMF с помощью Aspose.Imaging для .NET: подробное руководство
 
 ## Введение
@@ -148,11 +143,3 @@ public static void CropWMFImage()
 - **Временная лицензия:** Получите временную лицензию для целей оценки по адресу [Купить Aspose](https://purchase.aspose.com/temporary-license/)
 
 Следуя этому всеобъемлющему руководству, вы теперь будете готовы эффективно обрабатывать изображения WMF в своих приложениях .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

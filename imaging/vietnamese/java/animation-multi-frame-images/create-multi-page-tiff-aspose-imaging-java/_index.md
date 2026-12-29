@@ -75,10 +75,6 @@ url: /vi/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo ảnh tiff đa trang bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -317,11 +313,3 @@ img.save("output.tiff");
 - [Tải ảnh TIFF trong Java với Aspose.Imaging: Hướng dẫn đầy đủ](/imaging/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/)
 - [Xử lý TIFF đa khung trong Java bằng Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [Chuyển đổi TIFF đa khung sang JPEG với Aspose.Imaging cho Java - Hướng dẫn đầy đủ](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

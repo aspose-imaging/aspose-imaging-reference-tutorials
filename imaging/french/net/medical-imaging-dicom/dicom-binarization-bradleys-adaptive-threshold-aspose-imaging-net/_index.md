@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binariser des images DICOM à l'aide du seuil adaptatif de Bradley avec Aspose.Imaging .NET
 
 ## Introduction
@@ -170,11 +165,3 @@ A5 : Bien qu'efficace, cette méthode est particulièrement adaptée aux images
 - **Soutien**: Pour toute question, visitez le [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dans votre voyage avec Aspose.Imaging pour .NET et débloquez de nouvelles fonctionnalités en imagerie médicale !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WebP-afbeeldingmanipulatie in .NET onder de knie krijgen: formaat wijzigen, bijsnijden en roteren met Aspose.Imaging
 
 ## Invoering
@@ -219,11 +214,3 @@ Implementeer deze oplossingen vandaag nog in uw projecten!
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Begin vol vertrouwen aan uw beeldmanipulatiereis met Aspose.Imaging voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

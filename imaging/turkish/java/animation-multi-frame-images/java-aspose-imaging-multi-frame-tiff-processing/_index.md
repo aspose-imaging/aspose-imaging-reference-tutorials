@@ -67,10 +67,6 @@ url: /tr/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'i Java'da Aspose.Imaging ile JPEG'e Dönüştür
 
 Modern Java uygulamalarında sık sık **TIFF'i JPEG'e dönüştürmeniz** gerekir—özellikle tarayıcılar, tıbbi cihazlar veya arşiv dosyalarından gelen çok‑çerçeveli TIFF dosyalarıyla çalışırken. Bu öğretici, çok‑çerçeveli bir TIFF'i yüklemenizi, her çerçeveyi çıkarmanızı ve bu çerçeveleri Aspose.Imaging for Java kullanarak JPEG görüntüleri olarak kaydetmenizi adım adım gösterir. Ayrıca Maven bağımlılığını nasıl kuracağınızı, lisanslamayı nasıl yöneteceğinizi ve büyük partiler için bellek kullanımını nasıl optimize edeceğinizi de göreceksiniz.
@@ -219,14 +215,6 @@ C: Aspose.Imaging, yükleme sırasında desteklenen TIFF sıkıştırma şemalar
 **Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -244,11 +232,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Aspose.Imaging Java: TIFF Çerçevelerini Verimli Yükleme ve Kaydetme](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
 - [Tiff Çerçevelerini Bmp'ye Çıkarma Aspose Imaging Java](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Java'da Aspose.Imaging kullanarak çok çerçeveli tiff işleme](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

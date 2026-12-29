@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET medicinsk avbildning och DICOM-bearbetningshandledningar för Aspose.Imaging
 
 Våra handledningar för medicinsk bildbehandling visar hur du bearbetar DICOM-filer med Aspose.Imaging i .NET. Dessa specialiserade guider går igenom justeringar av medicinska bilder, manipulering av DICOM-taggar, komprimeringstekniker och formatkonverteringar specifika för arbetsflöden för medicinsk bildbehandling. Varje handledning innehåller detaljerade C#-kodexempel för medicinska bildbehandlingsscenarier, vilket hjälper dig att bygga hälsovårdsapplikationer som effektivt kan bearbeta och hantera medicinska bilddata samtidigt som diagnostisk kvalitet bibehålls.
@@ -81,11 +76,3 @@ Bemästra konsten att rotera DICOM-bilder med Aspose.Imaging .NET. Den här guid
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

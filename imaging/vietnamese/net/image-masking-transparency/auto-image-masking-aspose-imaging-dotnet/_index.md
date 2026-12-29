@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động che mặt nạ hình ảnh với Aspose.Imaging cho .NET: Hướng dẫn từng bước
 ## Giới thiệu
 Trong thời đại kỹ thuật số ngày nay, việc xử lý hình ảnh hiệu quả là rất quan trọng đối với việc tạo và trình bày nội dung. Tự động hóa các tác vụ như che hình ảnh có thể tiết kiệm thời gian và cải thiện chất lượng. **Aspose.Imaging cho .NET** đơn giản hóa các tính năng xử lý hình ảnh nâng cao như tự động che hình ảnh bằng phương pháp Graph Cut.
@@ -159,11 +154,3 @@ Sẵn sàng thử chưa? Hãy triển khai các bước này vào dự án của
    Tính năng che ảnh tự động giúp tách tiền cảnh khỏi hậu cảnh, lý tưởng cho hình ảnh sản phẩm thương mại điện tử.
 2. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Imaging cho .NET?**
    Quản lý tài nguyên hiệu quả và cân nhắc xử lý song song để xử lý nhiều tác vụ cùng lúc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

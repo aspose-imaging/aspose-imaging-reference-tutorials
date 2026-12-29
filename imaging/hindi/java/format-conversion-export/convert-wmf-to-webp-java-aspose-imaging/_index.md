@@ -61,11 +61,6 @@ url: /hi/java/format-conversion-export/convert-wmf-to-webp-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF को Java में Aspose.Imaging का उपयोग करके WebP में परिवर्तित करना
 
 ## परिचय
@@ -246,18 +241,9 @@ A: नहीं, Aspose.Imaging में एक नेटिव WebP एन्�
 **परीक्षित संस्करण:** Aspose.Imaging 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Imaging Java: WebP इमेज फ्रेम्स लोड और सेव ट्यूटोरियल](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 String outFileName = "YOUR_OUTPUT_DIRECTORY/ConvertingWMFtoWebp_out.webp";

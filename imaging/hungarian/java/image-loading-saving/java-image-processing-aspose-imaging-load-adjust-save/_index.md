@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java képfeldolgozás elsajátítása az Aspose.Imaging segítségével: Képek betöltése és javítása
 
 ## Bevezetés
@@ -218,11 +213,3 @@ Most már elsajátítottad a Java képfeldolgozás alapjait az Aspose.Imaging se
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Indulj el a Java képfeldolgozási utadra az Aspose.Imaging segítségével, és tárd fel a digitális képmanipuláció új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

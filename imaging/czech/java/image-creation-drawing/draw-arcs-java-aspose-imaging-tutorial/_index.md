@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí kreslení oblouků pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -185,11 +180,3 @@ tomto tutoriálu jsme si ukázali, jak kreslit oblouky na obrázcích pomocí As
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Neváhejte se ponořit do těchto zdrojů, kde najdete podrobnější informace a podporu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

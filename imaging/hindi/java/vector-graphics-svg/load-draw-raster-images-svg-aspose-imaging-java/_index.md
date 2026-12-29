@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java का उपयोग करके SVG कैनवास पर रास्टर इमेज कैसे लोड करें और ड्रा करें
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Imaging का उपयोग करके जावा में छव
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड का पालन करके, अब आप Java के लिए Aspose.Imaging का उपयोग करके SVG कैनवस में रास्टर छवियों को एकीकृत करने के लिए अच्छी तरह से सुसज्जित हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

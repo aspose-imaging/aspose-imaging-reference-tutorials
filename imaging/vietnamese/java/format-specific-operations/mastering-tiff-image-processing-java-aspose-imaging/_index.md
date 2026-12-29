@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Làm chủ xử lý hình ảnh TIFF với Aspose.Imaging Java
 
 ## Giới thiệu
@@ -248,11 +243,3 @@ Bạn đã học cách khai thác sức mạnh của Aspose.Imaging for Java đ�
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tích hợp xử lý hình ảnh TIFF vào các ứng dụng Java của mình một cách liền mạch. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

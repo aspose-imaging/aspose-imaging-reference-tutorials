@@ -10,14 +10,6 @@ url: /it/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Immagine Vuota Aspose – Disegna Rettangoli in .NET
 
 Creare e manipolare immagini nelle applicazioni .NET può sembrare impegnativo, ma con Aspose.Imaging è possibile **creare un'immagine vuota Aspose** in poche righe di codice e poi disegnare forme su di essa. In questo tutorial percorreremo l'intero processo — dalla configurazione di una tela vuota al disegno dei rettangoli—così potrai iniziare ad aggiungere grafiche ai tuoi progetti .NET subito.
@@ -127,14 +119,6 @@ Chiamare `Save` scrive il bitmap nel file system usando le opzioni definite in p
 
 **D: Dove posso trovare una documentazione più dettagliata?**  
 **R:** Accedi al riferimento completo dell'API [qui](https://reference.aspose.com/imaging/net/) e unisciti alla community sul [forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

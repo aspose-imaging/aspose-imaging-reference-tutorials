@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Laden und Zuschneiden von WMF-Bildern mit Aspose.Imaging für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -189,11 +184,3 @@ Zu den nächsten Schritten könnte das Experimentieren mit verschiedenen von Asp
 - **Support-Forum**: [Aspose Imaging-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Imaging und schöpfen Sie das volle Potenzial der Bildverarbeitung in .NET aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

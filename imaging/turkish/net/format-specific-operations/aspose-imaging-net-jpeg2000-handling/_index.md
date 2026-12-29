@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging kullanarak .NET'te JPEG2000 Görüntü İşlemeyi Ustalaştırın
 
 ## giriiş
@@ -185,12 +180,3 @@ Yardım için şuraya gidin: [Aspose Forum](https://forum.aspose.com/c/imaging/1
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/imaging/net/)
 - **Kütüphaneyi İndirin:** En son sürüme şu adresten erişin: [Aspose Sürümleri](https://releases.aspose.com/imaging/net/)
 - **Lisans Satın Alın:** Ticari kullanım için ziyaret edin [Aspose Satın Alma Sayfası](https://purchase.aspose.com/product/aspose-imaging-for-net) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

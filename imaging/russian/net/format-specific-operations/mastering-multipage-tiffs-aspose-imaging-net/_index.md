@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений с помощью Aspose.Imaging .NET: создание многостраничных файлов TIFF
 
 ## Введение
@@ -161,11 +156,3 @@ using (Image image = Image.Create(images.ToArray(), true))
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Это всеобъемлющее руководство должно снабдить вас знаниями для эффективного использования Aspose.Imaging для .NET в ваших проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

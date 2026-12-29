@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Imaging Kullanarak Verimli WMF'den PNG'ye Dönüştürme
 
 ## giriiş
@@ -132,11 +127,3 @@ Aspose.Imaging .NET kullanarak bir WMF dosyasını PNG'ye dönüştürmeyi başa
 - **Lisans Satın Al:** Tam erişim için lisans satın alın [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Özellikleri test etmek için Aspose'un ücretsiz deneme sürümünü kullanmaya başlayın.
 - **Geçici Lisans:** Ürünü satın almayı düşünüyorsanız geçici lisans talebinde bulunun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

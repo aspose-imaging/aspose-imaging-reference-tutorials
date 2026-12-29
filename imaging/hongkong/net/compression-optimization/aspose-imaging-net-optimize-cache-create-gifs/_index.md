@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 最佳化映像處理：快取設定和自訂 GIF 調色板
 
 ## 介紹
@@ -195,11 +190,3 @@ using (RasterImage gifImage = (RasterImage)Image.Create(gifOptions, 100, 100))
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 立即踏上掌握 Aspose.Imaging .NET 的旅程，開啟影像處理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /cs/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vodoznak – Diagonální vodoznakování obrázku (Java)
 
 Pokud hledáte **how to add watermark** do svých obrázků se stylovým diagonálním natočením, Aspose.Imaging pro Java to usnadňuje. V tomto krok‑za‑krokem tutoriálu vás provedeme přidáním textového vodoznaku otočeného o 45 stupňů do JPG (nebo jakéhokoli podporovaného) obrázku. Nemusíte být Java kouzelník – každý blok je vysvětlen jednoduchým jazykem, takže výsledek můžete replikovat během několika minut.
@@ -174,11 +168,3 @@ Když otevřete `AddDiagonalWatermarkToImage_out.jpg`, uvidíte červený, semi�
 **Poslední aktualizace:** 2026-01-09  
 **Testováno s:** Aspose.Imaging pro Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

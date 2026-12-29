@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte dithering obrazu s Aspose.Imaging .NET: Převod JPEG do BMP
 
 ## Zavedení
@@ -153,11 +148,3 @@ A5: Podrobnou dokumentaci naleznete na adrese [Dokumentace k Aspose.Imaging .NET
 - **Fórum podpory**: [Podpora Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Přeji vám příjemné programování a užijte si experimentování s Aspose.Imaging, které vdechne vašim potřebám v oblasti zpracování obrazu život!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

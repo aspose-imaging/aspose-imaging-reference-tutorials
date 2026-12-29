@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh với Aspose.Imaging cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo và chỉnh sửa hình ảnh là yêu cầu chung cho nhiều ứng dụng khác nhau. Aspose.Imaging for .NET là một công cụ mạnh mẽ có thể giúp bạn thực hiện nhiệm vụ này một cách liền mạch. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình tạo hình ảnh bằng Aspose.Imaging for .NET. Trước khi đi sâu vào các bước, hãy đảm bảo rằng bạn đã có đủ mọi điều kiện tiên quyết.
@@ -32,7 +26,6 @@ Bây giờ bạn đã chuẩn bị đủ các điều kiện tiên quyết, chú
 ## Nhập không gian tên
 
 Đầu tiên, bạn cần nhập các không gian tên cần thiết để làm việc với Aspose.Imaging. Thêm các không gian tên sau vào đầu tệp C# của bạn:
-
 
 ```csharp
 using Aspose.Imaging;
@@ -108,11 +101,3 @@ A4: Có, bạn có thể tải xuống phiên bản dùng thử miễn phí [đ�
 ### Câu hỏi 5: Có những tùy chọn hỗ trợ nào cho Aspose.Imaging dành cho .NET?
 
 A5: Bạn có thể tìm kiếm sự hỗ trợ và nhận được câu trả lời cho câu hỏi của mình trong diễn đàn cộng đồng Aspose [đây](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,11 +64,6 @@ url: /pl/java/format-conversion-export/java-aspose-imaging-convert-otg-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertowanie OTG do PDF w Javie i przewodnik Aspose.Imaging
 
 W nowoczesnych aplikacjach Java możliwość **konwertowania otg do pdf** szybko i niezawodnie jest niezbędną funkcją w każdym przepływie pracy z dużą ilością obrazów. Ten samouczek przeprowadzi Cię przez użycie Aspose.Imaging do ładowania plików Open Document Graphics (OTG), konfigurowania opcji rasteryzacji i generowania plików PNG lub PDF — przy jednoczesnym niskim zużyciu pamięci i wysokiej wydajności.
@@ -260,12 +255,3 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy dla **convert otg to p
 - [Konwertowanie obrazów wektorowych do PDF przy użyciu Aspose.Imaging dla Javy: Kompletny przewodnik](/imaging/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-java/)
 - [Konwertowanie EMF do PDF przy użyciu Aspose.Imaging Java — przewodnik krok po kroku](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
 - [Konwertowanie obrazów rastrowych do PDF przy użyciu Aspose.Imaging dla Javy](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

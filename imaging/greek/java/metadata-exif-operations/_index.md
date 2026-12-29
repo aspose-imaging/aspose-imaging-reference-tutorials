@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για μεταδεδομένα εικόνας Java και EXIF με το Aspose.Imaging
 
 Τα εκπαιδευτικά μας σεμινάρια για μεταδεδομένα και EXIF παρέχουν ολοκληρωμένες οδηγίες για τη διαχείριση πληροφοριών εικόνας χρησιμοποιώντας το Aspose.Imaging σε Java. Αυτοί οι λεπτομερείς οδηγοί δείχνουν πώς να διαβάζετε και να γράφετε δεδομένα EXIF, να διαχειρίζεστε μεταδεδομένα XMP, να χειρίζεστε πληροφορίες μικρογραφιών και να εφαρμόζετε τη διατήρηση μεταδεδομένων κατά την επεξεργασία εικόνας. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει πλήρη παραδείγματα κώδικα Java για συνηθισμένα σενάρια μεταδεδομένων, βοηθώντας σας να δημιουργήσετε ισχυρές εφαρμογές που διατηρούν κρίσιμες πληροφορίες εικόνας σε όλες τις ροές εργασίας επεξεργασίας.
@@ -42,11 +37,3 @@
 - [Φόρουμ Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

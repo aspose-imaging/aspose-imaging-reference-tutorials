@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή πλαισίων TIFF σε JPEG χρησιμοποιώντας το Aspose.Imaging .NET: Ένα ολοκληρωμένο σεμινάριο
 
 ## Εισαγωγή
@@ -227,11 +222,3 @@ license.SetLicense("path_to_your_license.lic");
    - Είναι μια ισχυρή βιβλιοθήκη που απλοποιεί τον χειρισμό εικόνων, συμπεριλαμβανομένων των εργασιών μετατροπής και επεξεργασίας.
 2. **Μπορώ να μετατρέψω εικόνες TIFF σε μορφές διαφορετικές από JPEG χρησιμοποιώντας το Aspose.Imaging;**
    - Ναι, το Aspose.Imaging υποστηρίζει ένα ευρύ φάσμα μορφών εικόνας για μετατροπή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

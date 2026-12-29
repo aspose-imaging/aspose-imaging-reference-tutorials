@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 .NET 中的 Aspose.Imaging 保存 TIFF 流数据
 
 ## 介绍
@@ -151,11 +146,3 @@ Aspose.Imaging for .NET 是一个为图像处理任务提供广泛支持的库�
 - **支持：** [Aspose 论坛支持](https://forum.aspose.com/c/imaging/14)
 
 本指南旨在帮助您充分发挥 Aspose.Imaging 在 .NET 项目中的潜力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

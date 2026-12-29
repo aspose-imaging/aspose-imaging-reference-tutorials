@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer CDR naar PNG met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -111,11 +105,3 @@ A4: Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten, waaronde
 ### V5: Waar kan ik ondersteuning krijgen of vragen stellen over Aspose.Imaging voor .NET?
 
 A5: U kunt de [Aspose.Imaging forum](https://forum.aspose.com/) voor ondersteuning, vragen en discussies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

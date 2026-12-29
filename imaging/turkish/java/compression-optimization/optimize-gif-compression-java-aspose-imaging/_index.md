@@ -15,11 +15,6 @@ url: /tr/java/compression-optimization/optimize-gif-compression-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java’da Aspose.Imaging Kullanarak Kayıplı GIF Sıkıştırması Nasıl Yapılır
 
 ## Introduction
@@ -198,14 +193,6 @@ A5: Evet, ipuçları ve sorun giderme için [Aspose Imaging Forum](https://forum
 - **Support:** Yardım ve tartışma için [Aspose Imaging Support Forum](https://forum.aspose.com/c/imaging/14) adresine katılın.
 
 Bu rehberi izleyerek Aspose.Imaging for Java kullanarak **compress animated gif** dosyalarını verimli bir şekilde sıkıştırabilir, daha küçük boyutlar elde ederken kullanıcılarınızın beklediği görsel kaliteyi koruyabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

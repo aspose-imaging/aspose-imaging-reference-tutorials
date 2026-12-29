@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledningar för .NET-bildmaskering och transparens för Aspose.Imaging
 
 Våra handledningar om bildmaskering och transparens visar hur du implementerar avancerade markerings- och maskeringstekniker med Aspose.Imaging i .NET. Dessa praktiska guider demonstrerar hur du skapar automatiska och manuella masker, implementerar markeringsverktyg med trollstav, arbetar med alfakanaler och tillämpar transparenseffekter. Varje handledning innehåller detaljerade C#-kodexempel för vanliga maskeringsscenarier, vilket hjälper dig att bygga sofistikerade bildredigeringsprogram med professionella markeringsfunktioner.
@@ -45,11 +40,3 @@ Lär dig hur du ställer in transparens i rasterbilder med Aspose.Imaging för .
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

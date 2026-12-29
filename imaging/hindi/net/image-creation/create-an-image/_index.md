@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ छवियाँ बनाना
 
 आज के डिजिटल युग में, विभिन्न अनुप्रयोगों के लिए छवियों को बनाना और उनमें हेरफेर करना एक सामान्य आवश्यकता है। Aspose.Imaging for .NET एक शक्तिशाली उपकरण है जो आपको इस कार्य को सहजता से पूरा करने में मदद कर सकता है। इस ट्यूटोरियल में, हम आपको Aspose.Imaging for .NET का उपयोग करके एक छवि बनाने की प्रक्रिया से परिचित कराएँगे। इससे पहले कि हम चरणों में आगे बढ़ें, आइए सुनिश्चित करें कि आपके पास सभी आवश्यक शर्तें मौजूद हैं।
@@ -32,7 +26,6 @@
 ## नामस्थान आयात करें
 
 सबसे पहले, आपको Aspose.Imaging के साथ काम करने के लिए आवश्यक नेमस्पेस आयात करने की आवश्यकता है। अपनी C# फ़ाइल के शीर्ष पर निम्न नेमस्पेस जोड़ें:
-
 
 ```csharp
 using Aspose.Imaging;
@@ -108,11 +101,3 @@ A4: हां, आप एक निःशुल्क परीक्षण स�
 ### प्रश्न 5: Aspose.Imaging for .NET के लिए कौन से समर्थन विकल्प उपलब्ध हैं?
 
 A5: आप Aspose समुदाय फ़ोरम में सहायता प्राप्त कर सकते हैं और अपने प्रश्नों के उत्तर पा सकते हैं [यहाँ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

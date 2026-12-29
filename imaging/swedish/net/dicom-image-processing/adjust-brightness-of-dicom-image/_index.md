@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justera DICOM-bildens ljusstyrka med Aspose.Imaging för .NET
 
 Inom medicinsk bildbehandling är hantering av DICOM-filer (Digital Imaging and Communications in Medicine) av yttersta vikt. Dessa filer innehåller viktig medicinsk data, och ibland är det nödvändigt att justera bilderna i dem, som att ändra deras ljusstyrka. I den här steg-för-steg-guiden visar vi dig hur du justerar ljusstyrkan på en DICOM-bild med Aspose.Imaging för .NET.
@@ -103,11 +97,3 @@ A4: Du kan få stöd och få kontakt med Aspose.Imaging-communityn på [Aspose-f
 ### F5: Vilka andra bildmanipuleringsfunktioner erbjuder Aspose.Imaging?
 
 A5: Aspose.Imaging erbjuder ett brett utbud av funktioner för bildmanipulation, inklusive storleksändring, beskärning, rotation och olika filtreringsalternativ, vilket gör det till en heltäckande lösning för att arbeta med medicinska bilder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

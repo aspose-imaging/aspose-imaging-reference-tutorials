@@ -13,11 +13,6 @@ url: /ar/java/compression-optimization/optimize-gif-compression-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ ضغط GIF بفقدان الجودة في جافا باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -196,14 +191,6 @@ A5: نعم، يمكنك الانضمام إلى النقاش في [Aspose Imagin
 - **الدعم:** انضم إلى النقاش في [Aspose Imaging Support Forum](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، يمكنك ضغط ملفات **compress animated gif** بفعالية باستخدام Aspose.Imaging للغة Java، وتحقيق أحجام أصغر مع الحفاظ على الجودة البصرية التي يتوقعها المستخدمون.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

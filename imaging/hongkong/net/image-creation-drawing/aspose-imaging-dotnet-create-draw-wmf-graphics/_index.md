@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 掌握 WMF 圖形：建立和繪製向量影像
 
 ## 介紹
@@ -208,11 +203,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 - “WMF 圖形”
 - “Aspose.Imaging for .NET”
 - “基於向量的圖像”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте изображения JPEG и TIFF в DICOM с помощью Aspose.Imaging для Java
 
 В сфере медицинской визуализации преобразование форматов изображений в стандарт Digital Imaging and Communications in Medicine (DICOM) имеет решающее значение. Это руководство проведет вас через использование Aspose.Imaging для Java для преобразования как одностраничных изображений JPEG, так и многостраничных файлов TIFF в формат DICOM — процесс, который обеспечивает совместимость с системами здравоохранения по всему миру.
@@ -174,11 +169,3 @@ image.save(outputFileNameMultipageDcm, new DicomOptions());
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому руководству, вы будете хорошо подготовлены к решению задач преобразования изображений в проектах по медицинской визуализации с использованием Aspose.Imaging для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

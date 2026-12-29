@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile JPEG Görüntüleri Nasıl Oluşturulur ve İşlenir
 
 ## giriiş
@@ -201,11 +196,3 @@ Daha fazlasına hazır mısınız? Bu teknikleri bir sonraki projenizde uygulay�
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Bu kapsamlı rehberle artık Java'da Aspose.Imaging kullanarak görüntü düzenleme konusunda ustalaşmaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

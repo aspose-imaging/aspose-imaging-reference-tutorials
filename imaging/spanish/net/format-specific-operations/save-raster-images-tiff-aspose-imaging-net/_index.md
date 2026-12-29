@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guardar imágenes rasterizadas como TIFF usando Aspose.Imaging .NET con compresión AdobeDeflate
 
 ## Introducción
@@ -171,11 +166,3 @@ Siguiendo esta guía, ha aprendido a guardar una imagen rasterizada como TIFF me
 - **Prueba gratuita:** [Pruébalo ahora](https://releases.aspose.com/imaging/net/)
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Hacer las cuestiones](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

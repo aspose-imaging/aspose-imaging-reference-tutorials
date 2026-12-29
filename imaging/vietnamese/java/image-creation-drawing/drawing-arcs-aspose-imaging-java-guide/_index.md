@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình ảnh Bitmap tuyệt đẹp với Aspose.Imaging Java: Vẽ cung tròn dễ dàng
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ Khám phá lớp Đồ họa trong tài liệu API, cung cấp các phương ph�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng khả năng của Aspose.Imaging Java trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

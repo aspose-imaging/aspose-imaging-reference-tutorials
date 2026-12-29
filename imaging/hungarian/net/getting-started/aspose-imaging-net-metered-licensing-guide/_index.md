@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mért licencelés megvalósítása az Aspose.Imaging for .NET-ben
 
 ## Bevezetés
@@ -171,11 +166,3 @@ A5: Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/imagin
 - **Vásárlás**Licencek vásárlása itt: [Aspose Vásárlási Portál](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/imaging/net/).
 - **Ideiglenes engedély**Ideiglenes jogosítvány beszerzése a következőn keresztül: [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

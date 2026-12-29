@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ottimizzazione delle immagini con Aspose.Imaging .NET: caricamento, memorizzazione nella cache e ritaglio
 
 ## Introduzione
@@ -126,11 +121,3 @@ public class ExpandOrCropImageFeature
             // Salva l'immagine modificata in formato JPEG
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

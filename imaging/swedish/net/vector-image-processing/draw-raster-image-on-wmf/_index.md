@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita rasterbild på WMF i Aspose.Imaging för .NET
-
 
 Inom .NET-utveckling är Aspose.Imaging ett mångsidigt verktyg som ger utvecklare möjlighet att manipulera och arbeta med bilder i olika format. Bland dess många funktioner erbjuder Aspose.Imaging funktionen att rita rasterbilder på Windows Metafile (WMF)-dokument. Denna funktion är extremt värdefull när du behöver lägga bilder över vektorbaserade dokument, vilket öppnar upp en värld av kreativa möjligheter.
 
@@ -122,14 +115,4 @@ Kom ihåg att hämta Aspose.Imaging för .NET-biblioteket från webbplatsen och 
 ### Var kan jag hitta support och ytterligare resurser för Aspose.Imaging för .NET?
    - Du kan hitta omfattande dokumentation och söka hjälp från Aspose.Imaging-communityn på [Aspose.Imaging supportforum](https://forum.aspose.com/).
 
-
 Nu har du kunskapen för att sömlöst integrera bildritning i dina .NET-applikationer med hjälp av Aspose.Imaging för .NET. Denna kreativa förmåga öppnar dörren till en värld av möjligheter att förbättra dina projekt med bildöverlägg. Om du har några frågor eller behöver ytterligare hjälp, tveka inte att kontakta Aspose.Imaging-communityn på deras supportforum. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

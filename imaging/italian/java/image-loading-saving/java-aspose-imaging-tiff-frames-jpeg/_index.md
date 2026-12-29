@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione delle immagini in Java con Aspose.Imaging: caricare e salvare i fotogrammi TIFF come JPEG
 
 ### Introduzione
@@ -255,11 +250,3 @@ Esplora altre funzionalità di Aspose.Imaging immergendoti nelle sue [documentaz
 - **Scaricamento:** Ottieni l'ultima versione da [Rilasci di Aspose.Imaging](https://releases.aspose.com/imaging/java/).
 - **Acquisto e prova:** Accedi alle opzioni di acquisto o inizia con una prova gratuita su [Pagina di acquisto Aspose](https://purchase.aspose.com/buy) E [Prova gratuita](https://releases.aspose.com/imaging/java/).
 - **Supporto:** Per domande, visitare il [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

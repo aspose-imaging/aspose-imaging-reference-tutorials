@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل DjVu إلى TIFF باستخدام Aspose.Imaging .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -216,11 +211,3 @@ using (DjvuImage image = (DjvuImage)Image.Load(dataDir))
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 يهدف هذا الدليل إلى تزويدك بالمعرفة والأدوات اللازمة لتحويل صور DjVu بفعالية باستخدام Aspose.Imaging لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

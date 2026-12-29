@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านแท็ก JPEG EXIF โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ A5: เยี่ยมชม [ฟอรั่ม Aspose.Imaging](https://forum.a
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [หน้านี้](https://releases-aspose.com/imaging/net/).
 - **ซื้อ**:หากต้องการใบอนุญาต กรุณาเข้าไปที่ [เว็บไซต์ซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**: มีจำหน่ายที่ [ลิงค์เหล่านี้](https://releases.aspose.com/imaging/net/) และ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

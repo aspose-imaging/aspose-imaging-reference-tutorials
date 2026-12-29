@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για τη μάσκα εικόνας .NET και τη διαφάνεια για το Aspose.Imaging
 
 Τα σεμινάριά μας για τη δημιουργία μάσκας εικόνας και τη διαφάνεια σάς δείχνουν πώς να εφαρμόσετε προηγμένες τεχνικές επιλογής και δημιουργίας μάσκας χρησιμοποιώντας το Aspose.Imaging σε .NET. Αυτοί οι πρακτικοί οδηγοί δείχνουν πώς να δημιουργείτε αυτόματες και χειροκίνητες μάσκες, να εφαρμόζετε εργαλεία επιλογής μαγικού ραβδιού, να εργάζεστε με κανάλια άλφα και να εφαρμόζετε εφέ διαφάνειας. Κάθε σεμινάριο περιλαμβάνει λεπτομερή παραδείγματα κώδικα C# για συνηθισμένα σενάρια δημιουργίας μάσκας, βοηθώντας σας να δημιουργήσετε εξελιγμένες εφαρμογές επεξεργασίας εικόνας με δυνατότητες επιλογής επαγγελματικού επιπέδου.
@@ -45,11 +40,3 @@
 - [Φόρουμ Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

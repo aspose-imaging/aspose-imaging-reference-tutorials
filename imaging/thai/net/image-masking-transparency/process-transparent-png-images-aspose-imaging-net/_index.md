@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการประมวลผลและสร้างรูปภาพ PNG โปร่งใสโดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ Aspose.Imaging สำหรับ .NET มีความหลากหลา�
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/imaging/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [การสนับสนุนและฟอรั่มชุมชน](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Gambar Bitmap yang Menakjubkan dengan Aspose.Imaging Java: Menggambar Lengkungan Menjadi Mudah
 
 ## Perkenalan
@@ -195,11 +190,3 @@ Jelajahi kelas Grafik dalam dokumentasi API, yang menawarkan metode untuk mengga
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memperluas kemampuan Aspose.Imaging Java dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Omfattande guide till att skapa EMF-teckensnitt och text med Aspose.Imaging för Java
 
 ## Introduktion
@@ -247,11 +242,3 @@ Den här handledningen behandlade hur man konfigurerar och använder Aspose.Imag
 - **Stöd**: [Aspose.Imaging supportforum](https://forum.aspose.com/c/imaging/14)
 
 Genom att använda Aspose.Imaging för Java kan du sömlöst integrera högkvalitativ EMF-teckensnitt och textrendering i dina applikationer, vilket förbättrar både funktionalitet och visuell attraktionskraft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

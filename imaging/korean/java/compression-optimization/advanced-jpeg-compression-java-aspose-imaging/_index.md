@@ -13,11 +13,6 @@ url: /ko/java/compression-optimization/advanced-jpeg-compression-java-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.Imaging을 활용한 고급 JPEG 압축 마스터하기
 
 ## 소개
@@ -219,11 +214,3 @@ A: `LoadOptions.setBufferSizeHint`를 활용해 맞춤형 버퍼 크기를 지�
 **마지막 업데이트:** 2026-03-15  
 **테스트 환경:** Aspose.Imaging 25.5 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

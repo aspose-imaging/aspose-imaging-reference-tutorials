@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënte SVG naar PDF-conversie met Aspose.Imaging .NET
 
 ## Invoering
@@ -235,11 +230,3 @@ public class SvgCallbackFontTest : SvgResourceKeeperCallback
 ### Tips voor het optimaliseren van prestaties
 - Ga efficiënt om met bestanden, bijvoorbeeld door streams direct na gebruik weg te gooien.
 - Minimaliseer het geheugengebruik door ongebruikte objecten en mappen te wissen zodra de verwerking is voltooid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,11 +38,6 @@ url: /zh/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 压缩 JPEG 图像
 
 在本指南中，您将了解 **如何高效压缩 JPEG** 文件并保持视觉质量，还会看到如何 **优化 JPEG 图像**、**减小图像文件大小**，以及执行相关转换，例如 **如何将 PNG 转换** 为其他格式或 **如何创建 WebP** 图像。Aspose.Imaging for Java 提供了丰富的 API，支持批处理、渐进式编码和无损选项——全部无需外部本机库。
@@ -133,17 +128,8 @@ Aspose.Imaging 提供高性能和广泛的格式支持，使开发者能够快�
 **测试环境：** Aspose.Imaging 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Imaging Java 将 JPEG 转换为 PNG 的开发者指南](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [使用 Aspose.Imaging 在 Java 中压缩 TIFF 图像：LZW 压缩指南](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [使用 Aspose.Imaging for Java 优化 JPEG2000 图像](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

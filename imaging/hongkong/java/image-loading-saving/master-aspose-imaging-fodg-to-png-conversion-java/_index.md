@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Imaging Java 進行影像處理：載入 FODG 檔案並將其儲存為 PNG
 
 ## 介紹
@@ -216,11 +211,3 @@ public class FeatureSaveImageAsPng {
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 掌握這些技巧後，您就能順利利用 Aspose.Imaging 在 Java 中完成複雜的影像處理任務了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

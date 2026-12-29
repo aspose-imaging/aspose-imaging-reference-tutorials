@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية رسم صورة نقطية على قماش EMF باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -159,11 +154,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 
 **5. ما هي تنسيقات الملفات التي يدعمها Aspose.Imaging للصور النقطية؟**
 يدعم Aspose.Imaging مجموعة واسعة من تنسيقات النقطية، بما في ذلك PNG وJPEG وBMP وTIFF وغيرها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

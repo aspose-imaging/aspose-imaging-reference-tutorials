@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Salvar quadros TIFF como PNG com Aspose.Imaging no .NET
 
 ## Dominando o processamento de imagens em .NET: um guia passo a passo para salvar quadros TIFF como arquivos PNG usando Aspose.Imaging
@@ -183,11 +178,3 @@ Dê o próximo passo e comece a implementar esta solução em seus projetos hoje
 - [Versão de teste gratuita](https://releases.aspose.com/imaging/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

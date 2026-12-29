@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Gambar Menggunakan Aspose.Imaging Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan menjelajahi fungs
 - **Unduh**:Dapatkan pustaka Aspose.Imaging terbaru dari [Rilis Aspose](https://releases.aspose.com/imaging/java/).
 - **Pembelian dan Uji Coba Gratis**:Pelajari lebih lanjut tentang memperoleh lisensi di [halaman pembelian](https://purchase.aspose.com/buy) atau mulai dengan uji coba gratis.
 - **Mendukung**:Untuk pertanyaan, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

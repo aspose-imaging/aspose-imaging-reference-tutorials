@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanarak Meta Dosyalarında Ana Yazı Tipi Değiştirme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -200,11 +195,3 @@ A1: Try-catch bloklarını kullanın `Image.Load` Oluşabilecek hataları zarif 
 
 **S2: Eksik font değişimi için "Comic Sans MS" dışındaki fontları kullanabilir miyim?**
 A2: Evet, herhangi bir yüklü yazı tipini varsayılan yedek yazı tipi olarak ayarlayabilirsiniz. `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

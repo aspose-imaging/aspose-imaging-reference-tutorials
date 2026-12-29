@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować i obrócić obraz DICOM za pomocą Aspose.Imaging dla Java
 
 Witamy w tym kompleksowym przewodniku dotyczącym korzystania z **Aspose.Imaging dla Java** aby sprawnie ładować, obracać i zapisywać obrazy DICOM. Niezależnie od tego, czy dopiero zaczynasz przygodę z obrazowaniem medycznym, czy chcesz udoskonalić swoje istniejące projekty, ten samouczek wyposaży Cię w niezbędne umiejętności, aby bez wysiłku manipulować plikami DICOM.
@@ -187,11 +182,3 @@ A5: Sprawdź dokładnie swój kod pod kątem błędów składniowych i upewnij s
 - **Wsparcie**:Szukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Dzięki temu przewodnikowi jesteś teraz przygotowany do obsługi rotacji obrazów DICOM w Javie z pewnością siebie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

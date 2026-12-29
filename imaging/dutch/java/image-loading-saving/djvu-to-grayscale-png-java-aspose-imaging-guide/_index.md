@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DjVu-afbeeldingconversie in Java onder de knie krijgen: een handleiding voor het gebruik van Aspose.Imaging
 
 ## Invoering
@@ -209,11 +204,3 @@ A5: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14
 - **Aankoop:** Koop een licentie voor volledige toegang en ondersteuning [hier](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Begin met een gratis proefperiode om functies te testen [hier](https://releases.aspose.com/imaging/java/).
 - **Tijdelijke licentie:** Een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

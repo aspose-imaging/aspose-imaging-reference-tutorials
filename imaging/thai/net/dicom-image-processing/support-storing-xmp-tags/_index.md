@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รองรับการจัดเก็บแท็ก XMP ใน Aspose.Imaging สำหรับ .NET
 
 Aspose.Imaging สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสามารถทำงานกับรูปแบบภาพต่างๆ ในสภาพแวดล้อม .NET ได้ ในบทช่วยสอนนี้ เราจะศึกษาวิธีการรองรับการจัดเก็บแท็ก XMP (Extensible Metadata Platform) ใน Aspose.Imaging สำหรับ .NET แท็ก XMP มีความสำคัญในการเพิ่มข้อมูลเมตาเดตาลงในภาพ ทำให้จัดระเบียบและจัดการสินทรัพย์ดิจิทัลของคุณได้ง่ายขึ้น เราจะแบ่งกระบวนการออกเป็นหลายขั้นตอนเพื่อช่วยให้คุณเข้าใจวิธีการบรรลุผลดังกล่าว
@@ -122,12 +116,3 @@ A4: คุณสามารถเยี่ยมชม [ฟอรั่ม Aspo
 ### คำถามที่ 5: ฉันจะรับใบอนุญาตชั่วคราวสำหรับ Aspose.Imaging สำหรับ .NET ได้อย่างไร
 
 A5: คุณสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Imaging สำหรับ .NET ได้โดยเข้าไปที่ [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

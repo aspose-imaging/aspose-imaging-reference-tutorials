@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni betűtípusok implementálása képekben az Aspose.Imaging .NET segítségével
 ## Bevezetés
 Fejleszd .NET alkalmazásaidat egyéni betűtípusok beépítésével a képfeldolgozásba az Aspose.Imaging for .NET segítségével. Ez az oktatóanyag átfogó útmutatást nyújt az egyéni betűtípus-források konfigurálásához és használatához a gazdag szövegmegjelenítés és a kifinomult vizuális kimenet elérése érdekében.
@@ -151,11 +146,3 @@ Készen állsz arra, hogy ezeket a megoldásokat megvalósítsd a projektjeidben
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ragadd magadhoz az Aspose.Imaging for .NET erejét, és emeld képfeldolgozási képességeidet még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

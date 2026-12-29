@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren des Ladens und Drehens von Bildern mit Aspose.Imaging für Java: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -196,11 +191,3 @@ Versuchen Sie noch heute, diese Techniken in Ihren Projekten zu implementieren u
 - **Unterstützung:** Treten Sie der Community bei und erhalten Sie Hilfe zu [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit dieser Anleitung können Sie Aspose.Imaging effektiv in Ihre Java-Projekte integrieren, um das Laden und Drehen von Bildern problemlos zu handhaben. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

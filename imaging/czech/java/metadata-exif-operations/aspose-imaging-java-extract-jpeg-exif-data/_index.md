@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a extrahovat data JPEG EXIF pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -222,11 +217,3 @@ A5: Fórum komunity Aspose je skvělým místem pro vyhledání pomoci. Podívej
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce Aspose.Imaging s bezplatnou zkušební verzí dostupnou na [Soubory ke stažení Aspose](https://releases.aspose.com/imaging/java/)
 - **Dočasná licence**Požádejte o prodloužený přístup prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Zapojte se do komunity na [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιστοποίηση εικόνων PNG χρησιμοποιώντας το φίλτρο Paeth με το Aspose.Imaging
 ## Πώς να βελτιστοποιήσετε εικόνες PNG χρησιμοποιώντας το φίλτρο Paeth με το Aspose.Imaging .NET
 ### Εισαγωγή
@@ -135,11 +130,3 @@ png.Save("YOUR_OUTPUT_DIRECTORY/ApplyFilterMethod_out.png", options);
 - **Δωρεάν δοκιμή**: [Ξεκινήστε τη δωρεάν δοκιμή σας](https://releases.aspose.com/imaging/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

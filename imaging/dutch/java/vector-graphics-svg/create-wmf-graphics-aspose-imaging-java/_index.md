@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe maak je WMF-afbeeldingen met Aspose.Imaging voor Java
 
 Wilt u uw Java-applicaties verbeteren door vectorgrafische mogelijkheden toe te voegen? Of het nu gaat om het genereren van rapporten, het creëren van dynamische afbeeldingen of het ontwerpen van aangepaste illustraties, het beheersen van de creatie van Windows Metafile (WMF)-afbeeldingen kan uw project aanzienlijk verbeteren. Deze tutorial begeleidt u bij het implementeren van WMF-afbeeldingen met Aspose.Imaging voor Java, een krachtige bibliotheek die beeldverwerking vereenvoudigt.
@@ -298,11 +293,3 @@ Experimenteer gerust en pas deze methoden toe in uw toekomstige projecten.
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Bekijk deze bronnen gerust voor meer informatie en ondersteuning. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

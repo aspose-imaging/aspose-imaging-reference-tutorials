@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convolutiefilters implementeren met Aspose.Imaging .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -224,11 +219,3 @@ Door deze handleiding te volgen, kunt u convolutiefilters effectief implementere
 - Experimenteer met verschillende kernels en filtercombinaties om hun effect op afbeeldingen te zien.
 - Integreer deze filtertechnieken in grotere projecten of toepassingen waarbij beeldmanipulatie vereist is.
 - Ontdek de andere functies van Aspose.Imaging, zoals beeldconversie en metadatabewerking, om uw toolkit verder uit te breiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像変換と最適化
-
 
 # 導入
 
@@ -94,11 +87,3 @@ Aspose.Imaging for Javaでラスター画像フレームの保存方法をマス
 Aspose.Imaging for Javaを使用して、Javaでラスター画像をTIFF形式に変換する方法を学びましょう。画像操作に関する包括的なガイドです。
 ### [TIFF画像のフレーム分割](./tiff-image-frame-splitting/)
 Aspose.Imaging for Javaを使用してTIFF画像フレームを分割する方法を学びましょう。前提条件、コード例、開発者向けのFAQを含むステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ชื่อเรื่อง: การเรียนรู้การประมวลผลภาพ DICOM ด้วย Aspose.Imaging Java: การใช้ฟิลเตอร์ Median
 
 ## การแนะนำ
@@ -188,11 +183,3 @@ A: ใช่ Aspose.Imaging รองรับฟิลเตอร์ต่า�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 เริ่มสำรวจความสามารถในการประมวลผลภาพที่ทรงพลังของ Aspose.Imaging สำหรับ Java วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

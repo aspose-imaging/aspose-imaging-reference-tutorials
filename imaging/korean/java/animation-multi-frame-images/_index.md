@@ -77,10 +77,6 @@ url: /ko/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 멀티 페이지 TIFF 및 애니메이션 GIF Java 만들기 – Aspose.Imaging 애니메이션 튜토리얼
 
 보고, 보관 또는 배치 이미지 처리를 위해 **create animated GIF Java** 프로젝트를 찾고 있거나, **create multi page tiff** 파일이 필요하다면, 이 가이드가 여러분을 도와드립니다. 필수 개념을 살펴보고, 왜 Aspose.Imaging이 Java 애니메이션 및 멀티 프레임 이미지 처리를 위한 최고의 라이브러리인지 설명하며, GIF 프레임 제어부터 멀티 페이지 TIFF 생성까지 모든 것을 보여주는 실습 튜토리얼을 안내합니다.
@@ -147,13 +143,13 @@ public class CreateMultiPageTiff {
 5. 애니메이션을 디스크 또는 출력 스트림에 **Save** 합니다.
 
 ## 추가 리소스
-- [Aspose.Imaging을 사용한 Java 고급 GIF 편집: 프레임 및 루프 제어]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [Aspose.Imaging을 사용한 Java에서 TIFF를 BMP 프레임으로 변환]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Aspose.Imaging for Java로 프레임에서 애니메이션 GIF 만들기 (튜토리얼)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Aspose.Imaging을 사용한 Java에서 애니메이션 PNG 만들기: 종합 가이드]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Aspose.Imaging for Java로 멀티 페이지 TIFF 만들기: 완전 가이드]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Aspose.Imaging을 사용한 Java에서 애니메이션 PNG 만들기: 개발자 가이드]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Aspose.Imaging을 사용한 Java에서 효율적인 멀티 프레임 TIFF 처리]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Aspose.Imaging을 사용한 Java 고급 GIF 편집: 프레임 및 루프 제어](./gif-manipulation-java-aspose-imaging-guide/)
+- [Aspose.Imaging을 사용한 Java에서 TIFF를 BMP 프레임으로 변환](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Aspose.Imaging for Java로 프레임에서 애니메이션 GIF 만들기 (튜토리얼)](./create-gif-from-frames-aspose-imaging-java/)
+- [Aspose.Imaging을 사용한 Java에서 애니메이션 PNG 만들기: 종합 가이드](./aspose-imaging-java-animated-png-guide/)
+- [Aspose.Imaging for Java로 멀티 페이지 TIFF 만들기: 완전 가이드](./create-multi-page-tiff-aspose-imaging-java/)
+- [Aspose.Imaging을 사용한 Java에서 애니메이션 PNG 만들기: 개발자 가이드](./create-animated-png-aspose-imaging-java-guide/)
+- [Aspose.Imaging을 사용한 Java에서 효율적인 멀티 프레임 TIFF 처리](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Aspose.Imaging for Java 문서](https://docs.aspose.com/imaging/java/)
 - [Aspose.Imaging for Java API 레퍼런스](https://reference.aspose.com/imaging/java/)
 - [Aspose.Imaging for Java 다운로드](https://releases.aspose.com/imaging/java/)
@@ -193,11 +189,3 @@ A: 네, `OutputStream`에 저장하면 전체 파일을 메모리에 로드하�
 - [Aspose.Imaging for Java를 사용한 멀티 페이지 TIFF를 BMP로 변환](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Aspose.Imaging for Java로 멀티 페이지 TIFF 프레임 분할](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java 멀티 페이지 TIFF Ccittfax3 압축 Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

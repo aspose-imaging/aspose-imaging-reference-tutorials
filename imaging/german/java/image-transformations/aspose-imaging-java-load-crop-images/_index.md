@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Aspose.Imaging Java meistern: Bilder mühelos laden und zuschneiden
 
 ## Einführung
@@ -158,11 +153,3 @@ Bereit für die Implementierung dieser Lösung? Experimentieren Sie mit verschie
 - **Kostenlose Testversion und temporäre Lizenz:** Beginnen Sie mit einer Testversion oder fordern Sie eine temporäre Lizenz an unter [Aspose-Studien](https://releases.aspose.com/imaging/java/) Und [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/)
 
 Mit dieser umfassenden Anleitung sind Sie nun bestens gerüstet, um Bildverarbeitungsaufgaben mit Aspose.Imaging für Java problemlos zu bewältigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van beeldbinarisatie met een vaste drempelwaarde met behulp van Aspose.Imaging Java
 
 **Invoering**
@@ -194,11 +189,3 @@ A5: Ja, Aspose.Imaging ondersteunt een breed scala aan afbeeldingsformaten, waar
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Door deze tutorial te volgen, heb je de vaardigheden verworven om effectief taken met betrekking tot de binarisatie van afbeeldingen uit te voeren met Aspose.Imaging voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

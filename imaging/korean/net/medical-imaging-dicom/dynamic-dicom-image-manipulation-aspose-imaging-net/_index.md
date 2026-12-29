@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 동적 DICOM 이미지 조작
 
 ## 소개
@@ -220,11 +215,3 @@ Aspose.Imaging을 사용하는 동안 최적의 성능을 보장하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드는 Aspose.Imaging for .NET을 사용하여 DICOM 이미지를 그리거나 조작하는 방법을 알려주며, 보다 복잡한 이미지 처리 애플리케이션을 구축하기 위한 기반을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

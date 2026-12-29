@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 画像処理のマスター: Aspose.Imaging for Java でガウス・ウィーナー・フィルターを適用する
 
 ## 導入
@@ -185,11 +180,3 @@ A: サブスクリプションを購入する [Asposeの購入ページ](https:/
 - **ライセンスを購入:** 訪問 [Aspose 購入](https://purchase.aspose.com/buy) ライセンス オプションについて。
 - **無料トライアルと一時ライセンス:** 無料トライアルから始めるか、一時ライセンスを取得してください。 [Aspose の無料トライアルとライセンス](https://releases。aspose.com/imaging/java/).
 - **サポートフォーラム:** コミュニティに参加する [Aspose サポートフォーラム](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

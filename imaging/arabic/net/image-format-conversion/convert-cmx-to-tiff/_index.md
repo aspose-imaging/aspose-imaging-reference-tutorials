@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل CMX إلى TIFF في Aspose.Imaging لـ .NET
 
 هل أنت مستعد لتعلم كيفية تحويل ملفات CMX إلى صيغة TIFF باستخدام Aspose.Imaging for .NET؟ في هذا البرنامج التعليمي المفصل، سنرشدك خلال عملية تحويل ملفات CMX إلى صيغة TIFF الشائعة. Aspose.Imaging for .NET مكتبة فعّالة توفر إمكانيات واسعة لمعالجة الصور، وسنوضح لك كيفية تحقيق أقصى استفادة منها في هذا البرنامج التعليمي.
@@ -130,11 +124,3 @@ image.Save(dataDir + "MultiPage2.cmx.tiff", options);
 ### س5: أين يمكنني الحصول على الدعم أو طرح الأسئلة حول Aspose.Imaging لـ .NET؟
 
 A5: إذا كان لديك أي أسئلة أو تحتاج إلى دعم، يمكنك زيارة منتدى Aspose.Imaging for .NET [هنا](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

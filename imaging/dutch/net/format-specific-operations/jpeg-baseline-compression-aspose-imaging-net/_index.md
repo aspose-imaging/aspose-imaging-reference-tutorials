@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers JPEG-basislijncompressie met Aspose.Imaging .NET
 
 ## Invoering
@@ -150,11 +145,3 @@ Klaar om je beeldverwerkingsvaardigheden naar een hoger niveau te tillen? Implem
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Deze uitgebreide gids helpt je op weg om JPEG-basislijncompressie onder de knie te krijgen met Aspose.Imaging voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

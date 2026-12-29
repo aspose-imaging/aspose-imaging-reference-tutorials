@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisch beeldmaskeren met Aspose.Imaging voor .NET: een stapsgewijze handleiding
 ## Invoering
 In het huidige digitale tijdperk is efficiënte beeldmanipulatie cruciaal voor het creëren en presenteren van content. Het automatiseren van taken zoals het maskeren van afbeeldingen kan tijd besparen en de kwaliteit verbeteren. **Aspose.Imaging voor .NET** vereenvoudigt geavanceerde beeldverwerkingsfuncties, zoals automatische beeldmaskering met de Graph Cut-methode.
@@ -159,11 +154,3 @@ Klaar om het uit te proberen? Implementeer deze stappen in uw projecten en ervaa
    Met automatische beeldmaskering kunt u de voorgrond van de achtergrond scheiden; ideaal voor afbeeldingen van e-commerceproducten.
 2. **Hoe optimaliseer ik de prestaties bij gebruik van Aspose.Imaging voor .NET?**
    Beheer uw bronnen efficiënt en overweeg parallelle verwerking om meerdere taken tegelijkertijd uit te voeren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

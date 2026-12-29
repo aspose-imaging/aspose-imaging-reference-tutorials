@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการข้อมูลเมตาของภาพด้วย Aspose.Imaging .NET สำหรับไฟล์ DICOM
 
 ## การแนะนำ
@@ -198,11 +193,3 @@ image.Save(outputPath, exportOptions);
 - **สนับสนุน:** [ฟอรั่มชุมชน](https://forum.aspose.com/c/imaging/14)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณจัดการข้อมูลเมตาของภาพได้อย่างมั่นใจด้วยการใช้ Aspose.Imaging สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

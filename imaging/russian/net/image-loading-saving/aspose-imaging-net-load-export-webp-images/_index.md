@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений с помощью Aspose.Imaging .NET: загрузка и экспорт изображений в WebP
 
 ## Введение
@@ -157,11 +152,3 @@ Aspose.Imaging эффективно управляет использовани�
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/imaging/14)
 
 Уверенно приступайте к обработке изображений с помощью Aspose.Imaging .NET и исследуйте безграничные возможности цифровой обработки изображений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

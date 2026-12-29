@@ -8,12 +8,6 @@ url: /zh-hant/java/image-conversion-and-optimization/convert-wmf-metafiles-to-sc
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 WMF 轉換為 SVG – 將 WMF 中繪圖檔轉換為可縮放向量圖形
 
 ## 簡介
@@ -127,11 +121,3 @@ A: Aspose.Imaging for Java 相容於 Java 8 及更高版本。
 **最後更新：** 2025-12-30  
 **測試環境：** Aspose.Imaging for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

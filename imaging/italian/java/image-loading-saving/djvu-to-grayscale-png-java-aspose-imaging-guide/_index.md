@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la conversione delle immagini DjVu in Java: una guida all'utilizzo di Aspose.Imaging
 
 ## Introduzione
@@ -209,11 +204,3 @@ A5: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14) 
 - **Acquistare:** Acquista una licenza per l'accesso completo e il supporto [Qui](https://purchase.aspose.com/buy).
 - **Prova gratuita:** Inizia con una prova gratuita per testare le funzionalità [Qui](https://releases.aspose.com/imaging/java/).
 - **Licenza temporanea:** Ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

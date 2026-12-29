@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Java TIFF Data Recovery với Aspose.Imaging: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -239,11 +234,3 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn của A
 - **Ủng hộ**: https://forum.aspose.com/c/imaging/14
 
 Hãy bắt đầu hành trình làm chủ công cụ khôi phục hình ảnh TIFF với Aspose.Imaging for Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

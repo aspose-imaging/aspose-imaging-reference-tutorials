@@ -14,12 +14,6 @@ url: /zh/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 将图像裁剪为矩形
 
 在当今快速发展的数字世界中，快速且可靠地 **裁剪图像** 是任何基于 Java 的图像工作流的核心需求。无论是为 Web 服务裁剪用户上传的照片、为电子商务目录生成一致的缩略图，还是为营销活动准备素材，Aspose.Imaging for Java 都提供了简洁、高性能的 API 来完成任务。在本教程中，我们将演示如何从图像中裁剪出矩形区域并扩展图像画布——这对于想要掌握 Java 图像处理技术的开发者非常实用。
@@ -135,11 +129,3 @@ rasterImage.save("Your Document Directory" + "Grayscaling_out.jpg", new JpegOpti
 **最后更新：** 2026-05-03  
 **测试环境：** Aspose.Imaging for Java 24.11（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

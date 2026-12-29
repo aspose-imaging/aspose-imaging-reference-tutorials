@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce: Převod GIF do JPEG s kompresí ve stupních šedi a progresivní kompresí pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -156,11 +151,3 @@ A: Ano, je navržen tak, aby fungoval napříč různými frameworky .NET a verz
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Zvládnutím procesu konverze s Aspose.Imaging budete vybaveni k efektivnímu zvládání složitých úloh zpracování obrazu ve vašich .NET aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

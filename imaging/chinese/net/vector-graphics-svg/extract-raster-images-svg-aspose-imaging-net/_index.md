@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 从 SVG 中提取光栅图像
 
 ## 介绍
@@ -144,11 +139,3 @@ foreach (var resource in imageResources)
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/imaging/14)
 
 本教程旨在指导您高效使用 Aspose.Imaging for .NET，确保您充分利用这个强大的库。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

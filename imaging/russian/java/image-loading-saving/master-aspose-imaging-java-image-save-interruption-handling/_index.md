@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение операций сохранения изображений с обработкой прерываний с использованием Aspose.Imaging Java
 
 ## Введение
@@ -240,11 +235,3 @@ try {
 - **Покупка и лицензии:** Для приобретения или получения пробных лицензий посетите [Страница покупки Aspose](https://purchase.aspose.com/buy) или запросить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 
 Это всеобъемлющее руководство снабдит вас знаниями для эффективной реализации обработки прерываний в задачах обработки изображений с использованием Aspose.Imaging Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

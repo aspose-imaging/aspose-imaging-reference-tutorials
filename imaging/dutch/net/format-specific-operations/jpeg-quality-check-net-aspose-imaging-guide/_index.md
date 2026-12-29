@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG-kwaliteit controleren in .NET met Aspose.Imaging: een uitgebreide handleiding
 
 ## Invoering
@@ -180,11 +175,3 @@ Als u nog meer wilt weten over wat Aspose.Imaging te bieden heeft, kunt u de uit
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Begin vol vertrouwen aan uw volgende beeldverwerkingsproject, wetende dat u over de juiste hulpmiddelen en kennis beschikt om optimale JPEG-kwaliteitsinstellingen te garanderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

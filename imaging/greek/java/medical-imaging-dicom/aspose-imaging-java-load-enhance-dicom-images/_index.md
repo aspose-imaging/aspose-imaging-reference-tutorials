@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Φόρτωση και βελτίωση εικόνων DICOM
 
 ## Εισαγωγή
@@ -206,11 +201,3 @@ try (FileInputStream fis = new FileInputStream(file)) {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Με αυτό το σεμινάριο, είστε πλέον εξοπλισμένοι για να βελτιώσετε τις εφαρμογές Java σας με ισχυρές δυνατότητες επεξεργασίας εικόνας χρησιμοποιώντας το Aspose.Imaging. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

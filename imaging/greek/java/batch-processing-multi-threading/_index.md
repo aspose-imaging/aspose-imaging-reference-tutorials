@@ -72,10 +72,6 @@ url: /el/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράλληλη επεξεργασία εικόνων java με Aspose.Imaging
 
 Η επεξεργασία χιλιάδων εικόνων μία μετά την άλλη γρήγορα γίνεται σημείο συμφόρησης στις σύγχρονες εφαρμογές Java. **Parallel image processing java** διανέμει το φορτίο εργασίας σε όλους τους διαθέσιμους πυρήνες CPU, μειώνοντας δραστικά το χρόνο εκτέλεσης ενώ διατηρεί την κατανάλωση μνήμης προβλέψιμη. Σε αυτό το tutorial θα δείτε πώς το Aspose.Imaging για Java καθιστά τη διαχείριση παρτίδων, την κλιμάκωση και τη βελτιστοποίηση απόδοσης απλή, και θα περάσετε από μια πλήρη, έτοιμη για παραγωγή ροή εργασίας.
@@ -114,16 +110,16 @@ weight: 14
 
 ## Διαθέσιμα tutorials
 
-### [Επεξεργασία παρτίδας αρχείων TIFF με Aspose.Imaging για Java - Tutorial]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [Επεξεργασία παρτίδας αρχείων TIFF με Aspose.Imaging για Java - Tutorial](./batch-process-export-tiff-aspose-imaging-java/)
 Μάθετε πώς να επεξεργάζεστε και να εξάγετε αποδοτικά εικόνες TIFF σε παρτίδες χρησιμοποιώντας το Aspose.Imaging σε Java. Βελτιστοποιήστε τη ροή εργασίας επεξεργασίας εικόνων.
 
-### [Κατακτήστε τη διαχείριση εικόνων σε java με Aspose.Imaging: batch & multi-threading]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [Κατακτήστε τη διαχείριση εικόνων σε java με Aspose.Imaging: batch & multi-threading](./aspose-imaging-java-image-management/)
 Μάθετε πώς να φορτώνετε, αποθηκεύετε και διαγράφετε εικόνες αποδοτικά χρησιμοποιώντας το Aspose.Imaging για Java. Ενισχύστε τις εφαρμογές Java με ισχυρές τεχνικές διαχείρισης εικόνων.
 
-### [Παράλληλη επεξεργασία εικόνων σε java με Aspose.Imaging: multithreading & batch handling]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [Παράλληλη επεξεργασία εικόνων σε java με Aspose.Imaging: multithreading & batch handling](./parallel-image-processing-aspose-imaging-java/)
 Μάθετε πώς να βελτιώσετε την αποδοτικότητα επεξεργασίας εικόνων χρησιμοποιώντας το Aspose.Imaging και το ExecutorService για παράλληλες εργασίες σε Java. Αυξήστε την παραγωγικότητα με τεχνικές πολυνηματικότητας.
 
-### [Συγχρονισμένη πρόσβαση ροής σε java με Aspose.Imaging: πλήρης οδηγός]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [Συγχρονισμένη πρόσβαση ροής σε java με Aspose.Imaging: πλήρης οδηγός](./implement-synchronized-stream-access-aspose-imaging-java/)
 Μάθετε πώς να υλοποιήσετε συγχρονισμένη πρόσβαση ροής χρησιμοποιώντας το Aspose.Imaging για Java. Διασφαλίστε λειτουργίες thread-safe και βελτιώστε την απόδοση στις πολυνηματικές εφαρμογές σας.
 
 ## Πρόσθετοι πόροι
@@ -158,14 +154,6 @@ A: Το tutorial “Parallel image processing in java with Aspose.Imaging : mu
 **Tested With:** Aspose.Imaging 24.12 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -189,11 +177,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Java Image Processing Tutorial - Multi-Threaded Image Export με Aspose.Imaging για Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Java Image Processing με Aspose.Imaging: Φόρτωση & Εξαγωγή Pixels Αποδοτικά](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Κατακτήστε το Aspose.Imaging για Java: Τεχνικές Επεξεργασίας Εικόνας & Βελτιστοποίηση](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

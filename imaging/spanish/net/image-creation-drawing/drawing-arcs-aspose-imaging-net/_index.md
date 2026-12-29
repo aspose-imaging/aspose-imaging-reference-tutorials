@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el arte de dibujar arcos con Aspose.Imaging en .NET
 
 ## Introducción
@@ -184,11 +179,3 @@ A medida que se familiarice con Aspose.Imaging, considere explorar otras funcion
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que esta guía te ayude en tu experiencia con Aspose.Imaging para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textmätning i bilder med Aspose.Imaging för .NET
 
 Om du är en .NET-utvecklare som vill manipulera bilder och mäta text med precision är Aspose.Imaging för .NET en kraftfull lösning. I den här steg-för-steg-guiden utforskar vi hur man mäter text med hjälp av Aspose.Imaging, med början i förutsättningarna och ett praktiskt exempel. Nu kör vi igång!
@@ -103,11 +97,3 @@ A4: Om du har frågor eller behöver hjälp, besök [Aspose.Imaging-forum](https
 ### F5: Hur laddar jag ner Aspose.Imaging för .NET?
 
 A5: Du kan ladda ner Aspose.Imaging för .NET från [nedladdningssida](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

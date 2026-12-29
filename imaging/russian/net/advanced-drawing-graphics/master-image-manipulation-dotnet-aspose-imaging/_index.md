@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений в .NET с помощью Aspose.Imaging для продвинутой графики
 
 ## Введение
@@ -152,11 +147,3 @@ Aspose.Imaging предлагает множество практических 
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Удачного кодирования с Aspose.Imaging для .NET! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

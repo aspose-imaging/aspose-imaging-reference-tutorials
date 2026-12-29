@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ hình ảnh chính với Aspose.Imaging cho .NET
 
 Trong hướng dẫn này, chúng ta sẽ khám phá cách tạo các bản vẽ đồ họa tuyệt đẹp bằng Aspose.Imaging cho .NET. Aspose.Imaging là một thư viện mạnh mẽ cung cấp nhiều tính năng để làm việc với hình ảnh và đồ họa trong các ứng dụng .NET. Chúng ta sẽ tập trung vào việc vẽ bằng lớp GraphicsPath, chia nhỏ từng bước để giúp bạn dễ dàng tạo đồ họa hấp dẫn về mặt thị giác.
@@ -129,11 +123,3 @@ A4: Có, bạn có thể dùng thử Aspose.Imaging cho .NET bằng cách tải 
 ### Câu hỏi 5: Làm thế nào để mua giấy phép Aspose.Imaging cho .NET?
 
 A5: Bạn có thể mua giấy phép cho Aspose.Imaging cho .NET từ trang web tại [liên kết này](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

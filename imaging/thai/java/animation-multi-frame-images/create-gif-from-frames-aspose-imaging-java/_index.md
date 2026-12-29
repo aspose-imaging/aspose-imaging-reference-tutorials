@@ -82,10 +82,6 @@ url: /th/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง gif จากเฟรมโดยใช้ Aspose.Imaging สำหรับ Java
 
 ## บทนำ
@@ -263,11 +259,3 @@ A: Absolutely—just manage memory wisely and dispose of intermediate objects pr
 - [วิธีสร้าง gif แบบเคลื่อนไหวด้วย Aspose.Imaging Java: การควบคุมเฟรมและลูป](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [โหลด PNG ใน Java, สร้าง Animated PNGs ด้วย Aspose.Imaging](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [วิธีสร้าง Multi-Page TIFF ด้วย Aspose.Imaging สำหรับ Java – คู่มือฉบับสมบูรณ์](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

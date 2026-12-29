@@ -69,10 +69,6 @@ url: /nl/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding laden java met Aspose.Imaging – geavanceerde gids
 
 ## Inleiding
@@ -245,11 +241,3 @@ A: Het vergeten te sluiten van afbeeldings‑streams, het negeren van format‑s
 - [Efficiënte beeldverwerking in Java met Aspose.Imaging: Laden, filteren, opslaan](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)  
 - [Java‑beeldoptimalisatie met Aspose.Imaging: Laden, schalen, cachen, opslaan](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)  
 - [Geavanceerde beeldmanipulatie Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

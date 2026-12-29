@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 优化图像加载/缓存并调整 Gamma
 
 ## 掌握 C# 技术：增强您的 .NET 应用程序
@@ -220,11 +215,3 @@ rasterImageForSaving.Save(outputDir + "/AdjustGamma_out.tiff", tiffOptions);
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 按照本指南，您现在可以使用 Aspose.Imaging 在 .NET 应用程序中实现高级图像处理功能。尽情探索并改进您的项目吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

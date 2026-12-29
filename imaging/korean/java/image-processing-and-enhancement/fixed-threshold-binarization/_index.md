@@ -9,12 +9,6 @@ url: /ko/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용한 고정 임계값 이진화 마스터
 
 ## 소개
@@ -134,11 +128,3 @@ A: 이 라이브러리는 리사이징, 크롭, 회전, 필터 적용, 포맷 �
 **마지막 업데이트:** 2026-01-14  
 **테스트 환경:** Aspose.Imaging for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

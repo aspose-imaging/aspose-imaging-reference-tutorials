@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ชื่อเรื่อง: เรียนรู้การแรสเตอร์หน้าด้วย Aspose.Imaging Java: คู่มือฉบับสมบูรณ์สำหรับภาพเวกเตอร์หลายหน้า
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ class SinglePageRasterizationOptionsCreator {
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 ด้วยคู่มือนี้ คุณจะสามารถใช้ Aspose.Imaging Java ในโครงการของคุณได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

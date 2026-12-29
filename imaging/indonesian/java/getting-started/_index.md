@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Tutorial Memulai untuk Pengembang Java
 
 Mulailah perjalanan Anda dengan tutorial Aspose.Imaging penting ini yang memandu Anda melalui penginstalan, konfigurasi lisensi, dan pembuatan aplikasi pemrosesan gambar pertama Anda di Java. Panduan yang mudah dipahami bagi pemula kami menunjukkan cara menyiapkan lingkungan pengembangan Anda, menginisialisasi pustaka Aspose.Imaging, dan melakukan operasi gambar mendasar. Ikuti tutorial ini untuk menguasai dasar-dasar dengan cepat dan mempersiapkan diri untuk tugas pemrosesan gambar yang lebih canggih di aplikasi Java Anda.
@@ -51,11 +46,3 @@ Pelajari cara mengubah ukuran JPG dan membuat file TIFF multi-frame menggunakan 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte a kreslete obrázky BMP pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -157,11 +152,3 @@ Jste připraveni začít vytvářet úžasné obrázky BMP? Implementujte tyto k
 - **Bezplatná zkušební verze:** [Zkušební verze](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

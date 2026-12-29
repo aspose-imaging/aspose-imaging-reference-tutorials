@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Imaging Kullanarak JPEG Görüntülerini Döndürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -177,11 +172,3 @@ Daha fazla bilgi ve daha fazlasını keşfetmek için:
 - **Aspose.Imaging'i indirin**: [Bültenler Sayfası](https://releases.aspose.com/imaging/net/)
 - **Lisanslama Seçeneklerini Satın Alın**: [Şimdi al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**: Deneme seçeneklerine göz atın [İndirmeler Bölümü](https://releases.aspose.com/imaging/net/) veya geçici bir lisans satın alın [Lisans Talep Formu](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

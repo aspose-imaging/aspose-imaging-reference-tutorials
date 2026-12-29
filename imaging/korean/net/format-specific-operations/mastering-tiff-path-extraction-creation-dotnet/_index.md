@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 TIFF 경로 추출 및 생성 마스터하기
 
 ## 소개
@@ -214,11 +209,3 @@ private static VectorPathRecord CreateBezierRecord(PointF point)
 - **다운로드:** [Aspose.Imaging 릴리스](https://releases.aspose.com/imaging/net/)
 - **구입:** [Aspose.Total을 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험:** [.NET용 Aspose.Imaging을 사용해 보세요](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

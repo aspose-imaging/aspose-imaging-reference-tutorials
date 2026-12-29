@@ -50,10 +50,6 @@ url: /th/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการใช้งาน Aspose.Imaging Java: การโหลด, การบันทึก, และการลบภาพ
 
 ## บทนำ
@@ -221,11 +217,3 @@ A: Visit the [Aspose purchase page](https://purchase.aspose.com/buy) to buy a fu
 - [การประมวลผลภาพอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging: โหลด, กรอง, บันทึก](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [บทแนะนำการประมวลผลภาพ Java: JPEG เป็น PNG ด้วย Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [บทแนะนำการประมวลผลภาพ Java - การส่งออกภาพแบบหลายเธรดด้วย Aspose.Imaging สำหรับ Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

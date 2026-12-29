@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل WMF إلى PDF باستخدام Aspose.Imaging لـ .NET: دليل شامل
 
 ## مقدمة
@@ -175,11 +170,3 @@ image.Save(outputDir + "/ConvertWMFToPDF_out.pdf", pdfOptions);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لتحويل ملفات WMF إلى PDF باستخدام Aspose.Imaging لـ .NET بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

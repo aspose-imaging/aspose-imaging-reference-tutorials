@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Implementing .NET SVG Save Feature with Embedded Images Using Aspose.Imaging
 
 ## Introduction
@@ -172,11 +167,3 @@ A5: Yes, you can load and further manipulate the SVG file as needed. Just ensure
 - **Free Trial**: [Start with a Free Trial](https://releases.aspose.com/imaging/net/)
 - **Temporary License**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

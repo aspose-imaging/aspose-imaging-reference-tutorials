@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí Aspose.Imaging v Javě: Načítání a ukládání miniatur JPEG
 
 ## Zavedení
@@ -205,11 +200,3 @@ Jste připraveni začít s implementací? Přejděte na [Dokumentace k Aspose.Im
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 S těmito zdroji jste vybaveni k tomu, abyste ve svých projektech v Javě vytěžili maximum z Aspose.Imaging. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

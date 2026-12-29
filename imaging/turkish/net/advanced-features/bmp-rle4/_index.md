@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te BMP RLE4 Sıkıştırma Eğitimi
 
 Aspose.Imaging for .NET, geliştiricilerin BMP dahil olmak üzere çeşitli görüntü formatlarıyla çalışmasını sağlayan güçlü bir kütüphanedir. Bu eğitimde, BMP RLE4 sıkıştırma tekniğini ve bunun Aspose.Imaging for .NET'te nasıl kullanılacağını inceleyeceğiz. Bu adım adım kılavuz, ortamı ayarlamaktan sıkıştırılmış BMP görüntüleri oluşturmaya ve kaydetmeye kadar BMP RLE4 sıkıştırmasıyla çalışma sürecinde size yol gösterecektir.
@@ -120,11 +114,3 @@ A4: Aspose.Imaging for .NET ile ilgili herhangi bir sorunla karşılaşırsanız
 ### S5: Aspose.Imaging for .NET için geçici lisansı nasıl alabilirim?
 
 A5: Aspose.Imaging for .NET için geçici bir lisans almak için şu adresi ziyaret edebilirsiniz: [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Aspose web sitesinde.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo ajustar el contraste de imágenes DICOM con Aspose.Imaging para .NET: guía paso a paso
 
 ## Introducción
@@ -163,11 +158,3 @@ A5: Por supuesto. Su robusto conjunto de funciones y optimizaciones de rendimien
 - **Apoyo**: [Foro de soporte de Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Con estos recursos y esta guía, estarás bien preparado para empezar a trabajar con imágenes DICOM usando Aspose.Imaging en .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

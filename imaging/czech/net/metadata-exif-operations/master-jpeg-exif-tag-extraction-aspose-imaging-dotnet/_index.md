@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce EXIF tagů z obrázků JPEG pomocí Aspose.Imaging .NET: Komplexní průvodce
 
 ## Zavedení
@@ -184,11 +179,3 @@ Nyní jste zvládli, jak načítat obrázky JPEG a extrahovat jejich EXIF tagy p
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/imaging/net/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

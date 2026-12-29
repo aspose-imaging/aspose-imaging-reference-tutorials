@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zaimplementować rysowanie linii i kształtów w Javie za pomocą Aspose.Imaging
 
 ## Wstęp
@@ -244,11 +239,3 @@ Nauczyłeś się, jak korzystać z biblioteki Aspose.Imaging do rysowania linii,
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Teraz, gdy masz kompleksowy przewodnik po implementacji funkcji rysowania za pomocą Aspose.Imaging dla Java, zacznij eksperymentować i integrować te techniki w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

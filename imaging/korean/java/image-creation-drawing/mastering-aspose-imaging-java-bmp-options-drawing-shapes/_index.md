@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 활용한 이미지 처리 마스터링: BMP 옵션 구성 및 도형 그리기
 
 ## 소개
@@ -217,11 +212,3 @@ A: 물론입니다. 고해상도 BMP 파일을 포함한 다양한 이미지 형
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 이제 이러한 지식을 갖추었으니, Java 애플리케이션에서 이러한 기능을 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

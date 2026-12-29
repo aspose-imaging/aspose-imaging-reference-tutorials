@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή εικόνων DICOM με το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ A4: Απολύτως! Το Aspose.Imaging για .NET απευθύνεται σ�
 ### Ε5: Υπάρχουν επιλογές αδειοδότησης για το Aspose.Imaging για .NET;
 
 A5: Ναι, μπορείτε να εξερευνήσετε επιλογές αδειοδότησης, συμπεριλαμβανομένης μιας δωρεάν δοκιμής και αγοράς, στο [Σελίδα αγοράς Aspose.Imaging](https://purchase.aspose.com/buy) και [προσωρινές άδειες](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

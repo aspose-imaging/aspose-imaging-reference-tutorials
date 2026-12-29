@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 中的 JPEG2000 影像處理
 
 ## 介紹
@@ -185,12 +180,3 @@ using (Image image = Image.Load(Path.Combine(dataDir, "inputFile.jp2"),
 - **文件:** 詳細指南請見 [Aspose 文檔](https://reference.aspose.com/imaging/net/)
 - **下載庫：** 造訪最新版本 [Aspose 版本](https://releases.aspose.com/imaging/net/)
 - **購買許可證：** 商業用途，請訪問 [Aspose 購買頁面](https://purchase.aspose.com/product/aspose-imaging-for-net) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

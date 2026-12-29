@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके WMF छवियों को कैसे क्रॉप करें: एक व्यापक गाइड
 
 ## परिचय
@@ -148,11 +143,3 @@ Aspose.Imaging के साथ काम करते समय, इन प्�
 - **अस्थायी लाइसेंस:** मूल्यांकन प्रयोजनों के लिए अस्थायी लाइसेंस प्राप्त करें [खरीदें Aspose](https://purchase.aspose.com/temporary-license/)
 
 इस व्यापक गाइड का पालन करके, अब आप अपने .NET अनुप्रयोगों में WMF छवियों को कुशलतापूर्वक संभालने में सक्षम हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

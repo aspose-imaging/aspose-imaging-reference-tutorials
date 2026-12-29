@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter intervalo de páginas DJVU em imagens separadas no Aspose.Imaging para .NET
 
 Se você procura uma biblioteca .NET poderosa para lidar com tarefas de conversão e manipulação de imagens, o Aspose.Imaging para .NET é a escolha perfeita. Neste tutorial, guiaremos você pelo processo de conversão de um conjunto de páginas DJVU em imagens separadas usando o Aspose.Imaging. Você encontrará instruções passo a passo e trechos de código para ajudar você a realizar essa tarefa.
@@ -116,11 +110,3 @@ R4: O Aspose.Imaging for .NET suporta uma ampla variedade de formatos de imagem,
 ### P5: Posso obter suporte e assistência se tiver problemas?
 
 R5: Sim, você pode buscar ajuda e se conectar com a comunidade no [Fórum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

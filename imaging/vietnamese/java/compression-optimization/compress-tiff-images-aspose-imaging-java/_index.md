@@ -13,11 +13,6 @@ url: /vi/java/compression-optimization/compress-tiff-images-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn: Nén ảnh TIFF bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -198,11 +193,3 @@ Khi làm việc với ảnh lớn, hãy nhớ những mẹo sau để duy trì h
 **Cập nhật lần cuối:** 2026-03-20  
 **Kiểm thử với:** Aspose.Imaging 25.5 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

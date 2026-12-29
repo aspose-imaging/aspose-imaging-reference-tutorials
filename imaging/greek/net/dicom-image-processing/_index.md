@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία εικόνας DICOM με Aspose.Imaging για .NET
-
 
 Είστε πρόθυμοι να κατακτήσετε την τέχνη της επεξεργασίας εικόνων DICOM με το Aspose.Imaging για .NET; Μην ψάχνετε άλλο! Σε αυτήν τη σειρά εκπαιδευτικών σεμιναρίων, θα σας καθοδηγήσουμε σε διάφορες τεχνικές για να βελτιώσετε και να χειριστείτε ιατρικές εικόνες με ευκολία. Είτε είστε επαγγελματίας υγείας, προγραμματιστής ή απλώς ένας περίεργος μαθητής, αυτά τα εκπαιδευτικά σεμινάρια θα σας εξοπλίσουν με τις γνώσεις και τις δεξιότητες για να αξιοποιήσετε στο έπακρο το Aspose.Imaging για .NET.
 
@@ -116,11 +109,3 @@
 Μάθετε πώς να κάνετε διαβάθμιση του γκρι σε εικόνες DICOM με το Aspose.Imaging για .NET, μια ισχυρή βιβλιοθήκη επεξεργασίας εικόνας.
 ### [Υποστήριξη αποθήκευσης ετικετών XMP στο Aspose.Imaging για .NET](./support-storing-xmp-tags/)
 Μάθετε πώς να προσθέτετε μεταδεδομένα XMP σε εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging για .NET. Βελτιστοποιήστε τη διαχείριση και την οργάνωση εικόνων με αυτόν τον οδηγό βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

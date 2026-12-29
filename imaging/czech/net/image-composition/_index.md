@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompozice obrazu s Aspose.Imaging pro .NET
-
 
 Jste připraveni vydat se na kreativní cestu, kde zvládnete umění kompozice obrázků? V tomto článku se ponoříme do světa tutoriálů o kompozici obrázků a zaměříme se na to, jak kombinovat obrázky v Aspose.Imaging pro .NET. Po prostudování této příručky budete mít znalosti a dovednosti potřebné k provádění kompozice obrázků jako profesionál.
 
@@ -57,11 +50,3 @@ Naučte se kombinovat obrázky v Aspose.Imaging pro .NET. Podrobný návod k vý
 ## Závěr
 
 Kompozice obrazu je podmanivá a cenná dovednost a Aspose.Imaging pro .NET tento proces zjednodušuje a zpřístupňuje jej jak začátečníkům, tak profesionálům. Začněte svou cestu k tomu, abyste se stali mistrem kompozice obrazu, a sledujte, jak vaše kreativní projekty ožívají. Ať už pracujete na webdesignu, digitálním umění nebo fotografii, možnosti s Aspose.Imaging jsou nekonečné.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

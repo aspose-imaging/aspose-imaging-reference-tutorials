@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Image Manipulation: Använda Aspose.Imaging Java för att rotera och lägga till vattenstämplar
 
 ## Introduktion
@@ -261,11 +256,3 @@ A5: Överväg att bearbeta stora bilder i mindre bitar och utnyttja Aspose.Imagi
 - **Supportforum:** [Aspose.Imaging-stöd](https://forum.aspose.com/c/imaging/14)
 
 Vi hoppas att den här handledningen har utrustat dig med de färdigheter som krävs för att förbättra dina bildbehandlingsuppgifter med Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

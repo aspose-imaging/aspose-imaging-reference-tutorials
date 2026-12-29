@@ -47,10 +47,6 @@ url: /zh-hant/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging 在 Java 中設定背景顏色
 
 ## 簡介
@@ -304,10 +300,3 @@ A: 在套用背景顏色前，設定 `image.getGraphics().setSmoothingMode(Smoot
 - [Java 圖像操作：使用 Aspose.Imaging 繪製圖形](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [在 Java 中使用 Aspose.Imaging 載入與儲存圖像為 PDF：完整指南](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [精通 Aspose.Imaging for Java 的圖像處理：載入、儲存與去除背景](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

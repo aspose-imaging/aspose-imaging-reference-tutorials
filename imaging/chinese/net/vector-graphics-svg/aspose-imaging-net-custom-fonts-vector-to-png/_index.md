@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET：使用自定义字体将矢量图形转换为 PNG
 
 ## 介绍
@@ -213,11 +208,3 @@ Aspose.Imaging for .NET 功能多样，适用于多种工作流程。以下是�
 
 **5. 如果我导出的 PNG 文件显得模糊或像素化，该怎么办？**
 - 增加分辨率设置 `PngOptions` 以提高图像清晰度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

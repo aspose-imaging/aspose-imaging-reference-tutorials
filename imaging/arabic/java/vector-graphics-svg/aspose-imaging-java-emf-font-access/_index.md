@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging في Java: تحميل ملفات التعريف والوصول إلى بيانات الخطوط
 
 ## مقدمة
@@ -240,11 +235,3 @@ A5: على الرغم من أن عمليات Aspose.Imaging ليست آمنة ل
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك مع Aspose.Imaging for Java اليوم واكتشف الإمكانات الكاملة لمعالجة الصور في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 實作映像載入和調整大小
 
 ## 介紹
@@ -179,11 +174,3 @@ A5：當然。它的設計使其能夠輕鬆與其他庫整合和使用。
 - **支援**： [社群論壇](https://forum.aspose.com/c/imaging/14)
 
 有了這份全面的指南，您現在就能熟練如何使用 Aspose.Imaging 在 Java 中載入和調整圖像大小。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a manipulação de imagens em Java com Aspose.Imaging: Desenhando elipses usando opções BMP
 
 ## Introdução
@@ -194,11 +189,3 @@ Como próximos passos, considere explorar outras funções de desenho fornecidas
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ao utilizar o Aspose.Imaging, você pode aprimorar seus aplicativos Java com recursos robustos de manipulação de imagens. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

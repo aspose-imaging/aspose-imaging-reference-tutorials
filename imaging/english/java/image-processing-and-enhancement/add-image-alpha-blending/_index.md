@@ -8,12 +8,6 @@ url: /java/image-processing-and-enhancement/add-image-alpha-blending/
 date: 2026-01-09
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Blend PNG Images with Aspose.Imaging for Java
 
 Blending PNG files is a common task when you need to create composite graphics, watermarks, or dynamic UI elements. In this tutorial you’ll learn **how to blend PNG** images using Aspose.Imaging for Java, complete with overlay image with opacity control. We’ll walk through each step, from setting up the environment to saving the final blended picture, so you can start creating professional‑looking visuals right away.
@@ -148,11 +142,3 @@ Blending PNG images with Aspose.Imaging for Java is straightforward and highly c
 **Last Updated:** 2026-01-09  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

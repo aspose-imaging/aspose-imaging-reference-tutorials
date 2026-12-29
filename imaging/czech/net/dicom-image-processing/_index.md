@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování obrazu DICOM pomocí Aspose.Imaging pro .NET
-
 
 Toužíte zvládnout umění zpracování obrazu DICOM s Aspose.Imaging pro .NET? Už nehledejte! V této sérii tutoriálů vás provedeme různými technikami pro snadné vylepšování a manipulaci s lékařskými snímky. Ať už jste zdravotnický pracovník, vývojář nebo jen zvědavý student, tyto tutoriály vás vybaví znalostmi a dovednostmi, abyste mohli Aspose.Imaging pro .NET co nejlépe využívat.
 
@@ -116,11 +109,3 @@ Naučte se, jak exportovat obrázky do formátu DICOM v .NET pomocí Aspose.Imag
 Naučte se, jak provádět úpravu stupňů šedi na obrázcích DICOM pomocí Aspose.Imaging pro .NET, výkonné knihovny pro zpracování obrazu.
 ### [Podpora ukládání XMP tagů v Aspose.Imaging pro .NET](./support-storing-xmp-tags/)
 Naučte se, jak přidat metadata XMP k obrázkům DICOM pomocí Aspose.Imaging pro .NET. Optimalizujte správu a organizaci obrázků pomocí tohoto podrobného návodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

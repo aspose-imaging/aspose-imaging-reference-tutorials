@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a manipulação de imagens em .NET: usando Aspose.Imaging para arquivos BMP
 
 ## Introdução
@@ -230,11 +225,3 @@ Explore recursos adicionais do Aspose.Imaging ou integre-o com outras biblioteca
    - Aspose.Imaging suporta vários formatos; consulte [Documentação do Aspose](https://reference.aspose.com/imaging/net/) para métodos específicos.
 4. **A compressão RLE4 é adequada para imagens de alta resolução?**  
    - É mais adequado para imagens com paletas de cores limitadas, como ícones ou diagramas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

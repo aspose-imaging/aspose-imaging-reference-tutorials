@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Điều chỉnh độ sáng hình ảnh bằng Aspose.Imaging cho .NET
 
 **Giới thiệu**
@@ -175,11 +170,3 @@ A: Mặc dù khả thi về mặt kỹ thuật, việc điều chỉnh quá mứ
 - **Diễn đàn hỗ trợ**: [Cộng đồng Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn này sẽ đóng vai trò là nguồn tài nguyên toàn diện để thành thạo việc điều chỉnh độ sáng bằng Aspose.Imaging cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

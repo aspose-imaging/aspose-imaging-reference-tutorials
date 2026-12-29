@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a manipulação de imagens em Java com Aspose.Imaging: Carregar e salvar quadros TIFF como JPEG
 
 ### Introdução
@@ -255,11 +250,3 @@ Explore mais recursos do Aspose.Imaging mergulhando em seu [documentação](http
 - **Download:** Obtenha a versão mais recente em [Lançamentos do Aspose.Imaging](https://releases.aspose.com/imaging/java/).
 - **Compra e teste:** Acesse as opções de compra ou comece com um teste gratuito em [Página de compra da Aspose](https://purchase.aspose.com/buy) e [Teste grátis](https://releases.aspose.com/imaging/java/).
 - **Apoiar:** Para perguntas, visite o [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

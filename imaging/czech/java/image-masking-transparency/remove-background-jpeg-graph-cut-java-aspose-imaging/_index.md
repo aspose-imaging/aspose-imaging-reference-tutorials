@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte manipulaci s obrázky v Javě s Aspose.Imaging: Odstranění pozadí pomocí Graph Cut
 
 Vítejte v tomto komplexním průvodci, který vám pomůže zvládnout manipulaci s obrázky pomocí výkonné knihovny Aspose.Imaging v Javě. Pokud jste někdy měli potíže s ručním odstraňováním pozadí nebo hledali automatizovanější způsob zpracování obrázků, je tento tutoriál určen právě vám. Ponoříme se do využití automatických maskovacích funkcí knihovny Aspose.Imaging s algoritmem Graph Cut pro bezproblémové odstranění pozadí z vašich obrázků.
@@ -215,11 +210,3 @@ Chcete-li si dále vylepšit dovednosti, zvažte prozkoumání dalších funkcí
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Začněte svou cestu s Aspose.Imaging ještě dnes a odemkněte plný potenciál zpracování obrazu v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

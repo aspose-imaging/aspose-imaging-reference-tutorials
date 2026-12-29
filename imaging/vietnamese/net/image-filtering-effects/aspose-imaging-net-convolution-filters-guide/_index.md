@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Bộ lọc Tích chập với Aspose.Imaging .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -224,11 +219,3 @@ Bằng cách làm theo hướng dẫn này, bạn có thể triển khai hiệu 
 - Thử nghiệm với nhiều hạt nhân và kết hợp bộ lọc khác nhau để xem hiệu ứng của chúng trên hình ảnh.
 - Tích hợp các kỹ thuật lọc này vào các dự án hoặc ứng dụng lớn hơn khi cần chỉnh sửa hình ảnh.
 - Khám phá các tính năng khác của Aspose.Imaging, chẳng hạn như chuyển đổi hình ảnh và chỉnh sửa siêu dữ liệu, để nâng cao hơn nữa bộ công cụ của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

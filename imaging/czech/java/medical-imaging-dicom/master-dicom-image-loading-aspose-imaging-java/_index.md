@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí načítání obrázků DICOM pomocí Aspose.Imaging v Javě: Komplexní tutoriál
 
 ## Zavedení
@@ -171,11 +166,3 @@ A5: Můžete požádat o pomoc od [Fórum pro zobrazování Aspose](https://foru
 - **Žádost o dočasnou licenci:** Požádejte o dočasnou licenci k otestování všech funkcí na adrese [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni pro práci s obrázky DICOM ve vašich Java aplikacích pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

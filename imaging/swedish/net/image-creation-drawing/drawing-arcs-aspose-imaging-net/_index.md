@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra konsten att rita bågar med Aspose.Imaging i .NET
 
 ## Introduktion
@@ -184,11 +179,3 @@ När du blir mer bekväm med Aspose.Imaging kan du överväga att utforska andra
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Vi hoppas att den här guiden hjälper dig på din resa med Aspose.Imaging för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

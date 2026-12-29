@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images .NET : chargement et récupération des dates de modification avec Aspose.Imaging
 
 ## Introduction
@@ -136,11 +131,3 @@ R : Aspose.Imaging prend en charge les opérations par lots via des boucles et 
 - **Forum d'assistance**: [Posez vos questions ici](https://forum.aspose.com/c/imaging/14)
 
 Commencez à utiliser Aspose.Imaging dès aujourd’hui pour améliorer vos applications .NET avec des capacités de traitement d’image robustes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

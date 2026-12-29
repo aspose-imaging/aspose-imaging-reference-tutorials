@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binärisierung mit Bradleys adaptivem Schwellenwert auf DICOM-Bildern in Aspose.Imaging für .NET
 
 Möchten Sie Bradleys adaptiven Schwellenwert mit Aspose.Imaging für .NET auf ein DICOM-Bild anwenden? In diesem umfassenden Tutorial führen wir Sie Schritt für Schritt durch den Prozess. Am Ende dieser Anleitung können Sie DICOM-Bilder effizient binarisieren. Wir behandeln alles von den Voraussetzungen über den Import von Namespaces bis hin zur Aufteilung jedes Beispiels in mehrere Schritte.
@@ -32,7 +26,6 @@ Bereiten Sie das DICOM-Bild vor, das Sie binärisieren möchten. Der Dateipfad z
 ## Namespaces importieren
 
 In diesem Abschnitt importieren wir die erforderlichen Namespaces für die Arbeit mit Aspose.Imaging für .NET. Dieser Schritt ist wichtig, um alle Funktionen für Ihren Code verfügbar zu machen.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Ja, Sie können auf eine kostenlose Testversion zugreifen [Hier](https://rel
 ### F5: Wie erhalte ich Support für Aspose.Imaging für .NET?
 
 A5: Sie können der Aspose-Community beitreten und Unterstützung von anderen Entwicklern erhalten auf der [Aspose Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binärisera DICOM-bilder med Bradleys adaptiva tröskelvärde med Aspose.Imaging .NET
 
 ## Introduktion
@@ -170,11 +165,3 @@ A5: Även om den är effektiv, passar den bäst för bilder där lokala kontrast
 - **Stöd**För eventuella frågor, besök [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din resa med Aspose.Imaging för .NET och lås upp nya möjligheter inom medicinsk avbildning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

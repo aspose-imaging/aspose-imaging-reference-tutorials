@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh trong .NET với Aspose.Imaging: Tải và áp dụng làm mịn
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý hiệu quả các định dạng hình ảnh đa dạng là điều cần thiết đối với các nhà phát triển trong nhiều ngành như thiết kế đồ họa, xuất bản và phát triển phần mềm. Hướng dẫn này trình bày cách tải nhiều loại hình ảnh khác nhau và áp dụng các kỹ thuật làm mịn bằng Aspose.Imaging cho .NET.
@@ -172,11 +167,3 @@ Bằng cách thành thạo các kỹ thuật này, bạn có thể hợp lý hó
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tận dụng sức mạnh của Aspose.Imaging cho .NET trong các tác vụ xử lý hình ảnh của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET によるシームレスな透明度制御のための手動画像マスクの総合ガイド
 
 ## 導入
@@ -175,11 +170,3 @@ Aspose.Imaging の機能をさらに詳しく調べるには、ドキュメン�
 - **ドキュメント**： [Aspose.Imaging .NET ドキュメント](https://reference.aspose.com/imaging/net/)
 - **ダウンロード**： [Aspose.Imaging リリース](https://releases.aspose.com/imaging/net/)
 - **購入**： [ライセンスを購入する](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o tratamento de imagens em .NET com Aspose.Imaging: Guia de carregamento e salvamento
 
 ## Introdução
@@ -173,11 +168,3 @@ Com este tutorial, você aprendeu os fundamentos do carregamento e salvamento de
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia, você estará preparado para lidar com o processamento de imagens .NET com confiança usando o Aspose.Imaging para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

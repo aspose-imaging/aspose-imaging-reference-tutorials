@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 中的影像處理：載入 TIFF 幀並將其儲存為 JPEG
 
 ### 介紹
@@ -255,11 +250,3 @@ Aspose.Imaging 的功能遠不止於簡單的圖像轉換。以下是一些實�
 - **下載：** 取得最新版本 [Aspose.Imaging 發布](https://releases。aspose.com/imaging/java/).
 - **購買和試用：** 造訪購買選項或開始免費試用 [Aspose 購買頁面](https://purchase.aspose.com/buy) 和 [免費試用](https://releases。aspose.com/imaging/java/).
 - **支持：** 如有疑問，請訪問 [Aspose 論壇](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

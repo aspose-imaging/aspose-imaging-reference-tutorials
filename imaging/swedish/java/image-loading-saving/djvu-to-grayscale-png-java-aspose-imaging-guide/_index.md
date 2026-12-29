@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra DjVu-bildkonvertering i Java: En guide till att använda Aspose.Imaging
 
 ## Introduktion
@@ -209,11 +204,3 @@ A5: Besök [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) för hj�
 - **Köpa:** Köp en licens för fullständig åtkomst och support [här](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Börja med en gratis provperiod för att testa funktioner [här](https://releases.aspose.com/imaging/java/).
 - **Tillfällig licens:** Skaffa en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

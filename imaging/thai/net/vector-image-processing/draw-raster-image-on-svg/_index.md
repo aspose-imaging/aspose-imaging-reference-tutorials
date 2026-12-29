@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดภาพแรสเตอร์บน SVG ใน Aspose.Imaging สำหรับ .NET
-
 
 ในโลกของการเขียนโปรแกรม .NET Aspose.Imaging เป็นไลบรารีที่เชื่อถือได้และใช้งานได้หลากหลายสำหรับจัดการงานต่างๆ ที่เกี่ยวข้องกับรูปภาพ ความสามารถที่น่าสนใจอย่างหนึ่งที่ Aspose.Imaging มอบให้คือความสามารถในการวาดภาพแรสเตอร์บนแคนวาส SVG ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการวาดภาพแรสเตอร์บน SVG โดยใช้ Aspose.Imaging สำหรับ .NET
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### ฉันจะรับใบอนุญาตชั่วคราวสำหรับ Aspose.Imaging สำหรับ .NET ได้อย่างไร
    คุณสามารถรับใบอนุญาตชั่วคราวได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

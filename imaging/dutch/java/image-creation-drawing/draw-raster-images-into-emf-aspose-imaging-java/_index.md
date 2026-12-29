@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe rasterafbeeldingen in EMF te tekenen met Aspose.Imaging voor Java
 
 ## Invoering
@@ -217,11 +212,3 @@ Klaar om toe te passen wat je hebt geleerd? Probeer deze technieken eens in je v
 - **Ondersteuningsforum**: [Aspose.Imaging-ondersteuning](https://forum.aspose.com/c/imaging/14) 
 
 Begin vandaag nog met Aspose.Imaging voor Java en ontgrendel nieuwe mogelijkheden op het gebied van beeldverwerking!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

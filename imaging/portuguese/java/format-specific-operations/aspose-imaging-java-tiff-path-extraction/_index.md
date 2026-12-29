@@ -76,10 +76,6 @@ url: /pt/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar caminho de recorte em TIFF com Aspose.Imaging para Java
 
 Neste guia abrangente, você aprenderá **como criar um caminho de recorte** em um arquivo TIFF e como extrair caminhos existentes usando Aspose.Imaging para Java. Ao final, você poderá converter imagens TIFF em arquivos PSD totalmente editáveis, tornando-os prontos para o Photoshop ou qualquer editor que suporte vetores.
@@ -281,11 +277,3 @@ A: Formas complexas podem precisar de ajuste manual após a criação; a API lid
 - [Converter imagem para PSD com Aspose.Imaging para Java – Guia passo a passo](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Como converter TIFF para GraphicsPath com Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Carregar e salvar imagens TIFF eficientemente em Java com Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

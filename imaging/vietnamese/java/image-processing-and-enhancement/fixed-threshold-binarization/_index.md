@@ -9,12 +9,6 @@ url: /vi/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thành đỗnh nhị phân ngưỡng cố định với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -139,11 +133,3 @@ Nếu gặp bất kỳ vấn đề nào, hãy thoải mái yêu cầu trợ giú
 **Cập nhật lần cuối:** 2026-01-14  
 **Kiểm tra với:** Aspose.Imaging for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสั่นภาพแบบ DICOM ทำได้ง่ายด้วย Aspose.Imaging สำหรับ .NET
 
 Dithering เป็นเทคนิคการประมวลผลภาพพื้นฐานที่ใช้เพื่อลดจำนวนสีในภาพโดยยังคงคุณภาพของภาพไว้ ในคู่มือทีละขั้นตอนนี้ เราจะสำรวจวิธีการทำ Dithering บนภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET ไลบรารีอันทรงพลังนี้มีคุณสมบัติมากมายสำหรับการจัดการและประมวลผลภาพ ทำให้เป็นตัวเลือกที่ยอดเยี่ยมสำหรับนักพัฒนาที่ทำงานกับภาพทางการแพทย์ 
@@ -100,11 +94,3 @@ A4: ทางเลือกอื่นๆ สำหรับ Aspose.Imaging �
 ### คำถามที่ 5: ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Imaging สำหรับ .NET ได้อย่างไร
 
 A5: คุณสามารถค้นหาความช่วยเหลือและการสนับสนุนได้ที่ [ฟอรั่ม Aspose.Imaging](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

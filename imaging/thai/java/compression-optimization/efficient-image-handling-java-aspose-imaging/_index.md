@@ -13,11 +13,6 @@ url: /th/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลด ปรับขนาด แคช และบันทึกภาพอย่างมีประสิทธิภาพด้วย Aspose.Imaging สำหรับ Java
 
 ## บทนำ
@@ -272,14 +267,6 @@ A: รุ่นทดลองฟรีไม่มีข้อจำกัด�
 - **สนับสนุน**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) 
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณพร้อมที่จะเริ่มผสาน Aspose.Imaging เข้ากับโปรเจกต์ Java ของคุณเพื่อการจัดการภาพที่มีประสิทธิภาพ ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

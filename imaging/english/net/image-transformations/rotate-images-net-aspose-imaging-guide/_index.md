@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rotate Images in .NET Using Aspose.Imaging: A Comprehensive Guide
 
 ## Introduction
@@ -164,11 +159,3 @@ For further reading and assistance:
 - **Support**: Visit the [Aspose Forum](https://forum.aspose.com/c/imaging/14) for help and community discussions.
 
 By mastering these techniques, you’ll be well-equipped to tackle a wide range of image processing tasks with confidence. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

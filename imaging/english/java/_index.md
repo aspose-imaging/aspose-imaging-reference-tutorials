@@ -75,10 +75,6 @@ url: /java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Complete Java image processing guide with Aspose.Imaging
 
 ## Transform your java applications with professional image processing
@@ -150,42 +146,42 @@ Aspose.Imaging includes ready‑made filters such as Gaussian blur, Wiener filte
 Our carefully structured learning path takes you from fundamental concepts to advanced enterprise implementations:
 
 ### Foundation & setup
-- [Getting Started]({{< relref "getting-started/_index.md" >}}) - Quick installation, licensing setup, and your first image processing application
-- [Image Loading & Saving]({{< relref "image-loading-saving/_index.md" >}}) - Master efficient file handling, stream processing, and memory optimization techniques
+- [Getting Started](getting-started/) - Quick installation, licensing setup, and your first image processing application
+- [Image Loading & Saving](image-loading-saving/) - Master efficient file handling, stream processing, and memory optimization techniques
 
 ### Core image operations
-- [Image Creation & Drawing]({{< relref "image-creation-drawing/_index.md" >}}) - Generate images programmatically with advanced graphics operations and custom drawing tools
-- [Image Transformations]({{< relref "image-transformations/_index.md" >}}) - Implement precise scaling, rotation, cropping, and perspective corrections
-- [Color & Brightness Adjustments]({{< relref "color-brightness-adjustments/_index.md" >}}) - Professional color management, histogram equalization, and automatic enhancement
+- [Image Creation & Drawing](image-creation-drawing/) - Generate images programmatically with advanced graphics operations and custom drawing tools
+- [Image Transformations](image-transformations/) - Implement precise scaling, rotation, cropping, and perspective corrections
+- [Color & Brightness Adjustments](color-brightness-adjustments/) - Professional color management, histogram equalization, and automatic enhancement
 
 ### Advanced processing techniques
-- [Image Filtering & Effects]({{< relref "image-filtering-effects/_index.md" >}}) - Apply sophisticated filters including Gaussian blur, Wiener filtering, edge detection, and custom convolution kernels
-- [Image Masking & Transparency]({{< relref "image-masking-transparency/_index.md" >}}) - Advanced selection tools, alpha channel manipulation, and complex compositing operations
-- [Compression & Optimization]({{< relref "compression-optimization/_index.md" >}}) - Intelligent compression algorithms that balance file size and quality for optimal performance
+- [Image Filtering & Effects](image-filtering-effects/) - Apply sophisticated filters including Gaussian blur, Wiener filtering, edge detection, and custom convolution kernels
+- [Image Masking & Transparency](image-masking-transparency/) - Advanced selection tools, alpha channel manipulation, and complex compositing operations
+- [Compression & Optimization](compression-optimization/) - Intelligent compression algorithms that balance file size and quality for optimal performance
 
 ### Specialized applications
-- [Medical Imaging (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - Healthcare‑compliant DICOM processing with tag manipulation and standards adherence
-- [Vector Graphics & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - Scalable vector processing, SVG optimization, and vector‑to‑raster conversion
-- [Animation & Multi-frame Images]({{< relref "animation-multi-frame-images/_index.md" >}}) - GIF animation creation, TIFF frame manipulation, and dynamic content generation
+- [Medical Imaging (DICOM)](medical-imaging-dicom/) - Healthcare‑compliant DICOM processing with tag manipulation and standards adherence
+- [Vector Graphics & SVG](vector-graphics-svg/) - Scalable vector processing, SVG optimization, and vector‑to‑raster conversion
+- [Animation & Multi-frame Images](animation-multi-frame-images/) - GIF animation creation, TIFF frame manipulation, and dynamic content generation
 
 ### Format‑specific expertise
-- [Format‑Specific Operations]({{< relref "format-specific-operations/_index.md" >}}) - Optimized handling for JPEG, PNG, TIFF, and other formats with format‑specific feature utilization
-- [Format Conversion & Export]({{< relref "format-conversion-export/_index.md" >}}) - Seamless cross‑format conversion with metadata preservation and quality optimization
-- [Metadata & EXIF Operations]({{< relref "metadata-exif-operations/_index.md" >}}) - Complete metadata management for digital asset workflows
+- [Format‑Specific Operations](format-specific-operations/) - Optimized handling for JPEG, PNG, TIFF, and other formats with format‑specific feature utilization
+- [Format Conversion & Export](format-conversion-export/) - Seamless cross‑format conversion with metadata preservation and quality optimization
+- [Metadata & EXIF Operations](metadata-exif-operations/) - Complete metadata management for digital asset workflows
 
 ### Enterprise solutions
-- [Batch Processing & Multi‑threading]({{< relref "batch-processing-multi-threading/_index.md" >}}) - High‑volume processing workflows with parallel execution and progress monitoring
-- [Memory Management & Performance]({{< relref "memory-management-performance/_index.md" >}}) - JVM optimization strategies for large‑scale image processing applications
-- [Watermarking & Protection]({{< relref "watermarking-protection/_index.md" >}}) - Digital rights management, copyright protection, and brand security implementation
+- [Batch Processing & Multi‑threading](batch-processing-multi-threading/) - High‑volume processing workflows with parallel execution and progress monitoring
+- [Memory Management & Performance](memory-management-performance/) - JVM optimization strategies for large‑scale image processing applications
+- [Watermarking & Protection](watermarking-protection/) - Digital rights management, copyright protection, and brand security implementation
 
 ### Advanced development
-- [Advanced Drawing & Graphics]({{< relref "advanced-drawing-graphics/_index.md" >}}) - Complex graphics programming, custom shapes, and sophisticated rendering techniques
-- [Image Conversion and Optimization]({{< relref "image-conversion-and-optimization/_index.md" >}}) - Intelligent format conversion with automated optimization strategies
-- [Image Processing and Enhancement]({{< relref "image-processing-and-enhancement/_index.md" >}}) - Quality improvement algorithms, noise reduction, and restoration techniques
+- [Advanced Drawing & Graphics](advanced-drawing-graphics/) - Complex graphics programming, custom shapes, and sophisticated rendering techniques
+- [Image Conversion and Optimization](image-conversion-and-optimization/) - Intelligent format conversion with automated optimization strategies
+- [Image Processing and Enhancement](image-processing-and-enhancement/) - Quality improvement algorithms, noise reduction, and restoration techniques
 
 ### Integration & workflows
-- [Document Conversion and Processing]({{< relref "document-conversion-and-processing/_index.md" >}}) - Document imaging workflows for enterprise content management
-- [Metafile and Vector Image Handling]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - Advanced vector format support including WMF, EMF, and custom metafile processing
+- [Document Conversion and Processing](document-conversion-and-processing/) - Document imaging workflows for enterprise content management
+- [Metafile and Vector Image Handling](metafile-and-vector-image-handling/) - Advanced vector format support including WMF, EMF, and custom metafile processing
 
 ## Real‑world applications & use cases
 
@@ -234,11 +230,3 @@ A: A free evaluation license is sufficient for development; a commercial license
 - [Resize JPG & Create TIFF with Aspose.Imaging Java: Complete Guide](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [Efficient Image Manipulation in Java with Aspose.Imaging: A Complete Guide](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [Java Image Processing Tutorial: JPEG to PNG using Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

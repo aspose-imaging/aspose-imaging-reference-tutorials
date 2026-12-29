@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraction des balises EXIF des images JPEG avec Aspose.Imaging .NET : guide complet
 
 ## Introduction
@@ -184,11 +179,3 @@ Vous maîtrisez désormais le chargement d'images JPEG et l'extraction de leurs 
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/imaging/net/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

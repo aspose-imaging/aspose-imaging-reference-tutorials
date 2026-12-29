@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie das Bild-Dithering mit Aspose.Imaging .NET: Konvertieren Sie JPEG in BMP
 
 ## Einführung
@@ -153,11 +148,3 @@ A5: Eine ausführliche Dokumentation finden Sie unter [Aspose.Imaging .NET Dokum
 - **Support-Forum**: [Aspose.Imaging-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Viel Spaß beim Programmieren und Experimentieren mit Aspose.Imaging, um Ihre Bildverarbeitungsanforderungen zu verwirklichen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

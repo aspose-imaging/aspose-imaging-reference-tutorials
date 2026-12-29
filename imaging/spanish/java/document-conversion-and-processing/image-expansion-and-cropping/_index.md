@@ -39,12 +39,6 @@ url: /es/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biblioteca de Manipulación de Imágenes Java – Expandir y Recortar Imágenes con Aspose.Imaging
 
 Manipular imágenes es una necesidad diaria para desarrolladores web, diseñadores y cualquier persona que trabaje con medios digitales. En este tutorial aprenderás **cómo expandir imágenes** y luego recortarlas de manera eficiente con Aspose.Imaging para Java, una destacada **biblioteca de manipulación de imágenes java**. Recorreremos todo el flujo de trabajo: desde cargar la imagen fuente hasta almacenar en caché los datos, definir un rectángulo de recorte y, finalmente, guardar el resultado recortado.
@@ -157,17 +151,8 @@ Explora más experimentando con otras transformaciones como rotación, marcas de
 **Probado con:** Aspose.Imaging for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales Relacionados
 
 - [Procesamiento de Imágenes Java con Aspose.Imaging: Cargar, Almacenar en Caché y Recortar](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Domina el Procesamiento de Imágenes con Aspose.Imaging para Java: Cargar, Guardar y Eliminar Fondos](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Procesamiento de Imágenes en Paralelo en Java con Aspose.Imaging: Multihilo y Manejo por Lotes](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

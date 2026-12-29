@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Konwersja grafiki wektorowej do PNG przy użyciu niestandardowych czcionek
 
 ## Wstęp
@@ -213,11 +208,3 @@ Następne kroki? Spróbuj zintegrować te funkcje z przykładowym projektem lub 
 
 **5. Co zrobić, jeśli wyeksportowane pliki PNG są rozmazane lub pikselowate?**
 - Zwiększ ustawienia rozdzielczości w `PngOptions` aby poprawić przejrzystość obrazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

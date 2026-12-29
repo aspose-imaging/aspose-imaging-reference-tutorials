@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 이미지 처리 최적화: 캐시 설정 및 사용자 지정 GIF 팔레트
 
 ## 소개
@@ -195,11 +190,3 @@ Aspose.Imaging에서 제공하는 더 많은 기능을 살펴보세요. [공식 
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 
 지금 당장 Aspose.Imaging .NET을 마스터하는 여정을 시작하고 이미지 처리의 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

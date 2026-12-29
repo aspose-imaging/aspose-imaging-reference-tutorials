@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ukládání rastrových obrázků ve formátu TIFF pomocí Aspose.Imaging .NET s kompresí AdobeDeflate
 
 ## Zavedení
@@ -171,11 +166,3 @@ Jste připraveni tyto techniky implementovat? Zkuste je aplikovat na své projek
 - **Bezplatná zkušební verze:** [Vyzkoušejte to hned](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Ptejte se](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

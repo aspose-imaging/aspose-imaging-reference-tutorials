@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Imaging 从 Java 中的 SVG 文件中提取图像
 
 您是否希望使用 Java 高效地管理和提取 SVG 文件中嵌入的图像？本指南将引导您充分利用 Aspose.Imaging for Java 的强大功能，这是一个专为图像处理任务而设计的强大库。通过学习本教程，您将学习如何无缝加载 SVG 文件、提取其中嵌入的光栅图像、单独保存它们以及之后清理临时文件。
@@ -253,11 +248,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 在您的 Java 项目中实现这些功能，解锁新功能，并使用 Aspose.Imaging 简化图像处理工作流程。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

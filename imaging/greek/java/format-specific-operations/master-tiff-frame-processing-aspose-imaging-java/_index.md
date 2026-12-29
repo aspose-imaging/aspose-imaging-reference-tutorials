@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Επεξεργασία εικόνας με Aspose.Imaging Java: Φόρτωση και αποθήκευση πλαισίων TIFF ως PNG
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 - **Υποστήριξη**Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε σήμερα το ταξίδι σας για να τελειοποιήσετε το Aspose.Imaging σε Java και μεταμορφώστε τον τρόπο που χειρίζεστε τις εργασίες επεξεργασίας εικόνας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

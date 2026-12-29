@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justering av DICOM-bildkontrast med Aspose.Imaging för .NET
 
 Inom medicinsk bildbehandling är exakt kontroll över bildkvaliteten av största vikt. Aspose.Imaging för .NET erbjuder en kraftfull lösning för att enkelt manipulera DICOM-bilder. I den här steg-för-steg-handledningen guidar vi dig genom processen att justera kontrasten på en DICOM-bild med hjälp av Aspose.Imaging för .NET. Denna handledning är utformad för dig som vill förbättra synligheten av medicinska bilder för diagnostiska eller forskningsändamål. 
@@ -120,11 +114,3 @@ A4: Ja, Aspose.Imaging för .NET erbjuder ett brett utbud av bildmanipuleringsfu
 ### F5: Kan jag använda Aspose.Imaging för .NET för icke-medicinsk bildbehandling?
 
 A5: Absolut! Även om Aspose.Imaging är mångsidigt för medicinsk bildbehandling, kan det även användas för allmänna bildmanipulationsuppgifter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

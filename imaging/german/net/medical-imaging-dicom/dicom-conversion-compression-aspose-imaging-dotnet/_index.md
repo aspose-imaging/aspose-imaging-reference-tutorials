@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassender Leitfaden zur DICOM-Konvertierung mit Komprimierungsoptionen unter Verwendung von Aspose.Imaging .NET
 
 ## Einführung
@@ -208,11 +203,3 @@ Die nächsten Schritte könnten die Erkundung erweiterter Funktionen von Aspose.
 ## FAQ-Bereich
 1. **Kann ich Aspose.Imaging kostenlos nutzen?**
    - Ja, Sie können mit einem [kostenlose Testversion](https://purchase.aspose.com/temporary-license/), sodass Sie die Funktionen vor dem Kauf testen können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

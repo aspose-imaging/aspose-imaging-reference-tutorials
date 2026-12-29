@@ -65,10 +65,6 @@ url: /id/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai pemrosesan gambar dengan Aspose.Imaging Java: memantau kemajuan pemuatan dan penyimpanan
 
 ## Pendahuluan
@@ -277,10 +273,3 @@ Sekarang Anda memiliki semua yang diperlukan untuk memantau progres pemuatan dan
 - [Pantau Progres Konversi Gambar dengan Aspose.Imaging untuk Java](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Optimasi Gambar Java dengan Aspose.Imaging: Muat, Ubah Ukuran, Cache, Simpan](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging untuk Java: Teknik Pemrosesan Gambar Tingkat Lanjut](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

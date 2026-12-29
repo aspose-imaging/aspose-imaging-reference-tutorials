@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging 和 Lanczos 方法在 Java 中調整圖像大小
 
 ## 介紹
@@ -190,11 +185,3 @@ Lanczos 重採樣在各種情況下都有用：
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 利用 Aspose.Imaging for Java 和強大的 Lanczos 重採樣方法，滿懷信心地踏上您的影像處理之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

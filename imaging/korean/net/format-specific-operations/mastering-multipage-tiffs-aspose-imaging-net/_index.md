@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 이미지 처리 마스터링: 다중 페이지 TIFF 파일 만들기
 
 ## 소개
@@ -161,11 +156,3 @@ Aspose.Imaging의 다른 기능, 예를 들어 이미지 변환이나 고급 편
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 종합 가이드는 Aspose.Imaging for .NET을 프로젝트에서 효과적으로 사용하는 데 필요한 지식을 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

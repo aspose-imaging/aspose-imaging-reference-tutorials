@@ -9,12 +9,6 @@ url: /vi/java/metafile-and-vector-image-handling/odg-file-format-support/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi ODG sang PNG & PDF với Aspose.Imaging cho Java
 
 Trong lĩnh vực chuyển đổi tài liệu, Aspose.Imaging cho Java nổi bật như một công cụ mạnh mẽ cho phép bạn dễ dàng **chuyển đổi các tệp ODG (OpenDocument Graphics) sang định dạng PNG và PDF**. Dù bạn đang xây dựng một dịch vụ xử lý hàng loạt, một tiện ích desktop, hay một API web, việc học cách **convert odg to png** nhanh chóng sẽ tiết kiệm thời gian và giảm nhu cầu sử dụng các công cụ bên ngoài. Hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình, từng bước một, để bạn có thể bắt đầu chuyển đổi các tệp ODG ngay lập tức.
@@ -157,11 +151,3 @@ Bằng cách thực hiện các bước trên, bạn đã có một cách đáng
 **Last Updated:** 2026-01-24  
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

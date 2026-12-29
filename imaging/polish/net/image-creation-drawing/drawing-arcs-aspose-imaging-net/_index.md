@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie sztuki rysowania łuków za pomocą Aspose.Imaging w .NET
 
 ## Wstęp
@@ -184,11 +179,3 @@ Gdy poczujesz się bardziej komfortowo z Aspose.Imaging, rozważ eksplorację in
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci w Twojej podróży z Aspose.Imaging dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

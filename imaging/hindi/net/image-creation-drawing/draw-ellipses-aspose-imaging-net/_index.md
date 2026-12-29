@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके छवियों पर दीर्घवृत्त कैसे बनाएं
 
 ## परिचय
@@ -164,11 +159,3 @@ Aspose.Imaging for .NET का उपयोग करते समय इष्�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 अपने अगले प्रोजेक्ट में इन तकनीकों को लागू करने का प्रयास करें और देखें कि कैसे Aspose.Imaging for .NET आपकी छवि प्रसंस्करण क्षमताओं को बढ़ा सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

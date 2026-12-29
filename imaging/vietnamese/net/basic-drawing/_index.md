@@ -10,12 +10,6 @@ url: /vi/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ Cơ Bản với Aspose.Imaging cho .NET
 
 Nếu bạn từng ngạc nhiên trước vẻ đẹp của đồ họa kỹ thuật số và tự hỏi làm thế nào để tạo ra chúng, bạn đang ở đúng nơi. **Trong hướng dẫn này bạn sẽ học cách tạo ellipse với Aspose.Imaging cho .NET** đồng thời nắm vững các primitive vẽ cơ bản khác. Aspose.Imaging cho .NET mở ra một thế giới khả năng, cho phép bạn khai thác sự sáng tạo thông qua việc vẽ. Dù bạn là nhà phát triển dày dặn kinh nghiệm hay mới bắt đầu khám phá thế giới đồ họa .NET, những hướng dẫn từng bước này sẽ làm cho quá trình trở nên dễ dàng và thú vị.
@@ -86,11 +80,3 @@ A: Kiểm tra các sub‑tutorial chi tiết được liệt kê ở trên hoặ
 **Cập nhật lần cuối:** 2026-02-09  
 **Kiểm tra với:** Aspose.Imaging cho .NET (bản phát hành mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

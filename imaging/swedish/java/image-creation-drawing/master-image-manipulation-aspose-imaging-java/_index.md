@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildmanipulation i Java med Aspose.Imaging
 
 **Introduktion**
@@ -210,11 +205,3 @@ Grattis! Du har lärt dig hur man laddar, manipulerar och sparar bilder med Aspo
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Börja implementera dessa kraftfulla bildmanipuleringstekniker i dina Java-projekt idag med Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

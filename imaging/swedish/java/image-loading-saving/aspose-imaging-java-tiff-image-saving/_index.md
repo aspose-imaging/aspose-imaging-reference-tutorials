@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Laddar och sparar en TIFF-bild med originalalternativ i Aspose.Imaging för Java
 
 ## Introduktion
@@ -178,11 +173,3 @@ Utforska andra funktioner i Aspose.Imaging eller integrera det i dina befintliga
 - **Stöd**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
 Den här guiden syftar till att ge dig allt som behövs för att börja arbeta effektivt med TIFF-bilder i Java med Aspose.Imaging. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

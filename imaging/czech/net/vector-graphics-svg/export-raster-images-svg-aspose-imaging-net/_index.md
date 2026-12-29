@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod rastrových obrázků do SVG pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -170,11 +165,3 @@ Jste připraveni implementovat? Začněte s převodem obrázků ještě dnes!
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 S tímto komplexním průvodcem jste připraveni začít používat Aspose.Imaging pro .NET ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

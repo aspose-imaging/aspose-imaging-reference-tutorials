@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging 在 .NET 中应用旋转文本水印
 
 ## 介绍
@@ -162,11 +157,3 @@ image.Save(outputDir);
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 尝试执行这些步骤，看看 Aspose.Imaging 如何简化您的图像处理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

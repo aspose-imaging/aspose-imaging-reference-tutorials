@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Φόρτωση και περικοπή εικόνων WMF χρησιμοποιώντας το Aspose.Imaging για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -189,11 +184,3 @@ using (WmfImage image = (WmfImage)Image.Load(dataDir + "File.wmf"))
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη απεικόνισης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Imaging σήμερα και ξεκλειδώστε όλες τις δυνατότητες της επεξεργασίας εικόνας σε .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

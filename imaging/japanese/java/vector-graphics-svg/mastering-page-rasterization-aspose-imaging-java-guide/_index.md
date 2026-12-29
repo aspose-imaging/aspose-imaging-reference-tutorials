@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # タイトル: Aspose.Imaging Java によるページ ラスタライズの習得: ベクター マルチページ イメージの完全ガイド
 
 ## 導入
@@ -213,11 +208,3 @@ Aspose.Imaging Java を使ったラスタライズオプションの作成方法
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このガイドを読めば、Aspose.Imaging Java をプロジェクトで効果的に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

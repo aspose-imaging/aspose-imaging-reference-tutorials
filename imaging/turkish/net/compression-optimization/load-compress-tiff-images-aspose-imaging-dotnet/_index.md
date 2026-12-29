@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak TIFF Görüntüleri Nasıl Yüklenir ve Sıkıştırılır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -166,11 +161,3 @@ A5: Evet, Aspose.Imaging JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere
 - **Ücretsiz Deneme**: Özellikleri şuradan indirerek deneyin: [Sürümler](https://releases.aspose.com/imaging/net/).
 - **Geçici Lisans**: Geçici lisans talebinde bulunun [Aspose Lisanslama](https://purchase.aspose.com/temporary-license/).
 - **Destek ve Topluluk**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

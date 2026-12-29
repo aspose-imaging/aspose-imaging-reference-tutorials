@@ -49,11 +49,6 @@ url: /pt/java/format-specific-operations/aspose-imaging-java-bmpoptions-configur
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criar Imagem BMP Java com Aspose.Imaging BmpOptions
 
 ## Introdução
@@ -248,12 +243,3 @@ R: Converta o PNG para um BMP de 32 bits; o canal alfa é preservado, permitin
 - [Como Criar Imagens BMP com Aspose.Imaging para Java: Um Guia Completo](/imaging/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/)
 - [Guia Abrangente: Aspose.Imaging Java para Processamento e Exportação de Imagens](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Processamento Eficiente de Imagens PNG com Aspose.Imaging para Java - Guia Passo a Passo](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

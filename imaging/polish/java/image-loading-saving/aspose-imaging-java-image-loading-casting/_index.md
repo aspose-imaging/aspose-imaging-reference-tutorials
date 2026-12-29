@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie ładowania i przesyłania obrazów za pomocą Aspose.Imaging dla Java
 
 ## Wstęp
@@ -170,11 +165,3 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach. Aby uzyskać w
 - **Wsparcie**:Uzyskaj pomoc poprzez [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Wykorzystując Aspose.Imaging dla Java, jesteś wyposażony w możliwość obsługi złożonych zadań przetwarzania obrazu z łatwością i wydajnością. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

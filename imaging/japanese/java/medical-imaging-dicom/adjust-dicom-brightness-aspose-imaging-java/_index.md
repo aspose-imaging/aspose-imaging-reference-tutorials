@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 画像処理をマスターする: Aspose.Imaging for Java で DICOM の明るさを調整する
 
 ## 導入
@@ -186,11 +181,3 @@ Aspose.Imaging for Javaを使用してDICOM画像の明るさを調整する方�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java のパワーを活用して、画像処理タスクを簡単かつ正確に向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

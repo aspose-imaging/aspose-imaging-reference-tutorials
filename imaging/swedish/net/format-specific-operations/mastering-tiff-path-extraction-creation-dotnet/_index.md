@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra TIFF-sökvägsextraktion och skapande med .NET med hjälp av Aspose.Imaging
 
 ## Introduktion
@@ -214,11 +209,3 @@ Försök att implementera den här lösningen i ditt nästa projekt för att se 
 - **Ladda ner:** [Aspose.Imaging-utgåvor](https://releases.aspose.com/imaging/net/)
 - **Köpa:** [Köp Aspose.Total](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Prova Aspose.Imaging för .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

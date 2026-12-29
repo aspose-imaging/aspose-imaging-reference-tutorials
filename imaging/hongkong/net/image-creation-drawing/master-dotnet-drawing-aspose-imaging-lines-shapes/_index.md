@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 繪圖：線條和形狀
 
 ## 介紹
@@ -258,11 +253,3 @@ using (EmfImage image = graphics.EndRecording())
 - 探索 Aspose.Imaging 提供的全部功能。
 - 考慮將這些繪圖功能整合到您現有的專案中。
 - 分享您的創作或尋求開發者社群的回饋以提高您的技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging.NET을 사용하여 컬러 이미지에 가우스 위너 필터를 적용하는 방법
 
 ## 소개
@@ -161,11 +156,3 @@ A: 그 [Aspose 문서](https://reference.aspose.com/imaging/net/) 광범위한 �
 - **지원 포럼:** [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 다음 자료를 살펴보고 이미지 처리 프로젝트에 대한 이해를 높이고 더욱 향상된 기능을 경험해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

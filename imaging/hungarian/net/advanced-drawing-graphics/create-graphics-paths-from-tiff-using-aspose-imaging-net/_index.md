@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre és manipulálhatunk grafikus útvonalakat TIFF képekből az Aspose.Imaging .NET használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ V: Míg más könyvtárak is léteznek, az Aspose.Imaging átfogó funkciókész
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Indulj el az utazásodra még ma az Aspose.Imaging for .NET segítségével, és tárd fel a képfeldolgozás új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

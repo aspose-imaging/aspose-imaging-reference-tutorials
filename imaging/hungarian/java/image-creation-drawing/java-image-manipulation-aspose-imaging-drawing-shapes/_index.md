@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmanipuláció elsajátítása Aspose.Imaging Java segítségével: Átfogó útmutató az alakzatok rajzolásához
 
 ## Bevezetés
@@ -240,11 +235,3 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a készségeket a sa
 ---
 
 Ezzel az átfogó útmutatóval készen állsz arra, hogy profi módon rajzolj és manipulálj képeket az Aspose.Imaging for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

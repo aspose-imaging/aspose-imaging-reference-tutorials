@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: แปลงกราฟิกเวกเตอร์เป็น PNG โดยใช้แบบอักษรที่กำหนดเอง
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ Aspose.Imaging สำหรับ .NET มีความยืดหยุ่�
 
 **5. ฉันควรทำอย่างไรหากไฟล์ PNG ที่ฉันส่งออกไปปรากฏเป็นภาพเบลอหรือเป็นพิกเซล?**
 - เพิ่มการตั้งค่าความละเอียดใน `PngOptions` เพื่อเพิ่มความคมชัดของภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

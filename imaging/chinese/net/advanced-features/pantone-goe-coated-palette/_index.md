@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 掌握 Pantone Goe 涂层调色板
 
 您准备好使用 Aspose.Imaging for .NET 探索绚丽的色彩世界了吗？在本分步教程中，我们将探索如何使用 Aspose.Imaging 处理 Pantone Goe Coated Palette。这个强大的库为您提供了轻松处理和创建图像所需的工具。 
@@ -100,11 +94,3 @@ A4：您可以购买 Aspose.Imaging for .NET 的许可证，网址为 [购买 As
 ### Q5：我可以在哪里获得支持或提出问题？
 
 A5：您可以访问 Aspose.Imaging for .NET 社区论坛 [Aspose.Imaging 支持](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

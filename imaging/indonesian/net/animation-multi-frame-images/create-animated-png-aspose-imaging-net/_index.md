@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat PNG Animasi (APNG) dari Gambar Tunggal Menggunakan Aspose.Imaging untuk .NET
 
 Membuat visual dinamis dari gambar statis dapat menyempurnakan proyek Anda, terutama saat Anda membutuhkan animasi tanpa beban file video. Panduan lengkap ini akan memandu Anda membuat PNG animasi (APNG) dari satu gambar menggunakan Aspose.Imaging for .NET.
@@ -175,11 +170,3 @@ Anda kini telah mempelajari cara membuat APNG dari satu gambar menggunakan Aspos
 - **Mendukung**: Bergabunglah dalam diskusi atau ajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Mulailah perjalanan Anda untuk membuat animasi menawan dengan Aspose.Imaging untuk .NET, yang meningkatkan keterampilan teknis dan hasil proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

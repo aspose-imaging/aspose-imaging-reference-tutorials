@@ -51,10 +51,6 @@ url: /ru/java/format-specific-operations/efficient-emf-image-management-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение управления ресурсами в Java с Aspose.Imaging: эффективная работа с EMF‑изображениями
 
 ## Введение
@@ -226,14 +222,6 @@ EMF‑файлы хранят векторные команды, которые 
 **Тестировано с:** Aspose.Imaging 24.10 for Java  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
-
 ```text
 // Direct answer (40‑70 words):
 Load the EMF using `new EmfImage("input.emf")`, execute your processing logic inside the `try` block, and place `image.dispose()` inside `finally`. This guarantees that native buffers are released regardless of success or failure, keeping memory consumption low for batch operations or long‑running services.
@@ -244,11 +232,3 @@ Load the EMF using `new EmfImage("input.emf")`, execute your processing logic in
 - [Java Vector Graphics and SVG Processing Tutorials for Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Java Memory Management and Performance Optimization Tutorials for Aspose.Imaging](/imaging/java/memory-management-performance/)
 - [Convert EMF to PDF with Aspose.Imaging Java - Step-by-Step Guide](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

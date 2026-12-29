@@ -10,12 +10,6 @@ url: /nl/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meesterschap in Lijntekeningen met Aspose.Imaging voor .NET
 
 Als je **create image aspose.imaging** wilt maken en verbluffende, nauwkeurige lijnen wilt toevoegen in je .NET‑applicatie, is Aspose.Imaging voor .NET een krachtig hulpmiddel dat je hierbij kan helpen. In deze tutorial lopen we je stap voor stap door het proces van het tekenen van lijnen met Aspose.Imaging voor .NET. Deze stap‑voor‑stap gids behandelt alles, van het instellen van de benodigde namespaces tot het maken van prachtige afbeeldingen met lijnen.
@@ -148,14 +142,6 @@ A: Ja, je kunt Aspose.Imaging voor .NET uitproberen door de gratis proefversie t
 Lijnen tekenen met Aspose.Imaging voor .NET is een eenvoudig proces, zoals gedemonstreerd in deze stap‑voor‑stap gids. Door deze stappen te volgen, kun je **create image aspose.imaging**‑objecten maken, nauwkeurige lijnen tekenen en ze aanpassen aan je specifieke eisen.
 
 Als je vragen hebt of tegen uitdagingen aanloopt, kun je hulp zoeken op het [Aspose.Imaging‑forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

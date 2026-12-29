@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG kép betöltése és mentése az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -193,11 +188,3 @@ Készen állsz a kezdésre? Alkalmazd ezeket a technikákat a következő projek
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Indulj el az Aspose.Imaging utadra még ma, és tárd fel a képfeldolgozás új lehetőségeit .NET alkalmazásokhoz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

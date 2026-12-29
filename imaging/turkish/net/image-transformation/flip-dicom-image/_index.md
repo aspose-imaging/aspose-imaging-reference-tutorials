@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM Görüntülerini Aspose.Imaging for .NET ile Çevirin
 
 ## giriiş
@@ -107,11 +101,3 @@ C4: Evet, Aspose.Imaging for .NET'in ücretsiz deneme sürümünü şu adresten 
 
 ### S5: Aspose.Imaging for .NET başka hangi görüntü düzenleme özelliklerini sunuyor?
 A5: Aspose.Imaging for .NET, yeniden boyutlandırma, kırpma, filtreleme ve çok daha fazlası dahil olmak üzere çok çeşitli özellikler sunar. Kitaplığın tüm yeteneklerini belgelerde keşfedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

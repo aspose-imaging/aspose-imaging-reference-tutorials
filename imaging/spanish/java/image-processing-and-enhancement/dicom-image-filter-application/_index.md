@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrado de imágenes DICOM con Aspose.Imaging para Java
 
 A medida que avanza el campo de la imagenología médica, la capacidad de procesar imágenes DICOM (Imagen Digital y Comunicaciones en Medicina) se vuelve cada vez más crucial. Las imágenes DICOM contienen abundante información médica, pero a veces requieren mejoras y filtros para optimizar su calidad o extraer características específicas. En esta guía completa, le guiaremos a través del proceso de aplicación de filtros a imágenes DICOM con Aspose.Imaging para Java. Esta potente biblioteca ofrece una amplia gama de funciones para el procesamiento y la manipulación de imágenes, lo que la convierte en una herramienta invaluable para profesionales de la salud, investigadores y desarrolladores.
@@ -117,11 +111,3 @@ A4: Sí, Aspose.Imaging para Java ofrece una amplia gama de filtros y opciones p
 ### Q5: ¿Dónde puedo obtener soporte para Aspose.Imaging para Java?
 
 A5: Puedes visitar el foro de la comunidad Aspose.Imaging [aquí](https://forum.aspose.com/) para hacer preguntas, buscar ayuda y participar en la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

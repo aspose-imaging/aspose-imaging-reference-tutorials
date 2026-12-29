@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tải hình ảnh DICOM bằng Aspose.Imaging Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ A5: Bạn có thể tìm kiếm sự giúp đỡ từ [Diễn đàn hình ảnh 
 - **Yêu cầu cấp giấy phép tạm thời:** Nộp đơn xin cấp giấy phép tạm thời để đánh giá tất cả các tính năng tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị tốt để xử lý hình ảnh DICOM trong các ứng dụng Java của mình bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

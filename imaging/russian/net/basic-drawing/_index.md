@@ -10,12 +10,6 @@ url: /ru/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Базовое рисование с Aspose.Imaging для .NET
 
 Если вы когда‑нибудь восхищались красотой цифровой графики и задавались вопросом, как её создавать, вы попали в нужное место. **В этом руководстве вы узнаете, как создать эллипс с помощью Aspose.Imaging for .NET** одновременно осваивая другие основные примитивы рисования. Aspose.Imaging for .NET открывает мир возможностей, позволяя вам раскрыть свою креативность через рисование. Независимо от того, являетесь ли вы опытным разработчиком или только делаете первые шаги в мире графики .NET, эти пошаговые руководства сделают процесс простым и приятным.
@@ -86,11 +80,3 @@ A: Посмотрите подробные под‑уроки, перечисл
 **Последнее обновление:** 2026-02-09  
 **Тестировано с:** Aspose.Imaging for .NET (latest release)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

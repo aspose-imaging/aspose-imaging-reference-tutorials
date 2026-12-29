@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений с помощью Aspose.Imaging Java: преобразование WMF в PNG
 
 В сегодняшнюю цифровую эпоху управление и преобразование форматов изображений является общей необходимостью для разработчиков, работающих над мультимедийными приложениями или обрабатывающих документооборот. Необходимость преобразования изображений Windows Metafile (WMF) в формат Portable Network Graphics (PNG) может возникнуть из-за желания более широкой совместимости, лучшего сжатия или просто потому, что файлы PNG больше подходят для использования в Интернете из-за своей природы без потерь.
@@ -196,11 +191,3 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/input.wmf")) {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Начните свое путешествие с Aspose.Imaging Java сегодня и измените свой подход к задачам обработки изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

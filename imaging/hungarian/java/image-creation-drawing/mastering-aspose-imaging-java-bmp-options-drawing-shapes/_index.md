@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Aspose.Imaging Java segítségével: BMP-beállítások konfigurálása és alakzatok rajzolása
 
 ## Bevezetés
@@ -217,11 +212,3 @@ V: Teljesen. Hatékonyan kezeli a különféle képformátumokat, beleértve a n
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Most, hogy felvértezve ezzel a tudással, próbáld meg implementálni ezeket a funkciókat a Java alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

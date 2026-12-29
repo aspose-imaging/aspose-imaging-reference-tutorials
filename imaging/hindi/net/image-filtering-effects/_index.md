@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के लिए .NET छवि फ़िल्टरिंग और प्रभाव ट्यूटोरियल
 
 हमारे Aspose.Imaging .NET फ़िल्टरिंग ट्यूटोरियल के साथ पेशेवर छवि प्रभाव लागू करना सीखें। ये विस्तृत गाइड विभिन्न फ़िल्टर प्रकारों को लागू करने, धुंधलापन और शार्पनिंग प्रभाव लागू करने, वीनर और गॉसियन फ़िल्टर के साथ शोर को कम करने और कस्टम छवि संवर्द्धन एल्गोरिदम बनाने का तरीका प्रदर्शित करते हैं। प्रत्येक ट्यूटोरियल में काम करने वाले C# कोड उदाहरण शामिल हैं जो दिखाते हैं कि उन्नत फ़िल्टरिंग क्षमताओं के साथ नेत्रहीन आश्चर्यजनक छवियां कैसे बनाई जाती हैं जो आपके .NET छवि प्रसंस्करण अनुप्रयोगों को बढ़ाती हैं।
@@ -45,11 +40,3 @@ Aspose.Imaging for .NET का उपयोग करके DICOM छविय�
 - [Aspose.Imaging फ़ोरम](https://forum.aspose.com/c/imaging)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

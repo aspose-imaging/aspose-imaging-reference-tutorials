@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek konvertálása szürkeárnyalatos formátumra az Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Részletesebb információkért és forrásokért tekintse meg az alábbiakat:
 - **Ingyenes próbaverzió:** [Próbálja ki az Aspose.Imaging ingyenes próbaverzióját](https://releases.aspose.com/imaging/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Képalkotó Fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

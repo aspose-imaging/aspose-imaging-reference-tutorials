@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # BMP képek létrehozása az Aspose.Imaging segítségével Java-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -242,11 +237,3 @@ A következő lépések közé tartozik az Aspose.Imaging további funkcióinak 
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével szilárd alapot kaphatsz az Aspose.Imaging használatához Java projektekben, hogy hatékonyan hozhass létre és kezelhess BMP képeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

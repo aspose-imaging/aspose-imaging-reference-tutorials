@@ -53,11 +53,6 @@ url: /zh-hant/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何匯出 TIFF – 在 Java 中載入與匯出 DjVu 頁面使用 Aspose.Imaging
 
 ## 簡介
@@ -229,17 +224,8 @@ DjvuImage 是代表記憶體中 DjVu 檔案的頂層物件。要讀取 DjVu 文�
 **測試環境：** Aspose.Imaging 25.5 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Imaging for Java 建立多頁 TIFF：完整指南](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [使用 Aspose.Imaging for Java 將 DjVu 轉換為 PDF – 步驟說明](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [使用 Aspose.Imaging 在 Java 中將 DJVU 轉換為 BMP：步驟說明](/imaging/java/format-conversion-export/export-djvu-pages-bmp-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

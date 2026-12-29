@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية رسم الصور النقطية في EMF باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -217,11 +212,3 @@ try (EmfImage emfMetafileImage = emfRecorderGraphics.endRecording()) {
 - **منتدى الدعم**: [دعم Aspose.Imaging](https://forum.aspose.com/c/imaging/14) 
 
 ابدأ رحلتك مع Aspose.Imaging for Java اليوم واكتشف إمكانات جديدة في معالجة الصور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

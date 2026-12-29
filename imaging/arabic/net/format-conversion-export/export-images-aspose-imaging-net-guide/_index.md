@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لتصدير الصور باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -208,11 +203,3 @@ A3: نعم، يوفر Aspose.Imaging تحكمًا تفصيليًا في إعدا
 
 **س5: كيف يمكنني إصلاح المشكلات الشائعة مع Aspose.Imaging؟**
 أ5: تحقق من [منتدى الدعم](https://forum.aspose.com/c/imaging/14) للحصول على حلول للمشاكل الشائعة والتشاور على نطاق واسع [التوثيق](https://reference.aspose.com/imaging/net/) للإرشاد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

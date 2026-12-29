@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh với Aspose.Imaging Java: Tải và nhị phân hóa PNG
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ A5: Xử lý hình ảnh theo trình tự và quản lý bộ nhớ hiệu quả
 - **Ủng hộ:** [Diễn đàn cộng đồng](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể nâng cao hơn nữa sự hiểu biết và ứng dụng của mình về Aspose.Imaging cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

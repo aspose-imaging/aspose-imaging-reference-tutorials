@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений в .NET с помощью Aspose.Imaging: загрузка и применение сглаживания
 
 В сегодняшнюю цифровую эпоху эффективное управление различными форматами изображений имеет важное значение для разработчиков в таких отраслях, как графический дизайн, издательское дело и разработка программного обеспечения. В этом руководстве показано, как загружать различные типы изображений и применять методы сглаживания с помощью Aspose.Imaging для .NET.
@@ -172,11 +167,3 @@ foreach (string fileName in files)
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию возможностей Aspose.Imaging для .NET в задачах обработки изображений. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET mesterképzés DjVu képfeldolgozáshoz
 
 ## Bevezetés
@@ -200,11 +195,3 @@ V: Igen, integrálható ASP.NET alkalmazásokba és más szerveroldali keretrend
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Reméljük, hogy ez az útmutató segít abban, hogy az Aspose.Imaging segítségével a lehető legjobban kihasználd a DjVu képfeldolgozási igényeidet .NET-ben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /vi/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Watermark – Đánh Dấu Nước Hình Ảnh Chéo (Java)
 
 Nếu bạn đang muốn **how to add watermark** cho ảnh của mình với hướng chéo thời trang, Aspose.Imaging for Java giúp việc này trở nên dễ dàng. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn cách thêm watermark dạng văn bản quay 45 độ vào ảnh JPG (hoặc bất kỳ định dạng nào được hỗ trợ). Bạn không cần phải là chuyên gia Java – mỗi khối đều được giải thích bằng ngôn ngữ đơn giản để bạn có thể sao chép kết quả trong vài phút.
@@ -169,11 +163,3 @@ Khi bạn mở `AddDiagonalWatermarkToImage_out.jpg` bạn sẽ thấy văn bả
 **Cập nhật lần cuối:** 2026-01-09  
 **Kiểm tra với:** Aspose.Imaging for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

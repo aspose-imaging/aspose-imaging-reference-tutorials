@@ -83,10 +83,6 @@ url: /cs/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit gif z rámců pomocí Aspose.Imaging pro Java
 
 ## Úvod
@@ -264,10 +260,3 @@ Po zvládnutí výše uvedených kroků můžete nyní **vytvořit gif z rámců
 - [Jak vytvořit animovaný gif pomocí Aspose.Imaging Java: Ovládání rámců a smyček](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Nahrát PNG v Javě, vytvořit animované PNG pomocí Aspose.Imaging](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [Jak vytvořit vícestránkový TIFF s Aspose.Imaging pro Java – Kompletní průvodce](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

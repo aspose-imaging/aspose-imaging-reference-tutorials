@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по загрузке и сохранению изображений .NET для Aspose.Imaging
 
 Освойте операции с файлами изображений с помощью наших подробных учебных пособий Aspose.Imaging .NET. Эти пошаговые руководства показывают, как загружать изображения из различных источников, сохранять в различных форматах, обрабатывать потоки изображений и внедрять эффективные рабочие процессы обработки файлов. Каждое учебное пособие включает рабочие примеры кода C#, заметки по реализации и передовые методы, которые помогут вам создавать приложения, эффективно управляющие файлами изображений с помощью чистого, поддерживаемого кода.
@@ -105,11 +100,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

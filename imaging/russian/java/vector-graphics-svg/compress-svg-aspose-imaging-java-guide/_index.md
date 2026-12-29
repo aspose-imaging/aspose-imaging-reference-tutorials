@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по сжатию файлов SVG с использованием Aspose.Imaging для Java
 
 ## Введение
@@ -214,11 +209,3 @@ image.save("YOUR_OUTPUT_DIRECTORY" + "/Sample.svgz", svgOptions);
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Используя эти ресурсы, вы сможете глубже изучить возможности Aspose.Imaging и усовершенствовать свои приложения Java с помощью мощных функций обработки изображений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

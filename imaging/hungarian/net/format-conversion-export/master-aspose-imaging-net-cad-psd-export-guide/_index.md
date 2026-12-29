@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: CAD-fájlok PSD-vé konvertálása útmutató
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Ezzel az útmutatóval elsajátítottad a CAD fájlok betöltését és exportá
 - **Vásárlás és ingyenes próbaverzió**Próbaverziók elérése vagy licenc vásárlása a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverziók](https://releases.aspose.com/imaging/net/).
 - **Ideiglenes engedély**: Ideiglenes engedélyt kérek a következőtől: [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Segítség kérése a következőhöz: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,11 +8,6 @@ url: /vi/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đa luồng Aspose.Imaging trong .NET: Xử lý Hàng loạt và Hướng dẫn Đa luồng
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách đa luồng Aspose.Imaging trong .NET** để tăng tốc quy trình xử lý ảnh hàng loạt, giảm áp lực bộ nhớ và tận dụng tối đa các bộ xử lý đa nhân hiện đại. Chúng tôi sẽ đi qua các khái niệm cốt lõi, giải thích lý do xử lý ảnh đa luồng quan trọng, và chỉ dẫn bạn tới các tutorial sẵn sàng sử dụng để minh họa kỹ thuật này trong các dự án thực tế.
@@ -73,11 +68,3 @@ A: Giấy phép tạm thời không áp đặt giới hạn chức năng nào đ
 **Last Updated:** 2026-02-12  
 **Tested With:** Aspose.Imaging 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

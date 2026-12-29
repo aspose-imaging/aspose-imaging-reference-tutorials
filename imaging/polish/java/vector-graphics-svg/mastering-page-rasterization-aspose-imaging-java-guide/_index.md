@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tytuł: Opanowanie rasteryzacji stron za pomocą Aspose.Imaging Java: Kompletny przewodnik po obrazach wektorowych wielostronicowych
 
 ## Wstęp
@@ -213,11 +208,3 @@ Gotowy, aby przenieść swoje projekty obrazowania na wyższy poziom? Spróbuj w
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony, aby skutecznie wykorzystać Aspose.Imaging Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

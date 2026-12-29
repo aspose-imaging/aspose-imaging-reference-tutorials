@@ -10,12 +10,6 @@ url: /ru/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Фильтр медианы Java – Применение медианного и фильтра Винера
 
 В мире обработки изображений удаление шума и улучшение качества изображения являются ключевыми задачами. С **median filter java** вы можете эффективно очищать шумные фотографии с помощью Aspose.Imaging for Java. В этом руководстве мы пошагово покажем, как применять медианный и фильтр Винера для подавления шума, чтобы достичь профессионального результата без написания сложного кода.
@@ -121,11 +115,3 @@ Aspose.Imaging for Java — коммерческая библиотека, но 
 **Последнее обновление:** 2026-01-17  
 **Тестировано с:** Aspose.Imaging for Java 24.11  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

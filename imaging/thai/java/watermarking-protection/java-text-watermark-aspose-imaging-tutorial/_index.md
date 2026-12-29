@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างลายน้ำข้อความที่มีประสิทธิภาพใน Java โดยใช้ Aspose.Imaging
 
 ## การแนะนำ
@@ -246,11 +241,3 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/sample.bmp")) {
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบคุณสมบัติต่างๆ โดยไม่มีข้อจำกัด
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวเพื่อการเข้าถึงแบบเต็มรูปแบบในช่วงระยะเวลาประเมินผลของคุณ
 - **สนับสนุน**: เข้าร่วมชุมชนและขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

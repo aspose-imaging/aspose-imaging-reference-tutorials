@@ -14,11 +14,6 @@ url: /ru/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как использовать Aspose.Imaging для конвертации PNG в PDF в Java: Полное руководство
 
 ## Введение
@@ -216,11 +211,3 @@ try (PngImage pngImage = (PngImage) Image.load("YOUR_DOCUMENT_DIRECTORY/aspose_l
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.Imaging 25.5 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

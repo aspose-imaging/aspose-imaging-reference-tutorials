@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbinarisering med hjälp av Bradley Threshold-algoritmen med Aspose.Imaging för Java
 
 ## Introduktion
@@ -201,11 +196,3 @@ A5: Överväg att optimera din Java-miljö för minneshantering och utforska alt
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra dina bildbehandlingsprojekt med Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

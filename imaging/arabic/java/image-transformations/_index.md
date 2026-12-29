@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تحويل الصور بلغة جافا لـ Aspose.Imaging
 
 تقدم دروسنا التعليمية لتحويل الصور إرشادات مفصلة للتعامل مع هندسة الصور وأبعادها باستخدام جافا. اتبع هذه الأدلة العملية لتتعلم كيفية تغيير حجم الصور بشكل متناسب، وقص مناطق محددة، وتدوير الصور بزوايا دقيقة، وتنفيذ تحويلات هندسية معقدة. تتضمن هذه الدروس أمثلة برمجية كاملة بلغة جافا لعمليات التحويل الشائعة، مما يساعدك على بناء تطبيقات تتحكم بدقة في مظهر الصورة وأبعادها.
@@ -81,11 +76,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

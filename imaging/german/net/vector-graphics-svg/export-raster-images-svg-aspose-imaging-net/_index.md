@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie Rasterbilder mit Aspose.Imaging für .NET in SVG
 
 ## Einführung
@@ -170,11 +165,3 @@ Bereit zur Umsetzung? Beginnen Sie noch heute mit der Konvertierung Ihrer Bilder
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um Aspose.Imaging für .NET in Ihren Projekten einzusetzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

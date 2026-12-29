@@ -12,11 +12,6 @@ url: /zh-hant/java/format-conversion-export/convert-images-to-dxf-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 將圖像轉換為 DXF 的方法
 
 ## 簡介
@@ -219,10 +214,3 @@ A: 除了前述屬性外，`DxfOptions` 還提供更多設定，請參考官方�
 **作者：** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

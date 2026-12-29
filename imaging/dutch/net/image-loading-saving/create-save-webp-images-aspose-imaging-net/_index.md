@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een WebP-afbeelding maken en opslaan met Aspose.Imaging .NET
 
 ## Invoering
@@ -191,11 +186,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze technieken van
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog met Aspose.Imaging en ontgrendel het volledige potentieel van beeldverwerking in .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

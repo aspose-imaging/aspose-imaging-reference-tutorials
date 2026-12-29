@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM छवियों को घुमाएँ
 
 ## परिचय
@@ -102,11 +96,3 @@ A4: बिल्कुल! Aspose.Imaging for .NET सभी कौशल स्
 ### प्रश्न 5: क्या .NET के लिए Aspose.Imaging हेतु लाइसेंसिंग विकल्प हैं?
 
 A5: हां, आप नि:शुल्क परीक्षण और खरीदारी सहित लाइसेंसिंग विकल्पों का पता लगा सकते हैं। [Aspose.Imaging खरीद पृष्ठ](https://purchase.aspose.com/buy) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

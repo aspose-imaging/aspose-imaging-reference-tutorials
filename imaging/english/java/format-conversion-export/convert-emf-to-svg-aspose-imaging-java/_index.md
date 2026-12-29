@@ -12,11 +12,6 @@ keywords:
 - format conversion export
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert EMF to SVG with Aspose.Imaging for Java
 
 ## Introduction
@@ -209,11 +204,3 @@ A: Verify file paths, ensure the correct library version, and consult the Aspose
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.Imaging for Java 25.5  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

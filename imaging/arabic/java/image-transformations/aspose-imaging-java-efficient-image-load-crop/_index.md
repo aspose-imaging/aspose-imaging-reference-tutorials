@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging في Java: تحميل الصور وقصها بكفاءة
 
 هل ترغب في تبسيط مهام معالجة الصور في جافا؟ يوفر Aspose.Imaging Java ميزات فعّالة تساعدك على تحميل الصور وتخزينها مؤقتًا وقصها بكفاءة. سيرشدك هذا البرنامج التعليمي إلى كيفية تطبيق هذه الوظائف باستخدام Aspose.Imaging لجافا، مما يُحسّن الأداء وسير العمل.
@@ -195,11 +190,3 @@ rasterImage.save(outputPath, new JpegOptions(), destRect);
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للتقييم من خلال [صفحة الشراء](https://purchase.aspose.com/temporary-license/).
 
 ابدأ بتطبيق هذه الميزات اليوم واستمتع بإمكانيات معالجة صور مُحسّنة في تطبيقات جافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

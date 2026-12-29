@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по метаданным изображений .NET и EXIF с Aspose.Imaging
 
 Наши руководства по метаданным и EXIF предоставляют исчерпывающее руководство по управлению информацией об изображениях с помощью Aspose.Imaging в .NET. Эти подробные руководства демонстрируют, как читать и записывать данные EXIF, управлять метаданными XMP, обрабатывать информацию об эскизах и реализовывать сохранение метаданных во время обработки изображений. Каждое руководство включает полные примеры кода C# для распространенных сценариев метаданных, помогая вам создавать надежные приложения, которые сохраняют критически важную информацию об изображениях во время рабочих процессов обработки.
@@ -48,11 +43,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và xoay hình ảnh DICOM bằng Aspose.Imaging cho Java
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách sử dụng **Aspose.Imaging cho Java** để tải, xoay và lưu hình ảnh DICOM hiệu quả. Cho dù bạn mới làm quen với hình ảnh y tế hay muốn cải thiện các dự án hiện tại của mình, hướng dẫn này sẽ trang bị cho bạn các kỹ năng cần thiết để thao tác các tệp DICOM một cách dễ dàng.
@@ -187,11 +182,3 @@ A5: Kiểm tra lại mã của bạn để tìm lỗi cú pháp và đảm bảo
 - **Ủng hộ**: Tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tự tin xử lý việc xoay hình ảnh DICOM trong Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

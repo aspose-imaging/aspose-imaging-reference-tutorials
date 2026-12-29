@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengolahan dan Peningkatan Citra
 
 ## Perkenalan 
@@ -124,11 +118,3 @@ Pelajari cara menyesuaikan kecerahan gambar menggunakan Aspose.Imaging untuk Jav
 Pelajari cara menerapkan filter pada gambar DICOM menggunakan Aspose.Imaging untuk Java. Sempurnakan pencitraan medis dengan mudah.
 ### [Binarisasi Gambar](./bradleys-adaptive-threshold-binarization/)
 Pelajari binerisasi gambar dengan Aspose.Imaging untuk Java. Ubah gambar DICOM dengan mudah. Jelajahi panduan langkah demi langkah dengan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

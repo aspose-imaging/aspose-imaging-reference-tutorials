@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการภาพ DICOM แบบไดนามิกด้วย Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -220,11 +215,3 @@ image.Save(path);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 คู่มือนี้ควรช่วยคุณเริ่มต้นการวาดและจัดการภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET ซึ่งจะสร้างรากฐานสำหรับการสร้างแอปพลิเคชันการประมวลผลภาพที่ซับซ้อนมากขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

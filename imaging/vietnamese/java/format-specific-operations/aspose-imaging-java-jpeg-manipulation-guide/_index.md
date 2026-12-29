@@ -77,11 +77,6 @@ url: /vi/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo jpeg với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -246,17 +241,8 @@ A: Chắc chắn. Lớp `ExifData` cho phép bạn đọc và ghi các thẻ EXI
 **Kiểm thử với:** Aspose.Imaging 24.10 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Xử lý JPEG hiệu quả trong Java với Aspose.Imaging: Tải, Lưu và Tối ưu hoá](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Hướng dẫn toàn diện xử lý ảnh Java với Aspose.Imaging cho Java](/imaging/java/)
 - [Thành thạo thao tác ảnh trong Java với Aspose.Imaging: Hướng dẫn chi tiết](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

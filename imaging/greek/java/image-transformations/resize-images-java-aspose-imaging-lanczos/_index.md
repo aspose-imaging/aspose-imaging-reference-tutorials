@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε το μέγεθος εικόνων σε Java χρησιμοποιώντας το Aspose.Imaging και τη μέθοδο Lanczos
 
 ## Εισαγωγή
@@ -190,11 +185,3 @@ image.save(outDir);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας στην επεξεργασία εικόνων με σιγουριά αξιοποιώντας το Aspose.Imaging για Java και την ισχυρή μέθοδο αναδειγματοληψίας Lanczos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

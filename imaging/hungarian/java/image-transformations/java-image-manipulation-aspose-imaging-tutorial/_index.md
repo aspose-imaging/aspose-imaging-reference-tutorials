@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmanipuláció elsajátítása Java nyelven az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -216,11 +211,3 @@ Készen állsz arra, hogy a tanultakat a gyakorlatban is alkalmazd? Próbáld ki
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Indulj el az utazásra az Aspose.Imaging for Java segítségével, és hozd ki a képmanipuláció teljes potenciálját alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Tải và Xoay Hình ảnh với Aspose.Imaging cho Java: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm
 - **Ủng hộ:** Tham gia cộng đồng và nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể kết hợp Aspose.Imaging vào các dự án Java của mình một cách hiệu quả để xử lý việc tải và xoay hình ảnh một cách dễ dàng. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

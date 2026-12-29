@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đồng bộ hóa Thuộc tính gốc trong Hình ảnh với Aspose.Imaging cho Java
 
 Trong lĩnh vực xử lý và thao tác hình ảnh, Aspose.Imaging for Java là một bộ công cụ mạnh mẽ cung cấp cho các nhà phát triển phương tiện để làm việc với nhiều định dạng hình ảnh khác nhau một cách dễ dàng. Một khía cạnh quan trọng của bộ công cụ này là đồng bộ hóa thuộc tính gốc trong hình ảnh. Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá sự phức tạp của việc đồng bộ hóa thuộc tính gốc bằng Aspose.Imaging for Java.
@@ -98,11 +92,3 @@ A4: Bạn có thể truy cập tài liệu [đây](https://reference.aspose.com/
 ### Câu hỏi 5: Làm thế nào tôi có thể nhận được hỗ trợ cho Aspose.Imaging cho Java?
 
 A5: Để được hỗ trợ hoặc thắc mắc, bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

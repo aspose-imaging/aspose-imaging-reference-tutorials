@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging का उपयोग करके EMF कैनवास पर रास्टर छवि कैसे लोड करें और बनाएं
 
 ## परिचय
@@ -194,11 +189,3 @@ try (EmfImage resultImage = graphics.endRecording()) {
 - **सहायता**: https://forum.aspose.com/c/imaging/14
 
 हमें उम्मीद है कि यह गाइड आपको अपनी परियोजनाओं में मददगार लगेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

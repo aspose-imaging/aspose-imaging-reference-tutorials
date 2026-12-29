@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java でモーション ウィーナー フィルターを実装する
 
 ## 導入
@@ -180,11 +175,3 @@ A: 確認してください [Aspose.Imaging ドキュメント](https://referenc
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 この包括的なガイドにより、Motion Wiener Filter を効果的に適用し、Aspose.Imaging を使用した Java ベースの画像処理プロジェクトを強化できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

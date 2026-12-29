@@ -71,10 +71,6 @@ url: /it/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-c
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare la conversione di immagini con Aspose.Imaging Java: convertire immagini in TIFF usando la compressione AdobeDeflate
 
 Nelle moderne catene di lavoro digitali, la compressione **how to apply deflate** durante la conversione di immagini in TIFF è una necessità frequente. Che tu stia archiviando scansioni mediche, preparando grafiche pronte per la stampa o inviando grandi lotti di foto attraverso la rete, TIFF combinato con AdobeDeflate ti offre qualità lossless con un ingombro ridotto. Questo tutorial ti guida attraverso l'intero processo — dall'installazione di Aspose.Imaging per Java al caricamento di un'immagine raster, alla configurazione delle opzioni TIFF e infine al salvataggio del file compresso.
@@ -229,10 +225,3 @@ Esplora questi link per approfondire le tue conoscenze e ottenere il massimo da 
 - [Impara a creare TIFF multi-pagina e GIF animate Java – Tutorial di animazione Aspose.Imaging](/imaging/java/animation-multi-frame-images/)
 - [aspose imaging java – Converti TIFF in frame BMP](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Come convertire TIFF in GraphicsPath con Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

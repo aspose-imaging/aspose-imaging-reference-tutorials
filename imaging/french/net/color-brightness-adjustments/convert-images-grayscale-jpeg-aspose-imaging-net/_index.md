@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir des images au format JPEG en niveaux de gris avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -164,11 +159,3 @@ Prêt à aller plus loin ? Essayez ces techniques dès aujourd'hui !
 - **Essai gratuit :** https://releases.aspose.com/imaging/net/
 - **Licence temporaire :** https://purchase.aspose.com/temporary-license/
 - **Soutien:** https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

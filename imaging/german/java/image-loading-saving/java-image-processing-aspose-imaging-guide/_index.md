@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung in Java meistern: Ein umfassender Leitfaden zur Verwendung von Aspose.Imaging
 
 ## Einführung
@@ -184,11 +179,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Techniken in Ihren eigen
 - **Unterstützung**: [Aspose Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
 Beginnen Sie Ihre Reise in die Bildverarbeitung mit Zuversicht, denn Sie verfügen über die Werkzeuge und das Wissen, um erfolgreich zu sein. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

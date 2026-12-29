@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging Java : charger et améliorer les images DICOM
 
 ## Introduction
@@ -206,11 +201,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la et découvrez comment ell
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Grâce à ce tutoriel, vous êtes désormais équipé pour enrichir vos applications Java avec de puissantes capacités de traitement d'images grâce à Aspose.Imaging. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

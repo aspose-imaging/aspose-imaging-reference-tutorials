@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu: Úprava jasu DICOM pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -186,11 +181,3 @@ Jste připraveni implementovat toto řešení? Ponořte se do kódu hned teď!
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Využijte sílu Aspose.Imaging pro Javu a pozvedněte své úkoly zpracování obrazu s lehkostí a přesností!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

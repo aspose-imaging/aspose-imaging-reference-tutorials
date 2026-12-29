@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用した Progress イベントによる .NET での画像読み込みと保存の習得
 
 ## 導入
@@ -214,11 +209,3 @@ Aspose.Imaging を使用する際のパフォーマンスを最適化するに�
    - これは、形式の変換、編集、メタデータの操作など、さまざまな画像処理タスクのための強力なライブラリです。
 4. **Aspose.Imaging を商用プロジェクトで使用できますか?**
    - はい、ライセンスをご購入後、評価用に一時ライセンスをリクエストできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

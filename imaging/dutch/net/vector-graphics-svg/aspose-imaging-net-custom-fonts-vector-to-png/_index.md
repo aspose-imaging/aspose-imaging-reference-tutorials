@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: vectorafbeeldingen naar PNG converteren met aangepaste lettertypen
 
 ## Invoering
@@ -213,11 +208,3 @@ Volgende stappen? Probeer deze functies te integreren in een voorbeeldproject of
 
 **5. Wat moet ik doen als mijn geëxporteerde PNG-bestanden wazig of gepixeld zijn?**
 - Verhoog de resolutie-instellingen in `PngOptions` om de helderheid van het beeld te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

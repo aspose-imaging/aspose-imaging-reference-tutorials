@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 이미지를 흐리게 만드는 방법
 
 이미지를 흐리게 처리하면 이미지의 미적 매력을 향상시키거나 민감한 정보를 효과적으로 가릴 수 있습니다. 이는 이미지 처리 작업에서 흔히 요구되는 기능입니다. 이 종합 가이드에서는 .NET용 Aspose.Imaging 라이브러리를 사용하여 가우시안 블러 효과를 적용하는 방법을 보여줍니다.
@@ -154,11 +149,3 @@ Aspose.Imaging for .NET을 사용하여 이미지를 흐리게 처리하는 방�
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/imaging/net/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

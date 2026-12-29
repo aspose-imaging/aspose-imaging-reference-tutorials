@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ Java में SVG हैंडलिंग में महारत हासिल करें: लोड करें, सेव करें और एक्सपोर्ट करें
 
 ## परिचय
@@ -285,11 +280,3 @@ Aspose.Imaging Java का लाभ उठाकर, आप आसानी स
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 अपने अनुप्रयोगों में शक्तिशाली छवि प्रसंस्करण क्षमताओं को अनलॉक करने के लिए आज Aspose.Imaging Java के साथ अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Speichern Sie Rasterbilder als TIFF mit Aspose.Imaging .NET mit AdobeDeflate-Komprimierung
 
 ## Einführung
@@ -171,11 +166,3 @@ Bereit, diese Techniken umzusetzen? Probieren Sie sie in Ihren Projekten aus und
 - **Kostenlose Testversion:** [Jetzt testen](https://releases.aspose.com/imaging/net/)
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Fragen stellen](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

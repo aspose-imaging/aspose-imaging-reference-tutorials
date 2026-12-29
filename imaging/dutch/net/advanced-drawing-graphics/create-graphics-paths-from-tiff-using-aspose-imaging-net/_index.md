@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafische paden maken en bewerken vanuit TIFF-afbeeldingen met Aspose.Imaging .NET
 
 ## Invoering
@@ -179,11 +174,3 @@ A: Hoewel er andere bibliotheken bestaan, biedt Aspose.Imaging een uitgebreide s
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog met Aspose.Imaging voor .NET en ontdek nieuwe mogelijkheden op het gebied van beeldverwerking!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

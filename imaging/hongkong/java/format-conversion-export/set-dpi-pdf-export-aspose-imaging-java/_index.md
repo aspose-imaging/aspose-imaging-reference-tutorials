@@ -60,11 +60,6 @@ url: /zh-hant/java/format-conversion-export/set-dpi-pdf-export-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 PDF 匯出中設定 DPI（使用 Aspose.Imaging for Java）
 
 ## 簡介
@@ -215,17 +210,8 @@ A: 重複使用單一 `PdfOptions` 物件、以平行串流處理檔案，並依
 **測試環境：** Aspose.Imaging for Java 25.5  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Java 中使用 Aspose.Imaging 提取與設定 PNG 解析度](/imaging/java/format-specific-operations/master-png-resolution-aspose-imaging-java/)
 - [Aspose.Imaging Java：設定 BMP 選項以達到最佳影像處理](/imaging/java/format-specific-operations/aspose-imaging-java-set-bmp-options/)
 - [java 影像解析度 – 使用 Aspose.Imaging for Java 完成影像解析度對齊](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF képek létrehozása és mentése egyéni XMP metaadatokkal az Aspose.Imaging .NET használatával
 ## Bevezetés
 Szeretnéd hatékonyan kezelni a kép metaadatait szoftverfejlesztés vagy digitális eszközkezelés során? A kép metaadatok kezelése elengedhetetlen a pontos manipulációhoz és rendszerezéshez. Ez az oktatóanyag végigvezet a TIFF képek egyéni XMP metaadatokkal történő létrehozásán és mentésén az Aspose.Imaging for .NET használatával, javítva a munkafolyamatodat és könnyedén karbantartva az átfogó metaadat-rekordokat.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## Következtetés
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és menthet TIFF képeket egyéni XMP metaadatokkal az Aspose.Imaging for .NET használatával. A vázolt lépéseket követve bővítheti képkezelési képességeit, és átfogó metaadat-rekordokat biztosíthat. A megértés elmélyítéséhez kísérletezzen tovább a különböző típusú metaadat-csomagokkal, és fedezze fel az Aspose.Imaging által kínált további funkciókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

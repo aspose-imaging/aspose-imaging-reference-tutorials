@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل وتصدير صفحات DjVu بتنسيق BMP باستخدام Aspose.Imaging .NET - دليل شامل
 
 ### مقدمة
@@ -171,11 +166,3 @@ foreach (var pageIndex in pagesToExport)
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 استكشف هذه الموارد لتعزيز فهمك وتطبيقك لـ Aspose.Imaging .NET للتعامل مع ملفات DjVu. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

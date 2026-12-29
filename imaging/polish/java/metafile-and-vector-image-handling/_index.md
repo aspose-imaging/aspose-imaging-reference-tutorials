@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa metaplików i obrazów wektorowych
 
 ## Wstęp
@@ -63,11 +57,3 @@ Dowiedz się, jak wykorzystać moc Aspose.Imaging dla Java w tym przewodniku kro
 Dowiedz się, jak przekonwertować SVG na EMF za pomocą Aspose.Imaging dla Java. Zachowaj jakość obrazu i skalowalność bez wysiłku.
 ### [Synchronizuj właściwości główne w obrazach](./synchronize-root-property-in-images/)
 Dowiedz się, jak synchronizować właściwość root w obrazach za pomocą Aspose.Imaging dla Java. Zapewnij przetwarzanie obrazów bezpieczne dla wątków dzięki temu przewodnikowi krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

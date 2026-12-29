@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้การบีบอัด GIF แบบสูญเสียข้อมูลโดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -146,11 +141,3 @@ Aspose.Imaging สามารถผสานรวมเข้ากับร�
 - **ทดลองใช้งานฟรี**- [ลองดูสิ](https://releases.aspose.com/imaging/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

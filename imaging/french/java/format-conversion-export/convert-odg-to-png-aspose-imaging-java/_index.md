@@ -15,11 +15,6 @@ url: /fr/java/format-conversion-export/convert-odg-to-png-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment utiliser Aspose.Imaging pour Java : convertir des fichiers ODG en PNG
 
 ## Introduction
@@ -212,11 +207,3 @@ R : Le code a été testé avec Aspose.Imaging pour Java 25.5.
 **Dernière mise à jour :** 2026-04-05  
 **Testé avec :** Aspose.Imaging for Java 25.5  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

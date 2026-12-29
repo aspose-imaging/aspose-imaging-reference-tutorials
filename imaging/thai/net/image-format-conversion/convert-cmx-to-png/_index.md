@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง CMX เป็น PNG ด้วย Aspose.Imaging สำหรับ .NET
 
 ในโลกแห่งการประมวลผลและปรับแต่งภาพ Aspose.Imaging สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่ช่วยให้ผู้พัฒนาสามารถทำงานกับรูปแบบภาพต่างๆ ได้ หากคุณต้องการแปลงไฟล์ CMX เป็นรูปแบบ PNG คุณมาถูกที่แล้ว ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณทีละขั้นตอนในกระบวนการ
@@ -119,11 +113,3 @@ A4: Aspose.Imaging สำหรับ .NET ได้รับการออก�
 ### คำถามที่ 5 ฉันสามารถหาเอกสารประกอบสำหรับ Aspose.Imaging สำหรับ .NET ได้จากที่ใด
 
 A5: คุณสามารถเข้าถึงเอกสารได้ที่ [เอกสาร Aspose.Imaging สำหรับ .NET](https://reference-aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

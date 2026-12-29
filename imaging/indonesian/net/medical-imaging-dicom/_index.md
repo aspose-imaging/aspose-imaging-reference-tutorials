@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pencitraan Medis .NET dan Pemrosesan DICOM untuk Aspose.Imaging
 
 Tutorial pencitraan medis kami menunjukkan kepada Anda cara memproses file DICOM menggunakan Aspose.Imaging dalam .NET. Panduan khusus ini membahas penyesuaian citra medis, manipulasi tag DICOM, teknik kompresi, dan konversi format khusus untuk alur kerja pencitraan medis. Setiap tutorial mencakup contoh kode C# terperinci untuk skenario pencitraan medis, membantu Anda membangun aplikasi perawatan kesehatan yang dapat memproses dan mengelola data citra medis secara efektif sambil mempertahankan kualitas diagnostik.
@@ -81,11 +76,3 @@ Kuasai seni memutar gambar DICOM dengan Aspose.Imaging .NET. Panduan ini menyedi
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

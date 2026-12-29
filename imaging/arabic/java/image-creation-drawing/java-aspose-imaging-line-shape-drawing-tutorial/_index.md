@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ رسم الخطوط والأشكال في جافا باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -244,11 +239,3 @@ try (EmfImage image = graphics.endRecording()) {
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 الآن وقد أصبح لديك دليل شامل لتطبيق ميزات الرسم باستخدام Aspose.Imaging لجافا، ابدأ بتجربة هذه التقنيات ودمجها في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

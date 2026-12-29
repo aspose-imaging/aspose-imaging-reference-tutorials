@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Synchronizuj właściwości główne w obrazach z Aspose.Imaging dla Java
 
 W dziedzinie przetwarzania i manipulacji obrazami Aspose.Imaging for Java jest potężnym zestawem narzędzi, który zapewnia programistom środki do bezproblemowej pracy z różnymi formatami obrazów. Jednym z kluczowych aspektów tego zestawu narzędzi jest synchronizacja właściwości root w obrazach. W tym kompleksowym przewodniku zbadamy zawiłości synchronizacji właściwości root przy użyciu Aspose.Imaging for Java.
@@ -98,11 +92,3 @@ A4: Możesz uzyskać dostęp do dokumentacji [Tutaj](https://reference.aspose.co
 ### P5: W jaki sposób mogę uzyskać pomoc techniczną dotyczącą Aspose.Imaging dla Java?
 
 A5: W przypadku pytań lub potrzeby uzyskania pomocy możesz odwiedzić forum pomocy technicznej [Tutaj](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

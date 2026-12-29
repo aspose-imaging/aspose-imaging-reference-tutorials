@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassende Anleitung zum Laden und Speichern von DICOM-Bildern mit Aspose.Imaging für Java
 
 ## Einführung
@@ -213,11 +208,3 @@ Weitere Informationen und Ressourcen:
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/imaging/14)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um DICOM-Bilder in Ihren Java-Anwendungen mit Aspose.Imaging zu verarbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

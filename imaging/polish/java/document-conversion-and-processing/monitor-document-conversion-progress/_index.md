@@ -9,12 +9,6 @@ url: /pl/java/document-conversion-and-processing/monitor-document-conversion-pro
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Monitorowanie konwersji obrazów w Javie
 
 W tym samouczku odkryjesz **jak monitorować konwersję obrazów w Javie** przy użyciu Aspose.Imaging. Niezależnie od tego, czy potrzebujesz **przekonwertować JPG na PNG**, zmienić format obrazu, czy po prostu śledzić postęp ładowania, przeprowadzimy Cię krok po kroku, wyjaśnimy, dlaczego każdy element ma znaczenie, i pokażemy, jak uzyskać informacje zwrotne w czasie rzeczywistym podczas trwania konwersji.
@@ -164,11 +158,3 @@ A: Forum wsparcia Aspose dostępne pod adresem [forum.aspose.com](https://forum.
 **Last Updated:** 2025-12-20  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

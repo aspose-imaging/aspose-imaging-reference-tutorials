@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera CDR till PSD med Aspose.Imaging för .NET
 
 Vill du konvertera CorelDRAW-filer (CDR) till Photoshop-format (PSD) med hjälp av Aspose.Imaging för .NET? Då har du kommit rätt. I den här steg-för-steg-handledningen guidar vi dig genom processen att konvertera CDR-filer till flersidigt PSD-format. Aspose.Imaging för .NET är ett kraftfullt bibliotek som förenklar den här uppgiften, så att du effektivt kan arbeta med bildformat i dina .NET-applikationer.
@@ -129,11 +123,3 @@ A4: Aspose.Imaging erbjuder olika rasteriseringsalternativ för finjustering av 
 ### F5: Kan jag använda Aspose.Imaging i mitt .NET-program utan internetåtkomst?
 
 A5: Ja, du kan använda Aspose.Imaging för .NET i din applikation utan att behöva internetåtkomst. Det är ett fristående bibliotek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

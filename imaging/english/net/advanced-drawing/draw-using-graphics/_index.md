@@ -8,12 +8,6 @@ url: /net/advanced-drawing/draw-using-graphics/
 date: 2026-02-06
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Draw Graphics with Aspose.Imaging for .NET
 
 In the world of image processing and manipulation, **how to draw graphics** using Aspose.Imaging for .NET is a frequent question among .NET developers. This tutorial walks you through creating a bitmap, setting image options, clearing the image surface, applying a linear gradient, and drawing shapes in C#. By the end, you’ll have a solid, hands‑on example you can adapt to your own projects.
@@ -149,16 +143,8 @@ If you encounter any issues or have questions, feel free to visit the [Aspose.Im
 
 ---
 
-
 **Last Updated:** 2026-02-06  
 **Tested With:** Aspose.Imaging for .NET (latest release)  
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

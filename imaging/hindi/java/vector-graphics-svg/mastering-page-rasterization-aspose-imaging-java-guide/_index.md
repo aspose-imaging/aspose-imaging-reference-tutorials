@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # शीर्षक: Aspose.Imaging Java के साथ पेज रास्टराइजेशन में महारत हासिल करना: वेक्टर मल्टीपेज इमेज के लिए एक संपूर्ण गाइड
 
 ## परिचय
@@ -213,11 +208,3 @@ Aspose.Imaging Java के साथ रास्टराइज़ेशन व
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड के साथ, आप अपनी परियोजनाओं में Aspose.Imaging Java का प्रभावी ढंग से लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java 支援 BMP 標頭
 
 ## 介紹
@@ -107,11 +101,3 @@ A4：Aspose.Imaging 支援多種影像格式，包括 JPEG、TIFF、GIF 等。�
 ### 問題5：如何取得 Aspose.Imaging 的臨時許可證？
 
 A5：您可以從以下位置取得用於測試和開發目的的臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

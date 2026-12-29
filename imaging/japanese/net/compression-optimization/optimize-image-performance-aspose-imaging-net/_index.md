@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging による .NET での画像パフォーマンスの最適化: コントラストの読み込みと調整
 
 ## 導入
@@ -173,11 +168,3 @@ using (Image image = Image.Load(dataDir + "/aspose-logo.jpg"))
 - **サポートフォーラム**： [Aspose.Imaging サポート](https://forum.aspose.com/c/imaging/14)
 
 次のステップとして、.NET プロジェクトにこれらの最適化を実装し、Aspose.Imaging によって画像処理タスクがどのように向上するかを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DjVu-afbeeldingen naar PDF's converteren met Aspose.Imaging voor Java
 
 ## Invoering
@@ -209,11 +204,3 @@ Klaar om deze kennis in de praktijk te brengen? Duik dieper in de [Aspose.Imagin
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 kunt deze bronnen bekijken voor extra begeleiding en ondersteuning bij de implementatie van Aspose.Imaging in uw Java-projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

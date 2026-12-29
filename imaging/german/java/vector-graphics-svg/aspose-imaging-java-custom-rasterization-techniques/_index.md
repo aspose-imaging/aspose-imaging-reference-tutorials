@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung meistern mit Aspose.Imaging Java: Benutzerdefinierte Rasterisierungstechniken
 
 ## Einführung
@@ -234,11 +229,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Imaging eine Standardsc
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um komplexe Bildverarbeitungsaufgaben in Java mit Aspose.Imaging zu bewältigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

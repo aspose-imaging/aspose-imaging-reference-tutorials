@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 Progress Events를 통해 .NET에서 이미지 로딩 및 저장 마스터하기
 
 ## 소개
@@ -214,11 +209,3 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면:
    - 이는 형식 변환, 편집, 메타데이터 조작을 포함한 다양한 이미지 처리 작업을 위한 강력한 라이브러리입니다.
 4. **Aspose.Imaging을 상업용 프로젝트에 사용할 수 있나요?**
    - 네, 라이선스를 구매하신 후 평가용 임시 라이선스를 요청하실 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

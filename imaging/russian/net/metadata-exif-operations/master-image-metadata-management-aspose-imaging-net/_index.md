@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления метаданными изображений с помощью Aspose.Imaging .NET для файлов DICOM
 
 ## Введение
@@ -198,11 +193,3 @@ image.Save(outputPath, exportOptions);
 - **Поддерживать:** [Форум сообщества](https://forum.aspose.com/c/imaging/14)
 
 Мы надеемся, что это руководство поможет вам уверенно управлять метаданными изображений с помощью Aspose.Imaging для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

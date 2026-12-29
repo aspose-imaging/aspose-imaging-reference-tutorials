@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo redimensionar imágenes en Java usando Aspose.Imaging y el método Lanczos
 
 ## Introducción
@@ -190,11 +185,3 @@ En esta guía, hemos explorado cómo redimensionar imágenes usando el método L
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese en su viaje de procesamiento de imágenes con confianza aprovechando Aspose.Imaging para Java y el poderoso método de remuestreo de Lanczos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

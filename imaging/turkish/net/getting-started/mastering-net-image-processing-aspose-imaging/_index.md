@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Görüntü İşlemede Ustalaşma: Aspose.Imaging ile Değişiklik Tarihlerini Yükleme ve Alma
 
 ## giriiş
@@ -136,11 +131,3 @@ A: Aspose.Imaging, .NET uygulamalarında döngüler ve görev paralelliği arac�
 - **Destek Forumu**: [Sorularınızı Burada Sorun](https://forum.aspose.com/c/imaging/14)
 
 .NET uygulamalarınızı güçlü görüntü işleme yetenekleriyle geliştirmek için bugün Aspose.Imaging'i kullanmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

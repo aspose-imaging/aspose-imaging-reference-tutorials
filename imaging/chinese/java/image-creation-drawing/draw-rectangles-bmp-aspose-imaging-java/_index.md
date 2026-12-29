@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 在 BMP 文件中绘制矩形
 
 ## 介绍
@@ -185,11 +180,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/imaging/14)
 
 现在您已经掌握了所有工具和知识，开始尝试使用 Aspose.Imaging for Java 来释放您在图像处理方面的创造力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

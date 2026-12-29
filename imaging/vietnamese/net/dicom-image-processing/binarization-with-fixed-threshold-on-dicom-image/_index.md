@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhị phân hóa với ngưỡng cố định trên hình ảnh DICOM trong Aspose.Imaging cho .NET
 
 Bạn đã sẵn sàng để khám phá thế giới xử lý hình ảnh kỹ thuật số bằng Aspose.Imaging cho .NET chưa? Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách thực hiện nhị phân hóa với ngưỡng cố định trên hình ảnh DICOM. Nhị phân hóa là một kỹ thuật xử lý hình ảnh cơ bản giúp chuyển đổi hình ảnh thang độ xám thành hình ảnh nhị phân, biến nó thành một công cụ thiết yếu cho nhiều ứng dụng khác nhau, từ hình ảnh y tế đến phân tích tài liệu.
@@ -114,12 +108,3 @@ Chắc chắn rồi! Mặc dù Aspose.Imaging thường được sử dụng tro
 ### Câu hỏi 5: Có phiên bản dùng thử của Aspose.Imaging cho .NET không?
 
 Có, bạn có thể dùng thử Aspose.Imaging cho .NET bằng cách tải xuống phiên bản dùng thử từ [đây](https://releases.aspose.com/)Cho phép bạn khám phá các tính năng và chức năng của sản phẩm trước khi mua hàng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

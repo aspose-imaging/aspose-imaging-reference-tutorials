@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So meistern Sie die Bildverarbeitung mit Aspose.Imaging Java: JPGs skalieren und TIFF-Frames erstellen
 
 ## Einführung
@@ -210,11 +205,3 @@ Sie beherrschen nun die Größenänderung von JPG-Bildern und die Erstellung von
    Durch die Konsolidierung mehrerer Bilder in einer einzigen Datei wird die Handhabung und Verteilung großer Sammlungen verwandter Bilder vereinfacht.
 
 Weitere Ressourcen finden Sie unter Aspose.Imaging's [Dokumentation](https://reference.aspose.com/imaging/java/) und erkunden Sie ihre [Download-Seite](https://releases.aspose.com/imaging/java/) für die neuesten Updates. Bei Supportanfragen besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

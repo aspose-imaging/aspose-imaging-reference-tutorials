@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EMF grafikák létrehozása és mentése szöveggel az Aspose.Imaging .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -152,11 +147,3 @@ Készen állsz a kezdésre? Próbáld ki ezt a megoldást a következő projekte
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14) 
 
 Fedezze fel ezeket az erőforrásokat, hogy mélyebben megismerkedhessen az Aspose.Imaging képességeivel, és még ma fejleszthesse .NET alkalmazásait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

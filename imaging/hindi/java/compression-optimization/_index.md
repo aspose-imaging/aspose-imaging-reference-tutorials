@@ -39,11 +39,6 @@ url: /hi/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG छवियों को Aspose.Imaging for Java के साथ कैसे संकुचित करें
 
 इस गाइड में आप **JPEG** फ़ाइलों को प्रभावी ढंग से संकुचित करना सीखेंगे जबकि दृश्य गुणवत्ता को बनाए रखेंगे, और आप देखेंगे कि **JPEG छवियों को अनुकूलित** कैसे करें, **छवि फ़ाइल आकार घटाएँ**, और संबंधित रूपांतरण जैसे **PNG को अन्य फ़ॉर्मेट में कैसे बदलें** या **WebP छवियों को कैसे बनाएं**। Aspose.Imaging for Java एक समृद्ध API प्रदान करता है जो बैच प्रोसेसिंग, प्रोग्रेसिव एन्कोडिंग, और लॉसलेस विकल्पों को संभालता है—बिना किसी बाहरी नेटिव लाइब्रेरी की आवश्यकता के।
@@ -114,17 +109,8 @@ Aspose.Imaging उच्च प्रदर्शन और व्यापक �
 **परीक्षण किया गया:** Aspose.Imaging 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Imaging Java का उपयोग करके JPEG को PNG में बदलें: एक डेवलपर गाइड](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Aspose.Imaging के साथ जावा में TIFF छवियों को संकुचित करें: LZW संकुचन गाइड](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Aspose.Imaging for Java के साथ JPEG2000 छवियों को ऑप्टिमाइज़ करें](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

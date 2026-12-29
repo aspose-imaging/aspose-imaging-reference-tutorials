@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tytuł: Opanowanie Aspose.Imaging Java: ładowanie i przycinanie obrazów bez wysiłku
 
 ## Wstęp
@@ -158,11 +153,3 @@ Gotowy do wdrożenia tego rozwiązania? Zacznij eksperymentować z różnymi typ
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Zacznij od wersji próbnej lub poproś o tymczasową licencję na [Próby Aspose](https://releases.aspose.com/imaging/java/) I [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby z łatwością stawić czoła wyzwaniom przetwarzania obrazu, korzystając z Aspose.Imaging dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour charger, recadrer et enregistrer des images EMF en Java avec Aspose.Imaging
 
 ## Introduction
@@ -182,11 +177,3 @@ A5 : Suivez les étapes décrites dans la section Acquisition de licence pour o
 - **Soutien**: [Forum communautaire](https://forum.aspose.com/c/imaging/14)
 
 En exploitant ces ressources, vous pourrez explorer plus en profondeur les fonctionnalités d'Aspose.Imaging et relever les défis rencontrés lors de sa mise en œuvre. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

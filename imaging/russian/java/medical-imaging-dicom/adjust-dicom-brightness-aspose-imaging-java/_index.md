@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений: настройка яркости DICOM с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -186,11 +181,3 @@ image.save(outputFile, new BmpOptions());
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Воспользуйтесь возможностями Aspose.Imaging для Java, чтобы повысить простоту и точность выполнения задач по обработке изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

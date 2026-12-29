@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và lưu hình ảnh BigTIFF bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và lư
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Khám phá các tài nguyên này để hiểu sâu hơn về Aspose.Imaging for Java, đảm bảo bạn có đủ khả năng xử lý mọi nhu cầu xử lý hình ảnh BigTIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

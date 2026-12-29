@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Jak snadno načíst a uložit soubory EMF
 
 ## Zavedení
@@ -155,11 +150,3 @@ Jste připraveni začít implementovat toto řešení ve svých projektech? Pono
 - **Fórum podpory:** [Aspose Community](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu s Aspose.Imaging pro .NET ještě dnes a pozvedněte schopnosti vaší aplikace v oblasti zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

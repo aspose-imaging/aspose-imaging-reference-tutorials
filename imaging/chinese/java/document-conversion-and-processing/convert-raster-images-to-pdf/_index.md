@@ -12,12 +12,6 @@ url: /zh/java/document-conversion-and-processing/convert-raster-images-to-pdf/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将光栅图像转换为 PDF（使用 Aspose.Imaging for Java）
 
 将光栅图像转换为 PDF 是在需要便携、可搜索且可在任何平台查看的文档时的常见需求。在本教程中，您将学习 **如何将光栅图像转换为 PDF**，使用 Aspose.Imaging for Java，这是一款强大的库，使过程简洁可靠。无论您处理的是 GIF、PNG 还是 BMP 文件，下面的步骤都将指导您完成干净、高质量的转换。
@@ -144,11 +138,3 @@ A: 是的，Aspose.Imaging 能处理多页 TIFF，并可将每页转换为单独
 **最后更新：** 2026-05-03  
 **测试版本：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

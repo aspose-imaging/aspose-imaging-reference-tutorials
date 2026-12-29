@@ -11,12 +11,6 @@ url: /pt/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como aplicar a Binarização de Limiar Otsu com Aspose.Imaging para Java
 
 Se você precisa **aplicar o limiar Otsu** a uma imagem em um projeto Java, está no lugar certo. Neste tutorial, percorreremos todo o fluxo de trabalho — carregando uma imagem, armazenando‑a em cache para acesso rápido, determinando automaticamente o limiar ideal e, finalmente, salvando a saída binarizada. Ao final, você terá um trecho pronto‑para‑usar que se encaixa perfeitamente em qualquer pipeline de processamento de imagens baseado em Java.
@@ -116,11 +110,3 @@ A: Absolutamente. Aplique filtros (por exemplo, `filterGaussianBlur`) antes de c
 **Última Atualização:** 2026-01-17  
 **Testado com:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

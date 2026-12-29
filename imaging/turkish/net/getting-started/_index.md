@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Geliştiricileri için Başlangıç Eğitimleri
 
 Yolculuğunuza, kurulum, lisanslama yapılandırması ve .NET'te ilk görüntü işleme uygulamalarınızı oluşturma konusunda size yol gösterecek bu temel Aspose.Imaging eğitimleriyle başlayın. Başlangıç seviyesindekilere uygun kılavuzlarımız, geliştirme ortamınızı nasıl kuracağınızı, Aspose.Imaging kitaplığını nasıl başlatacağınızı ve temel görüntü işlemlerini nasıl gerçekleştireceğinizi gösterir. Temel bilgileri hızla öğrenmek ve .NET uygulamalarınızda daha gelişmiş görüntü işleme görevlerine hazırlanmak için bu eğitimleri izleyin.
@@ -39,11 +34,3 @@ Aspose.Imaging for .NET ile Otsu eşiğini kullanarak görüntüleri verimli bir
 - [Aspose.Görüntüleme Forumu](https://forum.aspose.com/c/imaging)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

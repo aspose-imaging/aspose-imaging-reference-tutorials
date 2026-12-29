@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Image Manipulation: Using Aspose.Imaging Java to Rotate and Add Watermarks
 
 ## Introduction
@@ -268,11 +263,3 @@ A5: Consider processing large images in smaller chunks, leveraging Aspose.Imagin
 - **Support Forum:** [Aspose.Imaging Support](https://forum.aspose.com/c/imaging/14)
 
 We hope this tutorial has equipped you with the skills to enhance your image processing tasks using Aspose.Imaging for Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

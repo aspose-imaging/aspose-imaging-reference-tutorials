@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ इमेज प्रोसेसिंग में महारत कैसे हासिल करें: JPG का आकार बदलें और TIFF फ़्रेम बनाएँ
 
 ## परिचय
@@ -210,11 +205,3 @@ try (TiffImage tiffImage = new TiffImage(outputSettings, newWidth, newHeight)) {
    एकाधिक छवियों को एक एकल फ़ाइल में समेकित करके, संबंधित छवियों के बड़े संग्रह को संभालना और वितरित करना आसान हो जाता है।
 
 अधिक संसाधनों के लिए, Aspose.Imaging का संदर्भ लें [प्रलेखन](https://reference.aspose.com/imaging/java/) और उनका अन्वेषण करें [डाउनलोड पृष्ठ](https://releases.aspose.com/imaging/java/) नवीनतम अपडेट के लिए। किसी भी सहायता संबंधी प्रश्न के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

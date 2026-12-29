@@ -38,11 +38,6 @@ url: /fr/java/format-conversion-export/export-djvu-to-bmp-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir DjVu en BMP avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -248,11 +243,3 @@ R : La documentation officielle [Aspose.Imaging documentation](https://referen
 - [Convertir DjVu en PNG en niveaux de gris avec Aspose.Imaging pour Java | Tutoriel de conversion de format](/imaging/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/)
 - [Convertir DjVu en TIFF en Java avec Aspose.Imaging : guide étape par étape](/imaging/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging-java/)
 - [Aspose.Imaging Java : configurer les options BMP pour un traitement d'image optimal](/imaging/java/format-specific-operations/aspose-imaging-java-set-bmp-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

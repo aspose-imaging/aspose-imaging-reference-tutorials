@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 GraphCut 方法掌握 Aspose.Imaging Java 影像自動遮罩
 
 在當今的數位時代，影像處理和操作是許多軟體應用程式的重要組成部分，從照片編輯工具到需要物件檢測和分割的機器學習系統。 Aspose.Imaging for Java 中一個強大的功能是使用 GraphCut 分割方法自動進行影像遮罩。本教學將指導您實現此功能，幫助您將其無縫整合到您的專案中。
@@ -234,11 +229,3 @@ class LEIntegerReader {
 - **支援**： [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging/14)
 
 立即踏上使用 Aspose.Imaging 和 Java 掌握影像自動遮罩的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

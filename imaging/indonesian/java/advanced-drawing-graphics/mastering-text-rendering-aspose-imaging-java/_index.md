@@ -76,10 +76,6 @@ url: /id/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai teks dengan font di Java menggunakan Aspose.Imaging
 
 ## Pendahuluan
@@ -308,12 +304,3 @@ A: Mulailah dengan percobaan gratis dari [Temporary License](https://purchase.as
 - [Menguasai Font & Teks EMF di Java dengan Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Tutorial Grafik Vektor Java dan Pemrosesan SVG untuk Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Tutorial Pemrosesan Gambar Java - Ekspor Gambar Multi-Threaded dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

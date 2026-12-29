@@ -9,12 +9,6 @@ url: /id/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Elips dengan Aspose.Imaging untuk .NET
 
 Dalam tutorial ini, kami akan menunjukkan **cara menggambar elips** menggunakan Aspose.Imaging untuk .NET. Aspose.Imaging adalah pustaka yang kuat yang memungkinkan Anda memanipulasi dan membuat gambar dalam berbagai format di dalam aplikasi .NET Anda. Kami akan memulai dengan memperkenalkan konsep dan prasyarat, kemudian memecah setiap contoh menjadi beberapa langkah untuk memastikan pemahaman yang jelas.
@@ -163,14 +157,6 @@ Anda dapat mengakses dokumentasi lengkap tentang Aspose.Imaging untuk .NET di [h
 ### Q5: Bagaimana saya dapat mendapatkan dukungan untuk Aspose.Imaging untuk .NET jika saya mengalami masalah?
 
 Anda dapat mencari dukungan dan berinteraksi dengan komunitas Aspose di [forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

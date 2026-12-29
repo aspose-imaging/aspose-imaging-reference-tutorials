@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wydajne przetwarzanie plików EMF z Aspose.Imaging w .NET
 
 ## Wstęp
@@ -145,11 +140,3 @@ A: Oczywiście. Użyj `Save` Aby to osiągnąć, należy zastosować metodę z r
 - **Forum wsparcia:** [Społeczność wsparcia Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć implementacje przy użyciu Aspose.Imaging dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

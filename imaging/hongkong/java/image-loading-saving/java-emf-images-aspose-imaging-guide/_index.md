@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 在 Java 中載入、裁剪和儲存 EMF 影像的綜合指南
 
 ## 介紹
@@ -182,11 +177,3 @@ A5：按照許可證取得中概述的步驟取得並啟動您的許可證，無
 - **支援**： [社群論壇](https://forum.aspose.com/c/imaging/14)
 
 利用這些資源，您可以進一步探索 Aspose.Imaging 的功能，並解決實施過程中遇到的任何挑戰。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

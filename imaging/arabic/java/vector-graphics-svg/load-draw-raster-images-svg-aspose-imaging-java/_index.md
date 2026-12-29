@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل ورسم صورة نقطية على لوحة قماشية SVG باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -190,11 +185,3 @@ try (SvgImage resultImage = graphics.endRecording()) {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، ستكون الآن جاهزًا تمامًا لدمج الصور النقطية في لوحات SVG باستخدام Aspose.Imaging لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

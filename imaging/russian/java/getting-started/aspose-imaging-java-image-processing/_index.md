@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений с помощью Aspose.Imaging Java: загрузка и сглаживание растровых изображений
 
 ## Введение
@@ -195,11 +190,3 @@ image.save(output); // Сохраняет измененное изображе�
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы изучить возможности [Загрузки Aspose](https://releases.aspose.com/imaging/java/).
 - **Временная лицензия**: Запросите временную лицензию для расширенного тестирования по адресу [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу и обращайтесь за помощью по [Форум Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

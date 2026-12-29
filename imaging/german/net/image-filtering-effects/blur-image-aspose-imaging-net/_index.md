@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verwischen Sie ein Bild mit Aspose.Imaging für .NET
 
 Das Verwischen von Bildern kann deren Ästhetik verbessern oder sensible Informationen effizient verdecken – eine häufige Anforderung bei der Bildverarbeitung. Diese umfassende Anleitung zeigt Ihnen, wie Sie mit der Aspose.Imaging-Bibliothek für .NET Gaußsche Weichzeichnereffekte anwenden.
@@ -154,11 +149,3 @@ Sie haben gelernt, wie Sie ein Bild mit Aspose.Imaging für .NET verwischen, ein
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/imaging/net/)
 - **Temporäre Lizenz**: [Holen Sie sich Ihre temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

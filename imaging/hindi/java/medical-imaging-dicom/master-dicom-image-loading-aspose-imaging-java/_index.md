@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ DICOM इमेज लोडिंग में महारत हासिल करना: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -171,11 +166,3 @@ A5: आप मदद ले सकते हैं [एस्पोज इमे
 - **अस्थायी लाइसेंस अनुरोध:** सभी सुविधाओं का मूल्यांकन करने के लिए अस्थायी लाइसेंस के लिए आवेदन करें [Aspose अस्थायी लाइसेंसिंग](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड का पालन करके, आप Aspose.Imaging का उपयोग करके अपने जावा अनुप्रयोगों में DICOM छवियों को संभालने के लिए अच्छी तरह से सुसज्जित हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

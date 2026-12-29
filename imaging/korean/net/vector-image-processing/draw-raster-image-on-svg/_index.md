@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET에서 SVG에 래스터 이미지를 그리는 방법
-
 
 .NET 프로그래밍 세계에서 Aspose.Imaging은 다양한 이미지 관련 작업을 처리하는 안정적이고 다재다능한 라이브러리로 자리매김했습니다. 특히 SVG 캔버스에 래스터 이미지를 그릴 수 있다는 점이 매력적입니다. 이 단계별 가이드에서는 Aspose.Imaging for .NET을 사용하여 SVG에 래스터 이미지를 그리는 과정을 안내합니다.
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### Aspose.Imaging for .NET에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
    임시면허를 받을 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

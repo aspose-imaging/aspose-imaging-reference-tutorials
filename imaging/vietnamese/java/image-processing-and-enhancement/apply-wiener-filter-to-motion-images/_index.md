@@ -10,12 +10,6 @@ url: /vi/java/image-processing-and-enhancement/apply-wiener-filter-to-motion-ima
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Xử Lý Ảnh Java: Bộ Lọc Wiener
 
 Trong **hướng dẫn xử lý ảnh java** này, chúng tôi sẽ chỉ cho bạn cách cải thiện các bức ảnh bị mờ chuyển động bằng cách áp dụng bộ lọc Wiener với Aspose.Imaging cho Java. Bạn sẽ thấy mã từng bước, tìm hiểu tại sao bộ lọc hoạt động, và khám phá cách **convert image grayscale java** khi cần. Khi kết thúc, bạn sẽ có một hình ảnh sạch, sắc nét, sẵn sàng cho các bước xử lý tiếp theo.
@@ -143,11 +137,3 @@ Bạn đã hoàn thành một **hướng dẫn xử lý ảnh java** đầy đ�
 **Cập nhật lần cuối:** 2026-01-09  
 **Kiểm tra với:** Aspose.Imaging for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

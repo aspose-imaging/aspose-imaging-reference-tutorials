@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 WMF를 PDF로 변환
 
 ## 소개
@@ -206,11 +201,3 @@ WMF를 PDF로 변환하면 다음과 같은 다양한 시나리오에서 유용�
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 단계들을 숙지하면 WMF-PDF 변환을 손쉽게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

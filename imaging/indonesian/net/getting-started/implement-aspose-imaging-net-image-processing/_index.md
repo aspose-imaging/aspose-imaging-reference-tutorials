@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Imaging untuk .NET: Teknik Pemuatan Gambar dan Binarisasi
 ## Perkenalan
 Di era digital, pemrosesan gambar yang efisien sangat penting untuk berbagai aplikasi seperti pengembangan web dan analisis data. Tutorial ini memandu Anda dalam menggunakan **Aspose.Imaging untuk .NET** untuk memuat, menyimpan, dan menjadikan gambar biner dengan ambang batas Otsu—metode hebat yang meningkatkan kejelasan dalam tugas pemrosesan gambar.
@@ -128,11 +123,3 @@ Caching mengurangi waktu muat dan penggunaan sumber daya, sehingga meningkatkan 
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk menerapkan pemrosesan gambar yang efisien dalam aplikasi .NET Anda menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

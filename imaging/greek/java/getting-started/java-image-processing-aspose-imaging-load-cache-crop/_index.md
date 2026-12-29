@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας Java με το Aspose.Imaging: Φόρτωση, προσωρινή αποθήκευση και περικοπή
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ public class FeatureCreateRectangleAndSave {
 - **Υποστήριξη:** [Φόρουμ Απεικόνισης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας στην προηγμένη επεξεργασία εικόνας με το Aspose.Imaging για Java και ξεκλειδώστε νέες δυνατότητες στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

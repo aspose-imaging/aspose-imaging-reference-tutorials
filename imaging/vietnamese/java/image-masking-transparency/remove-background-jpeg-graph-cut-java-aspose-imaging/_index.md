@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác hình ảnh trong Java với Aspose.Imaging: Xóa nền bằng Graph Cut
 
 Chào mừng bạn đến với hướng dẫn toàn diện này được thiết kế để giúp bạn thành thạo thao tác hình ảnh bằng thư viện Aspose.Imaging mạnh mẽ trong Java. Nếu bạn đã từng vật lộn với việc xóa nền thủ công hoặc tìm kiếm một cách tự động hơn để xử lý hình ảnh, hướng dẫn này dành cho bạn. Chúng ta sẽ đi sâu vào việc tận dụng khả năng tự động che mặt nạ của Aspose.Imaging với thuật toán Graph Cut để xóa nền khỏi hình ảnh của bạn một cách liền mạch.
@@ -215,11 +210,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng khả 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình với Aspose.Imaging ngay hôm nay và khai thác toàn bộ tiềm năng của xử lý hình ảnh trong Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

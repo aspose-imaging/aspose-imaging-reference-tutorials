@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So zeichnen Sie ein Rasterbild auf SVG in Aspose.Imaging für .NET
-
 
 In der Welt der .NET-Programmierung gilt Aspose.Imaging als zuverlässige und vielseitige Bibliothek für verschiedene bildbezogene Aufgaben. Eine faszinierende Funktion ist die Möglichkeit, ein Rasterbild auf einer SVG-Leinwand zu zeichnen. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch den Prozess des Zeichnens eines Rasterbilds auf einer SVG-Leinwand mit Aspose.Imaging für .NET.
 
@@ -106,14 +99,3 @@ Weitere Informationen und ausführliche Dokumentation finden Sie im [Aspose.Imag
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.Imaging für .NET erhalten?
    Eine vorläufige Lizenz erhalten Sie bei [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

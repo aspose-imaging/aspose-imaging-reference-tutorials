@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создавайте потрясающие растровые изображения с помощью Aspose.Imaging Java: рисование дуг стало проще
 
 ## Введение
@@ -195,11 +190,3 @@ Aspose.Imaging Java — мощная библиотека для обработ�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Изучите эти ресурсы, чтобы углубить свои знания и расширить возможности Aspose.Imaging Java в ваших проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

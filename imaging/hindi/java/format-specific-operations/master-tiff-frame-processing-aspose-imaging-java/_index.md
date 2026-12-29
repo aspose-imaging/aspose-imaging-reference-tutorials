@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ मास्टर इमेज प्रोसेसिंग: TIFF फ़्रेम को PNG के रूप में लोड करना और सहेजना
 
 ## परिचय
@@ -168,11 +163,3 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 - **सहायता**: चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 आज ही Java में Aspose.Imaging में महारत हासिल करने की अपनी यात्रा शुरू करें, और इमेज प्रोसेसिंग कार्यों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

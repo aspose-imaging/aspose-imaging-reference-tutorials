@@ -13,11 +13,6 @@ url: /nl/java/format-conversion-export/convert-images-to-dxf-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe een afbeelding naar DXF converteren met Aspose.Imaging voor Java
 
 ## Inleiding
@@ -217,10 +212,3 @@ Begin vandaag nog met het implementeren van deze stappen en ontgrendel het volle
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

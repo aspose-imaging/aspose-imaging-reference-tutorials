@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 특정 DjVu 페이지를 PDF로 내보내는 방법
 
 ## 소개
@@ -153,11 +148,3 @@ A: 효율적인 메모리 관리 관행을 활용하고 문서를 더 작은 배
 A: 방문 [Aspose 문서](https://reference.aspose.com/imaging/net/) 그리고 [다운로드 페이지](https://releases.aspose.com/imaging/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 지금 당장 Aspose.Imaging for .NET의 기능을 활용하여 자신감을 가지고 다음 프로젝트에 착수하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

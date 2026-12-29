@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penyamaran Gambar Otomatis dengan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah
 ## Perkenalan
 Di era digital saat ini, manipulasi gambar yang efisien sangat penting untuk pembuatan dan penyajian konten. Mengotomatiskan tugas-tugas seperti masking gambar dapat menghemat waktu dan meningkatkan kualitas. **Aspose.Imaging untuk .NET** menyederhanakan fitur pemrosesan gambar tingkat lanjut seperti penyembunyian gambar otomatis menggunakan metode Graph Cut.
@@ -159,11 +154,3 @@ Siap untuk mencobanya? Terapkan langkah-langkah ini dalam proyek Anda dan saksik
    Penyamaran gambar otomatis membantu memisahkan latar depan dari latar belakang, ideal untuk gambar produk e-dagang.
 2. **Bagaimana cara mengoptimalkan kinerja saat menggunakan Aspose.Imaging untuk .NET?**
    Kelola sumber daya secara efisien dan pertimbangkan pemrosesan paralel untuk menangani beberapa tugas secara bersamaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

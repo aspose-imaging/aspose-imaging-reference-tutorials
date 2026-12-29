@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการรวมภาพโดยใช้ Aspose.Imaging Java: บทช่วยสอนทีละขั้นตอน
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ image.save();
 - **สนับสนุน:** ภาษาไทย: https://forum.aspose.com/c/imaging/14
 
 เริ่มทดลองใช้ Aspose.Imaging สำหรับ Java วันนี้และค้นพบความเป็นไปได้ใหม่ๆ ในการประมวลผลภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

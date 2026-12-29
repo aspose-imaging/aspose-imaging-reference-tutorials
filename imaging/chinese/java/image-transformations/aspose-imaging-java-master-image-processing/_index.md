@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 掌握图像处理：加载、保存和删除背景
 
 ## 介绍
@@ -220,11 +215,3 @@ Aspose.Imaging for Java 与 JDK 8 及更高版本兼容。请确保您的开发�
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 遵循本指南，您将能够在项目中充分发挥 Aspose.Imaging for Java 强大的图像处理功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

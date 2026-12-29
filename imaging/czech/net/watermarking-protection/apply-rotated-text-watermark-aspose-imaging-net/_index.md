@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak použít vodoznak s otočeným textem v .NET pomocí Aspose.Imaging
 
 ## Zavedení
@@ -162,11 +157,3 @@ Pro zajištění optimálního výkonu při používání Aspose.Imaging:
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Zkuste implementovat tyto kroky a uvidíte, jak vám Aspose.Imaging může zefektivnit zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

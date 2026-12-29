@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การประมวลผลภาพอย่างเชี่ยวชาญด้วย Aspose.Imaging Java: การโหลดและบันทึกเฟรม TIFF เป็น PNG
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 - **สนับสนุน**:เข้าร่วมการสนทนาและขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญ Aspose.Imaging ใน Java วันนี้ และเปลี่ยนแปลงวิธีการจัดการงานการประมวลผลภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

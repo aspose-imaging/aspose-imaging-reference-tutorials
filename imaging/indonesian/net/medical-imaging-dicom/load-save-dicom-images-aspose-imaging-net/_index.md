@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat dan Menyimpan Gambar DICOM Secara Efisien Menggunakan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -127,11 +122,3 @@ A5: Ya, Aspose.Imaging mendukung lingkungan cloud, memungkinkan integrasi ke ber
 - [Dapatkan Uji Coba Gratis](https://releases.aspose.com/imaging/net/)
 - [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

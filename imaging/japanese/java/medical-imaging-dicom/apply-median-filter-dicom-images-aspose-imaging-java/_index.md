@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # タイトル: Aspose.Imaging Java による DICOM 画像処理の習得: 中央値フィルターの適用
 
 ## 導入
@@ -188,11 +183,3 @@ A: 別の `ImageOptions` さまざまな形式で保存するための Aspose.Im
 - **サポートフォーラム**： [Aspose.Imaging サポート](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Aspose.Imaging for Java の強力な画像処理機能をお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

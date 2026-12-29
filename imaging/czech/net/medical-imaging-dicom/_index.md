@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro .NET Medical Imaging a zpracování DICOM pro Aspose.Imaging
 
 Naše tutoriály o lékařském zobrazování vám ukážou, jak zpracovávat soubory DICOM pomocí Aspose.Imaging v .NET. Tyto specializované průvodce vás provedou úpravami lékařských snímků, manipulací s tagy DICOM, kompresními technikami a konverzemi formátů specifickými pro pracovní postupy lékařského zobrazování. Každý tutoriál obsahuje podrobné příklady kódu C# pro scénáře lékařského zobrazování, které vám pomohou vytvářet aplikace pro zdravotnictví, které dokáží efektivně zpracovávat a spravovat data lékařských snímků a zároveň zachovat diagnostickou kvalitu.
@@ -81,11 +76,3 @@ Zvládněte umění otáčení DICOM snímků s Aspose.Imaging .NET. Tato přír
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

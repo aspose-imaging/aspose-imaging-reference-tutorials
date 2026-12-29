@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi hình ảnh TIFF nhiều khung hình sang JPEG bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -259,11 +254,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử và xem 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Với những tài nguyên này và kiến thức mới, bạn đã có đủ khả năng để bắt đầu chuyển đổi hình ảnh TIFF sang JPEG bằng Aspose.Imaging cho Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

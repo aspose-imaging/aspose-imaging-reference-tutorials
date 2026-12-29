@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor Gambar Vektor ke PSD dengan Aspose.Imaging .NET
 
 Selamat datang di panduan lengkap ini tentang mengekspor gambar vektor dari format CDR ke PSD sambil mempertahankan properti vektornya menggunakan Aspose.Imaging .NET.
@@ -169,11 +164,3 @@ Sebagai langkah berikutnya, pertimbangkan untuk bereksperimen dengan format lain
 - **Mendukung**: Bergabunglah dengan komunitas di [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dan diskusi.
 
 Kami harap panduan ini membantu Anda mengintegrasikan fungsi ekspor gambar vektor ke dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

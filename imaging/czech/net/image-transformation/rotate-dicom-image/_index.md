@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otáčení obrázků DICOM pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -102,11 +96,3 @@ A4: Rozhodně! Aspose.Imaging pro .NET je určen pro vývojáře všech úrovní
 ### Q5: Existují možnosti licencování pro Aspose.Imaging pro .NET?
 
 A5: Ano, můžete si prohlédnout možnosti licencování, včetně bezplatné zkušební verze a zakoupení, na [Nákupní stránka Aspose.Imaging](https://purchase.aspose.com/buy) a [dočasné licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

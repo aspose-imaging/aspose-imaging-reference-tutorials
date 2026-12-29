@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Orvosi Képalkotás és DICOM Feldolgozás Oktatóanyagok az Aspose.Imaginghez
 
 Orvosi képalkotási oktatóanyagaink bemutatják, hogyan dolgozhatja fel a DICOM fájlokat az Aspose.Imaging segítségével .NET-ben. Ezek a speciális útmutatók végigvezetik az orvosi képalkotási munkafolyamatokra jellemző képmódosításokon, DICOM-címkekezelésen, tömörítési technikákon és formátumkonverziókon. Minden oktatóanyag részletes C# kódpéldákat tartalmaz orvosi képalkotási forgatókönyvekhez, segítve olyan egészségügyi alkalmazások létrehozását, amelyek hatékonyan képesek feldolgozni és kezelni az orvosi képadatokat, miközben megőrzik a diagnosztikai minőséget.
@@ -81,11 +76,3 @@ Sajátítsa el a DICOM képek forgatásának művészetét az Aspose.Imaging .NE
 - [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

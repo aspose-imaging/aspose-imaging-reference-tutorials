@@ -67,11 +67,6 @@ url: /ru/java/format-specific-operations/aspose-imaging-java-tiff-lzw-cmyk-conve
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Сжатие LZW в Java: конвертация TIFF в CMYK с помощью Aspose
 
 ## Введение
@@ -297,17 +292,8 @@ LZW (Lempel‑Ziv‑Welch) — это безпотерьный алгоритм,
 **Тестировано с:** Aspose.Imaging for Java 23.10  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Эффективная оптимизация TIFF‑изображений в Java с Aspose.Imaging](/imaging/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/)
 - [Эффективная обработка многокадровых TIFF в Java с Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [Конвертация изображений в TIFF с помощью Aspose.Imaging Java и сжатия AdobeDeflate](/imaging/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-compression/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

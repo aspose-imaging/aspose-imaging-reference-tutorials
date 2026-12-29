@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare immagini BMP utilizzando Aspose.Imaging Java: una guida passo passo
 
 ## Introduzione
@@ -181,11 +176,3 @@ A5: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14) 
 - **Licenza temporanea:** Richiedine uno tramite [Pagina della licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 
 Seguendo questa guida, sarai pronto a creare e gestire immagini BMP nelle tue applicazioni Java utilizzando Aspose.Imaging. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

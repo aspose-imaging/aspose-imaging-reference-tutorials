@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a manipulovat s obrázky JPEG pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -201,11 +196,3 @@ Jste připraveni na další? Využijte tyto techniky ve svém dalším projektu!
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 S tímto komplexním průvodcem jste nyní dobře připraveni zvládnout manipulaci s obrázky pomocí Aspose.Imaging v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

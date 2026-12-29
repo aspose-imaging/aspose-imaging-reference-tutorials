@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu s Aspose.Imaging v Javě: Vlastní techniky rasterizace
 
 ## Zavedení
@@ -234,11 +229,3 @@ tomto tutoriálu jste se naučili, jak nastavit výchozí písmo ve vaší aplik
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu budete dobře vybaveni pro zvládání složitých úloh zpracování obrazu v Javě pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

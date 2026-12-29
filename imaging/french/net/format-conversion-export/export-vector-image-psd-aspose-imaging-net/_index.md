@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exporter des images vectorielles au format PSD avec Aspose.Imaging .NET
 
 Bienvenue dans ce guide complet sur l'exportation d'images vectorielles du format CDR vers PSD tout en conservant leurs propriétés vectorielles à l'aide d'Aspose.Imaging .NET.
@@ -169,11 +164,3 @@ Dans une prochaine étape, envisagez d’expérimenter d’autres formats pris e
 - **Soutien**:Rejoignez la communauté dans [Forums Aspose](https://forum.aspose.com/c/imaging/14) pour de l'aide et des discussions.
 
 Nous espérons que ce guide vous aidera à intégrer la fonctionnalité d'exportation d'images vectorielles à vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

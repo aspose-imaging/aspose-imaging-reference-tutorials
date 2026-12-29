@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man kombinerar bilder med Aspose.Imaging Java: En steg-för-steg-handledning
 
 ## Introduktion
@@ -180,11 +175,3 @@ Redo att börja implementera? Dyk ner i bildbehandlingens värld med självfört
 - **Stöd:** https://forum.aspose.com/c/imaging/14
 
 Börja experimentera med Aspose.Imaging för Java idag och lås upp nya möjligheter inom bildbehandling!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

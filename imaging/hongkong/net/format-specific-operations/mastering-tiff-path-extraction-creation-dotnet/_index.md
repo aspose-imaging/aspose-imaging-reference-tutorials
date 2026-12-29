@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 中的 TIFF 路徑擷取與創建
 
 ## 介紹
@@ -214,11 +209,3 @@ private static VectorPathRecord CreateBezierRecord(PointF point)
 - **下載：** [Aspose.Imaging 發布](https://releases.aspose.com/imaging/net/)
 - **購買：** [購買 Aspose.Total](https://purchase.aspose.com/buy)
 - **免費試用：** [試試 Aspose.Imaging for .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

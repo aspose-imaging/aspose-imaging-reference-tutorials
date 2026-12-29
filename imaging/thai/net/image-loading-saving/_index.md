@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการโหลดและบันทึกภาพ .NET สำหรับ Aspose.Imaging
 
 เรียนรู้การใช้งานไฟล์ภาพด้วยบทช่วยสอน Aspose.Imaging .NET ของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการโหลดภาพจากแหล่งต่างๆ บันทึกในรูปแบบต่างๆ จัดการสตรีมภาพ และนำเวิร์กโฟลว์การประมวลผลไฟล์ที่มีประสิทธิภาพไปใช้ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้ บันทึกการใช้งาน และแนวทางปฏิบัติที่ดีที่สุดเพื่อช่วยให้คุณสร้างแอปพลิเคชันที่จัดการไฟล์ภาพได้อย่างมีประสิทธิภาพด้วยโค้ดที่สะอาดและบำรุงรักษาได้
@@ -105,11 +100,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

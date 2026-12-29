@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастерство работы с изображениями: конвертация SVG в PNG и рисование на изображениях с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -239,11 +234,3 @@ try (SvgImage resultImage = graphics.endRecording()) {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Это всеобъемлющее руководство должно помочь вам легко интегрировать Aspose.Imaging для Java в ваши проекты, обеспечивая эффективные и универсальные возможности манипулирования изображениями. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

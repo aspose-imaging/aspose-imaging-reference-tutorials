@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET을 사용한 이미지의 텍스트 측정
 
 이미지를 조작하고 텍스트를 정밀하게 측정하려는 .NET 개발자라면 Aspose.Imaging for .NET이 강력한 솔루션입니다. 이 단계별 가이드에서는 Aspose.Imaging을 사용하여 텍스트를 측정하는 방법을 살펴보고, 전제 조건부터 시작하여 실제 예제를 통해 마무리하겠습니다. 바로 시작해 볼까요!
@@ -103,11 +97,3 @@ A4: 질문이 있거나 도움이 필요하면 다음을 방문하세요. [Aspos
 ### 질문 5: Aspose.Imaging for .NET을 어떻게 다운로드하나요?
 
 A5: Aspose.Imaging for .NET을 다음에서 다운로드할 수 있습니다. [다운로드 페이지](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

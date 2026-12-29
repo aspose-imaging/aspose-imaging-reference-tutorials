@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay ảnh JPEG bằng Aspose.Imaging trong Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử áp dụng các kỹ t
 - **Tải xuống Aspose.Imaging**: [Trang phát hành](https://releases.aspose.com/imaging/net/)
 - **Tùy chọn cấp phép mua hàng**: [Mua ngay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Kiểm tra các tùy chọn dùng thử tại [Phần tải xuống](https://releases.aspose.com/imaging/net/) hoặc xin giấy phép tạm thời thông qua [Mẫu yêu cầu cấp giấy phép](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

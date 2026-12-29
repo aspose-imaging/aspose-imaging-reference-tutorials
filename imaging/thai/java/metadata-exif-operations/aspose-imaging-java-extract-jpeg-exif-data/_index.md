@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและแยกข้อมูล JPEG EXIF โดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -222,11 +217,3 @@ A5: ฟอรัมชุมชน Aspose เป็นสถานที่ท�
 - **ทดลองใช้งานฟรี**:ทดสอบฟีเจอร์ Aspose.Imaging พร้อมทดลองใช้งานฟรีได้ที่ [ดาวน์โหลด Aspose](https://releases.aspose.com/imaging/java/)
 - **ใบอนุญาตชั่วคราว**:สมัครขอขยายเวลาการเข้าใช้งานผ่าน [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:มีส่วนร่วมกับชุมชนบน [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

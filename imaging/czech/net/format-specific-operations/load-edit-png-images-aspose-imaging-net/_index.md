@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání a úprava obrázků PNG pomocí Aspose.Imaging .NET: Komplexní průvodce
 
 Vítejte u tohoto podrobného tutoriálu o využití pákového efektu **Aspose.Imaging pro .NET** efektivně načítat a upravovat obrázky PNG. Ať už jste zkušený vývojář, nebo teprve začínáte svou cestu ve vývoji softwaru, zvládnutí technik manipulace s obrázky může výrazně vylepšit vaše projekty. Tato příručka vás provede přístupem k pixelovým datům existujících obrázků PNG a vytvářením nových se specifickým nastavením rozlišení.
@@ -151,11 +146,3 @@ Nyní jste se naučili, jak načítat, přistupovat a manipulovat s pixelovými 
 - [Bezplatná zkušební verze](https://releases.aspose.com/imaging/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory komunity](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

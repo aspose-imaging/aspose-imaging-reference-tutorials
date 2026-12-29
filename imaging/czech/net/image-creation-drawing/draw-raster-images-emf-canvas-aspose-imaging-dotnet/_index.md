@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nakreslit rastrový obrázek na plátno EMF pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -159,11 +154,3 @@ Hlavní omezení pramení spíše z dostupných systémových prostředků než 
 
 **5. Jaké formáty souborů rastrových obrázků podporuje Aspose.Imaging?**
 Aspose.Imaging podporuje širokou škálu rastrových formátů, včetně PNG, JPEG, BMP a TIFF, mimo jiné.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

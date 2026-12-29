@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te DICOM Görüntüsünde Otsu Eşiği ile Binarizasyon
 
 Görüntü işleme ve manipülasyon dünyasında, verimli araçlar ve kütüphaneler olmazsa olmazdır. Aspose.Imaging for .NET, geliştiricilerin DICOM (Dijital Görüntüleme ve Tıpta İletişim) dosyaları da dahil olmak üzere çeşitli görüntü formatlarıyla çalışmasını sağlayan güçlü bir kütüphanedir. Bu kapsamlı kılavuzda, Aspose.Imaging for .NET kullanarak bir DICOM görüntüsünde Otsu Threshold ile ikilileştirme sürecini inceleyeceğiz. Süreci, takip etmesi kolay adımlara bölerek bu özelliği projelerinizde sorunsuz bir şekilde uygulayabilmenizi sağlayacağız.
@@ -98,11 +92,3 @@ A4: Belgeler için şu adresi ziyaret edin: [Aspose.Imaging for .NET belgeleri](
 ### S5: Satın almadan önce Aspose.Imaging for .NET'i deneyebilir miyim?
 
 C5: Evet, Aspose.Imaging for .NET'in yeteneklerini, ücretsiz deneme sürümünü indirerek keşfedebilirsiniz. [bu bağlantı](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

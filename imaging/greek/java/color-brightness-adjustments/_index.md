@@ -12,11 +12,6 @@ url: /el/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε το χρώμα φόντου PNG και να ρυθμίσετε τη φωτεινότητα με το Aspose.Imaging Java
 
 Ανακαλύψτε πώς να βελτιώσετε την ποιότητα των εικόνων μέσω ρυθμίσεων χρώματος και φωτεινότητας χρησιμοποιώντας τα ολοκληρωμένα μας μαθήματα Aspose.Imaging Java. Σε αυτόν τον οδηγό θα **αλλάξετε το χρώμα φόντου PNG** ενώ θα μάθετε επίσης πώς να ρυθμίζετε τη φωτεινότητα, την αντίθεση και τις τιμές γάμμα προγραμματιστικά. Κάθε μάθημα παρέχει πρακτικά παραδείγματα κώδικα Java για κοινά σενάρια βελτίωσης, βοηθώντας σας να δημιουργήσετε πιο αποτελεσματικές εφαρμογές που μπορούν να βελτιώσουν την ποιότητα και την οπτική έλξη των εικόνων.
@@ -85,11 +80,3 @@ weight: 5
 **Τελευταία Ενημέρωση:** 2026-04-22  
 **Δοκιμή Με:** Aspose.Imaging for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

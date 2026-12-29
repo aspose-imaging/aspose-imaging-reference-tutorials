@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين تحميل الصور وتخزينها مؤقتًا وضبط جاما باستخدام Aspose.Imaging لـ .NET
 
 ## إتقان تقنيات C#: تحسين تطبيقات .NET الخاصة بك
@@ -220,11 +215,3 @@ rasterImageForSaving.Save(outputDir + "/AdjustGamma_out.tiff", tiffOptions);
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لتطبيق ميزات معالجة الصور المتقدمة في تطبيقات .NET باستخدام Aspose.Imaging. استمتع باستكشاف المزيد وتحسين مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صورة CDR وحفظها بتنسيق PSD متعدد الصفحات باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -209,11 +204,3 @@ image.save(outFile, psdOptions); // يحفظ الصورة بصيغة PSD مع ت
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للتعامل مع مهام تحميل وتحويل صور CDR في تطبيقات Java باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

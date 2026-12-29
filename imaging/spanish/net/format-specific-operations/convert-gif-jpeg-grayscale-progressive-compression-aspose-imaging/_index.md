@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa: Convertir GIF a JPEG con escala de grises y compresión progresiva usando Aspose.Imaging .NET
 
 ## Introducción
@@ -156,11 +151,3 @@ R: Sí, está diseñado para funcionar en diferentes versiones de .NET Framework
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Al dominar el proceso de conversión con Aspose.Imaging, podrá gestionar tareas complejas de procesamiento de imágenes de forma eficiente en sus aplicaciones .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

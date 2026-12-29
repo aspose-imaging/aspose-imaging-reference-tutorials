@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képek vágása az Aspose.Imaging for .NET segítségével
 
 Az orvosi képek, különösen a DICOM képek vágása kulcsfontosságú feladat az egészségügyi ágazatban. Lehetővé teszi az egészségügyi szakemberek számára, hogy a számukra érdekes területekre összpontosítsanak, eltávolítsák a nem kívánt elemeket, és javítsák a diagnosztikai adatok vizuális ábrázolását. Ebben az oktatóanyagban megvizsgáljuk, hogyan vághatók a DICOM képek az Aspose.Imaging for .NET segítségével, amely egy hatékony könyvtár, és leegyszerűsíti a képfeldolgozási feladatokat a .NET alkalmazásokban.
@@ -108,11 +102,3 @@ A4: Támogatást kérhetsz és csatlakozhatsz az Aspose.Imaging for .NET fórumh
 ### 5. kérdés: Használhatom az Aspose.Imaging for .NET-et nem orvosi képfeldolgozó alkalmazásokban?
 
 V5: Teljesen egyetértek! Bár nagyszerű az orvosi képalkotáshoz, az Aspose.Imaging for .NET számos képfeldolgozási feladathoz használható különböző területeken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh-hant/java/image-processing-and-enhancement/image-correction-filter-appl
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 的圖像校正濾鏡應用程式
 
 在數位影像領域，圖像校正與增強的需求始終存在。無論您是專業攝影師、平面設計師，或是喜歡調整照片的使用者，了解 **how to enhance photos** 是必備的。Aspose.Imaging for Java 是一個功能強大的函式庫，可協助您達成此目標。在本步驟指南中，我們將帶您了解如何套用校正濾鏡、調整對比度，甚至 **sharpen image Java** 程式碼，以獲得最佳效果。
@@ -146,11 +140,3 @@ A: `SharpenFilterOptions` 的建構子接受半徑與量值參數；調整這些
 **最後更新：** 2026-01-14  
 **測試環境：** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

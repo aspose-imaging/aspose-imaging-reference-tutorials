@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimiser le chargement/la mise en cache des images et ajuster le gamma avec Aspose.Imaging pour .NET
 
 ## Maîtriser les techniques C# : améliorez vos applications .NET
@@ -220,11 +215,3 @@ En utilisant Aspose.Imaging pour .NET, vous avez appris à charger et mettre en 
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide, vous serez désormais équipé pour implémenter des fonctionnalités avancées de traitement d'images dans vos applications .NET avec Aspose.Imaging. Profitez-en pour explorer davantage et enrichir vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

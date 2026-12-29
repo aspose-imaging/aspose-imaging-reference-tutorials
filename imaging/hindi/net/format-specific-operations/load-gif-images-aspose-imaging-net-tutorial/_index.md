@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके .NET में GIF छवियों को कैसे लोड और मैनिपुलेट करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -156,11 +151,3 @@ A4: फ़ाइल पथ की जाँच करें, उचित ला
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging के साथ इमेज प्रोसेसिंग में निपुणता प्राप्त करके अपने .NET अनुप्रयोगों को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

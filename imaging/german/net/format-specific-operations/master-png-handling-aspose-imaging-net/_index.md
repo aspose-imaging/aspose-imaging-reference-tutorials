@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG-Bildverarbeitung mit Aspose.Imaging für .NET meistern: Ein umfassendes Tutorial
 
 ## Einführung
@@ -101,11 +96,3 @@ string outputDir = @"YOUR_OUTPUT_DIRECTORY";
 // Speichern Sie das Bild mit beibehaltenen Optionen
 image.Save(outputDir + "result.png\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking in Java onder de knie krijgen met Aspose.Imaging: een uitgebreide gids
 
 ## Invoering
@@ -230,11 +225,3 @@ Je beheerst nu de essentiële technieken voor Aspose.Imaging voor Java, van het 
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Deze handleiding biedt een uitgebreide basis voor het benutten van Aspose.Imaging in Java. Door deze technieken te begrijpen, kunt u uw applicaties uitbreiden met krachtige beeldverwerkingsmogelijkheden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

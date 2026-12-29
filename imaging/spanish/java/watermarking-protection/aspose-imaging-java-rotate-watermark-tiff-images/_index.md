@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulación de imágenes: uso de Aspose.Imaging Java para rotar y agregar marcas de agua
 
 ## Introducción
@@ -261,11 +256,3 @@ A5: Considere procesar imágenes grandes en fragmentos más pequeños, aprovecha
 - **Foro de soporte:** [Soporte de Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que este tutorial te haya proporcionado las habilidades necesarias para optimizar tus tareas de procesamiento de imágenes con Aspose.Imaging para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

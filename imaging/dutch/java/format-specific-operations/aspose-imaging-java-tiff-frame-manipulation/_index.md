@@ -65,10 +65,6 @@ url: /nl/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersen van TIFF‑afbeeldingsframe‑manipulatie met Aspose.Imaging Java
 
 ## Introductie
@@ -269,11 +265,3 @@ Met deze bronnen tot je beschikking ben je nu in staat om TIFF‑frames efficië
 - [Converteer Multi-Frame TIFF naar JPEG met Aspose.Imaging voor Java - Een volledige gids](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Splits Multi‑page TIFF‑frames met Aspose.Imaging voor Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [verwerk multi‑frame tiff in Java met Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převrátit snímky DICOM pomocí Aspose.Imaging pro .NET v lékařských zobrazovacích aplikacích
 
 ## Zavedení
@@ -87,11 +82,3 @@ Otevřete soubor DICOM pomocí `FileStream` z vámi zadaného adresáře.
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

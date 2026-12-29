@@ -51,11 +51,6 @@ url: /th/java/format-conversion-export/image-conversion-aspose-imaging-java-tga-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการแปลงและแก้ไขภาพด้วย Aspose.Imaging Java
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการใช้พลังของ Aspose.Imaging Java สำหรับงานแปลงและแก้ไขภาพ ไม่ว่าคุณจะต้องการ **convert png to tga** หรือปรับแต่งเมตาดาต้าในไฟล์ TGA ที่มีอยู่ คู่มือนี้ออกแบบมาเพื่อพาคุณผ่านทุกขั้นตอนอย่างง่ายดาย
@@ -285,17 +280,8 @@ A: Aspose.Imaging สามารถจัดการภาพหลายร�
 **ทดสอบด้วย:** Aspose.Imaging for Java 25.5  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [การแปลงภาพอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging: คู่มือเต็ม](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
 - [แปลง PNG เป็น PDF ใน Java ด้วย Aspose.Imaging: คู่มือเต็ม](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
 - [การประมวลผลภาพ PNG อย่างมีประสิทธิภาพด้วย Aspose.Imaging สำหรับ Java - คู่มือขั้นตอนต่อขั้นตอน](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ความโปร่งใสของภาพ: การนำ Aspose.Imaging Java ไปใช้เพื่อแสดงความทึบของ PNG
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ if (opacity == 0) {
 - **สนับสนุน**:เข้าร่วมการสนทนาและถามคำถามใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
 
 ด้วยคู่มือที่ครอบคลุมนี้ ตอนนี้คุณก็พร้อมที่จะเรียนรู้ความโปร่งใสของภาพใน Java โดยใช้ Aspose.Imaging แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ko/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET을 사용하여 타원 그리기
 
 이 튜토리얼에서는 Aspose.Imaging for .NET을 사용하여 **타원을 그리는 방법**을 보여드립니다. Aspose.Imaging은 .NET 애플리케이션 내에서 다양한 형식의 이미지를 조작하고 생성할 수 있는 강력한 라이브러리입니다. 개념과 전제 조건을 소개한 뒤, 각 예제를 여러 단계로 나누어 명확히 이해할 수 있도록 하겠습니다.
@@ -155,14 +149,6 @@ Aspose.Imaging for .NET에 대한 자세한 문서는 [documentation page](https
 ### Q5: Aspose.Imaging for .NET 사용 중 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 
 문제가 발생하면 [forum](https://forum.aspose.com/)에서 Aspose 커뮤니티에 문의하고 지원을 받을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

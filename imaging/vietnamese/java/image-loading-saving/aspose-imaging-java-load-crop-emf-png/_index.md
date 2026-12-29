@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác hình ảnh với Aspose.Imaging Java: Tải, cắt EMF và chuyển đổi sang PNG
 
 ## Giới thiệu
@@ -212,11 +207,3 @@ Bây giờ bạn đã thành thạo cách tải, cắt các tệp EMF và chuy�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tận dụng sức mạnh của Aspose.Imaging Java để nâng cao khả năng xử lý hình ảnh của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit animované PNG soubory ze souborů TIFF pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -179,11 +174,3 @@ A: Viz fórum podpory [zde](https://forum.aspose.com/c/imaging/14) o pomoc.
 - **Bezplatná zkušební verze**: [Začít zdarma](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence**: [Přihlaste se zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

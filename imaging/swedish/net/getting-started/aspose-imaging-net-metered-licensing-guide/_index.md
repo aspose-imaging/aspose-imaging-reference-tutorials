@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera mätlicenser i Aspose.Imaging för .NET
 
 ## Introduktion
@@ -171,11 +166,3 @@ A5: Besök [Asposes dokumentation](https://reference.aspose.com/imaging/net/) oc
 - **Köpa**Köp licenser via [Aspose köpportal](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose Gratis Testperioder](https://releases.aspose.com/imaging/net/).
 - **Tillfällig licens**Erhåll en tillfällig licens genom [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

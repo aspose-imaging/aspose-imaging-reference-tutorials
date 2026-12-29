@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Citra DICOM Menggunakan Aspose.Imaging Java: Panduan Lengkap
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk dukungan da
 - **Mendukung:** Bergabunglah dengan komunitas Aspose di forum dukungan mereka untuk mendapatkan bantuan.
 
 Dengan mengikuti panduan ini, Anda akan siap untuk mulai memanfaatkan kemampuan Aspose.Imaging dalam aplikasi Java Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

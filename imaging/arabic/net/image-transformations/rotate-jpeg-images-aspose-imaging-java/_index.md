@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تدوير صور JPEG باستخدام Aspose.Imaging في Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -177,11 +172,3 @@ public class ImageRotator {
 - **تنزيل Aspose.Imaging**: [صفحة الإصدارات](https://releases.aspose.com/imaging/net/)
 - **خيارات ترخيص الشراء**: [اشتري الآن](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص مؤقت**:تحقق من خيارات التجربة في [قسم التنزيلات](https://releases.aspose.com/imaging/net/) أو الحصول على ترخيص مؤقت عبر [نموذج طلب الترخيص](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

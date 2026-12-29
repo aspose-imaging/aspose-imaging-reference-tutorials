@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Экспорт файлов EMF в растровые форматы с помощью Aspose.Imaging для .NET: полное руководство
 
 ## Введение
@@ -178,11 +173,3 @@ image.Save(outputfile + ".webp", new WebPOptions { VectorRasterizationOptions = 
 - **Покупка**: Для получения полной лицензии посетите [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы оценить Aspose.Imaging по адресу [Бесплатные пробные версии Aspose](https://releases.aspose.com/imaging/net/).
 - **Временная лицензия**: Получите временную лицензию для полного доступа через [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

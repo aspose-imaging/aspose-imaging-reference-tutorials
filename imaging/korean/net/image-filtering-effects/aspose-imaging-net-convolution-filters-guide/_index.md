@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 합성 필터 구현: 종합 가이드
 
 ## 소개
@@ -224,11 +219,3 @@ namespace ImageProcessing.Filters
 - 다양한 커널과 필터 조합을 실험해 이미지에 미치는 효과를 확인해보세요.
 - 이러한 필터링 기술을 이미지 조작이 필요한 대규모 프로젝트나 애플리케이션에 통합합니다.
 - Aspose.Imaging의 이미지 변환 및 메타데이터 편집 등 다른 기능도 살펴보고 툴킷을 더욱 향상시켜 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

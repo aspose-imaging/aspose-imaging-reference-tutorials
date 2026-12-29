@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effiziente SVG-zu-PDF-Konvertierung mit Aspose.Imaging .NET
 
 ## Einführung
@@ -235,11 +230,3 @@ public class SvgCallbackFontTest : SvgResourceKeeperCallback
 ### Tipps zur Leistungsoptimierung
 - Verwenden Sie effiziente Dateiverwaltungspraktiken, z. B. das sofortige Entsorgen von Streams nach der Verwendung.
 - Minimieren Sie die Speichernutzung, indem Sie nicht verwendete Objekte und Verzeichnisse löschen, sobald die Verarbeitung abgeschlossen ist.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

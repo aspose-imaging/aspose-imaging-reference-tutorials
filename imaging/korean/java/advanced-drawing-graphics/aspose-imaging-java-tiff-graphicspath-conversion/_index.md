@@ -69,10 +69,6 @@ url: /ko/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-co
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF에서 GraphicsPath 만들기 (Aspose.Imaging for Java 사용)
 
 **소개**
@@ -301,11 +297,3 @@ A: 필요한 프레임만 로드하고 객체를 즉시 폐기하며, 가능한 
 - [Learn to Create Advanced Drawings with Aspose.Imaging for Java](/imaging/java/advanced-drawing-graphics/)
 - [Aspose.Imaging Java: Load and Save TIFF Frames Efficiently](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
 - [Create Bezier Image Java with Aspose.Imaging – Tutorial](/imaging/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

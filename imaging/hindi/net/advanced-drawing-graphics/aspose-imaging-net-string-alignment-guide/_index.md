@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके .NET में मास्टर स्ट्रिंग संरेखण
 
 ## परिचय
@@ -185,11 +180,3 @@ Aspose.Imaging के साथ काम करते समय, इन प्�
    - विभिन्न संरेखणों के साथ पाठ बनाने सहित छवियों के प्रसंस्करण के लिए एक शक्तिशाली लाइब्रेरी।
 2. **मैं .NET के लिए Aspose.Imaging कैसे सेट अप करूँ?**
    - सेटअप अनुभाग में बताए अनुसार NuGet पैकेज मैनेजर या CLI के माध्यम से इंस्टॉल करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

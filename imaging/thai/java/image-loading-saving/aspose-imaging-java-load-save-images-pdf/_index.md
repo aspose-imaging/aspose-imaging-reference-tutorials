@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพใน Java: การโหลดและบันทึกภาพเป็น PDF ด้วย Aspose.Imaging
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ A5: ต้องมีใบอนุญาตที่ถูกต้องจ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 ใช้พลังของ Aspose.Imaging Java เพื่อยกระดับความสามารถในการประมวลผลภาพของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

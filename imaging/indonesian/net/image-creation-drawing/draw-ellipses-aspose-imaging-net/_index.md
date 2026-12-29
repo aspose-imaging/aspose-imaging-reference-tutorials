@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggambar Elips pada Gambar Menggunakan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Langkah selanjutnya dapat mencakup mengintegrasikan fitur ini ke dalam aplikasi 
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Cobalah menerapkan teknik ini dalam proyek Anda berikutnya dan lihat bagaimana Aspose.Imaging untuk .NET dapat meningkatkan kemampuan pemrosesan gambar Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

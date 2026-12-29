@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen rechtzetten met Aspose.Imaging in Java
 
 ## Invoering
@@ -185,11 +180,3 @@ A: Nadat u een tijdelijke licentie hebt aangeschaft of verkregen, configureert u
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 We hopen dat deze handleiding je helpt om de deskewing-functies efficiënt te implementeren in je Java-applicaties met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

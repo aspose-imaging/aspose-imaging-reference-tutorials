@@ -8,12 +8,6 @@ url: /ja/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透かしの追加方法 – 斜め画像透かし (Java)
 
 画像にスタイリッシュな斜め方向の **透かしを追加する方法** を探しているなら、Aspose.Imaging for Java が手間なく実現します。このステップバイステップのチュートリアルでは、JPG（またはサポートされている任意の形式）の画像に 45 度回転したテキスト透かしを追加する手順を解説します。Java の達人である必要はありません – 各ブロックは平易な言葉で説明しているので、数分で結果を再現できます。
@@ -172,11 +166,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **最終更新日:** 2026-01-09  
 **テスト環境:** Aspose.Imaging for Java 24.11（執筆時点の最新）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

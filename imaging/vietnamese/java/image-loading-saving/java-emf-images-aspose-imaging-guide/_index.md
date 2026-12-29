@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về cách tải, cắt và lưu hình ảnh EMF trong Java bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ A5: Thực hiện theo các bước được nêu trong phần mua giấy phép 
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể khám phá thêm các khả năng của Aspose.Imaging và giải quyết mọi thách thức bạn gặp phải trong quá trình triển khai. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

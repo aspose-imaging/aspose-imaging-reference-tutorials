@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java में महारत हासिल करना: TIFF छवियों को लोड करना और सहेजना
 
 **परिचय**
@@ -169,11 +164,3 @@ Aspose.Imaging के साथ प्रदर्शन को अनुकू�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 इस व्यापक गाइड का पालन करके, आप TIFF छवियों को प्रभावी ढंग से प्रबंधित करने के लिए Aspose.Imaging for Java की पूरी क्षमता का उपयोग कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

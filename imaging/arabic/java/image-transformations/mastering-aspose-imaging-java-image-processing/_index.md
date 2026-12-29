@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا مع Aspose.Imaging
 
 **استخدم قوة Aspose.Imaging لتحميل وتحديد تنسيقات الصور المختلفة باستخدام Java**
@@ -190,11 +185,3 @@ for (int hint : textRenderingHints) {
    - قم بزيارة [مستودع Aspose.Imaging على GitHub](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) للحصول على عينات أكواد شاملة وحالات استخدام.
 
 استكشف هذه الموارد بشكل أكبر لتعميق فهمك وتعزيز تطبيقات Java الخاصة بك بإمكانيات معالجة الصور القوية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

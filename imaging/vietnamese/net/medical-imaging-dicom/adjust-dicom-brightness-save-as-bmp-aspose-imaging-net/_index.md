@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Điều chỉnh và lưu hình ảnh DICOM dưới dạng BMP bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng chỉnh sửa 
 - **Tài liệu**: [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Tải xuống Thư viện**: [Phát hành](https://releases.aspose.com/imaging/net/)
 - **Mua giấy phép**: [Cổng thông tin mua sắm Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

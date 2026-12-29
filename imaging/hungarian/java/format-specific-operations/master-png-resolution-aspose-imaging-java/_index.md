@@ -80,10 +80,6 @@ url: /hu/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a PNG felbontását Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -309,10 +305,3 @@ A: A könyvtár szálbiztos; tucatokat is feldolgozhat egyszerre, csak a szerver
 - [Mesteri PNG átlátszóság Java-ban az Aspose.Imaging könyvtárral](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java képfelbontás – Kép felbontás igazítás mesterfokon az Aspose.Imaging for Java segítségével](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Kép betöltés mesterfokon Java-ban az Aspose.Imaging segítségével: Lépésről‑lépésre útmutató](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

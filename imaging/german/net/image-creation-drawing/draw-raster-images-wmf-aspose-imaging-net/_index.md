@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So zeichnen Sie Rasterbilder mit Aspose.Imaging für .NET auf WMF-Dateien
 
 ## Einführung
@@ -190,11 +185,3 @@ Ja, Sie können Hilfe suchen auf [Asposes Foren](https://forum.aspose.com/c/imag
 - **Lizenz erwerben**: Kaufen Sie eine Lizenz zur weiteren Nutzung bei [dieser Link](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Testen Sie die Funktionen, indem Sie eine Testversion herunterladen [Hier](https://releases.aspose.com/imaging/net/)
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz für den Zugriff auf alle Funktionen an [Hier](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

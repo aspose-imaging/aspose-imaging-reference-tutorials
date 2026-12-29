@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí změny velikosti obrázků DICOM pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -183,11 +178,3 @@ Jste připraveni posunout své dovednosti dále? Vyzkoušejte tyto techniky a uv
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto komplexního průvodce byste nyní měli být vybaveni k efektivní správě úloh zpracování obrazu DICOM pomocí Aspose.Imaging pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

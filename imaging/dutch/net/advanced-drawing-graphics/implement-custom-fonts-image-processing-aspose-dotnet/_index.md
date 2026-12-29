@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste lettertypemappen en beeldverwerking implementeren met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -163,11 +158,3 @@ Je hebt nu ontdekt hoe je Aspose.Imaging voor .NET kunt gebruiken om aangepaste 
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 We hopen dat deze tutorial je waardevolle inzichten heeft gegeven in het effectief gebruiken van Aspose.Imaging voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

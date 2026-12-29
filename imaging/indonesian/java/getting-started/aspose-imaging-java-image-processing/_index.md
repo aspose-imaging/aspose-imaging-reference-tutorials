@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar dengan Aspose.Imaging Java: Memuat dan Mengolah Gambar Raster
 
 ## Perkenalan
@@ -195,11 +190,3 @@ Siap untuk meningkatkan keterampilan pemrosesan gambar Anda ke tingkat berikutny
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk menjelajahi fitur-fitur di [Unduhan Aspose](https://releases.aspose.com/imaging/java/).
 - **Lisensi Sementara**: Minta lisensi sementara untuk pengujian yang diperpanjang di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dengan komunitas dan cari bantuan di [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

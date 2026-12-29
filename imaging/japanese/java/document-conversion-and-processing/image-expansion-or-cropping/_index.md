@@ -14,12 +14,6 @@ url: /ja/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java を使用した画像の矩形へのクロップ方法
 
 今日の急速に変化するデジタル世界では、**画像のクロップ方法**を迅速かつ確実に把握することが、Javaベースの画像ワークフローにおける重要な要件です。ウェブサービス向けにユーザーがアップロードした写真をトリミングしたり、eコマースカタログ用に一貫したサムネイルを生成したり、マーケティングキャンペーン用の資産を準備したりする場合でも、Aspose.Imaging for Java はクリーンで高性能な API を提供し、作業を完了させます。このチュートリアルでは、画像から矩形をクロップし、画像キャンバスを拡張する手順を解説します。Java 画像処理技術を習得したい方に最適です。
@@ -135,11 +129,3 @@ A: はい、無料トライアルでライブラリを試すことができま�
 **最終更新日:** 2026-05-03  
 **テスト環境:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

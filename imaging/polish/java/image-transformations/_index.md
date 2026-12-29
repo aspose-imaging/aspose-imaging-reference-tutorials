@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki transformacji obrazu Java dla Aspose.Imaging
 
 Nasze samouczki dotyczące transformacji obrazu zapewniają szczegółowe wskazówki dotyczące manipulowania geometrią i wymiarami obrazu za pomocą języka Java. Postępuj zgodnie z tymi praktycznymi przewodnikami, aby dowiedzieć się, jak proporcjonalnie zmieniać rozmiar obrazów, przycinać określone obszary, obracać obrazy pod precyzyjnymi kątami i wdrażać złożone transformacje geometryczne. Te samouczki zawierają kompletne przykłady kodu Java dla typowych operacji transformacji, pomagając w tworzeniu aplikacji, które mogą precyzyjnie kontrolować wygląd i wymiary obrazu.
@@ -81,11 +76,3 @@ Dowiedz się, jak zmieniać rozmiar obrazów w Javie za pomocą Aspose.Imaging i
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

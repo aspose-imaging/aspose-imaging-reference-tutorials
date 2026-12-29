@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging ile Görüntüleri Yükleme ve Döndürme Uygulaması: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -196,11 +191,3 @@ Bu teknikleri bugün projelerinizde uygulamaya çalışın ve Aspose.Imaging for
 - **Destek:** Topluluğa katılın ve yardım alın [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, Aspose.Imaging'i Java projelerinize etkili bir şekilde entegre edebilir ve görüntü yükleme ve döndürme işlemlerini kolaylıkla halledebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

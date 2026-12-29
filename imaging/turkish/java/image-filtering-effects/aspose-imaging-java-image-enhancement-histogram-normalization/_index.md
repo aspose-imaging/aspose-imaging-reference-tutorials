@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Görüntü Geliştirmede Ustalaşma: Aspose.Imaging Java'yı kullanarak bir Görüntünün Histogramını Yükleme ve Normalleştirme
 
 ## giriiş
@@ -187,11 +182,3 @@ Bu teknikleri kendi imaj projelerinizde deneyerek bugün harekete geçin!
 - **Destek**: [Foruma Katılın](https://forum.aspose.com/c/imaging/14)
 
 Bu yönergeleri izleyerek, Aspose.Imaging Java'nın histogram normalizasyon özelliklerini kullanarak görüntülerinizi geliştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

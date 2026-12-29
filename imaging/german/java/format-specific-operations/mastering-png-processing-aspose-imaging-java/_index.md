@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG-Bildverarbeitung in Java mit Aspose.Imaging meistern
 
 ## Einführung
@@ -205,11 +200,3 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie noch heute, diese Lösunge
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Mit diesem umfassenden Leitfaden sind Sie nun bestens gerüstet, um die PNG-Bildverarbeitung in Java mit Aspose.Imaging zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

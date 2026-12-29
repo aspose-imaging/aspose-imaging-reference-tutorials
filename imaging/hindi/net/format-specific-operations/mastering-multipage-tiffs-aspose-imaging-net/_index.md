@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ इमेज प्रोसेसिंग में महारत हासिल करना: मल्टीपेज TIFF फ़ाइलें बनाना
 
 ## परिचय
@@ -161,11 +156,3 @@ Aspose.Imaging की अन्य सुविधाओं, जैसे छव
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 यह व्यापक गाइड आपको अपनी परियोजनाओं में Aspose.Imaging for .NET का प्रभावी ढंग से उपयोग करने के ज्ञान से लैस करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

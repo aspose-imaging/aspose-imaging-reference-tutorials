@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضفاء طابع DICOM على الصور بسهولة باستخدام Aspose.Imaging لـ .NET
 
 التدرج اللوني (Dithering) تقنية أساسية لمعالجة الصور، تُستخدم لتقليل عدد الألوان في الصورة مع الحفاظ على جودتها. في هذا الدليل المُفصّل، سنستكشف كيفية إجراء التدرج اللوني على صورة DICOM باستخدام Aspose.Imaging لـ .NET. تُوفّر هذه المكتبة الفعّالة مجموعة واسعة من الميزات لمعالجة الصور، مما يجعلها خيارًا ممتازًا للمطورين الذين يعملون على الصور الطبية. 
@@ -100,11 +94,3 @@ A4: بعض البدائل لـ Aspose.Imaging لـ .NET تشمل ImageMagick وO
 ### س5: كيف يمكنني الحصول على الدعم لـ Aspose.Imaging لـ .NET؟
 
 أ5: يمكنك العثور على المساعدة والدعم على [منتديات Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

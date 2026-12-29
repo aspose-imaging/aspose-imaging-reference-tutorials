@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Usta Görüntü İşleme: Aspose.Imaging Java'yı kullanarak Filigranları Döndürme ve Ekleme
 
 ## giriiş
@@ -261,11 +256,3 @@ C5: İşlemler sırasında bellek kullanımını azaltmak için Aspose.Imaging'i
 - **Destek Forumu:** [Aspose.Görüntüleme Desteği](https://forum.aspose.com/c/imaging/14)
 
 Bu eğitimin, Aspose.Imaging for Java kullanarak görüntü işleme görevlerinizi geliştirmeniz için gereken becerileri size kazandırdığını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

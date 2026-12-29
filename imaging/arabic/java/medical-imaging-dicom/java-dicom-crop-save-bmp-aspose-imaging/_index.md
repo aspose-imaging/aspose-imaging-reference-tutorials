@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صورة DICOM وقصها وحفظها بتنسيق BMP باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -223,11 +218,3 @@ public class SaveCroppedDicomAsBmp {
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا لتنفيذ معالجة صور DICOM في جافا باستخدام Aspose.Imaging. برمجةً ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

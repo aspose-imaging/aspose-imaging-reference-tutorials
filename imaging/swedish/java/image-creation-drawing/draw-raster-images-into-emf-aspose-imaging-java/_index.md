@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ritar rasterbilder till EMF med hjälp av Aspose.Imaging för Java
 
 ## Introduktion
@@ -217,11 +212,3 @@ Redo att tillämpa det du har lärt dig? Försök att implementera dessa teknike
 - **Supportforum**: [Aspose.Imaging-stöd](https://forum.aspose.com/c/imaging/14) 
 
 Ge dig ut på din resa med Aspose.Imaging för Java idag och lås upp nya potentialer inom bildbehandling!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

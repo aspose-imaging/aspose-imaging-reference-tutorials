@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging の .NET 医療画像および DICOM 処理チュートリアル
 
 医用画像処理チュートリアルでは、.NETでAspose.Imagingを用いてDICOMファイルを処理する方法を解説します。これらの専門ガイドでは、医用画像処理ワークフローに特有の、医用画像の調整、DICOMタグの操作、圧縮技術、フォーマット変換について解説します。各チュートリアルには、医用画像処理シナリオに対応した詳細なC#コードサンプルが含まれており、診断品質を維持しながら医用画像データを効果的に処理・管理できるヘルスケアアプリケーションの構築に役立ちます。
@@ -81,11 +76,3 @@ Aspose.Imaging .NET を使って DICOM 画像の回転操作をマスターし�
 - [Aspose.Imagingフォーラム](https://forum.aspose.com/c/imaging)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

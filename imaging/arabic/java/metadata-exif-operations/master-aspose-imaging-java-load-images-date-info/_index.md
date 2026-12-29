@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging Java: تحميل الصور واسترجاع معلومات التاريخ
 
 ## مقدمة
@@ -177,11 +172,3 @@ System.out.println("Last modify date using info from FileInfo and XMP metadata: 
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 لا تتردد في استكشاف هذه الموارد لمزيد من المعلومات والدعم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการปรับแกมมาในรูปภาพ DICOM โดยใช้ Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -141,11 +136,3 @@ image.Save(Path.Combine(dataDir, "output_image.bmp"), new BmpOptions());
 - **สนับสนุน**- [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 เพลิดเพลินไปกับการเขียนโค้ด และเพลิดเพลินไปกับการปรับปรุงภาพ DICOM ของคุณด้วย Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

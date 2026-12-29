@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 旋轉 DICOM 影像
 
 ## 介紹
@@ -102,11 +96,3 @@ A4：當然！ Aspose.Imaging for .NET 適合所有技能等級的開發人員�
 ### 問題5：Aspose.Imaging for .NET 有授權選項嗎？
 
 A5：是的，您可以在 [Aspose.Imaging 購買頁面](https://purchase.aspose.com/buy) 和 [臨時執照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

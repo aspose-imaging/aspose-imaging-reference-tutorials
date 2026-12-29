@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de metadados de imagem .NET e EXIF com Aspose.Imaging
 
 Nossos tutoriais de metadados e EXIF oferecem orientações abrangentes para o gerenciamento de informações de imagem usando o Aspose.Imaging em .NET. Esses guias detalhados demonstram como ler e gravar dados EXIF, gerenciar metadados XMP, manipular informações de miniaturas e implementar a preservação de metadados durante o processamento de imagens. Cada tutorial inclui exemplos completos de código C# para cenários comuns de metadados, ajudando você a criar aplicativos robustos que mantêm informações críticas de imagem ao longo dos fluxos de trabalho de processamento.
@@ -48,11 +43,3 @@ Aprenda a escrever e modificar dados EXIF para imagens JPEG sem esforço usando 
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

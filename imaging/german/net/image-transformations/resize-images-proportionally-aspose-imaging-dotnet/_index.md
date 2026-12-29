@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie die Größe von Bildern proportional mit Aspose.Imaging für .NET
 ## Einführung
 Die Größenanpassung von Bildern unter Beibehaltung ihrer ursprünglichen Proportionen ist in verschiedenen Anwendungen, wie z. B. Weboptimierung, Miniaturansichtenerstellung oder Druckvorbereitung, entscheidend. Mit Aspose.Imaging für .NET können Sie mühelos proportionale Bildgrößen anpassen und so sicherstellen, dass Ihre Bilder scharf und professionell bleiben.
@@ -129,11 +124,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Pro
 - [Kostenlose Testversion](https://releases.aspose.com/imaging/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

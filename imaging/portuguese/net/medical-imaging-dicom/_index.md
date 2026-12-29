@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de processamento DICOM e imagens médicas .NET para Aspose.Imaging
 
 Nossos tutoriais de imagens médicas mostram como processar arquivos DICOM usando o Aspose.Imaging em .NET. Esses guias especializados abordam ajustes de imagens médicas, manipulação de tags DICOM, técnicas de compressão e conversões de formato específicas para fluxos de trabalho de imagens médicas. Cada tutorial inclui exemplos detalhados de código C# para cenários de imagens médicas, ajudando você a criar aplicativos de saúde que podem processar e gerenciar dados de imagens médicas com eficácia, mantendo a qualidade do diagnóstico.
@@ -81,11 +76,3 @@ Domine a arte de rotacionar imagens DICOM com o Aspose.Imaging .NET. Este guia f
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

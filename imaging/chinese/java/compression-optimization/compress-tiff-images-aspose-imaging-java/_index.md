@@ -12,11 +12,6 @@ url: /zh/java/compression-optimization/compress-tiff-images-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 教程：使用 Aspose.Imaging Java 压缩 TIFF 图像
 
 ## 介绍
@@ -197,11 +192,3 @@ image.save(outputDir, outputSettings);
 **最后更新：** 2026-03-20  
 **测试环境：** Aspose.Imaging 25.5 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

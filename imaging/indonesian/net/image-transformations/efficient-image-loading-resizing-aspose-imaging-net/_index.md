@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pemuatan & Pengubahan Ukuran Gambar yang Efisien dengan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Siap untuk mencobanya? Mulailah menerapkan solusi ini dalam proyek Anda hari ini
    - Ya, dengan memilih metode resampling yang tepat seperti Lanczos atau Nearest Neighbor berdasarkan kebutuhan Anda.
 3. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Imaging untuk .NET?**
    - Meskipun menawarkan uji coba gratis, penggunaan jangka panjang mengharuskan pembelian lisensi dari situs web mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

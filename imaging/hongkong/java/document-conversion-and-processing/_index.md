@@ -12,12 +12,6 @@ url: /zh-hant/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件轉換與處理
 
 ## 介紹
@@ -182,11 +176,3 @@ A: 可以，API 能將來源影像的中繼資料複製到產生的 PDF 文件�
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

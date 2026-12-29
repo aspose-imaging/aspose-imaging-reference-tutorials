@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a conversão em lote de TIFF em .NET com Aspose.Imaging
 
 ## Introdução
@@ -150,11 +145,3 @@ Pronto para testar suas novas habilidades? Implemente esta solução no seu pró
 - Teste gratuito: [Experimente o Aspose.Imaging para .NET](https://releases.aspose.com/imaging/net/)
 - Licença temporária: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - Apoiar: [Fóruns Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

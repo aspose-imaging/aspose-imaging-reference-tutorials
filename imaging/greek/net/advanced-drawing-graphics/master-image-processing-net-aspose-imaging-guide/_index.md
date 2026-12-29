@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας σε .NET με το Aspose.Imaging: Ένας ολοκληρωμένος οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ A5: Επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](h
 - **Λήψη:** Αποκτήστε την τελευταία έκδοση του Aspose.Imaging από [εδώ](https://releases.aspose.com/imaging/net/).
 - **Αγορά:** Αγοράστε άδειες χρήσης για εμπορική χρήση μέσω [Η πύλη αγορών της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή:** Δοκιμάστε λειτουργίες με μια προσωρινή άδεια χρήσης που είναι διαθέσιμη στη διεύθυνση [Η δοκιμαστική σελίδα του Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

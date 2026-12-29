@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter des images dans .NET avec Aspose.Imaging : guide complet
 
 ## Introduction
@@ -159,11 +154,3 @@ Pour plus de lectures et d’assistance :
 - **Soutien**: Visitez le [Forum Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide et des discussions communautaires.
 
 En maîtrisant ces techniques, vous serez bien équipé pour aborder un large éventail de tâches de traitement d'images en toute confiance. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

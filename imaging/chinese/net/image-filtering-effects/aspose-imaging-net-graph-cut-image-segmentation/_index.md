@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Imaging .NET 进行图像分割：图形切割自动遮罩综合指南
 
 ## 介绍
@@ -179,11 +174,3 @@ File.Delete(Path.Combine("YOUR_OUTPUT_DIRECTORY", "output.png"));
 - **下载**：通过以下方式访问最新版本 [Aspose 版本](https://releases。aspose.com/imaging/net/).
 - **购买和免费试用**：考虑尝试或通过官方购买 [Aspose 购买页面](https://purchase.aspose.com/buy) 和 [免费试用](https://releases。aspose.com/imaging/net/).
 - **支持**：如有任何疑问，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

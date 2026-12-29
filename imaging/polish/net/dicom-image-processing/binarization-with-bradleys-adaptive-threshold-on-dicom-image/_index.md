@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binaryzacja z adaptacyjnym progiem Bradleya na obrazie DICOM w Aspose.Imaging dla .NET
 
 Czy chcesz zastosować Bradley's Adaptive Threshold do obrazu DICOM przy użyciu Aspose.Imaging dla .NET? W tym kompleksowym samouczku przeprowadzimy Cię przez proces krok po kroku. Pod koniec tego przewodnika będziesz w stanie wydajnie wykonywać binaryzację obrazów DICOM. Omówimy wszystko, od wymagań wstępnych po importowanie przestrzeni nazw i rozbicie każdego przykładu na wiele kroków.
@@ -32,7 +26,6 @@ Przygotuj obraz DICOM, który chcesz zbinaryzować. Powinieneś mieć gotową ś
 ## Importowanie przestrzeni nazw
 
 tej sekcji zaimportujemy niezbędne przestrzenie nazw do pracy z Aspose.Imaging dla .NET. Ten krok jest niezbędny, aby udostępnić wszystkie funkcjonalności kodowi.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej [Tutaj](https:/
 ### P5: W jaki sposób mogę uzyskać pomoc techniczną dotyczącą Aspose.Imaging dla platformy .NET?
 
 A5: Możesz dołączyć do społeczności Aspose i uzyskać wsparcie od innych programistów na [Forum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Imaging Java 進行影像處理：繪製形狀的綜合指南
 
 ## 介紹
@@ -240,11 +235,3 @@ image.save("YOUR_OUTPUT_DIRECTORY/sample.bmp");
 ---
 
 透過這份全面的指南，您就可以開始使用 Aspose.Imaging for Java 像專業人士一樣繪製和處理圖像！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

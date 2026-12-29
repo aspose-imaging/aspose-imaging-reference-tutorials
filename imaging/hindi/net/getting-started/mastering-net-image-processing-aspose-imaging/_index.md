@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET इमेज प्रोसेसिंग में महारत हासिल करना: Aspose.Imaging के साथ संशोधन तिथियों को लोड करना और पुनः प्राप्त करना
 
 ## परिचय
@@ -136,11 +131,3 @@ Aspose.Imaging का उपयोग विभिन्न परिदृश�
 - **सहयता मंच**: [यहां प्रश्न पूछें](https://forum.aspose.com/c/imaging/14)
 
 अपने .NET अनुप्रयोगों को मजबूत छवि प्रसंस्करण क्षमताओं के साथ बढ़ाने के लिए आज ही Aspose.Imaging का उपयोग शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

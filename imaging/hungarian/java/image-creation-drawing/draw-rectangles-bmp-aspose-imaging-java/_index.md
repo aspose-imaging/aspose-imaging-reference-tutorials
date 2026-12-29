@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan rajzoljunk téglalapokat BMP fájlokban az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Az útmutató követésével megtanultad, hogyan használhatod hatékonyan az As
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/imaging/14)
 
 Most, hogy minden eszközzel és tudással rendelkezel, kezdj el kísérletezni az Aspose.Imaging for Java programmal, hogy szabadjára engedhesd kreativitásodat a képfeldolgozásban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

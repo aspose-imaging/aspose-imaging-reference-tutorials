@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 선과 모양을 그리는 법 마스터하기
 
 ## 소개
@@ -258,11 +253,3 @@ using (EmfImage image = graphics.EndRecording())
 - Aspose.Imaging이 제공하는 모든 기능을 살펴보세요.
 - 기존 프로젝트에 이러한 도면 기능을 통합하는 것을 고려해보세요.
 - 여러분의 창작물을 공유하거나 개발자 커뮤니티에서 피드백을 받아 기술을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

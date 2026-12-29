@@ -75,10 +75,6 @@ url: /java/format-specific-operations/java-eps-preview-safe-file-deletion-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preview EPS images and delete files with aspose imaging java
 
 ## Introduction
@@ -300,11 +296,3 @@ A: Enable `LoadOptions.setUseEmbeddedColorManagement(true)` to respect the EPS c
 - [How to Load and Display Images with Aspose.Imaging for Java | Step-by-Step Guide](/imaging/java/image-loading-saving/load-display-images-aspose-imaging-java/)
 - [Convert EMF to PDF with Aspose.Imaging Java - Step-by-Step Guide](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
 - [Extract JPEG Thumbnails with Aspose.Imaging for Java: Step-by-Step Guide](/imaging/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

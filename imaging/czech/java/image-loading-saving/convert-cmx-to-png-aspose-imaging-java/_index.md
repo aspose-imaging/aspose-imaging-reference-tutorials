@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí Aspose.Imaging v Javě: Převod souborů CMX do PNG
 
 ## Zavedení
@@ -221,11 +216,3 @@ A: Využijte dávkové zpracování a optimalizujte nastavení paměti pro efekt
 - **Podpora**Zapojte se do diskuse o problémech se zpracováním obrazu v [Fóra Aspose](https://forum.aspose.com/c/imaging/14)
 
 Pusťte se do svého dalšího projektu s důvěrou, protože máte nástroje a znalosti pro bezproblémový převod souborů CMX. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

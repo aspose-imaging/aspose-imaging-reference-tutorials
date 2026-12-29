@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kompresi Dasar JPEG dengan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Siap untuk meningkatkan keterampilan pemrosesan gambar Anda ke tingkat berikutny
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Panduan lengkap ini akan mengarahkan Anda ke jalur yang tepat untuk menguasai kompresi dasar JPEG dengan Aspose.Imaging untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

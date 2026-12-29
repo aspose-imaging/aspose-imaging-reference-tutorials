@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge du stockage des balises XMP dans Aspose.Imaging pour .NET
 
 Aspose.Imaging pour .NET est une bibliothèque puissante qui vous permet de travailler avec différents formats d'image dans l'environnement .NET. Dans ce tutoriel, nous découvrirons comment prendre en charge le stockage des balises XMP (Extensible Metadata Platform) dans Aspose.Imaging pour .NET. Les balises XMP sont essentielles pour ajouter des métadonnées aux images, facilitant ainsi l'organisation et la gestion de vos ressources numériques. Nous décomposerons le processus en plusieurs étapes pour vous aider à comprendre comment y parvenir.
@@ -122,12 +116,3 @@ A4 : Vous pouvez visiter le [Forum Aspose.Imaging pour .NET](https://forum.aspos
 ### Q5 : Comment puis-je obtenir une licence temporaire pour Aspose.Imaging pour .NET ?
 
 A5 : Vous pouvez obtenir une licence temporaire pour Aspose.Imaging pour .NET en visitant [ce lien](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

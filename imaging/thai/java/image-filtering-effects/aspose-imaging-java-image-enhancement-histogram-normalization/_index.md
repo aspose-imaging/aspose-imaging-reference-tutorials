@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การปรับปรุงภาพ: โหลดและทำให้ฮิสโทแกรมของภาพเป็นมาตรฐานโดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **สนับสนุน**- [เข้าร่วมฟอรั่ม](https://forum.aspose.com/c/imaging/14)
 
 หากปฏิบัติตามแนวทางเหล่านี้ คุณจะพร้อมปรับปรุงภาพของคุณโดยใช้ฟีเจอร์การปรับมาตรฐานฮิสโทแกรมของ Aspose.Imaging Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een gedraaid tekstwatermerk toepassen in .NET met behulp van Aspose.Imaging
 
 ## Invoering
@@ -162,11 +157,3 @@ Je hebt met succes geleerd hoe je een gedraaid tekstwatermerk op een afbeelding 
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Probeer deze stappen eens uit en zie hoe Aspose.Imaging uw beeldverwerkingstaken kan stroomlijnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

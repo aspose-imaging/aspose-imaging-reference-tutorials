@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést vícesnímkové obrázky TIFF do formátu JPEG pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -259,11 +254,3 @@ Jste připraveni implementovat toto řešení? Vyzkoušejte ho a uvidíte, jak v
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 S těmito zdroji a novými znalostmi jste dobře vybaveni k zahájení převodu obrázků TIFF do formátu JPEG pomocí Aspose.Imaging pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

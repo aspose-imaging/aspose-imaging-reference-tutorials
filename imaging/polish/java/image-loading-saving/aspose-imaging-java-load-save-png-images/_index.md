@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć Aspose.Imaging Java do ładowania i zapisywania obrazów PNG
 
 ## Wstęp
@@ -181,11 +176,3 @@ Gotowy do wdrożenia tych rozwiązań? Wypróbuj je w swoim następnym projekcie
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Zaimplementuj te techniki w swoich projektach Java, aby w pełni wykorzystać potencjał pakietu Aspose.Imaging w celu płynnego przetwarzania i manipulowania obrazami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

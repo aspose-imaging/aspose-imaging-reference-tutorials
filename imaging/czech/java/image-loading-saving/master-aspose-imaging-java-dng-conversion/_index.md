@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Imaging v Javě: Načítání a převod obrázků DNG
 
 ## Zavedení
@@ -192,11 +187,3 @@ Ano, Aspose.Imaging lze využít v komerčních aplikacích na základě přísl
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na svou cestu s Aspose.Imaging pro Javu ještě dnes a odemkněte plný potenciál zpracování obrazu ve vašich aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

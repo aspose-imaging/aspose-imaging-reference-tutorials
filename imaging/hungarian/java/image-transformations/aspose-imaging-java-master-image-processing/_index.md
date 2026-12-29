@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása az Aspose.Imaging segítségével Java-ban: Háttér betöltése, mentése és eltávolítása
 
 ## Bevezetés
@@ -220,11 +215,3 @@ Látogatás [Aspose támogatás](https://forum.aspose.com/c/imaging/14) kérjen 
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Az útmutató követésével felkészült leszel arra, hogy kihasználd az Aspose.Imaging for Java hatékony képfeldolgozási képességeit a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

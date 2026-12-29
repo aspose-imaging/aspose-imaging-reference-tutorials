@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Geïndexeerde PSD-bestanden maken met Aspose.Imaging voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -153,11 +148,3 @@ Klaar om verder te ontdekken? Probeer de oplossing eens in een praktijkscenario!
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog aan uw beeldbewerkingsreis met Aspose.Imaging en ontdek nieuwe mogelijkheden op het gebied van digitale beeldmanipulatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

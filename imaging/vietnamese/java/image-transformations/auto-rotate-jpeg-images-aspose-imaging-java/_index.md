@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging Java: Tải, Tự động xoay và Lưu hình ảnh JPEG
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Sẵn sàng đón nhận thử thách tiếp theo? Áp dụng các kỹ thuật 
 - **Ủng hộ**: Tham gia diễn đàn cộng đồng để được hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14). 
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để xử lý ảnh JPEG bằng Aspose.Imaging cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

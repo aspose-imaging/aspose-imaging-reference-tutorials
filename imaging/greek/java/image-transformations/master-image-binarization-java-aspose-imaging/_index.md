@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτώντας τη Δυαδοποίηση Εικόνας με Σταθερό Κατώφλι χρησιμοποιώντας Aspose.Imaging Java
 
 **Εισαγωγή**
@@ -194,11 +189,3 @@ A5: Ναι, το Aspose.Imaging υποστηρίζει ένα ευρύ φάσμ�
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ακολουθώντας αυτό το σεμινάριο, έχετε εξοπλίσει τον εαυτό σας με τις δεξιότητες για να αντιμετωπίσετε αποτελεσματικά τις εργασίες δυαδοποίησης εικόνων χρησιμοποιώντας το Aspose.Imaging για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

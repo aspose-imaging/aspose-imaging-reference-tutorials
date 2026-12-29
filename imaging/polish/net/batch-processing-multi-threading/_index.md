@@ -9,11 +9,6 @@ url: /pl/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wielowątkowo przetwarzać Aspose.Imaging w .NET: przetwarzanie wsadowe i tutoriale wielowątkowości
 
 ## Szybkie odpowiedzi
@@ -72,11 +67,3 @@ A: Licencja tymczasowa nie nakłada żadnych ograniczeń funkcjonalnych na wielo
 **Ostatnia aktualizacja:** 2026-02-12  
 **Testowano z:** Aspose.Imaging 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

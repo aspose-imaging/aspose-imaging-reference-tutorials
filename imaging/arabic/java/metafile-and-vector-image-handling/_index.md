@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصور المتجهة والملفات التعريفية
 
 ## مقدمة
@@ -63,11 +57,3 @@
 تعلّم كيفية تحويل SVG إلى EMF باستخدام Aspose.Imaging لجافا. حافظ على جودة الصورة وقابليتها للتوسع بسهولة.
 ### [مزامنة خاصية الجذر في الصور](./synchronize-root-property-in-images/)
 تعرّف على كيفية مزامنة خاصية الجذر في الصور باستخدام Aspose.Imaging لجافا. تمكّن من معالجة الصور بأمان تام باستخدام هذا الدليل المفصل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

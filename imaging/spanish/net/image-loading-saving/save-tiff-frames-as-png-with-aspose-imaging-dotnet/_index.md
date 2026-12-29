@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guardar fotogramas TIFF como PNG con Aspose.Imaging en .NET
 
 ## Dominando el procesamiento de imágenes en .NET: Guía paso a paso para guardar fotogramas TIFF como archivos PNG con Aspose.Imaging
@@ -183,11 +178,3 @@ Este tutorial ofrece una guía completa sobre cómo aprovechar Aspose.Imaging pa
 - [Versión de prueba gratuita](https://releases.aspose.com/imaging/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

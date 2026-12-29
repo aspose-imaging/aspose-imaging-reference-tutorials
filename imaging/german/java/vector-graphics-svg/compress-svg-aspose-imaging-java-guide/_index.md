@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassende Anleitung zum Komprimieren von SVG-Dateien mit Aspose.Imaging für Java
 
 ## Einführung
@@ -214,11 +209,3 @@ In diesem Tutorial haben wir untersucht, wie Sie komprimierte SVG-Dateien mit As
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Durch die Nutzung dieser Ressourcen können Sie die Fähigkeiten von Aspose.Imaging weiter erkunden und Ihre Java-Anwendungen mit leistungsstarken Bildverarbeitungsfunktionen erweitern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

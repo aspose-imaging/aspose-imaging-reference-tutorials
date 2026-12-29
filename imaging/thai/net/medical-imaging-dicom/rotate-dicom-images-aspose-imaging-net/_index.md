@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # หมุนภาพ DICOM โดยใช้ Aspose.Imaging .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -148,11 +143,3 @@ Aspose.Imaging เข้ากันได้กับ .NET Standard ทำใ�
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดของ Aspose.Imaging จาก [หน้าเผยแพร่](https://releases-aspose.com/imaging/net/).
 - **การซื้อและการออกใบอนุญาต:** รายละเอียดเพิ่มเติมเกี่ยวกับตัวเลือกการซื้อสามารถดูได้ที่ [ซื้อ](https://purchase.aspose.com/buy) และ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** หากมีคำถามหรือปัญหาใดๆ โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

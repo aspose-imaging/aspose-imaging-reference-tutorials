@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce načítáním, ořezáváním a ukládáním obrázků EMF v Javě pomocí Aspose.Imaging
 
 ## Zavedení
@@ -182,11 +177,3 @@ A5: Postupujte podle kroků uvedených v části o získání licence a získejt
 - **Podpora**: [Fórum komunity](https://forum.aspose.com/c/imaging/14)
 
 Využitím těchto zdrojů můžete dále prozkoumat možnosti Aspose.Imaging a řešit jakékoli problémy, se kterými se setkáte během implementace. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

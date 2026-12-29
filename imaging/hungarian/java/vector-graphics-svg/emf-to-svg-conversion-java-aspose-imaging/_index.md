@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EMF-SVG konverzió elsajátítása Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -208,11 +203,3 @@ Próbáld ki ezt a megoldást egy projektben még ma, és nézd meg, hogyan emel
 - **Vásárlás:** Licencek beszerzése közvetlenül a következőn keresztül: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Kezdje egy próbalicenccel a következő címen: [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/imaging/java/).
 - **Ideiglenes engedély:** Bővített értékeléshez kérjen segítséget a következőtől: [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,11 +70,6 @@ url: /ar/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-convers
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضغط PNG إلى JPEG في Java باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -276,17 +271,8 @@ image.save("YOUR_OUTPUT_DIRECTORY/halfGigImage.jpg", options);
 **تم الاختبار مع:** Aspose.Imaging 25.5 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [معالجة صور PNG بكفاءة باستخدام Aspose.Imaging for Java - دليل خطوة بخطوة](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [معالجة JPEG بكفاءة في Java باستخدام Aspose.Imaging: التحميل، الحفظ، والتحسين](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [تحويل الصور بكفاءة في Java باستخدام Aspose.Imaging: دليل كامل](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

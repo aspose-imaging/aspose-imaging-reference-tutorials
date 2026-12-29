@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تطبيق مرشح Gauss Wiener على الصور الملونة باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -161,11 +156,3 @@ image.Save(outputDir + "/ApplyGaussWienerFilter_out.gif");
 - **منتدى الدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين مشاريع معالجة الصور لديك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

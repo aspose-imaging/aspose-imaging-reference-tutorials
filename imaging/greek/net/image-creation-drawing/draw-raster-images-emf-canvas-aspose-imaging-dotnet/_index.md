@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να σχεδιάσετε μια εικόνα ράστερ σε έναν καμβά EMF χρησιμοποιώντας το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -159,11 +154,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 
 **5. Ποιες μορφές αρχείων υποστηρίζει το Aspose.Imaging για εικόνες ράστερ;**
 Το Aspose.Imaging υποστηρίζει ένα ευρύ φάσμα μορφών raster, συμπεριλαμβανομένων PNG, JPEG, BMP και TIFF, μεταξύ άλλων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

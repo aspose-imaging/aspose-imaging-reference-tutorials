@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat ztrátovou kompresi GIF pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -146,11 +141,3 @@ V tomto tutoriálu jste se naučili, jak aplikovat ztrátovou kompresi GIF pomoc
 - **Bezplatná zkušební verze**: [Vyzkoušejte to](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Ptejte se](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

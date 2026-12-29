@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thao tác hình ảnh chính: Sử dụng Aspose.Imaging Java để xoay và thêm hình mờ
 
 ## Giới thiệu
@@ -261,11 +256,3 @@ A5: Cân nhắc xử lý hình ảnh lớn thành nhiều phần nhỏ hơn, t�
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Chúng tôi hy vọng hướng dẫn này đã trang bị cho bạn các kỹ năng để nâng cao tác vụ xử lý hình ảnh của mình bằng Aspose.Imaging for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

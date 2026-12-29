@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Ukuran DICOM ke BMP Menggunakan Aspose.Imaging .NET untuk Pencitraan Medis
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Ya, tetapi Anda memerlukan lisensi yang valid untuk lingkungan produksi.
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk pengujian lanjutan.
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan keterampilan Anda dalam menggunakan Aspose.Imaging .NET secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

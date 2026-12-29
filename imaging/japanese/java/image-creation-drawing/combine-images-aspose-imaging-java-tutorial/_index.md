@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用して画像を結合する方法: ステップバイステップのチュートリアル
 
 ## 導入
@@ -180,11 +175,3 @@ Aspose.Imaging Java を使った画像結合の基本を習得しました。こ
 - **サポート：** https://forum.aspose.com/c/imaging/14
 
 今すぐ Aspose.Imaging for Java を試して、画像処理の新たな可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

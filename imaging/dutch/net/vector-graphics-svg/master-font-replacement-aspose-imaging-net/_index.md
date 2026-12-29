@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoofdlettertypevervanging in metabestanden met Aspose.Imaging voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -200,11 +195,3 @@ A1: Gebruik try-catch-blokken rond de `Image.Load` een methode om eventuele fout
 
 **V2: Kan ik andere lettertypen dan "Comic Sans MS" gebruiken om ontbrekende lettertypen te vervangen?**
 A2: Ja, u kunt elk geïnstalleerd lettertype instellen als standaard fallback-lettertype door het volgende aan te passen: `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 中的图像裁剪
 
 ## 介绍
@@ -151,11 +146,3 @@ A5：任务包括调整大小、格式转换以及过滤器和效果等高级编
 - **免费试用：** 通过以下方式开始试用 [这里](https://releases。aspose.com/imaging/net/).
 - **临时执照：** 通过以下方式申请延长测试 [此链接](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入社区论坛 [Aspose 支持](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

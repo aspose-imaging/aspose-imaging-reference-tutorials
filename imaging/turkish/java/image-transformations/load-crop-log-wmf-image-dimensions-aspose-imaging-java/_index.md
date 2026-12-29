@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak WMF Görüntüsünün Boyutlarını Yükleme, Kırpma ve Kaydetme
 
 ## giriiş
@@ -171,11 +166,3 @@ Sonraki adımlar Aspose.Imaging tarafından desteklenen diğer görüntü format
 - Destek Forumu: [Aspose.Imaging Topluluk Desteği](https://forum.aspose.com/c/imaging/14)
 
 Artık araçlara ve bilgiye sahip olduğunuza göre, bu çözümü bir sonraki projenizde uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

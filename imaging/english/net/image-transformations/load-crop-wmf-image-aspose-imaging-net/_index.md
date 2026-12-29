@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Load and Crop WMF Images Using Aspose.Imaging for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -194,11 +189,3 @@ Next steps could include experimenting with different image formats supported by
 - **Support Forum**: [Aspose Imaging Support](https://forum.aspose.com/c/imaging/14)
 
 Embark on your journey with Aspose.Imaging today and unlock the full potential of image processing in .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

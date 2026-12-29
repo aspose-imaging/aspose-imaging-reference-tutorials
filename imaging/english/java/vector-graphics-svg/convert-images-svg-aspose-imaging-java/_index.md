@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Processing with Aspose.Imaging Java: Convert Multiple Formats to SVG
 
 In today's digital age, handling various image formats efficiently is crucial for developers and businesses alike. Whether you're building a web application or processing media content, converting images to scalable vector graphics (SVG) can significantly enhance your project's performance and visual quality. This tutorial will walk you through using Aspose.Imaging Java to load multiple raster images and convert them into SVG format effortlessly.
@@ -211,11 +206,3 @@ This tutorial has equipped you with the knowledge to load multiple image formats
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) 
 
 By following this guide, you're well on your way to mastering image processing with Aspose.Imaging Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Phông chữ Tùy chỉnh trong Hình ảnh với Aspose.Imaging .NET
 ## Giới thiệu
 Cải thiện các ứng dụng .NET của bạn bằng cách kết hợp phông chữ tùy chỉnh vào xử lý hình ảnh với Aspose.Imaging cho .NET. Hướng dẫn này cung cấp hướng dẫn toàn diện về cách cấu hình và sử dụng các nguồn phông chữ tùy chỉnh để đạt được kết xuất văn bản phong phú và đầu ra hình ảnh được trau chuốt.
@@ -151,11 +146,3 @@ Bạn đã sẵn sàng triển khai các giải pháp này vào dự án của m
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Tận dụng sức mạnh của Aspose.Imaging cho .NET và nâng cao khả năng xử lý hình ảnh của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

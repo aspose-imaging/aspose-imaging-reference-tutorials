@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging Java لدمج الصور والمسارات القابلة للتكوين
 
 ### مقدمة
@@ -206,11 +201,3 @@ configExampleImage.save(YOUR_OUTPUT_DIRECTORY + "ProcessedImage_out.bmp");
 - **منتدى الدعم:** [دعم Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 ابدأ باستكشاف الإمكانيات مع Aspose.Imaging for Java اليوم وقم بتحسين مشاريع معالجة الصور الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

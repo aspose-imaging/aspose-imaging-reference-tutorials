@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Название: Освоение Aspose.Imaging Java: загрузка и обрезка изображений без усилий
 
 ## Введение
@@ -158,11 +153,3 @@ image.crop(new Rectangle(92, 179, 260, 197));
 - **Бесплатная пробная версия и временная лицензия:** Начните с пробной версии или запросите временную лицензию на [Испытания Aspose](https://releases.aspose.com/imaging/java/) и [Страница временной лицензии](https://purchase.aspose.com/temporary-license/)
 
 Следуя этому всеобъемлющему руководству, вы теперь будете готовы с легкостью решать задачи обработки изображений с помощью Aspose.Imaging для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

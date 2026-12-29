@@ -13,11 +13,6 @@ keywords:
 - temporary aspose license
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Use Aspose.Imaging for Java: Convert ODG Files to PNG
 
 ## Introduction
@@ -210,11 +205,3 @@ A: The code was tested with Aspose.Imaging for Java 25.5.
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.Imaging for Java 25.5  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

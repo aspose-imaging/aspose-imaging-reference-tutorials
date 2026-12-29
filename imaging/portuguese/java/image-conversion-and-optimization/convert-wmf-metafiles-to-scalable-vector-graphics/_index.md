@@ -10,12 +10,6 @@ url: /pt/java/image-conversion-and-optimization/convert-wmf-metafiles-to-scalabl
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter WMF para SVG – Converter Metafiles WMF para Gráficos Vetoriais Escaláveis
 
 ## Introdução
@@ -128,11 +122,3 @@ Para mais detalhes, explore a referência oficial da API na [documentação Aspo
 **Última atualização:** 2025-12-30  
 **Testado com:** Aspose.Imaging for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanılarak Görüntüler Gri Tonlamalı JPEG'e Nasıl Dönüştürülür
 
 ## giriiş
@@ -164,11 +159,3 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri bugün uygulamaya çalı
 - **Ücretsiz Deneme:** https://releases.aspose.com/imaging/net/
 - **Geçici Lisans:** https://purchase.aspose.com/geçici-lisans/
 - **Destek:** https://forum.aspose.com/c/görüntüleme/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

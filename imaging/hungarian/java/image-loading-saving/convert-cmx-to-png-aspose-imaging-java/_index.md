@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: Aspose.Imaging Java elsajátítása: CMX fájlok konvertálása PNG-vé
 
 ## Bevezetés
@@ -221,11 +216,3 @@ A: Használja a kötegelt feldolgozást és optimalizálja a memóriabeállítá
 - **Támogatás**Csatlakozz a képfeldolgozási kihívásokról szóló beszélgetéshez a következőben: [Aspose Fórumok](https://forum.aspose.com/c/imaging/14)
 
 Kezdj bele a következő projektedbe magabiztosan, tudván, hogy rendelkezel a CMX fájlok zökkenőmentes konvertálásához szükséges eszközökkel és tudással. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

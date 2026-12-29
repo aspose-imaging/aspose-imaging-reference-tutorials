@@ -16,12 +16,6 @@ url: /pl/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przyciąć obraz do prostokąta przy użyciu Aspose.Imaging dla Javy
 
 W dzisiejszym szybko zmieniającym się świecie cyfrowym, znajomość **how to crop image** szybko i niezawodnie jest podstawowym wymogiem dla każdego przepływu pracy z obrazami opartych na Javie. Niezależnie od tego, czy przycinasz zdjęcia przesłane przez użytkowników dla usługi internetowej, generujesz spójne miniatury dla katalogu e‑commerce, czy przygotowujesz zasoby do kampanii marketingowej, Aspose.Imaging for Java zapewnia czyste, wysokowydajne API, które wykona zadanie. W tym samouczku przeprowadzimy przycinanie prostokąta z obrazu oraz rozszerzanie płótna obrazu — idealne dla każdego, kto chce opanować techniki przetwarzania obrazów w Javie.
@@ -137,11 +131,3 @@ Teraz nauczyłeś się **how to crop image** do prostokąta i nawet **expand ima
 **Ostatnia aktualizacja:** 2026-05-03  
 **Testowano z:** Aspose.Imaging for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

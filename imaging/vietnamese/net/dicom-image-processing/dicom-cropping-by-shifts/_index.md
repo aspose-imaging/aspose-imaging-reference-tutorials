@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt ảnh DICOM bằng Aspose.Imaging cho .NET
 
 Việc cắt ảnh y tế, đặc biệt là ảnh DICOM, là một nhiệm vụ quan trọng trong ngành chăm sóc sức khỏe. Nó cho phép các chuyên gia chăm sóc sức khỏe tập trung vào các lĩnh vực quan tâm cụ thể, loại bỏ các thành phần không mong muốn và tăng cường khả năng biểu diễn trực quan của dữ liệu chẩn đoán. Trong hướng dẫn này, chúng ta sẽ khám phá cách cắt ảnh DICOM bằng Aspose.Imaging for .NET, một thư viện mạnh mẽ giúp đơn giản hóa các tác vụ xử lý ảnh trong các ứng dụng .NET.
@@ -108,11 +102,3 @@ A4: Bạn có thể tìm kiếm sự hỗ trợ và tham gia thảo luận về 
 ### Câu hỏi 5: Tôi có thể sử dụng Aspose.Imaging cho .NET trong các ứng dụng xử lý hình ảnh không liên quan đến y tế không?
 
 A5: Chắc chắn rồi! Mặc dù rất tuyệt vời cho hình ảnh y tế, Aspose.Imaging cho .NET có thể được sử dụng cho nhiều tác vụ xử lý hình ảnh trong nhiều lĩnh vực khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

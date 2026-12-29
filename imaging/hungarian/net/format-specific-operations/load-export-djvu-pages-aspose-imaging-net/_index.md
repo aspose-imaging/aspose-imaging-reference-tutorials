@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DjVu oldalak betöltése és exportálása BMP formátumban az Aspose.Imaging .NET használatával - Teljes útmutató
 
 ### Bevezetés
@@ -171,11 +166,3 @@ Készen állsz a mélyebb elmélyülésre? Alkalmazd ezeket a megoldásokat még
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Böngészd át ezeket az anyagokat, hogy jobban megértsd és alkalmazd az Aspose.Imaging .NET-et a DjVu fájlok kezelésében. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

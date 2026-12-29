@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak Bir WebP Görüntüsü Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -191,11 +186,3 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu teknikleri bugü
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging ile yolculuğunuza bugün başlayın ve .NET'te görüntü işlemenin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

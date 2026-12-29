@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握 JPEG2000 記憶體管理
 
 ## 介紹
@@ -206,11 +201,3 @@ A5：訪問 [Aspose 文檔](https://reference.aspose.com/imaging/java/) 提供�
 - **支援**：https://forum.aspose.com/c/imaging/14
 
 探索這些資源，進一步加深您對 Java 中 Aspose.Imaging 的理解和應用。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

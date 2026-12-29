@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een DICOM-afbeelding laden en roteren met Aspose.Imaging voor Java
 
 Welkom bij deze uitgebreide gids over het gebruik van **Aspose.Imaging voor Java** Om DICOM-afbeeldingen efficiënt te laden, roteren en op te slaan. Of u nu nieuw bent in medische beeldvorming of uw bestaande projecten wilt verbeteren, deze tutorial geeft u de nodige vaardigheden om moeiteloos DICOM-bestanden te bewerken.
@@ -187,11 +182,3 @@ A5: Controleer uw code op syntaxisfouten en zorg dat alle afhankelijkheden corre
 - **Steun**: Zoek hulp op de [Aspose-forum](https://forum.aspose.com/c/imaging/14).
 
 Door deze handleiding te volgen, bent u nu in staat om met vertrouwen DICOM-beeldrotaties in Java uit te voeren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

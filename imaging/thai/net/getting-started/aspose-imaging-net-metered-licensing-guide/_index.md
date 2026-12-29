@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำระบบอนุญาตใช้งานแบบมิเตอร์มาใช้ใน Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ A5: เยี่ยมชม [เอกสารประกอบของ Aspo
 - **ซื้อ**: ซื้อลิขสิทธิ์ผ่านทาง [พอร์ทัลการซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/imaging/net/).
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราวผ่านทาง [เว็บไซต์ของ Aspose](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /id/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Frame Gambar Raster dengan Aspose.Imaging untuk Java
 
 Dalam ranah pemrosesan dan manipulasi gambar, tutorial ini menunjukkan cara **process multi-page tiff java** menggunakan Aspose.Imaging untuk Java. Baik Anda pengembang berpengalaman maupun yang baru memulai, kami akan memandu Anda melalui alur kerja lengkap—dari memuat TIFF multi‑halaman hingga melakukan **tiff to png conversion** dan akhirnya menyimpan setiap frame sebagai file PNG terpisah. Pada akhir tutorial, Anda siap mengintegrasikan rutinitas ini ke dalam solusi imaging berbasis Java apa pun. Mari kita mulai!
@@ -129,11 +123,3 @@ Dalam tutorial ini, kami menjelajahi cara **process multi-page tiff java** mengg
 **Terakhir Diperbarui:** 2026-01-01  
 **Diuji Dengan:** Aspose.Imaging for Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

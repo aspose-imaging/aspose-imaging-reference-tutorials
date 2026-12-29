@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لتحويل DICOM مع خيارات الضغط باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -208,11 +203,3 @@ license.SetLicense("Aspose.Total.lic");
 ## قسم الأسئلة الشائعة
 1. **هل يمكنني استخدام Aspose.Imaging مجانًا؟**
    - نعم يمكنك البدء بـ [نسخة تجريبية مجانية](https://purchase.aspose.com/temporary-license/)، مما يسمح لك بتقييم الميزات قبل الشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

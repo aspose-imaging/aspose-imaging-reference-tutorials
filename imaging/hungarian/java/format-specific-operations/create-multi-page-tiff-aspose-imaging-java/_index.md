@@ -79,10 +79,6 @@ url: /hu/java/format-specific-operations/create-multi-page-tiff-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre többoldalas TIFF-et az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -217,14 +213,6 @@ Segítségért látogassa meg az [Aspose Support Forum](https://forum.aspose.com
 **Tesztelve ezzel:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -278,11 +266,3 @@ try (Image multipageImage = Image.create(images.toArray(new Image[0]), true)) {
 - [Többoldalas TIFF létrehozása CCITTFAX3 tömörítéssel Java‑ban az Aspose.Imaging használatával](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
 - [Többoldalas TIFF keretek szétválasztása az Aspose.Imaging for Java‑val](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Többoldalas TIFF BMP‑re konvertálása az Aspose.Imaging for Java használatával](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

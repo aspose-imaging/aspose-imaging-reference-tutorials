@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie benutzerdefinierte Schriftartenverzeichnisse und Bildverarbeitung mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -163,11 +158,3 @@ Sie haben nun erfahren, wie Sie Aspose.Imaging für .NET nutzen können, um benu
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Wir hoffen, dass dieses Tutorial Ihnen wertvolle Einblicke in die effektive Nutzung von Aspose.Imaging für .NET gegeben hat. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

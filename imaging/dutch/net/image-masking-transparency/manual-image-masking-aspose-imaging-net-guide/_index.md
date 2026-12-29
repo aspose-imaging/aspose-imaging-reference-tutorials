@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor handmatige beeldmaskering met Aspose.Imaging .NET voor naadloze transparantiecontrole
 
 ## Invoering
@@ -175,11 +170,3 @@ Als u de mogelijkheden van Aspose.Imaging verder wilt verkennen, kunt u de docum
 - **Documentatie**: [Aspose.Imaging .NET-documentatie](https://reference.aspose.com/imaging/net/)
 - **Download**: [Aspose.Imaging-releases](https://releases.aspose.com/imaging/net/)
 - **Aankoop**: [Koop een licentie](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

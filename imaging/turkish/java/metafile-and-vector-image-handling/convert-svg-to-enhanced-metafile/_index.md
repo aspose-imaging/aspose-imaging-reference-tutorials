@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Imaging ile SVG'yi EMF'ye dönüştürün
 
 ## giriiş
@@ -127,11 +121,3 @@ A4: Evet, geçici bir lisans alabilirsiniz. [Burada](https://purchase.aspose.com
 ### S5: Aspose.Imaging for Java hakkında nasıl destek alabilir veya soru sorabilirim?
 
 A5: Java için Aspose.Imaging destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

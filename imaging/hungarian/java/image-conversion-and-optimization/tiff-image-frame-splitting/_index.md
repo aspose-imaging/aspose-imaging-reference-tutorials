@@ -10,12 +10,6 @@ url: /hu/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többoldalas TIFF keretek felosztása az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -126,11 +120,3 @@ A5: Igen, az Aspose.Imaging for Java számos képformátumot támogat, többek k
 **Legutóbb frissítve:** 2026-01-04  
 **Tesztelve a következővel:** Aspose.Imaging for Java 24.12 (legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

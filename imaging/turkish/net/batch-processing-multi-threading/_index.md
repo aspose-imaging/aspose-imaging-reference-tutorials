@@ -9,11 +9,6 @@ url: /tr/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging'i .NET'te Çoklu İş Parçacığıyla Kullanma: Toplu İşleme ve Çoklu İş Parçacığı Eğitimleri
 
 Bu rehberde **Aspose.Imaging'i .NET'te çoklu iş parçacığıyla nasıl kullanacağınızı** keşfedecek, toplu görüntü iş akışlarını hızlandıracak, bellek üzerindeki baskıyı azaltacak ve modern çok çekirdekli işlemcilerin sunduğu avantajları en iyi şekilde değerlendireceksiniz. Temel kavramları adım adım inceleyecek, çoklu iş parçacıklı görüntü işlemenin neden önemli olduğunu gösterecek ve gerçek projelerde bu tekniği gösteren hazır eğitimlere yönlendireceğiz.
@@ -74,11 +69,3 @@ C: Geçici lisans, çoklu iş parçacığı üzerinde işlevsel bir sınırlama 
 **Son Güncelleme:** 2026-02-12  
 **Test Edilen Versiyon:** Aspose.Imaging 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

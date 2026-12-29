@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 中的图像处理
 
 ## 介绍
@@ -216,11 +211,3 @@ Aspose.Imaging 功能多样，适用于多种实际场景：
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 踏上 Aspose.Imaging for Java 之旅，充分发挥应用程序中图像处理的潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vízjel hozzáadása képekhez az Aspose.Imaging for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -161,11 +156,3 @@ Az útmutató követésével megtanultad, hogyan adhatsz hozzá vízjeleket kép
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezen források felhasználásával jobban felfedezheted és elsajátíthatod az Aspose.Imaging .NET-hez készült könyvtárat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

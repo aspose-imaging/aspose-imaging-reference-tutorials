@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # छवि पारदर्शिता में महारत हासिल करना: PNG अपारदर्शिता प्रदर्शित करने के लिए Aspose.Imaging Java को लागू करना
 
 ## परिचय
@@ -180,11 +175,3 @@ if (opacity == 0) {
 - **सहायता**: चर्चा में शामिल हों और प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14).
 
 इस व्यापक गाइड के साथ, अब आप Aspose.Imaging का उपयोग करके जावा में छवि पारदर्शिता में महारत हासिल करने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

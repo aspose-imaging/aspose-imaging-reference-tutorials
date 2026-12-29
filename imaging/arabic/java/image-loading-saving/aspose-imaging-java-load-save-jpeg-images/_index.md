@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل الصور وحفظها باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -179,11 +174,3 @@ license.setLicense("path_to_your_license_file");
 - **يدعم:** [منتدى Aspose للدعم](https://forum.aspose.com/c/imaging/14)
 
 من خلال اتباع هذا الدليل، ستكون في طريقك إلى إتقان معالجة الصور باستخدام Aspose.Imaging في Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

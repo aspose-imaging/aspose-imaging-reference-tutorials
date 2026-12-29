@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und zeichnen Sie ein Rasterbild auf einer EMF-Leinwand mit Aspose.Imaging für Java
 
 ## Einführung
@@ -194,11 +189,3 @@ Zu den häufigen Problemen zählen die unsachgemäße Handhabung der Bildentsorg
 - **Unterstützung**: https://forum.aspose.com/c/imaging/14
 
 Wir hoffen, dass Ihnen dieser Leitfaden bei Ihren Projekten hilfreich ist. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

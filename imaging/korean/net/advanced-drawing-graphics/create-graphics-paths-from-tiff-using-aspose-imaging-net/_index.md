@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 TIFF 이미지에서 그래픽 경로를 만들고 조작하는 방법
 
 ## 소개
@@ -179,11 +174,3 @@ A: 다른 라이브러리도 있지만 Aspose.Imaging은 고품질 이미지 처
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 지금 Aspose.Imaging for .NET으로 여정을 시작하고 이미지 처리의 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

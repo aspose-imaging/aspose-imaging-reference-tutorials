@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java による画像処理のマスター: TIFF フレームを PNG として読み込み、保存する
 
 ## 導入
@@ -168,11 +163,3 @@ try (TiffImage multiImage = (TiffImage) Image.load(dataDir + "SampleTiff1.tiff")
 - **サポート**ディスカッションに参加して助けを求める [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Java で Aspose.Imaging をマスターする旅に乗り出し、画像処理タスクの処理方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

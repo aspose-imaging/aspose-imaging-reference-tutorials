@@ -9,12 +9,6 @@ url: /ar/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الصورة إلى ثنائية باستخدام Aspose.Imaging للـ Java
 
 تلعب الصور دورًا حيويًا في العالم الرقمي، سواء على المواقع الإلكترونية أو في المستندات أو كجزء من تطبيقات مختلفة. إذا كنت تتساءل **كيف تقوم بتحويل الصورة إلى ثنائية** بكفاءة، خاصةً للأنماط الطبية مثل DICOM، فأنت في المكان الصحيح. تحويل الصورة إلى ثنائية يبسط الصورة بتحويلها إلى تمثيل أبيض‑أسود، وهو مثالي للتحليل اللاحق، أو OCR، أو تحسين التخزين. في هذا الدرس سنستعرض العملية بالكامل باستخدام خوارزمية Bradley’s Adaptive Threshold Binarization في Aspose.Imaging للـ Java.
@@ -129,11 +123,3 @@ image.save(outputFile, new com.aspose.imaging.imageoptions.BmpOptions());
 **آخر تحديث:** 2026-01-09  
 **تم الاختبار مع:** Aspose.Imaging للـ Java 24.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

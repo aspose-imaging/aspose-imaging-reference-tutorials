@@ -63,11 +63,6 @@ url: /ar/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصدير DjVu إلى PNG بتدرج الرمادي باستخدام Aspose.Imaging للـ Java
 
 ## مقدمة
@@ -275,17 +270,8 @@ image.save(outputPath, exportOptions);
 **تم الاختبار مع:** Aspose.Imaging للـ Java 25.5  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [معالجة صور PNG بكفاءة باستخدام Aspose.Imaging للـ Java - دليل خطوة بخطوة](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [تحويل الصور إلى تدرج رمادي في Java باستخدام Aspose.Imaging: دليل شامل](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
 - [تحويل الصور بكفاءة في Java باستخدام Aspose.Imaging: دليل كامل](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

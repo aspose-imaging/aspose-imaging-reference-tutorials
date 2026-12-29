@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i zapisywać obrazy za pomocą Aspose.Imaging dla Java
 
 ## Wstęp
@@ -179,11 +174,3 @@ A: Monitoruj wykorzystanie zasobów, optymalizuj logikę przetwarzania obrazów 
 - **Wsparcie:** [Forum Aspose dla wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, będziesz na dobrej drodze do opanowania przetwarzania obrazu za pomocą Aspose.Imaging w Javie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

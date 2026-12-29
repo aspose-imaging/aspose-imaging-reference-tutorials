@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suporte a cabeçalho BMP com Aspose.Imaging para Java
 
 ## Introdução
@@ -107,11 +101,3 @@ R4: O Aspose.Imaging suporta vários formatos de imagem, incluindo JPEG, TIFF, G
 ### P5: Como obtenho uma licença temporária para o Aspose.Imaging?
 
 A5: Você pode obter uma licença temporária para fins de teste e desenvolvimento em [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

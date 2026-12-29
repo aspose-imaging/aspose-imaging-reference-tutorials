@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beeldconversie en -optimalisatie
-
 
 # Invoering
 
@@ -94,11 +87,3 @@ Beheers de kunst van het opslaan van rasterafbeeldingsframes met Aspose.Imaging 
 Leer hoe u rasterafbeeldingen naar TIFF-formaat converteert in Java met Aspose.Imaging voor Java. Een uitgebreide handleiding voor beeldmanipulatie.
 ### [TIFF-afbeeldingsframe splitsen](./tiff-image-frame-splitting/)
 Leer hoe u TIFF-afbeeldingsframes kunt splitsen met Aspose.Imaging voor Java. Stapsgewijze handleiding met vereisten, codevoorbeelden en veelgestelde vragen voor ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

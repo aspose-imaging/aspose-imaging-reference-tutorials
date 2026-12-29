@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Imaging Java: การโหลดและบันทึกภาพ TIFF
 
 **การแนะนำ**
@@ -169,11 +164,3 @@ outputSettings.setPalette(ColorPaletteHelper.create4BitGrayscale(false));
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณจะสามารถใช้ศักยภาพทั้งหมดของ Aspose.Imaging สำหรับ Java ในการจัดการรูปภาพ TIFF ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

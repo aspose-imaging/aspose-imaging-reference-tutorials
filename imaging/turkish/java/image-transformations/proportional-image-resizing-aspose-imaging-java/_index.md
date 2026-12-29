@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging ile Orantılı Görüntü Yeniden Boyutlandırmada Ustalaşma
 
 ## giriiş
@@ -203,11 +198,3 @@ Denemeye hazır mısınız? Şuraya gidin: [Aspose.Görüntüleme Belgeleri](htt
 - **Ücretsiz Deneme & Geçici Lisans:** [Aspose.Imaging'i Ücretsiz Deneyin](https://releases.aspose.com/imaging/java/) Ve [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Görüntü işleme yolculuğunuza, doğru araçlara sahip olduğunuzu bilerek güvenle başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

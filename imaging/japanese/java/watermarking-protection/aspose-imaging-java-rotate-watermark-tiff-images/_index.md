@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 画像操作のマスター: Aspose.Imaging Java を使用して回転や透かしの追加を行う
 
 ## 導入
@@ -261,11 +256,3 @@ A5: Aspose.Imaging のオプションを活用して、操作中のメモリ使�
 - **サポートフォーラム:** [Aspose.Imaging サポート](https://forum.aspose.com/c/imaging/14)
 
 このチュートリアルが、Aspose.Imaging for Java を使用した画像処理タスクを強化するスキルを身につける助けになれば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

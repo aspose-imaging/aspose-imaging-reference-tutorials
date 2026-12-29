@@ -44,10 +44,6 @@ url: /zh/java/format-specific-operations/emf-image-manipulation-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握使用 Aspose.Imaging 在 Java 中的 EMF 图像处理
 
 ## 介绍
@@ -263,11 +259,3 @@ public class SaveAsPNGExample {
 - [Java 图像处理库 – 使用 Aspose.Imaging 扩展和裁剪图像](/imaging/java/document-conversion-and-processing/image-expansion-and-cropping/)
 - [java 图像转换库 – 将 JPEG 转换为 CMYK/YCCK 并使用 Aspose.Imaging Java 保存为 PNG](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [在 Java 中使用 Aspose.Imaging 库高效处理 WebP 图像](/imaging/java/format-specific-operations/java-webp-image-processing-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用した Java での画像操作の習得: TIFF フレームを JPEG として読み込み、保存する
 
 ### 導入
@@ -255,11 +250,3 @@ Aspose.Imagingのその他の機能については、 [ドキュメント](https
 - **ダウンロード：** 最新バージョンを入手するには [Aspose.Imaging リリース](https://releases。aspose.com/imaging/java/).
 - **購入と試用:** 購入オプションにアクセスするか、無料トライアルを開始してください。 [Aspose 購入ページ](https://purchase.aspose.com/buy) そして [無料トライアル](https://releases。aspose.com/imaging/java/).
 - **サポート：** ご質問は、 [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

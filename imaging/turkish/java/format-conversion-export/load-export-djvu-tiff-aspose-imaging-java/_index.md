@@ -56,11 +56,6 @@ url: /tr/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF Nasıl Dışa Aktarılır – Java’da Aspose.Imaging ile DjVu Sayfalarını Yükleme ve Dışa Aktarma
 
 ## Giriş
@@ -222,17 +217,8 @@ Yukarıdaki adımları ustaca uygulayarak, herhangi bir Java tabanlı çözümde
 **Test Edilen Versiyon:** Aspose.Imaging 25.5 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java için Aspose.Imaging ile Çok Sayfalı TIFF Oluşturma: Tam Kılavuz](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Aspose.Imaging for Java ile DjVu'yu PDF'ye Dönüştürme - Adım Adım Kılavuz](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [Aspose.Imaging ile Java'da DJVU'yu BMP'ye Dönüştürme: Adım Adım Kılavuz](/imaging/java/format-conversion-export/export-djvu-pages-bmp-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

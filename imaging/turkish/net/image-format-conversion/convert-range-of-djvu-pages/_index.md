@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te DJVU Sayfalarının Aralığını Dönüştürme
-
 
 Bir dizi DJVU sayfasını başka bir biçime dönüştürmek istiyorsanız, Aspose.Imaging for .NET bu iş için mükemmel bir araçtır. Bu adım adım kılavuzda, bu görevi nasıl verimli bir şekilde gerçekleştireceğinizi göstereceğiz. İster deneyimli bir geliştirici olun, ister Aspose.Imaging dünyasına yeni adım atan biri olun, süreci sizin için parçalara ayıracağız. 
 
@@ -113,11 +106,3 @@ Aspose.Imaging for .NET, BMP, JPEG, PNG, GIF ve daha fazlası dahil olmak üzere
 ### S5: Görüntülerin toplu işlenmesi için Aspose.Imaging'i kullanabilir miyim?
 
 Evet, Aspose.Imaging for .NET, görüntülerin toplu işlenmesi için güçlü yetenekler sunar ve bu sayede çeşitli otomasyon ve görüntü düzenleme görevleri için uygundur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

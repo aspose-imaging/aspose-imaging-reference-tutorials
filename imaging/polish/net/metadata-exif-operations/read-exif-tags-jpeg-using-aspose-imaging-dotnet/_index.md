@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odczytać znaczniki EXIF z obrazów JPEG za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -148,11 +143,3 @@ A5: W miarę możliwości przetwarzaj obrazy równolegle i zadbaj o właściwą 
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij przygodę z Aspose.Imaging for .NET już dziś i zacznij wykorzystywać potencjał metadanych obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

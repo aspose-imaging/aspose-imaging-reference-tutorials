@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och manipulerar grafikbanor från TIFF-bilder med hjälp av Aspose.Imaging .NET
 
 ## Introduktion
@@ -179,11 +174,3 @@ A: Även om det finns andra bibliotek, erbjuder Aspose.Imaging en omfattande upp
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din resa med Aspose.Imaging för .NET idag och lås upp nya möjligheter inom bildbehandling!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

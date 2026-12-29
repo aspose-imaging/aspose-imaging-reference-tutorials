@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst SVG obrázek pomocí Aspose.Imaging v Javě: Komplexní tutoriál
 
 ## Zavedení
@@ -181,11 +176,3 @@ Chcete-li se blíže seznámit s Aspose.Imaging, zvažte ponoření se do dalš�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Nyní, když máte znalosti pro načítání SVG obrázků pomocí Aspose.Imaging pro Javu, pusťte se do svých projektů s jistotou a kreativitou!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

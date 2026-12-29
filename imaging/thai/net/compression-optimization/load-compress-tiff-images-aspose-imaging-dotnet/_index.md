@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและบีบอัดรูปภาพ TIFF โดยใช้ Aspose.Imaging .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ A5: ใช่ Aspose.Imaging รองรับรูปแบบต่างๆ
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติต่างๆ ด้วยการดาวน์โหลดจาก [การเปิดตัว](https://releases-aspose.com/imaging/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวได้ที่ [การออกใบอนุญาต Aspose](https://purchase-aspose.com/temporary-license/).
 - **การสนับสนุนและชุมชน**: เข้าร่วมการสนทนาหรือขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

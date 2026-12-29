@@ -80,10 +80,6 @@ url: /cs/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit rozlišení PNG v Javě s Aspose.Imaging
 
 ## Úvod
@@ -308,10 +304,3 @@ A: Knihovna je thread‑safe; můžete zpracovávat desítky souběžně, omezen
 - [Ovládání průhlednosti PNG v Javě s knihovnou Aspose.Imaging](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java image resolution – Ovládání zarovnání rozlišení obrázku s Aspose.Imaging pro Javu](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Ovládání načítání obrázků v Javě s Aspose.Imaging: krok za krokem](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

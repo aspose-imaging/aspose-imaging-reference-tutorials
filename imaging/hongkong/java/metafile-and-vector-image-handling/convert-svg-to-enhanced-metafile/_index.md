@@ -8,12 +8,6 @@ url: /zh-hant/java/metafile-and-vector-image-handling/convert-svg-to-enhanced-me
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 將 SVG 轉換為 EMF
 
 ## Introduction
@@ -140,11 +134,3 @@ A: 您可造訪 Aspose.Imaging for Java 支援論壇 **[here](https://forum.aspo
 **Last Updated:** 2026-01-24  
 **Tested With:** Aspose.Imaging for Java 24.9  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

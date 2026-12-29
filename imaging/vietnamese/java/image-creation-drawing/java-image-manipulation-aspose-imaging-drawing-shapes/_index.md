@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác hình ảnh với Aspose.Imaging Java: Hướng dẫn toàn diện về cách vẽ hình dạng
 
 ## Giới thiệu
@@ -240,11 +235,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử áp dụng các kỹ n
 ---
 
 Với hướng dẫn toàn diện này, bạn đã sẵn sàng bắt đầu vẽ và chỉnh sửa hình ảnh như một chuyên gia bằng Aspose.Imaging cho Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

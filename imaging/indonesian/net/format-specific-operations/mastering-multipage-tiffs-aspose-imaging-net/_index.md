@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar dengan Aspose.Imaging .NET: Membuat File TIFF Multihalaman
 
 ## Perkenalan
@@ -161,11 +156,3 @@ Berikut beberapa pertanyaan umum yang mungkin Anda miliki:
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Panduan lengkap ini akan membekali Anda dengan pengetahuan untuk menggunakan Aspose.Imaging for .NET secara efektif dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

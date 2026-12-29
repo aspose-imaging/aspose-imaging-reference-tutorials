@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM छवि कंट्रास्ट समायोजन
 
 मेडिकल इमेजिंग की दुनिया में, छवि गुणवत्ता पर सटीक नियंत्रण सर्वोपरि है। Aspose.Imaging for .NET DICOM छवियों को आसानी से हेरफेर करने के लिए एक शक्तिशाली समाधान प्रदान करता है। इस चरण-दर-चरण ट्यूटोरियल में, हम आपको Aspose.Imaging for .NET का उपयोग करके DICOM छवि के कंट्रास्ट को समायोजित करने की प्रक्रिया से अवगत कराएँगे। यह ट्यूटोरियल उन लोगों के लिए डिज़ाइन किया गया है जो नैदानिक या शोध उद्देश्यों के लिए चिकित्सा छवियों की दृश्यता बढ़ाना चाहते हैं। 
@@ -120,11 +114,3 @@ A4: हां, Aspose.Imaging for .NET छवि हेरफेर सुवि
 ### प्रश्न 5: क्या मैं गैर-चिकित्सा छवि प्रसंस्करण के लिए Aspose.Imaging for .NET का उपयोग कर सकता हूं?
 
 A5: बिल्कुल! जबकि Aspose.Imaging चिकित्सा छवि प्रसंस्करण के लिए बहुमुखी है, इसका उपयोग सामान्य छवि हेरफेर कार्यों के लिए भी किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

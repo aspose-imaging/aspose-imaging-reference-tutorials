@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG2000 memóriakezelés elsajátítása Aspose.Imaging Java-val
 
 ## Bevezetés
@@ -206,11 +201,3 @@ A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imagin
 - **Támogatás**https://forum.aspose.com/c/imaging/14
 
 Böngészd át ezeket az anyagokat, hogy tovább mélyítsd az Aspose.Imaging megértését és alkalmazását Java nyelven. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

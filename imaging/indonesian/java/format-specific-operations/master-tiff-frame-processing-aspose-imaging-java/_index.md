@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar dengan Aspose.Imaging Java: Memuat dan Menyimpan Frame TIFF sebagai PNG
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memuat
 - **Mendukung**: Bergabunglah dalam diskusi dan cari bantuan di [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.Imaging di Java hari ini, dan ubah cara Anda menangani tugas pemrosesan gambar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

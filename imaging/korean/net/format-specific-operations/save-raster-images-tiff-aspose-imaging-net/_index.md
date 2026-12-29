@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # AdobeDeflate 압축을 사용하여 Aspose.Imaging .NET을 사용하여 래스터 이미지를 TIFF로 저장
 
 ## 소개
@@ -171,11 +166,3 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면:
 - **무료 체험:** [지금 시도해보세요](https://releases.aspose.com/imaging/net/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [질문하기](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

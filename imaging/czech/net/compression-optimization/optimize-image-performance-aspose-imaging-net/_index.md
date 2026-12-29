@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizace výkonu obrazu v .NET pomocí Aspose.Imaging: Načítání a úprava kontrastu
 
 ## Zavedení
@@ -173,11 +168,3 @@ Pro další zkoumání zvažte ponoření se do pokročilejších funkcí Aspose
 - **Fórum podpory**: [Podpora Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Udělejte další krok implementací těchto optimalizací do vašich .NET projektů a prozkoumejte, jak Aspose.Imaging může vylepšit vaše úlohy zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

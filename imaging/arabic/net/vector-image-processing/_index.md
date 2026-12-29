@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصور المتجهة
-
 
 ## أطلق العنان لإبداعك مع معالجة الصور المتجهة
 
@@ -49,11 +42,3 @@
 ## خاتمة
 
 يُمكّنك Aspose.Imaging for .NET من التحكم في معالجة الصور المتجهة، مما يجعلها سهلة الاستخدام وفعالة لمشاريعك. سواء كنت مطور ويب أو مصمم جرافيك أو شخصًا يسعى لتحسين تطبيقات .NET الخاصة بك، تُقدم هذه الدروس التعليمية موردًا قيّمًا. ابدأ رحلتك في عالم معالجة الصور المتجهة وطوّر قدراتك الإبداعية مع Aspose.Imaging for .NET اليوم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

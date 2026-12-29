@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi khung TIFF sang JPEG bằng Aspose.Imaging .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -227,11 +222,3 @@ Bây giờ bạn đã học cách chuyển đổi hiệu quả các khung TIFF t
    - Đây là một thư viện mạnh mẽ giúp đơn giản hóa thao tác chỉnh sửa hình ảnh, bao gồm cả chuyển đổi và chỉnh sửa.
 2. **Tôi có thể chuyển đổi hình ảnh TIFF sang định dạng khác ngoài JPEG bằng Aspose.Imaging không?**
    - Có, Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh để chuyển đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

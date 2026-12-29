@@ -15,11 +15,6 @@ url: /nl/java/compression-optimization/compress-tiff-images-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: TIFF-afbeeldingen comprimeren met Aspose.Imaging Java
 
 ## Introduction
@@ -200,11 +195,3 @@ A: The library handles BMP, JPEG, PNG, GIF, and many more. Explore the full list
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

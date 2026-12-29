@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό εικόνων DICOM σε Java: Προσθήκη και διαχείριση μεταδεδομένων XMP με το Aspose.Imaging
 
 Στο σημερινό ψηφιακό περιβάλλον υγειονομικής περίθαλψης, η αποτελεσματική διαχείριση ιατρικών εικόνων είναι ζωτικής σημασίας. Ο χειρισμός αρχείων Ψηφιακής Απεικόνισης και Επικοινωνιών στην Ιατρική (DICOM) γίνεται ακόμη πιο περίπλοκος όταν χρειάζεται να προσθέσετε προσαρμοσμένα μεταδεδομένα για καλύτερη διαχείριση δεδομένων. Αυτό το σεμινάριο εξερευνά τον τρόπο φόρτωσης, τροποποίησης και αποθήκευσης εικόνων DICOM χρησιμοποιώντας το Aspose.Imaging για Java. Θα μάθετε πώς να ενσωματώνετε απρόσκοπτα τα μεταδεδομένα XMP στη ροή εργασίας DICOM.
@@ -231,11 +226,3 @@ new File(outDir + "/output.dcm").delete();
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε να ενσωματώνετε αυτές τις ισχυρές δυνατότητες επεξεργασίας εικόνας στις εφαρμογές Java που διαθέτετε σήμερα και βελτιώστε τον τρόπο που χειρίζεστε εικόνες DICOM!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：載入與轉換 WMF 影像
 
 處理圖形或舊文件時，處理 Windows 圖元檔案 (WMF) 格式可能是一項挑戰。本教學將指導您使用 Aspose.Imaging for Java 載入 WMF 映像並將其轉換為 PNG，從而簡化您的工作流程並增強文件相容性。
@@ -211,11 +206,3 @@ public class SaveWMFAsPNG {
 - **購買和試用：** 探索其授權選項 [購買頁面](https://purchase.aspose.com/buy) 或開始免費試用 [免費試用頁面](https://releases.aspose.com/imaging/java/)。如需臨時駕照，請訪問 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 
 現在您已經掌握了所需的所有資訊和工具，請繼續嘗試使用 Aspose.Imaging for Java 將您的 WMF 檔案轉換為 PNG！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

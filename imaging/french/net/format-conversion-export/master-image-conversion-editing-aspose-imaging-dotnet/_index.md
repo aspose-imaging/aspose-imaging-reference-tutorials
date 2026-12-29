@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la conversion et l'édition d'images avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -222,11 +217,3 @@ A5 : Oui, Aspose.Imaging permet une personnalisation complète des champs de m�
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Imaging pour .NET et révolutionnez votre façon de travailler avec les images !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # AdobeDeflate संपीड़न के साथ Aspose.Imaging .NET का उपयोग करके रास्टर छवियों को TIFF के रूप में सहेजें
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Imaging के साथ काम करते समय प्रदर
 - **मुफ्त परीक्षण:** [अब इसे आजमाओ](https://releases.aspose.com/imaging/net/)
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [प्रश्न पूछें](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i zapisywanie obrazów TIFF z niestandardowymi metadanymi XMP przy użyciu Aspose.Imaging .NET
 ## Wstęp
 Czy chcesz skutecznie zarządzać metadanymi obrazu podczas pracy nad rozwojem oprogramowania lub zarządzaniem zasobami cyfrowymi? Obsługa metadanych obrazu jest niezbędna do precyzyjnej manipulacji i organizacji. Ten samouczek przeprowadzi Cię przez proces tworzenia i zapisywania obrazów TIFF z niestandardowymi metadanymi XMP przy użyciu Aspose.Imaging dla .NET, usprawniając Twój przepływ pracy i bezproblemowo utrzymując kompleksowe rekordy metadanych.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## Wniosek
 tym samouczku przyjrzeliśmy się sposobowi tworzenia i zapisywania obrazów TIFF z niestandardowymi metadanymi XMP przy użyciu Aspose.Imaging dla .NET. Postępując zgodnie z opisanymi krokami, możesz zwiększyć możliwości zarządzania obrazami i zapewnić kompleksowe rekordy metadanych. Aby pogłębić swoją wiedzę, eksperymentuj dalej z różnymi typami pakietów metadanych i poznaj dodatkowe funkcje oferowane przez Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

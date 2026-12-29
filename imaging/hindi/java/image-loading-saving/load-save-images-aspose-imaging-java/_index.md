@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Imaging का उपयोग करके छवियों को कैसे लोड और सेव करें
 
 ## परिचय
@@ -198,11 +193,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - **सहयता मंच:** सहायता प्राप्त करें और जानकारी साझा करें [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14).
 
 इस ट्यूटोरियल का अनुसरण करके, आपने Aspose.Imaging for Java का उपयोग करके इमेज प्रोसेसिंग में मूल्यवान कौशल प्राप्त कर लिए हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

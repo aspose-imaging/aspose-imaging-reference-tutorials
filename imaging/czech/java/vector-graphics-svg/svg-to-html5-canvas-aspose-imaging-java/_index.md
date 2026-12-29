@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Transformace SVG do HTML5 Canvas pomocí Aspose.Imaging pro Javu: Průvodce pro vývojáře
 
 ## Zavedení
@@ -172,11 +167,3 @@ Dodržováním tohoto návodu jste se naučili, jak převádět soubory SVG do H
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 S tímto komplexním průvodcem jste dobře vybaveni k využití síly Aspose.Imaging pro Javu při transformaci SVG obrázků do HTML5 canvas elementů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

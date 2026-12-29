@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava jasu obrazu pomocí Aspose.Imaging pro .NET
 
 **Zavedení**
@@ -175,11 +170,3 @@ A: I když je to technicky proveditelné, extrémní úpravy mohou snížit kval
 - **Fórum podpory**: [Komunita Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Tato příručka by měla sloužit jako komplexní zdroj pro zvládnutí úprav jasu pomocí Aspose.Imaging pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

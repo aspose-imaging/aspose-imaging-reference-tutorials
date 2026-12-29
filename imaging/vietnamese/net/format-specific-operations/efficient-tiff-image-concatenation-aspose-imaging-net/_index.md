@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ghép ảnh TIFF hiệu quả với Aspose.Imaging .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -239,11 +234,3 @@ Tải và xử lý khung hình một cách có chọn lọc, đảm bảo bạn 
 
 **3. Phương pháp này có thể sử dụng cho các định dạng hình ảnh khác không?**
 Có, Aspose.Imaging hỗ trợ nhiều định dạng như JPEG, PNG, BMP, v.v. với chức năng tương tự.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Ladda och förbättra DICOM-bilder
 
 ## Introduktion
@@ -206,11 +201,3 @@ Redo att implementera den här lösningen? Testa den och se hur den förbättrar
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Med den här handledningen är du nu rustad att förbättra dina Java-applikationer med kraftfulla bildbehandlingsfunktioner med hjälp av Aspose.Imaging. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

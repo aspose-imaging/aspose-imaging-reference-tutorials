@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε το γάμμα σε εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -141,11 +136,3 @@ image.Save(Path.Combine(dataDir, "output_image.bmp"), new BmpOptions());
 - **Υποστήριξη**: [Φόρουμ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Καλή κωδικοποίηση και απολαύστε τη βελτίωση των εικόνων DICOM σας με το Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

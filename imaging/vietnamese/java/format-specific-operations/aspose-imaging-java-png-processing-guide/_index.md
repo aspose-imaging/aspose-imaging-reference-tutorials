@@ -50,11 +50,6 @@ url: /vi/java/format-specific-operations/aspose-imaging-java-png-processing-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xử lý ảnh: PNG với Aspose.Imaging cho Java
 
 **Giới thiệu**
@@ -218,12 +213,3 @@ A: Chắc chắn – đặt các loại bộ lọc khác nhau trên cùng một 
 - [Java Image Processing with Aspose.Imaging: Loading, Enhancing & Saving Images](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)  
 - [Convert PNG to JPEG in Java with Aspose.Imaging: A Comprehensive Guide](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)  
 - [Convert PNG to PDF in Java with Aspose.Imaging: A Complete Guide](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

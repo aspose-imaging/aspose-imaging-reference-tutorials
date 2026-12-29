@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o carregamento e salvamento de imagens no .NET com eventos de progresso usando Aspose.Imaging
 
 ## Introdução
@@ -214,11 +209,3 @@ Este tutorial guiou você pela implementação do carregamento e salvamento de i
    - É uma biblioteca poderosa para diversas tarefas de processamento de imagens, incluindo conversão de formato, edição e manipulação de metadados.
 4. **Posso usar o Aspose.Imaging em um projeto comercial?**
    - Sim, após adquirir uma licença. Você pode solicitar uma licença temporária para avaliação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

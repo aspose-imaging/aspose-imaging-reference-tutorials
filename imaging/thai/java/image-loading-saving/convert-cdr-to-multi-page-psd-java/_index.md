@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดภาพ CDR และบันทึกเป็น PSD หลายหน้าโดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -209,11 +204,3 @@ image.save(outFile, psdOptions); // บันทึกรูปภาพเป�
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณจะพร้อมรับมือกับงานการโหลดและการแปลงภาพ CDR ในแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Imaging สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

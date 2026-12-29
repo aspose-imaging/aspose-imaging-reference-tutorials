@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java でウィーナーフィルターを使用してカラー画像を強調する
 
 カラー画像の画質を向上させ、ノイズを低減したいなら、Aspose.Imaging for Java が最適です。このステップバイステップのチュートリアルでは、ウィーナーフィルターをカラー画像に適用する手順を詳しく説明します。ウィーナーフィルターは、画像の品質を大幅に向上させることができる強力な手法です。さあ、始めましょう！
@@ -111,11 +105,3 @@ A4: Aspose.Imaging for Javaの使用中に質問や問題が発生した場合�
 ### Q5: Aspose.Imaging を商用目的で使用できますか?
 
 A5: はい、Aspose.Imaging for Javaは商用プロジェクトにもご利用いただけます。ライセンスを取得するには、 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

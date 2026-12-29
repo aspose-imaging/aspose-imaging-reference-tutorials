@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DJVU ページの範囲を変換する
-
 
 DJVU形式のページを別の形式に変換したいとお考えなら、Aspose.Imaging for .NETが最適です。このステップバイステップガイドでは、この作業を効率的に行う方法をご紹介します。経験豊富な開発者の方にも、Aspose.Imagingの初心者の方にも、プロセスを分かりやすく解説します。 
 
@@ -113,11 +106,3 @@ Aspose.Imaging for .NETは、BMP、JPEG、PNG、GIFなど、幅広い画像形�
 ### Q5: 画像のバッチ処理に Aspose.Imaging を使用できますか?
 
 はい、Aspose.Imaging for .NET は画像のバッチ処理に強力な機能を提供するため、さまざまな自動化および画像操作タスクに適しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

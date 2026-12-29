@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassender Leitfaden zur manuellen Bildmaskierung mit Aspose.Imaging .NET für nahtlose Transparenzkontrolle
 
 ## Einführung
@@ -175,11 +170,3 @@ Um die Funktionen von Aspose.Imaging weiter zu erkunden, sollten Sie tiefer in d
 - **Dokumentation**: [Aspose.Imaging .NET Dokumentation](https://reference.aspose.com/imaging/net/)
 - **Herunterladen**: [Aspose.Imaging-Veröffentlichungen](https://releases.aspose.com/imaging/net/)
 - **Kaufen**: [Kaufen Sie eine Lizenz](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

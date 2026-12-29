@@ -76,11 +76,6 @@ url: /ja/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for JavaでJPEGを作成する方法
 
 ## はじめに
@@ -245,16 +240,8 @@ A: もちろんです。`ExifData` クラスを使用すると、カメラモデ
 **テスト環境:** Aspose.Imaging 24.10 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Imaging を使用した Java の効率的な JPEG 処理：ロード、保存、最適化](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)  
 - [Aspose.Imaging for Java を使用した完全な Java 画像処理ガイド](/imaging/java/)  
 - [Aspose.Imaging を使用した Java の画像操作マスター：詳細ガイド](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

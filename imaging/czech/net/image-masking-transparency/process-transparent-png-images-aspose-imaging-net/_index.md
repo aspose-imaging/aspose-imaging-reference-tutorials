@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zpracovat a vytvořit průhledné obrázky PNG pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -166,11 +161,3 @@ Zkuste implementovat tyto funkce ve svém dalším projektu a uvidíte, jak Aspo
 - [Bezplatný zkušební přístup](https://releases.aspose.com/imaging/net/)
 - [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory a komunity](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

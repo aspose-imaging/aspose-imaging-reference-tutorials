@@ -9,12 +9,6 @@ url: /tr/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG Görüntülerini Aspose.Imaging for Java ile Karıştırma
 
 PNG dosyalarını karıştırmak, birleşik grafikler, filigranlar veya dinamik UI öğeleri oluşturmanız gerektiğinde yaygın bir görevdir. Bu öğreticide Aspose.Imaging for Java kullanarak **PNG nasıl karıştırılır** öğrenecek, opaklık kontrolüyle üst üste bindirme görüntüsü de dahil olacak. Ortamı kurmaktan son karıştırılmış resmi kaydetmeye kadar her adımı adım adım göstereceğiz, böylece profesyonel görünümlü görselleri hemen oluşturmaya başlayabilirsiniz.
@@ -149,11 +143,3 @@ Aspose.Imaging for Java ile PNG görüntülerini karıştırmak basit ve son der
 **Son Güncelleme:** 2026-01-09  
 **Test Edilen Versiyon:** Aspose.Imaging for Java 24.11 (en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

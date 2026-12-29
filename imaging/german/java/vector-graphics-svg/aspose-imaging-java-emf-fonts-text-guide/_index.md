@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassender Leitfaden zum Erstellen von EMF-Schriftarten und -Text mit Aspose.Imaging für Java
 
 ## Einführung
@@ -247,11 +242,3 @@ Dieses Tutorial erläuterte die Einrichtung und Verwendung von Aspose.Imaging f�
 - **Unterstützung**: [Aspose.Imaging Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Durch die Verwendung von Aspose.Imaging für Java können Sie hochwertige EMF-Schriftarten und Textdarstellungen nahtlos in Ihre Anwendungen integrieren und so sowohl die Funktionalität als auch die visuelle Attraktivität verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

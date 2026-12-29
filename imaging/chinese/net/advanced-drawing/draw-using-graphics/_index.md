@@ -8,12 +8,6 @@ url: /zh/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 绘制图形
 
 在图像处理与操作的领域，**如何使用 Aspose.Imaging for .NET 绘制图形** 是 .NET 开发者经常提问的问题。本教程将手把手演示如何创建位图、设置图像选项、清除图像表面、应用线性渐变以及在 C# 中绘制形状。完成后，你将拥有一个可以直接迁移到自己项目中的完整示例。
@@ -146,14 +140,6 @@ A: 包括图像创建、编辑、转换，支持丰富的图像格式，以及�
 现在你已经拥有一个完整、可投入生产的示例，展示了 **如何使用 Aspose.Imaging for .NET 绘制图形**。通过设置图像选项、清除表面、应用线性渐变并绘制形状，你可以构建从简单示意图到复杂程序生成艺术作品的各种应用。如果遇到困难，Aspose 社区是获取帮助的好去处。
 
 如有任何问题或需要进一步支持，请访问 [Aspose.Imaging 支持论坛](https://forum.aspose.com/)。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -79,10 +79,6 @@ url: /pl/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wielostronicowy TIFF i animowany GIF w Javie – samouczki animacji Aspose.Imaging
 
 Jeśli szukasz projektów **create animated GIF Java** — lub potrzebujesz plików **create multi page tiff** do raportowania, archiwizacji lub przetwarzania wsadowego obrazów — ten przewodnik ma wszystko, czego potrzebujesz. Przejdziemy przez kluczowe koncepcje, wyjaśnimy, dlaczego Aspose.Imaging jest biblioteką numer jeden do animacji w Javie i obsługi obrazów wieloklatkowych, oraz skierujemy Cię do praktycznych samouczków, które pokazują wszystko, od sterowania klatkami GIF po tworzenie wielostronicowych TIFF.
@@ -149,13 +145,13 @@ Jeśli zastanawiasz się, jak stworzyć animację GIF od podstaw, postępuj zgod
 5. **Zapisz** animację na dysk lub do strumienia wyjściowego.
 
 ## Dodatkowe zasoby
-- [Zaawansowana edycja GIF w Javie z Aspose.Imaging: kontrola klatek i pętli]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [Konwertuj TIFF na klatki BMP przy użyciu Aspose.Imaging w Javie]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Utwórz animowane GIF‑y z klatek przy użyciu Aspose.Imaging dla Javy (samouczek)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Utwórz animowane PNG w Javie z Aspose.Imaging: kompleksowy przewodnik]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Utwórz wielostronicowy TIFF z Aspose.Imaging dla Javy: kompletny przewodnik]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Tworzenie animowanych PNG w Javie z Aspose.Imaging: przewodnik dla deweloperów]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Wydajne przetwarzanie wieloklatkowego TIFF w Javie z Aspose.Imaging]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Zaawansowana edycja GIF w Javie z Aspose.Imaging: kontrola klatek i pętli](./gif-manipulation-java-aspose-imaging-guide/)
+- [Konwertuj TIFF na klatki BMP przy użyciu Aspose.Imaging w Javie](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Utwórz animowane GIF‑y z klatek przy użyciu Aspose.Imaging dla Javy (samouczek)](./create-gif-from-frames-aspose-imaging-java/)
+- [Utwórz animowane PNG w Javie z Aspose.Imaging: kompleksowy przewodnik](./aspose-imaging-java-animated-png-guide/)
+- [Utwórz wielostronicowy TIFF z Aspose.Imaging dla Javy: kompletny przewodnik](./create-multi-page-tiff-aspose-imaging-java/)
+- [Tworzenie animowanych PNG w Javie z Aspose.Imaging: przewodnik dla deweloperów](./create-animated-png-aspose-imaging-java-guide/)
+- [Wydajne przetwarzanie wieloklatkowego TIFF w Javie z Aspose.Imaging](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Dokumentacja Aspose.Imaging dla Javy](https://docs.aspose.com/imaging/java/)
 - [Referencja API Aspose.Imaging dla Javy](https://reference.aspose.com/imaging/java/)
 - [Pobierz Aspose.Imaging dla Javy](https://releases.aspose.com/imaging/java/)
@@ -195,11 +191,3 @@ A: Tak, możesz zapisywać do `OutputStream`, aby uniknąć ładowania całego p
 - [Konwertuj wielostronicowy TIFF na BMP przy użyciu Aspose.Imaging dla Javy](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Podziel klatki wielostronicowego TIFF przy użyciu Aspose.Imaging dla Javy](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Kompresja Ccittfax3 w wielostronicowym TIFF w Javie – Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

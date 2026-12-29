@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimera PNG-filstorleken i .NET med hjälp av Aspose.Imaging
 
 ## Introduktion
@@ -157,11 +152,3 @@ A5: Även om den är mycket mångsidig, granska alltid [dokumentation](https://r
 - **Gratis provperiod**Testa Aspose.Imaging utan begränsningar genom att ladda ner en [Gratis provperiod](https://releases.aspose.com/imaging/net/).
 - **Tillfällig licens**Erhåll en tillfällig licens för utökad utvärdering från [Tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Kontakta samhället eller sök hjälp på [Aspose Supportforum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

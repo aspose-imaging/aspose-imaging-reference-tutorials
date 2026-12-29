@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képfeldolgozás az Aspose.Imaging for .NET segítségével
-
 
 Alig várod, hogy elsajátítsd a DICOM képfeldolgozás művészetét az Aspose.Imaging for .NET segítségével? Ne keress tovább! Ebben az oktatóanyag-sorozatban végigvezetünk a különféle technikákon, amelyekkel könnyedén javíthatod és manipulálhatod az orvosi képeket. Akár orvos, fejlesztő vagy csak kíváncsi tanuló vagy, ezek az oktatóanyagok felvértezik azzal a tudással és készségekkel, hogy a legtöbbet hozhasd ki az Aspose.Imaging for .NET-ből.
 
@@ -116,11 +109,3 @@ Tanulja meg, hogyan exportálhat képeket DICOM formátumba .NET-ben az Aspose.I
 Tanulja meg, hogyan végezhet szürkeárnyalatos korrekciót DICOM képeken az Aspose.Imaging for .NET segítségével, amely egy hatékony képfeldolgozó könyvtár.
 ### [XMP címkék tárolásának támogatása az Aspose.Imaging for .NET fájlban](./support-storing-xmp-tags/)
 Ismerje meg, hogyan adhat hozzá XMP metaadatokat DICOM képekhez az Aspose.Imaging for .NET használatával. Optimalizálja a képkezelést és -rendszerezést ezzel a lépésről lépésre szóló útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

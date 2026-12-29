@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 調整 SVG 圖片大小
 
 您是否希望使用 Java 有效率地調整 SVG 映像的大小？ Aspose.Imaging for Java 提供了強大的解決方案來幫助您實現這一目標。在本指南中，我們將逐步引導您完成整個過程，從先決條件開始，匯入軟體包，並將每個範例分解為詳細的步驟。
@@ -43,7 +37,6 @@ import com.aspose.imaging.imageoptions.SvgRasterizationOptions;
 ```
 
 現在您已經匯入了所需的套件，讓我們將範例分解為多個步驟，並逐步調整 SVG 影像的大小。
-
 
 ## 步驟 1：定義目錄路徑
 
@@ -121,11 +114,3 @@ A4：是的，Aspose.Imaging 提供廣泛的功能，包括影像裁切、旋轉
 ### 問題5：我可以在商業專案中使用 Aspose.Imaging 嗎？
 
 答5：是的，Aspose.Imaging 可以用於商業項目。您可以在 Aspose 網站上找到許可資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

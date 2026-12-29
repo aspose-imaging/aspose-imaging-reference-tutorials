@@ -80,10 +80,6 @@ url: /pl/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić rozdzielczość PNG w Javie z Aspose.Imaging
 
 ## Wprowadzenie
@@ -309,10 +305,3 @@ A: Biblioteka jest bezpieczna wątkowo; możesz przetwarzać dziesiątki jednocz
 - [Opanowanie przezroczystości PNG w Javie z biblioteką Aspose.Imaging](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [Rozdzielczość obrazu w Javie – Mistrzowskie wyrównanie rozdzielczości obrazu z Aspose.Imaging dla Javy](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Mistrzowskie ładowanie obrazów w Javie z Aspose.Imaging: Przewodnik krok po kroku](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

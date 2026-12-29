@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Speichern Sie TIFF-Frames als PNG mit Aspose.Imaging in .NET
 
 ## Bildverarbeitung in .NET meistern: Eine Schritt-für-Schritt-Anleitung zum Speichern von TIFF-Frames als PNG-Dateien mit Aspose.Imaging
@@ -183,11 +178,3 @@ Machen Sie den nächsten Schritt und beginnen Sie noch heute mit der Implementie
 - [Kostenlose Testversion](https://releases.aspose.com/imaging/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

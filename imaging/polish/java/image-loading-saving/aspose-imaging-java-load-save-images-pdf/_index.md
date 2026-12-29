@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazów w Javie: ładowanie i zapisywanie obrazów jako PDF za pomocą Aspose.Imaging
 
 ## Wstęp
@@ -163,11 +158,3 @@ A5: Do nieprzerwanego użytkowania w środowiskach produkcyjnych wymagana jest w
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/imaging/14)
 
 Wykorzystaj potencjał pakietu Aspose.Imaging Java i zwiększ możliwości przetwarzania obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

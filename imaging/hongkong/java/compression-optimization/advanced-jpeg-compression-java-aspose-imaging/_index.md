@@ -12,11 +12,6 @@ url: /zh-hant/java/compression-optimization/advanced-jpeg-compression-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 精通 Java 中的進階 JPEG 壓縮與 Aspose.Imaging
 
 ## 介紹
@@ -218,11 +213,3 @@ A: 透過 `LoadOptions.setBufferSizeHint` 設定自訂緩衝區大小，並始�
 **最後更新：** 2026-03-15  
 **測試環境：** Aspose.Imaging 25.5 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

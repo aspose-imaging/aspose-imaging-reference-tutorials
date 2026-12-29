@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entzerren Sie Bilder mit Aspose.Imaging in Java
 
 ## Einführung
@@ -185,11 +180,3 @@ A: Konfigurieren Sie Ihre Anwendung nach dem Kauf oder Erhalt einer temporären 
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, Entzerrungsfunktionen mithilfe von Aspose.Imaging effizient in Ihren Java-Anwendungen zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,11 +15,6 @@ url: /tr/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java'ı Görüntü Sıkıştırma ve Biçim Dönüştürme İçin Nasıl Kullanılır
 
 Dijital görüntüleme dünyasında, özellikle yüksek çözünürlüklü büyük miktarda görüntüyle çalışırken, verimli dosya yönetimi çok önemlidir. İster bir geliştirici ister bir fotoğrafçı olun, **how to use Aspose** etkili bir şekilde kullanmak zaman ve depolama alanı tasarrufu sağlar. Bu öğreticide bir PNG dosyasını sıkıştırmayı, Deflate sıkıştırmasıyla bir TIFF'e dönüştürmeyi, alfa kanalını doğrulamayı ve ardından gerçek renk şeffaflığıyla PNG'ye geri dönüştürmeyi Aspose.Imaging for Java ile öğreneceksiniz.
@@ -194,11 +189,3 @@ C: Ücretsiz bir deneme mevcuttur; ancak üretim için tam özellik erişimi bir
 - **Free Trial:** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Support:** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

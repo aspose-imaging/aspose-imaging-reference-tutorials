@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de imágenes con Aspose.Imaging para .NET
 
 En la era digital actual, crear y manipular imágenes es un requisito común para diversas aplicaciones. Aspose.Imaging para .NET es una potente herramienta que le ayuda a lograr esta tarea sin problemas. En este tutorial, le guiaremos a través del proceso de creación de una imagen con Aspose.Imaging para .NET. Antes de profundizar en los pasos, asegúrese de que cumple con todos los requisitos previos.
@@ -32,7 +26,6 @@ Ahora que ya tienes los requisitos previos listos, pasemos a los pasos para crea
 ## Importar espacios de nombres
 
 Primero, debe importar los espacios de nombres necesarios para trabajar con Aspose.Imaging. Agregue los siguientes espacios de nombres al principio de su archivo de C#:
-
 
 ```csharp
 using Aspose.Imaging;
@@ -108,11 +101,3 @@ A4: Sí, puedes descargar una versión de prueba gratuita. [aquí](https://relea
 ### P5: ¿Qué opciones de soporte están disponibles para Aspose.Imaging para .NET?
 
 A5: Puede buscar ayuda y obtener respuestas a sus preguntas en el foro de la comunidad de Aspose [aquí](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

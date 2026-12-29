@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De helderheid van een afbeelding aanpassen met Aspose.Imaging voor .NET
 
 **Invoering**
@@ -175,11 +170,3 @@ A: Technisch gezien is het haalbaar, maar extreme aanpassingen kunnen de beeldkw
 - **Ondersteuningsforum**: [Aspose.Imaging-community](https://forum.aspose.com/c/imaging/14)
 
 Deze handleiding is een uitgebreide bron voor het onder de knie krijgen van helderheidsaanpassingen met Aspose.Imaging voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να χειριστείτε εικόνες GIF σε .NET χρησιμοποιώντας το Aspose.Imaging: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ A5: Ναι, προσφέρει διάφορες τεχνικές βελτιστ�
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Ανεβάστε τις εφαρμογές .NET σας στο επόμενο επίπεδο, τελειοποιώντας την επεξεργασία εικόνας με το Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

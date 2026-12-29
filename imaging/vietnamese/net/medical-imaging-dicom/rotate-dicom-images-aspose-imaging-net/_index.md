@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay hình ảnh DICOM bằng Aspose.Imaging .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để biết thông tin 
 - **Tải xuống:** Nhận phiên bản mới nhất của Aspose.Imaging từ [Trang phát hành](https://releases.aspose.com/imaging/net/).
 - **Mua và cấp phép:** Để biết thêm chi tiết về các tùy chọn mua hàng có tại [Mua](https://purchase.aspose.com/buy) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Đối với các câu hỏi hoặc vấn đề, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

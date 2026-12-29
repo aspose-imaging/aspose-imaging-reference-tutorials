@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po manipulacji obrazami BMP za pomocą Aspose.Imaging .NET
 
 ## Wstęp
@@ -211,11 +206,3 @@ W kolejnym kroku zapoznaj się z bardziej zaawansowanymi funkcjami w [oficjalna 
 
 - [Dokumentacja](https://reference.aspose.com/imaging/net/)
 - [Pobierz bibliotekę](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

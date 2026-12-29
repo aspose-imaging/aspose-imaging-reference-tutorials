@@ -14,11 +14,6 @@ url: /ru/java/color-brightness-adjustments/master-image-processing-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений: загрузка и установка ICC‑профилей с помощью Aspose.Imaging Java
 
 ## Введение
@@ -212,14 +207,6 @@ A: Нет — изображение должно содержать один п
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Изучите эти ресурсы, чтобы углубить свои знания и расширить набор инструментов для обработки изображений с помощью Aspose.Imaging for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

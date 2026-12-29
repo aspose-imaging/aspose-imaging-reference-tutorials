@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как эффективно загружать и экспортировать SVG в PDF с помощью Aspose.Imaging Java
 
 В современном цифровом мире преобразование векторной графики, например Scalable Vector Graphics (SVG), в Portable Document Format (PDF) является общим требованием в различных отраслях, таких как издательское дело, дизайн и веб-разработка. Это руководство проведет вас через процесс использования Aspose.Imaging для Java для загрузки файлов SVG и экспорта их в формат PDF, а также для эффективной обработки шрифтов.
@@ -201,11 +196,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Начните внедрять эти функции в свои проекты уже сегодня и посмотрите, как Aspose.Imaging для Java может улучшить ваш рабочий процесс!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

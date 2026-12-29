@@ -10,12 +10,6 @@ url: /pl/java/image-processing-and-enhancement/apply-wiener-filter-to-motion-ima
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek przetwarzania obrazu w Javie: filtr Wienera
 
 W tym **java image processing tutorial**, pokażemy, jak poprawić zdjęcia z rozmyciem ruchem, stosując filtr Wienera z Aspose.Imaging for Java. Zobaczysz kod krok po kroku, dowiesz się, dlaczego filtr działa, i odkryjesz, jak **convert image grayscale java** w razie potrzeby. Po zakończeniu będziesz mieć czysty, wyostrzony obraz gotowy do dalszego użycia.
@@ -143,11 +137,3 @@ Po głębsze szczegóły zapoznaj się z oficjalną dokumentacją: [Aspose.Imagi
 **Ostatnia aktualizacja:** 2026-01-09  
 **Testowano z:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер Aspose.Imaging Java для сглаживания изображений и настраиваемых путей
 
 ### Введение
@@ -206,11 +201,3 @@ configExampleImage.save(YOUR_OUTPUT_DIRECTORY + "ProcessedImage_out.bmp");
 - **Форум поддержки:** [Поддержка Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Начните изучать возможности Aspose.Imaging для Java уже сегодня и улучшите свои проекты по обработке изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

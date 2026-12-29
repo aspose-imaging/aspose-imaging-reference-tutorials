@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hinzufügen eines Wasserzeichens zu Bildern mit Aspose.Imaging für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -161,11 +156,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Imaging für .NET Wass
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Mithilfe dieser Ressourcen können Sie die Aspose.Imaging-Bibliothek für .NET weiter erkunden und beherrschen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

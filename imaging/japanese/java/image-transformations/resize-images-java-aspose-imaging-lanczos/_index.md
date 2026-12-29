@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.ImagingとLanczosメソッドを使用してJavaで画像のサイズを変更する方法
 
 ## 導入
@@ -190,11 +185,3 @@ Aspose.Imaging を使用する場合は、次のパフォーマンスのヒン�
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java と強力な Lanczos 再サンプリング手法を活用して、自信を持って画像処理の旅に乗り出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

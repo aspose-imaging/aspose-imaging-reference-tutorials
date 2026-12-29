@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة ذاكرة JPEG2000 باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -206,11 +201,3 @@ A3: في حين أن تنسيق JPEG2000 ممتاز للجودة والضغط، 
 - **يدعم**: https://forum.aspose.com/c/imaging/14
 
 استكشف هذه الموارد لتعزيز فهمك وتطبيقك لـ Aspose.Imaging في جافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

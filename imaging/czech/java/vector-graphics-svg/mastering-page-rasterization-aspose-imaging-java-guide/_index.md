@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí rastrování stránek s Aspose.Imaging v Javě: Kompletní průvodce vektorovými vícestránkovými obrázky
 
 ## Zavedení
@@ -213,11 +208,3 @@ Jste připraveni posunout své zobrazovací projekty na další úroveň? Zkuste
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 S touto příručkou jste dobře vybaveni k efektivnímu využití Aspose.Imaging Java ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

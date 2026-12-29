@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε το μέγεθος εικόνων αναλογικά χρησιμοποιώντας το Aspose.Imaging για .NET
 ## Εισαγωγή
 Η αλλαγή μεγέθους εικόνων διατηρώντας παράλληλα τις αρχικές τους αναλογίες είναι ζωτικής σημασίας σε διάφορες εφαρμογές, όπως η βελτιστοποίηση ιστοσελίδων, η δημιουργία μικρογραφιών ή η προετοιμασία εκτύπωσης. Με το Aspose.Imaging για .NET, μπορείτε να επιτύχετε αναλογική αλλαγή μεγέθους εικόνας χωρίς κόπο, διασφαλίζοντας ότι τα γραφικά σας παραμένουν ευκρινή και επαγγελματικά.
@@ -129,11 +124,3 @@ image.Save("YOUR_OUTPUT_DIRECTORY/SimpleResizeImageProportionally_out.png");
 - [Δωρεάν δοκιμή](https://releases.aspose.com/imaging/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

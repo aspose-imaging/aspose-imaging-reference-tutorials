@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e exportar imagens TIFF com Aspose.Imaging para .NET: um guia completo
 
 ## Introdução
@@ -186,11 +181,3 @@ R: Certifique-se de que os caminhos dos arquivos estejam corretos, verifique o l
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Biblioteca de downloads:** [Lançamentos do Aspose.Imaging](https://releases.aspose.com/imaging)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

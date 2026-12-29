@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить изображение CDR и сохранить его как многостраничный PSD с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -209,11 +204,3 @@ image.save(outFile, psdOptions); // Сохраняет изображение в
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому руководству, вы будете хорошо подготовлены к задачам загрузки и преобразования изображений CDR в ваших приложениях Java с использованием Aspose.Imaging. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

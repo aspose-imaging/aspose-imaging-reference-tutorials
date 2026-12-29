@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till ett vattenstämpel till bilder med Aspose.Imaging för .NET: En omfattande guide
 
 ## Introduktion
@@ -161,11 +156,3 @@ Genom att följa den här guiden har du lärt dig hur du lägger till vattenstä
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Genom att utnyttja dessa resurser kan du utforska och bemästra Aspose.Imaging-biblioteket för .NET ytterligare. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

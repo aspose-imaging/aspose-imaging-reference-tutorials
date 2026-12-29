@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 제목: Aspose.Imaging Java를 사용한 DICOM 이미지 크기 조정 마스터하기
 
 ## 소개
@@ -183,11 +178,3 @@ DICOM 이미지 크기를 조정할 때 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 포괄적인 가이드를 따르면 이제 Aspose.Imaging for Java를 사용하여 DICOM 이미지 처리 작업을 효율적으로 관리할 수 있게 되었을 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

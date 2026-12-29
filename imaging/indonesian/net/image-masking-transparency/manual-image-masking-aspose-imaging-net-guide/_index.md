@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Penyamaran Gambar Manual dengan Aspose.Imaging .NET untuk Kontrol Transparansi yang Sempurna
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Untuk terus mengeksplorasi kemampuan Aspose.Imaging, pertimbangkan untuk mempela
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Unduh**: [Rilis Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Pembelian**: [Beli Lisensi](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

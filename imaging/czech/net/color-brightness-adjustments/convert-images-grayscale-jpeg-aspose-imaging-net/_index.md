@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést obrázky do formátu JPEG ve stupních šedi pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -164,11 +159,3 @@ Jste připraveni ponořit se hlouběji? Zkuste tyto techniky implementovat ješt
 - **Bezplatná zkušební verze:** https://releases.aspose.com/imaging/net/
 - **Dočasná licence:** https://purchase.aspose.com/temporary-license/
 - **Podpora:** https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

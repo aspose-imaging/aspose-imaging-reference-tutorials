@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по преобразованию форматов изображений
-
 
 Устали бороться с несовместимыми форматами изображений? Вам нужно надежное решение для бесшовной конвертации изображений? Не ищите дальше! В этом подробном руководстве мы проведем вас через пошаговый процесс конвертации различных форматов изображений с помощью Aspose.Imaging для .NET.
 
@@ -65,11 +58,3 @@ Aspose.Imaging для .NET — ваш инструмент для всех ва�
 Узнайте, как преобразовать страницы DJVU в отдельные изображения с помощью Aspose.Imaging для .NET. Пошаговое руководство, примеры кода и часто задаваемые вопросы.
 ### [Преобразование определенной части страницы DJVU в Aspose.Imaging для .NET](./convert-specific-portion-of-djvu-page/)
 Узнайте, как преобразовать определенные части страниц DJVU с помощью Aspose.Imaging для .NET. Следуйте нашему пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

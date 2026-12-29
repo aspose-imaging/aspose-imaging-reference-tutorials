@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und bearbeiten Sie Grafikpfade aus TIFF-Bildern mit Aspose.Imaging .NET
 
 ## Einführung
@@ -179,11 +174,3 @@ A: Es gibt zwar auch andere Bibliotheken, aber Aspose.Imaging bietet einen umfas
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Imaging für .NET und erschließen Sie sich neue Möglichkeiten in der Bildverarbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

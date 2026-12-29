@@ -8,12 +8,6 @@ url: /java/image-processing-and-enhancement/fodg-image-support/
 date: 2026-01-12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose.Imaging for Java: FODG Image Support
 
 If you’re wondering **how to use aspose** for Java image processing, you’ve landed in the right spot. In this tutorial we’ll walk through everything you need to know to load a FODG file, **convert vector to raster**, and finally **save image as PNG** using Aspose.Imaging for Java. The steps are broken down into bite‑size sections so you can follow along even if you’re new to the library.
@@ -127,11 +121,3 @@ Now you know **how to use aspose** to load a FODG file, **convert vector to rast
 **Last Updated:** 2026-01-12  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

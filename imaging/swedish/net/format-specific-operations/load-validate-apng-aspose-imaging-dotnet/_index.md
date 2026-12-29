@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ladda och validera APNG med Aspose.Imaging i .NET: En utvecklarguide
 
 ## Introduktion
@@ -205,11 +200,3 @@ Ja, integrera Aspose.Imaging i dina byggskript för att automatiskt validera APN
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Genom att följa den här guiden har du fått kunskaperna för att effektivt hantera APNG-bilder i dina .NET-applikationer med hjälp av Aspose.Imaging. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

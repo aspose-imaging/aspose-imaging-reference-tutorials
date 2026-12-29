@@ -85,10 +85,6 @@ url: /el/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε gif από καρέ χρησιμοποιώντας το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -266,10 +262,3 @@ A: Απόλυτα—απλώς διαχειριστείτε τη μνήμη σω
 - [Πώς να δημιουργήσετε animated gif με Aspose.Imaging Java: Έλεγχος καρέ και βρόχου](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Φόρτωση PNG σε Java, δημιουργία Animated PNGs με Aspose.Imaging](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [Πώς να δημιουργήσετε Multi-Page TIFF με Aspose.Imaging για Java – Πλήρης οδηγός](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

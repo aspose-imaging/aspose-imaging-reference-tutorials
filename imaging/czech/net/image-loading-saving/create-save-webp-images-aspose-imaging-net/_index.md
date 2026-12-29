@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a uložit obrázek WebP pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -191,11 +186,3 @@ Jste připraveni posunout své dovednosti dále? Zaveďte tyto techniky do svýc
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu s Aspose.Imaging ještě dnes a odemkněte plný potenciál zpracování obrazu v .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

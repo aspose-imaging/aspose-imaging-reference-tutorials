@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi WebP sang PDF bằng Aspose.Imaging cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý và chuyển đổi hình ảnh hiệu quả sang nhiều định dạng khác nhau là điều cần thiết. Cho dù bạn là nhà phát triển tự động hóa quy trình làm việc của tài liệu hay là người bảo toàn chất lượng hình ảnh trong các bài thuyết trình, việc chuyển đổi hình ảnh WebP sang PDF có thể mang lại lợi ích rất lớn. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng Aspose.Imaging cho .NET để chuyển đổi liền mạch các tệp WebP thành các tài liệu PDF chất lượng cao.
@@ -163,11 +158,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể tận dụng Aspose.Imaging cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

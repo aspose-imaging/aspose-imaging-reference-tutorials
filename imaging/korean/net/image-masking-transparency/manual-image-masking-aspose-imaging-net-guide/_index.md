@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 원활한 투명도 제어를 위한 수동 이미지 마스킹에 대한 포괄적인 가이드
 
 ## 소개
@@ -175,11 +170,3 @@ Aspose.Imaging의 기능을 계속 알아보려면 관련 문서를 더 자세�
 - **선적 서류 비치**: [Aspose.Imaging .NET 문서](https://reference.aspose.com/imaging/net/)
 - **다운로드**: [Aspose.Imaging 릴리스](https://releases.aspose.com/imaging/net/)
 - **구입**: [라이센스 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

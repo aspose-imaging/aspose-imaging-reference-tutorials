@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Görüntü İşlemede Ustalaşma: Java için Aspose.Imaging ile DICOM Parlaklığını Ayarlayın
 
 ## giriiş
@@ -186,11 +181,3 @@ Bu çözümü uygulamaya hazır mısınız? Hemen koda dalın!
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Görüntü işleme görevlerinizi kolaylıkla ve hassasiyetle bir üst seviyeye taşımak için Aspose.Imaging for Java'nın gücünü kucaklayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

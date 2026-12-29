@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके EMF कैनवास पर रास्टर छवि कैसे बनाएं
 
 ## परिचय
@@ -159,11 +154,3 @@ Aspose.Imaging के साथ काम करते समय प्रदर
 
 **5. Aspose.Imaging रास्टर छवियों के लिए कौन से फ़ाइल स्वरूपों का समर्थन करता है?**
 Aspose.Imaging रेखापुंज प्रारूपों की एक विस्तृत श्रृंखला का समर्थन करता है, जिसमें PNG, JPEG, BMP, और TIFF आदि शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging के साथ मोशन वीनर फ़िल्टर को लागू करना
 
 ## परिचय
@@ -180,11 +175,3 @@ System.out.println("Output Directory: " + outputDir);
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 यह व्यापक मार्गदर्शिका आपको मोशन वीनर फ़िल्टर को प्रभावी ढंग से लागू करने में सक्षम बनाएगी, जिससे आप Aspose.Imaging के साथ अपनी जावा-आधारित छवि प्रसंस्करण परियोजनाओं को बेहतर बना सकेंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

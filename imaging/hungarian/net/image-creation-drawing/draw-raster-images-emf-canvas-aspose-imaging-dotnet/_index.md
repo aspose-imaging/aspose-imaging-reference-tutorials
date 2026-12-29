@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres kép rajzolása EMF vászonra az Aspose.Imaging .NET használatával
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Az elsődleges korlátozás az elérhető rendszererőforrásokból származik, 
 
 **5. Milyen fájlformátumokat támogat az Aspose.Imaging raszteres képek esetén?**
 Az Aspose.Imaging számos raszteres formátumot támogat, többek között a PNG, JPEG, BMP és TIFF fájlokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

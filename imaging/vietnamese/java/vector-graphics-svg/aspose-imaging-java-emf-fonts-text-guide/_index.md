@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về cách tạo phông chữ và văn bản EMF bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -247,11 +242,3 @@ Hướng dẫn này đề cập đến cách thiết lập và sử dụng Aspos
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách sử dụng Aspose.Imaging for Java, bạn có thể tích hợp liền mạch phông chữ EMF chất lượng cao và kết xuất văn bản vào ứng dụng của mình, nâng cao cả chức năng và tính hấp dẫn về mặt hình ảnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como aplicar Threshold Dithering a imagens DICOM usando Aspose.Imaging para .NET
 
 ## Introdução
@@ -157,11 +152,3 @@ Pronto para aprimorar suas habilidades em processamento de imagens DICOM? Implem
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Este guia abrangente fornece tudo o que você precisa para aplicar o pontilhamento de limite a imagens DICOM usando o Aspose.Imaging for .NET, aprimorando seus recursos de processamento de imagens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

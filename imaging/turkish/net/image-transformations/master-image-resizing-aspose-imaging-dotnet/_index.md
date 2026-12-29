@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile .NET'te Görüntü Yeniden Boyutlandırmada Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -151,11 +146,3 @@ Sonraki adımlar olarak, Aspose.Imaging'in diğer özelliklerini keşfetmeyi vey
 - **Destek**: https://forum.aspose.com/c/görüntüleme/10
 
 Görüntü işleme konusunda ustalaşma yolculuğunuza bugün Aspose.Imaging ile başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

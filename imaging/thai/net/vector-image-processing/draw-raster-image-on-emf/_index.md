@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วาดภาพแรสเตอร์บน EMF ด้วย Aspose.Imaging สำหรับ .NET
-
 
 ## การแนะนำ
 
@@ -129,12 +122,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 ### 5. ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Imaging ได้จากที่ไหน
 
 หากต้องการการสนับสนุนและความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัม Aspose.Imaging [ที่นี่](https://forum-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

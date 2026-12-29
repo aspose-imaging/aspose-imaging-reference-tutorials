@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przycinanie obrazów DICOM za pomocą Aspose.Imaging dla .NET
 
 Przycinanie obrazów medycznych, w szczególności obrazów DICOM, jest kluczowym zadaniem w branży opieki zdrowotnej. Pozwala pracownikom służby zdrowia skupić się na określonych obszarach zainteresowania, usuwać niechciane elementy i ulepszać wizualną reprezentację danych diagnostycznych. W tym samouczku przyjrzymy się, jak przycinać obrazy DICOM za pomocą Aspose.Imaging for .NET, potężnej biblioteki, która upraszcza zadania przetwarzania obrazów w aplikacjach .NET.
@@ -108,11 +102,3 @@ A4: Możesz szukać wsparcia i dołączać do dyskusji na temat Aspose.Imaging d
 ### P5: Czy mogę używać Aspose.Imaging for .NET w aplikacjach przetwarzania obrazów niezwiązanych z medycyną?
 
 A5: Zdecydowanie! Chociaż jest świetny do obrazowania medycznego, Aspose.Imaging for .NET można używać do szerokiego zakresu zadań przetwarzania obrazu w różnych domenach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

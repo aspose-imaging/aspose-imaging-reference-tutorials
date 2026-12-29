@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Регулировка контрастности изображения DICOM с помощью Aspose.Imaging для .NET
 
 В мире медицинской визуализации точный контроль качества изображения имеет первостепенное значение. Aspose.Imaging для .NET предоставляет мощное решение для легкой обработки изображений DICOM. В этом пошаговом руководстве мы проведем вас через процесс настройки контрастности изображения DICOM с помощью Aspose.Imaging для .NET. Это руководство предназначено для тех, кто хочет улучшить видимость медицинских изображений для диагностических или исследовательских целей. 
@@ -120,11 +114,3 @@ A4: Да, Aspose.Imaging для .NET предоставляет широкий �
 ### В5: Могу ли я использовать Aspose.Imaging для .NET для обработки немедицинских изображений?
 
 A5: Конечно! Хотя Aspose.Imaging универсален для обработки медицинских изображений, его можно использовать и для общих задач по манипулированию изображениями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

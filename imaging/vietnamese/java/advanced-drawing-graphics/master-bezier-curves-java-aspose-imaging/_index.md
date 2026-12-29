@@ -78,10 +78,6 @@ url: /vi/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi màu đường cong Bezier trong Java với Aspose.Imaging
 
 ## Giới thiệu
@@ -276,10 +272,3 @@ Bắt đầu vẽ những đường cong này ngay hôm nay và nâng cao các d
 - [Tìm hiểu cách tạo bản vẽ nâng cao với Aspose.Imaging cho Java](/imaging/java/advanced-drawing-graphics/)
 - [Làm chủ vẽ đường trong Java với Aspose.Imaging: Hướng dẫn từng bước](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Tạo đồ họa WMF trong Java với Aspose.Imaging: Hướng dẫn toàn diện](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

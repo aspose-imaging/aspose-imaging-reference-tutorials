@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging .NET để xử lý hình ảnh hiệu quả: Tải, Lọc và Lưu
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Bây giờ bạn đã học cách tải, lọc và lưu hình ảnh bằng Aspos
 - **Mua giấy phép**: Liên kết mua hàng trực tiếp có sẵn trên [Trang mua hàng của Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Có sẵn tại [Trang phát hành](https://releases.aspose.com/imaging/net/) Và [Phần Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: Mọi thắc mắc, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

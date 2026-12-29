@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Laden und Zuschneiden von EMF-Bildern mit Aspose.Imaging für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -189,11 +184,3 @@ Bereit, das Gelernte in die Praxis umzusetzen? Tauchen Sie tiefer ein, indem Sie
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Dieser umfassende Leitfaden vermittelt Ihnen das Wissen und die Fähigkeiten, die Sie benötigen, um EMF-Bildverarbeitungsfunktionen effektiv in Ihre .NET-Anwendungen zu integrieren. Erweitern Sie mit Aspose.Imaging Ihr Entwicklungs-Toolkit und verbessern Sie die Funktionalität Ihres Projekts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

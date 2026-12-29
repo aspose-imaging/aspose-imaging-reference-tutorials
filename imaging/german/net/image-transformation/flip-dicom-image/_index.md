@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spiegeln Sie DICOM-Bilder mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -107,11 +101,3 @@ A4: Ja, Sie können eine kostenlose Testversion von Aspose.Imaging für .NET erh
 
 ### F5: Welche anderen Bildbearbeitungsfunktionen bietet Aspose.Imaging für .NET?
 A5: Aspose.Imaging für .NET bietet eine breite Palette an Funktionen, darunter Größenänderung, Zuschneiden, Filtern und vieles mehr. Sie können den vollen Funktionsumfang der Bibliothek in der Dokumentation erkunden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

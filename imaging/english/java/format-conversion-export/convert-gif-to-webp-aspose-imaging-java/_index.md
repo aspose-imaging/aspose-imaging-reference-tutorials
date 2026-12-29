@@ -12,11 +12,6 @@ keywords:
 - image conversion Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Convert GIF to WebP Using Aspose.Imaging Java
 
 ## Introduction
@@ -211,11 +206,3 @@ A: The sample code already iterates over each frame. For very large animations, 
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

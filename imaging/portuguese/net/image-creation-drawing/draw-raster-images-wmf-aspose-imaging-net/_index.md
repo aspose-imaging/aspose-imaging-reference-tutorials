@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como desenhar imagens raster em arquivos WMF usando Aspose.Imaging para .NET
 
 ## Introdução
@@ -190,11 +185,3 @@ Sim, você pode procurar ajuda em [Fóruns do Aspose](https://forum.aspose.com/c
 - **Licença de compra**: Compre uma licença para uso contínuo em [este link](https://purchase.aspose.com/buy)
 - **Teste grátis**: Teste os recursos baixando uma versão de teste [aqui](https://releases.aspose.com/imaging/net/)
 - **Licença Temporária**: Solicite uma licença temporária para acesso a todos os recursos [aqui](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

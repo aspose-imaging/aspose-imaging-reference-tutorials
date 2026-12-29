@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging .NET: полное руководство по обработке изображений и удалению водяных знаков
 
 ## Введение
@@ -170,11 +165,3 @@ File.Delete(Path.Combine(dataDir, "ball.png")); // При необходимос
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/imaging/14)
 
 Изучая эти ресурсы, вы получите прочную основу для освоения Aspose.Imaging и его возможностей. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

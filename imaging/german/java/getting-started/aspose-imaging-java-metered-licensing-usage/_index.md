@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java meistern: Gemessene Lizenzierung und Nutzung
 
 ## Einführung
@@ -209,11 +204,3 @@ Zu den nächsten Schritten gehört die Erkundung zusätzlicher Funktionen der As
 - **Kauf und kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion unter [Aspose-Einkaufsseite](https://purchase.aspose.com/buy).
 
 Mit diesem umfassenden Leitfaden sind Sie nun in der Lage, die mengengesteuerte Lizenzierung von Aspose.Imaging effizient in Ihren Java-Anwendungen zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

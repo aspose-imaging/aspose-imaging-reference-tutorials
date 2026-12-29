@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj kompresję bazową JPEG za pomocą Aspose.Imaging .NET
 
 ## Wstęp
@@ -150,11 +145,3 @@ Gotowy, aby przenieść swoje umiejętności przetwarzania obrazu na wyższy poz
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ten kompleksowy przewodnik wskaże Ci właściwą ścieżkę do opanowania kompresji bazowej JPEG z Aspose.Imaging dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

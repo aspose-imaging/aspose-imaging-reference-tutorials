@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้การวาดเส้นและรูปทรงใน Java ด้วย Aspose.Imaging
 
 ## การแนะนำ
@@ -244,11 +239,3 @@ try (EmfImage image = graphics.endRecording()) {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ตอนนี้คุณมีคู่มือที่ครอบคลุมเกี่ยวกับการนำฟีเจอร์การวาดภาพไปใช้กับ Aspose.Imaging สำหรับ Java แล้ว เริ่มทดลองและผสานเทคนิคเหล่านี้เข้ากับโปรเจ็กต์ของคุณได้เลย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

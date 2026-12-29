@@ -13,11 +13,6 @@ url: /ko/java/compression-optimization/optimize-png-bit-depth-aspose-imaging-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Imaging을 사용하여 PNG 비트 깊이 변경
 
 ## 소개
@@ -199,11 +194,3 @@ String outputPath = Path.combine(Utils.getOutDir(), "SpecifyBitDepth_out.png");
 **마지막 업데이트:** 2026-03-23  
 **테스트 환경:** Aspose.Imaging 25.5 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

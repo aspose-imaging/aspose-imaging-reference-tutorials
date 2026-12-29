@@ -78,10 +78,6 @@ url: /ar/java/format-specific-operations/create-multi-page-tiff-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف TIFF متعدد الصفحات باستخدام Aspose.Imaging للغة Java
 
 ## مقدمة
@@ -280,10 +276,3 @@ try (Image multipageImage = Image.create(images.toArray(new Image[0]), true)) {
 - [إنشاء ملف TIFF متعدد الصفحات مع ضغط CCITTFAX3 في Java باستخدام Aspose.Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
 - [تقسيم إطارات TIFF متعددة الصفحات باستخدام Aspose.Imaging للغة Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [تحويل TIFF متعدد الصفحات إلى BMP باستخدام Aspose.Imaging للغة Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

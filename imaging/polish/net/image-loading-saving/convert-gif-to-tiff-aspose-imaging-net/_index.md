@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować ramki GIF do plików TIFF za pomocą Aspose.Imaging .NET
 
 ## Wstęp
@@ -155,11 +150,3 @@ tym samouczku nauczyłeś się, jak konwertować pojedyncze klatki z GIF-a do fo
 - [Zakup opcji licencjonowania Aspose](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/imaging/net/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

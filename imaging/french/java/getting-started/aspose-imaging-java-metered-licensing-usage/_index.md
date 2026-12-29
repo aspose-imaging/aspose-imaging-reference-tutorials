@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging Java : licences et utilisation mesurées
 
 ## Introduction
@@ -209,11 +204,3 @@ Les prochaines étapes incluent l’exploration de fonctionnalités supplémenta
 - **Achat et essai gratuit**: Commencez avec un essai gratuit sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 
 Grâce à ce guide complet, vous êtes désormais équipé pour implémenter efficacement les licences mesurées d'Aspose.Imaging dans vos applications Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

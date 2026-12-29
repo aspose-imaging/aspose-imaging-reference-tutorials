@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a manipulovat s grafickými cestami z obrázků TIFF pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -179,11 +174,3 @@ A: Ačkoli existují i jiné knihovny, Aspose.Imaging nabízí komplexní sadu f
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu s Aspose.Imaging pro .NET ještě dnes a odemkněte nové možnosti ve zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

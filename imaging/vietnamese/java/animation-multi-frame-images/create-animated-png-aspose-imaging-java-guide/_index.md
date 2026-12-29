@@ -56,10 +56,6 @@ url: /vi/java/animation-multi-frame-images/create-animated-png-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG động với Aspose.Imaging trong Java: hướng dẫn triển khai toàn diện
 
 ## Giới thiệu
@@ -325,11 +321,3 @@ Utils.deleteFile(outputFilePath);
 - [Hướng dẫn PNG động Aspose Imaging Java](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)
 - [Xử lý ảnh PNG trong Java với Aspose.Imaging: Hướng dẫn toàn diện](/imaging/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/)
 - [Hướng dẫn xử lý ảnh Java - Xuất ảnh đa luồng với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

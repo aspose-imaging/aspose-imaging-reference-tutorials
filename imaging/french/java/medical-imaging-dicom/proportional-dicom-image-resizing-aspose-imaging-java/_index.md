@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le redimensionnement d'images DICOM avec Aspose.Imaging Java
 
 Vous avez du mal à redimensionner proportionnellement les images DICOM dans vos applications Java ? Vous n'êtes pas seul. De nombreux développeurs rencontrent des difficultés lors de la gestion de fichiers d'imagerie médicale comme DICOM, en raison de leur format spécialisé et du besoin de précision. Dans ce guide complet, nous explorerons comment redimensionner efficacement les images DICOM avec Aspose.Imaging pour Java, en nous concentrant sur les ajustements de hauteur proportionnels tout en préservant l'intégrité de l'image.
@@ -207,11 +202,3 @@ Dans ce guide, nous avons exploré comment charger et redimensionner des images 
 - **Soutien**: https://forum.aspose.com/c/imaging/14
 
 En exploitant ces ressources, vous pourrez approfondir votre compréhension et implémenter efficacement Aspose.Imaging dans vos applications Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

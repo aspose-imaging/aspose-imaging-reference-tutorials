@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # العنوان: إتقان Aspose.Imaging Java: تحميل الصور وقصها بسهولة
 
 ## مقدمة
@@ -158,11 +153,3 @@ image.crop(new Rectangle(92, 179, 260, 197));
 - **النسخة التجريبية المجانية والترخيص المؤقت:** ابدأ بفترة تجريبية أو اطلب ترخيصًا مؤقتًا في [تجارب أسبوزي](https://releases.aspose.com/imaging/java/) و [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا لمواجهة تحديات معالجة الصور بسهولة باستخدام Aspose.Imaging لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

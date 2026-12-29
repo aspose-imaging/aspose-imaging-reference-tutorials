@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Laddar bilder och hämtar datuminformation
 
 ## Introduktion
@@ -177,11 +172,3 @@ Du har nu lärt dig hur man laddar bilder och hämtar senast ändrade datum med 
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Utforska gärna dessa resurser för mer detaljerad information och support. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

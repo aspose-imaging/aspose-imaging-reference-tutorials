@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet elmosni egy képet az Aspose.Imaging for .NET használatával?
 
 A képek elmosása fokozhatja esztétikai megjelenésüket, vagy hatékonyan eltakarhatja a bizalmas információkat – ez gyakori követelmény a képfeldolgozási feladatokban. Ez az átfogó útmutató bemutatja, hogyan használhatja az Aspose.Imaging .NET-hez készült könyvtárat Gauss-elmosódási effektek alkalmazásához.
@@ -154,11 +149,3 @@ Megtanultad, hogyan lehet elmosni egy képet az Aspose.Imaging for .NET segíts�
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/imaging/net/)
 - **Ideiglenes engedély**: [Szerezd meg az ideiglenes jogosítványodat](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

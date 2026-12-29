@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Twórz oszałamiające obrazy bitmapowe za pomocą Aspose.Imaging Java: Rysowanie łuków stało się łatwe
 
 ## Wstęp
@@ -195,11 +190,3 @@ Zapoznaj się z klasą Graphics w dokumentacji API, która oferuje metody umożl
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i rozszerzyć możliwości Aspose.Imaging Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

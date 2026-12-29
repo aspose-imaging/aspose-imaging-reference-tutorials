@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте кадры TIFF в JPEG с помощью Aspose.Imaging .NET: подробное руководство
 
 ## Введение
@@ -227,11 +222,3 @@ Aspose.Imaging можно интегрировать в различные си�
    - Это мощная библиотека, которая упрощает обработку изображений, включая задачи преобразования и редактирования.
 2. **Можно ли с помощью Aspose.Imaging конвертировать изображения TIFF в форматы, отличные от JPEG?**
    - Да, Aspose.Imaging поддерживает широкий спектр форматов изображений для преобразования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

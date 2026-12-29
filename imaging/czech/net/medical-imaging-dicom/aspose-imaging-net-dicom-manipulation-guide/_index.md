@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Imaging .NET pro efektivní manipulaci s DICOM obrazy
 
 V oblasti lékařského zobrazování je práce se soubory Digital Imaging and Communications in Medicine (DICOM) klíčová pro efektivní poskytování zdravotní péče. Ať už jste vývojář vytvářející lékařský software, nebo IT profesionál spravující radiologická data, znalost toho, jak programově načítat, upravovat a ukládat snímky DICOM, může výrazně zlepšit vaše pracovní postupy. Tato komplexní příručka vás provede používáním Aspose.Imaging pro .NET – robustní knihovny určené ke zjednodušení těchto úkolů.
@@ -129,11 +124,3 @@ A: Operace se nezdaří, proto je vhodné před pokusem o aktualizaci zkontrolov
 - **Podpora**V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 S tímto komplexním průvodcem jste připraveni začít využívat Aspose.Imaging pro .NET ve svých projektech manipulace s obrázky DICOM. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering .NET Image Processing: Loading and Retrieving Modification Dates with Aspose.Imaging
 
 ## Introduction
@@ -141,11 +136,3 @@ A: Aspose.Imaging supports batch operations through loops and task parallelism i
 - **Support Forum**: [Ask Questions Here](https://forum.aspose.com/c/imaging/14)
 
 Start using Aspose.Imaging today to enhance your .NET applications with robust image processing capabilities!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

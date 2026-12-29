@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: EMF-bestanden eenvoudig laden en opslaan
 
 ## Invoering
@@ -155,11 +150,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Duik vandaag nog in As
 - **Ondersteuningsforum:** [Aspose-gemeenschap](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog met Aspose.Imaging voor .NET en verbeter de beeldverwerkingsmogelijkheden van uw applicatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

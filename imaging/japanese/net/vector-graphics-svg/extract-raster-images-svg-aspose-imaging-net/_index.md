@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して SVG からラスター画像を抽出する方法
 
 ## 導入
@@ -144,11 +139,3 @@ SVG からラスター イメージを抽出すると便利な実際のシナリ
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/imaging/14)
 
 このチュートリアルは、Aspose.Imaging for .NET を効果的に使用し、この強力なライブラリを最大限に活用できるようにするためのものです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

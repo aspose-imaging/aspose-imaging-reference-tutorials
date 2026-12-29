@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تدوير صور DICOM باستخدام Aspose.Imaging .NET: دليل المطور
 
 ## مقدمة
@@ -148,11 +143,3 @@ DICOM تعني التصوير الرقمي والاتصالات في الطب، 
 - **تحميل:** احصل على أحدث إصدار من Aspose.Imaging من [صفحة الإصدارات](https://releases.aspose.com/imaging/net/).
 - **الشراء والترخيص:** مزيد من التفاصيل حول خيارات الشراء متاحة على [شراء](https://purchase.aspose.com/buy) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** للاستفسارات أو المشكلات، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

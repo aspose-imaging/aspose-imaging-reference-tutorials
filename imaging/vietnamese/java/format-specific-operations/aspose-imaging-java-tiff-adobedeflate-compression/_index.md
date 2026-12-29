@@ -70,10 +70,6 @@ url: /vi/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-c
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ chuyển đổi hình ảnh với Aspose.Imaging Java: chuyển đổi hình ảnh sang TIFF bằng nén AdobeDeflate
 
 Trong các quy trình kỹ thuật số hiện đại, việc nén **how to apply deflate** khi chuyển đổi hình ảnh sang TIFF là một yêu cầu thường gặp. Cho dù bạn đang lưu trữ các bản quét y tế, chuẩn bị đồ họa sẵn sàng in, hoặc gửi một lượng lớn ảnh qua mạng, TIFF kết hợp với AdobeDeflate cung cấp chất lượng không mất dữ liệu với kích thước nhỏ hơn. Hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình — từ việc thiết lập Aspose.Imaging cho Java, tải một hình ảnh raster, cấu hình các tùy chọn TIFF, cho đến khi lưu tệp đã nén.
@@ -229,10 +225,3 @@ Khám phá các liên kết này để nâng cao kiến thức và tận dụng 
 - [Học cách tạo Multi Page TIFF và Animated GIF Java – Hướng dẫn Animation của Aspose.Imaging](/imaging/java/animation-multi-frame-images/)
 - [aspose imaging java – Chuyển đổi TIFF sang khung BMP](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Cách chuyển đổi TIFF sang GraphicsPath với Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

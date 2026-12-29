@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل APNG والتحقق منه باستخدام Aspose.Imaging في .NET: دليل المطور
 
 ## مقدمة
@@ -205,11 +200,3 @@ Aspose.Imaging for .NET هي مكتبة شاملة لمعالجة الصور ت�
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، اكتسبت المهارات اللازمة لإدارة صور APNG بفعالية ضمن تطبيقات .NET باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Girar imagens no .NET usando Aspose.Imaging: um guia completo
 
 ## Introdução
@@ -159,11 +154,3 @@ Para leitura adicional e assistência:
 - **Apoiar**: Visite o [Fórum Aspose](https://forum.aspose.com/c/imaging/14) para ajuda e discussões na comunidade.
 
 Ao dominar essas técnicas, você estará bem equipado para lidar com uma ampla gama de tarefas de processamento de imagens com confiança. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

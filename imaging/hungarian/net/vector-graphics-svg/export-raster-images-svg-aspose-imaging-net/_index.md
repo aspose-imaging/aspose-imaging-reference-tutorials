@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres képek konvertálása SVG formátumba az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Készen áll a megvalósításra? Kezdje el a képek konvertálását még ma!
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezzel az átfogó útmutatóval felkészülhetsz arra, hogy elkezdhesd használni az Aspose.Imaging for .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

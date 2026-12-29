@@ -14,11 +14,6 @@ url: /nl/java/format-conversion-export/convert-cmx-images-pdf-aspose-imaging-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe CMX-afbeeldingen naar PDF converteren met Aspose.Imaging Java
 
 ## Introductie
@@ -259,11 +254,3 @@ A: Bekijk de officiële Aspose.Imaging‑documentatie en de voorbeeldprojecten o
 - [Gratis proefversie](https://releases.aspose.com/imaging/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

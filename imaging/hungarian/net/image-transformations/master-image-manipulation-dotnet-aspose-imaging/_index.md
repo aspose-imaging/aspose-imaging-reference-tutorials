@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmanipuláció mesterfokon .NET-ben: Aspose.Imaging használata BMP fájlokhoz
 
 ## Bevezetés
@@ -230,11 +225,3 @@ Fedezze fel az Aspose.Imaging további funkcióit, vagy integrálja más könyvt
    - Az Aspose.Imaging számos formátumot támogat; lásd: [Az Aspose dokumentációja](https://reference.aspose.com/imaging/net/) konkrét módszerekhez.
 4. **Alkalmas az RLE4 tömörítés nagy felbontású képekhez?**  
    - Leginkább korlátozott színpalettájú képekhez, például ikonokhoz vagy diagramokhoz ajánlott.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

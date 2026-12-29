@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Threshold Dithering ke Gambar DICOM Menggunakan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Siap untuk mengembangkan keterampilan pemrosesan gambar DICOM Anda lebih jauh? T
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Panduan komprehensif ini membekali Anda dengan semua yang dibutuhkan untuk menerapkan threshold dithering pada gambar DICOM menggunakan Aspose.Imaging untuk .NET, guna meningkatkan kemampuan pemrosesan gambar Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Générer des polices personnalisées dans .NET à l'aide d'Aspose.Imaging et de l'API EMF
 
 ## Introduction
@@ -184,11 +179,3 @@ Prêt à développer vos compétences ? Mettez en œuvre ces techniques et déc
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Imaging et élevez vos applications .NET vers de nouveaux sommets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

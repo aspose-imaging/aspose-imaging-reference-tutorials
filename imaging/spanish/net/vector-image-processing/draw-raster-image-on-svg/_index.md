@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar una imagen rasterizada en SVG en Aspose.Imaging para .NET
-
 
 En el mundo de la programación .NET, Aspose.Imaging se destaca como una biblioteca confiable y versátil para gestionar diversas tareas relacionadas con imágenes. Una de sus fascinantes funciones es la de dibujar una imagen rasterizada en un lienzo SVG. En esta guía paso a paso, le guiaremos a través del proceso de dibujar una imagen rasterizada en un SVG usando Aspose.Imaging para .NET.
 
@@ -106,14 +99,3 @@ Para obtener más información y documentación detallada, visite el sitio web [
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Imaging para .NET?
    Puede obtener una licencia temporal de [aquí](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

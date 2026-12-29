@@ -13,11 +13,6 @@ url: /ar/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخدام Aspose.Imaging Java لضغط الصور وتحويل الصيغ
 
 في عالم التصوير الرقمي، إدارة الملفات بفعالية أمر حاسم، خاصةً عند التعامل مع كميات كبيرة من الصور عالية الدقة. سواءً كنت مطورًا أو مصورًا، **كيفية استخدام Aspose** بفعالية يمكن أن توفر الوقت ومساحة التخزين. في هذا الدرس ستتعلم كيفية ضغط صورة PNG، تحويلها إلى TIFF باستخدام ضغط Deflate، التحقق من قناة ألفا، ثم تحويل الصورة مرة أخرى إلى PNG مع شفافية true‑color — كل ذلك باستخدام Aspose.Imaging for Java.
@@ -192,11 +187,3 @@ try (Image image = Image.load(inputFileTiff)) {
 - **النسخة التجريبية:** [ابدأ النسخة التجريبية المجانية](https://releases.aspose.com/imaging/java/)  
 - **الترخيص المؤقت:** [احصل على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)  
 - **الدعم:** [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

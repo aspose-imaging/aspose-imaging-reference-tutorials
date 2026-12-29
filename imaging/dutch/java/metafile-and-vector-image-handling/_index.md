@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metafile- en vectorafbeeldingsverwerking
 
 ## Invoering
@@ -63,11 +57,3 @@ Ontdek hoe u de kracht van Aspose.Imaging voor Java kunt benutten in deze stapsg
 Leer hoe je SVG naar EMF converteert met Aspose.Imaging voor Java. Behoud moeiteloos beeldkwaliteit en schaalbaarheid.
 ### [Root-eigenschap in afbeeldingen synchroniseren](./synchronize-root-property-in-images/)
 Leer hoe u de root-eigenschap in afbeeldingen synchroniseert met Aspose.Imaging voor Java. Zorg voor thread-safe beeldverwerking met deze stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java による画像処理の習得: ガウスウィーナーフィルタの適用
 
 ## 導入
@@ -215,11 +210,3 @@ Aspose.Imaging for Java を活用して画像を読み込み、操作可能な�
 - **サポートフォーラム**： [Aspose.Imaging コミュニティ](https://forum.aspose.com/c/imaging/14)
 
 このガイドが、高度な画像処理機能を活用してプロジェクトを強化できるようお役に立てれば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

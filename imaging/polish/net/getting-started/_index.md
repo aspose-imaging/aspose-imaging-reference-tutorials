@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging — samouczki wprowadzające dla programistów .NET
 
 Rozpocznij swoją podróż od tych niezbędnych samouczków Aspose.Imaging, które przeprowadzą Cię przez instalację, konfigurację licencjonowania i tworzenie pierwszych aplikacji do przetwarzania obrazu w .NET. Nasze przyjazne dla początkujących przewodniki pokazują, jak skonfigurować środowisko programistyczne, zainicjować bibliotekę Aspose.Imaging i wykonać podstawowe operacje na obrazach. Skorzystaj z tych samouczków, aby szybko opanować podstawy i przygotować się do bardziej zaawansowanych zadań przetwarzania obrazu w aplikacjach .NET.
@@ -39,11 +34,3 @@ Dowiedz się, jak efektywnie ładować, buforować i binaryzować obrazy przy u�
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

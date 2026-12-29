@@ -9,11 +9,6 @@ url: /ru/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как выполнять многопоточную обработку Aspose.Imaging в .NET: пакетная обработка и учебники по многопоточности
 
 В этом руководстве вы узнаете **как выполнять многопоточную обработку Aspose.Imaging в .NET**, чтобы ускорить пакетные рабочие процессы с изображениями, снизить нагрузку на память и максимально использовать современные многопроцессорные процессоры. Мы пройдем основные концепции, покажем, почему многопоточная обработка изображений важна, и укажем готовые учебники, демонстрирующие эту технику в реальных проектах.
@@ -74,11 +69,3 @@ weight: 14
 **Последнее обновление:** 2026-02-12  
 **Тестировано с:** Aspose.Imaging 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

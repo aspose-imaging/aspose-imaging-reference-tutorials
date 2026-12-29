@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Imaging implementálása TIFF-helyreállításhoz .NET-ben: Fejlesztői útmutató
 
 ## Bevezetés
@@ -199,11 +194,3 @@ Az Aspose.Imaging használatában szerzett ismereteid további fejlesztéséhez 
    - Bár az Aspose.Imaging hatékony módszer, hatékonysága a sérülés mértékétől és jellegétől függően változhat.
 3. **Szükséges licenc az Aspose.Imaging használatához?**
    - A nem értékelési célú funkciókhoz próbalicenc vagy teljes vásárlás szükséges.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

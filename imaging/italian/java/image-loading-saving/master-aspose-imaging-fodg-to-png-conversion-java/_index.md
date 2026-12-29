@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini con Aspose.Imaging Java: caricamento e salvataggio dei file FODG come PNG
 
 ## Introduzione
@@ -216,11 +211,3 @@ Prossimi passi:
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Padroneggiando queste tecniche, sarai sulla buona strada per sfruttare Aspose.Imaging per attività di elaborazione immagini sofisticate in Java. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

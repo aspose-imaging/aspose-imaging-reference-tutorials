@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce ručním maskováním obrazu pomocí Aspose.Imaging .NET pro bezproblémové ovládání průhlednosti
 
 ## Zavedení
@@ -175,11 +170,3 @@ Chcete-li pokračovat v prozkoumávání možností Aspose.Imaging, zvažte hlub
 - **Dokumentace**: [Dokumentace k Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Stáhnout**: [Aspose.Imaging Releases](https://releases.aspose.com/imaging/net/)
 - **Nákup**: [Koupit licenci](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

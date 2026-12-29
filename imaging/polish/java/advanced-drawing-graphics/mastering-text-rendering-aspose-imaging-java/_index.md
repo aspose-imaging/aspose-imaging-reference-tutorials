@@ -76,10 +76,6 @@ url: /pl/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie tekstu z czcionkami w Javie przy użyciu Aspose.Imaging
 
 ## Wprowadzenie
@@ -307,12 +303,3 @@ Odp: Rozpocznij od darmowej wersji próbnej z [Temporary License](https://purcha
 - [Opanowanie czcionek i tekstu EMF w Javie z Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Samouczki grafiki wektorowej Java i przetwarzania SVG dla Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Samouczek przetwarzania obrazu w Javie - wielowątkowy eksport obrazów z Aspose.Imaging dla Javy](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

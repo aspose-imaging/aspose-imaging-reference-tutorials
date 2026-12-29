@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie ładowania i transformacji obrazów za pomocą Aspose.Imaging Java
 
 Czy chcesz zoptymalizować ładowanie obrazu i wykonać zaawansowane transformacje przy użyciu potężnej biblioteki Aspose.Imaging w Javie? Ten samouczek przeprowadzi Cię przez efektywne zarządzanie pamięcią podczas ładowania obrazu i wykonywania różnych manipulacji obrazem, takich jak obrót i przerzucanie. Dowiedz się, jak wykorzystać te funkcjonalności w swoich projektach.
@@ -186,11 +181,3 @@ A5: Tak, jest on zaprojektowany tak, aby można go było bezproblemowo integrowa
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Zapoznaj się z tymi zasobami, aby lepiej zrozumieć i zastosować Aspose.Imaging w Javie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

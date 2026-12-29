@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # برنامج تعليمي شامل: تحميل ومعالجة صور DICOM باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -185,11 +180,3 @@ try (DicomImage image = (DicomImage) Image.load(inputFile)) {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للتعامل مع صور DICOM بكفاءة باستخدام Aspose.Imaging لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

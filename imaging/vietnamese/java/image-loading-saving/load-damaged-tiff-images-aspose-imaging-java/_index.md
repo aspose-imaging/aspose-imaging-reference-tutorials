@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải hình ảnh TIFF bị hỏng bằng Aspose.Imaging Java
 
 **Giới thiệu**
@@ -158,11 +153,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 - **Diễn đàn hỗ trợ**: https://forum.aspose.com/c/imaging/14
 
 Hướng dẫn này cung cấp cho bạn kiến thức và công cụ để xử lý hình ảnh TIFF bị hỏng bằng Aspose.Imaging for Java. Hãy bắt đầu thử nghiệm và tích hợp các khả năng này vào ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

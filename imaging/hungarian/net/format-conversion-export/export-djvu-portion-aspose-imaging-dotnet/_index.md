@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DjVu részek exportálása PNG-be az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -139,11 +134,3 @@ V: Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet. Szükség
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/imaging/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose.Imaging közösség](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o processamento de imagens .NET: carregando e recuperando datas de modificação com Aspose.Imaging
 
 ## Introdução
@@ -136,11 +131,3 @@ R: O Aspose.Imaging oferece suporte a operações em lote por meio de loops e pa
 - **Fórum de Suporte**: [Faça perguntas aqui](https://forum.aspose.com/c/imaging/14)
 
 Comece a usar o Aspose.Imaging hoje mesmo para aprimorar seus aplicativos .NET com recursos robustos de processamento de imagens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

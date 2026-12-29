@@ -9,12 +9,6 @@ url: /tr/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET ile Elips Çizme
 
 Bu öğreticide, Aspose.Imaging for .NET kullanarak **elips nasıl çizilir** göstereceğiz. Aspose.Imaging, .NET uygulamalarınız içinde çeşitli formatlarda görüntüleri manipüle etmenizi ve oluşturmanızı sağlayan güçlü bir kütüphanedir. Öncelikle kavramı ve önkoşulları tanıtacağız, ardından her örneği birden fazla adıma bölerek net bir anlayış sağlamayı hedefleyeceğiz.
@@ -161,14 +155,6 @@ Aspose.Imaging for .NET hakkında ayrıntılı belgelere [documentation page](ht
 ### S5: Aspose.Imaging for .NET ile ilgili sorun yaşarsam nasıl destek alabilirim?
 
 Destek almak ve Aspose topluluğu ile etkileşime geçmek için [forum](https://forum.aspose.com/) adresini kullanabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

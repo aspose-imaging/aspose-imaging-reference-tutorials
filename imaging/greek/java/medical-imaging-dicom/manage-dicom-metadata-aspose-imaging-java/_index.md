@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση μεταδεδομένων DICOM σε Java με το Aspose.Imaging
 
 Στο σημερινό ψηφιακό τοπίο της υγειονομικής περίθαλψης, η αποτελεσματική διαχείριση ιατρικών εικόνων είναι ζωτικής σημασίας. Με την αυξανόμενη χρήση αρχείων DICOM (Ψηφιακή Απεικόνιση και Επικοινωνίες στην Ιατρική), οι προγραμματιστές χρειάζονται ισχυρές λύσεις για να χειρίζονται αυτές τις εικόνες αποτελεσματικά, ειδικά όταν πρόκειται για τη διατήρηση ή τον χειρισμό μεταδεδομένων. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Imaging για Java για την εύκολη διαχείριση μεταδεδομένων DICOM.
@@ -184,11 +179,3 @@ image.save(outputPath, exportOptions);
 - **Προσωρινή Άδεια**Αποκτήστε ένα για δοκιμή μέσω του [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 
 Βουτήξτε και ξεκινήστε να διαχειρίζεστε αποτελεσματικά τα μεταδεδομένα DICOM με το Aspose.Imaging για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

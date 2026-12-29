@@ -10,12 +10,6 @@ url: /nl/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een boog te tekenen met Aspose.Imaging voor .NET
 
 In de wereld van beeldverwerking is **how to draw arc** een veelvoorkomende taak die visuele flair aan elke afbeelding kan toevoegen. Met Aspose.Imaging voor .NET kun je BMP-afbeeldingen genereren, de afbeeldingsgrootte instellen en een boog tekenen met een pen in slechts een paar regels C#. Aan het einde van deze tutorial weet je precies hoe je een boog tekent, de achtergrond van de graphics instelt en het resulterende BMP‑bestand moeiteloos opslaat.
@@ -153,11 +147,3 @@ A5: Je kunt het Aspose.Imaging‑forum bezoeken voor ondersteuning en discussies
 **Laatst bijgewerkt:** 2026-02-09  
 **Getest met:** Aspose.Imaging 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

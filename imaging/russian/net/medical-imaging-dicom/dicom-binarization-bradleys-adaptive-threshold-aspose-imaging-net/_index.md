@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Бинаризация изображений DICOM с использованием адаптивного порога Брэдли с Aspose.Imaging .NET
 
 ## Введение
@@ -170,11 +165,3 @@ A5: Хотя это эффективно, лучше всего подходит
 - **Поддерживать**: По любым вопросам посетите [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Отправьтесь в путешествие с Aspose.Imaging для .NET и откройте для себя новые возможности в области медицинской визуализации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

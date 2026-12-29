@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งออกไฟล์ EMF เป็นรูปแบบแรสเตอร์ด้วย Aspose.Imaging สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ image.Save(outputfile + ".webp", new WebPOptions { VectorRasterizationOptions = 
 - **ซื้อ**:สำหรับใบอนุญาตเต็มรูปแบบ กรุณาเยี่ยมชม [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อประเมิน Aspose.Imaging ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/imaging/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อการเข้าถึงแบบครอบคลุมผ่าน [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

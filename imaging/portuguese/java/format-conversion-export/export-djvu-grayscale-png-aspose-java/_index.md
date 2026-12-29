@@ -63,11 +63,6 @@ url: /pt/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Exportar DjVu para PNG em Tons de Cinza Usando Aspose.Imaging para Java
 
 ## Introdução
@@ -275,17 +270,8 @@ Explore esses recursos para aprofundar sua compreensão e domínio do Aspose.Ima
 **Testado com:** Aspose.Imaging for Java 25.5  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Processamento eficiente de imagens PNG com Aspose.Imaging para Java - Guia passo a passo](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Conversão de Imagem em Tons de Cinza em Java com Aspose.Imaging: Um Guia Abrangente](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
 - [Conversão eficiente de imagens em Java com Aspose.Imaging: Um Guia Completo](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

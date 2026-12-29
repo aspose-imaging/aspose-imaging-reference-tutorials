@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een WMF-afbeelding kunt laden, bijsnijden en de afmetingen ervan kunt vastleggen met Aspose.Imaging Java
 
 ## Invoering
@@ -171,11 +166,3 @@ Volgende stappen kunnen zijn het verkennen van andere beeldformaten die Aspose.I
 - Ondersteuningsforum: [Aspose.Imaging Community-ondersteuning](https://forum.aspose.com/c/imaging/14)
 
 Nu u over de tools en kennis beschikt, kunt u deze oplossing in uw volgende project implementeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

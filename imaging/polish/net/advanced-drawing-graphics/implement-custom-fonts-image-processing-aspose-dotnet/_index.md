@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć niestandardowe katalogi czcionek i przetwarzanie obrazów za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -163,11 +158,3 @@ Teraz odkryłeś, jak wykorzystać Aspose.Imaging dla .NET do ustawiania niestan
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Mamy nadzieję, że ten samouczek dostarczył Ci cennych informacji na temat efektywnego korzystania z Aspose.Imaging dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

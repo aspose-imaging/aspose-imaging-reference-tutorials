@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen laden en opslaan als PSD met Aspose.Imaging voor Java
 
 ## Invoering
@@ -196,11 +191,3 @@ Klaar om deze krachtige oplossing te implementeren? Duik vandaag nog in Aspose.I
 - **Ondersteuningsforum:** [Krijg hulp van de community](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u goed toegerust om krachtige beeldverwerkingsmogelijkheden te integreren in uw Java-applicaties met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

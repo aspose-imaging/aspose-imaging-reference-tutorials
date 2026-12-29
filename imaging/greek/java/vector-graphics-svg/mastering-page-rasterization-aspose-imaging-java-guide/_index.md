@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Τίτλος: Κατανόηση της Ραστεροποίησης Σελίδας με το Aspose.Imaging Java: Ένας Πλήρης Οδηγός για Εικόνες Πολλαπλών Σελίδων από Διανυσματικά Αρχεία
 
 ## Εισαγωγή
@@ -213,11 +208,3 @@ class SinglePageRasterizationOptionsCreator {
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Με αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε αποτελεσματικά το Aspose.Imaging Java στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

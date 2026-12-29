@@ -13,12 +13,6 @@ url: /th/java/document-conversion-and-processing/frame-saving-in-different-raste
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff to png java – แปลง TIFF เป็น PNG และบันทึกเฟรมในรูปแบบ Raster ต่าง ๆ
 
 ## คำตอบอย่างรวดเร็ว
@@ -112,11 +106,3 @@ A: สำหรับคำถาม, ปัญหา, หรือความ�
 **อัปเดตล่าสุด:** 2026-04-28  
 **ทดสอบด้วย:** Aspose.Imaging for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Imaging을 사용하여 DICOM 이미지에 고정 임계값을 적용하여 이진화를 수행하는 방법
 
 ## 소개
@@ -174,11 +169,3 @@ DICOM 이미지의 이진화에는 여러 가지 실용적인 응용 분야가 �
 - **무료 체험판 및 임시 라이센스**: 구매하기 전에 시도해 보세요 [출시](https://releases.aspose.com/imaging/java/) 또는 임시 면허를 받으세요 [임시 면허](https://purchase.aspose.com/temporary-license/).
 
 이 튜토리얼을 따라 하면 이제 Aspose.Imaging for Java를 사용하여 DICOM 이미지에 고정 임계값 이진화를 효과적으로 구현할 수 있게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

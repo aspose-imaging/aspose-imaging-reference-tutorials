@@ -66,11 +66,6 @@ url: /es/java/format-specific-operations/aspose-imaging-java-tiff-lzw-cmyk-conve
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Compresión Lzw java: convertir TIFF a CMYK usando Aspose
 
 ## Introducción
@@ -296,17 +291,8 @@ R: Visita el [foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14) 
 **Tested With:** Aspose.Imaging for Java 23.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Optimización eficiente de imágenes TIFF en Java con Aspose.Imaging](/imaging/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/)
 - [Procesamiento eficiente de TIFF multi‑frame en Java con Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [Convertir imágenes a TIFF usando Aspose.Imaging Java con compresión AdobeDeflate](/imaging/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-compression/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

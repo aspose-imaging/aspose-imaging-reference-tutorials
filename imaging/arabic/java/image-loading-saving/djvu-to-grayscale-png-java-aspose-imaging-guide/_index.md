@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل صور DjVu في Java: دليل لاستخدام Aspose.Imaging
 
 ## مقدمة
@@ -209,11 +204,3 @@ A4: تحتوي الصور ذات التدرجات الرمادية فقط على
 - **شراء:** شراء ترخيص للوصول الكامل والدعم [هنا](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي مجاني لاختبار الميزات [هنا](https://releases.aspose.com/imaging/java/).
 - **رخصة مؤقتة:** الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

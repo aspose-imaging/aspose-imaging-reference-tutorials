@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oříznutí obrázků DICOM pomocí Aspose.Imaging pro .NET
 
 Ořezávání lékařských snímků, zejména snímků DICOM, je ve zdravotnictví klíčovým úkolem. Umožňuje zdravotnickým pracovníkům zaměřit se na specifické oblasti zájmu, odstranit nežádoucí prvky a vylepšit vizuální reprezentaci diagnostických dat. V tomto tutoriálu se podíváme na to, jak ořezávat snímky DICOM pomocí Aspose.Imaging pro .NET, což je výkonná knihovna, která zjednodušuje úlohy zpracování obrazu v aplikacích .NET.
@@ -108,11 +102,3 @@ A4: Můžete vyhledat podporu a zapojit se do diskusí o Aspose.Imaging pro .NET
 ### Q5: Mohu použít Aspose.Imaging pro .NET v aplikacích pro zpracování obrazu, které nejsou určeny pro lékařské účely?
 
 A5: Rozhodně! I když je Aspose.Imaging pro .NET skvělý pro lékařské zobrazování, lze jej použít pro širokou škálu úloh zpracování obrazu v různých oblastech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu s Aspose.Imaging .NET: Vytváření vícestránkových souborů TIFF
 
 ## Zavedení
@@ -161,11 +156,3 @@ Zde je několik běžných otázek, které byste mohli mít:
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Tato komplexní příručka by vám měla poskytnout znalosti pro efektivní používání Aspose.Imaging pro .NET ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

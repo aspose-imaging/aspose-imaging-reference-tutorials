@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking in Java onder de knie krijgen: een uitgebreide gids voor Aspose.Imaging Java
 
 ## Invoering
@@ -185,11 +180,3 @@ De gratis proefperiode kent evaluatiebeperkingen, zoals watermerken op bewerkte 
 - **Steun:** [Aspose Forum Ondersteuning](https://forum.aspose.com/c/imaging/14) 
 
 Met deze uitgebreide handleiding bent u goed toegerust om Aspose.Imaging voor Java in uw projecten te gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

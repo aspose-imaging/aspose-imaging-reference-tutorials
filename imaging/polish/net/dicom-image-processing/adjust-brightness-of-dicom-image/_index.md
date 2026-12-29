@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj jasność obrazu DICOM za pomocą Aspose.Imaging dla .NET
 
 W świecie obrazowania medycznego obsługa plików DICOM (Digital Imaging and Communications in Medicine) ma ogromne znaczenie. Pliki te zawierają istotne dane medyczne i czasami konieczne jest wprowadzenie zmian w obrazach w nich zawartych, np. zmiana ich jasności. W tym przewodniku krok po kroku pokażemy, jak dostosować jasność obrazu DICOM za pomocą Aspose.Imaging dla .NET.
@@ -103,11 +97,3 @@ A4: Możesz uzyskać wsparcie i nawiązać kontakt ze społecznością Aspose.Im
 ### P5: Jakie inne funkcje obróbki obrazu oferuje Aspose.Imaging?
 
 A5: Aspose.Imaging oferuje szeroką gamę funkcji do obróbki obrazów, w tym zmianę rozmiaru, przycinanie, obracanie i różne opcje filtrowania, co czyni go kompleksowym rozwiązaniem do pracy z obrazami medycznymi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 调整图像亮度
 
 **介绍**
@@ -175,11 +170,3 @@ Aspose.Imaging for .NET 的亮度调节在各种场景中都非常有价值：
 - **支持论坛**： [Aspose.Imaging 社区](https://forum.aspose.com/c/imaging/14)
 
 本指南将作为您掌握使用 Aspose.Imaging for .NET 进行亮度调整的全面资源。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

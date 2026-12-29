@@ -9,12 +9,6 @@ url: /zh-hant/java/image-processing-and-enhancement/dicom-image-contrast-adjustm
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 調整 DICOM 影像的對比度
 
 ## 快速解答
@@ -130,11 +124,3 @@ A: Aspose.Imaging for Java 社群論壇提供豐富的文件與範例程式碼�
 **最後更新：** 2026-01-12  
 **測試版本：** Aspose.Imaging for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

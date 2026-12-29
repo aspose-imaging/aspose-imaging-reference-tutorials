@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come convertire EMF in PDF con Aspose.Imaging per .NET: una guida passo passo
 
 ## Introduzione
@@ -169,11 +164,3 @@ Per ulteriori approfondimenti, si consiglia di approfondire altre funzionalità 
 - [Forum di supporto](https://forum.aspose.com/c/imaging/14)
 
 Seguendo questa guida, sarai ora in grado di implementare la conversione da EMF a PDF nei tuoi progetti .NET utilizzando Aspose.Imaging. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

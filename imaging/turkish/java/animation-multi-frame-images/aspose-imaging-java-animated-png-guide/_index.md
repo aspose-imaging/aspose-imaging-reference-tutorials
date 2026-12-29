@@ -66,10 +66,6 @@ url: /tr/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose Imaging lisansı kullanarak hareketli PNG oluşturma
 
 ## Giriş
@@ -245,12 +241,3 @@ A: Kesinlikle—Spring, Apache Commons veya JavaFX gibi herhangi bir UI çerçev
 - [Aspose.Imaging Java ile hareketli gif oluşturma: Çerçeve ve Döngü Kontrolü](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Aspose.Imaging for Java ile Çok Sayfalı TIFF Oluşturma – Tam Kılavuz](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Aspose.Imaging kullanarak Java'da çok çerçeveli tiff işleme](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

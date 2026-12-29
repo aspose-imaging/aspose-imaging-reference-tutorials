@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Konversi Gambar DjVu di Java: Panduan Menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -209,11 +204,3 @@ A5: Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untu
 - **Pembelian:** Beli lisensi untuk akses dan dukungan penuh [Di Sini](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis:** Mulailah dengan uji coba gratis untuk menguji fitur [Di Sini](https://releases.aspose.com/imaging/java/).
 - **Lisensi Sementara:** Dapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

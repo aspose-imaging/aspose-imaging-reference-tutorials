@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Gambar DJVU sebagai PNG menggunakan Aspose.Imaging Java
 
 Di era digital saat ini, pengelolaan gambar dokumen secara efisien telah menjadi hal yang penting untuk berbagai aplikasi seperti pengarsipan, berbagi, atau penyuntingan dokumen yang dipindai. Format DJVU sering digunakan karena keseimbangannya antara kualitas gambar dan ukuran berkas. Namun, mengonversi berkas-berkas ini ke dalam format yang lebih banyak didukung seperti PNG dapat meningkatkan aksesibilitas dan kegunaan. Tutorial ini akan memandu Anda memuat gambar DJVU dan menyimpan setiap halaman sebagai PNG tersendiri menggunakan Aspose.Imaging for Java—pustaka tangguh yang dirancang untuk menangani tugas pemrosesan gambar dengan mudah.
@@ -216,11 +211,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 - **Forum Dukungan**:Untuk pertanyaan apa pun, kunjungi forum dukungan Aspose di [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Dengan mengikuti panduan ini, Anda dapat mengelola dan mengonversi gambar DJVU secara efisien menggunakan Aspose.Imaging untuk Java, meningkatkan alur kerja pemrosesan dokumen Anda dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

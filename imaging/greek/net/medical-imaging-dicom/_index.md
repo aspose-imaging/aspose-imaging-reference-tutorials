@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια για την Ιατρική Απεικόνιση .NET και την Επεξεργασία DICOM για το Aspose.Imaging
 
 Τα εκπαιδευτικά μας σεμινάρια για την ιατρική απεικόνιση σάς δείχνουν πώς να επεξεργάζεστε αρχεία DICOM χρησιμοποιώντας το Aspose.Imaging σε .NET. Αυτοί οι εξειδικευμένοι οδηγοί καθοδηγούν στις προσαρμογές ιατρικών εικόνων, στον χειρισμό ετικετών DICOM, στις τεχνικές συμπίεσης και στις μετατροπές μορφοποίησης που αφορούν ειδικά τις ροές εργασίας ιατρικής απεικόνισης. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λεπτομερή παραδείγματα κώδικα C# για σενάρια ιατρικής απεικόνισης, βοηθώντας σας να δημιουργήσετε εφαρμογές υγειονομικής περίθαλψης που μπορούν να επεξεργάζονται και να διαχειρίζονται αποτελεσματικά δεδομένα ιατρικών εικόνων, διατηρώντας παράλληλα την ποιότητα των διαγνωστικών.
@@ -81,11 +76,3 @@
 - [Φόρουμ Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

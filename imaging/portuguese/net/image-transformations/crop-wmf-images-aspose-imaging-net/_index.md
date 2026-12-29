@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recortar imagens WMF usando Aspose.Imaging para .NET: um guia completo
 
 ## Introdução
@@ -148,11 +143,3 @@ Como próximo passo, considere explorar outros recursos do Aspose.Imaging, como 
 - **Licença temporária:** Obtenha uma licença temporária para fins de avaliação em [Comprar Aspose](https://purchase.aspose.com/temporary-license/)
 
 Seguindo este guia completo, você agora estará preparado para lidar com imagens WMF com eficiência em seus aplicativos .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

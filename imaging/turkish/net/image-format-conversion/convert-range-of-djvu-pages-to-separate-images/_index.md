@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te DJVU Sayfalarının Aralığını Ayrı Görüntülere Dönüştürme
 
 Görüntü dönüştürme ve düzenleme görevlerini ele almak için güçlü bir .NET kitaplığı arıyorsanız, Aspose.Imaging for .NET mükemmel bir seçimdir. Bu eğitimde, Aspose.Imaging kullanarak bir dizi DJVU sayfasını ayrı görüntülere dönüştürme sürecinde size rehberlik edeceğiz. Bu görevi başarmanıza yardımcı olacak adım adım talimatlar ve kod parçacıkları bulacaksınız.
@@ -116,11 +110,3 @@ C4: Aspose.Imaging for .NET, BMP, JPEG, PNG, TIFF ve daha fazlası dahil olmak �
 ### S5: Sorunla karşılaşırsam destek ve yardım alabilir miyim?
 
 C5: Evet, yardım arayabilir ve toplulukla bağlantı kurabilirsiniz. [Aspose.Görüntüleme forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buka Keajaiban Transformasi Gambar dengan Aspose.Imaging .NET
-
 
 Apakah Anda siap untuk menyelami dunia transformasi gambar? Aspose.Imaging untuk .NET membuka pintu menuju manipulasi gambar DICOM yang lancar dan efisien, yang disesuaikan untuk aplikasi medis dan seterusnya. Dalam tutorial komprehensif ini, kami akan memandu Anda melalui dua teknik transformasi gambar penting: membalik dan memutar gambar DICOM. 
 
@@ -45,11 +38,3 @@ Jelajahi rotasi gambar DICOM dengan Aspose.Imaging untuk .NET. Panduan langkah d
 ## Kesimpulan
 
 Aspose.Imaging untuk .NET memberdayakan Anda untuk menguasai seni transformasi gambar, menjadikannya alat yang sangat berharga bagi para profesional medis dan pengembang. Apakah Anda perlu membalik atau memutar gambar DICOM, tutorial ini menawarkan perjalanan yang lancar ke dunia manipulasi gambar. Tingkatkan aplikasi medis dan pemrosesan gambar Anda dengan Aspose.Imaging untuk .NET hari ini. Buka keajaiban transformasi gambar sekarang!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

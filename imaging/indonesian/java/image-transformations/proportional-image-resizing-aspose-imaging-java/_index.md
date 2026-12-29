@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengubahan Ukuran Gambar Proporsional dengan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -203,11 +198,3 @@ Siap untuk mencobanya? Kunjungi [Dokumentasi Aspose.Imaging](https://reference.a
 - **Uji Coba Gratis & Lisensi Sementara:** [Coba Aspose.Imaging Gratis](https://releases.aspose.com/imaging/java/) Dan [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan pemrosesan gambar Anda dengan percaya diri, karena Anda memiliki alat yang tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

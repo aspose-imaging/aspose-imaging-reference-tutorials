@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการครอบตัดรูปภาพ WMF โดยใช้ Aspose.Imaging สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -148,11 +143,3 @@ public static void CropWMFImage()
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวเพื่อการประเมินผลได้ที่ [ซื้อ Aspose](https://purchase.aspose.com/temporary-license/)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณก็จะสามารถจัดการกับรูปภาพ WMF ในแอปพลิเคชัน .NET ได้อย่างมีประสิทธิภาพแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

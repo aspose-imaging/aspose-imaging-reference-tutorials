@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Оптимизируйте обработку изображений с помощью Aspose.Imaging для .NET: настройки кэша и пользовательские палитры GIF
 
 ## Введение
@@ -195,11 +190,3 @@ using (RasterImage gifImage = (RasterImage)Image.Create(gifOptions, 100, 100))
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Начните свое путешествие по освоению Aspose.Imaging .NET уже сегодня и откройте для себя новые возможности в обработке изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

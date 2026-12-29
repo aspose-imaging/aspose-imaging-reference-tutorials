@@ -13,11 +13,6 @@ url: /hi/net/animation-multi-frame-images/create-multi-frame-tiff-images-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG को TIFF में कैसे परिवर्तित करें और Aspose.Imaging for .NET के साथ मल्टी‑फ़्रेम TIFF इमेज बनाएं
 
 ## Introduction
@@ -261,14 +256,6 @@ A: `TiffCompressions.CcittFax3` को `TiffCompressions.Lzw` या `TiffCompre
 - अन्य संपीड़न प्रकारों और रंग गहराइयों के साथ प्रयोग करें।  
 - मेटाडेटा हैंडलिंग या PDF रूपांतरण जैसी अतिरिक्त Aspose.Imaging सुविधाओं का अन्वेषण करें।  
 - गहरी जानकारी के लिए [official documentation](https://reference.aspose.com/imaging/net/) देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

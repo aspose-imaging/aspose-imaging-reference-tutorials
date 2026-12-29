@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thành phần hình ảnh với Aspose.Imaging cho .NET
-
 
 Bạn đã sẵn sàng bắt đầu hành trình sáng tạo để thành thạo nghệ thuật sắp xếp hình ảnh chưa? Trong bài viết này, chúng ta sẽ đi sâu vào thế giới hướng dẫn sắp xếp hình ảnh, tập trung vào cách kết hợp hình ảnh trong Aspose.Imaging cho .NET. Đến cuối hướng dẫn này, bạn sẽ có kiến thức và kỹ năng để thực hiện sắp xếp hình ảnh như một chuyên gia.
 
@@ -57,11 +50,3 @@ Học cách kết hợp hình ảnh trong Aspose.Imaging cho .NET. Hướng dẫ
 ## Phần kết luận
 
 Bố cục hình ảnh là một kỹ năng hấp dẫn và có giá trị, và Aspose.Imaging cho .NET đơn giản hóa quy trình, giúp cả người mới bắt đầu và chuyên gia đều có thể sử dụng. Hãy bắt đầu hành trình trở thành bậc thầy về bố cục hình ảnh ngay hôm nay và theo dõi các dự án sáng tạo của bạn trở thành hiện thực. Cho dù bạn đang làm việc về thiết kế web, nghệ thuật kỹ thuật số hay nhiếp ảnh, khả năng là vô tận với Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

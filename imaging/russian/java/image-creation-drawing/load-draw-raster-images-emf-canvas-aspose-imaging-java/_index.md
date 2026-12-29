@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить и нарисовать растровое изображение на холсте EMF с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -194,11 +189,3 @@ try (EmfImage resultImage = graphics.endRecording()) {
 - **Поддерживать**: https://forum.aspose.com/c/imaging/14
 
 Надеемся, это руководство будет вам полезно в ваших проектах. Приятного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace Aspose.Imaging pro obnovu TIFF v .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -199,11 +194,3 @@ Chcete-li si dále vylepšit dovednosti s Aspose.Imaging, zvažte prozkoumání 
    - Přestože je Aspose.Imaging mocný nástroj, jeho účinnost se může lišit v závislosti na rozsahu a povaze poškození.
 3. **Je k používání Aspose.Imaging vyžadována licence?**
    - Pro funkce, které nejsou určeny k vyhodnocení, je vyžadována zkušební licence nebo plná verze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

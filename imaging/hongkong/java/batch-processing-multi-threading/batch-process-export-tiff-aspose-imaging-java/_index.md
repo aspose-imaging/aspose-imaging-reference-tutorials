@@ -61,10 +61,6 @@ url: /zh-hant/java/batch-processing-multi-threading/batch-process-export-tiff-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中旋轉 TIFF 頁面並使用 Aspose 匯出
 
 ### 簡介
@@ -237,12 +233,3 @@ A: 請前往 [support forum](https://forum.aspose.com/c/imaging/14) 取得社群
 - [使用 Aspose.Imaging 處理 Java 多頁 TIFF](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [使用 Aspose.Imaging for Java 分割多頁 TIFF 影格](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [使用 Aspose.Imaging 在 Java 中高效處理 TIFF 影格](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

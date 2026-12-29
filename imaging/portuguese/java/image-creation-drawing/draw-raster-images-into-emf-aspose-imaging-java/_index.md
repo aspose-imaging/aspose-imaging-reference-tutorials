@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como desenhar imagens raster em EMF usando Aspose.Imaging para Java
 
 ## Introdução
@@ -217,11 +212,3 @@ Pronto para aplicar o que aprendeu? Experimente implementar essas técnicas no s
 - **Fórum de Suporte**: [Suporte Aspose.Imaging](https://forum.aspose.com/c/imaging/14) 
 
 Embarque em sua jornada com o Aspose.Imaging para Java hoje mesmo e desbloqueie novos potenciais no processamento de imagens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

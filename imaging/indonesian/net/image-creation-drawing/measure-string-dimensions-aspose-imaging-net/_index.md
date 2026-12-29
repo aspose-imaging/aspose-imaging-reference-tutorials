@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengukur Dimensi String dengan Aspose.Imaging untuk .NET
 ## Perkenalan
 Mengukur ruang yang akan ditempati sepotong teks saat ditampilkan sangat penting untuk mendesain UI dinamis, membuat grafik, atau mengelola tata letak cetak. Tutorial ini memandu Anda menggunakan Aspose.Imaging untuk .NET guna mengukur dimensi string secara akurat dalam aplikasi Anda.
@@ -132,11 +127,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengukur dimensi strin
 - [Uji Coba Gratis](https://releases.aspose.com/imaging/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

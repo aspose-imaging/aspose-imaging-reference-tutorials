@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi EMF sang PNG bằng cách sử dụng phông chữ tùy chỉnh trong Aspose.Imaging cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ A: Khám phá các tính năng khác hoặc cân nhắc liên hệ với cộng 
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Imaging .NET](https://reference.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

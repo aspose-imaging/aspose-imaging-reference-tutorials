@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extracting EXIF Tags from JPEG Images Using Aspose.Imaging .NET: A Comprehensive Guide
 
 ## Introduction
@@ -189,11 +184,3 @@ You've now mastered how to load JPEG images and extract their EXIF tags using As
 - [Free Trial Download](https://releases.aspose.com/imaging/net/)
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

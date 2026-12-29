@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Gambar Berwarna dengan Wiener Filter dengan Aspose.Imaging untuk Java
 
 Jika Anda ingin meningkatkan kualitas gambar berwarna dan mengurangi noise, Aspose.Imaging for Java telah menyediakannya untuk Anda. Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses penerapan filter Wiener pada gambar berwarna. Penyaringan Wiener adalah teknik hebat yang dapat meningkatkan kualitas gambar secara signifikan. Mari kita mulai!
@@ -111,11 +105,3 @@ A4: Jika Anda memiliki pertanyaan atau menghadapi masalah saat menggunakan Aspos
 ### Q5: Dapatkah saya menggunakan Aspose.Imaging untuk tujuan komersial?
 
 A5: Ya, Anda dapat menggunakan Aspose.Imaging for Java untuk proyek komersial. Untuk mendapatkan lisensi, Anda dapat mengunjungi [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

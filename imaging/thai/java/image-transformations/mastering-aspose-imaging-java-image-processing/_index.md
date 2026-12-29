@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพใน Java ด้วย Aspose.Imaging
 
 **ปลดล็อกพลังของ Aspose.Imaging เพื่อโหลดและระบุรูปแบบภาพต่างๆ โดยใช้ Java**
@@ -190,11 +185,3 @@ for (int hint : textRenderingHints) {
    - เยี่ยมชม [คลังเก็บ GitHub ของ Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) สำหรับตัวอย่างโค้ดและกรณีการใช้งานที่ครอบคลุม
 
 สำรวจทรัพยากรเหล่านี้เพิ่มเติมเพื่อเพิ่มความเข้าใจของคุณและปรับปรุงแอปพลิเคชัน Java ของคุณด้วยความสามารถในการประมวลผลภาพที่ทรงพลัง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

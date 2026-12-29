@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare e comprimere le immagini TIFF utilizzando Aspose.Imaging .NET: una guida completa
 
 ## Introduzione
@@ -166,11 +161,3 @@ A5: Sì, Aspose.Imaging supporta un'ampia gamma di formati, tra cui JPEG, PNG, B
 - **Prova gratuita**: Prova le funzionalità scaricando da [Comunicati stampa](https://releases.aspose.com/imaging/net/).
 - **Licenza temporanea**: Richiedi una licenza temporanea a [Licenza Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto e comunità**: Partecipa alle discussioni o chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

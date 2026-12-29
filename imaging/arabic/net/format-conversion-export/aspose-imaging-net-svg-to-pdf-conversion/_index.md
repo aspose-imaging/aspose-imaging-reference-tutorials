@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل SVG إلى PDF بكفاءة باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -235,11 +230,3 @@ public class SvgCallbackFontTest : SvgResourceKeeperCallback
 ### نصائح لتحسين الأداء
 - استخدم ممارسات فعالة للتعامل مع الملفات، مثل التخلص من الملفات فورًا بعد الاستخدام.
 - قم بتقليل استخدام الذاكرة عن طريق مسح الكائنات والدلائل غير المستخدمة بمجرد اكتمال المعالجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

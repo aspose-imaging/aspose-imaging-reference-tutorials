@@ -71,11 +71,6 @@ url: /vi/java/format-conversion-export/convert-svg-to-png-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging cho Java: Chuyển đổi và Thay đổi kích thước SVG sang PNG
 
 ## Giới thiệu
@@ -316,17 +311,8 @@ A: Các SVG lớn có thể tiêu tốn nhiều bộ nhớ; đặt DPI phù hợ
 - [Mua giấy phép hoặc nhận bản dùng thử miễn phí](https://purchase.aspose.com/buy)  
 - [Nhận hỗ trợ từ diễn đàn cộng đồng](https://forum.aspose.com/c/imaging/14)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tải và Lưu SVG hiệu quả với Aspose.Imaging cho Java - Hướng dẫn đầy đủ](/imaging/java/vector-graphics-svg/aspose-imaging-java-svg-guide/)
 - [Quản lý ảnh chuyên sâu trong Java với Aspose.Imaging: Tải, Thay đổi kích thước, Bộ nhớ đệm và Lưu](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Chuyển đổi JPEG sang PNG bằng Aspose.Imaging Java: Hướng dẫn dành cho nhà phát triển](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

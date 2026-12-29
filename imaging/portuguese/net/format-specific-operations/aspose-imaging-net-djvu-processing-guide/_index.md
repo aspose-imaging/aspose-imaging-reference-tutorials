@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o Aspose.Imaging .NET para processamento de imagens DjVu
 
 ## Introdução
@@ -200,11 +195,3 @@ R: Sim, ele pode ser integrado a aplicativos ASP.NET e outras estruturas do lado
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que este guia ajude você a aproveitar o Aspose.Imaging para suas necessidades de processamento de imagens DjVu em .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

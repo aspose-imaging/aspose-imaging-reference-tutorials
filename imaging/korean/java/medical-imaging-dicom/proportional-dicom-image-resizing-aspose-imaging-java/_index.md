@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용한 DICOM 이미지 크기 조정 마스터하기
 
 Java 애플리케이션에서 DICOM 이미지의 크기를 비례적으로 조정하는 데 어려움을 겪고 계신가요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 DICOM과 같은 의료 영상 파일을 처리할 때 특수한 형식과 정밀성 요구로 인해 어려움을 겪습니다. 이 종합 가이드에서는 Aspose.Imaging for Java를 사용하여 DICOM 이미지의 크기를 효율적으로 조정하는 방법을 살펴보겠습니다. 특히 이미지 무결성을 유지하면서 비례적으로 높이를 조정하는 방법을 중점적으로 다룹니다.
@@ -207,11 +202,3 @@ Java 메모리 관리 및 Aspose.Imaging 구성의 모범 사례를 따르면 �
 - **지원하다**: https://forum.aspose.com/c/imaging/14
 
 이러한 리소스를 활용하면 Aspose.Imaging에 대한 이해를 높이고 Java 애플리케이션에서 Aspose.Imaging을 효과적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

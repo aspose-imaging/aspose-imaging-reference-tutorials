@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapsamlı Kılavuz: Aspose.Imaging .NET Kullanarak Gri Tonlama ve Aşamalı Sıkıştırma ile GIF'i JPEG'e Dönüştürme
 
 ## giriiş
@@ -156,11 +151,3 @@ A: Evet, farklı .NET Framework'ler ve Core sürümlerinde çalışacak şekilde
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging ile dönüştürme sürecinde ustalaşarak, .NET uygulamalarınızda karmaşık görüntü işleme görevlerini verimli bir şekilde halletmek için donanımlı hale gelirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

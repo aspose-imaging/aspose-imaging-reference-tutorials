@@ -78,10 +78,6 @@ url: /fr/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser le texte avec des polices en Java avec Aspose.Imaging
 
 ## Introduction
@@ -306,11 +302,3 @@ R : Commencez avec un essai gratuit depuis [Temporary License](https://purchas
 - [Maîtriser les polices et le texte EMF en Java avec Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Tutoriels Java sur les graphiques vectoriels et le traitement SVG pour Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Tutoriel de traitement d'images Java - Exportation d'images multi‑threadée avec Aspose.Imaging pour Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

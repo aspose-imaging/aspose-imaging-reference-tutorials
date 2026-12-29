@@ -57,11 +57,6 @@ url: /de/java/format-conversion-export/image-processing-aspose-imaging-java-webp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern der Bildverarbeitung mit Aspose.Imaging Java: Laden und Konvertieren zu WebP
 
 ## Einleitung
@@ -254,12 +249,3 @@ Sie haben nun ein vollständiges, produktionsreifes Rezept für **convert images
 - [WebP‑Bilder mit Aspose.Imaging in Java optimieren: Eine Schritt‑für‑Schritt‑Anleitung](/imaging/java/image-loading-saving/create-save-webp-images-aspose-imaging-java/)
 - [WMF zu WebP mit Aspose.Imaging in Java konvertieren: Eine Schritt‑für‑Schritt‑Anleitung](/imaging/java/format-conversion-export/convert-wmf-webp-aspose-imaging-java-guide/)
 - [WebP zu GIF in Java mit Aspose.Imaging: Schritt‑für‑Schritt‑Anleitung](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

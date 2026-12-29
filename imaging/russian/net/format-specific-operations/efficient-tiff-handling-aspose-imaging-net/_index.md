@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений TIFF с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -196,11 +191,3 @@ image.Save(outputPath, new TiffOptions(TiffExpectedFormat.Default));
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Начните свой путь по оптимизации обработки TIFF с помощью Aspose.Imaging в .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

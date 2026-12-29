@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 加载和编辑 PNG 图像：综合指南
 
 欢迎阅读本篇关于利用的详细教程 **Aspose.Imaging for .NET** 高效地加载和编辑 PNG 图像。无论您是经验丰富的开发人员，还是软件开发新手，掌握图像处理技巧都能显著提升您的项目效率。本指南将指导您访问现有 PNG 图像的像素数据，以及如何使用特定分辨率设置创建新图像。
@@ -151,11 +146,3 @@ png.Save("YOUR_OUTPUT_DIRECTORY/SettingResolution_output.png", options);
 - [免费试用](https://releases.aspose.com/imaging/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [社区支持论坛](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

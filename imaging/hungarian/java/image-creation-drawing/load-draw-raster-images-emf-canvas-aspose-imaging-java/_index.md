@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres kép betöltése és rajzolása EMF vászonra Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Gyakori problémák közé tartozik a képfájl-eldobás nem megfelelő kezelés
 - **Támogatás**https://forum.aspose.com/c/imaging/14
 
 Reméljük, hogy hasznosnak találod ezt az útmutatót a projektjeidben. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

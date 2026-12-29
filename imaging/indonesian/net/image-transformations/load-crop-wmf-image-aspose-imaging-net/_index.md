@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat dan Memotong Gambar WMF Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -189,11 +184,3 @@ Langkah selanjutnya dapat mencakup bereksperimen dengan format gambar berbeda ya
 - **Forum Dukungan**: [Dukungan Pencitraan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda dengan Aspose.Imaging hari ini dan buka potensi penuh pemrosesan gambar di .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

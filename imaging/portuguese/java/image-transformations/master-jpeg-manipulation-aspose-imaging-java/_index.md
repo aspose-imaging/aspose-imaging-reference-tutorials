@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e manipular imagens JPEG com Aspose.Imaging Java
 
 ## Introdução
@@ -201,11 +196,3 @@ Pronto para mais? Implemente essas técnicas no seu próximo projeto!
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Com este guia completo, você está bem preparado para dominar a manipulação de imagens usando o Aspose.Imaging em Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

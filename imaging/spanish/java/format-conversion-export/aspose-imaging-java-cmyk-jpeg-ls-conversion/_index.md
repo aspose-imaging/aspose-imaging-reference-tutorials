@@ -13,11 +13,6 @@ url: /es/java/format-conversion-export/aspose-imaging-java-cmyk-jpeg-ls-conversi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Título: Domina Aspose.Imaging Java: Convierte y Gestiona Imágenes JPEG en Formato CMYK JPEG‑LS
 
 ## Introducción
@@ -203,11 +198,3 @@ R: Visita el foro de la comunidad en [Aspose's Support Forum](https://forum.aspo
 **Última actualización:** 2026-03-26  
 **Probado con:** Aspose.Imaging 25.5 para Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

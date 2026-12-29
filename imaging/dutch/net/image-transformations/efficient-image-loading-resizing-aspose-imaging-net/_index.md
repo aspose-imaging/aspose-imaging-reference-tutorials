@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt afbeeldingen laden en vergroten/verkleinen met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -199,11 +194,3 @@ Klaar om het uit te proberen? Begin vandaag nog met de implementatie van deze op
    - Ja, door de juiste resampling-methoden te kiezen, zoals Lanczos of Nearest Neighbor, op basis van uw behoeften.
 3. **Zijn er kosten verbonden aan het gebruik van Aspose.Imaging voor .NET?**
    - Er is een gratis proefperiode beschikbaar, maar voor langdurig gebruik dient u een licentie aan te schaffen via hun website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

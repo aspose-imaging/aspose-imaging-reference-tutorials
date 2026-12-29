@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Guide för att konvertera CAD till PSD
 
 ## Introduktion
@@ -176,11 +171,3 @@ Med den här guiden har du bemästrat hur du laddar och exporterar CAD-filer med
 - **Köp och gratis provperiod**Få tillgång till testversioner eller köp en licens via [Aspose-köp](https://purchase.aspose.com/buy) och [Gratis provperioder](https://releases.aspose.com/imaging/net/).
 - **Tillfällig licens**Begär en tillfällig licens från [Aspose tillfälliga licenser](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Få hjälp med [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

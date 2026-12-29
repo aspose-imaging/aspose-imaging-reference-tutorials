@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak proporcionálně změnit velikost obrázků pomocí Aspose.Imaging pro .NET
 ## Zavedení
 Změna velikosti obrázků při zachování jejich původních proporcí je klíčová v různých aplikacích, jako je optimalizace pro webové stránky, vytváření miniatur nebo příprava tisku. S Aspose.Imaging pro .NET můžete bez námahy dosáhnout proporcionální změny velikosti obrázků a zajistit tak, aby vaše vizuální prvky zůstaly ostré a profesionální.
@@ -129,11 +124,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - [Bezplatná zkušební verze](https://releases.aspose.com/imaging/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

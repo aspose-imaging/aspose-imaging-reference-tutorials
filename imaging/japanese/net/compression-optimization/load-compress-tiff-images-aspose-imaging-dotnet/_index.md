@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET を使用して TIFF 画像を読み込み、圧縮する方法: 包括的なガイド
 
 ## 導入
@@ -166,11 +161,3 @@ A5: はい、Aspose.ImagingはJPEG、PNG、BMP、GIFなど幅広い形式をサ�
 - **無料トライアル**ダウンロードして機能をテストする [リリース](https://releases。aspose.com/imaging/net/).
 - **一時ライセンス**一時ライセンスを申請するには [Aspose ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポートとコミュニティ**ディスカッションに参加したり、ヘルプを求めたり [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

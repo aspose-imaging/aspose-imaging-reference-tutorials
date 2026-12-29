@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM-Bildverarbeitung mit Aspose.Imaging Java meistern
 
 ## Einführung
@@ -281,11 +276,3 @@ A5: Überprüfen Sie, ob der Dateipfad korrekt ist, stellen Sie sicher, dass Sie
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet für die DICOM-Bildverarbeitung mit Aspose.Imaging Java. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

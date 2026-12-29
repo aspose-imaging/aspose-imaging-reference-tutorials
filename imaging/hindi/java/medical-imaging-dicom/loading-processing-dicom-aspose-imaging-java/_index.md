@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # व्यापक ट्यूटोरियल: जावा के लिए Aspose.Imaging का उपयोग करके DICOM छवियों को लोड करना और संसाधित करना
 
 ## परिचय
@@ -185,11 +180,3 @@ Aspose.Imaging क्या पेशकश कर सकता है, इस�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड का पालन करके, आप Aspose.Imaging for Java का उपयोग करके DICOM छवियों को कुशलतापूर्वक संभालने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

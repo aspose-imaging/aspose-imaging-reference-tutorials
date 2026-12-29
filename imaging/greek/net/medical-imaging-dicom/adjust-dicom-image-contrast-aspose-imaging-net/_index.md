@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε την αντίθεση εικόνας DICOM χρησιμοποιώντας το Aspose.Imaging για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ A5: Απολύτως. Το ισχυρό σύνολο χαρακτηριστικ�
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Με αυτούς τους πόρους και αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε να εργάζεστε με εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging σε .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

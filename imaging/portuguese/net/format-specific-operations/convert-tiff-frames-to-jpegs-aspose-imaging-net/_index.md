@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converter quadros TIFF em JPEGs usando Aspose.Imaging .NET: um tutorial abrangente
 
 ## Introdução
@@ -227,11 +222,3 @@ Agora você aprendeu a converter quadros TIFF em JPEGs com eficiência usando o 
    - É uma biblioteca poderosa que simplifica a manipulação de imagens, incluindo tarefas de conversão e edição.
 2. **Posso converter imagens TIFF para formatos diferentes de JPEG usando o Aspose.Imaging?**
    - Sim, o Aspose.Imaging suporta uma ampla variedade de formatos de imagem para conversão.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

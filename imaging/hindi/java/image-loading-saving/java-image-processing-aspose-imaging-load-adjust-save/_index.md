@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा इमेज प्रोसेसिंग में महारत हासिल करना: इमेज लोड करना और बढ़ाना
 
 ## परिचय
@@ -218,11 +213,3 @@ rasterImage.save(outputDir, tiffOptions);
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging के साथ अपनी जावा इमेज प्रोसेसिंग यात्रा शुरू करें और डिजिटल इमेज हेरफेर में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

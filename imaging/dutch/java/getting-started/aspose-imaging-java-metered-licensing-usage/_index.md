@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java onder de knie krijgen: beperkte licenties en gebruik
 
 ## Invoering
@@ -209,11 +204,3 @@ De volgende stappen zijn het verkennen van aanvullende functionaliteiten van de 
 - **Aankoop en gratis proefperiode**: Begin met een gratis proefperiode op [Aspose-aankooppagina](https://purchase.aspose.com/buy).
 
 Met deze uitgebreide handleiding bent u nu klaar om de gedoseerde licenties van Aspose.Imaging efficiënt te implementeren in uw Java-applicaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพการโหลด/แคชภาพและปรับแกมมาด้วย Aspose.Imaging สำหรับ .NET
 
 ## การเรียนรู้เทคนิค C# ให้เชี่ยวชาญ: เพิ่มประสิทธิภาพแอปพลิเคชัน .NET ของคุณ
@@ -220,11 +215,3 @@ rasterImageForSaving.Save(outputDir + "/AdjustGamma_out.tiff", tiffOptions);
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมแล้วที่จะใช้งานฟีเจอร์การประมวลผลภาพขั้นสูงในแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.Imaging เพลิดเพลินไปกับการสำรวจเพิ่มเติมและปรับปรุงโครงการของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

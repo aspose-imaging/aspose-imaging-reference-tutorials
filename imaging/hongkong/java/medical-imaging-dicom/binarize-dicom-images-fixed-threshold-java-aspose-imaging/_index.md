@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 對 DICOM 影像進行固定閾值二值化
 
 ## 介紹
@@ -174,11 +169,3 @@ DICOM影像的二值化有幾種實際應用：
 - **免費試用和臨時許可證**：先試後買 [發布](https://releases.aspose.com/imaging/java/) 或從 [臨時許可證](https://purchase。aspose.com/temporary-license/).
 
 透過學習本教程，您現在應該能夠使用 Aspose.Imaging for Java 在 DICOM 影像上有效地實現固定閾值二值化。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

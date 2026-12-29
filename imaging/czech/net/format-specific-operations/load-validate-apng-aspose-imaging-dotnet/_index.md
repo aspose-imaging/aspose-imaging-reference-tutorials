@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načtení a ověření APNG pomocí Aspose.Imaging v .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -205,11 +200,3 @@ Ano, integrujte Aspose.Imaging do svých skriptů pro sestavení, abyste automat
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu jste získali dovednosti pro efektivní správu APNG obrazů ve vašich .NET aplikacích pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Imaging .NET para processamento eficaz de imagens: carregar, filtrar e salvar
 
 ## Introdução
@@ -167,11 +162,3 @@ Agora você aprendeu a carregar, filtrar e salvar imagens usando o Aspose.Imagin
 - **Licença de compra**: Link de compra direta disponível em [Página de compras da Aspose](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária**: Disponível em [Página de lançamentos](https://releases.aspose.com/imaging/net/) e [Seção de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: Para qualquer dúvida, visite [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

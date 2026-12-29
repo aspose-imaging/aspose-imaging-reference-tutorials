@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM Görüntü Gamma'sını Aspose.Imaging for .NET ile Ayarlama
 
 Tıbbi görüntülerle çalışırken, kalitelerini ve netliklerini iyileştirmek için genellikle hassas ayarlamalar gerekir. Aspose.Imaging for .NET, DICOM (Tıpta Dijital Görüntüleme ve İletişim) dahil olmak üzere çeşitli görüntü biçimlerini düzenlemenize olanak tanıyan güçlü bir kütüphanedir. Bu adım adım kılavuzda, Aspose.Imaging for .NET kullanarak bir DICOM görüntüsünün gamasını ayarlama sürecinde size yol göstereceğiz.
@@ -106,11 +100,3 @@ C4: Aspose.Imaging for .NET, görüntü kırpma, yeniden boyutlandırma, döndü
 ### S5: Aspose.Imaging for .NET için teknik desteği nasıl alabilirim?
 
 A5: Teknik yardım ve toplum desteği için şu adresi ziyaret edebilirsiniz: [Aspose.Görüntüleme forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

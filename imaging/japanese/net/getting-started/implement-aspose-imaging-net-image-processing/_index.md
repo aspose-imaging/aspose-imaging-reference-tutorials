@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET のマスター: 画像の読み込みと二値化のテクニック
 ## 導入
 デジタル時代において、効率的な画像処理はWeb開発やデータ分析など様々なアプリケーションに不可欠です。このチュートリアルでは、 **Aspose.Imaging .NET 版** 画像処理タスクの明瞭性を向上させる強力な方法である Otsu しきい値化を使用して、画像を読み込み、キャッシュし、2 値化します。
@@ -128,11 +123,3 @@ Otsu しきい値処理は、グレースケール画像をバイナリ形式に
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose.Imaging サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 このガイドに従えば、Aspose.Imaging を使用して .NET アプリケーションに効率的な画像処理を実装できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

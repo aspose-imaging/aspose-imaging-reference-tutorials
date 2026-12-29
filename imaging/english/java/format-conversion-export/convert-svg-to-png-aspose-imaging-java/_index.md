@@ -69,11 +69,6 @@ schemas:
       and dispose of images after use.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging for Java: Converting and Resizing SVG to PNG
 
 ## Introduction
@@ -322,17 +317,8 @@ A: Large SVGs may consume significant memory; set appropriate DPI in `Rasterizat
 - [Purchase a License or Obtain a Free Trial](https://purchase.aspose.com/buy)  
 - [Get Support from the Community Forum](https://forum.aspose.com/c/imaging/14)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Efficiently Load and Save SVG with Aspose.Imaging for Java - Complete Guide](/imaging/java/vector-graphics-svg/aspose-imaging-java-svg-guide/)
 - [Master Image Handling in Java with Aspose.Imaging: Load, Resize, Cache, and Save](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Convert JPEG to PNG Using Aspose.Imaging Java: A Developer's Guide](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -39,12 +39,6 @@ url: /hu/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képműveletek Könyvtára Java – Képek Bővítése és Levágása Aspose.Imaging Segítségével
 
 A képek manipulálása mindennapi szükséglet a webfejlesztők, tervezők és mindenki számára, aki digitális médiával dolgozik. Ebben az oktatóanyagban megtanulod, **hogyan bővítsünk képet** fájlokat, majd hatékonyan levágjuk őket az Aspose.Imaging for Java-val, egy vezető **image manipulation library java** segítségével. Végigvezetünk a teljes munkafolyamaton – a forráskép betöltésétől az adat gyorsítótárazásán, a levágási téglalap meghatározásán, egészen a levágott eredmény mentéséig.
@@ -157,16 +151,8 @@ Kísérletezz további átalakításokkal, például forgatással, vízjelezéss
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Java képfeldolgozás Aspose.Imaging segítségével: betöltés, gyorsítótárazás és levágás](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Mesteri képfeldolgozás Aspose.Imaging for Java-val: betöltés, mentés és háttér eltávolítása](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Párhuzamos képfeldolgozás Java-ban az Aspose.Imaging használatával: több szál és kötegelt kezelés](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

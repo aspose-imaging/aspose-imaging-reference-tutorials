@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanarak DICOM Görüntülerini Verimli Şekilde Yükleyin ve Kaydedin
 
 ## giriiş
@@ -127,11 +122,3 @@ C5: Evet, Aspose.Imaging bulut ortamlarını destekler ve çeşitli SaaS platfor
 - [Ücretsiz Deneme Alın](https://releases.aspose.com/imaging/net/)
 - [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

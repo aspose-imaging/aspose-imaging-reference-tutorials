@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: Aspose.Imaging Java elsajátítása: Raszteres képek betöltése és rajzolása WMF-en
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be és rajzolhatsz raszt
 - **Támogatási fórum:** https://forum.aspose.com/c/imaging/14
 
 Az Aspose.Imaging for Java kihasználásával fejlett képfeldolgozási képességekkel bővítheted alkalmazásaidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

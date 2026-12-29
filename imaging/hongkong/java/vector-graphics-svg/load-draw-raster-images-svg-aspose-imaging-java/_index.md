@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 將光柵圖像載入並繪製到 SVG 畫布上
 
 ## 介紹
@@ -190,11 +185,3 @@ try (SvgImage resultImage = graphics.endRecording()) {
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 按照本指南操作，您現在應該能夠使用 Aspose.Imaging for Java 將光柵圖像整合到 SVG 畫布中。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

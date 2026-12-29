@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images avec Aspose.Imaging Java : conversion de plusieurs formats en SVG
 
 À l'ère du numérique, gérer efficacement différents formats d'image est crucial pour les développeurs comme pour les entreprises. Que vous développiez une application web ou traitiez du contenu multimédia, la conversion d'images en graphiques vectoriels évolutifs (SVG) peut améliorer considérablement les performances et la qualité visuelle de votre projet. Ce tutoriel vous explique comment utiliser Aspose.Imaging Java pour charger plusieurs images matricielles et les convertir facilement au format SVG.
@@ -204,11 +199,3 @@ Ce tutoriel vous a permis d'acquérir les connaissances nécessaires pour charge
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) 
 
 En suivant ce guide, vous serez sur la bonne voie pour maîtriser le traitement d'images avec Aspose.Imaging Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

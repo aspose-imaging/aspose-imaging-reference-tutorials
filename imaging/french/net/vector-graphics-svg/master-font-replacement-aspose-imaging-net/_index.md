@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Remplacement des polices principales dans les métafichiers avec Aspose.Imaging pour .NET : guide complet
 
 ## Introduction
@@ -200,11 +195,3 @@ A1 : Utilisez des blocs try-catch autour du `Image.Load` méthode pour gérer 
 
 **Q2 : Puis-je utiliser d’autres polices que « Comic Sans MS » pour remplacer les polices manquantes ?**
 A2 : Oui, vous pouvez définir n’importe quelle police installée comme police de secours par défaut en modifiant `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

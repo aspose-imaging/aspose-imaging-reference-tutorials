@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول استخدام Aspose.Imaging لمطوري .NET
 
 ابدأ رحلتك مع هذه الدروس التعليمية الأساسية لـ Aspose.Imaging، والتي ترشدك خلال عملية التثبيت، وتكوين الترخيص، وإنشاء تطبيقات معالجة الصور الأولى لديك في .NET. تشرح أدلتنا المبسطة للمبتدئين كيفية إعداد بيئة التطوير، وتهيئة مكتبة Aspose.Imaging، وإجراء عمليات معالجة الصور الأساسية. اتبع هذه الدروس التعليمية لإتقان الأساسيات بسرعة والاستعداد لمهام معالجة الصور الأكثر تقدمًا في تطبيقات .NET.
@@ -39,11 +34,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

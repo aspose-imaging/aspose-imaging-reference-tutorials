@@ -57,11 +57,6 @@ url: /pt/java/format-conversion-export/export-cmx-tiff-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Imaging Maven – Converter CMX para TIFF em Java
 
 ## Introdução
@@ -292,17 +287,8 @@ Seguindo este guia, você agora tem um fluxo de trabalho completo e pronto para 
 **Testado com:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar TIFF Multipágina com Aspose.Imaging para Java: Um Guia Completo](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Processamento Eficiente de TIFF Multi‑frame em Java com Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [Processamento Avançado de Imagens TIFF em Java com Aspose.Imaging](/imaging/java/format-specific-operations/mastering-tiff-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

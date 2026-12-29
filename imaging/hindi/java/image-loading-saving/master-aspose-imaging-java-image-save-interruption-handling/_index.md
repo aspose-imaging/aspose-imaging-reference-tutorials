@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके व्यवधान प्रबंधन के साथ छवि सहेजने की प्रक्रिया में महारत हासिल करना
 
 ## परिचय
@@ -240,11 +235,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - **खरीद और लाइसेंस:** परीक्षण लाइसेंस खरीदने या प्राप्त करने के लिए, यहां जाएं [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy) या अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 
 यह व्यापक गाइड आपको Aspose.Imaging Java का उपयोग करके छवि प्रसंस्करण कार्यों में व्यवधान प्रबंधन को प्रभावी ढंग से लागू करने के ज्ञान से लैस करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

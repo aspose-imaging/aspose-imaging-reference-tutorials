@@ -9,12 +9,6 @@ url: /es/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar una elipse con Aspose.Imaging para .NET
 
 En este tutorial, le mostraremos **cómo dibujar una elipse** usando Aspose.Imaging para .NET. Aspose.Imaging es una biblioteca poderosa que le permite manipular y crear imágenes en varios formatos dentro de sus aplicaciones .NET. Comenzaremos presentando el concepto y los requisitos previos, luego desglosaremos cada ejemplo en varios pasos para asegurar una comprensión clara.
@@ -161,14 +155,6 @@ Puede acceder a documentación detallada sobre Aspose.Imaging para .NET en la [p
 ### P5: ¿Cómo puedo obtener soporte para Aspose.Imaging para .NET si encuentro problemas?
 
 Puede buscar soporte y participar con la comunidad de Aspose en el [foro](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

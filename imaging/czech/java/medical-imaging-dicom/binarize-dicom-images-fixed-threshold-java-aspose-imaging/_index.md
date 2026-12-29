@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak provést binarizaci s pevným prahem na obrázcích DICOM pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -174,11 +169,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém projektu j
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si před nákupem [Vydání](https://releases.aspose.com/imaging/java/) nebo si získejte dočasnou licenci od [Dočasné licence](https://purchase.aspose.com/temporary-license/).
 
 Po provedení tohoto tutoriálu byste nyní měli být vybaveni k efektivní implementaci binarizace s pevným prahem na obrázcích DICOM pomocí Aspose.Imaging pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να σχεδιάσετε ορθογώνια σε αρχεία BMP χρησιμοποιώντας το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Τώρα που έχετε όλα τα εργαλεία και τις γνώσεις, ξεκινήστε να πειραματίζεστε με το Aspose.Imaging για Java για να απελευθερώσετε τη δημιουργικότητά σας στην επεξεργασία εικόνας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

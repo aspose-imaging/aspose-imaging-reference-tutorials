@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как читать EXIF-теги из изображений JPEG с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -148,11 +143,3 @@ A5: По возможности обрабатывайте изображени�
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/imaging/14)
 
 Отправьтесь в путешествие с Aspose.Imaging для .NET уже сегодня и начните использовать всю мощь метаданных изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

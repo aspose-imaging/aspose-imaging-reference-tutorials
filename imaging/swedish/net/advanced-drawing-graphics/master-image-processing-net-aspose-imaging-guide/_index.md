@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Processing in .NET with Aspose.Imaging: En omfattande utvecklarguide
 
 ## Introduktion
@@ -182,11 +177,3 @@ A5: Besök [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) för hj�
 - **Ladda ner:** Hämta den senaste versionen av Aspose.Imaging från [här](https://releases.aspose.com/imaging/net/).
 - **Köpa:** Köp licenser för kommersiellt bruk via [Asposes inköpsportal](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Testa funktioner med en tillfällig licens tillgänglig på [Asposes testsida](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

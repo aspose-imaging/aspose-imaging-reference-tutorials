@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Οδηγός για τη φόρτωση και αποθήκευση εικόνων TIFF χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose](https://referenc
 - **Δωρεάν δοκιμή:** [Δοκιμαστικές λήψεις](https://releases.aspose.com/imaging/net/)
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

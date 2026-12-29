@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và chuyển đổi SVG sang PNG hiệu quả bằng Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và tận dụng Aspose.Imaging cho .NET trong các dự án phát triển của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

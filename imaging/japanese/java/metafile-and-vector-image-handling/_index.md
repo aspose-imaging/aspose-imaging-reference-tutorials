@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メタファイルとベクター画像の処理
 
 ## 導入
@@ -63,11 +57,3 @@ Aspose.Imaging for Javaを使って画像をPDFに変換する方法を学びま
 Aspose.Imaging for Javaを使用してSVGをEMFに変換する方法を学びましょう。画質とスケーラビリティを簡単に維持できます。
 ### [画像のルートプロパティを同期する](./synchronize-root-property-in-images/)
 Aspose.Imaging for Java を使用して画像のルートプロパティを同期する方法を学びます。このステップバイステップガイドで、スレッドセーフな画像処理を実現しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

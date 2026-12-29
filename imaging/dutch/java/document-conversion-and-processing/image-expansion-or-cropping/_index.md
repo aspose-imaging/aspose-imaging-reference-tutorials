@@ -15,12 +15,6 @@ url: /nl/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding bijsnijden tot een rechthoek met Aspose.Imaging voor Java
 
 In de snelbewegende digitale wereld van vandaag is het weten **hoe je een afbeelding moet bijsnijden** snel en betrouwbaar een kernvereiste voor elke op Java gebaseerde afbeeldingsworkflow. Of je nu gebruikers‑geüploade foto’s bijsnijdt voor een webservice, consistente miniaturen genereert voor een e‑commercecatalogus, of assets voorbereidt voor een marketingcampagne, Aspose.Imaging voor Java biedt een schone, high‑performance API om de klus te klaren. In deze tutorial lopen we door het bijsnijden van een rechthoek uit een afbeelding en het uitbreiden van een afbeeldingscanvas — perfect voor iedereen die Java‑beeldverwerkingstechnieken wil beheersen.
@@ -136,11 +130,3 @@ Je hebt nu geleerd **hoe je een afbeelding moet bijsnijden** tot een rechthoek e
 **Laatste update:** 2026-05-03  
 **Getest met:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

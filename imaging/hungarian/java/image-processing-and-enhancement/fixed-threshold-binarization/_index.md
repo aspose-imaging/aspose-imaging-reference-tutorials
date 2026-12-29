@@ -10,12 +10,6 @@ url: /hu/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesteri rögzített küszöb binarizálás az Aspose.Imaging for Java-val
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Ha bármilyen problémába ütközik, nyugodtan kérjen segítséget a [Aspose.I
 **Utoljára frissítve:** 2026-01-14  
 **Tesztelt verzió:** Aspose.Imaging for Java 24.11 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

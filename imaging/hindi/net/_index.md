@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging के साथ पूर्ण .NET इमेज प्रोसेसिंग गाइड
 
 ## प्रोफेशनल इमेज प्रोसेसिंग के साथ अपने .NET एप्लीकेशन को सशक्त बनाएं
@@ -196,11 +190,3 @@ Aspose.Imaging for .NET के साथ विभिन्न प्रार�
 
 ### [मेमोरी प्रबंधन और प्रदर्शन](./memory-management-performance/)
 Aspose.Imaging for .NET के साथ उच्च-प्रदर्शन छवि प्रसंस्करण अनुप्रयोग बनाएँ। कुशल मेमोरी प्रबंधन, कैश ऑप्टिमाइज़ेशन और प्रदर्शन निगरानी तकनीक सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

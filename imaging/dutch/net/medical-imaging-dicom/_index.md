@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET medische beeldvorming en DICOM-verwerkingstutorials voor Aspose.Imaging
 
 Onze tutorials over medische beeldvorming laten zien hoe u DICOM-bestanden kunt verwerken met Aspose.Imaging in .NET. Deze gespecialiseerde handleidingen behandelen medische beeldaanpassingen, DICOM-tagmanipulatie, compressietechnieken en formaatconversies die specifiek zijn voor workflows in de medische beeldvorming. Elke tutorial bevat gedetailleerde C#-codevoorbeelden voor medische beeldvormingsscenario's, waarmee u zorgapplicaties kunt bouwen die medische beeldgegevens effectief kunnen verwerken en beheren, met behoud van diagnostische kwaliteit.
@@ -81,11 +76,3 @@ Beheers de kunst van het roteren van DICOM-afbeeldingen met Aspose.Imaging .NET.
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

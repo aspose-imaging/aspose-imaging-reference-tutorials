@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o tratamento de imagens em Java: um tutorial Java do Aspose.Imaging
 
 ## Introdução
@@ -181,11 +176,3 @@ R5: Embora não haja limites rígidos impostos pelo Aspose.Imaging em si, o proc
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia, você estará pronto para implementar um tratamento de imagens eficaz em seus aplicativos Java usando Aspose.Imaging. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

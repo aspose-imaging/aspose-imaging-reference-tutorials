@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit velikost obrázků v Javě pomocí Aspose.Imaging a Lanczosovy metody
 
 ## Zavedení
@@ -190,11 +185,3 @@ Jste připraveni uvést své dovednosti do praxe? Zkuste toto řešení implemen
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu zpracování obrazu s jistotou s využitím Aspose.Imaging pro Javu a výkonné metody převzorkování Lanczos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

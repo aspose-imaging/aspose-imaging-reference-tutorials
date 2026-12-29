@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Imaging Java: Cara Membuka Gambar Menggunakan Stream
 
 ## Perkenalan
@@ -161,11 +156,3 @@ Dalam tutorial ini, kami mengeksplorasi cara membuka dan memproses gambar menggu
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Panduan komprehensif ini akan membantu Anda mengimplementasikan dan memanfaatkan Aspose.Imaging Java secara efisien untuk pemrosesan gambar berbasis aliran, meningkatkan kinerja dan kemampuan aplikasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

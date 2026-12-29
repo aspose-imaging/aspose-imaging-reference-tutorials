@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Drehen Sie DICOM-Bilder mit Aspose.Imaging .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -148,11 +143,3 @@ Besuchen [Aspose Kauf](https://purchase.aspose.com/buy) für Informationen zum E
 - **Herunterladen:** Holen Sie sich die neueste Version von Aspose.Imaging von [Seite „Veröffentlichungen“](https://releases.aspose.com/imaging/net/).
 - **Kauf und Lizenzierung:** Weitere Einzelheiten zu den Kaufoptionen finden Sie unter [Kaufen](https://purchase.aspose.com/buy) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Bei Fragen oder Problemen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penanganan SVG di Java dengan Aspose.Imaging: Memuat, Menyimpan, dan Mengekspor
 
 ## Perkenalan
@@ -285,11 +280,3 @@ Dengan memanfaatkan Aspose.Imaging Java, Anda dapat mengelola SVG secara efektif
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda dengan Aspose.Imaging Java hari ini untuk membuka kemampuan pemrosesan gambar yang hebat dalam aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Imaging Java: โหลดและบันทึกภาพ DICOM
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ Aspose.Imaging สำหรับ Java นำเสนอโซลูชัน�
 - **ฟอรั่มการสนับสนุน:** [ชุมชนอาโพส](https://forum.aspose.com/c/imaging/14)
 
 คู่มือที่ครอบคลุมนี้ช่วยให้คุณมีทักษะที่จำเป็นในการจัดการภาพ DICOM ในแอปพลิเคชัน Java อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

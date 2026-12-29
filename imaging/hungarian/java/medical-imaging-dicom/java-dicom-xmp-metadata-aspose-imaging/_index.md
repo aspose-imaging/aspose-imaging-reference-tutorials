@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM képmanipuláció elsajátítása Java nyelven: XMP metaadatok hozzáadása és kezelése az Aspose.Imaging segítségével
 
 A mai digitális egészségügyi környezetben az orvosi képek hatékony kezelése kulcsfontosságú. A digitális képalkotási és kommunikációs (DICOM) fájlok kezelése még bonyolultabbá válik, ha egyéni metaadatokat kell hozzáadni a jobb adatkezelés érdekében. Ez az oktatóanyag bemutatja, hogyan tölthet be, módosíthat és menthet DICOM képeket az Aspose.Imaging for Java segítségével. Megtanulja, hogyan integrálhatja zökkenőmentesen az XMP metaadatokat a DICOM munkafolyamatba.
@@ -231,11 +226,3 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be, módosíthatsz és m
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Kezdje el integrálni ezeket a hatékony képfeldolgozási képességeket Java alkalmazásaiba még ma, és fejlessze a DICOM képek kezelésének módját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

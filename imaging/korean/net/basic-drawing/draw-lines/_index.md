@@ -9,12 +9,6 @@ url: /ko/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET에서 선 그리기 마스터하기
 
 .NET 애플리케이션에서 **create image aspose.imaging**을(를) 만들고 멋지고 정밀한 선을 추가하고 싶다면, Aspose.Imaging for .NET은 이를 달성할 수 있는 강력한 도구입니다. 이 튜토리얼에서는 Aspose.Imaging for .NET을 사용하여 선을 그리는 과정을 단계별로 안내합니다. 이 단계별 가이드는 필요한 네임스페이스 설정부터 선이 포함된 아름다운 이미지를 만드는 것까지 모두 다룹니다.
@@ -147,14 +141,6 @@ A: 네, [here](https://releases.aspose.com/)에서 무료 체험판을 다운로
 Aspose.Imaging for .NET으로 선을 그리는 과정은 이 단계별 가이드에서 보여준 것처럼 매우 간단합니다. 이 절차를 따라 **create image aspose.imaging** 객체를 만들고, 정밀한 선을 그리며, 필요에 맞게 커스터마이징할 수 있습니다.
 
 질문이 있거나 어려움이 발생하면 [Aspose.Imaging forum](https://forum.aspose.com/)에서 도움을 받을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ hình ảnh Raster trên SVG trong Aspose.Imaging cho .NET
-
 
 Trong thế giới lập trình .NET, Aspose.Imaging là một thư viện đáng tin cậy và đa năng để xử lý nhiều tác vụ liên quan đến hình ảnh. Một khả năng hấp dẫn mà nó cung cấp là khả năng vẽ hình ảnh raster trên canvas SVG. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình vẽ hình ảnh raster trên SVG bằng Aspose.Imaging cho .NET.
 
@@ -106,14 +99,3 @@ Xin chúc mừng! Bạn đã vẽ thành công hình ảnh raster trên canvas S
 
 ### Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Imaging dành cho .NET?
    Bạn có thể nhận được giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

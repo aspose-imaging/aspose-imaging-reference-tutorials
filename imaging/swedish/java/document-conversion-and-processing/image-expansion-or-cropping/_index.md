@@ -15,12 +15,6 @@ url: /sv/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här beskär du en bild till rektangel med Aspose.Imaging för Java
 
 I dagens snabbrörliga digitala värld är kunskapen om **hur man beskär en bild** snabbt och pålitligt ett grundläggande krav för alla Java‑baserade bildarbetsflöden. Oavsett om du beskär användaruppladdade foton för en webbtjänst, genererar konsekventa miniatyrbilder för en e‑handelskatalog eller förbereder material för en marknadsföringskampanj, så erbjuder Aspose.Imaging för Java ett rent, högpresterande API för att få jobbet gjort. I den här handledningen går vi igenom hur man beskär en rektangel från en bild och expanderar en bild‑canvas — perfekt för alla som vill behärska Java‑bildbehandlingstekniker.
@@ -136,11 +130,3 @@ Du har nu lärt dig **how to crop image** till en rektangel och även **expand i
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

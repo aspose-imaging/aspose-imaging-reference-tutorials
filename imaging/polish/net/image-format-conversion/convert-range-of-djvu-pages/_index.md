@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj zakres stron DJVU w Aspose.Imaging dla .NET
-
 
 Jeśli chcesz przekonwertować szereg stron DJVU do innego formatu, Aspose.Imaging dla .NET jest idealnym narzędziem do tego zadania. W tym przewodniku krok po kroku pokażemy Ci, jak wykonać to zadanie wydajnie. Niezależnie od tego, czy jesteś doświadczonym programistą, czy nowicjuszem w świecie Aspose.Imaging, rozłożymy proces na czynniki pierwsze. 
 
@@ -113,11 +106,3 @@ Aspose.Imaging dla .NET obsługuje szeroki zakres formatów obrazów, w tym BMP,
 ### P5: Czy mogę używać Aspose.Imaging do przetwarzania wsadowego obrazów?
 
 Tak, Aspose.Imaging for .NET oferuje zaawansowane funkcje przetwarzania wsadowego obrazów, dzięki czemu nadaje się do różnych zadań związanych z automatyzacją i manipulacją obrazami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images DICOM avec Aspose.Imaging Java
 
 ## Introduction
@@ -281,11 +276,3 @@ A5 : Vérifiez que le chemin du fichier est correct, assurez-vous que vous disp
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/imaging/14)
 
 Grâce à ce guide complet, vous serez parfaitement équipé pour gérer les tâches de traitement d'images DICOM avec Aspose.Imaging Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tıbbi Görüntüleme için Aspose.Imaging .NET Kullanarak DICOM'u BMP'ye Yeniden Boyutlandırma
 
 ## giriiş
@@ -150,11 +145,3 @@ Evet, ancak üretim ortamları için geçerli bir lisansa ihtiyacınız olacak.
 - **Geçici Lisans**:Uzun süreli testler için geçici lisans alın.
 
 Aspose.Imaging .NET'i etkili bir şekilde kullanma anlayışınızı ve becerilerinizi derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 综合指南：使用 Aspose.Imaging .NET 将 GIF 转换为具有灰度和渐进式压缩的 JPEG
 
 ## 介绍
@@ -156,11 +151,3 @@ original.Save("YOUR_DOCUMENT_DIRECTORY/ConvertedImage.jpg", jpegOptions);
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/imaging/14)
 
 通过掌握 Aspose.Imaging 的转换过程，您将能够在 .NET 应用程序中高效地处理复杂的图像处理任务。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /vi/java/document-conversion-and-processing/monitor-document-conversion-pro
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giám sát chuyển đổi ảnh trong Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách giám sát chuyển đổi ảnh trong Java** với Aspose.Imaging. Cho dù bạn cần **chuyển đổi JPG sang PNG**, thay đổi định dạng ảnh, hay chỉ đơn giản là theo dõi tiến độ tải, chúng tôi sẽ hướng dẫn bạn từng bước, giải thích lý do mỗi phần quan trọng, và cho bạn thấy cách nhận phản hồi thời gian thực trong khi quá trình chuyển đổi đang chạy.
@@ -167,11 +161,3 @@ Bạn có thể thay `Logger.printf` bằng bất kỳ logic cập nhật UI nà
 **Tác giả:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

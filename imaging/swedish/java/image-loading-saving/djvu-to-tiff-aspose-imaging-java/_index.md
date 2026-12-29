@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Omfattande guide: Konvertera DjVu till TIFF med Aspose.Imaging för Java
 
 ## Introduktion
@@ -300,11 +295,3 @@ Grattis! Du har nu lärt dig hur man konverterar DjVu-bilder till TIFF med Aspos
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Genom att följa den här guiden har du utrustat dig med färdigheterna för att effektivt hantera konverteringar från DjVu till TIFF. Fortsätt utforska och förbättra dina Java-applikationer med Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

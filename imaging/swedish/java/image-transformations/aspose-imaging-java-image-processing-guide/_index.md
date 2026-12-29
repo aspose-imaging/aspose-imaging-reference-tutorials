@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbehandling i Java med Aspose.Imaging-biblioteket
 
 ## Introduktion
@@ -267,11 +262,3 @@ Utforska fler resurser och supportalternativ på:
 - **Stöd:** https://forum.aspose.com/c/imaging/14
 
 Ta din Java-bildbehandling till nästa nivå genom att utnyttja Aspose.Imagings kraftfulla funktioner idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

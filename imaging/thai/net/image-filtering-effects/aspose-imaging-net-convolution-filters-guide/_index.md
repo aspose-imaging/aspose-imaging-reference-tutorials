@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การใช้งานตัวกรอง Convolution กับ Aspose.Imaging .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -224,11 +219,3 @@ namespace ImageProcessing.Filters
 - ทดลองกับเคอร์เนลและการรวมฟิลเตอร์ที่แตกต่างกันเพื่อดูผลกระทบที่เกิดขึ้นกับภาพ
 - บูรณาการเทคนิคการกรองเหล่านี้ลงในโปรเจ็กต์หรือแอปพลิเคชันขนาดใหญ่ที่ต้องมีการปรับแต่งรูปภาพ
 - สำรวจคุณลักษณะอื่นๆ ของ Aspose.Imaging เช่น การแปลงภาพและการแก้ไขข้อมูลเมตา เพื่อปรับปรุงชุดเครื่องมือของคุณให้ดียิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

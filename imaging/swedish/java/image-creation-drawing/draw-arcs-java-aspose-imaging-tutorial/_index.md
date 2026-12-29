@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Bemästra ritningstekniker med Aspose.Imaging Java
 
 ## Introduktion
@@ -185,11 +180,3 @@ den här handledningen har vi gått igenom hur man ritar bågar på bilder med A
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Använd gärna dessa resurser för mer detaljerad information och support. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

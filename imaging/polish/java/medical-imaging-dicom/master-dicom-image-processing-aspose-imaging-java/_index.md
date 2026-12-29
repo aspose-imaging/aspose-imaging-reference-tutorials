@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazu DICOM za pomocą Aspose.Imaging Java
 
 ## Wstęp
@@ -281,11 +276,3 @@ A5: Sprawdź, czy ścieżka do pliku jest prawidłowa, upewnij się, że masz od
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony do obsługi zadań przetwarzania obrazu DICOM przy użyciu Aspose.Imaging Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DICOM 画像を固定しきい値で二値化する
 
 Aspose.Imaging for .NET を使ったデジタル画像処理の世界に飛び込む準備はできていますか？このステップバイステップのチュートリアルでは、DICOM 画像に固定しきい値を設定して二値化を行う方法を学びます。二値化は、グレースケール画像をバイナリ画像に変換する基本的な画像処理技術であり、医療画像から文書分析まで、さまざまなアプリケーションに欠かせないツールとなっています。
@@ -114,12 +108,3 @@ DICOMは、Digital Imaging and Communications in Medicine（医療における�
 ### Q5: Aspose.Imaging for .NET の試用版はありますか?
 
 はい、Aspose.Imaging for .NETの試用版をこちらからダウンロードしてお試しいただけます。 [ここ](https://releases.aspose.com/)購入前に機能や特徴を調べることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

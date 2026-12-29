@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi WMF sang PNG hiệu quả bằng Aspose.Imaging trong .NET
 
 ## Giới thiệu
@@ -132,11 +127,3 @@ Bạn đã học thành công cách chuyển đổi tệp WMF sang PNG bằng As
 - **Giấy phép mua hàng:** Mua giấy phép để truy cập đầy đủ thông qua [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Bắt đầu dùng thử miễn phí Aspose để kiểm tra các tính năng.
 - **Giấy phép tạm thời:** Yêu cầu giấy phép tạm thời nếu bạn đang đánh giá sản phẩm để mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

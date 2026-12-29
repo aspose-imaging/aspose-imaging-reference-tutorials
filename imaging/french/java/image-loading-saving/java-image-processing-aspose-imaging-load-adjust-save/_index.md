@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images Java avec Aspose.Imaging : chargement et amélioration des images
 
 ## Introduction
@@ -218,11 +213,3 @@ Vous maîtrisez désormais les bases du traitement d'images Java avec Aspose.Ima
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dans votre aventure de traitement d'images Java avec Aspose.Imaging et débloquez de nouvelles possibilités dans la manipulation d'images numériques !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

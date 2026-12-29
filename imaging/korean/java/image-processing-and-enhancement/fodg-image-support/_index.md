@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Imaging을 통한 FODG 이미지 지원
 
 Aspose.Imaging for Java의 강력한 기능을 활용하여 이미지를 효율적으로 조작하고 변환하고 싶으시다면, 잘 찾아오셨습니다. 이 포괄적인 튜토리얼에서는 Aspose.Imaging for Java 사용 방법을 단계별로 안내해 드립니다. 사전 요구 사항부터 패키지 가져오기까지, 그리고 각 예제를 따라 하기 쉬운 여러 단계로 나누어 설명합니다.
@@ -121,11 +115,3 @@ Aspose.Imaging for Java는 JPEG, PNG, BMP와 같은 일반적인 형식뿐만 �
 ### Q5: Java용 Aspose.Imaging은 일괄 이미지 처리에 적합합니까?
 
 네, Aspose.Imaging for Java는 일괄 이미지 처리에 적합합니다. 여러 이미지의 조작 및 변환을 효율적으로 자동화하는 데 사용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

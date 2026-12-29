@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 建立動畫 GIF：綜合指南
 
 使用多幀創建 GIF 動畫可以顯著提升您的 Web 或桌面應用程式的體驗。無論您是在設計互動式網站，還是開發需要圖像動畫的軟體，掌握 GIF 的創建技巧都至關重要。在本指南中，我們將探討如何使用 Aspose.Imaging for .NET 產生 GIF 動畫，並專注於多幀實作。
@@ -156,11 +151,3 @@ using (var image = new GifImage(new GifFrameBlock(frames[0])))
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 利用這些資源，今天就開始創建動態 GIF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

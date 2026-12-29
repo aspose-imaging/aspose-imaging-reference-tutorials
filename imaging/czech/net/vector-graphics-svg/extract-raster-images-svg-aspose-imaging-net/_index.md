@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat rastrové obrázky z SVG pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -144,11 +139,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tento tutoriál vás provede efektivním používáním knihovny Aspose.Imaging pro .NET a zajistí, že z této výkonné knihovny vytěžíte maximum. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF-afbeeldingen bijsnijden met Aspose.Imaging voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -148,11 +143,3 @@ Overweeg als volgende stap om andere functies van Aspose.Imaging te verkennen, z
 - **Tijdelijke licentie:** Verkrijg een tijdelijke licentie voor evaluatiedoeleinden op [Aankoop Aspose](https://purchase.aspose.com/temporary-license/)
 
 Door deze uitgebreide handleiding te volgen, bent u nu in staat om WMF-afbeeldingen efficiënt te verwerken in uw .NET-applicaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

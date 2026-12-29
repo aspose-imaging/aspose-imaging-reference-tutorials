@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging .NET w celu efektywnego przetwarzania obrazów: ładowanie, filtrowanie i zapisywanie
 
 ## Wstęp
@@ -167,11 +162,3 @@ Teraz wiesz, jak ładować, filtrować i zapisywać obrazy za pomocą Aspose.Ima
 - **Kup licencję**:Link do bezpośredniego zakupu dostępny na [Strona zakupów Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**Dostępne w [Strona wydań](https://releases.aspose.com/imaging/net/) I [Sekcja licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**:W przypadku pytań odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

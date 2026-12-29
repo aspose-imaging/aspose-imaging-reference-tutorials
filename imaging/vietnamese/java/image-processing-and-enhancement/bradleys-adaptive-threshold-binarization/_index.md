@@ -10,12 +10,6 @@ url: /vi/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhị Phân Hình Ảnh với Aspose.Imaging cho Java
 
 Hình ảnh đóng một vai trò quan trọng trong thế giới kỹ thuật số, dù trên các trang web, trong tài liệu, hay là một phần của các ứng dụng khác nhau. Nếu bạn đang tự hỏi **cách nhị phân hình ảnh** một cách hiệu quả, đặc biệt cho các định dạng y tế như DICOM, bạn đã đến đúng nơi. Nhị phân hình ảnh đơn giản hóa một bức ảnh bằng cách chuyển nó thành dạng đen‑trắng, rất thích hợp cho việc phân tích tiếp theo, OCR, hoặc tối ưu lưu trữ. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình sử dụng thuật toán Nhị Phân Ngưỡng Thích Ứng Bradley của Aspose.Imaging cho Java.
@@ -129,11 +123,3 @@ Bạn đã học được **cách nhị phân hình ảnh** bằng Aspose.Imagin
 **Cập nhật lần cuối:** 2026-01-09  
 **Đã kiểm tra với:** Aspose.Imaging for Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

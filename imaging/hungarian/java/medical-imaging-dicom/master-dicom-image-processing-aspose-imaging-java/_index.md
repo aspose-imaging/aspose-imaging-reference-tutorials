@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM képfeldolgozás elsajátítása Aspose.Imaging Java-val
 
 ## Bevezetés
@@ -281,11 +276,3 @@ A4: Természetesen, az Aspose.Imaging különféle formátumokat támogat, péld
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezzel az átfogó útmutatóval felkészülhetsz a DICOM képfeldolgozási feladatok Aspose.Imaging Java használatával történő kezelésére. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

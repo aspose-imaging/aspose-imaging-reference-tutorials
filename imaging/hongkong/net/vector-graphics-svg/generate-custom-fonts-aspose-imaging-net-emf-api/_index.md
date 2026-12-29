@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 和 EMF API 在 .NET 中產生自訂字體
 
 ## 介紹
@@ -184,11 +179,3 @@ using (EmfImage emf = new EmfImage(700, 100))
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 立即踏上 Aspose.Imaging 之旅，將您的 .NET 應用程式提升到新的高度！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

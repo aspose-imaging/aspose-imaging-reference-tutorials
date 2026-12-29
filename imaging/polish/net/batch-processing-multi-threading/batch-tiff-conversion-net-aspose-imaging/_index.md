@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie konwersji wsadowej TIFF w .NET z Aspose.Imaging
 
 ## Wstęp
@@ -150,11 +145,3 @@ Gotowy, aby przetestować swoje nowe umiejętności? Wdróż to rozwiązanie w s
 - Bezpłatna wersja próbna: [Wypróbuj Aspose.Imaging dla .NET](https://releases.aspose.com/imaging/net/)
 - Licencja tymczasowa: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - Wsparcie: [Fora Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

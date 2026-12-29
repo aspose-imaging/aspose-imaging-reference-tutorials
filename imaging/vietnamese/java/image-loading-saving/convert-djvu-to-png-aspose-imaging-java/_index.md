@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và lưu hình ảnh DJVU dưới dạng PNG bằng Aspose.Imaging Java
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý hiệu quả hình ảnh tài liệu đã trở nên quan trọng đối với nhiều ứng dụng khác nhau như lưu trữ, chia sẻ hoặc chỉnh sửa tài liệu đã quét. Định dạng DJVU thường được sử dụng do sự cân bằng giữa chất lượng hình ảnh và kích thước tệp. Tuy nhiên, việc chuyển đổi các tệp này sang các định dạng được hỗ trợ rộng rãi hơn như PNG có thể nâng cao khả năng truy cập và khả năng sử dụng. Hướng dẫn này sẽ hướng dẫn bạn cách tải hình ảnh DJVU và lưu từng trang dưới dạng PNG riêng lẻ bằng Aspose.Imaging for Java—một thư viện mạnh mẽ được thiết kế để xử lý các tác vụ xử lý hình ảnh một cách dễ dàng.
@@ -216,11 +211,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 - **Diễn đàn hỗ trợ**: Nếu có bất kỳ câu hỏi nào, hãy truy cập diễn đàn hỗ trợ Aspose tại [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 Bằng cách làm theo hướng dẫn này, bạn có thể quản lý và chuyển đổi hình ảnh DJVU hiệu quả bằng Aspose.Imaging cho Java, giúp nâng cao quy trình xử lý tài liệu của bạn một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

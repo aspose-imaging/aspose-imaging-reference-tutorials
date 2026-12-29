@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل صور WMF وقصها باستخدام Aspose.Imaging لـ .NET: دليل شامل
 
 ## مقدمة
@@ -189,11 +184,3 @@ using (WmfImage image = (WmfImage)Image.Load(dataDir + "File.wmf"))
 - **منتدى الدعم**: [دعم التصوير Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك مع Aspose.Imaging اليوم واكتشف الإمكانات الكاملة لمعالجة الصور في .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmaszkok létrehozásának elsajátítása az Aspose.Imaging .NET segítségével
 
 ## Bevezetés
@@ -198,11 +193,3 @@ Mostanra már alaposan ismerned kell a képmaszkok létrehozásának és manipul
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével minden szükséges eszközzel felkészülhetsz arra, hogy az Aspose.Imaging for .NET teljes potenciálját kiaknázd a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

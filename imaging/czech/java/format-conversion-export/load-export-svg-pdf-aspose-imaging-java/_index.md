@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak efektivně načíst a exportovat SVG do PDF pomocí Aspose.Imaging v Javě
 
 dnešním digitálním světě je převod vektorové grafiky, jako je Scalable Vector Graphics (SVG), do formátu Portable Document Format (PDF), běžným požadavkem v různých odvětvích, jako je publikování, design a vývoj webových stránek. Tento tutoriál vás provede procesem použití Aspose.Imaging pro Javu k načítání souborů SVG a jejich exportu do formátu PDF a zároveň efektivní práci s fonty.
@@ -201,11 +196,3 @@ Naučili jste se, jak načítat a exportovat soubory SVG do PDF pomocí Aspose.I
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Začněte implementovat tyto funkce ve svých projektech ještě dnes a uvidíte, jak Aspose.Imaging pro Javu může vylepšit váš pracovní postup!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

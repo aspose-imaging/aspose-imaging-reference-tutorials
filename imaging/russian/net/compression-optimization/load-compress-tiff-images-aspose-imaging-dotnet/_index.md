@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загружать и сжимать изображения TIFF с помощью Aspose.Imaging .NET: подробное руководство
 
 ## Введение
@@ -166,11 +161,3 @@ A5: Да, Aspose.Imaging поддерживает широкий спектр ф
 - **Бесплатная пробная версия**: протестируйте функции, загрузив их с сайта [Релизы](https://releases.aspose.com/imaging/net/).
 - **Временная лицензия**: Запросите временную лицензию по адресу [Лицензирование Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддержка и сообщество**: Присоединяйтесь к обсуждениям или обратитесь за помощью на [Форум Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

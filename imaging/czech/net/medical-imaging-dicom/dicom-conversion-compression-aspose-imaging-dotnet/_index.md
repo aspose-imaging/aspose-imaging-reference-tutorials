@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce konverzí DICOM s možnostmi komprese pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -208,11 +203,3 @@ Další kroky by mohly zahrnovat prozkoumání pokročilých funkcí Aspose.Imag
 ## Sekce Často kladených otázek
 1. **Mohu používat Aspose.Imaging zdarma?**
    - Ano, můžete začít s [bezplatná zkušební verze](https://purchase.aspose.com/temporary-license/), což vám umožní vyhodnotit vlastnosti před nákupem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

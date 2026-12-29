@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalkan Pemuatan/Caching Gambar & Sesuaikan Gamma dengan Aspose.Imaging untuk .NET
 
 ## Menguasai Teknik C#: Meningkatkan Aplikasi .NET Anda
@@ -220,11 +215,3 @@ Dengan memanfaatkan Aspose.Imaging untuk .NET, Anda telah mempelajari cara memua
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda kini siap menerapkan fitur pemrosesan gambar tingkat lanjut di aplikasi .NET Anda menggunakan Aspose.Imaging. Nikmati penjelajahan lebih jauh dan tingkatkan proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

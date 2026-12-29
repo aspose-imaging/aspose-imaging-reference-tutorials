@@ -13,11 +13,6 @@ url: /ko/java/color-brightness-adjustments/master-image-processing-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이미지 처리 마스터하기: Aspose.Imaging Java로 ICC 프로파일 로드 및 설정
 
 ## 소개
@@ -209,14 +204,6 @@ A: 아니요—이미지는 목표 출력 매체에 맞는 단일 프로파일�
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 위 리소스를 탐색해 이해를 깊게 하고 Aspose.Imaging for Java 로 이미지 처리 툴킷을 확장하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

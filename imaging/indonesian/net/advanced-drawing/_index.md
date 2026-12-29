@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar Lanjutan
-
 
 Jika Anda ingin menyelami dunia menarik dari menggambar dan memanipulasi gambar tingkat lanjut menggunakan Aspose.Imaging untuk .NET, Anda berada di tempat yang tepat. Artikel ini akan mengajak Anda menjelajahi seluk-beluk memanfaatkan kekuatan Aspose.Imaging untuk menciptakan grafis yang memukau, baik Anda seorang pengembang berpengalaman atau baru memulai.
 
@@ -46,11 +39,3 @@ Jadi, tunggu apa lagi? Terjunlah ke dunia Aspose.Imaging untuk .NET dan rasakan 
 Jelajahi pembuatan dan manipulasi gambar dengan Aspose.Imaging untuk .NET. Pelajari cara menggambar dan mengedit gambar dalam C# dengan mudah.
 ### [Menggambar Menggunakan GraphicsPath di Aspose.Imaging untuk .NET](./draw-using-graphicspath/)
 Ciptakan grafis memukau dalam .NET dengan Aspose.Imaging. Jelajahi tutorial langkah demi langkah dan manfaatkan kekuatan pemrosesan gambar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

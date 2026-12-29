@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 實作自訂字體目錄和映像處理
 
 ## 介紹
@@ -163,11 +158,3 @@ image.Save(outputFileName);
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 我們希望本教學能為您提供有效使用 Aspose.Imaging for .NET 的寶貴見解。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

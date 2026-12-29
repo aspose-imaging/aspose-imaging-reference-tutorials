@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi JPEG sang CMYK không mất dữ liệu với Aspose.Imaging cho .NET
 ## Giới thiệu
 Bạn có muốn chuyển đổi hình ảnh JPEG sang định dạng CMYK không mất dữ liệu trong khi vẫn duy trì chất lượng đầu ra cao không? Điều này đặc biệt quan trọng trong ngành in ấn, nơi mà việc thể hiện màu sắc chính xác là rất quan trọng. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn cách sử dụng Aspose.Imaging cho .NET để đạt được chuyển đổi liền mạch với nỗ lực mã hóa tối thiểu.
@@ -138,11 +133,3 @@ Kiểm tra tài liệu chính thức và liên kết tải xuống trong phần 
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 Chúng tôi hy vọng hướng dẫn này hữu ích trong việc làm chủ xử lý hình ảnh với Aspose.Imaging cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

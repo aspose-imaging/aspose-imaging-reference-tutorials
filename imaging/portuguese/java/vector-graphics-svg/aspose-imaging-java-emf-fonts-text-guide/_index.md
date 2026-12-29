@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para criar fontes EMF e texto com Aspose.Imaging para Java
 
 ## Introdução
@@ -247,11 +242,3 @@ Este tutorial abordou como configurar e usar o Aspose.Imaging para Java para cri
 - **Apoiar**: [Fórum de Suporte Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Ao utilizar o Aspose.Imaging para Java, você pode integrar perfeitamente fontes EMF de alta qualidade e renderização de texto em seus aplicativos, melhorando tanto a funcionalidade quanto o apelo visual.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

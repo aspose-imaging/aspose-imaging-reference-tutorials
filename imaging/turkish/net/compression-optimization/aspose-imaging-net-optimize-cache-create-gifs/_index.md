@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile Görüntü İşlemeyi Optimize Edin: Önbellek Ayarları ve Özel GIF Paletleri
 
 ## giriiş
@@ -195,11 +190,3 @@ Aspose.Imaging'in sunduğu diğer özellikleri keşfedin [resmi belgeler](https:
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Imaging .NET'te ustalaşmak için yolculuğunuza bugün başlayın ve görüntü işleme alanında yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

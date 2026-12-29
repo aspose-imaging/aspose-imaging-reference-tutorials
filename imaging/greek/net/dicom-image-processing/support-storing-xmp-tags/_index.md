@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη αποθήκευσης ετικετών XMP στο Aspose.Imaging για .NET
 
 Το Aspose.Imaging για .NET είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να εργάζεστε με διάφορες μορφές εικόνας στο περιβάλλον .NET. Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να υποστηρίξουμε την αποθήκευση ετικετών XMP (Extensible Metadata Platform) στο Aspose.Imaging για .NET. Οι ετικέτες XMP είναι απαραίτητες για την προσθήκη πληροφοριών μεταδεδομένων σε εικόνες, διευκολύνοντας την οργάνωση και τη διαχείριση των ψηφιακών σας στοιχείων. Θα αναλύσουμε τη διαδικασία σε πολλά βήματα για να σας βοηθήσουμε να κατανοήσετε πώς να το επιτύχετε αυτό.
@@ -122,12 +116,3 @@ A4: Μπορείτε να επισκεφθείτε το [Aspose.Imaging για �
 ### Ε5: Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Imaging για .NET;
 
 A5: Μπορείτε να λάβετε μια προσωρινή άδεια χρήσης για το Aspose.Imaging για .NET μεταβαίνοντας στη διεύθυνση [αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

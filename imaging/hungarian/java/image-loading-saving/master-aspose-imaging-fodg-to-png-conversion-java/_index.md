@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Aspose.Imaging Java segítségével: FODG fájlok betöltése és mentése PNG formátumban
 
 ## Bevezetés
@@ -216,11 +211,3 @@ Következő lépések:
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezen technikák elsajátításával jó úton haladsz afelé, hogy az Aspose.Imaging előnyeit kihasználd kifinomult képfeldolgozási feladatokhoz Java nyelven. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

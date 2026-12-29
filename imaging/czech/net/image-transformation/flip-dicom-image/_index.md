@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přepínání obrázků DICOM pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -107,11 +101,3 @@ A4: Ano, můžete získat bezplatnou zkušební verzi Aspose.Imaging pro .NET od
 
 ### Q5: Jaké další funkce pro manipulaci s obrázky nabízí Aspose.Imaging pro .NET?
 A5: Aspose.Imaging pro .NET nabízí širokou škálu funkcí, včetně změny velikosti, ořezávání, filtrování a mnoha dalších. Kompletní možnosti knihovny si můžete prohlédnout v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

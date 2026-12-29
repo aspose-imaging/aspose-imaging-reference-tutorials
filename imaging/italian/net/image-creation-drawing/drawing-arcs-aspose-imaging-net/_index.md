@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'arte del disegno di archi con Aspose.Imaging in .NET
 
 ## Introduzione
@@ -184,11 +179,3 @@ Man mano che acquisisci familiarità con Aspose.Imaging, valuta la possibilità 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Speriamo che questa guida ti sia d'aiuto nel tuo percorso con Aspose.Imaging per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

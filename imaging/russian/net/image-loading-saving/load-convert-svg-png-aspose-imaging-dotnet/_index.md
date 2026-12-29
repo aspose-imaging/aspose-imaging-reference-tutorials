@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективная загрузка и конвертация SVG в PNG с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -160,11 +155,3 @@ svgImage.Save(outputFilePath, pngOptions);
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Изучите эти ресурсы, чтобы углубить свои знания и использовать Aspose.Imaging для .NET в своих проектах по разработке. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมุนภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ A4: แน่นอน! Aspose.Imaging สำหรับ .NET ตอบสน�
 ### คำถามที่ 5: มีตัวเลือกการออกใบอนุญาตสำหรับ Aspose.Imaging สำหรับ .NET หรือไม่
 
 A5: ใช่ คุณสามารถสำรวจตัวเลือกการอนุญาตสิทธิ์ รวมถึงการทดลองใช้ฟรีและการซื้อบน [หน้าการซื้อ Aspose.Imaging](https://purchase.aspose.com/buy) และ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

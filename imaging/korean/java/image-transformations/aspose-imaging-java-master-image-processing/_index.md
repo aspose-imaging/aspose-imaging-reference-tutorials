@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 활용한 이미지 처리 마스터링: 배경 로드, 저장 및 제거
 
 ## 소개
@@ -220,11 +215,3 @@ Aspose.Imaging for Java는 JDK 8 이상과 호환됩니다. 개발 환경이 이
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 이 가이드를 따라 하면 Aspose.Imaging for Java의 강력한 이미지 처리 기능을 프로젝트에서 효과적으로 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

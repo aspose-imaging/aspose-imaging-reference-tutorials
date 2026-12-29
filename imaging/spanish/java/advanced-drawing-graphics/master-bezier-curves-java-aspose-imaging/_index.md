@@ -78,10 +78,6 @@ url: /es/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cambiar el color de la curva Bézier en Java con Aspose.Imaging
 
 ## Introducción
@@ -276,10 +272,3 @@ A: Verifica que tu `pom.xml` haga referencia a la versión correcta, confirma qu
 - [Aprende a crear dibujos avanzados con Aspose.Imaging para Java](/imaging/java/advanced-drawing-graphics/)
 - [Domina el dibujo de líneas en Java con Aspose.Imaging: Guía paso a paso](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Crear gráficos WMF en Java con Aspose.Imaging: Guía completa](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

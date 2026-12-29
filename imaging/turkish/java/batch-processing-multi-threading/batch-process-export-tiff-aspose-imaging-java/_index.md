@@ -65,10 +65,6 @@ url: /tr/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da TIFF sayfalarını döndürme ve Aspose ile dışa aktarma
 
 ### Giriş
@@ -242,11 +238,3 @@ C: Topluluk desteği ve resmi Aspose desteği için [support forum](https://foru
 - [Aspose.Imaging ile çok sayfalı tiff java işleme](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [Aspose.Imaging for Java ile Çok Sayfalı TIFF Çerçevelerini Bölme](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Aspose.Imaging ile Java'da Verimli TIFF Çerçeve İşleme](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /ja/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Median Filter Java – メディアンフィルタとウィーナーフィルタを適用
 
 画像処理の世界では、ノイズ除去と画像品質の向上は重要な作業です。**median filter java** を使用すれば、Aspose.Imaging for Java を使ってノイズの多い画像を効果的にクリーンアップできます。このチュートリアルでは、画像のノイズ除去のためにメディアンフィルタとウィーナーフィルタを適用する手順を説明しますので、複雑なコードを書かずにプロフェッショナルな結果を得ることができます。
@@ -129,11 +123,3 @@ A5: はい、Aspose.Imaging for Java をウェブアプリケーションに組�
 **最終更新日:** 2026-01-17  
 **テスト環境:** Aspose.Imaging for Java 24.11  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

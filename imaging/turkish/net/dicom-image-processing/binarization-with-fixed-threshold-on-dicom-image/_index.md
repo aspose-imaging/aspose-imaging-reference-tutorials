@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te DICOM Görüntüsünde Sabit Eşikli Binarizasyon
 
 Aspose.Imaging for .NET kullanarak dijital görüntü işleme dünyasına dalmaya hazır mısınız? Bu adım adım eğitimde, bir DICOM görüntüsünde sabit bir eşikle ikilileştirmenin nasıl gerçekleştirileceğini inceleyeceğiz. İkilileştirme, gri tonlamalı bir görüntüyü ikili bir görüntüye dönüştüren temel bir görüntü işleme tekniğidir ve bu da onu tıbbi görüntülemeden belge analizine kadar çeşitli uygulamalar için olmazsa olmaz bir araç haline getirir.
@@ -114,12 +108,3 @@ Kesinlikle! Aspose.Imaging genellikle tıp alanında kullanılsa da, sağlık hi
 ### S5: Aspose.Imaging for .NET'in deneme sürümü mevcut mu?
 
 Evet, Aspose.Imaging for .NET'i deneme sürümünü şu adresten indirerek deneyebilirsiniz: [Burada](https://releases.aspose.com/)Satın alma işlemi yapmadan önce özelliklerini ve işlevlerini keşfetmenize olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การประมวลผลภาพด้วย Aspose.Imaging Java: การใช้ Gauss Wiener Filter
 
 ## การแนะนำ
@@ -215,11 +210,3 @@ if (image != null) {
 - **ฟอรั่มสนับสนุน**- [ชุมชน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณปรับปรุงโครงการของคุณให้ดีขึ้นด้วยความสามารถในการประมวลผลภาพอันซับซ้อน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

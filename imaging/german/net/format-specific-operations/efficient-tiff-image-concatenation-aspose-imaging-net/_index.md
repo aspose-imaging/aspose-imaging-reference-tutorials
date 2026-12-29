@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effiziente TIFF-Bildverkettung mit Aspose.Imaging .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -239,11 +234,3 @@ Laden und verarbeiten Sie Frames selektiv und achten Sie dabei auf eine sorgfäl
 
 **3. Kann diese Methode für andere Bildformate verwendet werden?**
 Ja, Aspose.Imaging unterstützt verschiedene Formate wie JPEG, PNG, BMP usw. mit ähnlicher Funktionalität.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

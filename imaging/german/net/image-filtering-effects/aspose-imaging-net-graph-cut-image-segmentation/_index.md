@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildsegmentierung mit Aspose.Imaging .NET meistern: Ein umfassender Leitfaden zur automatischen Maskierung von Graph Cuts
 
 ## Einführung
@@ -179,11 +174,3 @@ Nächste Schritte? Experimentieren Sie mit verschiedenen Konfigurationen oder in
 - **Herunterladen**: Zugriff auf die neuesten Veröffentlichungen über [Aspose-Veröffentlichungen](https://releases.aspose.com/imaging/net/).
 - **Kauf & kostenlose Testversion**: Erwägen Sie einen Test oder Kauf über die offizielle [Aspose-Kaufseite](https://purchase.aspose.com/buy) Und [Kostenlose Testversionen](https://releases.aspose.com/imaging/net/).
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

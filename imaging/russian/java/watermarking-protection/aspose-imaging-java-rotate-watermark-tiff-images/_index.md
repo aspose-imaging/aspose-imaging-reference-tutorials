@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер-манипуляция изображениями: использование Aspose.Imaging Java для поворота и добавления водяных знаков
 
 ## Введение
@@ -261,11 +256,3 @@ A5: Рассмотрите возможность обработки больш�
 - **Форум поддержки:** [Поддержка Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Мы надеемся, что этот урок снабдил вас навыками, которые позволят вам улучшить свои задачи по обработке изображений с помощью Aspose.Imaging для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

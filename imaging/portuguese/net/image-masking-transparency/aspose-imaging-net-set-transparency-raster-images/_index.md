@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir transparência em imagens raster usando Aspose.Imaging para .NET
 
 ## Introdução
@@ -160,11 +155,3 @@ Implemente lógica em seu aplicativo que define dinamicamente `TransparentColor`
 - **Teste grátis**: [Experimente o Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Licença Temporária**: [Solicitar Licenciamento Temporário](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte de imagem Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

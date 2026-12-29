@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging .NET 的 DjVu 影像處理
 
 ## 介紹
@@ -200,11 +195,3 @@ Aspose.Imaging for .NET 可應用於多種實際場景：
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 我們希望本指南能協助您利用 Aspose.Imaging 滿足您在 .NET 中的 DjVu 映像處理需求。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

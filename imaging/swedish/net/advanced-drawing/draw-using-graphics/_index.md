@@ -10,12 +10,6 @@ url: /sv/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar grafik med Aspose.Imaging för .NET
 
 I världen av bildbehandling och manipulation är **how to draw graphics** med Aspose.Imaging för .NET en vanlig fråga bland .NET‑utvecklare. Denna handledning guidar dig genom att skapa en bitmap, ställa in bildalternativ, rensa bildytan, applicera ett linjärt gradient och rita former i C#. I slutet har du ett gediget, praktiskt exempel som du kan anpassa till dina egna projekt.
@@ -148,14 +142,6 @@ A: Aspose.Imaging för .NET erbjuder funktioner som bildskapande, redigering och
 Du har nu ett komplett, produktionsklart exempel som visar **how to draw graphics** med Aspose.Imaging för .NET. Genom att ställa in bildalternativ, rensa ytan, applicera ett linjärt gradient och rita former kan du skapa allt från enkla diagram till komplex, programatiskt genererad konst. Om du stöter på problem är Aspose‑communityt en utmärkt plats att be om hjälp.
 
 Om du stöter på problem eller har frågor, tveka inte att besöka [Aspose.Imaging support forum](https://forum.aspose.com/) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizace zpracování obrazu pomocí Aspose.Imaging pro .NET: Nastavení mezipaměti a vlastní palety GIF
 
 ## Zavedení
@@ -195,11 +190,3 @@ Prozkoumejte další funkce, které nabízí Aspose.Imaging. [oficiální dokume
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu k zvládnutí Aspose.Imaging .NET ještě dnes a odemkněte nové možnosti ve zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

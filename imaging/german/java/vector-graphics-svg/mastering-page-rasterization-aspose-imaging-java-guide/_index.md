@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Seitenrasterung mit Aspose.Imaging Java meistern: Ein vollständiger Leitfaden für mehrseitige Vektorbilder
 
 ## Einführung
@@ -213,11 +208,3 @@ Sind Sie bereit, Ihre Bildprojekte auf die nächste Stufe zu heben? Versuchen Si
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, um Aspose.Imaging Java effektiv in Ihren Projekten einzusetzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

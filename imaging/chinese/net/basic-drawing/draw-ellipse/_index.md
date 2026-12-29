@@ -14,12 +14,6 @@ Make sure to keep URLs unchanged.
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for .NET 绘制椭圆
 
 在本教程中，我们将向您展示 **如何绘制椭圆**，使用 Aspose.Imaging for .NET。Aspose.Imaging 是一个强大的库，能够在 .NET 应用程序中操作和创建各种格式的图像。我们将先介绍概念和前置条件，然后将每个示例拆分为多个步骤，以确保您能清晰理解。
@@ -166,14 +160,6 @@ Aspose.Imaging for .NET 提供了广泛的功能，包括图像创建、操作�
 ### Q5：如果遇到问题，如何获取 Aspose.Imaging for .NET 的支持？
 
 您可以在[论坛](https://forum.aspose.com/)上寻求帮助并与 Aspose 社区互动。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

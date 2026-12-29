@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Mengompres Gambar TIFF Menggunakan Aspose.Imaging .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -166,11 +161,3 @@ A5: Ya, Aspose.Imaging mendukung berbagai format termasuk JPEG, PNG, BMP, GIF, d
 - **Uji Coba Gratis**: Uji fitur dengan mengunduh dari [Rilis](https://releases.aspose.com/imaging/net/).
 - **Lisensi Sementara**: Minta lisensi sementara di [Lisensi Aspose](https://purchase.aspose.com/temporary-license/).
 - **Dukungan dan Komunitas**: Bergabunglah dalam diskusi atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

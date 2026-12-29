@@ -78,10 +78,6 @@ url: /vi/java/format-specific-operations/create-multi-page-tiff-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tệp TIFF đa trang với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -216,14 +212,6 @@ Khám phá các kịch bản nâng cao hơn tại [Aspose.Imaging Java Reference
 **Được kiểm tra với:** Aspose.Imaging 25.5 for Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -277,11 +265,3 @@ try (Image multipageImage = Image.create(images.toArray(new Image[0]), true)) {
 - [Tạo Multi-Page TIFF với nén CCITTFAX3 trong Java bằng Aspose.Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
 - [Tách các khung Multi Page TIFF với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Chuyển Multi Page TIFF sang BMP bằng Aspose.Imaging cho Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

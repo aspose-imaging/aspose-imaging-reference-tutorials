@@ -76,10 +76,6 @@ url: /vi/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ văn bản với phông chữ trong Java bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -299,12 +295,3 @@ A: Bắt đầu với bản dùng thử miễn phí từ [Temporary License](htt
 - [Mastering EMF Fonts & Text in Java with Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Java Vector Graphics and SVG Processing Tutorials for Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Java Image Processing Tutorial - Multi-Threaded Image Export with Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

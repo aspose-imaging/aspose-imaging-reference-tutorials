@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Meistern Sie das Zeichnen von Zeichenfolgen mit unterschiedlichen Ausrichtungen mit Aspose.Imaging Java
 
 ## Einführung
@@ -207,11 +202,3 @@ Sie wissen nun, wie Sie mit Aspose.Imaging für Java Zeichenketten mit unterschi
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) 
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und Ihre Fähigkeiten mit Aspose.Imaging für Java zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

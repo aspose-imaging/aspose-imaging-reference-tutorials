@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพใน .NET ด้วย Aspose.Imaging: การโหลดและการใช้การปรับให้เรียบ
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการรูปแบบภาพที่หลากหลายอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับนักพัฒนาในอุตสาหกรรมต่างๆ เช่น การออกแบบกราฟิก การจัดพิมพ์ และการพัฒนาซอฟต์แวร์ บทช่วยสอนนี้สาธิตวิธีการโหลดภาพประเภทต่างๆ และใช้เทคนิคการปรับให้เรียบโดยใช้ Aspose.Imaging สำหรับ .NET
@@ -172,11 +167,3 @@ foreach (string fileName in files)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะใช้ประโยชน์จากความสามารถของ Aspose.Imaging สำหรับ .NET ในงานประมวลผลภาพของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

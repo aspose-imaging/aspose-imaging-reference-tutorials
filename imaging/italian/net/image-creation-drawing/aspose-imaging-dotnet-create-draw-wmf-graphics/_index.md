@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la grafica WMF con Aspose.Imaging per .NET: creare e disegnare immagini vettoriali
 
 ## Introduzione
@@ -208,11 +203,3 @@ Questo tutorial ha fornito una guida completa alla creazione e alla manipolazion
 - "Grafica WMF"
 - "Aspose.Imaging per .NET"
 - "Immagini basate su vettori"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

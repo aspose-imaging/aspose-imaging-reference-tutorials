@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: تحويل الرسومات المتجهة إلى PNG باستخدام الخطوط المخصصة
 
 ## مقدمة
@@ -213,11 +208,3 @@ Aspose.Imaging لـ .NET متعدد الاستخدامات، ويتناسب مع
 
 **5. ماذا يجب أن أفعل إذا كانت ملفات PNG المصدرة تبدو ضبابية أو بها بكسلات؟**
 - زيادة إعدادات الدقة في `PngOptions` لتعزيز وضوح الصورة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

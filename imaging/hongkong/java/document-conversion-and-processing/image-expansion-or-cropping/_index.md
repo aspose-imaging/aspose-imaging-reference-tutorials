@@ -14,12 +14,6 @@ url: /zh-hant/java/document-conversion-and-processing/image-expansion-or-croppin
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 將圖像裁剪為矩形
 
 在當今快速變化的數位世界中，快速且可靠地 **how to crop image** 已成為任何基於 Java 的圖像工作流程的核心需求。無論您是為網路服務裁剪使用者上傳的照片、為電商目錄產生一致的縮圖，或是為行銷活動準備素材，Aspose.Imaging for Java 都提供乾淨且高效能的 API 來完成任務。在本教學中，我們將示範如何從圖像裁剪出矩形並擴展圖像畫布——非常適合想要精通 Java 圖像處理技術的讀者。
@@ -135,11 +129,3 @@ You’ve now learned **how to crop image** to a rectangle and even **expand imag
 **最後更新：** 2026-05-03  
 **測試環境：** Aspose.Imaging for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare, ritagliare e salvare un'immagine DICOM come BMP utilizzando Aspose.Imaging per Java
 
 ## Introduzione
@@ -223,11 +218,3 @@ In questo tutorial abbiamo illustrato come caricare, ritagliare e salvare immagi
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Con questa guida completa, ora sei pronto a implementare l'elaborazione di immagini DICOM in Java utilizzando Aspose.Imaging. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

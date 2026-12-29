@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge des images FODG avec Aspose.Imaging pour Java
 
 Si vous souhaitez exploiter la puissance d'Aspose.Imaging pour Java afin de manipuler et de convertir efficacement des images, vous êtes au bon endroit. Dans ce tutoriel complet, nous vous guiderons tout au long du processus d'utilisation d'Aspose.Imaging pour Java, des prérequis à l'importation de packages, en décomposant chaque exemple en plusieurs étapes faciles à suivre.
@@ -121,11 +115,3 @@ Aspose.Imaging pour Java prend en charge un large éventail de formats d'image, 
 ### Q5 : Aspose.Imaging pour Java est-il adapté au traitement d’images par lots ?
 
 Oui, Aspose.Imaging pour Java est parfaitement adapté au traitement d'images par lots. Vous pouvez l'utiliser pour automatiser efficacement la manipulation et la conversion de plusieurs images.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

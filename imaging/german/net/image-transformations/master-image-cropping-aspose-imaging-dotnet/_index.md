@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildzuschneiden in .NET mit Aspose.Imaging meistern
 
 ## Einführung
@@ -151,11 +146,3 @@ A5: Zu den Aufgaben gehören Größenänderung, Formatkonvertierung und erweiter
 - **Kostenlose Testversion:** Starten Sie mit einer Testversion über [Hier](https://releases.aspose.com/imaging/net/).
 - **Temporäre Lizenz:** Fordern Sie eines für erweiterte Tests an durch [dieser Link](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Treten Sie dem Community-Forum bei unter [Aspose-Unterstützung](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

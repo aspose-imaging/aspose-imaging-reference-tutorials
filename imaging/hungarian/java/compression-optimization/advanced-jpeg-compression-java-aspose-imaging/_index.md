@@ -14,11 +14,6 @@ url: /hu/java/compression-optimization/advanced-jpeg-compression-java-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az előrehaladott JPEG tömörítés elsajátítása Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -218,11 +213,3 @@ A: Használd a `LoadOptions.setBufferSizeHint`‑et egyedi puffermérettel, és 
 **Utolsó frissítés:** 2026-03-15  
 **Tesztelve:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

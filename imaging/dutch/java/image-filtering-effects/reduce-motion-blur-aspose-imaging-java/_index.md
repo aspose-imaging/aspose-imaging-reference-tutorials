@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bewegingsonscherpte in afbeeldingen verminderen met Aspose.Imaging Java
 
 ## Invoering
@@ -240,11 +235,3 @@ Voor verdere verkenning en ondersteuning kunt u de volgende bronnen raadplegen:
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/imaging/14)
 
 Deze uitgebreide gids geeft je de kennis om bewegingsonscherpte in je afbeeldingen effectief te verminderen met Aspose.Imaging voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

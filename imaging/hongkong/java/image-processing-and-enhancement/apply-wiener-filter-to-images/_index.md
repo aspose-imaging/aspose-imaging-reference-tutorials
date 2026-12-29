@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 將維納濾波器套用至影像
-
 
 在數位影像處理領域，維納濾波器是一種強大的工具，可透過降低雜訊和提高清晰度來增強影像品質。 Aspose.Imaging for Java 是一個領先的 Java 影像處理庫，它為開發人員提供了輕鬆將維納濾波器應用於影像的功能。在本逐步教學中，我們將指導您使用 Aspose.Imaging for Java 將維納濾波器套用至影像的過程。
 
@@ -113,11 +106,3 @@ A4: Aspose.Imaging for Java 的設計理念是方便初學者使用，同時為�
 ### 問題5：如何獲得 Aspose.Imaging for Java 的支援？
 
 A5：您可以在 [Aspose.Imaging for Java 論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

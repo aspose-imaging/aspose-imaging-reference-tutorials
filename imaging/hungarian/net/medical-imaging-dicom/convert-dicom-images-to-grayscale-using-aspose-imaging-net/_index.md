@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Útmutató a DICOM képek szürkeárnyalatossá konvertálásához az Aspose.Imaging .NET használatával orvosi képalkotáshoz
 
 Üdvözöljük részletes oktatóanyagunkban, amely bemutatja a DICOM képek szürkeárnyalatossá konvertálását a .NET hatékony Aspose.Imaging könyvtárának használatával. Ez az útmutató segít eligazodni az orvosi képalkotó adatokkal kapcsolatos gyakori kihívásokban, akár nagy adathalmazokat kezel, akár képfeldolgozást integrál egy egészségügyi alkalmazásba.
@@ -151,11 +146,3 @@ Fedezze fel az Aspose.Imaging további funkcióit, vagy integráljon más képfe
 - [Ingyenes próbaverzió](https://releases.aspose.com/imaging/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

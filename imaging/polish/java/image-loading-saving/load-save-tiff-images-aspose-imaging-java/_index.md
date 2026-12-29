@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i zapisywać obrazy TIFF za pomocą Aspose.Imaging Java
 
 ## Wstęp
@@ -174,11 +169,3 @@ W tym samouczku przyjrzeliśmy się, jak skutecznie ładować i zapisywać obraz
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ten samouczek wyposaży Cię w wiedzę, aby skutecznie wdrożyć przetwarzanie obrazu TIFF w Twoich aplikacjach Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

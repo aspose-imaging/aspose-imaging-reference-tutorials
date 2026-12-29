@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der automatischen Bildmaskierung mit Aspose.Imaging Java unter Verwendung der GraphCut-Methode
 
 Im heutigen digitalen Zeitalter sind Bildverarbeitung und -manipulation wesentliche Bestandteile vieler Softwareanwendungen, von Fotobearbeitungstools bis hin zu maschinellen Lernsystemen, die Objekterkennung und -segmentierung erfordern. Eine leistungsstarke Funktion von Aspose.Imaging für Java ist die automatische Bildmaskierung mit der GraphCut-Segmentierungsmethode. Dieses Tutorial führt Sie durch die Implementierung dieser Funktion und hilft Ihnen, sie nahtlos in Ihre Projekte zu integrieren.
@@ -234,11 +229,3 @@ A: Mit der kostenlosen Testversion können Sie alle Funktionen testen, die Bilde
 - **Unterstützung**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung der automatischen Bildmaskierung mit Aspose.Imaging und Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

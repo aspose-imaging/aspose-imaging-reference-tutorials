@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarização com o limiar adaptativo de Bradley em imagem DICOM no Aspose.Imaging para .NET
 
 Deseja aplicar o Limiar Adaptativo de Bradley a uma imagem DICOM usando o Aspose.Imaging for .NET? Neste tutorial abrangente, guiaremos você pelo processo passo a passo. Ao final deste guia, você será capaz de realizar a binarização em imagens DICOM com eficiência. Abordaremos tudo, desde os pré-requisitos até a importação de namespaces, e dividiremos cada exemplo em várias etapas.
@@ -32,7 +26,6 @@ Prepare a imagem DICOM que deseja binarizar. Você deve ter o caminho do arquivo
 ## Importando namespaces
 
 Nesta seção, importaremos os namespaces necessários para trabalhar com o Aspose.Imaging para .NET. Esta etapa é essencial para disponibilizar todas as funcionalidades ao seu código.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ R4: Sim, você pode acessar uma versão de teste gratuita [aqui](https://release
 ### P5: Como posso obter suporte para o Aspose.Imaging para .NET?
 
 A5: Você pode se juntar à comunidade Aspose e obter suporte de outros desenvolvedores no [Fórum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

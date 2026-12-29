@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективная обработка изображений в .NET с использованием Aspose.Imaging
 
 ## Введение
@@ -164,11 +159,3 @@ The `Save()` Метод записывает измененное изображ
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому всеобъемлющему руководству, вы будете хорошо подготовлены к решению задач обработки изображений в ваших .NET-приложениях с уверенностью и эффективностью. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

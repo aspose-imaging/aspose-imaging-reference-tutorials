@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a uložit obrázek SVG pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -193,11 +188,3 @@ Jste připraveni začít? Implementujte tyto techniky ve svém dalším projektu
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu s Aspose.Imaging ještě dnes a odemkněte nové možnosti ve zpracování obrazu pro .NET aplikace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

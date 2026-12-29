@@ -74,10 +74,6 @@ url: /zh-hant/java/advanced-drawing-graphics/master-image-manipulation-aspose-im
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose Imaging 重新調整 Java 圖像大小並讀取尺寸
 
 ## 介紹
@@ -321,11 +317,3 @@ try (RasterImage raster = (RasterImage) Image.load(dataDir + "aspose-logo.jpg"))
 - [Java 圖像處理教學：使用 Aspose.Imaging 將 JPEG 轉換為 PNG](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [掌握 Java 圖像載入：Aspose.Imaging 步驟指南](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [掌握 Java 圖像操作：Aspose.Imaging 完整指南](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

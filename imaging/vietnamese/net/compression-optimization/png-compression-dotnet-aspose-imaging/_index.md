@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa kích thước tệp PNG trong .NET bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ A5: Mặc dù rất linh hoạt, nhưng hãy luôn xem xét [tài liệu](https:
 - **Dùng thử miễn phí**: Kiểm tra Aspose.Imaging không có giới hạn bằng cách tải xuống [Dùng thử miễn phí](https://releases.aspose.com/imaging/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để đánh giá mở rộng từ [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tiếp cận cộng đồng hoặc tìm kiếm sự giúp đỡ tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

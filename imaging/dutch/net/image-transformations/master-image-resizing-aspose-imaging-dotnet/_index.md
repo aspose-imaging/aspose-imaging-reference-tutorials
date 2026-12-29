@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het aanpassen van de beeldgrootte in .NET met Aspose.Imaging: een uitgebreide handleiding
 
 ## Invoering
@@ -151,11 +146,3 @@ Overweeg als volgende stap om andere functies van Aspose.Imaging te verkennen of
 - **Steun**: https://forum.aspose.com/c/imaging/14
 
 Begin vandaag nog met het beheersen van beeldverwerking met Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

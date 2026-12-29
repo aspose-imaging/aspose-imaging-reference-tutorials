@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować i wyodrębnić dane JPEG EXIF za pomocą Aspose.Imaging Java
 
 ## Wstęp
@@ -222,11 +217,3 @@ A5: Forum społeczności Aspose jest doskonałym miejscem, aby szukać pomocy. S
 - **Bezpłatna wersja próbna**:Przetestuj funkcje Aspose.Imaging dzięki bezpłatnej wersji próbnej dostępnej pod adresem [Pobieranie Aspose](https://releases.aspose.com/imaging/java/)
 - **Licencja tymczasowa**:Złóż wniosek o przedłużony dostęp za pośrednictwem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Współpracuj ze społecznością na [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

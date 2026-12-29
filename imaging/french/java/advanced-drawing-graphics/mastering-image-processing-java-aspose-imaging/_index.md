@@ -69,10 +69,6 @@ url: /fr/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger une image Java avec Aspose.Imaging – guide avancé
 
 ## Introduction
@@ -252,12 +248,3 @@ R : Oublier de fermer les flux d’image, ignorer les particularités propres 
 - [Traitement d'images efficace en Java avec Aspose.Imaging : charger, filtrer, enregistrer](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Optimisation d'images Java avec Aspose.Imaging : charger, redimensionner, mettre en cache, enregistrer](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Manipulation avancée d'images Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

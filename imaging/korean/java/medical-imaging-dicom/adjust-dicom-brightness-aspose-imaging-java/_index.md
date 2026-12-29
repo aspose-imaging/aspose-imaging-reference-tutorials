@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이미지 처리 마스터하기: Aspose.Imaging for Java를 사용하여 DICOM 밝기 조정
 
 ## 소개
@@ -186,11 +181,3 @@ Aspose.Imaging for Java를 사용하여 DICOM 이미지의 밝기를 조정하�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java의 힘을 활용해 이미지 처리 작업을 쉽고 정확하게 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

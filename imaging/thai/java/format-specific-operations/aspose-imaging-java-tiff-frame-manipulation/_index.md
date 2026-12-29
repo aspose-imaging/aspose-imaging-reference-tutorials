@@ -64,10 +64,6 @@ url: /th/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการจัดการเฟรมภาพ TIFF ด้วย Aspose.Imaging Java
 
 ## บทนำ
@@ -268,10 +264,3 @@ A: Aspose.Imaging สามารถสตรีมได้สูงสุด 1
 - [แปลง Multi-Frame TIFF เป็น JPEG ด้วย Aspose.Imaging สำหรับ Java - คู่มือครบถ้วน](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [แยกเฟรม Multi Page TIFF ด้วย Aspose.Imaging สำหรับ Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [ประมวลผล multi frame tiff ใน Java ด้วย Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

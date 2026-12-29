@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí umění kreslení oblouků s Aspose.Imaging v .NET
 
 ## Zavedení
@@ -184,11 +179,3 @@ Jakmile se s Aspose.Imaging seznámíte, zvažte prozkoumání dalších funkcí
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Doufáme, že vám tento průvodce pomůže na vaší cestě s Aspose.Imaging pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να συμπιέσετε εικόνες TIFF χρησιμοποιώντας το Aspose.Imaging .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -166,11 +161,3 @@ A5: Ναι, το Aspose.Imaging υποστηρίζει ένα ευρύ φάσμ�
 - **Δωρεάν δοκιμή**: Δοκιμάστε τις λειτουργίες κατεβάζοντάς τες από [Κυκλοφορίες](https://releases.aspose.com/imaging/net/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια στο [Άδειες χρήσης Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη και Κοινότητα**: Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

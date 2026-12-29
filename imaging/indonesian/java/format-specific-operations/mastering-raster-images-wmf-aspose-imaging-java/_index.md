@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Aspose.Imaging Java: Memuat dan Menggambar Gambar Raster di WMF
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memuat dan menggambar
 - **Forum Dukungan:** https://forum.aspose.com/c/imaging/14
 
 Dengan memanfaatkan Aspose.Imaging untuk Java, Anda dapat menyempurnakan aplikasi Anda dengan kemampuan pemrosesan gambar tingkat lanjut. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

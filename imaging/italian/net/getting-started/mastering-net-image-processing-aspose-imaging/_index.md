@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini .NET: caricamento e recupero delle date di modifica con Aspose.Imaging
 
 ## Introduzione
@@ -136,11 +131,3 @@ A: Aspose.Imaging supporta operazioni batch tramite cicli e parallelismo delle a
 - **Forum di supporto**: [Fai domande qui](https://forum.aspose.com/c/imaging/14)
 
 Inizia subito a utilizzare Aspose.Imaging per potenziare le tue applicazioni .NET con potenti funzionalità di elaborazione delle immagini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /zh-hant/java/animation-multi-frame-images/gif-manipulation-java-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通使用 Aspose.Imaging Java 操作 GIF：完整指南
 
 ## 簡介
@@ -239,10 +235,6 @@ image.save("YOUR_OUTPUT_DIRECTORY/output.gif", new GifOptions() {
 </dependency>
 ```
 
-
-
-
-
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 ```
@@ -252,11 +244,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [從框格建立 GIF Aspose Imaging Java](/imaging/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging-java/)
 - [Aspose Imaging Java 動態 PNG 指南](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)
 - [將 GIF 轉換為 TIFF 框格 Aspose Imaging Java](/imaging/java/format-specific-operations/convert-gif-to-tiff-frames-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

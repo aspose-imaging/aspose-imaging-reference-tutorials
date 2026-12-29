@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM इमेज डिथरिंग को Aspose.Imaging के साथ .NET के लिए आसान बनाया गया
 
 डिथरिंग एक मौलिक इमेज प्रोसेसिंग तकनीक है जिसका उपयोग दृश्य गुणवत्ता को बनाए रखते हुए किसी छवि में रंगों की संख्या को कम करने के लिए किया जाता है। इस चरण-दर-चरण मार्गदर्शिका में, हम यह पता लगाएंगे कि .NET के लिए Aspose.Imaging का उपयोग करके DICOM छवि पर डिथरिंग कैसे करें। यह शक्तिशाली लाइब्रेरी छवि हेरफेर और प्रसंस्करण के लिए कई प्रकार की सुविधाएँ प्रदान करती है, जो इसे मेडिकल छवियों के साथ काम करने वाले डेवलपर्स के लिए एक उत्कृष्ट विकल्प बनाती है। 
@@ -100,11 +94,3 @@ A4: .NET के लिए Aspose.Imaging के कुछ विकल्पो�
 ### प्रश्न 5: मैं Aspose.Imaging for .NET के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 
 A5: आप यहाँ सहायता और समर्थन पा सकते हैं [Aspose.Imaging फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

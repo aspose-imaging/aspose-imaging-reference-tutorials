@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí průhlednosti obrázků: Implementace Aspose.Imaging v Javě pro zobrazení neprůhlednosti PNG
 
 ## Zavedení
@@ -180,11 +175,3 @@ Jste připraveni prozkoumat dále? Zkuste implementovat toto řešení a uvidít
 - **Podpora**Zapojte se do diskusí a ptejte se na [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
 
 S tímto komplexním průvodcem jste nyní připraveni zvládnout průhlednost obrázků v Javě pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

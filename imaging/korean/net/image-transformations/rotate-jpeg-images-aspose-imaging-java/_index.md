@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Imaging을 사용하여 JPEG 이미지 회전: 단계별 가이드
 
 ## 소개
@@ -177,11 +172,3 @@ Java에서 Aspose.Imaging을 사용할 때 성능을 최적화하려면:
 - **Aspose.Imaging 다운로드**: [출시 페이지](https://releases.aspose.com/imaging/net/)
 - **라이선스 옵션 구매**: [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: 체험판 옵션을 확인하세요 [다운로드 섹션](https://releases.aspose.com/imaging/net/) 또는 다음을 통해 임시 라이센스를 취득합니다. [라이센스 요청 양식](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # العنوان: إتقان Aspose.Imaging Java: تحميل ورسم الصور النقطية على WMF
 
 ## مقدمة
@@ -162,11 +157,3 @@ try (WmfImage resultImage = graphics.endRecording()) {
 - **منتدى الدعم:** https://forum.aspose.com/c/imaging/14
 
 باستخدام Aspose.Imaging لجافا، يمكنك تحسين تطبيقاتك بإمكانيات معالجة صور متقدمة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

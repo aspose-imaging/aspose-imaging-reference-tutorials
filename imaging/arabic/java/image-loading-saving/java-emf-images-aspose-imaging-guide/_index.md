@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لتحميل صور EMF وقصها وحفظها في Java باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -182,11 +177,3 @@ A4: قم بتنفيذ ميزة المعاينة عن طريق عرض الصور�
 - **يدعم**: [منتدى المجتمع](https://forum.aspose.com/c/imaging/14)
 
 بالاستفادة من هذه الموارد، يمكنك استكشاف إمكانيات Aspose.Imaging بشكل أكبر ومعالجة أي تحديات قد تواجهها أثناء التنفيذ. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

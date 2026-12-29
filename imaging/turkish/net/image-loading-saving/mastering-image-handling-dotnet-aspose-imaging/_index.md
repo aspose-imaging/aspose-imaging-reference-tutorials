@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile .NET'te Görüntü İşlemede Ustalaşma: PNG Dosyalarını Yükleme ve Kaydetme
 
 ## giriiş
@@ -97,11 +92,3 @@ PNG resminizi kaydetmek istediğiniz dosya yolunu ayarlayın. `"YOUR_OUTPUT_DIRE
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

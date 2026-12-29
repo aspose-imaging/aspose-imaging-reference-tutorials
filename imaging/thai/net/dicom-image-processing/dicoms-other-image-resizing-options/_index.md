@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกปรับขนาดภาพอื่นๆ ของ DICOM ใน Aspose.Imaging สำหรับ .NET
 
 คุณกำลังมองหาวิธีทำงานกับภาพ DICOM (การสร้างภาพดิจิทัลและการสื่อสารทางการแพทย์) ในแอปพลิเคชัน .NET ของคุณหรือไม่ Aspose.Imaging สำหรับ .NET มอบชุดเครื่องมืออันทรงพลังสำหรับจัดการภาพ DICOM อย่างมีประสิทธิภาพ ในบทช่วยสอนนี้ เราจะเจาะลึก "ตัวเลือกการปรับขนาดภาพอื่นๆ ของ DICOM" โดยใช้ Aspose.Imaging สำหรับ .NET เราจะครอบคลุมข้อกำหนดเบื้องต้น นำเข้าเนมสเปซ และให้คำแนะนำทีละขั้นตอนเพื่อช่วยให้คุณเข้าใจและนำการปรับขนาดภาพ DICOM ไปใช้งานได้อย่างมีประสิทธิภาพ
@@ -115,11 +109,3 @@ A4: ใช่ Aspose.Imaging สำหรับ .NET มักใช้ในแ
 ### คำถามที่ 5: ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Imaging สำหรับ .NET ได้หรือไม่
 ว
 A5: ใช่ คุณสามารถขอใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์ในการทดสอบและประเมินผลได้ เยี่ยมชม [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/) สำหรับข้อมูลเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

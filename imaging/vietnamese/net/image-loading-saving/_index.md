@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tải và lưu hình ảnh .NET cho Aspose.Imaging
 
 Nắm vững các thao tác tệp hình ảnh với hướng dẫn chi tiết về Aspose.Imaging .NET của chúng tôi. Các hướng dẫn từng bước này trình bày cách tải hình ảnh từ nhiều nguồn khác nhau, lưu ở nhiều định dạng khác nhau, xử lý luồng hình ảnh và triển khai quy trình xử lý tệp hiệu quả. Mỗi hướng dẫn bao gồm các ví dụ mã C# đang hoạt động, ghi chú triển khai và các biện pháp thực hành tốt nhất để giúp bạn xây dựng các ứng dụng quản lý tệp hình ảnh hiệu quả với mã sạch, dễ bảo trì.
@@ -105,11 +100,3 @@ Tìm hiểu cách lưu ảnh TIFF nhiều khung hình hiệu quả dưới dạn
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

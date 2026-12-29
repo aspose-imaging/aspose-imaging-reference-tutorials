@@ -15,12 +15,6 @@ url: /cs/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak oříznout obrázek na obdélník pomocí Aspose.Imaging pro Java
 
 V dnešním rychle se rozvíjejícím digitálním světě je **jak oříznout obrázek** rychle a spolehlivě základní požadavek pro jakýkoli workflow zpracování obrázků v Javě. Ať už ořezáváte uživatelsky nahrané fotografie pro webovou službu, generujete konzistentní miniatury pro e‑commerce katalog, nebo připravujete materiály pro marketingovou kampaň, Aspose.Imaging pro Java poskytuje čisté, výkonné API, které úkol zvládne. V tomto tutoriálu si projdeme oříznutí obdélníku z obrázku a rozšíření plátna – ideální pro každého, kdo chce ovládnout techniky zpracování obrázků v Javě.
@@ -136,11 +130,3 @@ Nyní jste se naučili **jak oříznout obrázek** na obdélník a dokonce **roz
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

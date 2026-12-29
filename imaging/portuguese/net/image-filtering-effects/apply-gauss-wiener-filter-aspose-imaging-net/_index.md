@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como aplicar o filtro Gauss Wiener em imagens coloridas usando Aspose.Imaging .NET
 
 ## Introdução
@@ -161,11 +156,3 @@ R: Uma licença de teste permite acesso total para testes, mas pode impor marcas
 - **Fórum de suporte:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Explore estes recursos para aprofundar seu conhecimento e aprimorar seus projetos de processamento de imagens. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل الصور وحفظها باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -198,11 +193,3 @@ public class ImageHandler {
 - **منتدى الدعم:** احصل على المساعدة وشارك الأفكار حول [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14).
 
 باتباع هذا البرنامج التعليمي، اكتسبت مهارات قيّمة في معالجة الصور باستخدام Aspose.Imaging لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

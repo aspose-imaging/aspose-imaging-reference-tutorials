@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا: تحميل الصور وحفظها بتنسيق PDF باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -163,11 +158,3 @@ A3: استخدم كتل try-catch حول الكود الخاص بك لإدارة
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 استمتع بقوة Aspose.Imaging Java لتعزيز قدرات معالجة الصور لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

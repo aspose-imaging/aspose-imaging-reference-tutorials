@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar diretórios de fontes personalizados e processamento de imagens com Aspose.Imaging para .NET
 
 ## Introdução
@@ -163,11 +158,3 @@ Agora você já explorou como aproveitar o Aspose.Imaging for .NET para definir 
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que este tutorial tenha lhe fornecido insights valiosos sobre como usar o Aspose.Imaging para .NET de forma eficaz. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

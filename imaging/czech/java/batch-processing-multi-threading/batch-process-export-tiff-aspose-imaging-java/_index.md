@@ -65,10 +65,6 @@ url: /cs/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak otočit stránky TIFF v Javě a exportovat pomocí Aspose
 
 ### Úvod
@@ -240,12 +236,3 @@ A: Navštivte [support forum](https://forum.aspose.com/c/imaging/14) pro komunit
 - [Zpracování více‑stránkového TIFF v Javě s Aspose.Imaging](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [Rozdělení rámců více‑stránkového TIFF s Aspose.Imaging pro Javu](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Efektivní zpracování rámců TIFF v Javě s Aspose.Imaging](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

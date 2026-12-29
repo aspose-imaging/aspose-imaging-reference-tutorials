@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý siêu dữ liệu DICOM trong Java với Aspose.Imaging
 
 Trong bối cảnh chăm sóc sức khỏe kỹ thuật số ngày nay, việc quản lý hình ảnh y tế hiệu quả là rất quan trọng. Với việc sử dụng ngày càng nhiều các tệp DICOM (Hình ảnh kỹ thuật số và Truyền thông trong Y học), các nhà phát triển cần các giải pháp mạnh mẽ để xử lý các hình ảnh này một cách hiệu quả—đặc biệt là khi nói đến việc bảo quản hoặc thao tác siêu dữ liệu. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Imaging for Java để quản lý siêu dữ liệu DICOM một cách dễ dàng.
@@ -184,11 +179,3 @@ Quản lý siêu dữ liệu DICOM bằng Aspose.Imaging for Java là một kh�
 - **Giấy phép tạm thời**: Lấy một cái để thử nghiệm thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu quản lý siêu dữ liệu DICOM hiệu quả với Aspose.Imaging for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,11 +9,6 @@ url: /es/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo usar multihilos con Aspose.Imaging en .NET: Procesamiento por lotes y tutoriales de multihilo
 
 En esta guía, descubrirás **cómo usar multihilos con Aspose.Imaging en .NET** para acelerar los flujos de trabajo por lotes de imágenes, reducir la presión de memoria y aprovechar al máximo los procesadores modernos de múltiples núcleos. Repasaremos los conceptos clave, te mostraremos por qué el procesamiento de imágenes multihilo es importante y te señalaremos tutoriales listos para usar que demuestran la técnica en proyectos reales.
@@ -74,11 +69,3 @@ A: La licencia temporal no impone límites funcionales al multihilo; solo restri
 **Última actualización:** 2026-02-12  
 **Probado con:** Aspose.Imaging 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

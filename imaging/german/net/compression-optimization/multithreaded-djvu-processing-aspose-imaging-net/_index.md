@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Multithread-DJVU-Bildverarbeitung mit Aspose.Imaging .NET
 
 ## Einführung
@@ -192,11 +187,3 @@ Durch die Implementierung der Multithread-DJVU-Verarbeitung mit Aspose.Imaging .
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) 
 
 Begeben Sie sich mit Aspose.Imaging auf Ihre Reise zur effizienten Bildverarbeitung und schöpfen Sie das volle Potenzial der Multithread-DJVU-Bildverarbeitung in .NET aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

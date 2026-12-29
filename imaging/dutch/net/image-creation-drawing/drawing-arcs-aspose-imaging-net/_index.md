@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De kunst van het tekenen van bogen met Aspose.Imaging in .NET onder de knie krijgen
 
 ## Invoering
@@ -184,11 +179,3 @@ Naarmate u meer vertrouwd raakt met Aspose.Imaging, kunt u overwegen om andere f
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 We hopen dat deze gids je helpt bij je reis met Aspose.Imaging voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

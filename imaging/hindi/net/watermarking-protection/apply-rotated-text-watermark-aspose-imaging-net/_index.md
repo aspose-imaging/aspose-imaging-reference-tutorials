@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके .NET में रोटेटेड टेक्स्ट वॉटरमार्क कैसे लागू करें
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.Imaging का उपयोग करते समय इष्टतम 
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 इन चरणों को लागू करने का प्रयास करें और देखें कि कैसे Aspose.Imaging आपके छवि प्रसंस्करण कार्यों को सुव्यवस्थित कर सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

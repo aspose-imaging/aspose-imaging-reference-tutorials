@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 進行影像合成
-
 
 您準備好踏上創意之旅，掌握影像合成的藝術了嗎？本文將深入探討圖像合成教程，重點介紹如何在 Aspose.Imaging for .NET 中組合圖像。學習本指南後，您將掌握像專業人士一樣進行影像合成的知識和技能。
 
@@ -57,11 +50,3 @@ Aspose.Imaging for .NET 是一款功能強大的工具，可協助開發人員�
 ## 結論
 
 影像合成是一項引人入勝且極具價值的技能，Aspose.Imaging for .NET 簡化了這項流程，讓初學者和專業人士都能輕鬆上手。立即開啟您的影像合成大師之旅，見證您的創意專案栩栩如生。無論您從事的是網頁設計、數位藝術還是攝影，Aspose.Imaging 都能為您帶來無限可能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

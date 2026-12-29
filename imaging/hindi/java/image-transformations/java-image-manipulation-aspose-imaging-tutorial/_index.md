@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा में छवि हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -216,11 +211,3 @@ Aspose.Imaging द्वारा समर्थित विभिन्न �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java के साथ अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में छवि हेरफेर की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

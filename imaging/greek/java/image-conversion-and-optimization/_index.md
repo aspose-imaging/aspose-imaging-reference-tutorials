@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή και Βελτιστοποίηση Εικόνας
-
 
 # Εισαγωγή
 
@@ -94,11 +87,3 @@
 Μάθετε πώς να μετατρέπετε εικόνες raster σε μορφή TIFF σε Java χρησιμοποιώντας το Aspose.Imaging για Java. Ένας ολοκληρωμένος οδηγός για τον χειρισμό εικόνων.
 ### [Διαχωρισμός πλαισίου εικόνας TIFF](./tiff-image-frame-splitting/)
 Μάθετε πώς να διαχωρίζετε καρέ εικόνας TIFF χρησιμοποιώντας το Aspose.Imaging για Java. Οδηγός βήμα προς βήμα με προαπαιτούμενα, παράδειγμα κώδικα και συχνές ερωτήσεις για προγραμματιστές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

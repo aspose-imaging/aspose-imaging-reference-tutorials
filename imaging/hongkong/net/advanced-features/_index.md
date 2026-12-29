@@ -8,12 +8,6 @@ url: /zh-hant/net/advanced-features/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Imaging for .NET 中的 Coreldraw 檔案支援
 
 Aspose.Imaging for .NET 是一款功能強大的工具，為您的 .NET 應用程式帶來 **coreldraw file support** 以及先進的影像處理功能。本文將探討一系列進階功能教學，示範如何發揮此多功能函式庫的全部潛力，從處理特殊格式到優化影像大小。
@@ -88,11 +82,3 @@ A: 使用 Aspose.Imaging 提供的 `Resize`、`Compress` 與 `Crop` 操作，以
 
 ### [在 Aspose.Imaging for .NET 中的 BMP RLE4](./bmp-rle4/)
 了解如何在 Aspose.Imaging for .NET 中套用 BMP RLE4 壓縮。減少 BMP 影像大小且不失品質。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

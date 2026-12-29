@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握 DICOM 影像調整大小
 
 您是否正在為在 Java 應用程式中按比例調整 DICOM 影像大小而苦惱？您並不孤單。許多開發人員在處理 DICOM 等醫學影像檔案時面臨挑戰，因為它們格式特殊且需要精確處理。在本指南中，我們將探討如何使用 Aspose.Imaging for Java 有效地調整 DICOM 影像大小，並專注於按比例調整高度，同時保持影像完整性。
@@ -207,11 +202,3 @@ public class FeatureResizeHeightProportional {
 - **支援**：https://forum.aspose.com/c/imaging/14
 
 利用這些資源，您可以加深理解，並在 Java 應用程式中有效地實作 Aspose.Imaging。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

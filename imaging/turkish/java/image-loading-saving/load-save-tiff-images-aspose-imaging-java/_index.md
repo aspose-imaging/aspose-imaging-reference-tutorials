@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak TIFF Görüntüleri Nasıl Yüklenir ve Kaydedilir
 
 ## giriiş
@@ -174,11 +169,3 @@ Bu eğitimde, Java için Aspose.Imaging kullanarak TIFF görüntülerini etkili 
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu eğitim size Java uygulamalarınızda TIFF görüntü işlemeyi verimli bir şekilde uygulamak için gereken bilgiyi sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

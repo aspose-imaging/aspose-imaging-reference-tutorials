@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lật ảnh DICOM bằng Aspose.Imaging cho .NET trong ứng dụng hình ảnh y tế
 
 ## Giới thiệu
@@ -87,11 +82,3 @@ Mở tệp DICOM bằng cách sử dụng `FileStream` từ thư mục bạn ch�
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

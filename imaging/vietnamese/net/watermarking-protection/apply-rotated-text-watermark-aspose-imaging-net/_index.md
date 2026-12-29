@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách áp dụng hình mờ văn bản xoay trong .NET bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Bạn đã học thành công cách áp dụng hình mờ văn bản xoay vào h
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hãy thử thực hiện các bước này và xem Aspose.Imaging có thể hợp lý hóa các tác vụ xử lý hình ảnh của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

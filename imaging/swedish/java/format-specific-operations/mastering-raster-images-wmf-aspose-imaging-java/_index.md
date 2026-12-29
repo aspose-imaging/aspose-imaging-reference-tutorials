@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Mastering Aspose.Imaging Java: Ladda och rita rasterbilder på WMF
 
 ## Introduktion
@@ -162,11 +157,3 @@ Genom att följa den här handledningen har du lärt dig hur du laddar och ritar
 - **Supportforum:** https://forum.aspose.com/c/imaging/14
 
 Genom att använda Aspose.Imaging för Java kan du förbättra dina applikationer med avancerade bildbehandlingsfunktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

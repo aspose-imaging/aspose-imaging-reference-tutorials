@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 WebP 이미지를 만들고 저장하는 방법
 
 ## 소개
@@ -191,11 +186,3 @@ Aspose.Imaging .NET을 사용할 때 다음 팁을 고려하세요.
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 지금 Aspose.Imaging과 함께 여정을 시작하고 .NET에서 이미지 처리의 모든 잠재력을 활용해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

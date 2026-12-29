@@ -62,11 +62,6 @@ url: /sv/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man exporterar DjVu till gråskala PNG med Aspose.Imaging för Java
 
 ## Introduktion
@@ -274,17 +269,8 @@ Utforska dessa resurser för att fördjupa din förståelse och behärskning av 
 **Testad med:** Aspose.Imaging for Java 25.5  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Effektiv PNG‑bildbehandling med Aspose.Imaging för Java – steg‑för‑steg‑guide](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Gråskalakonvertering av bilder i Java med Aspose.Imaging: En omfattande guide](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
 - [Effektiv bildkonvertering i Java med Aspose.Imaging: En komplett guide](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

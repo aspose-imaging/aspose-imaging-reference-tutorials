@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimaliseer beeldverwerking met Aspose.Imaging voor .NET: cache-instellingen en aangepaste GIF-paletten
 
 ## Invoering
@@ -195,11 +190,3 @@ Ontdek meer functies die Aspose.Imaging biedt in hun [officiële documentatie](h
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het beheersen van Aspose.Imaging .NET en ontdek nieuwe mogelijkheden op het gebied van beeldverwerking!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

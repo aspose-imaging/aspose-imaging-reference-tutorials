@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java をマスターする: DNG イメージの読み込みと変換
 
 ## 導入
@@ -192,11 +187,3 @@ Aspose.Imaging はメタデータの読み取りと書き込みをサポート�
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Aspose.Imaging for Java を使い始め、アプリケーションでの画像処理の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

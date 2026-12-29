@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握图像处理：加载和抖动光栅图像
 
 ## 介绍
@@ -195,11 +190,3 @@ Aspose.Imaging 的功能远不止于基本任务。以下是一些实际应用�
 - **免费试用**：开始免费试用，探索功能 [Aspose 下载](https://releases。aspose.com/imaging/java/).
 - **临时执照**：申请延长测试的临时许可证 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入社区并寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

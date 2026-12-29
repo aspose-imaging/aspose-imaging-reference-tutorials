@@ -12,11 +12,6 @@ keywords:
 - format conversion & export
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Conversion: Using Aspose.Imaging Java to Convert WebP to GIF
 
 ## Introduction
@@ -229,11 +224,3 @@ A: Yes, the library can handle animated WebP and convert each frame to an animat
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

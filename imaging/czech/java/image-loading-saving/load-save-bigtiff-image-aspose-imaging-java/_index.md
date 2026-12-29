@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a uložit obrázek BigTIFF pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -193,11 +188,3 @@ Chcete-li dále rozšířit své možnosti, prozkoumejte další funkce Aspose.I
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti o Aspose.Imaging pro Javu, abyste byli připraveni zvládnout veškeré potřeby zpracování obrázků BigTIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

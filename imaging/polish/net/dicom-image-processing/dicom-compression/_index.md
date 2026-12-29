@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompresja DICOM w Aspose.Imaging dla .NET
 
 W świecie obrazowania medycznego standard DICOM (Digital Imaging and Communications in Medicine) jest najważniejszy w przechowywaniu i udostępnianiu obrazów medycznych. Aspose.Imaging for .NET, potężna biblioteka .NET, zapewnia kompleksowe wsparcie dla pracy z obrazami DICOM. Ten samouczek przeprowadzi Cię przez proces kompresji DICOM przy użyciu Aspose.Imaging for .NET. Podzielimy każdy krok i wyjaśnimy proces szczegółowo.
@@ -159,11 +153,3 @@ A4: Możesz odwiedzić [Fora Aspose.Imaging](https://forum.aspose.com/) aby uzys
 ### P5: Czy jest dostępna wersja próbna Aspose.Imaging dla platformy .NET umożliwiająca testowanie?
 
 A5: Tak, możesz uzyskać [bezpłatna licencja próbna](https://releases.aspose.com/) aby przetestować Aspose.Imaging dla .NET przed dokonaniem zakupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

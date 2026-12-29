@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar la extracción y creación de rutas TIFF con .NET mediante Aspose.Imaging
 
 ## Introducción
@@ -214,11 +209,3 @@ Ya domina la extracción y creación de trazados de recorte en imágenes TIFF co
 - **Descargar:** [Lanzamientos de Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Compra:** [Comprar Aspose.Total](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Pruebe Aspose.Imaging para .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

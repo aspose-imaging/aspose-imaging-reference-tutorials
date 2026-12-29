@@ -80,10 +80,6 @@ url: /ru/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить разрешение PNG в Java с Aspose.Imaging
 
 ## Введение
@@ -308,10 +304,3 @@ Aspose.Imaging поддерживает **более 70 форматов изо�
 - [Освойте непрозрачность PNG в Java с библиотекой Aspose.Imaging](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [Разрешение изображений Java – Управление выравниванием разрешения изображений с Aspose.Imaging для Java](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Освойте загрузку изображений в Java с Aspose.Imaging: пошаговое руководство](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

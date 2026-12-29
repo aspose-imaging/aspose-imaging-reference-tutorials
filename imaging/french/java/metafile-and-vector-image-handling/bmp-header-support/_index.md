@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge des en-têtes BMP avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -107,11 +101,3 @@ A4 : Aspose.Imaging prend en charge divers formats d'image, notamment JPEG, TIF
 ### Q5 : Comment obtenir une licence temporaire pour Aspose.Imaging ?
 
 A5 : Vous pouvez obtenir une licence temporaire à des fins de test et de développement auprès de [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

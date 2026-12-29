@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thay đổi kích thước DICOM thành BMP bằng Aspose.Imaging .NET cho hình ảnh y tế
 
 ## Giới thiệu
@@ -150,11 +145,3 @@ Có, nhưng bạn sẽ cần giấy phép hợp lệ cho môi trường sản xu
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để thử nghiệm mở rộng.
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao kỹ năng sử dụng Aspose.Imaging .NET hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

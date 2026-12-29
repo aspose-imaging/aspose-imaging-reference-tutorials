@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงภาพให้มีสีสันด้วย Wiener Filter ด้วย Aspose.Imaging สำหรับ Java
 
 หากคุณต้องการปรับปรุงคุณภาพของภาพสีและลดสัญญาณรบกวน Aspose.Imaging สำหรับ Java จะช่วยคุณได้ ในบทช่วยสอนแบบทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการใช้ฟิลเตอร์ Wiener กับภาพสี การฟิลเตอร์ Wiener เป็นเทคนิคที่มีประสิทธิภาพซึ่งสามารถปรับปรุงคุณภาพของภาพได้อย่างมาก มาเริ่มกันเลย!
@@ -111,11 +105,3 @@ A4: หากคุณมีคำถามหรือพบปัญหาข�
 ### คำถามที่ 5: ฉันสามารถใช้ Aspose.Imaging เพื่อวัตถุประสงค์เชิงพาณิชย์ได้หรือไม่
 
 A5: ใช่ คุณสามารถใช้ Aspose.Imaging สำหรับ Java สำหรับโปรเจ็กต์เชิงพาณิชย์ได้ หากต้องการรับใบอนุญาต คุณสามารถเยี่ยมชม [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

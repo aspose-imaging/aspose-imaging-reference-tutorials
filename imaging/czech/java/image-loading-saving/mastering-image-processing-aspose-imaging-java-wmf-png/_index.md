@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu s Aspose.Imaging v Javě: Načtení a převod WMF do PNG
 
 ## Zavedení
@@ -192,11 +187,3 @@ A5: Využijte různé metody poskytované službou Aspose.Imaging k provedení t
 - **Podpora**V případě dotazů nebo potřeby pomoci navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14).
 
 Vydejte se na svou cestu zpracování obrazu ještě dnes a odemkněte plný potenciál Aspose.Imaging v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

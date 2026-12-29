@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldmanipulatie in Java onder de knie krijgen met Aspose.Imaging
 
 **Invoering**
@@ -210,11 +205,3 @@ Gefeliciteerd! Je hebt geleerd hoe je afbeeldingen kunt laden, bewerken en opsla
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het implementeren van deze krachtige beeldmanipulatietechnieken in uw Java-projecten met Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

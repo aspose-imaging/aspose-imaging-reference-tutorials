@@ -10,12 +10,6 @@ url: /hu/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzuk az Otsu küszöb binarizációt az Aspose.Imaging for Java-val
 
 Ha **Otsu küszöböt** kell alkalmazni egy képre egy Java projektben, jó helyen jársz. Ebben az útmutatóban végigvezetünk a teljes munkafolyamaton – a kép betöltésén, gyors eléréshez történő gyorsítótárazásán, az optimális küszöb automatikus meghatározásán, és végül a binarizált kimenet mentésén. A végére egy készen‑használható kódrészletet kapsz, amely zökkenőmentesen illeszkedik bármely Java‑alapú képfeldolgozó csővezetékhez.
@@ -117,11 +111,3 @@ A: Természetesen. Alkalmazzon szűrőket (pl. `filterGaussianBlur`) a `binarize
 **Utolsó frissítés:** 2026-01-17  
 **Tesztelve a következővel:** Aspose.Imaging for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

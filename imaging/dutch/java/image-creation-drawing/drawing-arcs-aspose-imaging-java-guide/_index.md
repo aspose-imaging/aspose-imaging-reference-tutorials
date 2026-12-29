@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak verbluffende bitmapafbeeldingen met Aspose.Imaging Java: bogen tekenen is eenvoudig gemaakt
 
 ## Invoering
@@ -195,11 +190,3 @@ Ontdek de Graphics-klasse in de API-documentatie. Deze biedt methoden om verschi
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Verken deze bronnen om je kennis te verdiepen en de mogelijkheden van Aspose.Imaging Java in je projecten uit te breiden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

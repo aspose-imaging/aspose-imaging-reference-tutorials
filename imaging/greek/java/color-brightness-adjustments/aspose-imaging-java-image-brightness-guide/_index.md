@@ -45,10 +45,6 @@ url: /el/java/color-brightness-adjustments/aspose-imaging-java-image-brightness-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ρυθμίσετε τη φωτεινότητα με Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -264,11 +260,3 @@ void saveAsTiff(RasterImage rasterImage) {
 - [Αποτελεσματική Φόρτωση & Αποθήκευση TIFF Εικόνων σε Java με Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [Επεξεργασία Εικόνας Java με Aspose.Imaging: Φόρτωση, Βελτίωση & Αποθήκευση Εικόνων](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Επεξεργασία Εικόνας Java με Aspose.Imaging: Φόρτωση, Κρυφή Μνήμη και Περικοπή](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

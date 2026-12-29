@@ -78,10 +78,6 @@ url: /id/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat multi page tiff dan animated gif java – Panduan animasi Aspose.Imaging
 
 Jika Anda ingin **create animated GIF Java** proyek—atau perlu **create multi page tiff** file untuk pelaporan, pengarsipan, atau pemrosesan gambar batch—panduan ini mencakup semuanya. Kami akan menjelaskan konsep penting, menjelaskan mengapa Aspose.Imaging adalah perpustakaan pilihan untuk animasi Java dan penanganan gambar multi‑frame, serta mengarahkan Anda ke tutorial praktis yang menunjukkan segala hal mulai dari kontrol frame GIF hingga pembuatan multi‑page TIFF.
@@ -148,13 +144,13 @@ Jika Anda bertanya-tanya bagaimana cara membuat animasi GIF dari awal, ikuti pro
 5. **Save** animasi ke disk atau output stream.
 
 ## Sumber daya tambahan
-- [Pengeditan GIF lanjutan di java dengan Aspose.Imaging: kontrol frame dan loop]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [Konversi TIFF ke Frame BMP Menggunakan Aspose.Imaging di Java]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Buat Animated GIF dari Frame dengan Aspose.Imaging untuk Java (Tutorial)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Buat animated PNG di java dengan Aspose.Imaging: panduan komprehensif]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Buat Multi‑Page TIFF dengan Aspose.Imaging untuk Java: Panduan Lengkap]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Membuat animated PNG di java dengan Aspose.Imaging: panduan pengembang]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Pemrosesan Multi‑frame TIFF Efisien di Java dengan Aspose.Imaging]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Pengeditan GIF lanjutan di java dengan Aspose.Imaging: kontrol frame dan loop](./gif-manipulation-java-aspose-imaging-guide/)
+- [Konversi TIFF ke Frame BMP Menggunakan Aspose.Imaging di Java](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Buat Animated GIF dari Frame dengan Aspose.Imaging untuk Java (Tutorial)](./create-gif-from-frames-aspose-imaging-java/)
+- [Buat animated PNG di java dengan Aspose.Imaging: panduan komprehensif](./aspose-imaging-java-animated-png-guide/)
+- [Buat Multi‑Page TIFF dengan Aspose.Imaging untuk Java: Panduan Lengkap](./create-multi-page-tiff-aspose-imaging-java/)
+- [Membuat animated PNG di java dengan Aspose.Imaging: panduan pengembang](./create-animated-png-aspose-imaging-java-guide/)
+- [Pemrosesan Multi‑frame TIFF Efisien di Java dengan Aspose.Imaging](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Dokumentasi Aspose.Imaging untuk Java](https://docs.aspose.com/imaging/java/)
 - [Referensi API Aspose.Imaging untuk Java](https://reference.aspose.com/imaging/java/)
 - [Unduh Aspose.Imaging untuk Java](https://releases.aspose.com/imaging/java/)
@@ -194,11 +190,3 @@ A: Ya, Anda dapat menyimpan ke `OutputStream` untuk menghindari memuat seluruh f
 - [Konversi Multi Page TIFF ke BMP Menggunakan Aspose.Imaging untuk Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Pisahkan Frame Multi Page TIFF dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java Multi Page Tiff Kompresi Ccittfax3 Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie konwersji obrazów DjVu w Javie: przewodnik po korzystaniu z Aspose.Imaging
 
 ## Wstęp
@@ -209,11 +204,3 @@ A5: Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14) aby 
 - **Zakup:** Kup licencję, aby uzyskać pełny dostęp i wsparcie [Tutaj](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego, aby przetestować funkcje [Tutaj](https://releases.aspose.com/imaging/java/).
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

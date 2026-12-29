@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: DICOM-Bildverarbeitung mit Aspose.Imaging Java meistern: Anwenden eines Medianfilters
 
 ## Einführung
@@ -188,11 +183,3 @@ A: Verwenden Sie unterschiedliche `ImageOptions` Von Aspose.Imaging bereitgestel
 - **Support-Forum**: [Aspose.Imaging-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Entdecken Sie noch heute die leistungsstarken Bildverarbeitungsfunktionen von Aspose.Imaging für Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

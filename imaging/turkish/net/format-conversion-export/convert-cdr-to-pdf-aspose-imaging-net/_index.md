@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanarak CDR'yi PDF'ye Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -176,11 +171,3 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak CDR dosyalarının PDF'lere nas
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/imaging/net/)
 - **Satın almak**: [Aspose.Imaging'i satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Imaging'i deneyin](https://purchase.aspose.com/pricing)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

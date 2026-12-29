@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar: Menggunakan Aspose.Imaging Java untuk Memutar dan Menambahkan Tanda Air
 
 ## Perkenalan
@@ -261,11 +256,3 @@ A5: Pertimbangkan untuk memproses gambar besar dalam potongan yang lebih kecil, 
 - **Forum Dukungan:** [Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Kami harap tutorial ini telah membekali Anda dengan keterampilan untuk meningkatkan tugas pemrosesan gambar Anda menggunakan Aspose.Imaging untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

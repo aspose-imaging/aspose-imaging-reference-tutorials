@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να εξαγάγετε αποτελεσματικά SVG σε PDF χρησιμοποιώντας Aspose.Imaging Java
 
 Στον σημερινό ψηφιακό κόσμο, η μετατροπή διανυσματικών γραφικών όπως τα κλιμακώσιμα διανυσματικά γραφικά (SVG) σε μορφή φορητού εγγράφου (PDF) είναι μια κοινή απαίτηση σε διάφορους κλάδους, όπως οι εκδόσεις, ο σχεδιασμός και η ανάπτυξη ιστοσελίδων. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία χρήσης του Aspose.Imaging για Java για τη φόρτωση αρχείων SVG και την εξαγωγή τους ως PDF, ενώ παράλληλα χειρίζεται αποτελεσματικά τις γραμματοσειρές.
@@ -201,11 +196,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις λειτουργίες στα έργα σας σήμερα και δείτε πώς το Aspose.Imaging για Java μπορεί να βελτιώσει τη ροή εργασίας σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

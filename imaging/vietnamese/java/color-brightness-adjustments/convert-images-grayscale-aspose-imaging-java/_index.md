@@ -14,11 +14,6 @@ url: /vi/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu trữ bộ nhớ đệm cho hình ảnh và chuyển hình ảnh sang thang độ xám với Aspose.Imaging Java
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ Bây giờ ảnh thang độ xám của bạn đã được lưu tại vị trí
 **Cập nhật lần cuối:** 2026-03-15  
 **Kiểm tra với:** Aspose.Imaging 25.5 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

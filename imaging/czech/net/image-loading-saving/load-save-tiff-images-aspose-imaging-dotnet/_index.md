@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Průvodce načítáním a ukládáním obrázků TIFF pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -158,11 +153,3 @@ A5: Navštivte [Dokumentace Aspose](https://reference.aspose.com/imaging/net/) p
 - **Bezplatná zkušební verze:** [Zkušební verze ke stažení](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

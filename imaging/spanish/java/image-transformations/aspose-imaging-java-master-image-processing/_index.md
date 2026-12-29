@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el procesamiento de imágenes con Aspose.Imaging para Java: Cargar, guardar y eliminar el fondo
 
 ## Introducción
@@ -220,11 +215,3 @@ Visita [Soporte de Aspose](https://forum.aspose.com/c/imaging/14) buscar ayuda d
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 
 Siguiendo esta guía, estarás bien preparado para aprovechar las potentes capacidades de procesamiento de imágenes de Aspose.Imaging para Java en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

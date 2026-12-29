@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم تخزين علامات XMP في Aspose.Imaging لـ .NET
 
 Aspose.Imaging for .NET مكتبة فعّالة تتيح لك العمل مع تنسيقات صور متنوعة في بيئة .NET. في هذا البرنامج التعليمي، سنستكشف كيفية دعم تخزين علامات XMP (منصة البيانات الوصفية القابلة للتوسيع) في Aspose.Imaging for .NET. تُعد علامات XMP أساسية لإضافة معلومات البيانات الوصفية إلى الصور، مما يُسهّل تنظيم وإدارة أصولك الرقمية. سنُقسّم العملية إلى عدة خطوات لمساعدتك على فهم كيفية تحقيق ذلك.
@@ -122,12 +116,3 @@ using (DicomImage imageSaved = (DicomImage)Image.Load(outputFile))
 ### س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Imaging لـ .NET؟
 
 A5: يمكنك الحصول على ترخيص مؤقت لـ Aspose.Imaging لـ .NET من خلال زيارة [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

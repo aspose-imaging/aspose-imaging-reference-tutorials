@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java'da Ustalaşma: Görüntüleri Yükleme ve Tarih Bilgilerini Alma
 
 ## giriiş
@@ -177,11 +172,3 @@ Artık Aspose.Imaging for Java kullanarak görüntüleri nasıl yükleyeceğiniz
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Daha detaylı bilgi ve destek için bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de création et de dessin d'images avec Aspose.Imaging pour .NET
 
 Nos tutoriels de création et de dessin d'images vous proposent des conseils complets pour générer des images et des graphiques par programmation dans .NET. Suivez ces guides étape par étape pour apprendre à créer des images de A à Z, dessiner des formes simples, implémenter des opérations graphiques avancées et travailler avec des surfaces de dessin. Ces tutoriels pratiques incluent des exemples de code complets pour la création graphique, vous aidant à développer des capacités de génération d'images robustes dans vos applications .NET.
@@ -63,11 +58,3 @@ Apprenez à créer et manipuler des graphiques Windows Metafile (WMF) avec Aspos
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

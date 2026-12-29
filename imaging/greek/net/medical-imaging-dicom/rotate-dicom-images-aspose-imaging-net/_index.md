@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περιστροφή εικόνων DICOM χρησιμοποιώντας το Aspose.Imaging .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ using (DicomImage image = new DicomImage(fileStream))
 - **Λήψη:** Αποκτήστε την τελευταία έκδοση του Aspose.Imaging από [Σελίδα κυκλοφοριών](https://releases.aspose.com/imaging/net/).
 - **Αγορά και Άδεια Χρήσης:** Περισσότερες λεπτομέρειες σχετικά με τις επιλογές αγοράς είναι διαθέσιμες στη διεύθυνση [Αγορά](https://purchase.aspose.com/buy) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Για ερωτήσεις ή προβλήματα, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

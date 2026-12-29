@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ODG-bestanden converteren naar PNG en PDF met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -213,12 +208,3 @@ Klaar om het uit te proberen? Download Aspose.Imaging en volg deze tutorial!
    - Denk erover om bestanden in batches te verwerken en het geheugengebruik te optimaliseren door objecten snel te verwijderen.
 3. **Kan ik meerdere ODG-bestanden tegelijk converteren?**
    - Ja, u kunt over een verzameling ODG-bestanden itereren om conversies batchgewijs te verwerken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la trasparenza delle immagini: implementazione di Aspose.Imaging Java per visualizzare l'opacità PNG
 
 ## Introduzione
@@ -180,11 +175,3 @@ Pronti a esplorare ulteriormente? Provate a implementare questa soluzione e scop
 - **Supporto**: Partecipa alle discussioni e fai domande su [Forum di Aspose](https://forum.aspose.com/c/imaging/14).
 
 Con questa guida completa, sei pronto a padroneggiare la trasparenza delle immagini in Java usando Aspose.Imaging. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

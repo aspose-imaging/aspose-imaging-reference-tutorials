@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Advanced Drawing and Graphics Tutorials для Aspose.Imaging
 
 Исследуйте расширенные графические возможности с нашими всеобъемлющими учебниками по рисованию Aspose.Imaging для .NET. Эти подробные руководства охватывают сложные операции рисования, манипуляции графическими путями, создание расширенных форм, рендеринг текста с пользовательскими шрифтами и сложную реализацию визуальных эффектов. Каждый учебник включает подробные примеры кода C#, которые демонстрируют, как создавать графику профессионального качества и визуальные элементы, которые улучшают ваши приложения обработки изображений .NET.
@@ -54,11 +49,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

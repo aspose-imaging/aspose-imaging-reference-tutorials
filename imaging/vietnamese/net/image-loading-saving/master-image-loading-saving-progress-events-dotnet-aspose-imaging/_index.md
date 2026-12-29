@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tải và lưu hình ảnh trong .NET với sự kiện tiến trình bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ Hướng dẫn này đã hướng dẫn bạn cách triển khai tải và lưu 
    - Đây là một thư viện mạnh mẽ cho nhiều tác vụ xử lý hình ảnh, bao gồm chuyển đổi định dạng, chỉnh sửa và xử lý siêu dữ liệu.
 4. **Tôi có thể sử dụng Aspose.Imaging trong dự án thương mại không?**
    - Có, sau khi mua giấy phép. Bạn có thể yêu cầu giấy phép tạm thời để đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

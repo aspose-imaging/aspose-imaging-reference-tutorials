@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra BMP-bildbinarisering med Aspose.Imaging .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man binäriserar 
 - **Gratis provperiod:** [Få din gratis provperiod](https://releases.aspose.com/imaging/net/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose.Imaging-stöd](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

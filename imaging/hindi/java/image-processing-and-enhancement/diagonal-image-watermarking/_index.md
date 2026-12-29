@@ -10,12 +10,6 @@ url: /hi/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे जोड़ें वॉटरमार्क – तिरछा इमेज वॉटरमार्किंग (Java)
 
 यदि आप अपनी तस्वीरों में एक स्टाइलिश तिरछी दिशा में **वॉटरमार्क कैसे जोड़ें** चाहते हैं, तो Aspose.Imaging for Java इसे बेहद आसान बनाता है। इस चरण‑दर‑चरण ट्यूटोरियल में हम 45‑डिग्री घुमा हुआ टेक्स्ट वॉटरमार्क JPG (या किसी भी समर्थित) इमेज पर जोड़ेंगे। आपको जावा का जादूगर होने की जरूरत नहीं – प्रत्येक ब्लॉक को साधारण भाषा में समझाया गया है ताकि आप कुछ ही मिनटों में परिणाम दोहरा सकें।
@@ -174,11 +168,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **अंतिम अपडेट:** 2026-01-09  
 **टेस्टेड संस्करण:** Aspose.Imaging for Java 24.11 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

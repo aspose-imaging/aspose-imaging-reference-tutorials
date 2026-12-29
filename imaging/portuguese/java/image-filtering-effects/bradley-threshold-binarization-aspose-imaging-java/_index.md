@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a binarização de imagens usando o algoritmo Bradley Threshold com Aspose.Imaging para Java
 
 ## Introdução
@@ -201,11 +196,3 @@ R5: Considere otimizar seu ambiente Java para gerenciamento de memória e explor
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Explore estes recursos para aprofundar seus conhecimentos e aprimorar seus projetos de processamento de imagens com o Aspose.Imaging para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

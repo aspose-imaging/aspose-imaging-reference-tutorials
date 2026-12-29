@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 将矢量图像导出为 PSD
 
 欢迎阅读本综合指南，了解如何使用 Aspose.Imaging .NET 将矢量图像从 CDR 格式导出为 PSD，同时保留其矢量属性。
@@ -169,11 +164,3 @@ File.Delete(outputDir + "result.psd");
 - **支持**：加入社区 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 寻求帮助和讨论。
 
 希望本指南能帮助您将矢量图像导出功能集成到项目中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

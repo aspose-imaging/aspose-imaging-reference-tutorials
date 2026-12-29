@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier efficacement l'arrière-plan d'une image PNG avec Aspose.Imaging .NET
 
 ## Introduction
@@ -157,11 +152,3 @@ A : Utilisez des blocs try-catch pour gérer les exceptions avec élégance et 
 - **Essai gratuit**: [Commencez gratuitement](https://releases.aspose.com/imaging/net/)
 - **Permis temporaire**: [Obtenir une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

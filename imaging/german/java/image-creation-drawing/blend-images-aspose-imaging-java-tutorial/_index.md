@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So mischen Sie Bilder mit Aspose.Imaging Java: Ein vollständiges Tutorial
 
 ## Einführung
@@ -213,11 +208,3 @@ A: Stellen Sie sicher, dass Ihre Overlay- und Hintergrundbilder eine hohe Auflö
 - **Support-Forum**: [Aspose Imaging-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um mit Aspose.Imaging für Java mit dem Mischen von Bildern zu beginnen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

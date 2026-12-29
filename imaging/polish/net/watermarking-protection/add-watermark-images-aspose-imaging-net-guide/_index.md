@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie znaku wodnego do obrazów za pomocą Aspose.Imaging dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -161,11 +156,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak dodawać znaki w
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Wykorzystując te zasoby, możesz dalej eksplorować i opanowywać bibliotekę Aspose.Imaging dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

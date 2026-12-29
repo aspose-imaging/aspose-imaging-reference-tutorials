@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการรูปภาพด้วย Aspose.Imaging Java: คู่มือการวาดรูปทรงอย่างครอบคลุม
 
 ## การแนะนำ
@@ -240,11 +235,3 @@ image.save("YOUR_OUTPUT_DIRECTORY/sample.bmp");
 ---
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมที่จะเริ่มต้นวาดและจัดการรูปภาพเหมือนมืออาชีพโดยใช้ Aspose.Imaging สำหรับ Java แล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας με το Aspose.Imaging Java: Εφαρμογή του φίλτρου Gauss Wiener
 
 ## Εισαγωγή
@@ -215,11 +210,3 @@ if (image != null) {
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας δώσει τη δυνατότητα να βελτιώσετε τα έργα σας με εξελιγμένες δυνατότητες επεξεργασίας εικόνας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí práce s obrázky v .NET s Aspose.Imaging: Průvodce načítáním a ukládáním
 
 ## Zavedení
@@ -173,11 +168,3 @@ tomto tutoriálu jste se naučili základy načítání a ukládání obrázků 
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu jste nyní vybaveni k tomu, abyste s jistotou zvládli zpracování obrázků v .NET pomocí Aspose.Imaging pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

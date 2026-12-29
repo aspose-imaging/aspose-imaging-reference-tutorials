@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ APS को PSD में बदलें
 
 क्या आप वेक्टर गुणों को संरक्षित करते हुए APS फ़ाइलों को PSD प्रारूप में आसानी से परिवर्तित करना चाहते हैं? Aspose.Imaging for .NET आपके कार्य को सरल बनाने के लिए यहाँ है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको दिखाएंगे कि यह रूपांतरण कैसे प्राप्त किया जाए। 
@@ -110,12 +104,3 @@ A4: वर्तमान में, Aspose.Imaging बिना टेक्स
 ### प्रश्न 5: मैं Aspose.Imaging for .NET से संबंधित सहायता कहां से प्राप्त कर सकता हूं या प्रश्न पूछ सकता हूं?
 
 A5: यदि आपके कोई प्रश्न हैं या आपको सहायता की आवश्यकता है, तो आप यहां जा सकते हैं [Aspose.Imaging फ़ोरम](https://forum.aspose.com/) सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

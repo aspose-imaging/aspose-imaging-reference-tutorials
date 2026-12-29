@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صور BMP مذهلة باستخدام Aspose.Imaging Java: رسم الخطوط وحفظها
 
 ## مقدمة
@@ -214,11 +209,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لدمج Aspose.Imaging في مشاريع Java الخاصة بك للحصول على إمكانيات معالجة صور فعّالة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

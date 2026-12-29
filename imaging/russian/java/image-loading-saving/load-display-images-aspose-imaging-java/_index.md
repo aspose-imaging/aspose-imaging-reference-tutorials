@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить и отобразить изображение с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -176,11 +171,3 @@ A3: Распространенные проблемы включают непр�
 - **Поддерживать**: https://forum.aspose.com/c/imaging/14
 
 Следуя этому руководству, вы будете на пути к эффективному управлению изображениями в ваших приложениях Java с помощью Aspose.Imaging. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

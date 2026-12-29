@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Imaging .NET 进行图像处理：创建多页 TIFF 文件
 
 ## 介绍
@@ -161,11 +156,3 @@ Aspose.Imaging 的功能远不止于基本任务。以下是一些实际应用�
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 本指南内容全面，将帮助您掌握在项目中有效使用 Aspose.Imaging for .NET 的知识。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

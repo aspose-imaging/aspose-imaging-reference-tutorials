@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa hiệu suất hình ảnh trong .NET với Aspose.Imaging: Tải và điều chỉnh độ tương phản
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ Trong hướng dẫn này, bạn đã học cách tải và lưu trữ hình ả
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Hãy thực hiện bước tiếp theo bằng cách triển khai các tối ưu hóa này vào các dự án .NET của bạn và khám phá cách Aspose.Imaging có thể nâng cao tác vụ xử lý hình ảnh của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

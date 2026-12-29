@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 產生灰階 DICOM 影像
 
 如果您正在處理 DICOM 格式的醫學影像數據，並且需要執行灰階轉換，Aspose.Imaging for .NET 提供了一個強大的解決方案。在本逐步教學中，我們將引導您完成使用 Aspose.Imaging 對 DICOM 影像進行灰階轉換的過程。這個函式庫是一個多功能工具，可讓您在 .NET 環境中處理各種影像格式，包括 DICOM。讓我們開始吧！
@@ -93,11 +87,3 @@ A4：是的，您可以訪問 [Aspose.Imaging 免費試用](https://releases.asp
 ### 問題5：如何獲得 Aspose.Imaging 的支援？
 
 A5：如果您有任何疑問或需要協助，您可以訪問 [Aspose.Imaging 論壇](https://forum.aspose.com/) 向社區尋求協助或聯繫他們的支援團隊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

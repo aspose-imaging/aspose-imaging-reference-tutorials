@@ -9,12 +9,6 @@ url: /ko/java/image-conversion-and-optimization/jpeg2000-image-optimization-guid
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging으로 JP2 이미지 Java 생성 – JPEG2000 최적화
 
 오늘날 빠르게 변화하는 디지털 환경에서 **JP2 이미지 Java** 애플리케이션을 효율적으로 실행하는 것이 그 어느 때보다 중요합니다. 웹 포털, 의료 영상 뷰어, 배치 처리 파이프라인을 구축하든, Aspose.Imaging for Java는 메모리 사용량을 제어하면서 JPEG2000(JP2 및 J2K) 파일을 생성하고 최적화할 수 있는 도구를 제공합니다. 이 가이드는 환경 설정부터 JP2 이미지 로드, 생성, 저장에 이르기까지 필요한 모든 과정을 안내하므로 성능을 희생하지 않고 고품질 비주얼을 제공할 수 있습니다.
@@ -150,11 +144,3 @@ Aspose.Imaging for Java는 메모리 효율적이며 고품질인 **JP2 이미�
 **마지막 업데이트:** 2026-01-01  
 **테스트 환경:** Aspose.Imaging for Java 24.11 (최신 릴리스)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

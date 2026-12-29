@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพ DJVU แบบมัลติเธรดด้วย Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ Task.WaitAll(tasks.ToArray());
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14) 
 
 เริ่มต้นการเดินทางของคุณในการประมวลผลภาพที่มีประสิทธิภาพด้วย Aspose.Imaging และปลดล็อคศักยภาพเต็มรูปแบบของการประมวลผลภาพ DJVU มัลติเธรดใน .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

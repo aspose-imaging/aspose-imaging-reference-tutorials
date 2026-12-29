@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер обработки изображений JPEG2000 в .NET с использованием Aspose.Imaging
 
 ## Введение
@@ -185,12 +180,3 @@ using (Image image = Image.Load(Path.Combine(dataDir, "inputFile.jp2"),
 - **Документация:** Изучите подробные руководства на сайте [Документация Aspose](https://reference.aspose.com/imaging/net/)
 - **Скачать библиотеку:** Доступ к последней версии по адресу [Релизы Aspose](https://releases.aspose.com/imaging/net/)
 - **Лицензии на покупку:** Для коммерческого использования посетите [Страница покупки Aspose](https://purchase.aspose.com/product/aspose-imaging-for-net) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

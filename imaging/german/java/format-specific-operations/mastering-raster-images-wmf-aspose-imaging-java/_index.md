@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Aspose.Imaging Java meistern: Rasterbilder auf WMF laden und zeichnen
 
 ## Einführung
@@ -162,11 +157,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Imaging für Java Raste
 - **Support-Forum:** https://forum.aspose.com/c/imaging/14
 
 Mit Aspose.Imaging für Java können Sie Ihre Anwendungen mit erweiterten Bildverarbeitungsfunktionen erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

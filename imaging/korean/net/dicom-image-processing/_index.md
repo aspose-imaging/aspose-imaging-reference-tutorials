@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET을 사용한 DICOM 이미지 처리
-
 
 Aspose.Imaging for .NET을 사용하여 DICOM 이미지 처리 기술을 마스터하고 싶으신가요? 더 이상 고민하지 마세요! 이 튜토리얼 시리즈에서는 의료 이미지를 손쉽게 개선하고 조작하는 다양한 기술을 안내해 드립니다. 의료 전문가, 개발자, 또는 호기심 많은 학습자 등 누구든 이 튜토리얼을 통해 Aspose.Imaging for .NET을 최대한 활용하는 데 필요한 지식과 기술을 습득할 수 있습니다.
 
@@ -116,11 +109,3 @@ Aspose.Imaging을 사용하여 .NET에서 이미지를 DICOM 형식으로 내보
 강력한 이미지 처리 라이브러리인 Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 회색조 처리를 수행하는 방법을 알아보세요.
 ### [Aspose.Imaging for .NET에서 XMP 태그 저장 지원](./support-storing-xmp-tags/)
 Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 XMP 메타데이터를 추가하는 방법을 알아보세요. 이 단계별 가이드를 통해 이미지 관리 및 구성을 최적화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

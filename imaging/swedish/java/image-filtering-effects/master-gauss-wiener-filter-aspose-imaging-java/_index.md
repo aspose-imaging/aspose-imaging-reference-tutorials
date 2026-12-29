@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbehandling med Aspose.Imaging Java: Använda Gauss Wiener-filtret
 
 ## Introduktion
@@ -215,11 +210,3 @@ Du har nu lärt dig hur du använder Aspose.Imaging för Java för att ladda bil
 - **Supportforum**: [Aspose.Imaging-gemenskapen](https://forum.aspose.com/c/imaging/14)
 
 Vi hoppas att den här guiden ger dig möjlighet att förbättra dina projekt med sofistikerade bildbehandlingsfunktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

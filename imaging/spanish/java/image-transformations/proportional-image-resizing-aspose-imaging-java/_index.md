@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el redimensionamiento proporcional de imágenes con Aspose.Imaging para Java
 
 ## Introducción
@@ -203,11 +198,3 @@ En este tutorial, explicamos cómo cargar, redimensionar proporcionalmente y gua
 - **Prueba gratuita y licencia temporal:** [Pruebe Aspose.Imaging gratis](https://releases.aspose.com/imaging/java/) y [Página de licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 ¡Embárquese en su viaje de procesamiento de imágenes con confianza, sabiendo que tiene las herramientas adecuadas a su disposición!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

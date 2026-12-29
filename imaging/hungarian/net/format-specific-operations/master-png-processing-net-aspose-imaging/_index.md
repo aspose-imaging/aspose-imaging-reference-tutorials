@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG képfeldolgozás elsajátítása .NET-ben az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -204,11 +199,3 @@ Ezen technikák elsajátításával az Aspose.Imaging for .NET segítségével h
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Nyugodtan böngészd át ezeket az erőforrásokat, és ha bármilyen kérdésed van, fordulj segítségért. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

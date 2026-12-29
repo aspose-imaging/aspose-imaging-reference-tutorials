@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging ile Motion Wiener Filtresini Uygulama
 
 ## giriiş
@@ -180,11 +175,3 @@ A: Kontrol edin [Aspose.Görüntüleme belgeleri](https://reference.aspose.com/i
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Bu kapsamlı kılavuz, Motion Wiener Filtresini etkili bir şekilde uygulamanıza ve Aspose.Imaging ile Java tabanlı görüntü işleme projelerinizi geliştirmenize olanak tanıyacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

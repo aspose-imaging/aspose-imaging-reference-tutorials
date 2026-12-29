@@ -13,11 +13,6 @@ url: /ja/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java の画像圧縮とフォーマット変換の使い方
 
 デジタルイメージングの領域では、特に高解像度画像を大量に扱う場合、効率的なファイル管理が重要です。開発者であれ写真家であれ、**Aspose の使い方**を効果的に行うことで、時間とストレージ容量の両方を節約できます。このチュートリアルでは、PNG を圧縮し、Deflate 圧縮を使用して TIFF に変換し、アルファチャンネルを検証した後、真のカラー透過を持つ PNG に再変換する方法を、Aspose.Imaging for Java を使って学びます。
@@ -192,11 +187,3 @@ A: 無料トライアルは利用可能ですが、本番環境で全機能を�
 - **無料トライアル:** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **一時ライセンス:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **サポート:** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

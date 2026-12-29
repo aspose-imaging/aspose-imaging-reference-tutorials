@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj przetwarzanie obrazu za pomocą Aspose.Imaging Java: ładowanie i zapisywanie klatek TIFF jako PNG
 
 ## Wstęp
@@ -168,11 +163,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak ładować obrazy TIFF i zapisyw
 - **Wsparcie**:Dołącz do dyskusji i poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij już dziś przygodę ze znajomością Aspose.Imaging w Javie i zmień sposób, w jaki radzisz sobie z zadaniami przetwarzania obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

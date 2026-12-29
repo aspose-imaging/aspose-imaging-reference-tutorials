@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงภาพ DICOM เป็นไบนารีโดยใช้เกณฑ์การปรับตัวของ Bradley กับ Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ A5: แม้ว่าจะได้ผล แต่ก็เหมาะที
 - **สนับสนุน**: หากมีคำถามใด ๆ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 ร่วมออกเดินทางไปกับ Aspose.Imaging สำหรับ .NET และปลดล็อกความสามารถใหม่ในด้านการถ่ายภาพทางการแพทย์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

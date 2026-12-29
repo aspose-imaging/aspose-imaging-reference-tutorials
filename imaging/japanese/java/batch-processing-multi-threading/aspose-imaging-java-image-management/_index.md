@@ -48,10 +48,6 @@ url: /ja/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java の実装方法：画像の読み込み、保存、削除
 
 ## はじめに
@@ -219,11 +215,3 @@ A: [Aspose purchase page](https://purchase.aspose.com/buy) にアクセスして
 - [Aspose.Imaging を使用した Java の効率的な画像処理：読み込み、フィルタ、保存](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Java 画像処理チュートリアル：Aspose.Imaging を使用した JPEG から PNG への変換](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Java 画像処理チュートリアル - Aspose.Imaging for Java を使用したマルチスレッド画像エクスポート](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

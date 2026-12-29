@@ -50,10 +50,6 @@ url: /nl/java/advanced-drawing-graphics/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-afbeeldingsverwerkingstutorial – geavanceerd tekenen en grafische weergave met Aspose.Imaging
 
 Aspose.Imaging for Java is een uitgebreide beeld‑verwerkingsbibliotheek die **50+** raster‑ en vectorformaten ondersteunt en een high‑performance native renderengine biedt. In deze **java‑beeldverwerkingstutorial** leer je hoe je geavanceerde vectortekeningen maakt, grafische paden manipuleert en de canvasgrootte beheert voor pixel‑perfecte output. Of je nu een rapportage‑engine bouwt, een aangepaste grafische editor, of PNG‑assets on‑the‑fly genereert, de onderstaande technieken geven je volledige controle over elke pixel.
@@ -78,28 +74,28 @@ Aspose.Imaging levert een **high‑performance, cross‑format teken‑engine** 
 
 ## Beschikbare tutorials
 
-### [Geavanceerde beeldmanipulatie in Java met Aspose.Imaging: dimensies & transparantie]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Geavanceerde beeldmanipulatie in Java met Aspose.Imaging: dimensies & transparantie](master-image-manipulation-aspose-imaging-java/)
 Leer geavanceerde beeldmanipulatie in Java met Aspose.Imaging. Deze tutorial behandelt het laden, aanpassen van afbeeldingsdimensies, pixelgegevens en het maken van transparante PNG's.
 
-### [Geavanceerde Java‑beeldmanipulatie met Aspose.Imaging: technieken en tutorials]({{< relref "advanced-image-manipulation-aspose-imaging-java" >}})
+### [Geavanceerde Java‑beeldmanipulatie met Aspose.Imaging: technieken en tutorials](advanced-image-manipulation-aspose-imaging-java/)
 Beheers geavanceerde beeldmanipulatie in Java met Aspose.Imaging. Leer achtergrondkleuren instellen, transparantie afhandelen en afbeeldingen efficiënt opslaan.
 
-### [Geavanceerde Java‑beeldverwerking met de Aspose.Imaging‑bibliotheek]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Geavanceerde Java‑beeldverwerking met de Aspose.Imaging‑bibliotheek](mastering-image-processing-java-aspose-imaging/)
 Beheers efficiënte beeldverwerking in Java met de krachtige Aspose.Imaging‑bibliotheek. Leer hoe je afbeeldingen laadt, bewerkt en opslaat over verschillende formaten heen.
 
-### [Geavanceerde tekstrendering in Java met Aspose.Imaging: een volledige gids]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Geavanceerde tekstrendering in Java met Aspose.Imaging: een volledige gids](mastering-text-rendering-aspose-imaging-java/)
 Leer geavanceerde tekstrenderingtechnieken in Java met Aspose.Imaging. Deze gids behandelt installatie, lettertype‑styling en praktische toepassingen voor verbeterde graphics.
 
-### [Aspose.Imaging Java: TIFF‑paden converteren naar GraphicsPath – een stapsgewijze gids]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging Java: TIFF‑paden converteren naar GraphicsPath – een stapsgewijze gids](aspose-imaging-java-tiff-graphicspath-conversion/)
 Leer hoe je TIFF‑padbronnen converteert naar `GraphicsPath` met Aspose.Imaging voor Java. Perfect voor het eenvoudig verwerken van vectorgraphics in TIFF‑afbeeldingen.
 
-### [Bézier‑curves tekenen in Java met Aspose.Imaging – een uitgebreide gids]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Bézier‑curves tekenen in Java met Aspose.Imaging – een uitgebreide gids](master-bezier-curves-java-aspose-imaging/)
 Leer hoe je verbluffende Bézier‑curves maakt in Java met Aspose.Imaging. Deze gids behandelt installatie, configuratie en praktische toepassingen voor vloeiende graphics.
 
-### [Efficiënte beeldbinarisatie in Java met Aspose.Imaging: Otsu‑drempelgids]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Efficiënte beeldbinarisatie in Java met Aspose.Imaging: Otsu‑drempelgids](aspose-imaging-java-otsu-thresholding-guide/)
 Ontdek hoe je afbeeldingen binariseert met Aspose.Imaging voor Java. Leer over het laden van afbeeldingen, caching en Otsu‑drempeltechnieken. Versterk je Java‑projecten vandaag nog!
 
-### [Beheer beeldverwerking in Java met Aspose.Imaging: laads- en opslaanvoortgang bijhouden]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Beheer beeldverwerking in Java met Aspose.Imaging: laads- en opslaanvoortgang bijhouden](master-image-processing-aspose-imaging-java/)
 Leer hoe je efficiënt de voortgang van het laden en opslaan van afbeeldingen bijhoudt met Aspose.Imaging voor Java. Optimaliseer je Java‑applicaties met geavanceerde graphics‑verwerking.
 
 ## Aanvullende bronnen
@@ -140,8 +136,6 @@ A: Ja. Door het `ImageCreateOptions`‑formaat op `Png` in te stellen en de `Tra
 **Getest met:** Aspose.Imaging for Java 24.11  
 **Auteur:** Aspose  
 
-
-
 ```java
 // Set image dimensions using Aspose.Imaging
 ImageCreateOptions options = new PngOptions();
@@ -166,11 +160,3 @@ try (Image image = Image.create(options)) {
 - [Leer geavanceerde tekeningen maken met Aspose.Imaging voor Java](/imaging/java/advanced-drawing-graphics/)
 - [Java‑beeldverwerkingstutorial: geavanceerde beeldmanipulatietechnieken](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java‑beeldverwerkingstutorial – multi‑threaded afbeeldingsexport met Aspose.Imaging voor Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

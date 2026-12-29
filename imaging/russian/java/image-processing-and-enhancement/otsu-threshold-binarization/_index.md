@@ -11,12 +11,6 @@ url: /ru/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить бинаризацию порогом Отсу с Aspose.Imaging для Java
 
 Если вам нужно **применить порог Отсу** к изображению в Java‑проекте, вы попали по адресу. В этом руководстве мы пройдем весь процесс — загрузку изображения, кэширование для быстрого доступа, автоматическое определение оптимального порога и, наконец, сохранение бинаризованного результата. К концу вы получите готовый фрагмент кода, который без проблем впишется в любой Java‑ориентированный конвейер обработки изображений.
@@ -118,11 +112,3 @@ A: Конечно. Применяйте фильтры (например, `filte
 **Последнее обновление:** 2026-01-17  
 **Тестировано с:** Aspose.Imaging for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh Java: Sao chép và sửa đổi dữ liệu EXIF với Aspose.Imaging
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ Thử nghiệm với các trường EXIF khác nhau và khám phá các tính n�
 - **Dùng thử miễn phí và Giấy phép tạm thời**: [Bắt đầu với Aspose](https://releases.aspose.com/imaging/java/)
 
 Hãy bắt đầu hành trình làm chủ xử lý hình ảnh Java với Aspose.Imaging ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

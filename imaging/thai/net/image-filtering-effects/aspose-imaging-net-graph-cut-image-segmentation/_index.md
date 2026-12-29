@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแบ่งส่วนภาพด้วย Aspose.Imaging .NET: คู่มือครอบคลุมสำหรับการตัดกราฟอัตโนมัติ
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ File.Delete(Path.Combine("YOUR_OUTPUT_DIRECTORY", "output.png"));
 - **ดาวน์โหลด**:เข้าถึงข่าวสารล่าสุดผ่าน [การเปิดตัว Aspose](https://releases-aspose.com/imaging/net/).
 - **สั่งซื้อและทดลองใช้ฟรี**:ลองพิจารณาหรือซื้อผ่านทางร้านค้าอย่างเป็นทางการ [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases-aspose.com/imaging/net/).
 - **สนับสนุน**: หากมีคำถามใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

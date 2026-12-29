@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP RLE4 tömörítés az Aspose.Imaging for .NET oktatóanyagban
 
 Az Aspose.Imaging for .NET egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy különféle képformátumokkal, köztük a BMP-vel dolgozzanak. Ebben az oktatóanyagban a BMP RLE4 tömörítési technikát és annak használatát vizsgáljuk meg az Aspose.Imaging for .NET-ben. Ez a lépésről lépésre bemutatja a BMP RLE4 tömörítéssel való munka folyamatát, a környezet beállításától a tömörített BMP képek létrehozásáig és mentéséig.
@@ -120,11 +114,3 @@ V1: A BMP RLE4 tömörítés egy olyan módszer, amely a BMP képek méretének 
 ### 5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Imaging for .NET-hez?
 
 5. válasz: Ideiglenes Aspose.Imaging for .NET licencet szerezhet be a következő címen: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

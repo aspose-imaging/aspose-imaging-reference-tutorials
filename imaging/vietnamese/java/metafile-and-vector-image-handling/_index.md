@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý hình ảnh Metafile và Vector
 
 ## Giới thiệu
@@ -63,11 +57,3 @@ Tìm hiểu cách khai thác sức mạnh của Aspose.Imaging cho Java trong h�
 Tìm hiểu cách chuyển đổi SVG sang EMF bằng Aspose.Imaging cho Java. Duy trì chất lượng hình ảnh và khả năng mở rộng dễ dàng.
 ### [Đồng bộ hóa Thuộc tính gốc trong Hình ảnh](./synchronize-root-property-in-images/)
 Tìm hiểu cách đồng bộ hóa thuộc tính gốc trong hình ảnh bằng Aspose.Imaging cho Java. Đảm bảo xử lý hình ảnh an toàn theo luồng với hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

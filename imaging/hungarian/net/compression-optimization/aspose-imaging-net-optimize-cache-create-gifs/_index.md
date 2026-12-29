@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás optimalizálása az Aspose.Imaging for .NET segítségével: gyorsítótár-beállítások és egyéni GIF-paletták
 
 ## Bevezetés
@@ -195,11 +190,3 @@ Fedezze fel az Aspose.Imaging által kínált további funkciókat a ... oldalon
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Kezdje el az Aspose.Imaging .NET elsajátítását még ma, és tárja fel a képfeldolgozás új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

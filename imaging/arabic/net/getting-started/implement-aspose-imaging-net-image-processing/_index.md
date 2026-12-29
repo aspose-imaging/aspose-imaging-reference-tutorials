@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging لـ .NET: تقنيات تحميل الصور والتحويل إلى صور ثنائية
 ## مقدمة
 في العصر الرقمي، تُعدّ معالجة الصور بكفاءة أمرًا أساسيًا لتطبيقات متنوعة مثل تطوير الويب وتحليل البيانات. يرشدك هذا البرنامج التعليمي خلال استخدام **Aspose.Imaging لـ .NET** لتحميل الصور وتخزينها مؤقتًا وتحويلها إلى صور ثنائية باستخدام عتبة Otsu - وهي طريقة قوية تعمل على تعزيز الوضوح في مهام معالجة الصور.
@@ -128,11 +123,3 @@ Aspose.Imaging for .NET عبارة عن مكتبة قوية مصممة للتع�
 - **رخصة مؤقتة**: [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 باتباع هذا الدليل، ستكون على الطريق الصحيح لتطبيق معالجة صور فعّالة في تطبيقات .NET باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

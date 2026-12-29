@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst obrázek ICO a uložit jej jako TIFF pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -184,11 +179,3 @@ Jste připraveni to vyzkoušet? Využijte to, co jste se dnes naučili, a uvidí
 - [Fórum podpory a komunity](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu jste nyní vybaveni k efektivnímu zpracování konverzí obrazových formátů pomocí Aspose.Imaging v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

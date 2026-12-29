@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Kontras Gambar DICOM Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -163,11 +158,3 @@ A5: Tentu saja. Rangkaian fiturnya yang tangguh dan pengoptimalan kinerjanya mem
 - **Mendukung**: [Forum Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Dengan sumber daya dan panduan ini, Anda akan siap untuk mulai bekerja dengan gambar DICOM menggunakan Aspose.Imaging di .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

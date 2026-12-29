@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i manipulować ścieżkami graficznymi z obrazów TIFF przy użyciu Aspose.Imaging .NET
 
 ## Wstęp
@@ -179,11 +174,3 @@ O: Chociaż istnieją inne biblioteki, Aspose.Imaging oferuje kompleksowy zestaw
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij przygodę z Aspose.Imaging for .NET już dziś i odkryj nowe możliwości przetwarzania obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

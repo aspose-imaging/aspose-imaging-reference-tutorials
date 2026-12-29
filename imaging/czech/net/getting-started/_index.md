@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro začátečníky s Aspose.Imaging pro vývojáře .NET
 
 Začněte svou cestu s těmito základními tutoriály o Aspose.Imaging, které vás provedou instalací, konfigurací licencování a vytvořením vašich prvních aplikací pro zpracování obrazu v .NET. Naše průvodce pro začátečníky ukazují, jak nastavit vývojové prostředí, inicializovat knihovnu Aspose.Imaging a provádět základní operace s obrázky. Postupujte podle těchto tutoriálů, abyste si rychle osvojili základy a připravili se na pokročilejší úlohy zpracování obrazu ve vašich aplikacích .NET.
@@ -39,11 +34,3 @@ Naučte se, jak efektivně načítat, ukládat do mezipaměti a binarizovat obr�
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

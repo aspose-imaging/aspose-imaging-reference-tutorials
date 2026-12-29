@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání a ukládání obrázku TIFF s původními možnostmi v Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -178,11 +173,3 @@ Prozkoumejte další funkce Aspose.Imaging nebo jej integrujte do svých stávaj
 - **Podpora**: [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Tato příručka si klade za cíl poskytnout vám vše potřebné k efektivní práci s obrázky TIFF v Javě pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

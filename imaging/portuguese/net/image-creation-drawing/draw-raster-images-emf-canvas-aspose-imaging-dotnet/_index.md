@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como desenhar uma imagem raster em uma tela EMF usando Aspose.Imaging .NET
 
 ## Introdução
@@ -159,11 +154,3 @@ A principal limitação vem dos recursos disponíveis do sistema, e não do Aspo
 
 **5. Quais formatos de arquivo o Aspose.Imaging suporta para imagens raster?**
 O Aspose.Imaging suporta uma ampla variedade de formatos raster, incluindo PNG, JPEG, BMP e TIFF, entre outros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

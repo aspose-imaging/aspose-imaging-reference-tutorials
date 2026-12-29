@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek forgatása .NET-ben az Aspose.Imaging használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -159,11 +154,3 @@ További olvasmányért és segítségért:
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/imaging/14) segítségért és közösségi beszélgetésekért.
 
 Ezen technikák elsajátításával felkészült leszel arra, hogy magabiztosan kezelj a képfeldolgozási feladatok széles skáláját. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

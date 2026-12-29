@@ -76,10 +76,6 @@ url: /cs/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání textu s fonty v Javě pomocí Aspose.Imaging
 
 ## Úvod
@@ -305,11 +301,3 @@ V tomto **java image processing tutorial** jste se naučili, jak **vytvořit vek
 - [Ovládání EMF fontů a textu v Javě s Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Java Vektorová grafika a SVG zpracování tutoriály pro Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Java Image Processing Tutorial – Vícevláknový export obrázků s Aspose.Imaging pro Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Charger et modifier des images PNG avec Aspose.Imaging .NET : guide complet
 
 Bienvenue dans ce tutoriel détaillé sur l'effet de levier **Aspose.Imaging pour .NET** Pour charger et modifier efficacement des images PNG. Que vous soyez un développeur expérimenté ou débutant en développement logiciel, maîtriser les techniques de manipulation d'images peut considérablement améliorer vos projets. Ce guide vous guidera dans l'accès aux données de pixels d'images PNG existantes et dans la création de nouvelles images avec des paramètres de résolution spécifiques.
@@ -151,11 +146,3 @@ Vous savez maintenant comment charger, consulter et manipuler les données de pi
 - [Essai gratuit](https://releases.aspose.com/imaging/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

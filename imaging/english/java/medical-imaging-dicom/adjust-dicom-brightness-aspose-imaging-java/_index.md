@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Processing: Adjust DICOM Brightness with Aspose.Imaging for Java
 
 ## Introduction
@@ -193,11 +188,3 @@ Ready to implement this solution? Dive into the code now!
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Embrace the power of Aspose.Imaging for Java to elevate your image processing tasks with ease and precision!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

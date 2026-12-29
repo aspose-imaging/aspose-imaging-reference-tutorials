@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG छवियों को लोड करने और सहेजने के लिए Aspose.Imaging Java को कैसे लागू करें
 
 ## परिचय
@@ -181,11 +176,3 @@ Aspose.Imaging का उपयोग करते समय अपने एप
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 निर्बाध छवि प्रसंस्करण और हेरफेर के लिए Aspose.Imaging की पूरी क्षमता का उपयोग करने के लिए इन तकनीकों को अपने जावा प्रोजेक्ट में लागू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

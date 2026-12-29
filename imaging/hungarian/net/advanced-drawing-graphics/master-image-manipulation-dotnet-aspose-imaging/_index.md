@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmanipuláció elsajátítása .NET-ben az Aspose.Imaging segítségével haladó grafikákhoz
 
 ## Bevezetés
@@ -152,11 +147,3 @@ Készen állsz a megvalósításra? Merülj el az Aspose.Imaging világában, é
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Jó kódolást az Aspose.Imaging for .NET-tel! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صور AVIF باستخدام Aspose.Imaging لـ Java: دليل المطور الشامل
 
 ## مقدمة
@@ -201,11 +196,3 @@ public class LoadAvifFeature {
 - **يدعم:** التفاعل مع المجتمع والبحث عن الدعم [منتدى Aspose](https://forum.aspose.com/c/imaging/14)
 
 بفضل هذه الموارد، ستكون جاهزًا تمامًا لتسخير قوة Aspose.Imaging لـ Java في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

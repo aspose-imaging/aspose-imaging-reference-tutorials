@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握影像處理：使用 Aspose.Imaging for Java 應用高斯維納濾波器
 
 ## 介紹
@@ -185,11 +180,3 @@ A：修改半徑和平滑值 `GaussWienerFilterOptions` 以滿足您圖像的特
 - **購買許可證：** 訪問 [Aspose 購買](https://purchase.aspose.com/buy) 以獲得許可選項。
 - **免費試用和臨時許可證：** 開始免費試用或取得臨時許可證 [Aspose 免費試用和許可](https://releases。aspose.com/imaging/java/).
 - **支援論壇：** 與社區互動 [Aspose 支援論壇](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

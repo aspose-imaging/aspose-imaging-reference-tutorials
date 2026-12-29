@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET による BMP 画像操作の総合ガイド
 
 ## 導入
@@ -211,11 +206,3 @@ graphics.FillPath(hatchBrush, graphicsPath); // ブラシを使ってパスを�
 
 - [ドキュメント](https://reference.aspose.com/imaging/net/)
 - [ライブラリをダウンロード](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

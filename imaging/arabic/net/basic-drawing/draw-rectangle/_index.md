@@ -9,12 +9,6 @@ url: /ar/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة فارغة Aspose – رسم مستطيلات في .NET
 
 إنشاء ومعالجة الصور في تطبيقات .NET قد يبدو صعبًا، ولكن باستخدام Aspose.Imaging يمكنك **إنشاء صورة فارغة Aspose** ببضع أسطر من الشيفرة ثم رسم الأشكال عليها. في هذا الدرس سنستعرض العملية بالكامل — من إعداد لوحة رسم فارغة إلى رسم المستطيلات—حتى تتمكن من إضافة الرسومات إلى مشاريع .NET الخاصة بك على الفور.
@@ -124,14 +118,6 @@ image.Save();
 
 **س: أين يمكنني العثور على وثائق أكثر تفصيلاً؟**  
 **ج:** احصل على مرجع API الكامل [هنا](https://reference.aspose.com/imaging/net/) وانضم إلى المجتمع في [منتدى Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

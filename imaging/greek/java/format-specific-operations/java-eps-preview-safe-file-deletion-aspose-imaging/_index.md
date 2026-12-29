@@ -74,10 +74,6 @@ url: /el/java/format-specific-operations/java-eps-preview-safe-file-deletion-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπισκόπηση εικόνων EPS και διαγραφή αρχείων με aspose imaging java
 
 ## Εισαγωγή
@@ -299,11 +295,3 @@ private static void deleteFile(String name) {
 - [Πώς να φορτώσετε και να εμφανίσετε εικόνες με Aspose.Imaging για Java | Οδηγός βήμα-βήμα](/imaging/java/image-loading-saving/load-display-images-aspose-imaging-java/)
 - [Μετατροπή EMF σε PDF με Aspose.Imaging Java - Οδηγός βήμα-βήμα](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
 - [Εξαγωγή μικρογραφιών JPEG με Aspose.Imaging για Java: Οδηγός βήμα-βήμα](/imaging/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

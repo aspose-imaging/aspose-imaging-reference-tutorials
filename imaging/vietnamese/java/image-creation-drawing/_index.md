@@ -7,11 +7,6 @@ url: /vi/java/image-creation-drawing/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo ảnh và Hướng dẫn Vẽ với Aspose.Imaging cho Java
 
 Nếu bạn đang muốn **combine images Java**‑style hoặc vẽ đồ họa bằng chương trình, bạn đã đến đúng nơi. Trung tâm này tập hợp tất cả các hướng dẫn quan trọng về Aspose.Imaging cho Java mà bạn cần để làm chủ việc tạo ảnh, vẽ hình dạng và thao tác nâng cao. Dù bạn muốn **draw shapes Java**, **create BMP images Java**, hoặc chỉ đơn giản là pha trộn và kết hợp ảnh, mỗi hướng dẫn sẽ dẫn bạn qua mã từng bước.
@@ -136,11 +131,3 @@ Học cách vẽ chuỗi với các căn chỉnh khác nhau bằng Aspose.Imagin
 **Cập nhật lần cuối:** 2026-01-04  
 **Được kiểm tra với:** Aspose.Imaging 24.11 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

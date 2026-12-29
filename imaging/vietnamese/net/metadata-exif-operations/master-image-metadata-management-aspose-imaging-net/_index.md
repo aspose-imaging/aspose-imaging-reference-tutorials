@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý siêu dữ liệu hình ảnh với Aspose.Imaging .NET cho tệp DICOM
 
 ## Giới thiệu
@@ -198,11 +193,3 @@ Các bước tiếp theo bao gồm tích hợp các giải pháp này vào các 
 - **Ủng hộ:** [Diễn đàn cộng đồng](https://forum.aspose.com/c/imaging/14)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn quản lý siêu dữ liệu hình ảnh một cách tự tin bằng Aspose.Imaging cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

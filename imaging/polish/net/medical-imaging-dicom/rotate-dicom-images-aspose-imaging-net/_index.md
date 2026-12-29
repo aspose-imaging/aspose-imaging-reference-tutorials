@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obrót obrazów DICOM przy użyciu Aspose.Imaging .NET: Podręcznik programisty
 
 ## Wstęp
@@ -148,11 +143,3 @@ Odwiedzać [Zakup Aspose](https://purchase.aspose.com/buy) aby uzyskać informac
 - **Pobierać:** Pobierz najnowszą wersję Aspose.Imaging z [Strona wydań](https://releases.aspose.com/imaging/net/).
 - **Zakup i licencjonowanie:** Więcej szczegółów na temat opcji zakupu można znaleźć na stronie [Zakup](https://purchase.aspose.com/buy) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** W przypadku pytań lub problemów odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

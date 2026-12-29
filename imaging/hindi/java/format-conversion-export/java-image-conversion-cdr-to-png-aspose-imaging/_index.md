@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा इमेज रूपांतरण में महारत हासिल करें: CDR लोड करें और Aspose.Imaging के साथ PNG के रूप में सहेजें
 
 क्या आप Java का उपयोग करके CDR फ़ाइलों को PNG फ़ॉर्मेट में आसानी से बदलना चाहते हैं? अगर हाँ, तो आप सही जगह पर हैं! यह व्यापक गाइड आपको बताएगी कि इस कार्य को कुशलतापूर्वक पूरा करने के लिए Aspose.Imaging for Java का उपयोग कैसे करें। चाहे आप एक डेवलपर हों जो अपनी इमेज प्रोसेसिंग स्किल्स को बढ़ाना चाहते हों या फ़ाइल रूपांतरण के लिए एक विश्वसनीय लाइब्रेरी की तलाश कर रहे हों, यह ट्यूटोरियल सिर्फ़ आपके लिए ही बनाया गया है।
@@ -246,11 +241,3 @@ public class SetRasterizationOptions {
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड का पालन करके, आप Aspose.Imaging for Java का उपयोग करके आसानी से छवि रूपांतरण कार्यों को संभालने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

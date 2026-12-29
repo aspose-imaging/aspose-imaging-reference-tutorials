@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 掌握多執行緒 DJVU 影像處理
 
 ## 介紹
@@ -192,11 +187,3 @@ Task.WaitAll(tasks.ToArray());
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14) 
 
 使用 Aspose.Imaging 踏上高效影像處理之旅，充分發揮 .NET 中多執行緒 DJVU 影像處理的潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

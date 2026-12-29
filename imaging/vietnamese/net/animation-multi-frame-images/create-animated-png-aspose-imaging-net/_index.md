@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo PNG động (APNG) từ hình ảnh đơn lẻ bằng Aspose.Imaging cho .NET
 
 Tạo hình ảnh động từ hình ảnh tĩnh có thể nâng cao dự án của bạn, đặc biệt là khi bạn cần hoạt ảnh mà không cần phải dùng đến tệp video. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tạo PNG động (APNG) từ một hình ảnh duy nhất bằng Aspose.Imaging cho .NET.
@@ -175,11 +170,3 @@ Bây giờ bạn đã học cách tạo APNG từ một hình ảnh duy nhất b
 - **Ủng hộ**: Tham gia thảo luận hoặc đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 Bắt đầu hành trình tạo ra những hình ảnh động hấp dẫn với Aspose.Imaging cho .NET, nâng cao cả kỹ năng kỹ thuật và kết quả dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

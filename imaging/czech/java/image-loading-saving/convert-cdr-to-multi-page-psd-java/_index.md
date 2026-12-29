@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst obrázek CDR a uložit jej jako vícestránkový PSD pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -209,11 +204,3 @@ V tomto tutoriálu jsme prozkoumali, jak pomocí Aspose.Imaging pro Javu načís
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni pro zvládání úloh načítání a konverze CDR obrazů ve vašich Java aplikacích pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

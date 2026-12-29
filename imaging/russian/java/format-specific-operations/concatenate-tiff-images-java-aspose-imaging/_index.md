@@ -60,10 +60,6 @@ url: /ru/java/format-specific-operations/concatenate-tiff-images-java-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединить несколько файлов tiff с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -301,9 +297,3 @@ try {
 - [Как создать многостраничный TIFF с Aspose.Imaging для Java — Полное руководство](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Загрузка TIFF‑изображений в Java с Aspose.Imaging: Полное руководство](/imaging/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/)
 - [Как объединять изображения с помощью Aspose.Imaging в Java: Полное руководство](/imaging/java/image-creation-drawing/combine-images-aspose-imaging-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Image Auto-Masking dengan Aspose.Imaging Java Menggunakan Metode GraphCut
 
 Di era digital saat ini, pemrosesan dan manipulasi gambar merupakan komponen penting dari banyak aplikasi perangkat lunak, mulai dari alat penyuntingan foto hingga sistem pembelajaran mesin yang memerlukan deteksi dan segmentasi objek. Salah satu fitur hebat yang tersedia di Aspose.Imaging untuk Java adalah masking gambar otomatis menggunakan metode segmentasi GraphCut. Tutorial ini akan memandu Anda dalam mengimplementasikan fitur ini, membantu Anda mengintegrasikannya dengan lancar ke dalam proyek Anda.
@@ -234,11 +229,3 @@ A: Uji coba gratis memungkinkan Anda menguji semua fungsi, tetapi menyertakan ta
 - **Mendukung**: [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda untuk menguasai penyamaran gambar otomatis dengan Aspose.Imaging dan Java hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

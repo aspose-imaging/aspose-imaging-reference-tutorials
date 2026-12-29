@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用して DICOM 画像を読み込み、サイズを変更する方法
 
 ## 導入
@@ -202,11 +197,3 @@ PACS（画像保管および通信システム）などの他のシステムと�
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このチュートリアルでは、Aspose.Imaging Java を使用して DICOM 画像を操作する知識を習得し、アプリケーションの効率性とスケーラビリティを両立させます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

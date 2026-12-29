@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมในการโหลดและบันทึกภาพ SVG ด้วย Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -202,11 +197,3 @@ public class SaveImageExample {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มบูรณาการ Aspose.Imaging สำหรับ Java วันนี้ และปรับปรุงเวิร์กโฟลว์การประมวลผลภาพของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

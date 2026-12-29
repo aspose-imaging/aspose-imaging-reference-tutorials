@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở khóa sự kỳ diệu của chuyển đổi hình ảnh với Aspose.Imaging .NET
-
 
 Bạn đã sẵn sàng khám phá thế giới chuyển đổi hình ảnh chưa? Aspose.Imaging for .NET mở ra cánh cửa cho việc thao tác liền mạch và hiệu quả các hình ảnh DICOM, được thiết kế riêng cho các ứng dụng y tế và hơn thế nữa. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn qua hai kỹ thuật chuyển đổi hình ảnh thiết yếu: lật và xoay hình ảnh DICOM. 
 
@@ -45,11 +38,3 @@ Khám phá chức năng xoay hình ảnh DICOM với Aspose.Imaging cho .NET. H�
 ## Phần kết luận
 
 Aspose.Imaging for .NET giúp bạn thành thạo nghệ thuật chuyển đổi hình ảnh, biến nó thành công cụ vô giá cho cả chuyên gia y tế và nhà phát triển. Cho dù bạn cần lật hay xoay hình ảnh DICOM, hướng dẫn này sẽ cung cấp hành trình liền mạch vào thế giới thao tác hình ảnh. Nâng cao ứng dụng y tế và xử lý hình ảnh của bạn với Aspose.Imaging for .NET ngay hôm nay. Mở khóa phép thuật chuyển đổi hình ảnh ngay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

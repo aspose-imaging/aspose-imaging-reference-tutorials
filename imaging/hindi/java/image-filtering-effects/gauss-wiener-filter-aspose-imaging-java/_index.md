@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # इमेज प्रोसेसिंग में महारत हासिल करना: जावा के लिए Aspose.Imaging के साथ गॉस वीनर फ़िल्टर लागू करना
 
 ## परिचय
@@ -185,11 +180,3 @@ A: त्रिज्या और चिकने मान को संशो
 - **क्रय लाइसेंस:** मिलने जाना [Aspose खरीद](https://purchase.aspose.com/buy) लाइसेंसिंग विकल्पों के लिए.
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** निःशुल्क परीक्षण के साथ आरंभ करें या अस्थायी लाइसेंस प्राप्त करें [Aspose निःशुल्क परीक्षण और लाइसेंसिंग](https://releases.aspose.com/imaging/java/).
 - **सहयता मंच:** समुदाय के साथ जुड़ें [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

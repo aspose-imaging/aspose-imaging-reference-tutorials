@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มลายเซ็นลงในรูปภาพโดยใช้ Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ canvas.Save("YOUR_OUTPUT_DIRECTORY\\AddSignatureToImage_out.png", new PngOptions
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมสำหรับการสำรวจเพิ่มเติมและใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Imaging สำหรับความต้องการการประมวลผลภาพของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

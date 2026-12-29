@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging для .NET: загрузка и извлечение изображений EPS
 
 ## Введение
@@ -208,11 +203,3 @@ foreach (var filePath in epsPreviewFiles)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 С этим руководством вы хорошо подготовлены к использованию Aspose.Imaging для эффективного управления файлами EPS в ваших приложениях .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

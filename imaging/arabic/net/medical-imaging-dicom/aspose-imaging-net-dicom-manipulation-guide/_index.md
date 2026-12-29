@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging .NET لمعالجة صور DICOM بكفاءة
 
 في مجال التصوير الطبي، يُعدّ التعامل مع ملفات التصوير الرقمي والاتصالات في الطب (DICOM) أمرًا بالغ الأهمية لتبسيط تقديم الرعاية الصحية. سواء كنت مطورًا لبرامج طبية أو متخصصًا في تكنولوجيا المعلومات يُدير بيانات الأشعة، فإن معرفة كيفية تحميل صور DICOM وتعديلها وحفظها برمجيًا يُحسّن سير عملك بشكل كبير. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Imaging for .NET، وهي مكتبة قوية مُصممة لتبسيط هذه المهام.
@@ -129,11 +124,3 @@ File.Delete(outputDir + "/output.dcm");
 - **يدعم**:للاستفسارات، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 مع هذا الدليل الشامل، أنت جاهز تمامًا للاستفادة من Aspose.Imaging لـ .NET في مشاريع معالجة صور DICOM. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /hu/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java képfeldolgozás mestersége: betöltés és mentés előrehaladásának figyelése
 
 ## Bevezetés
@@ -279,10 +275,3 @@ Most már minden szükséges információ megvan a kép betöltési és mentési
 - [Kép konverzió előrehaladásának monitorozása Aspose.Imaging for Java segítségével](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Java képoptimalizálás Aspose.Imaging segítségével: betöltés, átméretezés, gyorsítótárazás, mentés](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging for Java: Haladó képfeldolgozási technikák](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

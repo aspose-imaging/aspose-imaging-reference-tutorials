@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके फिक्स्ड थ्रेशोल्ड के साथ इमेज बाइनरीकरण में महारत हासिल करना
 
 **परिचय**
@@ -194,11 +189,3 @@ A5: हां, Aspose.Imaging JPEG, PNG, BMP, और अधिक सहित �
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 इस ट्यूटोरियल का अनुसरण करके, आपने Aspose.Imaging for Java का उपयोग करके इमेज बाइनरीकरण कार्यों को प्रभावी ढंग से निपटाने के कौशल से खुद को सुसज्जित किया है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

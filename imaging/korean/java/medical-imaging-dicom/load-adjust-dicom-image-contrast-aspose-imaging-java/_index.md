@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 DICOM 이미지 대비를 로드하고 조정하는 방법
 
 ## 소개
@@ -182,11 +177,3 @@ Aspose.Imaging이 제공하는 기능을 더 자세히 알아보려면 추가 �
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따르면 Aspose.Imaging을 사용하여 Java 애플리케이션에서 DICOM 이미지 처리 작업을 처리할 수 있는 준비가 완료됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Aspose.Imaging Java segítségével: Gauss Wiener szűrő alkalmazása
 
 ## Bevezetés
@@ -215,11 +210,3 @@ Most már megtanultad, hogyan használhatod az Aspose.Imaging for Java programot
 - **Támogatási fórum**: [Aspose.Imaging közösség](https://forum.aspose.com/c/imaging/14)
 
 Reméljük, hogy ez az útmutató képessé tesz arra, hogy kifinomult képfeldolgozási képességekkel fejlessze projektjeit. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

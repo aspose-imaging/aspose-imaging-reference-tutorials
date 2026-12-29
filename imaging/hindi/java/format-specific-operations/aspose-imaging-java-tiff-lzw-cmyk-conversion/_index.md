@@ -67,11 +67,6 @@ url: /hi/java/format-specific-operations/aspose-imaging-java-tiff-lzw-cmyk-conve
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lzw संपीड़न जावा: Aspose का उपयोग करके TIFF को CMYK में बदलें
 
 ## परिचय
@@ -297,17 +292,8 @@ try {
 **परीक्षण किया गया:** Aspose.Imaging for Java 23.10  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [जावा में Aspose.Imaging के साथ प्रभावी TIFF इमेज ऑप्टिमाइज़ेशन](/imaging/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/)
 - [जावा में Aspose.Imaging के साथ प्रभावी मल्टी‑फ़्रेम TIFF प्रोसेसिंग](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [Aspose.Imaging जावा के साथ AdobeDeflate संपीड़न का उपयोग करके इमेज को TIFF में बदलें](/imaging/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-compression/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

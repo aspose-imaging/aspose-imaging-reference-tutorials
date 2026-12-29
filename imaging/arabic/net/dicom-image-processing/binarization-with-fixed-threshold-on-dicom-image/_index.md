@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل الثنائي مع عتبة ثابتة على صورة DICOM في Aspose.Imaging لـ .NET
 
 هل أنت مستعد للتعمق في عالم معالجة الصور الرقمية باستخدام Aspose.Imaging لـ .NET؟ في هذا البرنامج التعليمي المفصل، سنستكشف كيفية إجراء عملية التحويل الثنائي (binarization) بعتبة ثابتة على صورة DICOM. التحويل الثنائي (binarization) تقنية أساسية لمعالجة الصور، تُحوّل الصور ذات التدرج الرمادي إلى صور ثنائية، مما يجعلها أداة أساسية لتطبيقات متنوعة، من التصوير الطبي إلى تحليل المستندات.
@@ -114,12 +108,3 @@ DICOM هو اختصار لـ Digital Imaging and Communications in Medicine (ا�
 ### س5: هل هناك نسخة تجريبية من Aspose.Imaging لـ .NET متاحة؟
 
 نعم، يمكنك تجربة Aspose.Imaging لـ .NET عن طريق تنزيل الإصدار التجريبي من [هنا](https://releases.aspose.com/)يسمح لك باستكشاف ميزاته ووظائفه قبل إجراء عملية شراء.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Mastering Aspose.Imaging Java: Ladda och beskär bilder utan ansträngning
 
 ## Introduktion
@@ -158,11 +153,3 @@ Redo att implementera den här lösningen? Börja experimentera med olika bildty
 - **Gratis provperiod och tillfällig licens:** Börja med en provperiod eller begär en tillfällig licens på [Aspose-försök](https://releases.aspose.com/imaging/java/) och [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här omfattande guiden är du nu rustad att enkelt ta itu med bildbehandlingsutmaningar med Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

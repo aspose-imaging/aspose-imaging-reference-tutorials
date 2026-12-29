@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การใช้งานโหลดและหมุนภาพด้วย Aspose.Imaging สำหรับ Java: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **สนับสนุน:** เข้าร่วมชุมชนและรับความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณจะผสาน Aspose.Imaging เข้ากับโปรเจ็กต์ Java ของคุณได้อย่างมีประสิทธิภาพ เพื่อจัดการการโหลดและการหมุนภาพได้อย่างง่ายดาย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

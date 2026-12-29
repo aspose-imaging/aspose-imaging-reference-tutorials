@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मेडिकल इमेजिंग के लिए Aspose.Imaging .NET का उपयोग करके DICOM छवियों को ग्रेस्केल में परिवर्तित करने के लिए गाइड
 
 .NET में शक्तिशाली Aspose.Imaging लाइब्रेरी का उपयोग करके DICOM छवियों को ग्रेस्केल में परिवर्तित करने पर हमारे विस्तृत ट्यूटोरियल में आपका स्वागत है। यह मार्गदर्शिका आपको मेडिकल इमेजिंग डेटा से जुड़ी आम चुनौतियों को नेविगेट करने में मदद करेगी, चाहे आप बड़े डेटासेट को संभाल रहे हों या हेल्थकेयर एप्लिकेशन में इमेज प्रोसेसिंग को एकीकृत कर रहे हों।
@@ -151,11 +146,3 @@ DICOM ग्रेस्केल रूपांतरण इन तथा अ�
 - [मुफ्त परीक्षण](https://releases.aspose.com/imaging/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

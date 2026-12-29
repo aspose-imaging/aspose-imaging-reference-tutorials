@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений с помощью Aspose.Imaging для Java: загрузка, сохранение и удаление фона
 
 ## Введение
@@ -220,11 +215,3 @@ Aspose.Imaging для Java совместим с JDK 8 и более поздн�
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию мощных возможностей обработки изображений Aspose.Imaging для Java в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा में छवि हेरफेर में महारत हासिल करना: BMP विकल्पों का उपयोग करके दीर्घवृत्त बनाना
 
 ## परिचय
@@ -194,11 +189,3 @@ Aspose.Imaging की क्षमताएं सरल कार्यों �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging का लाभ उठाकर, आप अपने जावा अनुप्रयोगों को मजबूत छवि हेरफेर सुविधाओं के साथ उन्नत कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

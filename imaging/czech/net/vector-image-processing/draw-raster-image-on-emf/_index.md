@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreslení rastrových obrázků na EMF pomocí Aspose.Imaging pro .NET
-
 
 ## Zavedení
 
@@ -129,12 +122,3 @@ Ano, kromě rastrových obrázků můžete pomocí Aspose.Imaging pro .NET kresl
 ### 5. Kde mohu získat podporu pro Aspose.Imaging?
 
 Pro podporu a pomoc můžete navštívit fórum Aspose.Imaging. [zde](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

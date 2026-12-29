@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Loading and Saving in .NET with Progress Events Using Aspose.Imaging
 
 ## Introduction
@@ -219,11 +214,3 @@ This tutorial has guided you through implementing image loading and saving with 
    - It's a powerful library for various image processing tasks, including format conversion, editing, and metadata manipulation.
 4. **Can I use Aspose.Imaging in a commercial project?**
    - Yes, after purchasing a license. You can request a temporary license for evaluation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

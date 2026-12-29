@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handleiding voor het laden en opslaan van TIFF-afbeeldingen met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -158,11 +153,3 @@ A5: Bezoek de [Aspose-documentatie](https://reference.aspose.com/imaging/net/) v
 - **Gratis proefperiode:** [Proefversies downloaden](https://releases.aspose.com/imaging/net/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forums](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile JPEG Görüntüleri Nasıl Yüklenir ve EXIF Verilerine Nasıl Erişilir
 
 ## giriiş
@@ -175,11 +170,3 @@ Daha detaylı bilgi için şu kaynaklara göz atın:
 - **Destek:** [Aspose Forum Desteği](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, Aspose.Imaging for .NET kullanarak JPEG görüntüleri ve meta verilerini işlemek için iyi bir donanıma sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

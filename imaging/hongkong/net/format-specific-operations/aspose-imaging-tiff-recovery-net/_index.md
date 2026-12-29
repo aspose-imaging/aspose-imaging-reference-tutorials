@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中實作 Aspose.Imaging 的 TIFF 復原：開發人員指南
 
 ## 介紹
@@ -199,11 +194,3 @@ Aspose.Imaging 的 TIFF 復原功能可應用於各種實際場景：
    - 儘管 Aspose.Imaging 功能強大，但其有效性會根據損壞的程度和性質而有所不同。
 3. **使用 Aspose.Imaging 需要許可證嗎？**
    - 非評估功能需要試用許可證或完全購買。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

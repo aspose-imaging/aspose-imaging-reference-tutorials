@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DICOM 画像を反転する
 
 ## 導入
@@ -107,11 +101,3 @@ A4: はい、Aspose.Imaging for .NETの無料試用版は以下から入手で�
 
 ### Q5: Aspose.Imaging for .NET には他にどのような画像操作機能がありますか?
 A5: Aspose.Imaging for .NET は、サイズ変更、切り抜き、フィルタリングなど、幅広い機能を提供します。ライブラリの全機能については、ドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

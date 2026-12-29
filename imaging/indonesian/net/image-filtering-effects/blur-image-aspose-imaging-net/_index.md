@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengaburkan Gambar Menggunakan Aspose.Imaging untuk .NET
 
 Memburamkan gambar dapat meningkatkan daya tarik estetikanya atau mengaburkan informasi sensitif secara efisien—persyaratan umum dalam tugas pemrosesan gambar. Panduan lengkap ini akan menunjukkan kepada Anda cara menggunakan pustaka Aspose.Imaging untuk .NET guna menerapkan efek Gaussian blur.
@@ -154,11 +149,3 @@ Anda telah mempelajari cara mengaburkan gambar menggunakan Aspose.Imaging untuk 
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/imaging/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara Anda](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

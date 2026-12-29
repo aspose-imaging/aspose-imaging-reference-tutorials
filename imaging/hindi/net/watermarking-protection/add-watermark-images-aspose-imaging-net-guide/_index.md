@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET का उपयोग करके छवियों में वॉटरमार्क जोड़ें: एक व्यापक गाइड
 
 ## परिचय
@@ -161,11 +156,3 @@ image.Save("@YOUR_OUTPUT_DIRECTORY/AddWatermarkToImage_out.bmp");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 इन संसाधनों का लाभ उठाकर, आप .NET के लिए Aspose.Imaging लाइब्रेरी को और अधिक खोज सकते हैं और उसमें महारत हासिल कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

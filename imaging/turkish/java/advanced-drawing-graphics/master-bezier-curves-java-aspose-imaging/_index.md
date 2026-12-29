@@ -78,10 +78,6 @@ url: /tr/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Imaging ile bezier eğri rengini nasıl değiştiririz
 
 ## Giriş
@@ -274,10 +270,3 @@ Bugün bu eğrileri çizmeye başlayın ve Java projelerinizi Aspose.Imaging ile
 - [Aspose.Imaging for Java ile İleri Düzey Çizimler Oluşturmayı Öğrenin](/imaging/java/advanced-drawing-graphics/)
 - [Aspose.Imaging ile Java'da Çizgi Çizmeyi Ustalaştırın: Adım Adım Kılavuz](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Aspose.Imaging ile Java'da WMF Grafik Oluşturma: Kapsamlı Rehber](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

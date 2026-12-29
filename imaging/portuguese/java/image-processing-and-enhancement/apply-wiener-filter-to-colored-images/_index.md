@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aprimore imagens coloridas com o filtro Wiener com Aspose.Imaging para Java
 
 Se você busca melhorar a qualidade das suas imagens coloridas e reduzir o ruído, o Aspose.Imaging para Java tem tudo o que você precisa. Neste tutorial passo a passo, mostraremos o processo de aplicação do filtro Wiener em imagens coloridas. O filtro Wiener é uma técnica poderosa que pode melhorar significativamente a qualidade da imagem. Vamos começar!
@@ -111,11 +105,3 @@ A4: Se você tiver alguma dúvida ou enfrentar problemas ao usar o Aspose.Imagin
 ### P5: Posso usar o Aspose.Imaging para fins comerciais?
 
 R5: Sim, você pode usar o Aspose.Imaging para Java em projetos comerciais. Para obter uma licença, você pode visitar o site [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแปลง CMX เป็น PDF โดยใช้ Aspose.Imaging สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ A: เข้ากันได้กับเวอร์ชันล่าส�
 - **สนับสนุน**- [ฟอรั่มการถ่ายภาพ Aspose](https://forum.aspose.com/c/imaging/14) 
 
 หากทำตามคู่มือนี้ คุณจะสามารถจัดการการแปลง CMX เป็น PDF ได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

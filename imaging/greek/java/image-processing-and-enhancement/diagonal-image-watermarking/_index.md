@@ -10,12 +10,6 @@ url: /el/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Υδατογράφημα – Διαγώνια Υδατογράφημα Εικόνας (Java)
 
 Αν ψάχνετε να **προσθέσετε υδατογράφημα** στις εικόνες σας με στυλιζαρισμένη διαγώνια προσανατολισμό, το Aspose.Imaging for Java το κάνει εύκολο. Σε αυτό το βήμα‑βήμα tutorial θα σας δείξουμε πώς να προσθέσετε κείμενο υδατογραφήματος περιστρεφόμενο 45 μοίρες σε μια εικόνα JPG (ή οποιαδήποτε υποστηριζόμενη). Δεν χρειάζεται να είστε ειδικός στην Java – κάθε τμήμα εξηγείται με απλή γλώσσα ώστε να μπορείτε να επαναλάβετε το αποτέλεσμα σε λίγα λεπτά.
@@ -174,11 +168,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **Τελευταία Ενημέρωση:** 2026-01-09  
 **Δοκιμάστηκε Με:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

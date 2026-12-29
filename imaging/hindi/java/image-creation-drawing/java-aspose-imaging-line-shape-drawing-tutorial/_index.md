@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा में रेखा और आकार आरेखण कैसे लागू करें
 
 ## परिचय
@@ -244,11 +239,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 अब जब आपके पास Aspose.Imaging for Java के साथ ड्राइंग सुविधाओं को लागू करने के लिए एक व्यापक गाइड है, तो इन तकनीकों का प्रयोग करना और उन्हें अपनी परियोजनाओं में एकीकृत करना शुरू करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

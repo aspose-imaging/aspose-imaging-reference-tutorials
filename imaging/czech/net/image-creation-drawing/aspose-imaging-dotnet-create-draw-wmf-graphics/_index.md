@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí grafiky WMF s Aspose.Imaging pro .NET: Vytváření a kreslení vektorových obrázků
 
 ## Zavedení
@@ -208,11 +203,3 @@ Tento tutoriál poskytl komplexní návod k vytváření a manipulaci s grafikou
 - „WMF grafika“
 - „Aspose.Imaging pro .NET“
 - "Vektorové obrázky"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

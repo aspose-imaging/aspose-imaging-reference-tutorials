@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل DJVU إلى TIFF باستخدام Aspose.Imaging لـ .NET
 
 في عالم تطوير البرمجيات، يُعدّ التعامل مع صيغ الصور المختلفة وتحويلها أمرًا شائعًا. يُعدّ Aspose.Imaging for .NET أداةً فعّالة تُبسّط مهام معالجة الصور، مُقدّمةً مجموعةً واسعةً من الميزات والوظائف. في هذا الدليل الشامل، سنشرح لك عملية تحويل ملف DJVU إلى صيغة TIFF باستخدام Aspose.Imaging for .NET. ستكتشف كيفية إجراء هذا التحويل خطوةً بخطوة، لضمان سير عملٍ سلسٍ وفعّال.
@@ -124,12 +118,3 @@ image.Save(dataDir + "ConvertDjVuToTIFFFormat_out.tiff", exportOptions);
 ### س5: هل Aspose.Imaging for .NET مناسب لمعالجة الصور بشكل دفعات؟
 
 ج٥: نعم، يُعد Aspose.Imaging for .NET مناسبًا تمامًا لمعالجة الصور دفعةً واحدة. يمكنك استخدامه لأتمتة وتبسيط مهام معالجة الصور لمجموعات كبيرة من الصور.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,12 +15,6 @@ url: /nl/java/document-conversion-and-processing/frame-saving-in-different-raste
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff naar png java – Converteer TIFF naar PNG en sla frames op in verschillende rasterformaten
 
 Werken met multi‑page TIFF‑bestanden is een veelvoorkomend scenario in document‑intensieve toepassingen. Als je **tiff naar png wilt converteren**—of individuele frames wilt extraheren en opslaan in andere rasterformaten—maakt Aspose.Imaging for Java het proces eenvoudig en performant. In deze tutorial lopen we de exacte stappen door om een TIFF te laden, door de frames te itereren en elk frame op te slaan als PNG (je kunt later gemakkelijk overschakelen naar BMP of GIF). Aan het einde zie je ook hoe je **tiff kunt converteren** naar elk van de ondersteunde rasterformaten met slechts een paar regels code.
@@ -118,11 +112,3 @@ A: Voor vragen, problemen of assistentie met Aspose.Imaging for Java kun je tere
 **Laatst bijgewerkt:** 2026-04-28  
 **Getest met:** Aspose.Imaging for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

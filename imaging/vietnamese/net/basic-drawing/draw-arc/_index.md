@@ -10,12 +10,6 @@ url: /vi/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Cung với Aspose.Imaging cho .NET
 
 Trong thế giới xử lý ảnh, **how to draw arc** là một nhiệm vụ phổ biến có thể thêm nét thẩm mỹ cho bất kỳ đồ họa nào. Với Aspose.Imaging cho .NET, bạn có thể tạo ảnh BMP, đặt kích thước ảnh và vẽ một cung bằng bút chỉ trong vài dòng C#. Khi kết thúc hướng dẫn này, bạn sẽ biết chính xác cách vẽ cung, đặt nền đồ họa và lưu tệp BMP kết quả một cách dễ dàng.
@@ -153,11 +147,3 @@ A5: Bạn có thể truy cập diễn đàn Aspose.Imaging để được hỗ t
 **Cập nhật lần cuối:** 2026-02-09  
 **Kiểm tra với:** Aspose.Imaging 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

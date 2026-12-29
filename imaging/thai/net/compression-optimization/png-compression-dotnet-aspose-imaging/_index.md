@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับขนาดไฟล์ PNG ใน .NET โดยใช้ Aspose.Imaging
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ A5: แม้ว่าจะอเนกประสงค์มาก แต่
 - **ทดลองใช้งานฟรี**:ทดลองใช้ Aspose.Imaging โดยไม่มีข้อจำกัดด้วยการดาวน์โหลด [ทดลองใช้งานฟรี](https://releases-aspose.com/imaging/net/).
 - **ใบอนุญาตชั่วคราว**: ขอใบอนุญาตชั่วคราวเพื่อประเมินผลขยายเวลาจาก [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: ติดต่อชุมชนหรือขอความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

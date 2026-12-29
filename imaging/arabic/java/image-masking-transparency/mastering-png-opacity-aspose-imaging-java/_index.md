@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان شفافية الصورة: تنفيذ Aspose.Imaging Java لعرض تعتيم PNG
 
 ## مقدمة
@@ -180,11 +175,3 @@ if (opacity == 0) {
 - **يدعم**:انضم إلى المناقشات واطرح الأسئلة على [منتدى Aspose](https://forum.aspose.com/c/imaging/14).
 
 مع هذا الدليل الشامل، أنت الآن جاهز لإتقان شفافية الصور في جافا باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

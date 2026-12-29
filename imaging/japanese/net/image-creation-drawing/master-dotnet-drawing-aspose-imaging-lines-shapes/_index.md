@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging による .NET での描画の習得: 線と図形
 
 ## 導入
@@ -258,11 +253,3 @@ using (EmfImage image = graphics.EndRecording())
 - Aspose.Imaging が提供するすべての機能をご確認ください。
 - これらの描画機能を既存のプロジェクトに統合することを検討してください。
 - 作成した作品を共有したり、開発者コミュニティからフィードバックを求めたりして、スキルを向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh trong .NET với Aspose.Imaging: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imagi
 - **Tải xuống:** Nhận phiên bản mới nhất của Aspose.Imaging từ [đây](https://releases.aspose.com/imaging/net/).
 - **Mua:** Mua giấy phép sử dụng thương mại qua [Cổng mua sắm của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Hãy thử các tính năng với giấy phép tạm thời có sẵn tại [Trang dùng thử của Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

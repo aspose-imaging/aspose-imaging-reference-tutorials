@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลด ครอบตัด และบันทึกมิติของภาพ WMF โดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ int height = image.getHeight();
 - ฟอรั่มการสนับสนุน: [การสนับสนุนชุมชน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 ตอนนี้คุณมีเครื่องมือและความรู้แล้ว ลองนำโซลูชั่นนี้ไปใช้ในโครงการถัดไปของคุณดูสิ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

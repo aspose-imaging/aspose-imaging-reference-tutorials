@@ -13,12 +13,6 @@ url: /de/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentkonvertierung und -verarbeitung
 
 ## Einführung
@@ -174,11 +168,3 @@ A: Ja, die API kann Metadaten vom Quellbild in das resultierende PDF‑Dokument 
 **Zuletzt aktualisiert:** 2026-05-03  
 **Getestet mit:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

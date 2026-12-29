@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lenyűgöző BMP képek létrehozása az Aspose.Imaging segítségével Java: Vonalak rajzolása és mentése
 
 ## Bevezetés
@@ -214,11 +209,3 @@ A következő lépések közé tartozik a fejlettebb funkciók feltárása, mint
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével minden szükséges eszközzel felkészülhetsz az Aspose.Imaging integrálására Java projektjeidbe a robusztus képmanipulációs képességek érdekében. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

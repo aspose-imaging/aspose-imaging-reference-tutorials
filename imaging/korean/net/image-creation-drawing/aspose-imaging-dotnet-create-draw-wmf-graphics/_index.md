@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 WMF 그래픽 마스터하기: 벡터 이미지 만들기 및 그리기
 
 ## 소개
@@ -208,11 +203,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 - "WMF 그래픽"
 - ".NET용 Aspose.Imaging"
 - "벡터 기반 이미지"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /vi/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Tài Liệu và Xử Lý
 
 ## Giới thiệu
@@ -184,11 +178,3 @@ A: Có, API có thể sao chép siêu dữ liệu từ ảnh nguồn sang tài l
 **Cập nhật lần cuối:** 2026-05-03  
 **Kiểm tra với:** Aspose.Imaging for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbehandling: Justera DICOM-ljusstyrka med Aspose.Imaging för Java
 
 ## Introduktion
@@ -186,11 +181,3 @@ Redo att implementera den här lösningen? Fördjupa dig i koden nu!
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Omfamna kraften i Aspose.Imaging för Java för att höja dina bildbehandlingsuppgifter med enkelhet och precision!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

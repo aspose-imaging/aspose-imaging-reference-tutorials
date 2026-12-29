@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai cấp phép theo mét trong Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ A5: Ghé thăm [Tài liệu của Aspose](https://reference.aspose.com/imaging/n
 - **Mua**: Mua giấy phép qua [Cổng thông tin mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/imaging/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời thông qua [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

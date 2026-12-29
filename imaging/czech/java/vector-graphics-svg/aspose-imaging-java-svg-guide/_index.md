@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce načítáním a ukládáním obrázků SVG pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -202,11 +197,3 @@ Jste připraveni posunout své Java projekty na další úroveň? Pusťte se do 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Začněte integrovat Aspose.Imaging pro Javu ještě dnes a zefektivnite své pracovní postupy zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

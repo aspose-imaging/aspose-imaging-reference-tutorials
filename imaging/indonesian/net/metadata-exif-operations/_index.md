@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Metadata Gambar .NET dan EXIF dengan Aspose.Imaging
 
 Tutorial metadata dan EXIF kami menyediakan panduan komprehensif untuk mengelola informasi gambar menggunakan Aspose.Imaging di .NET. Panduan terperinci ini menunjukkan cara membaca dan menulis data EXIF, mengelola metadata XMP, menangani informasi gambar mini, dan menerapkan pelestarian metadata selama pemrosesan gambar. Setiap tutorial menyertakan contoh kode C# lengkap untuk skenario metadata umum, membantu Anda membangun aplikasi tangguh yang mempertahankan informasi gambar penting selama alur kerja pemrosesan.
@@ -48,11 +43,3 @@ Pelajari cara menulis dan memodifikasi data EXIF untuk gambar JPEG dengan mudah 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

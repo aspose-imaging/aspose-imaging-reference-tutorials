@@ -78,10 +78,6 @@ url: /hi/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Imaging के साथ बेज़ियर कर्व का रंग कैसे बदलें
 
 ## परिचय
@@ -273,10 +269,3 @@ image.save();
 - [Aspose.Imaging for Java के साथ उन्नत ड्रॉइंग बनाना सीखें](/imaging/java/advanced-drawing-graphics/)
 - [Aspose.Imaging के साथ जावा में लाइन्स ड्रॉ करना मास्टर करें: एक स्टेप‑बाय‑स्टेप गाइड](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Aspose.Imaging के साथ जावा में WMF ग्राफिक्स बनाएं: एक व्यापक गाइड](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

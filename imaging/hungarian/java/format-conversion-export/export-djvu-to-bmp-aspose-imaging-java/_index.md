@@ -38,11 +38,6 @@ url: /hu/java/format-conversion-export/export-djvu-to-bmp-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DjVu konvertálása BMP-re az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -257,12 +252,3 @@ A: A hivatalos [Aspose.Imaging documentation](https://reference.aspose.com/imagi
 - [DjVu konvertálása szürkeárnyalatos PNG-re az Aspose.Imaging for Java segítségével | Formátum konverziós útmutató](/imaging/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/)
 - [DjVu konvertálása TIFF-re Java-ban az Aspose.Imaging segítségével: Lépésről lépésre útmutató](/imaging/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging-java/)
 - [Aspose.Imaging Java: BMP beállítások konfigurálása az optimális képfeldolgozáshoz](/imaging/java/format-specific-operations/aspose-imaging-java-set-bmp-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képárnyalatok egyszerűsítése az Aspose.Imaging for .NET segítségével
 
 A dithering egy alapvető képfeldolgozási technika, amelyet a kép színeinek számának csökkentésére használnak a vizuális minőség megőrzése mellett. Ebben a lépésről lépésre bemutatjuk, hogyan lehet ditheringet végezni egy DICOM képen az Aspose.Imaging for .NET használatával. Ez a hatékony könyvtár számos funkciót kínál a képmanipulációhoz és -feldolgozáshoz, így kiváló választás az orvosi képekkel dolgozó fejlesztők számára. 
@@ -100,11 +94,3 @@ A4: Az Aspose.Imaging néhány alternatívája .NET-hez az ImageMagick, az OpenC
 ### 5. kérdés: Hogyan kaphatok támogatást az Aspose.Imaging for .NET-hez?
 
 A5: Segítséget és támogatást találhat a következő címen: [Aspose.Imaging fórumok](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

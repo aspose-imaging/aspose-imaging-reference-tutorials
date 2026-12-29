@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita en masterbild med Aspose.Imaging för .NET
 
 den här handledningen ska vi utforska hur man skapar fantastiska grafiska ritningar med Aspose.Imaging för .NET. Aspose.Imaging är ett kraftfullt bibliotek som erbjuder ett brett utbud av funktioner för att arbeta med bilder och grafik i .NET-applikationer. Vi kommer att fokusera på att rita med GraphicsPath-klassen och bryta ner varje steg för att hjälpa dig att skapa visuellt tilltalande grafik med lätthet.
@@ -129,11 +123,3 @@ A4: Ja, du kan prova Aspose.Imaging för .NET genom att ladda ner en gratis test
 ### F5: Hur köper jag en licens för Aspose.Imaging för .NET?
 
 A5: Du kan köpa en licens för Aspose.Imaging för .NET från webbplatsen på [den här länken](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

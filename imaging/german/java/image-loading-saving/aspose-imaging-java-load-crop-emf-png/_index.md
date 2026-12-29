@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildbearbeitung mit Aspose.Imaging Java meistern: EMF laden, zuschneiden und in PNG konvertieren
 
 ## Einführung
@@ -212,11 +207,3 @@ Sie beherrschen nun das Laden, Zuschneiden und Konvertieren von EMF-Dateien in P
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Imaging Java, um Ihre Bildverarbeitungsfunktionen noch heute zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

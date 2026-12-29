@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 위한 .NET 이미지 변환 튜토리얼
 
 이미지 변환 튜토리얼은 .NET을 사용하여 이미지 기하 구조와 크기를 조작하는 방법에 대한 자세한 지침을 제공합니다. 이 실용적인 가이드를 따라 이미지 크기를 비례적으로 조정하고, 특정 영역을 자르고, 이미지를 정밀한 각도로 회전하고, 복잡한 기하 변환을 구현하는 방법을 알아보세요. 이 튜토리얼에는 일반적인 변환 작업에 대한 완전한 C# 코드 예제가 포함되어 있어 이미지 모양과 크기를 정밀하게 제어할 수 있는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -66,11 +61,3 @@ Aspose.Imaging for Java를 사용하여 JPEG 이미지를 270도 회전하는 �
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

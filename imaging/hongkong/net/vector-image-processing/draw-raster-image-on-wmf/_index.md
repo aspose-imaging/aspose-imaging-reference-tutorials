@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Imaging for .NET 中在 WMF 上繪製光柵影像
-
 
 在 .NET 開發領域，Aspose.Imaging 是一款多功能工具，使開發人員能夠操作和處理各種格式的影像。 Aspose.Imaging 的眾多功能中，包括能夠在 Windows 圖元檔案 (WMF) 文件上繪製光柵影像的功能。當您需要將圖像疊加到向量文件上時，此功能非常有用，它為您開啟了無限的創意可能性。
 
@@ -122,14 +115,4 @@ using (WmfImage resultImage = graphics.EndRecording())
 ### 在哪裡可以找到 Aspose.Imaging for .NET 的支援和其他資源？
    - 您可以在 Aspose.Imaging 社群上找到大量文件並尋求協助 [Aspose.Imaging 支援論壇](https://forum。aspose.com/).
 
-
 現在，您已經掌握了使用 Aspose.Imaging for .NET 將影像繪製無縫整合到 .NET 應用程式中的知識。這項創新功能將為您開啟一個無限可能的世界，讓您能夠使用影像疊加功能來增強項目。如果您有任何疑問或需要進一步的協助，請隨時透過 Aspose.Imaging 支援論壇聯繫社群。祝您程式愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

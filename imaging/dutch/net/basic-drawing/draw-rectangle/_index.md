@@ -10,18 +10,6 @@ url: /nl/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak lege afbeelding Aspose – Teken rechthoeken in .NET
 
 Het maken en manipuleren van afbeeldingen in .NET‑toepassingen kan ontmoedigend aanvoelen, maar met Aspose.Imaging kun je **create blank image Aspose** maken in slechts een paar regels code en vervolgens vormen erop tekenen. In deze tutorial lopen we het volledige proces door — van het opzetten van een leeg canvas tot het tekenen van rechthoeken—zodat je meteen grafische elementen aan je .NET‑projecten kunt toevoegen.
@@ -132,14 +120,6 @@ A: Vervang `BmpOptions` door `PngOptions` en pas de bestandsextensie dienovereen
 
 **Q: Waar kan ik meer gedetailleerde documentatie vinden?**  
 A: Toegang tot de volledige API‑referentie [hier](https://reference.aspose.com/imaging/net/) en sluit je aan bij de community op het [Aspose.Imaging‑forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

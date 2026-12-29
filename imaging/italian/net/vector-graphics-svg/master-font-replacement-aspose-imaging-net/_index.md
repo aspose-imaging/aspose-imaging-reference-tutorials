@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sostituzione dei font master nei metafile con Aspose.Imaging per .NET: una guida completa
 
 ## Introduzione
@@ -200,11 +195,3 @@ A1: Usa blocchi try-catch attorno al `Image.Load` metodo per gestire con eleganz
 
 **D2: Posso usare font diversi da "Comic Sans MS" per la sostituzione dei font mancanti?**
 A2: Sì, puoi impostare qualsiasi font installato come font di fallback predefinito modificando `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

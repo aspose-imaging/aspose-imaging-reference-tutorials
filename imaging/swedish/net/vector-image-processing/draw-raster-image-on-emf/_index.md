@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita rasterbilder på EMF med Aspose.Imaging för .NET
-
 
 ## Introduktion
 
@@ -129,12 +122,3 @@ Ja, du kan rita vektorgrafik och former utöver rasterbilder med Aspose.Imaging 
 ### 5. Var kan jag få support för Aspose.Imaging?
 
 För stöd och hjälp kan du besöka Aspose.Imaging-forumet. [här](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

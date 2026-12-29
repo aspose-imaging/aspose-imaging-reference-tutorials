@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xử lý hình ảnh theo định dạng .NET dành riêng cho Aspose.Imaging
 
 Làm chủ xử lý hình ảnh theo từng định dạng cụ thể với hướng dẫn toàn diện Aspose.Imaging dành cho các nhà phát triển .NET. Các hướng dẫn từng bước này bao gồm các hoạt động chuyên biệt cho các định dạng hình ảnh chính bao gồm thao tác khung TIFF, xử lý độ trong suốt PNG, tối ưu hóa chất lượng JPEG, tạo hoạt ảnh GIF và quản lý siêu dữ liệu. Mỗi hướng dẫn cung cấp các ví dụ mã C# thực tế cho các tình huống theo từng định dạng cụ thể, giúp bạn xây dựng các ứng dụng tận dụng các khả năng độc đáo của các định dạng tệp hình ảnh khác nhau.
@@ -150,11 +145,3 @@ Tìm hiểu cách lưu dữ liệu luồng TIFF hiệu quả bằng Aspose.Imagi
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

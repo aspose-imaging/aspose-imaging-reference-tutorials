@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering .NET-bildbehandling: Laddar och hämtar modifieringsdatum med Aspose.Imaging
 
 ## Introduktion
@@ -136,11 +131,3 @@ A: Aspose.Imaging stöder batchoperationer via loopar och uppgiftsparallellism i
 - **Supportforum**: [Ställ frågor här](https://forum.aspose.com/c/imaging/14)
 
 Börja använda Aspose.Imaging idag för att förbättra dina .NET-applikationer med robusta bildbehandlingsfunktioner!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

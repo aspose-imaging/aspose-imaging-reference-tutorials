@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυαδοποίηση με σταθερό όριο σε εικόνα DICOM στο Aspose.Imaging για .NET
 
 Είστε έτοιμοι να βυθιστείτε στον κόσμο της ψηφιακής επεξεργασίας εικόνας χρησιμοποιώντας το Aspose.Imaging για .NET; Σε αυτό το βήμα προς βήμα σεμινάριο, θα εξερευνήσουμε πώς να εκτελέσουμε δυαδοποίηση με ένα σταθερό όριο σε μια εικόνα DICOM. Η δυαδοποίηση είναι μια βασική τεχνική επεξεργασίας εικόνας που μετατρέπει μια εικόνα σε κλίμακα του γκρι σε δυαδική εικόνα, καθιστώντας την ένα απαραίτητο εργαλείο για διάφορες εφαρμογές, από την ιατρική απεικόνιση έως την ανάλυση εγγράφων.
@@ -114,12 +108,3 @@ image.Save(dataDir + "BinarizationWithFixedThresholdOnDICOMImage_out.bmp", new B
 ### Ε5: Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.Imaging για .NET;
 
 Ναι, μπορείτε να δοκιμάσετε το Aspose.Imaging για .NET κατεβάζοντας τη δοκιμαστική έκδοση από το [εδώ](https://releases.aspose.com/)Σας επιτρέπει να εξερευνήσετε τα χαρακτηριστικά και τις λειτουργίες του πριν πραγματοποιήσετε μια αγορά.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

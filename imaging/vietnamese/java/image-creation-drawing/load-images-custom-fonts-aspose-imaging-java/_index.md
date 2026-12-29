@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải hình ảnh với nguồn phông chữ tùy chỉnh bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/imaging/java/)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích và cung cấp nhiều thông tin. Nếu bạn có thêm câu hỏi, vui lòng liên hệ với [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14). Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak przycinać i zapisywać obrazy DICOM za pomocą Aspose.Imaging dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -185,11 +180,3 @@ Wypróbuj rozwiązanie już dziś i zobacz, jak wpisuje się w Twój proces prac
 - **Bezpłatna wersja próbna:** [Bezpłatne wersje próbne Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

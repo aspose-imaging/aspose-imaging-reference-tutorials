@@ -9,12 +9,6 @@ url: /ja/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java を使用した画像の二値化方法
 
 画像はウェブサイト、文書、さまざまなアプリケーションの中で重要な役割を果たしています。特に **画像を二値化する方法** を効率的に知りたい場合や、医療フォーマットである DICOM などを扱う場合は、ここが最適な場所です。画像の二値化は、画像を白黒の表現に変換し、下流の分析、OCR、または保存の最適化に最適です。このチュートリアルでは、Aspose.Imaging for Java の Bradley の適応的閾値二値化を使用して、プロセス全体を順を追って説明します。
@@ -129,11 +123,3 @@ image.save(outputFile, new com.aspose.imaging.imageoptions.BmpOptions());
 **最終更新日:** 2026-01-09  
 **テスト環境:** Aspose.Imaging for Java 24.12（執筆時点での最新バージョン）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

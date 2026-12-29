@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Transformación de imágenes DICOM a escala de grises mediante Aspose.Imaging Java
 
 ## Introducción
@@ -157,11 +152,3 @@ Para mayor información y soporte:
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárcate en tu viaje con Aspose.Imaging Java y explora el enorme potencial del procesamiento de imágenes en Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

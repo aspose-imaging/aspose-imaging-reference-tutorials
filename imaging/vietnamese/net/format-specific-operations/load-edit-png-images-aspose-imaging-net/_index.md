@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải & Chỉnh sửa Hình ảnh PNG Sử dụng Aspose.Imaging .NET: Hướng dẫn Toàn diện
 
 Chào mừng bạn đến với hướng dẫn chi tiết này về đòn bẩy **Aspose.Imaging cho .NET** để tải và chỉnh sửa hình ảnh PNG hiệu quả. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay mới bắt đầu hành trình phát triển phần mềm, việc thành thạo các kỹ thuật thao tác hình ảnh có thể cải thiện đáng kể các dự án của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách truy cập dữ liệu pixel của hình ảnh PNG hiện có và tạo hình ảnh mới với các cài đặt độ phân giải cụ thể.
@@ -151,11 +146,3 @@ Bây giờ bạn đã học cách tải, truy cập và thao tác dữ liệu pi
 - [Dùng thử miễn phí](https://releases.aspose.com/imaging/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

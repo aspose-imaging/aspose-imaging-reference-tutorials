@@ -54,11 +54,6 @@ url: /th/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีส่งออก TIFF – โหลดและส่งออกหน้า DjVu ใน Java ด้วย Aspose.Imaging
 
 ## บทนำ
@@ -218,17 +213,8 @@ DjvuImage เป็นอ็อบเจ็กต์ระดับบนสุ�
 **ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง Multi-Page TIFF ด้วย Aspose.Imaging สำหรับ Java: คู่มือฉบับสมบูรณ์](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [แปลง DjVu เป็น PDF ด้วย Aspose.Imaging สำหรับ Java - คู่มือขั้นตอนต่อขั้นตอน](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [แปลง DJVU เป็น BMP ใน Java ด้วย Aspose.Imaging: คู่มือขั้นตอนต่อขั้นตอน](/imaging/java/format-conversion-export/export-djvu-pages-bmp-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

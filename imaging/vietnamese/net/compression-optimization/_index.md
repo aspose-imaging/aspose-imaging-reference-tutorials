@@ -8,11 +8,6 @@ url: /vi/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Hướng Dẫn Nén và Tối Ưu Hình Ảnh cho Aspose.Imaging
 
 Tối ưu hóa hình ảnh là cần thiết cho các trang web tải nhanh, giảm chi phí lưu trữ và mang lại trải nghiệm người dùng mượt mà. Trong trung tâm này, bạn sẽ **tạo bảng màu GIF tùy chỉnh**, khám phá các phương pháp nén không mất dữ liệu và mất dữ liệu, và khám phá các mẹo tăng hiệu năng cho nhiều định dạng — tất cả đều sử dụng thư viện mạnh mẽ Aspose.Imaging cho .NET.
@@ -55,11 +50,3 @@ Aspose.Imaging cung cấp một API cấp cao trừu tượng hoá các chi ti�
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

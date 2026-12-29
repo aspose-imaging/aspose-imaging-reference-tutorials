@@ -8,12 +8,6 @@ url: /java/image-processing-and-enhancement/resize-svg-images/
 date: 2026-01-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Resize SVG Images with Aspose.Imaging for Java
 
 Are you wondering **how to resize SVG** images efficiently and effectively using Java? In this comprehensive guide we’ll walk you through the entire process—from setting up your development environment to scaling the SVG, increasing SVG size, and even converting SVG to PNG with Java. By the end, you’ll have a solid, production‑ready snippet you can drop into any Java project.
@@ -140,11 +134,3 @@ If you encounter any issues or have questions, feel free to seek help on the Asp
 **Last Updated:** 2026-01-19  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

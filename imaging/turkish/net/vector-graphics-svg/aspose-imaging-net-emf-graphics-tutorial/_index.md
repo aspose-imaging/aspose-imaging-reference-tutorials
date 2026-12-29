@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak Metinli EMF Grafikleri Oluşturun ve Kaydedin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -152,11 +147,3 @@ Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya ç
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14) 
 
 Aspose.Imaging'in yeteneklerini daha derinlemesine incelemek ve .NET uygulamalarınızı bugün geliştirmek için bu kaynakları inceleyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

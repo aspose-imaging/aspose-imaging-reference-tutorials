@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل CMX إلى PDF باستخدام Aspose.Imaging لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -178,11 +173,3 @@ File.Delete(Path.Combine(dataDir, "MultiPage.pdf"));
 - **يدعم**: [منتدى Aspose للتصوير](https://forum.aspose.com/c/imaging/14) 
 
 من خلال اتباع هذا الدليل، ستكون مجهزًا جيدًا للتعامل مع تحويلات CMX إلى PDF بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

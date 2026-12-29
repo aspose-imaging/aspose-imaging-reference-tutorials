@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging Java: Tải, Sao chép & Lưu Khung TIFF
 
 ## Giới thiệu
@@ -212,11 +207,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến những điều c
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để kiểm tra các tính năng tại [Trang web của Aspose](https://releases.aspose.com/imaging/java/)
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để đánh giá mở rộng từ [đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tham gia thảo luận hoặc tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

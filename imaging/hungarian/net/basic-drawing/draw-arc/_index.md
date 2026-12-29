@@ -10,12 +10,6 @@ url: /hu/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk ívet az Aspose.Imaging for .NET segítségével
 
 A képfeldolgozás világában a **how to draw arc** egy gyakori feladat, amely bármely grafikához vizuális vonzerőt adhat. Az Aspose.Imaging for .NET segítségével BMP képeket generálhat, beállíthatja a kép méretét, és néhány C# sorral tollal ívet rajzolhat. A tutorial végére pontosan tudni fogja, hogyan kell ívet rajzolni, beállítani a grafika háttérszínét, és könnyedén elmenteni a kapott BMP fájlt.
@@ -153,11 +147,3 @@ A5: A támogatásért és megbeszélésekért felkeresheti az Aspose.Imaging fó
 **Utolsó frissítés:** 2026-02-09  
 **Tesztelve:** Aspose.Imaging 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

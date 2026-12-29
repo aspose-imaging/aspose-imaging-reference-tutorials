@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Título: Dominando Aspose.Imaging Java: Cargar y guardar miniaturas JPEG
 
 ## Introducción
@@ -205,11 +200,3 @@ Ya aprendió a cargar imágenes JPEG, recuperar datos de miniaturas de los metad
 - Apoyo: [Foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Con estos recursos, podrás aprovechar al máximo Aspose.Imaging en tus proyectos Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

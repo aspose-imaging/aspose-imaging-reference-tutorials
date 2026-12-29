@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Útmutató TIFF képek betöltéséhez és mentéséhez az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -158,11 +153,3 @@ A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imagin
 - **Ingyenes próbaverzió:** [Próbaverziók letöltése](https://releases.aspose.com/imaging/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

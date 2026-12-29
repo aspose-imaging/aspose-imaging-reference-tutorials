@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके DICOM छवियों को BMP के रूप में समायोजित और सहेजें: एक व्यापक गाइड
 
 ## परिचय
@@ -182,11 +177,3 @@ DICOM छवि को BMP प्रारूप में परिवर्त
 - **प्रलेखन**: [Aspose.Imaging दस्तावेज़ीकरण](https://reference.aspose.com/imaging/net/)
 - **लाइब्रेरी डाउनलोड करें**: [विज्ञप्ति](https://releases.aspose.com/imaging/net/)
 - **खरीद लाइसेंस**: [Aspose क्रय पोर्टल](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

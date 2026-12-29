@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging में बेजियर वक्र बनाना
 
 Aspose.Imaging for .NET एक शक्तिशाली लाइब्रेरी है जो छवि हेरफेर और प्रसंस्करण के लिए व्यापक समर्थन प्रदान करती है। इस ट्यूटोरियल में, हम आपको Aspose.Imaging for .NET का उपयोग करके बेजियर वक्र बनाने की प्रक्रिया के बारे में बताएंगे। बेजियर वक्र आपके .NET अनुप्रयोगों में सहज और आकर्षक ग्राफिक्स बनाने के लिए आवश्यक हैं।
@@ -134,11 +128,3 @@ A4: हां, Aspose.Imaging for .NET BMP, PNG, JPEG, आदि सहित �
 ### प्रश्न 5: मैं Aspose.Imaging for .NET के लिए अतिरिक्त संसाधन और समर्थन कहां पा सकता हूं?
 
 A5: आप खोज कर सकते हैं [प्रलेखन](https://reference.aspose.com/imaging/net/) Aspose.Imaging for .NET के लिए और मदद की तलाश करें [Aspose.Imaging फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

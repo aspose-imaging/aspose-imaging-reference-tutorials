@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用した WMF 画像の読み込みと切り取り: 総合ガイド
 
 ## 導入
@@ -189,11 +184,3 @@ Aspose.Imaging を使用する際のパフォーマンスを最適化するに�
 - **サポートフォーラム**： [Aspose イメージング サポート](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Aspose.Imaging を使い始め、.NET での画像処理の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

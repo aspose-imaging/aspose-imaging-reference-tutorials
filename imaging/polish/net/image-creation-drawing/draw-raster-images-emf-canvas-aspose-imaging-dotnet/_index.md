@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak narysować obraz rastrowy na płótnie EMF za pomocą Aspose.Imaging .NET
 
 ## Wstęp
@@ -159,11 +154,3 @@ Główne ograniczenie pochodzi z dostępnych zasobów systemowych, a nie z sameg
 
 **5. Jakie formaty plików obsługuje Aspose.Imaging w przypadku obrazów rastrowych?**
 Aspose.Imaging obsługuje szeroką gamę formatów rastrowych, w tym m.in. PNG, JPEG, BMP i TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

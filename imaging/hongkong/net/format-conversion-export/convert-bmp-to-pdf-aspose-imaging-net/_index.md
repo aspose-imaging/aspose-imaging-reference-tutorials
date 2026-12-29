@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 將 BMP 影像轉換為 PDF
 
 在當今的數位世界中，將 BMP 檔案轉換為 PDF 是確保跨平台一致性和相容性的關鍵任務。無論您是以通用格式存檔、共享或分發媒體，本教學都將指導您使用 .NET 中強大的 Aspose.Imaging 庫。
@@ -145,11 +140,3 @@ A5：其他庫包括 ImageMagick 和 Ghostscript，但與 Aspose.Imaging 的簡�
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 希望本指南對您有幫助。現在，不妨嘗試使用 Aspose.Imaging for .NET 將 BMP 檔案轉換為 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

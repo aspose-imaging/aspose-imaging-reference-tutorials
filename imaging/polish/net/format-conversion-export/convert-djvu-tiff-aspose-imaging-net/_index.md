@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja DjVu do TIFF za pomocą Aspose.Imaging .NET: Przewodnik krok po kroku
 
 ## Wstęp
@@ -216,11 +211,3 @@ Odp.: Tak, obsługuje różne formaty, w tym JPEG, PNG, BMP i inne.
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ten przewodnik ma na celu dostarczenie Ci wiedzy i narzędzi potrzebnych do efektywnej konwersji obrazów DjVu przy użyciu Aspose.Imaging dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

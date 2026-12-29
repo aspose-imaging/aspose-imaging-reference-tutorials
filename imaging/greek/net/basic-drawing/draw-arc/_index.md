@@ -11,12 +11,6 @@ url: /el/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Σχεδιάσετε Τόξο με Aspose.Imaging για .NET
 
 Στον κόσμο της επεξεργασίας εικόνας, **πώς να σχεδιάσετε τόξο** είναι μια συνηθισμένη εργασία που μπορεί να προσθέσει οπτικό στυλ σε οποιοδήποτε γραφικό. Με το Aspose.Imaging για .NET μπορείτε να δημιουργήσετε εικόνες BMP, να ορίσετε το μέγεθος της εικόνας και να σχεδιάσετε ένα τόξο με πένα σε λίγες μόνο γραμμές C#. Στο τέλος αυτού του σεμιναρίου θα γνωρίζετε ακριβώς πώς να σχεδιάσετε ένα τόξο, να ορίσετε το φόντο των γραφικών και να αποθηκεύσετε το προκύπτον BMP αρχείο χωρίς κόπο.
@@ -154,11 +148,3 @@ A5: Μπορείτε να επισκεφθείτε το φόρουμ του Aspo
 **Τελευταία Ενημέρωση:** 2026-02-09  
 **Δοκιμή Με:** Aspose.Imaging 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

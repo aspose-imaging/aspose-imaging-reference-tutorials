@@ -49,10 +49,6 @@ url: /hu/java/format-specific-operations/convert-gif-to-tiff-frames-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A képkonverzió elsajátítása: GIF átalakítása TIFF keretekre az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -349,11 +345,3 @@ public class FrameConverter {
 
 - [Java útmutató: TIFF keretek konvertálása JPEG-re az Aspose.Imaging segítségével](/imaging/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/)
 - [Átfogó útmutató: Aspose.Imaging Java képfeldolgozáshoz és exportáláshoz](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

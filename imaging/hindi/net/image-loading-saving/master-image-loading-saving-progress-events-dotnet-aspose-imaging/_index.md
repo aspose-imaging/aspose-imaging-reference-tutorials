@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके प्रगति घटनाओं के साथ .NET में छवि लोड करना और सहेजना सीखें
 
 ## परिचय
@@ -214,11 +209,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
    - यह प्रारूप रूपांतरण, संपादन और मेटाडेटा हेरफेर सहित विभिन्न छवि प्रसंस्करण कार्यों के लिए एक शक्तिशाली लाइब्रेरी है।
 4. **क्या मैं किसी व्यावसायिक परियोजना में Aspose.Imaging का उपयोग कर सकता हूँ?**
    - हां, लाइसेंस खरीदने के बाद आप मूल्यांकन के लिए अस्थायी लाइसेंस का अनुरोध कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

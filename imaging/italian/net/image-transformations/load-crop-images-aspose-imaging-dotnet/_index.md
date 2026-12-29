@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Caricamento e ritaglio efficienti delle immagini con Aspose.Imaging per .NET: una guida passo passo
 
 ## Introduzione
@@ -183,11 +178,3 @@ Per ampliare ulteriormente le tue competenze, valuta la possibilità di esplorar
 - **Forum di supporto:** https://forum.aspose.com/c/imaging/14
 
 Inizia oggi stesso a integrare queste tecniche di gestione delle immagini nei tuoi progetti e scopri la differenza in termini di prestazioni ed efficienza!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

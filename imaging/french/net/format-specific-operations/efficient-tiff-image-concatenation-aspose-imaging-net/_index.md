@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Concaténation efficace d'images TIFF avec Aspose.Imaging .NET : guide complet
 
 ## Introduction
@@ -239,11 +234,3 @@ Chargez et traitez les trames de manière sélective, en veillant à gérer soig
 
 **3. Cette méthode peut-elle être utilisée pour d’autres formats d’image ?**
 Oui, Aspose.Imaging prend en charge divers formats tels que JPEG, PNG, BMP, etc., avec des fonctionnalités similaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

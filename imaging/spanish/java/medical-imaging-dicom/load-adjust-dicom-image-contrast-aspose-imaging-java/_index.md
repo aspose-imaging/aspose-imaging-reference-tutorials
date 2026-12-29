@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y ajustar el contraste de imágenes DICOM con Aspose.Imaging Java
 
 ## Introducción
@@ -182,11 +177,3 @@ Para explorar más a fondo lo que ofrece Aspose.Imaging, considere experimentar 
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Siguiendo esta guía, estará bien preparado para gestionar tareas de procesamiento de imágenes DICOM en sus aplicaciones Java con Aspose.Imaging. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

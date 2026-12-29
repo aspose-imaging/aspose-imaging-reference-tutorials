@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binärisering med Otsu Threshold på DICOM-bild i Aspose.Imaging för .NET
 
 bildbehandlingens och manipulationens värld är effektiva verktyg och bibliotek avgörande. Aspose.Imaging för .NET är ett sådant kraftfullt bibliotek som ger utvecklare möjlighet att arbeta med olika bildformat, inklusive DICOM-filer (Digital Imaging and Communications in Medicine). I den här omfattande guiden kommer vi att utforska binariseringsprocessen med Otsu Threshold på en DICOM-bild med hjälp av Aspose.Imaging för .NET. Vi kommer att dela upp processen i lättförståeliga steg, vilket säkerställer att du kan implementera den här funktionen sömlöst i dina projekt.
@@ -98,11 +92,3 @@ A4: För dokumentation, besök [Aspose.Imaging för .NET-dokumentation](https://
 ### F5: Kan jag prova Aspose.Imaging för .NET innan jag köper?
 
 A5: Ja, du kan utforska funktionerna i Aspose.Imaging för .NET genom att ladda ner en gratis provversion från [den här länken](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

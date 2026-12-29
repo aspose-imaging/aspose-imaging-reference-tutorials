@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhatunk több képkockás TIFF képeket JPEG formátumba az Aspose.Imaging for Java használatával?
 
 ## Bevezetés
@@ -259,11 +254,3 @@ Készen állsz a megoldás bevezetésére? Próbáld ki, és nézd meg, hogyan j
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezekkel az erőforrásokkal és az új ismeretekkel felkészült leszel arra, hogy elkezdj TIFF képeket JPEG formátumba konvertálni az Aspose.Imaging for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /el/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φίλτρο Διαμέσου Java – Εφαρμογή Φίλτρων Διαμέσου και Wiener
 
 Στον κόσμο της επεξεργασίας εικόνας, η αφαίρεση θορύβου και η βελτίωση της ποιότητας της εικόνας είναι κρίσιμες εργασίες. Με **median filter java**, μπορείτε να καθαρίσετε αποτελεσματικά θορυβώδεις εικόνες χρησιμοποιώντας το Aspose.Imaging for Java. Σε αυτό το tutorial, θα σας καθοδηγήσουμε στη διαδικασία εφαρμογής των φίλτρων Median και Wiener για την αποθορυβοποίηση μιας εικόνας, ώστε να επιτύχετε αποτελέσματα επαγγελματικού επιπέδου χωρίς να γράψετε πολύπλοκο κώδικα.
@@ -121,11 +115,3 @@ try (Image image = Image.load(dataDir + "your-noisy-image.png"))
 **Τελευταία Ενημέρωση:** 2026-01-17  
 **Δοκιμή Με:** Aspose.Imaging for Java 24.11  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

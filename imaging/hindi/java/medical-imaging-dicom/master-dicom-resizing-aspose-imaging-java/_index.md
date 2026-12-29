@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # शीर्षक: Aspose.Imaging Java के साथ DICOM इमेज का आकार बदलने में महारत हासिल करना
 
 ## परिचय
@@ -183,11 +178,3 @@ DICOM छवियों का आकार बदलते समय प्र
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 इस व्यापक गाइड का पालन करके, अब आप Aspose.Imaging for Java का उपयोग करके DICOM इमेज प्रोसेसिंग कार्यों को कुशलतापूर्वक प्रबंधित करने में सक्षम हो जाएंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพของภาพใน .NET ด้วย Aspose.Imaging: การโหลดและการปรับคอนทราสต์
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ using (Image image = Image.Load(dataDir + "/aspose-logo.jpg"))
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 ก้าวไปสู่ขั้นตอนถัดไปด้วยการนำการเพิ่มประสิทธิภาพเหล่านี้ไปใช้ในโครงการ .NET ของคุณ และสำรวจว่า Aspose.Imaging จะช่วยยกระดับงานการประมวลผลภาพของคุณได้อย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

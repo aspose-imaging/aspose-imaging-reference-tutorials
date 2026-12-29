@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak upravit kontrast obrazu DICOM pomocí Aspose.Imaging pro .NET: Podrobný návod
 
 ## Zavedení
@@ -163,11 +158,3 @@ A5: Rozhodně. Jeho robustní sada funkcí a optimalizace výkonu ho činí ide�
 - **Podpora**: [Fórum podpory Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 S těmito zdroji a touto příručkou jste dobře vybaveni k zahájení práce s DICOM snímky pomocí Aspose.Imaging v .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

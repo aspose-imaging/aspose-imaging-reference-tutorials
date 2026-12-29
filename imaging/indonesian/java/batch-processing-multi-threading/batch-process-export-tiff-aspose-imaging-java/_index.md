@@ -65,10 +65,6 @@ url: /id/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memutar halaman TIFF di Java dan mengekspor dengan Aspose
 
 ### Pendahuluan
@@ -242,11 +238,3 @@ A: Kunjungi [support forum](https://forum.aspose.com/c/imaging/14) untuk bantuan
 - [Proses tiff multi-page java dengan Aspose.Imaging](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [Pisahkan Frame TIFF Multi Halaman dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Pemrosesan Frame TIFF Efisien di Java dengan Aspose.Imaging](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

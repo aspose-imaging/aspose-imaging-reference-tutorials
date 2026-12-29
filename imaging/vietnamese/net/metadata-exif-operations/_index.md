@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về siêu dữ liệu hình ảnh .NET và EXIF với Aspose.Imaging
 
 Hướng dẫn về siêu dữ liệu và EXIF của chúng tôi cung cấp hướng dẫn toàn diện để quản lý thông tin hình ảnh bằng Aspose.Imaging trong .NET. Các hướng dẫn chi tiết này trình bày cách đọc và ghi dữ liệu EXIF, quản lý siêu dữ liệu XMP, xử lý thông tin hình thu nhỏ và triển khai bảo toàn siêu dữ liệu trong quá trình xử lý hình ảnh. Mỗi hướng dẫn bao gồm các ví dụ mã C# hoàn chỉnh cho các tình huống siêu dữ liệu phổ biến, giúp bạn xây dựng các ứng dụng mạnh mẽ duy trì thông tin hình ảnh quan trọng trong suốt quy trình xử lý.
@@ -48,11 +43,3 @@ Tìm hiểu cách dễ dàng ghi và sửa đổi dữ liệu EXIF cho hình ả
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

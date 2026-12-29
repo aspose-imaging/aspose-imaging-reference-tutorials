@@ -74,10 +74,6 @@ url: /vi/java/format-specific-operations/java-eps-preview-safe-file-deletion-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xem trước hình ảnh EPS và xóa tệp bằng aspose imaging java
 
 ## Giới thiệu
@@ -299,11 +295,3 @@ A: Bật `LoadOptions.setUseEmbeddedColorManagement(true)` để tôn trọng h�
 - [Cách tải và hiển thị hình ảnh với Aspose.Imaging cho Java | Hướng dẫn từng bước](/imaging/java/image-loading-saving/load-display-images-aspose-imaging-java/)
 - [Chuyển đổi EMF sang PDF với Aspose.Imaging Java - Hướng dẫn từng bước](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
 - [Trích xuất thumbnail JPEG với Aspose.Imaging cho Java: Hướng dẫn từng bước](/imaging/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

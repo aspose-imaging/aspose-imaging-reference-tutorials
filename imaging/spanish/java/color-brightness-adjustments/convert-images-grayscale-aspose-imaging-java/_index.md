@@ -29,11 +29,6 @@ Let's go through each section.
 
 I'll produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo almacenar en caché imágenes y convertir imágenes a escala de grises con Aspose.Imaging Java
 
 ## Introducción
@@ -197,11 +192,3 @@ R: Revisa periódicamente la [página de versiones de Aspose.Imaging](https://re
 **Última actualización:** 2026-03-15  
 **Probado con:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

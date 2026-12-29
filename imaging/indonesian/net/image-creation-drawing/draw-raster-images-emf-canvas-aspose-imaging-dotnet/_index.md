@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggambar Gambar Raster pada Kanvas EMF Menggunakan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Keterbatasan utamanya berasal dari sumber daya sistem yang tersedia, bukan dari 
 
 **5. Format file apa yang didukung Aspose.Imaging untuk gambar raster?**
 Aspose.Imaging mendukung berbagai format raster, termasuk PNG, JPEG, BMP, dan TIFF, antara lain.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

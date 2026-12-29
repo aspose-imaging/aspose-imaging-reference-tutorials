@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man blandar bilder med Aspose.Imaging Java: En komplett handledning
 
 ## Introduktion
@@ -213,11 +208,3 @@ A: Se till att dina överläggs- och bakgrundsbilder har hög upplösning. Kontr
 - **Supportforum**: [Aspose Imaging Support](https://forum.aspose.com/c/imaging/14)
 
 Med den här guiden är du väl rustad för att börja blanda bilder med Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

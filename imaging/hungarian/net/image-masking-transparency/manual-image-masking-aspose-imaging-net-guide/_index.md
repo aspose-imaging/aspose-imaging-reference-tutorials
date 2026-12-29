@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató a manuális képmaszkoláshoz az Aspose.Imaging .NET segítségével a zökkenőmentes átlátszóság-szabályozás érdekében
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Az Aspose.Imaging képességeinek további felfedezéséhez érdemes alaposabban
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)
 - **Letöltés**: [Aspose.Imaging kiadások](https://releases.aspose.com/imaging/net/)
 - **Vásárlás**: [Licenc vásárlása](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

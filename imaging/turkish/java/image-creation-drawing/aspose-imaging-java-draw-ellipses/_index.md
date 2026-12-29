@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java'da Ustalaşma: Noktalı ve Sürekli Anahatlarla Elips Çizimi
 
 ## giriiş
@@ -209,11 +204,3 @@ Bu kılavuzu takip ederek, Aspose.Imaging for Java kullanarak hem noktalı hem d
 - **Destek**: https://forum.aspose.com/c/görüntüleme/10
 
 Bu eğitimi yararlı bulmanızı umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

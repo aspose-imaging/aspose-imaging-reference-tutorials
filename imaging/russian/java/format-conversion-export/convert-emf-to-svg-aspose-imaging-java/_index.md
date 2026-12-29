@@ -14,11 +14,6 @@ url: /ru/java/format-conversion-export/convert-emf-to-svg-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование EMF в SVG с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -211,11 +206,3 @@ Image.save(outputFilePath2, svgOptions2);
 **Последнее обновление:** 2026-03-31  
 **Тестировано с:** Aspose.Imaging для Java 25.5  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

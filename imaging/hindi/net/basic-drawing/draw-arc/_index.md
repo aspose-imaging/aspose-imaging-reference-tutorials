@@ -10,12 +10,6 @@ url: /hi/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET के साथ आर्क कैसे बनाएं
 
 ## त्वरित उत्तर
@@ -151,11 +145,3 @@ A5: आप समर्थन और चर्चा के लिए Aspose.Ima
 **अंतिम अपडेट:** 2026-02-09  
 **परीक्षित संस्करण:** Aspose.Imaging 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

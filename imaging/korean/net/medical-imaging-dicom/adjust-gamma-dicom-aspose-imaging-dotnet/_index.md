@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging.NET을 사용하여 DICOM 이미지의 감마를 조정하는 방법
 
 ## 소개
@@ -141,11 +136,3 @@ Aspose.Imaging for .NET을 사용하여 DICOM 이미지의 감마를 조정하�
 - **지원하다**: [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging/14)
 
 즐거운 코딩을 경험하고, Aspose.Imaging으로 DICOM 이미지를 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-Bildverarbeitung meistern: Kopieren und Ändern von EXIF-Daten mit Aspose.Imaging
 
 ## Einführung
@@ -208,11 +203,3 @@ Experimentieren Sie mit verschiedenen EXIF-Feldern und entdecken Sie die erweite
 - **Kostenlose Testversion und temporäre Lizenz**: [Erste Schritte mit Aspose](https://releases.aspose.com/imaging/java/)
 
 Begeben Sie sich noch heute mit Aspose.Imaging auf Ihre Reise zur Beherrschung der Java-Bildverarbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

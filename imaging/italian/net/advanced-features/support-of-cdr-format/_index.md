@@ -10,12 +10,6 @@ url: /it/net/advanced-features/support-of-cdr-format/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere i file CDR con Aspose.Imaging per .NET
 
 Nel mondo della grafica di oggi, in rapida evoluzione, la possibilità di **leggere file CDR** (formato CorelDRAW) direttamente dalla tua applicazione .NET rappresenta un enorme incremento di produttività. Che tu sia un designer che automatizza conversioni batch o uno sviluppatore che crea un visualizzatore personalizzato, sapere *come leggere cdr* ti consente di integrare risorse CorelDRAW senza passaggi manuali di esportazione. In questo tutorial vedremo passo dopo passo come caricare un file CDR, verificarne il formato e confermare di stare realmente lavorando con un documento CorelDRAW—tutto usando Aspose.Imaging per .NET.
@@ -136,11 +130,3 @@ R: I tempi di caricamento sono tipicamente inferiori a 200 ms per file fino a 
 **Ultimo aggiornamento:** 2026-02-12  
 **Testato con:** Aspose.Imaging 24.12 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

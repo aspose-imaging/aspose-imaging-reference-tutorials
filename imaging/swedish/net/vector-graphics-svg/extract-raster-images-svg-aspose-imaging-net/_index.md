@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar rasterbilder från SVG med hjälp av Aspose.Imaging för .NET
 
 ## Introduktion
@@ -144,11 +139,3 @@ Redo att testa det? Implementera den här lösningen i ditt nästa projekt och s
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/imaging/14)
 
 Den här handledningen är utformad för att vägleda dig genom att effektivt använda Aspose.Imaging för .NET, så att du får ut det mesta av detta kraftfulla bibliotek. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

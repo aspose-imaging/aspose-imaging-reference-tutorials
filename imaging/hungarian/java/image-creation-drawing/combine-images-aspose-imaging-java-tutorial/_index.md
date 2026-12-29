@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek kombinálása Aspose.Imaging Java használatával: Lépésről lépésre bemutató
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Készen állsz a megvalósításra? Merülj el magabiztosan a képfeldolgozás v
 - **Támogatás:** https://forum.aspose.com/c/imaging/14
 
 Kezdj el kísérletezni az Aspose.Imaging for Java-val még ma, és tárj fel új lehetőségeket a képfeldolgozásban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /ja/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Imaging で PNG の解像度を設定する方法
 
 ## はじめに
@@ -299,11 +295,3 @@ A: ライブラリはスレッドセーフですので、サーバーの CPU と
 - [Java と Aspose.Imaging ライブラリで PNG の不透明度をマスター](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java 画像解像度 – Aspose.Imaging for Java で画像解像度の整合性をマスター](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Java と Aspose.Imaging で画像読み込みをマスター: ステップバイステップガイド](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

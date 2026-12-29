@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione delle immagini in .NET con Aspose.Imaging: guida al caricamento e al salvataggio
 
 ## Introduzione
@@ -173,11 +168,3 @@ Grazie a questo tutorial, hai appreso le basi del caricamento e del salvataggio 
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguendo questa guida, sarai ora in grado di gestire l'elaborazione delle immagini .NET con sicurezza utilizzando Aspose.Imaging per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /el/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία διαδρομής αποκοπής σε TIFF με Aspose.Imaging για Java
 
 Σε αυτόν τον ολοκληρωμένο οδηγό θα μάθετε **πώς να δημιουργήσετε διαδρομή αποκοπής** σε ένα αρχείο TIFF και πώς να εξάγετε υπάρχουσες διαδρομές χρησιμοποιώντας το Aspose.Imaging για Java. Στο τέλος, θα μπορείτε να μετατρέψετε εικόνες TIFF σε πλήρως επεξεργάσιμα αρχεία PSD, καθιστώντας τα έτοιμα για το Photoshop ή οποιονδήποτε επεξεργαστή που υποστηρίζει διανύσματα.
@@ -281,11 +277,3 @@ A: Τα σύνθετα σχήματα μπορεί να χρειάζονται �
 - [Μετατροπή εικόνας σε PSD με Aspose.Imaging για Java – Οδηγός βήμα‑βήμα](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Πώς να μετατρέψετε TIFF σε GraphicsPath με Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Αποτελεσματική φόρτωση & αποθήκευση εικόνων TIFF σε Java με Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

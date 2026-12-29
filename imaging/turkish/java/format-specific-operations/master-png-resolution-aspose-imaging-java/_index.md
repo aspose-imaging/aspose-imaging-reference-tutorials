@@ -80,10 +80,6 @@ url: /tr/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Imaging kullanarak PNG çözünürlüğünü ayarlama
 
 ## Giriş
@@ -308,10 +304,3 @@ C: Kütüphane iş parçacığı‑güvenlidir; aynı anda onlarca dosyayı işl
 - [Java'da Aspose.Imaging Kütüphanesi ile PNG Opaklığını Öğrenin](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java görüntü çözünürlüğü – Aspose.Imaging for Java ile Görüntü Çözünürlüğü Hizalamasını Öğrenin](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Java'da Aspose.Imaging ile Görüntü Yüklemeyi Öğrenin: Adım‑Adım Kılavuz](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

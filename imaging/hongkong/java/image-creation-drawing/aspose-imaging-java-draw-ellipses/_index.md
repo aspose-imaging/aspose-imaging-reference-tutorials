@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：繪製帶有虛線和連續輪廓的橢圓
 
 ## 介紹
@@ -209,11 +204,3 @@ try (BmpOptions bmpCreateOptions = new BmpOptions()) {
 - **支援**：https://forum.aspose.com/c/imaging/14
 
 希望本教學對您有所幫助。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

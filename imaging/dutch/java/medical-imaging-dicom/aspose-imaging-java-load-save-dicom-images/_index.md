@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java onder de knie krijgen: DICOM-images laden en opslaan
 
 ## Invoering
@@ -184,11 +179,3 @@ In deze tutorial heb je geleerd hoe je DICOM-afbeeldingen laadt en opslaat met A
 - **Ondersteuningsforum:** [Aspose-gemeenschap](https://forum.aspose.com/c/imaging/14)
 
 Deze uitgebreide gids heeft je de vaardigheden bijgebracht die je nodig hebt om DICOM-afbeeldingen in Java-applicaties efficiënt te beheren met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

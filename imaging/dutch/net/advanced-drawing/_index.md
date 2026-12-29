@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerd tekenen
-
 
 Als je je ooit hebt willen verdiepen in de fascinerende wereld van geavanceerd tekenen en beeldmanipulatie met Aspose.Imaging voor .NET, dan ben je hier aan het juiste adres. Dit artikel neemt je mee op een reis door de ins en outs van het benutten van de kracht van Aspose.Imaging om verbluffende graphics te creëren, of je nu een ervaren ontwikkelaar bent of net begint.
 
@@ -46,11 +39,3 @@ Dus waar wacht je nog op? Duik in de wereld van Aspose.Imaging voor .NET en erva
 Ontdek het maken en bewerken van afbeeldingen met Aspose.Imaging voor .NET. Leer eenvoudig afbeeldingen tekenen en bewerken in C#.
 ### [Tekenen met GraphicsPath in Aspose.Imaging voor .NET](./draw-using-graphicspath/)
 Maak verbluffende graphics in .NET met Aspose.Imaging. Ontdek stapsgewijze tutorials en ontgrendel de kracht van beeldverwerking.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

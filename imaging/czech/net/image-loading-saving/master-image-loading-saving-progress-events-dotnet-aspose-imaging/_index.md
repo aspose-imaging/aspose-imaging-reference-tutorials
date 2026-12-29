@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí načítání a ukládání obrázků v .NET s událostmi Progress pomocí Aspose.Imaging
 
 ## Zavedení
@@ -214,11 +209,3 @@ Tento tutoriál vás provedl implementací načítání a ukládání obrázků 
    - Je to výkonná knihovna pro různé úlohy zpracování obrazu, včetně konverze formátů, úprav a manipulace s metadaty.
 4. **Mohu použít Aspose.Imaging v komerčním projektu?**
    - Ano, po zakoupení licence. Můžete požádat o dočasnou licenci pro zkušební použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

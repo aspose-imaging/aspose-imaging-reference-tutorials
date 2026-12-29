@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile DICOM Görüntü İşlemede Ustalaşma
 
 Hızla gelişen tıbbi görüntüleme dünyasında, kaliteyi kaybetmeden görüntüleri verimli bir şekilde işlemek ve sıkıştırmak hayati önem taşır. İster sağlık profesyoneli, ister yazılım geliştiricisi veya veri analisti olun, Aspose.Imaging for Java gibi güçlü araçları kullanarak Dijital Görüntüleme ve Tıpta İletişim (DICOM) dosyalarıyla nasıl çalışacağınızı anlamak iş akışınızı önemli ölçüde kolaylaştırabilir. Bu eğitim, Aspose.Imaging for Java kullanarak çeşitli sıkıştırma seçenekleriyle DICOM görüntülerini yükleme ve kaydetme konusunda size rehberlik edecektir. Dosya boyutunu optimize ederken görüntü kalitesini nasıl yöneteceğinizi, daha hızlı işleme ve depolamayı nasıl sağlayacağınızı öğreneceksiniz.
@@ -240,11 +235,3 @@ C5: Ücretsiz deneme seçenekleri mevcut ancak tam işlevsellik için lisans sat
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, DICOM işleme görevlerinizde Aspose.Imaging for Java'yı kullanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

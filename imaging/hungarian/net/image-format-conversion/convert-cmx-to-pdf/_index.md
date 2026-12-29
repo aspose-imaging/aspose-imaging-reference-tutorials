@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CMX konvertálása PDF-be az Aspose.Imaging for .NET segítségével
 
 A dokumentumfeldolgozás és a képmanipuláció világában az Aspose.Imaging for .NET egy hatékony és sokoldalú eszköz. Számos funkciót kínál a képkonvertáláshoz és -manipulációhoz. Ebben a lépésről lépésre bemutatjuk, hogyan konvertálhat egy CMX fájlt PDF-be az Aspose.Imaging for .NET segítségével.
@@ -119,11 +113,3 @@ A4: Az Aspose.Imaging for .NET számos képformátumot támogat, többek közöt
 ### 5. kérdés: Van támogató közösség az Aspose.Imaging for .NET-hez?
 
 V5: Igen, támogatást kaphat és kapcsolatba léphet a közösséggel az Aspose.Imaging for .NET oldalon. [fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

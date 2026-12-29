@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava a ukládání obrázků DICOM jako BMP pomocí Aspose.Imaging pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -182,11 +177,3 @@ Pro další zkoumání a podporu:
 - **Dokumentace**: [Dokumentace k Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Stáhnout knihovnu**: [Vydání](https://releases.aspose.com/imaging/net/)
 - **Zakoupit licenci**: [Nákupní portál Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

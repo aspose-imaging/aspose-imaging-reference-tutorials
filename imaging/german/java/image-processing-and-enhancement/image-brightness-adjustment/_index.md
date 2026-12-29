@@ -9,12 +9,6 @@ url: /de/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Helligkeit von Bildern mit Aspose.Imaging für Java anpasst
 
 ## Einführung
@@ -141,11 +135,3 @@ In diesem **java image processing‑Tutorial** haben wir **wie man die Helligkei
 **Zuletzt aktualisiert:** 2026-01-17  
 **Getestet mit:** Aspose.Imaging für Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

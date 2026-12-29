@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować i zapisać ulepszony metaplik (EMF) przy użyciu Aspose.Imaging dla Java
 
 ## Wstęp
@@ -199,11 +194,3 @@ Zawsze używaj bloków try-catch do obsługi potencjalnych wyjątków IOExceptio
 - **Wsparcie**:Dołącz do dyskusji na temat [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Dzięki tym zasobom jesteś dobrze wyposażony, aby zagłębić się w przetwarzanie obrazu za pomocą Aspose.Imaging dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

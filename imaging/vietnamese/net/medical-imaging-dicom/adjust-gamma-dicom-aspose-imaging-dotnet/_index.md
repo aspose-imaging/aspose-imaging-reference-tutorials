@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách điều chỉnh Gamma trong hình ảnh DICOM bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -141,11 +136,3 @@ Bạn đã học cách điều chỉnh gamma trong hình ảnh DICOM và lưu ch
 - **Ủng hộ**: [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Chúc bạn viết mã vui vẻ và tận hưởng việc cải thiện hình ảnh DICOM của mình với Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 .NET 圖像浮水印和保護教學課程
 
 透過我們針對 .NET 開發人員的 Aspose.Imaging 浮水印教學掌握影像保護技術。這些逐步指南示範如何添加文字和圖像浮水印、實現對角線浮水印、建立保護性簽名以及應用各種浮水印策略。每個教學都提供了常見保護場景的 C# 程式碼範例，幫助您建立能夠有效保護圖像內容並建立品牌形象，同時保持視覺品質的應用程式。
@@ -36,11 +31,3 @@
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

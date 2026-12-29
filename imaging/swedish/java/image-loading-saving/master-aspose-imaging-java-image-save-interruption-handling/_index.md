@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildsparningsoperationer med avbrottshantering med Aspose.Imaging Java
 
 ## Introduktion
@@ -240,11 +235,3 @@ Genom att följa den här handledningen har du lärt dig hur du implementerar As
 - **Köp och licenser:** För att köpa eller erhålla testlicenser, besök [Asposes köpsida](https://purchase.aspose.com/buy) eller ansök om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 
 Den här omfattande guiden ger dig kunskapen för att effektivt implementera avbrottshantering i bildbehandlingsuppgifter med Aspose.Imaging Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

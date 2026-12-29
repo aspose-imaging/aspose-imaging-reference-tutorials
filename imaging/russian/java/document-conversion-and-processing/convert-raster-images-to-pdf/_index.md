@@ -14,12 +14,6 @@ url: /ru/java/document-conversion-and-processing/convert-raster-images-to-pdf/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование растровых изображений в PDF с помощью Aspose.Imaging для Java
 
 Преобразование растровых изображений в PDF является распространённой задачей, когда нужен портативный, поисковый и универсально просматриваемый документ. В этом руководстве вы узнаете **как преобразовать растр в pdf** с помощью Aspose.Imaging для Java — мощной библиотеки, которая делает процесс простым и надёжным. Независимо от того, работаете ли вы с GIF, PNG или BMP, нижеописанные шаги помогут выполнить чистое, высококачественное преобразование.
@@ -153,11 +147,3 @@ A5: Да, Aspose предоставляет техническую поддер�
 **Последнее обновление:** 2026-05-03  
 **Тестировано с:** Aspose.Imaging for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

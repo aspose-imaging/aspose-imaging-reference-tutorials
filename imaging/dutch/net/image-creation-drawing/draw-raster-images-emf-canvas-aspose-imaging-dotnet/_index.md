@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een rasterafbeelding tekenen op een EMF-canvas met Aspose.Imaging .NET
 
 ## Invoering
@@ -159,11 +154,3 @@ De belangrijkste beperking komt voort uit de beschikbare systeembronnen en niet 
 
 **5. Welke bestandsformaten ondersteunt Aspose.Imaging voor rasterafbeeldingen?**
 Aspose.Imaging ondersteunt een breed scala aan rasterformaten, waaronder PNG, JPEG, BMP en TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /zh-hant/java/format-specific-operations/aspose-imaging-java-tiff-frame-man
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 TIFF 圖像框架操作（使用 Aspose.Imaging Java）
 
 ## 介紹
@@ -267,10 +263,3 @@ A: Aspose.Imaging 可在典型伺服器上以低於 200 MB 記憶體使用量�
 - [Convert Multi-Frame TIFF to JPEG with Aspose.Imaging for Java - A Complete Guide](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Split Multi Page TIFF Frames with Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [process multi frame tiff in Java using Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

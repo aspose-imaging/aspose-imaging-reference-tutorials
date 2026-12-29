@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So lesen Sie JPEG-EXIF-Tags mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -157,11 +152,3 @@ A5: Besuchen Sie die [Aspose.Imaging-Forum](https://forum.aspose.com/c/imaging/1
 - **Herunterladen**: Holen Sie sich die neueste Version von [diese Seite](https://releases.aspose.com/imaging/net/).
 - **Kaufen**: Um eine Lizenz zu erwerben, besuchen Sie [Asposes Einkaufsseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Verfügbar bei [diese Links](https://releases.aspose.com/imaging/net/) Und [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

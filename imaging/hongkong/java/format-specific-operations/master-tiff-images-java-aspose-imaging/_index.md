@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：載入並儲存 TIFF 影像
 
 **介紹**
@@ -169,11 +164,3 @@ outputSettings.setPalette(ColorPaletteHelper.create4BitGrayscale(false));
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 透過遵循這份全面的指南，您可以充分利用 Aspose.Imaging for Java 的潛力，有效率地管理 TIFF 影像。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tải và chuyển đổi hình ảnh với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 - **Ủng hộ**: Nhận trợ giúp thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
 
 Bằng cách tận dụng Aspose.Imaging cho Java, bạn được trang bị để xử lý các tác vụ xử lý hình ảnh phức tạp một cách dễ dàng và hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

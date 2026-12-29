@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование изображений DICOM в оттенки серого с помощью Aspose.Imaging Java
 
 ## Введение
@@ -157,11 +152,3 @@ The `BmpOptions` class используется здесь для указани
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/imaging/14)
 
 Отправьтесь в путешествие с Aspose.Imaging Java и откройте для себя огромный потенциал обработки изображений в Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

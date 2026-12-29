@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: Oldalraszterezés elsajátítása Aspose.Imaging Java segítségével: Teljes körű útmutató a vektoros többoldalas képekhez
 
 ## Bevezetés
@@ -213,11 +208,3 @@ Készen áll arra, hogy képalkotási projektjeit a következő szintre emelje? 
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezzel az útmutatóval hatékonyan használhatod az Aspose.Imaging Java-t a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

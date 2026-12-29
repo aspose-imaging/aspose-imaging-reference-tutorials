@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по тексту и измерениям с Aspose.Imaging .NET
-
 
 Вас заинтриговала идея точного измерения текста на изображениях? Что ж, вы попали по адресу! В этой статье мы погрузимся в мир измерения текста с помощью Aspose.Imaging для .NET. Мы рассмотрим эту мощную библиотеку .NET, которая предлагает точные и эффективные возможности измерения текста. К тому времени, как вы закончите читать, вы будете на пути к тому, чтобы стать экспертом по измерению текста.
 
@@ -36,11 +29,3 @@
 ## Учебники по тексту и измерениям
 ### [Измерение текста в Aspose.Imaging для .NET](./measure-text/)
 Измерение текста на изображениях с помощью Aspose.Imaging для .NET. Мощная библиотека .NET. Точное и эффективное измерение текста.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

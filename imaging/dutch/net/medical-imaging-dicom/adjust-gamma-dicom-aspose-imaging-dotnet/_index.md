@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gamma aanpassen in DICOM-afbeeldingen met Aspose.Imaging .NET
 
 ## Invoering
@@ -141,11 +136,3 @@ Om uw kennis verder te vergroten, kunt u de andere functies van Aspose.Imaging v
 - **Steun**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
 Veel plezier met coderen en geniet van het verbeteren van uw DICOM-afbeeldingen met Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

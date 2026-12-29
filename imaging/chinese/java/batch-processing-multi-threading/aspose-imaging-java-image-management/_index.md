@@ -48,10 +48,6 @@ url: /zh/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何实现 Aspose.Imaging Java：加载、保存和删除图像
 
 ## 介绍
@@ -217,11 +213,3 @@ A: 访问 [Aspose purchase page](https://purchase.aspose.com/buy) 购买完整�
 - [使用 Aspose.Imaging 的高效 Java 图像处理：加载、过滤、保存](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Java 图像处理教程：使用 Aspose.Imaging 将 JPEG 转为 PNG](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Java 图像处理教程 - 使用 Aspose.Imaging for Java 的多线程图像导出](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 이미지 처리 마스터하기: 스무딩 로드 및 적용
 
 오늘날의 디지털 시대에 그래픽 디자인, 출판, 소프트웨어 개발 등 다양한 산업 분야의 개발자는 다양한 이미지 형식을 효율적으로 관리하는 것이 필수적입니다. 이 튜토리얼에서는 Aspose.Imaging for .NET을 사용하여 다양한 유형의 이미지를 로드하고 스무딩 기법을 적용하는 방법을 보여줍니다.
@@ -172,11 +167,3 @@ foreach (string fileName in files)
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따라 하면 이미지 처리 작업에서 Aspose.Imaging for .NET의 강력한 기능을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

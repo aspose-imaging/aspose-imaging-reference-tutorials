@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποθήκευση πλαισίων TIFF ως PNG με το Aspose.Imaging σε .NET
 
 ## Εξοικείωση με την επεξεργασία εικόνας σε .NET: Ένας οδηγός βήμα προς βήμα για την αποθήκευση πλαισίων TIFF ως αρχεία PNG χρησιμοποιώντας το Aspose.Imaging
@@ -183,11 +178,3 @@ foreach (var tiffFrame in multiImage.Frames)
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/imaging/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

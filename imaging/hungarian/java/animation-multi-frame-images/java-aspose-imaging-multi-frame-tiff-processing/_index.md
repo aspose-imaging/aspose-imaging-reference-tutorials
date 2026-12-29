@@ -67,10 +67,6 @@ url: /hu/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF konvertálása JPEG-re Java-ban az Aspose.Imaging segítségével
 
 A modern Java alkalmazásokban gyakran szükség van a **TIFF JPEG-re konvertálására**—különösen, ha többkeretes TIFF fájlokkal dolgozunk szkennerektől, orvosi eszközöktől vagy archívumoktól. Ez az útmutató végigvezet a többkeretes TIFF betöltésén, az egyes keretek kinyerésén, és azok JPEG képként való mentésén az Aspose.Imaging for Java használatával. Emellett megmutatjuk, hogyan állítsuk be a Maven függőséget, kezeljük a licencelést, és optimalizáljuk a memóriahasználatot nagy kötegek esetén.
@@ -223,14 +219,6 @@ A: Az Aspose.Imaging automatikusan kitömöríti a támogatott TIFF tömöríté
 **Tesztelt verzió:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -248,11 +236,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Aspose.Imaging Java: TIFF keretek hatékony betöltése és mentése](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
 - [Tiff keretek kinyerése BMP-be Aspose Imaging Java](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [többkeretes tiff feldolgozása Java-ban az Aspose.Imaging használatával](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

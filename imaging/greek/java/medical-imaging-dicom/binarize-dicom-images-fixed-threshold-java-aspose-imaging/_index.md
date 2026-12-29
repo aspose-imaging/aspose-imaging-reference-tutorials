@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εκτελέσετε δυαδοποίηση με σταθερό όριο σε εικόνες DICOM χρησιμοποιώντας το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ image.save(outputFile, new BmpOptions());
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε πριν αγοράσετε στο [Κυκλοφορίες](https://releases.aspose.com/imaging/java/) ή να λάβετε προσωρινή άδεια από [Προσωρινές άδειες](https://purchase.aspose.com/temporary-license/).
 
 Ακολουθώντας αυτό το σεμινάριο, θα πρέπει πλέον να είστε σε θέση να εφαρμόσετε δυαδοποίηση με σταθερό κατώφλι σε εικόνες DICOM χρησιμοποιώντας αποτελεσματικά το Aspose.Imaging για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

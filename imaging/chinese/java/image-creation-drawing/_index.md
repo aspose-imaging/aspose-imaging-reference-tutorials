@@ -6,11 +6,6 @@ url: /zh/java/image-creation-drawing/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 的图像创建与绘制教程
 
 如果您希望 **combine images Java**‑style 或以编程方式绘制图形，您来对地方了。此中心汇集了所有必备的 Aspose.Imaging for Java 教程，帮助您掌握图像创建、形状绘制以及高级操作。无论您想 **draw shapes Java**、**create BMP images Java**，还是仅仅进行图像混合与合并，每篇指南都会一步步带您完成代码实现。
@@ -135,11 +130,3 @@ A: 完全可以。该库是纯 Java 的，可在构建脚本、Maven 插件或 D
 **最后更新：** 2026-01-04  
 **测试环境：** Aspose.Imaging 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

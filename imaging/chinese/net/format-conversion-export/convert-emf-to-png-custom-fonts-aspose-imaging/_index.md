@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 中的自定义字体将 EMF 转换为 PNG：分步指南
 
 ## 介绍
@@ -193,11 +188,3 @@ Aspose.Imaging for .NET 提供跨多个领域的多功能应用程序：
 
 ## 资源
 - **文档**： [Aspose.Imaging .NET参考](https://reference.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

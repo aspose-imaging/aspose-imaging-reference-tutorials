@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل الصور النقطية إلى SVG باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -170,11 +165,3 @@ foreach (string path in paths)
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 مع هذا الدليل الشامل، أنت جاهز لبدء استخدام Aspose.Imaging لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

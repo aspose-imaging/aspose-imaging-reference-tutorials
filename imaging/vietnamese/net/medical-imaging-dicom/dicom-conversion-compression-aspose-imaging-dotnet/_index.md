@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về chuyển đổi DICOM với các tùy chọn nén bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 ## Phần Câu hỏi thường gặp
 1. **Tôi có thể sử dụng Aspose.Imaging miễn phí không?**
    - Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://purchase.aspose.com/temporary-license/), cho phép bạn đánh giá các tính năng trước khi mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

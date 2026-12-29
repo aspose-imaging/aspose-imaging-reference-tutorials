@@ -8,12 +8,6 @@ url: /net/basic-drawing/
 date: 2026-02-09
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Basic Drawing with Aspose.Imaging for .NET
 
 If you've ever marveled at the beauty of digital graphics and wondered how to create them, you're in the right place. **In this guide you'll learn how to create ellipse with Aspose.Imaging for .NET** while also mastering other essential drawing primitives. Aspose.Imaging for .NET opens up a world of possibilities, allowing you to unleash your creativity through drawing. Whether you're a seasoned developer or just dipping your toes into the world of .NET graphics, these step‑by‑step guides will make the process easy and enjoyable.
@@ -75,15 +69,15 @@ Rectangles serve as the basis for various design elements and are essential in c
 In conclusion, the world of graphic design is at your fingertips with Aspose.Imaging for .NET. These step‑by‑step tutorials will empower you to create visually stunning graphics and bring your creative ideas to life. So, dive into the world of drawing with Aspose.Imaging for .NET and unlock your artistic potential.
 
 ## Basic drawing tutorials
-### [Draw Arc in Aspose.Imaging for .NET]({{< relref "draw-arc/_index.md" >}})
+### [Draw Arc in Aspose.Imaging for .NET](draw-arc/)
 Learn how to draw arcs with Aspose.Imaging for .NET, a powerful image manipulation tool. Step-by-step guide for creating stunning visuals.
-### [Draw Bezier Curve in Aspose.Imaging for .NET]({{< relref "draw-bezier-curve/_index.md" >}})
+### [Draw Bezier Curve in Aspose.Imaging for .NET](draw-bezier-curve/)
 Learn how to draw Bezier curves in Aspose.Imaging for .NET. Enhance your .NET graphics with this step-by-step guide.
-### [Draw Ellipse in Aspose.Imaging for .NET]({{< relref "draw-ellipse/_index.md" >}})
+### [Draw Ellipse in Aspose.Imaging for .NET](draw-ellipse/)
 Learn to draw ellipses in Aspose.Imaging for .NET, a versatile image manipulation library. Create stunning graphics with ease.
-### [Draw Lines in Aspose.Imaging for .NET]({{< relref "draw-lines/_index.md" >}})
+### [Draw Lines in Aspose.Imaging for .NET](draw-lines/)
 Learn how to draw precise lines in Aspose.Imaging for .NET. This step-by-step guide covers image creation, line drawing, and more.
-### [Draw Rectangle in Aspose.Imaging for .NET]({{< relref "draw-rectangle/_index.md" >}})
+### [Draw Rectangle in Aspose.Imaging for .NET](draw-rectangle/)
 Learn to draw rectangles in Aspose.Imaging for .NET - a versatile tool for image manipulation in your .NET applications.
 
 ## Frequently asked questions
@@ -108,11 +102,3 @@ A: Check the detailed sub‑tutorials listed above or visit the official Aspose.
 **Last Updated:** 2026-02-09  
 **Tested With:** Aspose.Imaging for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

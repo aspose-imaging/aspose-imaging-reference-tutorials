@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET による自動画像マスキング: ステップバイステップガイド
 ## 導入
 今日のデジタル時代において、効率的な画像操作はコンテンツ制作とプレゼンテーションに不可欠です。画像マスキングなどのタスクを自動化することで、時間を節約し、品質を向上させることができます。 **Aspose.Imaging .NET 版** グラフカット方式を使用した自動画像マスキングなどの高度な画像処理機能を簡素化します。
@@ -159,11 +154,3 @@ Aspose.Imaging の、画像変換や画像操作といったその他の機能�
    自動画像マスキングは前景と背景を分離するのに役立ち、電子商取引の製品画像に最適です。
 2. **Aspose.Imaging for .NET を使用する際にパフォーマンスを最適化するにはどうすればよいですか?**
    リソースを効率的に管理し、複数のタスクを同時に処理するための並列処理を検討します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

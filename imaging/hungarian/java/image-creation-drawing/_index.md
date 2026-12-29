@@ -8,11 +8,6 @@ url: /hu/java/image-creation-drawing/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képkészítés és Rajzolási Oktatóanyagok Aspose.Imaging for Java használatával
 
 Ha **Java‑stílusban szeretnél képeket kombinálni** vagy programozottan grafikákat rajzolni, jó helyen jársz. Ez a központ összegyűjti az összes szükséges Aspose.Imaging for Java oktatóanyagot, amely a képkészítés, alakzatok rajzolása és fejlett manipuláció elsajátításához kell. Akár **alakzatok rajzolása Java**, **BMP képek létrehozása Java**, vagy egyszerűen képek keverése és kombinálása a cél, minden útmutató lépésről‑lépésre végigvezet a kódon.
@@ -137,11 +132,3 @@ V: Természetesen. A könyvtár tiszta Java, ezért meghívható build‑szkript
 **Utolsó frissítés:** 2026-01-04  
 **Tesztelt verzió:** Aspose.Imaging 24.11 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

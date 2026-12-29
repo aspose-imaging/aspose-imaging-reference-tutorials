@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java elsajátítása: Hogyan nyithatunk meg egy képet egy adatfolyam használatával
 
 ## Bevezetés
@@ -161,11 +156,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet képeket megnyitni é
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ez az átfogó útmutató segít hatékonyan megvalósítani és használni az Aspose.Imaging Java-t stream-alapú képfeldolgozáshoz, növelve alkalmazásai teljesítményét és képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile Görüntü İşlemede Ustalaşma: EMF'yi Yükleme, Kırpma ve PNG'ye Dönüştürme
 
 ## giriiş
@@ -212,11 +207,3 @@ Artık Aspose.Imaging for Java kullanarak EMF dosyalarını yüklemeyi, kırpmay
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Görüntü işleme yeteneklerinizi geliştirmek için Aspose.Imaging Java'nın gücünü bugünden kullanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

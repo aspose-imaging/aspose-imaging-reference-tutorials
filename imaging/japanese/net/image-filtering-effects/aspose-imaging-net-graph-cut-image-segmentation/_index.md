@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET による画像セグメンテーションの習得: グラフカット自動マスキングの包括的ガイド
 
 ## 導入
@@ -179,11 +174,3 @@ Aspose.ImagingのGraph Cut Auto Masking機能を.NETアプリケーションに�
 - **ダウンロード**最新リリースにアクセスするには [Aspose リリース](https://releases。aspose.com/imaging/net/).
 - **購入と無料トライアル**公式ストアで試用または購入することを検討してください [Aspose 購入ページ](https://purchase.aspose.com/buy) そして [無料トライアル](https://releases。aspose.com/imaging/net/).
 - **サポート**ご質問がありましたら、 [Aspose サポートフォーラム](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 이미지 처리 마스터하기: Aspose.Imaging Java에 대한 포괄적인 가이드
 
 ## 소개
@@ -185,11 +180,3 @@ Aspose.Imaging은 JPEG, PNG, GIF, BMP, TIFF 등 다양한 형식을 지원합니
 - **지원하다:** [Aspose 포럼 지원](https://forum.aspose.com/c/imaging/14) 
 
 이 포괄적인 가이드를 통해 Aspose.Imaging for Java를 프로젝트에 활용할 수 있는 준비를 마쳤습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

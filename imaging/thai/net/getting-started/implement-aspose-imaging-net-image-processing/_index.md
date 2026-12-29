@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Imaging สำหรับ .NET: เทคนิคการโหลดภาพและการแปลงเป็นไบนารี
 ## การแนะนำ
 ในยุคดิจิทัล การประมวลผลภาพที่มีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับแอปพลิเคชันต่างๆ เช่น การพัฒนาเว็บและการวิเคราะห์ข้อมูล บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้งาน **Aspose.Imaging สำหรับ .NET** การโหลด แคช และแปลงรูปภาพเป็นไบนารีโดยใช้การกำหนดเกณฑ์ Otsu ซึ่งเป็นวิธีอันทรงพลังที่ช่วยเพิ่มความคมชัดในงานประมวลผลภาพ
@@ -128,11 +123,3 @@ Aspose.Imaging สำหรับ .NET เป็นไลบรารีที�
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถใช้งานการประมวลผลภาพที่มีประสิทธิภาพในแอปพลิเคชัน .NET โดยใช้ Aspose.Imaging ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

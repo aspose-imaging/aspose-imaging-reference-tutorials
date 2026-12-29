@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images avec Aspose.Imaging Java : chargement et enregistrement d'images TIFF au format PNG
 
 ## Introduction
@@ -168,11 +163,3 @@ Vous devriez maintenant maîtriser le chargement d'images TIFF et l'enregistreme
 - **Soutien**:Rejoignez les discussions et demandez de l'aide à [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise d'Aspose.Imaging en Java et transformez votre façon de gérer les tâches de traitement d'images !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

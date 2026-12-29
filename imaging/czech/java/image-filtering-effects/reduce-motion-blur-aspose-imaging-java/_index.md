@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak omezit rozmazání pohybu v obrazech pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -240,11 +235,3 @@ Pro další informace a podporu se podívejte na následující zdroje:
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tato komplexní příručka by vám měla poskytnout znalosti, jak efektivně omezit rozmazání pohybem ve vašich obrázcích pomocí Aspose.Imaging pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

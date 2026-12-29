@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binariseer DICOM-afbeeldingen met behulp van Bradley's adaptieve drempelwaarde met Aspose.Imaging .NET
 
 ## Invoering
@@ -170,11 +165,3 @@ A5: Hoewel effectief, is het het meest geschikt voor afbeeldingen met opvallende
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Ga op reis met Aspose.Imaging voor .NET en ontgrendel nieuwe mogelijkheden op het gebied van medische beeldvorming!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

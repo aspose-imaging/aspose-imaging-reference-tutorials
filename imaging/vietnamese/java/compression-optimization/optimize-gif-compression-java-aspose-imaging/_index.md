@@ -14,11 +14,6 @@ url: /vi/java/compression-optimization/optimize-gif-compression-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thực Hiện Nén GIF Mất Dữ Liệu trong Java Sử Dụng Aspose.Imaging
 
 ## Introduction
@@ -197,14 +192,6 @@ A5: Có, bạn có thể tham gia thảo luận tại [Aspose Imaging Forum](htt
 - **Hỗ trợ:** Tham gia thảo luận trong [Aspose Imaging Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể hiệu quả **nén gif động** bằng Aspose.Imaging cho Java, đạt được kích thước nhỏ hơn trong khi duy trì chất lượng hình ảnh mà người dùng của bạn mong đợi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

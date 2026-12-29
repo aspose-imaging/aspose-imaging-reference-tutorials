@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildmetadatenverwaltung mit Aspose.Imaging .NET für DICOM-Dateien meistern
 
 ## Einführung
@@ -198,11 +193,3 @@ Die nächsten Schritte umfassen die Integration dieser Lösungen in größere Pr
 - **Unterstützung:** [Community-Forum](https://forum.aspose.com/c/imaging/14)
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, Bildmetadaten mit Aspose.Imaging für .NET sicher zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

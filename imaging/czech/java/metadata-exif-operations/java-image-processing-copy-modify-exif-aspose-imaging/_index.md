@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu v Javě: Kopírování a úprava dat EXIF pomocí Aspose.Imaging
 
 ## Zavedení
@@ -208,11 +203,3 @@ Experimentujte s různými poli EXIF a prozkoumejte pokročilejší funkce, kter
 - **Bezplatná zkušební verze a dočasná licence**: [Začněte s Aspose](https://releases.aspose.com/imaging/java/)
 
 Vydejte se na cestu k zvládnutí zpracování obrazu v Javě s Aspose.Imaging ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

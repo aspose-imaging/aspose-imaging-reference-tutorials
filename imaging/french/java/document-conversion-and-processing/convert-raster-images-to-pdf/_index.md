@@ -14,12 +14,6 @@ url: /fr/java/document-conversion-and-processing/convert-raster-images-to-pdf/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir le raster en PDF avec Aspose.Imaging pour Java
 
 La conversion d'images raster en PDF est une exigence courante lorsque vous avez besoin d'un document portable, consultable et universellement affichable. Dans ce tutoriel, vous apprendrez **comment convertir le raster en pdf** en utilisant Aspose.Imaging pour Java, une bibliothèque puissante qui rend le processus simple et fiable. Que vous manipuliez des GIF, des PNG ou des fichiers BMP, les étapes ci‑dessous vous guideront à travers une conversion propre et de haute qualité.
@@ -136,11 +130,3 @@ R : Oui, Aspose.Imaging gère les TIFF multi‑pages et peut convertir chaque 
 **Dernière mise à jour:** 2026-05-03  
 **Testé avec:** Aspose.Imaging for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

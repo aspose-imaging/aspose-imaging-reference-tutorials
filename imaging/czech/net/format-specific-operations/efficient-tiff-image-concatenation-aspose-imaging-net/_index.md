@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní zřetězení obrázků TIFF s Aspose.Imaging .NET: Komplexní průvodce
 
 ## Zavedení
@@ -239,11 +234,3 @@ Selektivně načítá a zpracovává snímky, což zajišťuje pečlivou správu
 
 **3. Lze tuto metodu použít i pro jiné obrazové formáty?**
 Ano, Aspose.Imaging podporuje různé formáty jako JPEG, PNG, BMP atd. s podobnou funkcionalitou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

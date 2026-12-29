@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarizálás Bradley adaptív küszöbértékével DICOM képen az Aspose.Imaging for .NET programban
 
 Szeretnéd Bradley adaptív küszöbértékét alkalmazni egy DICOM képre az Aspose.Imaging for .NET segítségével? Ebben az átfogó oktatóanyagban lépésről lépésre végigvezetünk a folyamaton. Az útmutató végére hatékonyan fogsz tudni binarizálni DICOM képeket. Mindent lefedünk az előfeltételektől kezdve a névterek importálásán át az egyes példák több lépésre bontásáig.
@@ -32,7 +26,6 @@ Készítse elő a binarizálni kívánt DICOM képet. A DICOM kép fájlelérés
 ## Névterek importálása
 
 Ebben a szakaszban importáljuk a szükséges névtereket az Aspose.Imaging for .NET használatához. Ez a lépés elengedhetetlen ahhoz, hogy az összes funkció elérhető legyen a kódod számára.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Igen, hozzáférhet egy ingyenes próbaverzióhoz [itt](https://releases.asp
 ### 5. kérdés: Hogyan kaphatok támogatást az Aspose.Imaging for .NET-hez?
 
 V5: Csatlakozhatsz az Aspose közösséghez, és támogatást kaphatsz más fejlesztőktől a következő oldalon: [Aspose Fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

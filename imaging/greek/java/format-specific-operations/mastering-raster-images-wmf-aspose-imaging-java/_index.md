@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Τίτλος: Mastering Aspose.Imaging Java: Φόρτωση και σχεδίαση εικόνων ράστερ σε WMF
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ try (WmfImage resultImage = graphics.endRecording()) {
 - **Φόρουμ υποστήριξης:** https://forum.aspose.com/c/imaging/14
 
 Αξιοποιώντας το Aspose.Imaging για Java, μπορείτε να βελτιώσετε τις εφαρμογές σας με προηγμένες δυνατότητες επεξεργασίας εικόνας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

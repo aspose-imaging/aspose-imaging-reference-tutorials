@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengonversi Frame TIFF ke JPEG Menggunakan Aspose.Imaging .NET: Tutorial Lengkap
 
 ## Perkenalan
@@ -227,11 +222,3 @@ Anda kini telah mempelajari cara mengonversi bingkai TIFF menjadi JPEG secara ef
    - Ini adalah pustaka hebat yang menyederhanakan manipulasi gambar, termasuk tugas konversi dan pengeditan.
 2. **Bisakah saya mengonversi gambar TIFF ke format selain JPEG menggunakan Aspose.Imaging?**
    - Ya, Aspose.Imaging mendukung berbagai format gambar untuk konversi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

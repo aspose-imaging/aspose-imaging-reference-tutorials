@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Memanipulasi Gambar JPEG dengan Aspose.Imaging Java
 
 ## Perkenalan
@@ -201,11 +196,3 @@ Siap untuk lebih banyak lagi? Terapkan teknik-teknik ini dalam proyek Anda berik
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan panduan lengkap ini, Anda kini siap menguasai manipulasi gambar menggunakan Aspose.Imaging di Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

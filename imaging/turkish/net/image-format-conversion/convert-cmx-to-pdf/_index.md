@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CMX'i Aspose.Imaging for .NET ile PDF'ye dönüştürün
 
 Belge işleme ve görüntü işleme dünyasında, Aspose.Imaging for .NET güçlü ve çok yönlü bir araç olarak öne çıkıyor. Görüntü dönüştürme ve işleme için çok çeşitli özellikler sunuyor. Bu adım adım kılavuzda, Aspose.Imaging for .NET kullanarak bir CMX dosyasını PDF'ye dönüştürme sürecinde size yol göstereceğiz.
@@ -119,11 +113,3 @@ C4: Aspose.Imaging for .NET, BMP, JPEG, PNG ve TIFF dahil olmak üzere çok çe�
 ### S5: Aspose.Imaging for .NET için bir destek topluluğu var mı?
 
 C5: Evet, Aspose.Imaging for .NET'te toplulukla destek bulabilir ve etkileşim kurabilirsiniz. [forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

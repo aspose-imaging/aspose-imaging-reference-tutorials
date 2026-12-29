@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Cara Memuat dan Menyimpan File EMF dengan Mudah
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Siap untuk mulai menerapkan solusi ini dalam proyek Anda? Pelajari Aspose.Imagin
 - **Forum Dukungan:** [Komunitas Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda dengan Aspose.Imaging untuk .NET hari ini dan tingkatkan kemampuan pemrosesan gambar aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

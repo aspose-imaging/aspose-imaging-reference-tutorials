@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie Linien- und Formzeichnungen in Java mit Aspose.Imaging
 
 ## Einführung
@@ -244,11 +239,3 @@ Sie haben gelernt, wie Sie die Aspose.Imaging-Bibliothek nutzen, um Linien, Form
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Nachdem Sie nun eine umfassende Anleitung zur Implementierung von Zeichenfunktionen mit Aspose.Imaging für Java erhalten haben, können Sie mit dem Experimentieren beginnen und diese Techniken in Ihre Projekte integrieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

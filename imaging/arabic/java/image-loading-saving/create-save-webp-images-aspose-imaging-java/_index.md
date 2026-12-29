@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صورة WebP وحفظها باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -189,11 +184,3 @@ A4: عادةً ما تكون صور WebP أصغر حجمًا من صور JPEG أ
 - **يدعم**: [منتدى Aspose للتصوير](https://forum.aspose.com/c/imaging/14)
 
 بفضل هذه الموارد وهذا الدليل، أنت جاهز تمامًا لبدء دمج صور WebP في مشاريع Java الخاصة بك باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

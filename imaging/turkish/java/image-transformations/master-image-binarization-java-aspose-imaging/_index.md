@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java kullanarak Sabit Eşikli Görüntü İkilileştirmede Ustalaşma
 
 **giriiş**
@@ -194,11 +189,3 @@ C5: Evet, Aspose.Imaging JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çok
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Bu öğreticiyi takip ederek, Aspose.Imaging for Java kullanarak görüntü ikilileştirme görevlerini etkili bir şekilde ele almak için gereken becerileri edindiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

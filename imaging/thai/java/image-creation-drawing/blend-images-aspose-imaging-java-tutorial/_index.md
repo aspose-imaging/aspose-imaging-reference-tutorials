@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการผสมภาพโดยใช้ Aspose.Imaging Java: บทช่วยสอนแบบสมบูรณ์
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ A: ตรวจสอบให้แน่ใจว่าภาพซ้อน�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนการถ่ายภาพ Aspose](https://forum.aspose.com/c/imaging/14)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วสำหรับการเริ่มต้นผสมผสานภาพโดยใช้ Aspose.Imaging สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

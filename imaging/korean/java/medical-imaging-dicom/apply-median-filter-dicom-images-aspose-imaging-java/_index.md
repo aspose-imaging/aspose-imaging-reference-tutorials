@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 제목: Aspose.Imaging Java를 사용한 DICOM 이미지 처리 마스터링: 중앙값 필터 적용
 
 ## 소개
@@ -188,11 +183,3 @@ A: 다른 것을 사용하세요 `ImageOptions` Aspose.Imaging에서 제공하�
 - **지원 포럼**: [Aspose.Imaging 지원](https://forum.aspose.com/c/imaging/14)
 
 지금 당장 Aspose.Imaging for Java의 강력한 이미지 처리 기능을 탐색해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

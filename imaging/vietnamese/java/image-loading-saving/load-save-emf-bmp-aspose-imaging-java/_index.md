@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn: Cách tải và lưu tệp EMF dưới dạng BMP bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ A: Luôn thử nghiệm với nhiều kích thước tệp khác nhau, xử lý 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ có khả năng xử lý hiệu quả các tệp EMF và tận dụng các tính năng mạnh mẽ của Aspose.Imaging trong các dự án Java của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

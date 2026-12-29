@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyaringan Gambar DICOM dengan Aspose.Imaging untuk Java
 
 Seiring dengan kemajuan bidang pencitraan medis, kemampuan untuk memproses gambar DICOM (Digital Imaging and Communications in Medicine) menjadi semakin penting. Gambar DICOM kaya akan informasi medis, tetapi terkadang, gambar tersebut memerlukan penyempurnaan dan filter untuk meningkatkan kualitasnya atau mengekstraksi fitur tertentu. Dalam panduan komprehensif ini, kami akan memandu Anda melalui proses penerapan filter pada gambar DICOM menggunakan Aspose.Imaging untuk Java. Pustaka canggih ini menyediakan berbagai fitur untuk pemrosesan dan manipulasi gambar, menjadikannya alat yang sangat berharga bagi para profesional perawatan kesehatan, peneliti, dan pengembang.
@@ -117,11 +111,3 @@ A4: Ya, Aspose.Imaging untuk Java menawarkan berbagai filter dan opsi untuk pemr
 ### Q5: Di mana saya bisa mendapatkan dukungan untuk Aspose.Imaging untuk Java?
 
 A5: Anda dapat mengunjungi forum komunitas Aspose.Imaging [Di Sini](https://forum.aspose.com/) untuk mengajukan pertanyaan, mencari bantuan, dan terlibat dengan masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

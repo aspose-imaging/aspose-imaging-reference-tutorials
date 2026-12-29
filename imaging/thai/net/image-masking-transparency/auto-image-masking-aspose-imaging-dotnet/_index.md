@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างภาพอัตโนมัติด้วย Aspose.Imaging สำหรับ .NET: คำแนะนำทีละขั้นตอน
 ## การแนะนำ
 ในยุคดิจิทัลทุกวันนี้ การจัดการรูปภาพอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการสร้างและนำเสนอเนื้อหา การทำให้การทำงานอัตโนมัติ เช่น การมาส์กรูปภาพ ช่วยประหยัดเวลาและปรับปรุงคุณภาพได้ **Aspose.Imaging สำหรับ .NET** ทำให้คุณสมบัติการประมวลผลภาพขั้นสูงง่ายขึ้น เช่น การปกปิดภาพอัตโนมัติโดยใช้กระบวนการ Graph Cut
@@ -159,11 +154,3 @@ license.SetLicense("path_to_license.lic");
    การมาส์กภาพอัตโนมัติช่วยแยกส่วนพื้นหน้าจากพื้นหลัง เหมาะสำหรับภาพผลิตภัณฑ์อีคอมเมิร์ซ
 2. **ฉันจะเพิ่มประสิทธิภาพการทำงานได้อย่างไรเมื่อใช้ Aspose.Imaging สำหรับ .NET?**
    จัดการทรัพยากรอย่างมีประสิทธิภาพและพิจารณาการประมวลผลแบบขนานเพื่อจัดการงานหลาย ๆ งานพร้อมกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

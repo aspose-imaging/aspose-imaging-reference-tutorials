@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Imaging for .NET 中在 WMF 上绘制光栅图像
-
 
 在 .NET 开发领域，Aspose.Imaging 是一款多功能工具，使开发人员能够操作和处理各种格式的图像。Aspose.Imaging 的众多功能中，包括能够在 Windows 图元文件 (WMF) 文档上绘制光栅图像的功能。当您需要将图像叠加到矢量文档上时，此功能非常有用，它为您开启了无限的创意可能性。
 
@@ -122,14 +115,4 @@ using (WmfImage resultImage = graphics.EndRecording())
 ### 在哪里可以找到 Aspose.Imaging for .NET 的支持和其他资源？
    - 您可以在 Aspose.Imaging 社区上找到大量文档并寻求帮助 [Aspose.Imaging 支持论坛](https://forum。aspose.com/).
 
-
 现在，您已经掌握了使用 Aspose.Imaging for .NET 将图像绘制无缝集成到 .NET 应用程序中的知识。这项创新功能将为您开启一个无限可能的世界，让您能够使用图像叠加功能增强项目。如果您有任何疑问或需要进一步的帮助，请随时通过 Aspose.Imaging 支持论坛联系社区。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

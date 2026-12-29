@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Imaging for .NET 中将图像导出为 DICOM
 
 在医学影像领域，医学数字成像与通信 (DICOM) 格式无疑是王者。DICOM 文件用于存储和管理医学图像及相关信息，从而促进不同医疗保健系统之间医学图像的无缝交换和解读。如果您希望在 .NET 应用程序中使用 DICOM 文件，那么您来对地方了。在本教程中，我们将深入探讨如何使用 Aspose.Imaging for .NET（一个功能强大的库，可简化此过程）将图像导出为 DICOM 格式。完成本指南后，您将掌握充分利用 Aspose.Imaging for .NET 的潜力并轻松创建 DICOM 文件的知识。
@@ -114,11 +108,3 @@ A4：Aspose.Imaging for .NET 允许您在转换过程中操作和自定义 DICOM
 ### 问题5：Aspose.Imaging for .NET 有试用版吗？
 
 答5：是的，您可以免费试用 Aspose.Imaging for .NET 来评估其功能。您可以下载试用版 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,12 +38,6 @@ url: /id/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perpustakaan Manipulasi Gambar Java – Memperluas dan Memotong Gambar Menggunakan Aspose.Imaging
 
 Memanipulasi gambar adalah kebutuhan harian bagi pengembang web, desainer, dan siapa saja yang bekerja dengan media digital. Dalam tutorial ini Anda akan belajar **cara memperluas gambar** dan kemudian memotongnya secara efisien dengan Aspose.Imaging untuk Java, sebuah **perpustakaan manipulasi gambar java** terkemuka. Kami akan membahas alur kerja lengkap—dari memuat gambar sumber hingga menyimpan data dalam cache, mendefinisikan persegi panjang pemotongan, dan akhirnya menyimpan hasil pemotongan.
@@ -160,17 +154,8 @@ Jelajahi lebih lanjut dengan bereksperimen pada transformasi lain seperti rotasi
 **Diuji Dengan:** Aspose.Imaging for Java 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Pemrosesan Gambar Java dengan Aspose.Imaging: Muat, Cache, dan Crop](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Menguasai Pemrosesan Gambar dengan Aspose.Imaging untuk Java: Muat, Simpan & Hapus Latar Belakang](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Pemrosesan Gambar Paralel di Java dengan Aspose.Imaging: Multithreading & Penanganan Batch](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

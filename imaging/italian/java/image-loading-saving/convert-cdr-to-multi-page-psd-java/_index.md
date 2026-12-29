@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare un'immagine CDR e salvarla come PSD multipagina utilizzando Aspose.Imaging per Java
 
 ## Introduzione
@@ -209,11 +204,3 @@ In questo tutorial, abbiamo esplorato come utilizzare Aspose.Imaging per Java pe
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguendo questa guida, sarai pronto a gestire le attività di caricamento e conversione delle immagini CDR nelle tue applicazioni Java utilizzando Aspose.Imaging. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

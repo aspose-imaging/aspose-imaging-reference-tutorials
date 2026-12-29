@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-afbeeldingen verkleinen met Aspose.Imaging voor Java
 
 Wilt u SVG-afbeeldingen efficiënt en effectief verkleinen met Java? Aspose.Imaging voor Java biedt een krachtige oplossing om u hierbij te helpen. In deze uitgebreide handleiding leiden we u stap voor stap door het proces, beginnend bij de vereisten, het importeren van pakketten en het opsplitsen van elk voorbeeld in gedetailleerde stappen.
@@ -43,7 +37,6 @@ import com.aspose.imaging.imageoptions.SvgRasterizationOptions;
 ```
 
 Nu u de vereiste pakketten hebt geïmporteerd, kunnen we het voorbeeld opsplitsen in meerdere stappen en stap voor stap de grootte van een SVG-afbeelding aanpassen.
-
 
 ## Stap 1: Definieer de directorypaden
 
@@ -121,11 +114,3 @@ A4: Ja, Aspose.Imaging biedt een breed scala aan functies, waaronder het bijsnij
 ### V5: Kan ik Aspose.Imaging gebruiken in commerciële projecten?
 
 A5: Ja, Aspose.Imaging kan worden gebruikt in commerciële projecten. Licentie-informatie vindt u op de Aspose-website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 이미지 처리 마스터하기: Aspose.Imaging을 사용하여 수정 날짜 로드 및 검색
 
 ## 소개
@@ -136,11 +131,3 @@ A: Aspose.Imaging은 .NET 애플리케이션에서 루프와 작업 병렬 처�
 - **지원 포럼**: [여기서 질문하세요](https://forum.aspose.com/c/imaging/14)
 
 오늘부터 Aspose.Imaging을 사용하여 강력한 이미지 처리 기능으로 .NET 애플리케이션을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

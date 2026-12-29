@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용한 자동 이미지 마스킹: 단계별 가이드
 ## 소개
 오늘날의 디지털 시대에는 콘텐츠 제작 및 프레젠테이션에 효율적인 이미지 조작이 필수적입니다. 이미지 마스킹과 같은 작업을 자동화하면 시간을 절약하고 품질을 향상시킬 수 있습니다. **.NET용 Aspose.Imaging** 그래프 컷 방식을 사용하여 자동 이미지 마스킹과 같은 고급 이미지 처리 기능을 간소화합니다.
@@ -159,11 +154,3 @@ license.SetLicense("path_to_license.lic");
    자동 이미지 마스킹 기능은 전경과 배경을 분리하는 데 도움이 되므로 전자 상거래 제품 이미지에 적합합니다.
 2. **.NET에 Aspose.Imaging을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**
    리소스를 효율적으로 관리하고 병렬 처리를 고려하여 여러 작업을 동시에 처리합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

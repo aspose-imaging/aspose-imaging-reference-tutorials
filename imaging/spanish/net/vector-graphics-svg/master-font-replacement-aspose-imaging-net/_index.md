@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Reemplazo de fuentes en metarchivos con Aspose.Imaging para .NET: una guía completa
 
 ## Introducción
@@ -200,11 +195,3 @@ A1: Utilice bloques try-catch alrededor de la `Image.Load` Método para gestiona
 
 **P2: ¿Puedo utilizar fuentes distintas a “Comic Sans MS” para reemplazar las fuentes faltantes?**
 A2: Sí, puede configurar cualquier fuente instalada como fuente de respaldo predeterminada modificándola `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

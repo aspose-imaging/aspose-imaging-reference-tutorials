@@ -71,10 +71,6 @@ url: /ar/java/format-specific-operations/aspose-imaging-java-webp-frame-handling
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان Aspose.Imaging Java: تحميل وحفظ إطارات صورة WebP
 
 مرحبًا بكم في دليل شامل حول استخدام **Aspose.Imaging for Java** **لاستخراج إطارات webp** وتخزينها كملفات BMP. سواءً كنت تبني خط أنابيب تحسين الويب أو أداة تحويل سطح مكتب، فإن هذا البرنامج التعليمي يرافقك في كل خطوة، من إعداد البيئة إلى تنفيذ الشيفرة النهائي.
@@ -249,12 +245,3 @@ String outputDir = "YOUR_OUTPUT_DIRECTORY";
 - [اعتماد Maven لـ Aspose Imaging: تحويل WebP إلى GIF في Java – دليل خطوة بخطوة](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [كيفية تحويل WebP إلى PDF باستخدام Aspose.Imaging في Java – دليل خطوة بخطوة](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
 - [Aspose.Imaging Java: تحميل وحفظ إطارات TIFF بكفاءة](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

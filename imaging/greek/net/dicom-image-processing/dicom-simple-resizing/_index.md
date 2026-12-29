@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή μεγέθους εικόνων DICOM με το Aspose.Imaging για .NET
 
 Στον συνεχώς εξελισσόμενο τομέα της ιατρικής απεικόνισης, η ανάγκη για ευελιξία και ακρίβεια στον χειρισμό αρχείων DICOM (Ψηφιακή Απεικόνιση και Επικοινωνίες στην Ιατρική) είναι ύψιστης σημασίας. Το Aspose.Imaging για .NET αναδεικνύεται ως μια ισχυρή λύση, προσφέροντας ένα ολοκληρωμένο σύνολο εργαλείων για την εργασία με ιατρικές εικόνες. Σε αυτό το σεμινάριο, θα εξερευνήσουμε την απλή διαδικασία αλλαγής μεγέθους εικόνων DICOM χρησιμοποιώντας το Aspose.Imaging για .NET. 
@@ -122,11 +116,3 @@ A4: Το Aspose.Imaging για .NET είναι συμβατό με διάφορ�
 ### Ε5: Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο για το Aspose.Imaging for .NET;
 
 A5: Μπορείτε να εξερευνήσετε το   [Aspose.Imaging για τεκμηρίωση .NET](https://reference.aspose.com/imaging/net/) για μια μεγάλη ποικιλία από εκπαιδευτικά βίντεο και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

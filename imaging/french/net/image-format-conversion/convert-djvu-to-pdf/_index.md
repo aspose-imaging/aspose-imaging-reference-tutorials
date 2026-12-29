@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de DJVU en PDF avec Aspose.Imaging pour .NET
 
 À l'ère du numérique, la conversion de formats de fichiers est devenue un besoin courant pour de nombreux professionnels et particuliers. Aspose.Imaging pour .NET propose des outils performants pour travailler avec différents formats d'image. Dans ce tutoriel, nous vous guiderons dans la conversion de fichiers DJVU en PDF avec Aspose.Imaging pour .NET. À la fin de ce guide, vous maîtriserez les connaissances et les étapes nécessaires pour réaliser cette conversion en toute simplicité.
@@ -109,11 +103,3 @@ A4 : Oui, vous pouvez explorer une version d’essai gratuite d’Aspose.Imagin
 ### Q5 : Où puis-je obtenir de l’aide pour Aspose.Imaging pour .NET ?
 
 A5 : Pour toute assistance ou question, vous pouvez visiter le [Forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

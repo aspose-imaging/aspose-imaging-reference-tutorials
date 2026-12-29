@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung von Faltungs- und Dekonvolutionsfiltern mit Aspose.Imaging für Java
 
 Im heutigen digitalen Zeitalter ist die Bildverarbeitung eine unverzichtbare Fähigkeit in verschiedenen Branchen wie Fotografie, Grafikdesign und Softwareentwicklung. Ob Entwickler, der Bilder programmgesteuert optimieren möchte, oder Designer, der seinen Workflow automatisieren möchte – das Verständnis der Anwendung von Faltungsfiltern kann entscheidend sein. Dieses Tutorial führt Sie durch die Anwendung von Aspose.Imaging für Java, um Faltungs- und Dekonvolutionsfilter zu beherrschen und Ihre Bildverarbeitungsfähigkeiten mühelos zu verbessern.
@@ -198,11 +193,3 @@ A: Die Bibliothek ist robust, kann aber bei extrem großen Bildern oder komplexe
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/imaging/14)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, die leistungsstarken Bildverarbeitungsfunktionen von Aspose.Imaging für Java zu beherrschen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

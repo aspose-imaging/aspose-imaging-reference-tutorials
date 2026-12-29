@@ -9,12 +9,6 @@ url: /hi/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET के साथ बेसिक ड्रॉइंग
 
 यदि आप कभी डिजिटल ग्राफिक्स की सुंदरता से मोहित हुए हैं और यह जानना चाहते हैं कि उन्हें कैसे बनाया जाए, तो आप सही जगह पर हैं। **इस गाइड में आप Aspose.Imaging for .NET के साथ ellipse बनाने के तरीके सीखेंगे** साथ ही अन्य आवश्यक ड्रॉइंग प्रिमिटिव्स में भी महारत हासिल करेंगे। Aspose.Imaging for .NET संभावनाओं की एक दुनिया खोलता है, जिससे आप ड्रॉइंग के माध्यम से अपनी रचनात्मकता को उजागर कर सकते हैं। चाहे आप एक अनुभवी डेवलपर हों या .NET ग्राफिक्स की दुनिया में अभी कदम रख रहे हों, ये step‑by‑step गाइड प्रक्रिया को आसान और आनंददायक बना देंगे।
@@ -89,11 +83,3 @@ A: ऊपर सूचीबद्ध विस्तृत सब‑ट्य�
 **अंतिम अपडेट:** 2026-02-09  
 **परीक्षण किया गया:** Aspose.Imaging for .NET (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

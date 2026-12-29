@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 Java 图像水印和保护教程
 
 通过我们面向 Java 开发人员的 Aspose.Imaging 水印教程掌握图像保护技术。这些分步指南演示了如何添加文本和图像水印、实现对角线水印、创建保护性签名以及应用各种水印策略。每个教程都提供了常见保护场景的 Java 代码示例，帮助您构建能够有效保护图像内容并打造品牌形象，同时保持视觉质量的应用程序。
@@ -30,11 +25,3 @@
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

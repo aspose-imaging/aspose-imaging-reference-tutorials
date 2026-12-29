@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ कुशल TIFF छवि संयोजन: एक व्यापक गाइड
 
 ## परिचय
@@ -239,11 +234,3 @@ Aspose.Imaging for .NET एक लाइब्रेरी है जो डे�
 
 **3. क्या इस विधि का उपयोग अन्य छवि प्रारूपों के लिए किया जा सकता है?**
 हां, Aspose.Imaging समान कार्यक्षमता के साथ JPEG, PNG, BMP आदि जैसे विभिन्न प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

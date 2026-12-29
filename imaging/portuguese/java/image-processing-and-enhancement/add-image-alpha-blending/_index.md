@@ -9,12 +9,6 @@ url: /pt/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Mesclar Imagens PNG com Aspose.Imaging para Java
 
 Mesclar arquivos PNG é uma tarefa comum quando você precisa criar gráficos compostos, marcas d'água ou elementos de UI dinâmicos. Neste tutorial você aprenderá **como mesclar PNG** usando Aspose.Imaging para Java, com sobreposição de imagem e controle de opacidade. Vamos percorrer cada passo, desde a configuração do ambiente até a gravação da imagem final mesclada, para que você possa começar a criar visuais com aparência profissional imediatamente.
@@ -149,11 +143,3 @@ Mesclar imagens PNG com Aspose.Imaging para Java é simples e altamente personal
 **Última atualização:** 2026-01-09  
 **Testado com:** Aspose.Imaging para Java 24.11 (mais recente)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dessiner une image raster au format SVG dans Aspose.Imaging pour .NET
-
 
 Dans le monde de la programmation .NET, Aspose.Imaging est une bibliothèque fiable et polyvalente pour gérer diverses tâches liées aux images. Elle offre notamment la possibilité de dessiner une image matricielle sur un canevas SVG. Dans ce guide étape par étape, nous vous expliquerons comment dessiner une image matricielle sur un fichier SVG avec Aspose.Imaging pour .NET.
 
@@ -106,14 +99,3 @@ Pour plus d'informations et une documentation détaillée, visitez le [Documenta
 
 ### Comment puis-je obtenir une licence temporaire pour Aspose.Imaging pour .NET ?
    Vous pouvez obtenir un permis temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

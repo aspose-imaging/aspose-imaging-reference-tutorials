@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 고정 임계값을 사용한 이미지 이진화 마스터링
 
 **소개**
@@ -194,11 +189,3 @@ A5: 네, Aspose.Imaging은 JPEG, PNG, BMP 등 다양한 이미지 형식을 지�
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 튜토리얼을 따라 하면 Aspose.Imaging for Java를 사용하여 이미지 이진화 작업을 효과적으로 처리하는 기술을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajuste y guarde imágenes DICOM como BMP con Aspose.Imaging para .NET: una guía completa
 
 ## Introducción
@@ -182,11 +177,3 @@ Para mayor exploración y soporte:
 - **Documentación**: [Documentación de Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Descargar biblioteca**: [Lanzamientos](https://releases.aspose.com/imaging/net/)
 - **Licencia de compra**: [Portal de compras de Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

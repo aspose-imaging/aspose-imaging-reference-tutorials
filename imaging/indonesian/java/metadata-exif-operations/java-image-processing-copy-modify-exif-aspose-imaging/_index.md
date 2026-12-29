@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar Java: Menyalin dan Memodifikasi Data EXIF dengan Aspose.Imaging
 
 ## Perkenalan
@@ -208,11 +203,3 @@ Bereksperimenlah dengan berbagai bidang EXIF dan jelajahi fitur-fitur yang lebih
 - **Uji Coba Gratis dan Lisensi Sementara**: [Memulai dengan Aspose](https://releases.aspose.com/imaging/java/)
 
 Mulailah perjalanan Anda untuk menguasai pemrosesan gambar Java dengan Aspose.Imaging hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

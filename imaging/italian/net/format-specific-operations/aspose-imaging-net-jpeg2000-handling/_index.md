@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione delle immagini JPEG2000 in .NET utilizzando Aspose.Imaging
 
 ## Introduzione
@@ -185,12 +180,3 @@ Per assistenza, vai a [Forum Aspose](https://forum.aspose.com/c/imaging/14) oppu
 - **Documentazione:** Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/imaging/net/)
 - **Scarica la libreria:** Accedi all'ultima versione su [Rilasci di Aspose](https://releases.aspose.com/imaging/net/)
 - **Acquista licenze:** Per uso commerciale, visitare [Pagina di acquisto Aspose](https://purchase.aspose.com/product/aspose-imaging-for-net) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

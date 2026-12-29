@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحميل الصور وتغيير حجمها بكفاءة في .NET باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -169,11 +164,3 @@ image.Save(outputPath);
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 انغمس في Aspose.Imaging لـ .NET وخذ قدرات معالجة الصور الخاصة بك إلى المستوى التالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการตรวจสอบคุณภาพ JPEG ใน .NET โดยใช้ Aspose.Imaging: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ public static void CheckJpegSavedQuality()
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มโครงการประมวลผลภาพถัดไปของคุณด้วยความมั่นใจ โดยรู้ว่าคุณมีเครื่องมือและความรู้ที่เหมาะสมเพื่อให้แน่ใจว่าการตั้งค่าคุณภาพ JPEG เหมาะสมที่สุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

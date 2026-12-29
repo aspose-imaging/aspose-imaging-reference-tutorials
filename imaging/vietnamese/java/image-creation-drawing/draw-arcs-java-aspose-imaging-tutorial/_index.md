@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Vẽ cung tròn bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách vẽ cung t
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy thoải mái tìm hiểu các nguồn tài nguyên này để biết thêm thông tin chi tiết và được hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

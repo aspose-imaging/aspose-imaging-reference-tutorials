@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คำแนะนำในการโหลดและบันทึกรูปภาพ TIFF โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose](https
 - **ทดลองใช้งานฟรี:** [ดาวน์โหลดทดลองใช้งาน](https://releases.aspose.com/imaging/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

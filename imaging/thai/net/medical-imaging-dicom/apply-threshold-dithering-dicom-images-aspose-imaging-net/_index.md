@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Threshold Dithering กับภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ image.Save(outputDir + "/DitheringForDICOMImage_out.bmp", new BmpOptions());
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 คู่มือที่ครอบคลุมนี้ช่วยให้คุณมีทุกสิ่งที่จำเป็นในการใช้การสั่นแบบขีดจำกัดกับภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET ซึ่งช่วยเพิ่มความสามารถในการประมวลผลภาพของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

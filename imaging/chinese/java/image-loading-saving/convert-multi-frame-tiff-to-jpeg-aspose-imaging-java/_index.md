@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 将多帧 TIFF 图像转换为 JPEG
 
 ## 介绍
@@ -259,11 +254,3 @@ license.setLicense("path_to_your_license.lic");
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 有了这些资源和新知识，您就可以开始使用 Aspose.Imaging for Java 将 TIFF 图像转换为 JPEG！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

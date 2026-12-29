@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Imaging Java für Bilddithering und konfigurierbare Pfade
 
 ### Einführung
@@ -206,11 +201,3 @@ Zur weiteren Erkundung und Unterstützung:
 - **Support-Forum:** [Aspose.Imaging-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Entdecken Sie noch heute die Möglichkeiten mit Aspose.Imaging für Java und verbessern Sie Ihre Bildverarbeitungsprojekte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

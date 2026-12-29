@@ -14,11 +14,6 @@ url: /id/java/compression-optimization/compress-tiff-images-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Mengompresi Gambar TIFF Menggunakan Aspose.Imaging Java
 
 ## Pendahuluan
@@ -199,11 +194,3 @@ Saat bekerja dengan gambar besar, ingat tips berikut untuk menjaga kinerja optim
 **Terakhir Diperbarui:** 2026-03-20  
 **Diuji Dengan:** Aspose.Imaging 25.5 for Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Direktori Font Kustom dan Pemrosesan Gambar dengan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Imaging for .NET untuk meng
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Kami harap tutorial ini memberi Anda wawasan berharga tentang cara menggunakan Aspose.Imaging for .NET secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

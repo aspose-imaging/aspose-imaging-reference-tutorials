@@ -10,15 +10,6 @@ url: /pl/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pusty obraz Aspose – Rysowanie prostokątów w .NET
 
 Tworzenie i manipulowanie obrazami w aplikacjach .NET może wydawać się trudne, ale dzięki Aspose.Imaging możesz **create blank image Aspose** w kilku linijkach kodu i następnie rysować na nim kształty. W tym samouczku przeprowadzimy Cię przez cały proces — od przygotowania pustego płótna po rysowanie prostokątów — abyś mógł od razu dodawać grafikę do swoich projektów .NET.
@@ -131,14 +122,6 @@ A: Zastąp `BmpOptions` przez `PngOptions` i odpowiednio zmień rozszerzenie pli
 
 **Q: Gdzie mogę znaleźć bardziej szczegółową dokumentację?**  
 A: Uzyskaj dostęp do pełnej referencji API [tutaj](https://reference.aspose.com/imaging/net/) i dołącz do społeczności na [forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

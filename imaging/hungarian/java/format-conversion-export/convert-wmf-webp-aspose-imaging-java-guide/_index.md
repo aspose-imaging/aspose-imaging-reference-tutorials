@@ -68,11 +68,6 @@ url: /hu/java/format-conversion-export/convert-wmf-webp-aspose-imaging-java-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF konvertálása Webp formátumba Aspose.Imaging Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -278,16 +273,7 @@ A: Ingyenes próba elérhető teljes API hozzáféréssel, de csak értékelésr
 **Tesztelve ezzel:** Aspose.Imaging for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 - [Webteljesítmény optimalizálása: GIF konvertálása WebP-re Aspose.Imaging Java segítségével](/imaging/java/format-conversion-export/convert-gif-to-webp-aspose-imaging-java/)
 - [Képek konvertálása WebP-re Aspose.Imaging Java-val: Lépésről‑lépésre útmutató](/imaging/java/format-conversion-export/image-processing-aspose-imaging-java-webp-conversion/)
 - [Aspose.Imaging Java: WebP képkockák betöltése és mentése oktatóanyag](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

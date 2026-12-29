@@ -9,12 +9,6 @@ url: /hi/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ PNG इमेजेज़ को ब्लेंड कैसे करें
 
 PNG फ़ाइलों को ब्लेंड करना एक सामान्य कार्य है जब आपको कंपोज़िट ग्राफ़िक्स, वॉटरमार्क या डायनेमिक UI एलिमेंट्स बनाना हो। इस ट्यूटोरियल में आप **PNG इमेजेज़ को ब्लेंड** करने का तरीका सीखेंगे, जिसमें ओवरले इमेज के साथ अपारदर्शिता (opacity) नियंत्रण भी शामिल है। हम पर्यावरण सेटअप से लेकर अंतिम ब्लेंडेड चित्र को सेव करने तक के प्रत्येक चरण को विस्तार से देखेंगे, ताकि आप तुरंत प्रोफ़ेशनल‑लुकिंग विज़ुअल्स बना सकें।
@@ -149,11 +143,3 @@ Aspose.Imaging for Java के साथ PNG इमेजेज़ को ब्
 **अंतिम अपडेट:** 2026-01-09  
 **टेस्टेड विथ:** Aspose.Imaging for Java 24.11 (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

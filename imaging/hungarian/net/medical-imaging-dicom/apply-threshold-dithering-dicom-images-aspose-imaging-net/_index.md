@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan alkalmazzunk küszöbérték-ditheringet DICOM képeken az Aspose.Imaging for .NET használatával?
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Készen állsz, hogy továbbfejlesszd DICOM képfeldolgozási ismereteidet? Veze
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ez az átfogó útmutató mindent tartalmaz, amire szükséged van ahhoz, hogy küszöbérték-ditheringet alkalmazz DICOM képeken az Aspose.Imaging for .NET használatával, ezáltal bővítve képfeldolgozási lehetőségeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

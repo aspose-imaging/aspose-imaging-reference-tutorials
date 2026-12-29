@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Színes képek javítása Wiener-szűrővel az Aspose.Imaging for Java segítségével
 
 Ha szeretnéd javítani a színes képeid minőségét és csökkenteni a zajt, az Aspose.Imaging for Java segíthet ebben. Ebben a lépésről lépésre bemutatóban végigvezetünk a Wiener-szűrő színes képekre történő alkalmazásának folyamatán. A Wiener-szűrés egy hatékony technika, amely jelentősen javíthatja a képminőséget. Kezdjük is!
@@ -111,11 +105,3 @@ V3: Igen, letöltheti az Aspose.Imaging Java-hoz készült ingyenes próbaverzi�
 ### 5. kérdés: Használhatom az Aspose.Imaging-et kereskedelmi célokra?
 
 V5: Igen, használhatja az Aspose.Imaging for Java programot kereskedelmi projektekhez. A licenc beszerzéséhez látogasson el a következő weboldalra: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

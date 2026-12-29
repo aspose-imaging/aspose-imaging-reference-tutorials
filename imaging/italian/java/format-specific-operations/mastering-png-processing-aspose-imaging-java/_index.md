@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini PNG in Java con Aspose.Imaging
 
 ## Introduzione
@@ -205,11 +200,3 @@ Pronti a mettere a frutto le vostre competenze? Provate a implementare queste so
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Con questa guida completa, ora sei pronto a padroneggiare l'elaborazione delle immagini PNG in Java utilizzando Aspose.Imaging. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

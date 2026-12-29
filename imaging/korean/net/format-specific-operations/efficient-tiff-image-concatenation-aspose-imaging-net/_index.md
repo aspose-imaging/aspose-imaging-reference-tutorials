@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 효율적인 TIFF 이미지 연결: 종합 가이드
 
 ## 소개
@@ -239,11 +234,3 @@ Aspose.Imaging for .NET은 개발자가 .NET 애플리케이션 내에서 TIFF�
 
 **3. 이 방법을 다른 이미지 형식에도 사용할 수 있나요?**
 네, Aspose.Imaging은 JPEG, PNG, BMP 등 비슷한 기능을 가진 다양한 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

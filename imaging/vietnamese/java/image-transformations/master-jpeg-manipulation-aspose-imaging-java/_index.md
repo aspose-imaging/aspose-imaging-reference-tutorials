@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và chỉnh sửa ảnh JPEG bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ Sẵn sàng chưa? Áp dụng những kỹ thuật này vào dự án tiếp the
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã sẵn sàng để thành thạo thao tác chỉnh sửa hình ảnh bằng Aspose.Imaging trong Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

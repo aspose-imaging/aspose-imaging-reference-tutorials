@@ -10,12 +10,6 @@ url: /pt/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Imagem Em Branco Aspose – Desenhar Retângulos em .NET
 
 Criar e manipular imagens em aplicações .NET pode parecer assustador, mas com Aspose.Imaging você pode **criar imagem em branco Aspose** em apenas algumas linhas de código e então desenhar formas nela. Neste tutorial vamos percorrer todo o processo — desde a configuração de uma tela em branco até o desenho de retângulos—para que você possa começar a adicionar gráficos aos seus projetos .NET imediatamente.
@@ -126,14 +120,6 @@ A: Substitua `BmpOptions` por `PngOptions` e ajuste a extensão do arquivo adequ
 
 **Q: Onde posso encontrar documentação mais detalhada?**  
 A: Acesse a referência completa da API [aqui](https://reference.aspose.com/imaging/net/) e participe da comunidade no [fórum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

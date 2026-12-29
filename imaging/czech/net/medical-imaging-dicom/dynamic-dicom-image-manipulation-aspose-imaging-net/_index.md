@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamická manipulace s obrazy DICOM pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -220,11 +215,3 @@ Jste připraveni posunout své dovednosti dále? Zkuste implementovat tyto techn
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tato příručka by vám měla pomoci začít s kreslením a manipulací s obrázky DICOM pomocí Aspose.Imaging pro .NET a poskytnout základ pro vytváření složitějších aplikací pro zpracování obrazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

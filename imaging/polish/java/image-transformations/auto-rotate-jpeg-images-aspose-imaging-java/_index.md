@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging Java: ładowanie, automatyczne obracanie i zapisywanie obrazów JPEG
 
 ## Wstęp
@@ -187,11 +182,3 @@ Gotowy na kolejne wyzwanie? Wdróż te techniki i obserwuj, jak Twoja produktywn
 - **Wsparcie**:Dołącz do forum społeczności, aby uzyskać pomoc pod adresem [Forum Aspose](https://forum.aspose.com/c/imaging/14). 
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby zająć się przetwarzaniem obrazów JPEG za pomocą Aspose.Imaging dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

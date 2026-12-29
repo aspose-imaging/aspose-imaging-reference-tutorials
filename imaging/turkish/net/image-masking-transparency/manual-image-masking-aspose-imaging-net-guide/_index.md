@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kusursuz Şeffaflık Kontrolü için Aspose.Imaging .NET ile Manuel Görüntü Maskelemeye Yönelik Kapsamlı Kılavuz
 
 ## giriiş
@@ -175,11 +170,3 @@ Aspose.Imaging'in yeteneklerini keşfetmeye devam etmek için, belgelerini daha 
 - **Belgeleme**: [Aspose.Imaging .NET Belgeleri](https://reference.aspose.com/imaging/net/)
 - **İndirmek**: [Aspose.Görüntüleme Sürümleri](https://releases.aspose.com/imaging/net/)
 - **Satın almak**: [Lisans satın al](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

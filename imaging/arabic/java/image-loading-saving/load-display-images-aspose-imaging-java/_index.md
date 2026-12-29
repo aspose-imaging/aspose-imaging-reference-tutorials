@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صورة وعرضها باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -176,11 +171,3 @@ license.setLicense("path_to_your_license.lic");
 - **يدعم**: https://forum.aspose.com/c/imaging/14
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإدارة الصور بفعالية في تطبيقات Java باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 DICOM 이미지를 로드하고 크기를 조정하는 방법
 
 ## 소개
@@ -202,11 +197,3 @@ PACS(영상 보관 및 전송 시스템) 등 다른 시스템과의 통합도 �
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 튜토리얼은 Aspose.Imaging Java를 사용하여 DICOM 이미지를 조작하는 방법을 안내하여 애플리케이션의 효율성과 확장성을 보장합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

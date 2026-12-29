@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak JPEG Görüntüsü Nasıl Yüklenir ve Dönüştürülür
 
 ## giriiş
@@ -162,11 +157,3 @@ Denemeye hazır mısınız? Çözümü bugün projelerinizde indirin ve test edi
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Daha derinlemesine bilgi ve destek için bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

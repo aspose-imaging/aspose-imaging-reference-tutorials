@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat načítání a změnu velikosti obrázků pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -179,11 +174,3 @@ A5: Rozhodně. Je navržen tak, aby se dal snadno integrovat a používat spole�
 - **Podpora**: [Fórum komunity](https://forum.aspose.com/c/imaging/14)
 
 tímto komplexním průvodcem jste nyní vybaveni k zvládnutí načítání a změny velikosti obrázků v Javě pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

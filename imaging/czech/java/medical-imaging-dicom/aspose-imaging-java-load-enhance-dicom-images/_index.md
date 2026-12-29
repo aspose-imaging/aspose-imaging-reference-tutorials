@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Imaging Java: Načítání a vylepšování obrázků DICOM
 
 ## Zavedení
@@ -206,11 +201,3 @@ Jste připraveni implementovat toto řešení? Vyzkoušejte si ho a uvidíte, ja
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Díky tomuto tutoriálu jste nyní vybaveni k vylepšení svých Java aplikací o výkonné funkce pro zpracování obrazu pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

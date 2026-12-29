@@ -9,12 +9,6 @@ url: /th/java/image-processing-and-enhancement/resize-svg-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับขนาดภาพ SVG ด้วย Aspose.Imaging สำหรับ Java
 
 คุณกำลังสงสัย **วิธีปรับขนาด SVG** อย่างมีประสิทธิภาพด้วย Java อยู่หรือไม่? ในคู่มือฉบับสมบูรณ์นี้ เราจะพาคุณผ่านขั้นตอนทั้งหมด ตั้งแต่การตั้งค่าสภาพแวดล้อมการพัฒนา ไปจนถึงการสเกล SVG, การเพิ่มขนาด SVG, และแม้กระทั่งการแปลง SVG เป็น PNG ด้วย Java. เมื่ออ่านจบแล้ว คุณจะได้โค้ดสแนปช็อตที่พร้อมใช้งานในโปรเจกต์ Java ใดก็ได้
@@ -129,11 +123,3 @@ A5: ได้ คุณสามารถใช้ในโครงการเ
 **อัปเดตล่าสุด:** 2026-01-19  
 **ทดสอบกับ:** Aspose.Imaging สำหรับ Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

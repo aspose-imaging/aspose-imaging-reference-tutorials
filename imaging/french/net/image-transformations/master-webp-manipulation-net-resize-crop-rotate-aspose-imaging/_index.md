@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation d'images WebP dans .NET : redimensionner, recadrer et faire pivoter avec Aspose.Imaging
 
 ## Introduction
@@ -219,11 +214,3 @@ Implémentez ces solutions dans vos projets dès aujourd’hui !
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dans votre aventure de manipulation d'images en toute confiance grâce à Aspose.Imaging pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

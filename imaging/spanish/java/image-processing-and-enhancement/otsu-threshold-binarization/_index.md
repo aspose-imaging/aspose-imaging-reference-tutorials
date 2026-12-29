@@ -11,12 +11,6 @@ url: /es/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar la binarización por umbral Otsu con Aspose.Imaging para Java
 
 Si necesitas **aplicar el umbral Otsu** a una imagen en un proyecto Java, has llegado al lugar correcto. En este tutorial recorreremos todo el flujo de trabajo: cargar una imagen, almacenarla en caché para acceso rápido, determinar automáticamente el umbral óptimo y, finalmente, guardar la salida binarizada. Al final, tendrás un fragmento listo para usar que encaja sin problemas en cualquier canal de procesamiento de imágenes basado en Java.
@@ -118,11 +112,3 @@ R: Absolutamente. Aplica filtros (p. ej., `filterGaussianBlur`) antes de llama
 **Última actualización:** 2026-01-17  
 **Probado con:** Aspose.Imaging para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /pl/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie manipulacji GIF przy użyciu Aspose.Imaging Java: kompletny przewodnik
 
 ## Wprowadzenie
@@ -255,11 +251,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Utwórz GIF z klatek Aspose Imaging Java](/imaging/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging-java/)
 - [Aspose Imaging Java Przewodnik po Animated PNG](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)
 - [Konwertuj GIF na klatki TIFF Aspose Imaging Java](/imaging/java/format-specific-operations/convert-gif-to-tiff-frames-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

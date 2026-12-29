@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vylepšení obrazu: Načtení a normalizace histogramu obrazu pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -187,11 +182,3 @@ Vyzkoušejte si tyto techniky na svých vlastních obrazových projektech ješt�
 - **Podpora**: [Připojte se k fóru](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním těchto pokynů budete dobře vybaveni k vylepšení svých obrázků pomocí funkcí pro normalizaci histogramu v Javě v Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

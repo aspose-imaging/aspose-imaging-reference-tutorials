@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用した .NET での画像切り抜きの習得
 
 ## 導入
@@ -151,11 +146,3 @@ A5: タスクには、サイズ変更、形式の変換、フィルターやエ�
 - **無料トライアル:** まずはトライアルから [ここ](https://releases。aspose.com/imaging/net/).
 - **一時ライセンス:** 延長テストをリクエストするには [このリンク](https://purchase。aspose.com/temporary-license/).
 - **サポート：** コミュニティフォーラムに参加する [Aspose サポート](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # CMX PDF-be konvertálása az Aspose.Imaging for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -178,11 +173,3 @@ A: Tekintse át a raszterezési és simítási beállításokat a `PdfOptions` k
 - **Támogatás**: [Aspose Képalkotó Fórum](https://forum.aspose.com/c/imaging/14) 
 
 Az útmutató követésével könnyedén kezelheti a CMX-ből PDF-be konvertálásokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

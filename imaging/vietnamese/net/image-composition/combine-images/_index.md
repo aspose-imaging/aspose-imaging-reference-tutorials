@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết hợp hình ảnh với Aspose.Imaging cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, xử lý và chỉnh sửa hình ảnh là một phần không thể thiếu của nhiều ứng dụng, từ phát triển web đến thiết kế đồ họa. Aspose.Imaging for .NET là một thư viện mạnh mẽ giúp các nhà phát triển .NET thực hiện nhiều thao tác hình ảnh. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách kết hợp hình ảnh bằng Aspose.Imaging for .NET. 
@@ -140,11 +134,3 @@ A4: Có, bạn có thể tìm thấy sự trợ giúp và hỗ trợ trong [Di�
 ### Câu hỏi 5: Tôi có thể sử dụng Aspose.Imaging cho .NET với các nền tảng .NET khác như ASP.NET hoặc WinForms không?
 
 A5: Hoàn toàn đúng. Aspose.Imaging cho .NET tương thích với nhiều nền tảng .NET khác nhau, giúp nó trở nên linh hoạt cho nhiều loại ứng dụng khác nhau, bao gồm ứng dụng web ASP.NET và ứng dụng máy tính để bàn Windows Forms.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

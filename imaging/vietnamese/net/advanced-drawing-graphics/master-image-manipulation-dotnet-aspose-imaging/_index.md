@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý hình ảnh trong .NET với Aspose.Imaging cho đồ họa nâng cao
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ Sẵn sàng triển khai chưa? Hãy khám phá Aspose.Imaging và phát huy h�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Chúc bạn viết mã vui vẻ với Aspose.Imaging cho .NET! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

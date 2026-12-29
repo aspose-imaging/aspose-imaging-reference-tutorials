@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het DICOM-beeldcontrast aanpassen met Aspose.Imaging voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -163,11 +158,3 @@ A5: Absoluut. De robuuste functionaliteit en prestatieoptimalisaties maken het i
 - **Steun**: [Aspose.Imaging Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Met deze bronnen en deze handleiding bent u goed toegerust om aan de slag te gaan met DICOM-afbeeldingen met Aspose.Imaging in .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmanipuláció mestere: Aspose.Imaging Java használata forgatáshoz és vízjelek hozzáadásához
 
 ## Bevezetés
@@ -261,11 +256,3 @@ V5: Fontolja meg a nagy képek kisebb részletekben történő feldolgozását, 
 - **Támogatási fórum:** [Aspose.Imaging támogatás](https://forum.aspose.com/c/imaging/14)
 
 Reméljük, hogy ez az oktatóanyag felvértezte Önt azokkal a készségekkel, amelyekkel javíthatja képfeldolgozási feladatait az Aspose.Imaging for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: преобразование векторной графики в PNG с использованием пользовательских шрифтов
 
 ## Введение
@@ -213,11 +208,3 @@ Aspose.Imaging для .NET универсален, подходит для мн�
 
 **5. Что делать, если экспортированные PNG-файлы выглядят размытыми или пикселизированными?**
 - Увеличьте настройки разрешения в `PngOptions` для повышения четкости изображения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące transformacji obrazu .NET dla Aspose.Imaging
 
 Nasze samouczki dotyczące transformacji obrazu zapewniają szczegółowe wskazówki dotyczące manipulowania geometrią i wymiarami obrazu za pomocą .NET. Postępuj zgodnie z tymi praktycznymi przewodnikami, aby dowiedzieć się, jak proporcjonalnie zmieniać rozmiar obrazów, przycinać określone obszary, obracać obrazy pod precyzyjnymi kątami i wdrażać złożone transformacje geometryczne. Te samouczki obejmują kompletne przykłady kodu C# dla typowych operacji transformacji, pomagając w tworzeniu aplikacji, które mogą precyzyjnie kontrolować wygląd i wymiary obrazu.
@@ -66,11 +61,3 @@ Dowiedz się, jak obracać obrazy JPEG o 270 stopni za pomocą Aspose.Imaging fo
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky s Aspose.Imaging v Javě: Načtení, oříznutí EMF a převod do PNG
 
 ## Zavedení
@@ -212,11 +207,3 @@ Nyní jste zvládli, jak načítat, ořezávat soubory EMF a převádět je do f
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Využijte sílu Aspose.Imaging Java a pozvedněte své schopnosti zpracování obrazu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

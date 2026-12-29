@@ -49,11 +49,6 @@ url: /hi/java/format-specific-operations/aspose-imaging-java-bmpoptions-configur
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # BMP इमेज जावा को Aspose.Imaging BmpOptions के साथ बनाएं
 
 ## परिचय
@@ -248,12 +243,3 @@ public class BmpOptionsFeature {
 - [Aspose.Imaging for Java के साथ BMP इमेज कैसे बनाएं: एक पूर्ण गाइड](/imaging/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/)  
 - [व्यापक गाइड: इमेज प्रोसेसिंग और एक्सपोर्टिंग के लिए Aspose.Imaging Java](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)  
 - [Aspose.Imaging for Java के साथ प्रभावी PNG इमेज प्रोसेसिंग - चरण‑दर‑चरण गाइड](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

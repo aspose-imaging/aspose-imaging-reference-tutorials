@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay hình ảnh trong .NET bằng Aspose.Imaging: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ A: Các vấn đề thường gặp bao gồm chỉ định góc không chính x
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được trợ giúp và thảo luận trong cộng đồng.
 
 Bằng cách thành thạo các kỹ thuật này, bạn sẽ được trang bị tốt để xử lý nhiều tác vụ xử lý hình ảnh một cách tự tin. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

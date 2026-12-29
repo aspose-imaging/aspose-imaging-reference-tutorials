@@ -13,11 +13,6 @@ url: /ko/java/compression-optimization/optimize-png-aspose-imaging-java-indexed-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # java 이미지 처리 튜토리얼 – PNG 인덱스 색상
 
 ## 소개
@@ -228,11 +223,3 @@ A: 과도한 압축은 밴딩을 유발할 수 있으니 `CompressionLevel`이�
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Animated GIFs Using Aspose.Imaging .NET: A Comprehensive Guide
 
 Creating animated GIFs from multiple frames can significantly enhance your web or desktop applications. Whether you're designing an interactive website or developing software that requires image animations, mastering the creation of GIFs is crucial. In this comprehensive guide, we explore how to generate animated GIFs using Aspose.Imaging for .NET with a focus on multi-frame implementation.
@@ -161,11 +156,3 @@ Next steps include experimenting with different frame sequences and exploring ad
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Take these resources and start creating dynamic GIFs today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء رسومات WMF باستخدام Aspose.Imaging لـ Java
 
 هل ترغب في تحسين تطبيقات جافا لديك بإضافة إمكانيات الرسومات المتجهة؟ سواءً لإنشاء التقارير، أو إنشاء صور ديناميكية، أو تصميم رسوم توضيحية مخصصة، فإن إتقان إنشاء رسومات Windows Metafile (WMF) سيُحسّن مشروعك بشكل ملحوظ. سيرشدك هذا البرنامج التعليمي خلال تنفيذ رسومات WMF باستخدام Aspose.Imaging for Java، وهي مكتبة فعّالة تُبسّط مهام معالجة الصور.
@@ -298,11 +293,3 @@ try (WmfImage image = graphics.endRecording()) {
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 لا تتردد في استكشاف هذه الموارد لمزيد من التعلم والدعم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,12 +37,6 @@ url: /th/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ไลบรารีการจัดการภาพ Java – ขยายและตัดภาพโดยใช้ Aspose.Imaging
 
 การจัดการรูปภาพเป็นความต้องการประจำวันสำหรับนักพัฒนาเว็บ นักออกแบบ และทุกคนที่ทำงานกับสื่อดิจิทัล ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีขยายภาพ** และจากนั้นตัดภาพอย่างมีประสิทธิภาพด้วย Aspose.Imaging for Java ซึ่งเป็น **ไลบรารีการจัดการภาพ Java** ชั้นนำ เราจะอธิบายขั้นตอนการทำงานทั้งหมด — ตั้งแต่การโหลดรูปภาพต้นฉบับไปจนถึงการแคชข้อมูล การกำหนดสี่เหลี่ยมตัดภาพ และสุดท้ายการบันทึกผลลัพธ์ที่ตัดแล้ว
@@ -153,17 +147,8 @@ A: ดูเอกสารอย่างเป็นทางการ **[เ�
 **ทดสอบด้วย:** Aspose.Imaging for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การประมวลผลภาพ Java ด้วย Aspose.Imaging: โหลด, แคช, และตัด](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [เชี่ยวชาญการประมวลผลภาพด้วย Aspose.Imaging for Java: โหลด, บันทึก & ลบพื้นหลัง](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [การประมวลผลภาพแบบขนานใน Java ด้วย Aspose.Imaging: การทำงานหลายเธรด & การจัดการชุด](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

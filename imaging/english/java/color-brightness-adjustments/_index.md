@@ -10,11 +10,6 @@ weight: 5
 url: "/java/color-brightness-adjustments/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Change PNG Background Color and Adjust Brightness with Aspose.Imaging Java
 
 Discover how to enhance image quality through color and brightness adjustments using our comprehensive Aspose.Imaging Java tutorials. In this guide you’ll **change PNG background color** while also learning to adjust brightness, contrast, and gamma values programmatically. Each tutorial provides practical Java code examples for common enhancement scenarios, helping you build more effective applications that can improve image quality and visual appeal.
@@ -51,19 +46,19 @@ image.save("output.png");
 
 ## Available Tutorials
 
-### [Change PNG background color in Java with Aspose.Imaging: a step‑by‑step guide]({{< relref "change-png-background-color-java-aspose-imaging" >}})
+### [Change PNG background color in Java with Aspose.Imaging: a step‑by‑step guide](change-png-background-color-java-aspose-imaging/)
 Learn how to easily change the background color of PNG images using Aspose.Imaging for Java. Enhance your web design and graphic editing projects with this comprehensive tutorial.
 
-### [Grayscale image conversion in Java with Aspose.Imaging: a comprehensive guide]({{< relref "convert-images-grayscale-aspose-imaging-java" >}})
+### [Grayscale image conversion in Java with Aspose.Imaging: a comprehensive guide](convert-images-grayscale-aspose-imaging-java/)
 Learn how to convert images to grayscale using Aspose.Imaging for Java. This guide covers setup, implementation, and practical applications for efficient image processing.
 
-### [Java Image Color Management: Master ICC Profiles with Aspose.Imaging]({{< relref "aspose-imaging-java-image-color-management" >}})
+### [Java Image Color Management: Master ICC Profiles with Aspose.Imaging](aspose-imaging-java-image-color-management/)
 Learn how to manage image colors using RGB and CMYK ICC profiles in Java with Aspose.Imaging. Ensure consistent color reproduction across devices.
 
-### [Load and Set ICC Profiles in Java with Aspose.Imaging: A Complete Guide]({{< relref "master-image-processing-aspose-imaging-java-icc-profiles" >}})
+### [Load and Set ICC Profiles in Java with Aspose.Imaging: A Complete Guide](master-image-processing-aspose-imaging-java-icc-profiles/)
 Learn how to load JPEGs and set RGB & CMYK ICC profiles using Aspose.Imaging for Java. Enhance color accuracy across devices.
 
-### [Master Image Brightness Adjustment with Aspose.Imaging for Java – Comprehensive Guide]({{< relref "aspose-imaging-java-image-brightness-guide" >}})
+### [Master Image Brightness Adjustment with Aspose.Imaging for Java – Comprehensive Guide](aspose-imaging-java-image-brightness-guide/)
 Learn how to efficiently adjust image brightness using Aspose.Imaging for Java. This guide covers loading images, optimizing performance, and saving them in TIFF format.
 
 ## Additional Resources
@@ -97,11 +92,3 @@ A: The library supports Java 8 and later versions.
 **Last Updated:** 2026-04-22  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

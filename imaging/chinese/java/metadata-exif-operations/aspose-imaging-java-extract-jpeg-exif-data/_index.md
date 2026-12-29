@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 加载和提取 JPEG EXIF 数据
 
 ## 介绍
@@ -222,11 +217,3 @@ A5：Aspose 社区论坛是寻求帮助的绝佳场所。查看 [Aspose.Imaging 
 - **免费试用**：免费试用 Aspose.Imaging 功能 [Aspose 下载](https://releases.aspose.com/imaging/java/)
 - **临时执照**：申请延长访问权限 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**与社区互动 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

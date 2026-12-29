@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 掌握影像抖動：將 JPEG 轉換為 BMP
 
 ## 介紹
@@ -153,11 +148,3 @@ A5：詳細文件可以在 [Aspose.Imaging .NET文檔](https://reference。aspos
 - **支援論壇**： [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14)
 
 快樂編碼，並享受使用 Aspose.Imaging 進行實驗，實現您的圖像處理需求！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

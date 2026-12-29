@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Оптимизируйте загрузку и преобразование изображений с помощью Aspose.Imaging .NET для эффективной обработки мультимедиа
 
 ## Введение
@@ -183,11 +178,3 @@ A5: Установите библиотеку через NuGet или диспе
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Начните свой путь к освоению обработки изображений с Aspose.Imaging для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

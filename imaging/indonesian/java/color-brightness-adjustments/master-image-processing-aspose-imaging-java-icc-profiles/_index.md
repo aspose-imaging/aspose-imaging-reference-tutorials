@@ -14,11 +14,6 @@ url: /id/java/color-brightness-adjustments/master-image-processing-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengolahan Gambar: Memuat dan Menetapkan Profil ICC dengan Aspose.Imaging Java
 
 ## Pendahuluan
@@ -212,14 +207,6 @@ A: Tidak—sebuah gambar harus berisi satu profil yang sesuai dengan media outpu
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memperluas toolkit pengolahan gambar Anda dengan Aspose.Imaging untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

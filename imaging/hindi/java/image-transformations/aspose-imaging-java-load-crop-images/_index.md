@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # शीर्षक: Aspose.Imaging Java में महारत हासिल करना: आसानी से छवियों को लोड और क्रॉप करना
 
 ## परिचय
@@ -158,11 +153,3 @@ image.crop(new Rectangle(92, 179, 260, 197));
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** परीक्षण के साथ शुरू करें या अस्थायी लाइसेंस का अनुरोध करें [एस्पोज ट्रायल्स](https://releases.aspose.com/imaging/java/) और [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 इस व्यापक गाइड का पालन करके, अब आप Aspose.Imaging for Java का उपयोग करके आसानी से इमेज प्रोसेसिंग चुनौतियों से निपटने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

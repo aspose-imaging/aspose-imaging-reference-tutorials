@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Название: Освоение изменения размера изображений DICOM с помощью Aspose.Imaging Java
 
 ## Введение
@@ -183,11 +178,3 @@ Aspose.Imaging можно интегрировать с другими прил�
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому подробному руководству, вы теперь будете готовы эффективно управлять задачами обработки изображений DICOM с помощью Aspose.Imaging для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání vodoznaku k obrázkům pomocí Aspose.Imaging pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -161,11 +156,3 @@ Dodržováním tohoto návodu jste se naučili, jak přidávat vodoznaky do obr�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Využitím těchto zdrojů můžete dále prozkoumat a zvládnout knihovnu Aspose.Imaging pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

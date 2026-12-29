@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbehandling med Aspose.Imaging för Java: Ladda, spara och ta bort bakgrund
 
 ## Introduktion
@@ -220,11 +215,3 @@ Besök [Aspose-stöd](https://forum.aspose.com/c/imaging/14) att söka hjälp fr
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här guiden är du väl rustad att utnyttja de kraftfulla bildbehandlingsfunktionerna i Aspose.Imaging för Java i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

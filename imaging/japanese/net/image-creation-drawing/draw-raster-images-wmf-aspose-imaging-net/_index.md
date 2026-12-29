@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して WMF ファイルにラスター イメージを描画する方法
 
 ## 導入
@@ -190,11 +185,3 @@ Aspose.Imaging は .NET Core および .NET 5/6+ と完全に互換性があり�
 - **ライセンスを購入**継続使用ライセンスを購入する [このリンク](https://purchase.aspose.com/buy)
 - **無料トライアル**試用版をダウンロードして機能をテストしてください [ここ](https://releases.aspose.com/imaging/net/)
 - **一時ライセンス**全機能アクセスのための一時ライセンスをリクエストする [ここ](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

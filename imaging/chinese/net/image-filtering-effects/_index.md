@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 .NET 图像过滤和效果教程
 
 通过我们的 Aspose.Imaging .NET 过滤教程，学习如何应用专业的图像效果。这些详细的指南演示了如何实现各种类型的滤镜、应用模糊和锐化效果、使用维纳和高斯滤波器降低噪点，以及创建自定义图像增强算法。每个教程都包含可运行的 C# 代码示例，展示如何使用高级过滤功能创建视觉震撼的图像，从而增强您的 .NET 图像处理应用程序。
@@ -45,11 +40,3 @@
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

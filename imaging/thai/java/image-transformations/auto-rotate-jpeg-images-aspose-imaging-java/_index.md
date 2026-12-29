@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Imaging Java: โหลด หมุนอัตโนมัติ และบันทึกภาพ JPEG
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo.jpg")) {
 - **สนับสนุน**:เข้าร่วมฟอรัมชุมชนเพื่อขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10). 
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณพร้อมรับมือกับการประมวลผลภาพ JPEG ด้วย Aspose.Imaging สำหรับ Java สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

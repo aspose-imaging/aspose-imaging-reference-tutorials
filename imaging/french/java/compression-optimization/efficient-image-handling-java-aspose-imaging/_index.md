@@ -15,11 +15,6 @@ url: /fr/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger, redimensionner, mettre en cache et enregistrer des images efficacement avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -272,14 +267,6 @@ Nous avons couvert la façon de gérer efficacement les images dans les applicat
 - **Support** : [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)  
 
 Avec ce guide complet, vous êtes bien équipé pour commencer à intégrer Aspose.Imaging dans vos projets Java pour une gestion efficace des images. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác hình ảnh trong Java với Aspose.Imaging: Vẽ hình elip bằng tùy chọn BMP
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các chức năng vẽ khác do
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách tận dụng Aspose.Imaging, bạn có thể nâng cao các ứng dụng Java của mình bằng các tính năng xử lý hình ảnh mạnh mẽ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

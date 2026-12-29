@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الصور باستخدام Aspose.Imaging لـ .NET
 
 في عصرنا الرقمي، تُعدّ معالجة الصور وتعديلها جزءًا لا يتجزأ من العديد من التطبيقات، من تطوير الويب إلى التصميم الجرافيكي. تُعدّ Aspose.Imaging for .NET مكتبة فعّالة تُمكّن مطوري .NET من إجراء مجموعة واسعة من عمليات الصور. في هذا الدليل المُفصّل، سنستكشف كيفية دمج الصور باستخدام Aspose.Imaging for .NET. 
@@ -140,11 +134,3 @@ image.Save();
 ### س5: هل يمكنني استخدام Aspose.Imaging لـ .NET مع أطر عمل .NET الأخرى، مثل ASP.NET أو WinForms؟
 
 ج٥: بالتأكيد. Aspose.Imaging for .NET متوافق مع مختلف أطر عمل .NET، مما يجعله متعدد الاستخدامات لمختلف أنواع التطبيقات، بما في ذلك تطبيقات الويب ASP.NET وتطبيقات سطح المكتب Windows Forms.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

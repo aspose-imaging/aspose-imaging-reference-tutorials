@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и обрабатывать изображения JPEG с помощью Aspose.Imaging Java
 
 ## Введение
@@ -201,11 +196,3 @@ try (JpegImage image = new JpegImage(1000, 1000)) {
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Благодаря этому всеобъемлющему руководству вы теперь хорошо подготовлены к освоению манипуляции изображениями с использованием Aspose.Imaging в Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

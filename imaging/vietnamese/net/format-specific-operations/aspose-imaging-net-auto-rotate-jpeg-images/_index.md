@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tự động xoay ảnh JPEG bằng Aspose.Imaging .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -198,11 +193,3 @@ Sẵn sàng tiến xa hơn nữa? Hãy thử áp dụng các kỹ thuật này v
 - [Dùng thử miễn phí](https://releases.aspose.com/imaging/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Hỗ trợ và Diễn đàn](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

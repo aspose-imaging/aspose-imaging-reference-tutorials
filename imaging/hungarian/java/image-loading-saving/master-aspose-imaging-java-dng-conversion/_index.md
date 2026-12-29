@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java elsajátítása: DNG képek betöltése és konvertálása
 
 ## Bevezetés
@@ -192,11 +187,3 @@ Igen, az Aspose.Imaging felhasználható kereskedelmi alkalmazásokban a megfele
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/imaging/14)
 
 Kezdje útját még ma az Aspose.Imaging for Java segítségével, és aknázza ki a képfeldolgozás teljes potenciálját alkalmazásaiban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

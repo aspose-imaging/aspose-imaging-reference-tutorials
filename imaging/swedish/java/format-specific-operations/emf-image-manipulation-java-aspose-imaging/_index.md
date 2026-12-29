@@ -46,10 +46,6 @@ url: /sv/java/format-specific-operations/emf-image-manipulation-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behärska EMF-bildmanipulering i Java med Aspose.Imaging
 
 ## Introduktion
@@ -265,11 +261,3 @@ A: Absolut – biblioteket stödjer över 50 utdataformat, inklusive JPEG, TIFF,
 - [Image Manipulation Library Java – Expandera och beskära bilder med Aspose.Imaging](/imaging/java/document-conversion-and-processing/image-expansion-and-cropping/)
 - [java image conversion library – Konvertera JPEG till CMYK/YCCK och spara som PNG med Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Effektiv WebP-bildbehandling i Java med Aspose.Imaging Library](/imaging/java/format-specific-operations/java-webp-image-processing-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

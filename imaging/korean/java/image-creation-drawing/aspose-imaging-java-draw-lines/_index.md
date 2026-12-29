@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 멋진 이미지 만들기: 선 그리기에 대한 포괄적인 가이드
 
 ## 소개
@@ -237,11 +232,3 @@ Aspose.Imaging의 그리기 기능은 다양한 애플리케이션에 통합될 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이러한 리소스를 활용하면 프로젝트에서 Aspose.Imaging for Java에 대한 이해와 활용도를 높일 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

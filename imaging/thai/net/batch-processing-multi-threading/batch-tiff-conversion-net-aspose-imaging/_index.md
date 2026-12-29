@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแปลงไฟล์ TIFF แบบแบตช์ใน .NET ด้วย Aspose.Imaging
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ tiffImage.Save(outputFileNameTif);
 - ทดลองใช้งานฟรี: [ลองใช้ Aspose.Imaging สำหรับ .NET](https://releases.aspose.com/imaging/net/)
 - ใบอนุญาตชั่วคราว: [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

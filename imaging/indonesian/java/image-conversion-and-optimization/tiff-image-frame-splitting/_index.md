@@ -10,12 +10,6 @@ url: /id/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membagi Frame TIFF Multi Halaman dengan Aspose.Imaging untuk Java
 
 ## Pendahuluan
@@ -126,11 +120,3 @@ J5: Ya, Aspose.Imaging untuk Java mendukung berbagai format gambar, termasuk JPE
 **Terakhir Diperbarui:** 2026-01-04  
 **Diuji Dengan:** Aspose.Imaging untuk Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

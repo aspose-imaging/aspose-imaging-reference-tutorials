@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-vectorafbeeldingen en SVG-verwerkingshandleidingen voor Aspose.Imaging
 
 Leer effectief werken met vectorafbeeldingen met onze Aspose.Imaging SVG-tutorials voor Java. Deze uitgebreide handleidingen laten zien hoe u SVG-bestanden laadt en verwerkt, converteert tussen vector- en rasterformaten, vectorelementen manipuleert en schaalbaarheid behoudt in verschillende resoluties. Elke tutorial bevat werkende Java-codevoorbeelden die laten zien hoe u professionele mogelijkheden voor vectorafbeeldingenverwerking kunt implementeren in uw Java-applicaties.
@@ -69,11 +64,3 @@ Leer SVG-bestanden comprimeren met Aspose.Imaging voor Java, waardoor de webpres
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

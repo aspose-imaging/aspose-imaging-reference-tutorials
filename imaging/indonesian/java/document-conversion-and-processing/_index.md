@@ -13,12 +13,6 @@ url: /id/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Dokumen dan Pemrosesan
 
 ## Pendahuluan
@@ -174,11 +168,3 @@ A: Ya, API dapat menyalin metadata dari gambar sumber ke dokumen PDF yang dihasi
 **Terakhir Diperbarui:** 2026-05-03  
 **Diuji Dengan:** Aspose.Imaging for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

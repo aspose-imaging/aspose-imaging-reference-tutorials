@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Gambar TIFF yang Rusak Menggunakan Java Aspose.Imaging
 
 **Perkenalan**
@@ -158,11 +153,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 - **Forum Dukungan**: https://forum.aspose.com/c/imaging/14
 
 Panduan ini membekali Anda dengan pengetahuan dan alat untuk menangani gambar TIFF yang rusak menggunakan Aspose.Imaging untuk Java. Mulailah bereksperimen dan integrasikan kemampuan ini ke dalam aplikasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

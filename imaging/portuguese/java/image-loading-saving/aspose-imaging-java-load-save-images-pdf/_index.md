@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o processamento de imagens em Java: carregando e salvando imagens como PDF com Aspose.Imaging
 
 ## Introdução
@@ -163,11 +158,3 @@ R5: Uma licença válida é necessária para uso ininterrupto em ambientes de pr
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/imaging/14)
 
 Aproveite o poder do Aspose.Imaging Java para elevar suas capacidades de processamento de imagens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

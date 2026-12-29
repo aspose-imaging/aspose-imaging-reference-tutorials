@@ -80,10 +80,6 @@ url: /de/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von mehrseitigem TIFF und animiertem GIF in Java – Aspose.Imaging-Animations‑Tutorials
 
 Wenn Sie **animated GIF Java**-Projekte erstellen möchten – oder **mehrseitige TIFF**-Dateien für Berichte, Archivierung oder Stapelbildverarbeitung benötigen – bietet Ihnen dieser Leitfaden alles, was Sie brauchen. Wir gehen die wesentlichen Konzepte durch, erklären, warum Aspose.Imaging die bevorzugte Bibliothek für Java‑Animation und Mehrrahmen‑Bildverarbeitung ist, und verweisen Sie auf praxisnahe Tutorials, die alles von der GIF‑Rahmensteuerung bis zur Erstellung mehrseitiger TIFFs demonstrieren.
@@ -148,13 +144,13 @@ public class CreateMultiPageTiff {
 5. **Speichern** Sie die Animation auf die Festplatte oder in einen Ausgabestream.
 
 ## Zusätzliche Ressourcen
-- [Erweiterte GIF‑Bearbeitung in Java mit Aspose.Imaging: Rahmen‑ und Schleifensteuerung]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [TIFF in BMP‑Frames konvertieren mit Aspose.Imaging in Java]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [Animierte GIFs aus Frames mit Aspose.Imaging für Java erstellen (Tutorial)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [Animierte PNGs in Java mit Aspose.Imaging erstellen: umfassender Leitfaden]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [Mehrseitiges TIFF mit Aspose.Imaging für Java erstellen: Ein vollständiger Leitfaden]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [Animierte PNGs in Java mit Aspose.Imaging erstellen: ein Entwicklerleitfaden]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [Effiziente Mehrrahmen‑TIFF‑Verarbeitung in Java mit Aspose.Imaging]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [Erweiterte GIF‑Bearbeitung in Java mit Aspose.Imaging: Rahmen‑ und Schleifensteuerung](./gif-manipulation-java-aspose-imaging-guide/)
+- [TIFF in BMP‑Frames konvertieren mit Aspose.Imaging in Java](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [Animierte GIFs aus Frames mit Aspose.Imaging für Java erstellen (Tutorial)](./create-gif-from-frames-aspose-imaging-java/)
+- [Animierte PNGs in Java mit Aspose.Imaging erstellen: umfassender Leitfaden](./aspose-imaging-java-animated-png-guide/)
+- [Mehrseitiges TIFF mit Aspose.Imaging für Java erstellen: Ein vollständiger Leitfaden](./create-multi-page-tiff-aspose-imaging-java/)
+- [Animierte PNGs in Java mit Aspose.Imaging erstellen: ein Entwicklerleitfaden](./create-animated-png-aspose-imaging-java-guide/)
+- [Effiziente Mehrrahmen‑TIFF‑Verarbeitung in Java mit Aspose.Imaging](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Aspose.Imaging für Java Dokumentation](https://docs.aspose.com/imaging/java/)
 - [Aspose.Imaging für Java API‑Referenz](https://reference.aspose.com/imaging/java/)
 - [Aspose.Imaging für Java herunterladen](https://releases.aspose.com/imaging/java/)
@@ -194,11 +190,3 @@ A: Ja, Sie können in einen `OutputStream` speichern, um das Laden der gesamten 
 - [Mehrseitiges TIFF in BMP mit Aspose.Imaging für Java konvertieren](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [Mehrseitige TIFF‑Frames mit Aspose.Imaging für Java aufteilen](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java Mehrseitiges TIFF Ccittfax3‑Kompression Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

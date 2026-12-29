@@ -45,11 +45,6 @@ url: /zh-hant/java/format-specific-operations/aspose-imaging-java-bmpoptions-con
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging BmpOptions 建立 BMP 圖像（Java）
 
 ## 簡介
@@ -242,12 +237,3 @@ A: 將 PNG 轉換為 32 位元 BMP；alpha 通道會被保留，實現半透明�
 - [如何使用 Aspose.Imaging for Java 建立 BMP 圖像：完整指南](/imaging/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/)  
 - [完整指南：Aspose.Imaging Java 影像處理與匯出](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)  
 - [使用 Aspose.Imaging for Java 高效 PNG 影像處理 - 步驟指南](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

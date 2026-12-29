@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie ein Bild von der Festplatte mit Aspose.Imaging für Java
 
 ## Einführung
@@ -185,11 +180,3 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösung in Ihrem n�
 - [Community-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, die Leistungsfähigkeit von Aspose.Imaging für Java in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách giảm độ mờ chuyển động trong hình ảnh bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -240,11 +235,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các bộ lọc và tính năng
 - **Diễn đàn hỗ trợ:** [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn toàn diện này sẽ cung cấp cho bạn kiến thức để giảm hiệu quả hiện tượng nhòe chuyển động trong hình ảnh bằng Aspose.Imaging for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,11 +77,6 @@ url: /nl/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe jpeg te maken met Aspose.Imaging voor Java
 
 ## Introductie
@@ -249,17 +244,8 @@ Absoluut. De `ExifData`‑klasse stelt je in staat standaard EXIF‑tags zoals c
 **Getest met:** Aspose.Imaging 24.10 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Efficiënte JPEG-verwerking in Java met Aspose.Imaging: Laden, opslaan en optimaliseren](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Complete Java-afbeeldingsverwerkingsgids met Aspose.Imaging voor Java](/imaging/java/)
 - [Beheers beeldmanipulatie in Java met Aspose.Imaging: Een gedetailleerde gids](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

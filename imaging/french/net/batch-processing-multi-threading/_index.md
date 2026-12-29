@@ -9,11 +9,6 @@ url: /fr/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment multithreader Aspose.Imaging dans .NET : traitements par lots et tutoriels de multithreading
 
 Dans ce guide, vous découvrirez **comment multithreader Aspose.Imaging dans .NET** afin d'accélérer les flux de travail d'images par lots, de réduire la pression mémoire et de tirer le meilleur parti des processeurs multi‑cœurs modernes. Nous parcourrons les concepts de base, vous expliquerons pourquoi le traitement d'images multithreadé est important, et vous orienterons vers des tutoriels prêts à l'emploi qui démontrent la technique dans des projets réels.
@@ -74,11 +69,3 @@ A : La licence temporaire n'impose aucune limitation fonctionnelle au multithr
 **Dernière mise à jour :** 2026-02-12  
 **Testé avec :** Aspose.Imaging 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

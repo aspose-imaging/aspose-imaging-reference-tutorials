@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งออกหน้า DjVu เฉพาะไปยัง PDF โดยใช้ Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ A: แม้ว่า Aspose.Imaging จะนำเสนอคุณลัก�
 ก. การเยี่ยมชม [เอกสารประกอบ Aspose](https://reference.aspose.com/imaging/net/) และ [หน้าดาวน์โหลด](https://releases.aspose.com/imaging/net/) สำหรับคำแนะนำและตัวอย่างที่ครอบคลุม
 
 เริ่มต้นโครงการถัดไปของคุณด้วยความมั่นใจด้วยการใช้ความสามารถของ Aspose.Imaging สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

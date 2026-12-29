@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم صورة نقطية بتنسيق SVG في Aspose.Imaging لـ .NET
-
 
 في عالم برمجة .NET، تُعدّ Aspose.Imaging مكتبةً موثوقةً ومتعددة الاستخدامات للتعامل مع مختلف المهام المتعلقة بالصور. ومن بين إمكانياتها الرائعة إمكانية رسم صورة نقطية على لوحة SVG. في هذا الدليل المُفصّل، سنشرح لك عملية رسم صورة نقطية على SVG باستخدام Aspose.Imaging لـ .NET.
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Imaging لـ .NET؟
    يمكنك الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

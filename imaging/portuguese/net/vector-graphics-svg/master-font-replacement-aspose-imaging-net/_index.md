@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Substituição de Fontes em Metafiles Usando Aspose.Imaging para .NET: Um Guia Completo
 
 ## Introdução
@@ -200,11 +195,3 @@ A1: Use blocos try-catch ao redor do `Image.Load` método para gerenciar com ele
 
 **P2: Posso usar outras fontes além de "Comic Sans MS" para substituir fontes ausentes?**
 R2: Sim, você pode definir qualquer fonte instalada como fonte de reserva padrão, modificando `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

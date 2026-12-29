@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Melakukan Binarisasi dengan Ambang Batas Tetap pada Gambar DICOM Menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 - **Uji Coba Gratis dan Lisensi Sementara**:Coba dulu sebelum beli di [Rilis](https://releases.aspose.com/imaging/java/) atau dapatkan lisensi sementara dari [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 
 Dengan mengikuti tutorial ini, Anda sekarang akan dapat menerapkan binarisasi ambang batas tetap pada gambar DICOM menggunakan Aspose.Imaging untuk Java secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

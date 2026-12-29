@@ -9,12 +9,6 @@ url: /cs/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak smíchat PNG obrázky pomocí Aspose.Imaging for Java
 
 Smíchání PNG souborů je běžný úkol, když potřebujete vytvořit kompozitní grafiku, vodoznaky nebo dynamické UI prvky. V tomto tutoriálu se naučíte **jak smíchat PNG** obrázky pomocí Aspose.Imaging for Java, včetně překrytí obrázku s řízením průhlednosti. Provedeme vás každým krokem, od nastavení prostředí až po uložení finálního smíšeného obrázku, abyste mohli okamžitě začít vytvářet profesionálně vypadající vizuály.
@@ -147,11 +141,3 @@ Smíchání PNG obrázků pomocí Aspose.Imaging for Java je jednoduché a vysoc
 **Last Updated:** 2026-01-09  
 **Testováno s:** Aspose.Imaging for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

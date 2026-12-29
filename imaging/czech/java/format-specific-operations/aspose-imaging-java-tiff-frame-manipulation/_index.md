@@ -66,10 +66,6 @@ url: /cs/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mistrovství v manipulaci s rámečky TIFF obrázků pomocí Aspose.Imaging Java
 
 ## Úvod
@@ -270,10 +266,3 @@ S těmito zdroji po ruce jste nyní připraveni efektivně extrahovat TIFF ráme
 - [Převod více‑rámcového TIFF na JPEG pomocí Aspose.Imaging pro Java – Kompletní průvodce](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Rozdělení více‑stránkových TIFF rámců pomocí Aspose.Imaging pro Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Zpracování více‑rámcového TIFF v Javě pomocí Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

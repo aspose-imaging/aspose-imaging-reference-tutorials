@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 函式庫掌握 Java 中的影像處理
 
 ## 介紹
@@ -267,11 +262,3 @@ public class SaveImage {
 - **支持：** https://forum.aspose.com/c/imaging/14
 
 立即利用 Aspose.Imaging 的強大功能將您的 Java 影像處理提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

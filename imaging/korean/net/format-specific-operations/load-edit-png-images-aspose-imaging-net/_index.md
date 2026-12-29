@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 PNG 이미지 로드 및 편집: 포괄적인 가이드
 
 이 자세한 활용 튜토리얼에 오신 것을 환영합니다. **.NET용 Aspose.Imaging** PNG 이미지를 효율적으로 로드하고 편집하는 방법을 알아보세요. 숙련된 개발자든 소프트웨어 개발 초보자든, 이미지 조작 기술을 숙달하면 프로젝트의 완성도를 크게 높일 수 있습니다. 이 가이드에서는 기존 PNG 이미지의 픽셀 데이터에 접근하고 특정 해상도 설정으로 새 PNG 이미지를 만드는 방법을 안내합니다.
@@ -151,11 +146,3 @@ Aspose.Imaging for .NET을 사용하여 PNG 파일의 픽셀 데이터를 로드
 - [무료 체험](https://releases.aspose.com/imaging/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

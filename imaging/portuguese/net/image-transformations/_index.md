@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de transformação de imagem .NET para Aspose.Imaging
 
 Nossos tutoriais de transformação de imagens fornecem orientações detalhadas para manipular a geometria e as dimensões de imagens com .NET. Siga estes guias práticos para aprender a redimensionar imagens proporcionalmente, cortar regiões específicas, girar imagens em ângulos precisos e implementar transformações geométricas complexas. Estes tutoriais incluem exemplos completos de código C# para operações comuns de transformação, ajudando você a criar aplicativos que podem controlar com precisão a aparência e as dimensões da imagem.
@@ -66,11 +61,3 @@ Aprenda a girar imagens JPEG em 270 graus usando o Aspose.Imaging para Java. Est
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

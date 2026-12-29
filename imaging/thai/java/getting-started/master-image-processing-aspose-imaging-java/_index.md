@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้งานการประมวลผลภาพอย่างเชี่ยวชาญด้วย Aspose.Imaging Java: ปรับขนาดไฟล์ JPG และสร้างเฟรม TIFF
 
 ## การแนะนำ
@@ -210,11 +205,3 @@ try (TiffImage tiffImage = new TiffImage(outputSettings, newWidth, newHeight)) {
    โดยการรวมภาพหลายภาพเป็นไฟล์เดียว ทำให้จัดการและกระจายคอลเลกชันภาพที่เกี่ยวข้องจำนวนมากได้ง่ายยิ่งขึ้น
 
 สำหรับแหล่งข้อมูลเพิ่มเติม โปรดดูที่ Aspose.Imaging [เอกสารประกอบ](https://reference.aspose.com/imaging/java/) และสำรวจของพวกเขา [หน้าดาวน์โหลด](https://releases.aspose.com/imaging/java/) เพื่อรับข้อมูลอัปเดตล่าสุด หากมีคำถามเกี่ยวกับการสนับสนุน โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

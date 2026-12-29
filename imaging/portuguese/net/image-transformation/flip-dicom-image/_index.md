@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inverter imagens DICOM com Aspose.Imaging para .NET
 
 ## Introdução
@@ -107,11 +101,3 @@ R4: Sim, você pode obter uma versão de teste gratuita do Aspose.Imaging for .N
 
 ### P5: Quais outros recursos de manipulação de imagem o Aspose.Imaging for .NET oferece?
 R5: O Aspose.Imaging para .NET oferece uma ampla gama de recursos, incluindo redimensionamento, corte, filtragem e muito mais. Você pode explorar todos os recursos da biblioteca na documentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Aspose.Imaging Java สำหรับการโหลดและบันทึกรูปภาพ PNG
 
 ## การแนะนำ
@@ -181,11 +176,3 @@ Aspose.Imaging สำหรับ Java สามารถรวมเข้า�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 นำเทคนิคเหล่านี้ไปใช้ในโครงการ Java ของคุณเพื่อใช้ประโยชน์จากศักยภาพของ Aspose.Imaging อย่างเต็มประสิทธิภาพเพื่อการประมวลผลและการจัดการรูปภาพที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

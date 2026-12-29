@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak opanować przetwarzanie obrazów za pomocą Aspose.Imaging Java: zmiana rozmiaru plików JPG i tworzenie ramek TIFF
 
 ## Wstęp
@@ -210,11 +205,3 @@ Opanowałeś już, jak zmieniać rozmiar obrazów JPG i tworzyć wieloklatkowe p
    Konsolidacja wielu obrazów w jednym pliku ułatwia obsługę i dystrybucję dużych kolekcji powiązanych obrazów.
 
 Więcej zasobów znajdziesz w Aspose.Imaging [dokumentacja](https://reference.aspose.com/imaging/java/) i je zbadać [strona do pobrania](https://releases.aspose.com/imaging/java/) aby uzyskać najnowsze aktualizacje. W przypadku pytań dotyczących pomocy technicznej odwiedź [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

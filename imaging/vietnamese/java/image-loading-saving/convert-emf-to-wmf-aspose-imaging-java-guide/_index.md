@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi EMF sang WMF bằng Aspose.Imaging cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ A: Hoàn toàn có thể, nó được thiết kế để hoạt động liền 
 - **Diễn đàn hỗ trợ:** [Hỗ trợ hình ảnh Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã có thể chuyển đổi tệp EMF sang WMF bằng Aspose.Imaging cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

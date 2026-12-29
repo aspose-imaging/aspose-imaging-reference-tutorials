@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging .NET: Hướng dẫn toàn diện về xử lý hình ảnh và xóa hình mờ
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Bước tiếp theo, hãy cân nhắc thử nghiệm các tính năng nâng cao 
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách khám phá các tài nguyên này, bạn sẽ có nền tảng vững chắc để thành thạo Aspose.Imaging và các khả năng của nó. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

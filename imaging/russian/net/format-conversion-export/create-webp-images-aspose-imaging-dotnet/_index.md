@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание изображений WebP с помощью Aspose.Imaging для .NET: пошаговое руководство
 
 ## Введение
@@ -192,11 +187,3 @@ Aspose.Imaging оптимизирован для эффективного упр
 - **Форум поддержки:** Посещать [Поддержка сообщества Aspose](https://forum.aspose.com/c/imaging/14) по любым вопросам или проблемам.
 
 Следуя этому всеобъемлющему руководству, вы теперь готовы эффективно и действенно создавать изображения WebP с помощью Aspose.Imaging for .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

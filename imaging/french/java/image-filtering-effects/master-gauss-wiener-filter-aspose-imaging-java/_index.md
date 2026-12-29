@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images avec Aspose.Imaging Java : application du filtre Gauss-Wiener
 
 ## Introduction
@@ -215,11 +210,3 @@ Vous savez maintenant comment utiliser Aspose.Imaging pour Java pour charger des
 - **Forum d'assistance**: [Communauté Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Nous espérons que ce guide vous permettra d'optimiser vos projets grâce à des fonctionnalités de traitement d'image sophistiquées. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

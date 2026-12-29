@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создайте эффективный текстовый водяной знак на Java с помощью Aspose.Imaging
 
 ## Введение
@@ -246,11 +241,3 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/sample.bmp")) {
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы протестировать функции без ограничений.
 - **Временная лицензия**: Получите временную лицензию для полного доступа на период оценки.
 - **Поддерживать**: Присоединяйтесь к сообществу и обращайтесь за помощью [Форумы Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

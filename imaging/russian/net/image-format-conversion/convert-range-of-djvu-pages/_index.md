@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать диапазон страниц DJVU в Aspose.Imaging для .NET
-
 
 Если вы хотите преобразовать ряд страниц DJVU в другой формат, Aspose.Imaging для .NET — идеальный инструмент для этой работы. В этом пошаговом руководстве мы покажем вам, как эффективно выполнить эту задачу. Независимо от того, являетесь ли вы опытным разработчиком или новичком в мире Aspose.Imaging, мы разберем для вас весь процесс. 
 
@@ -113,11 +106,3 @@ Aspose.Imaging for .NET поддерживает широкий спектр ф�
 ### В5: Могу ли я использовать Aspose.Imaging для пакетной обработки изображений?
 
 Да, Aspose.Imaging для .NET предоставляет мощные возможности для пакетной обработки изображений, что делает его пригодным для различных задач автоматизации и манипулирования изображениями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

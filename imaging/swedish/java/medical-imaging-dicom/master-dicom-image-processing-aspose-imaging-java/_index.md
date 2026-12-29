@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra DICOM-bildbehandling med Aspose.Imaging Java
 
 ## Introduktion
@@ -281,11 +276,3 @@ A5: Kontrollera att filsökvägen är korrekt, se till att du har rätt behörig
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/imaging/14)
 
 Med den här omfattande guiden är du väl rustad för att hantera DICOM-bildbehandlingsuppgifter med Aspose.Imaging Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 影像轉換與優化
-
 
 # 介紹
 
@@ -94,11 +87,3 @@ Aspose.Imaging for Java 可協助您將各種圖片格式轉換為 SVG。本指�
 學習如何使用 Aspose.Imaging for Java 將光柵影像轉換為 TIFF 格式。這是一份全面的影像處理指南。
 ### [TIFF 影像幀分割](./tiff-image-frame-splitting/)
 學習如何使用 Aspose.Imaging for Java 分割 TIFF 影像幀。本指南包含先決條件、程式碼範例和開發人員常見問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

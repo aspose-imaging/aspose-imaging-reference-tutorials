@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Meistern Sie das Zeichnen von Bögen mit Aspose.Imaging Java
 
 ## Einführung
@@ -185,11 +180,3 @@ In diesem Tutorial haben wir gezeigt, wie man mit Aspose.Imaging für Java Böge
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Tauchen Sie ein in diese Ressourcen, um detailliertere Informationen und Unterstützung zu erhalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

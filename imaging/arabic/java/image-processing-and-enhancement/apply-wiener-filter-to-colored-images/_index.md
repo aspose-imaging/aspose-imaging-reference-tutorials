@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين الصور الملونة باستخدام فلتر Wiener مع Aspose.Imaging لـ Java
 
 إذا كنت ترغب في تحسين جودة صورك الملونة وتقليل التشويش، فإن Aspose.Imaging for Java يُلبي احتياجاتك. في هذا البرنامج التعليمي المُفصّل، سنشرح لك عملية تطبيق مُرشِّح Wiener على الصور الملونة. يُعدّ مُرشِّح Wiener تقنيةً فعّالة تُحسّن جودة الصورة بشكل ملحوظ. هيا بنا نبدأ!
@@ -111,11 +105,3 @@ A4: إذا كانت لديك أي أسئلة أو واجهت مشكلات أثن
 ### س5: هل يمكنني استخدام Aspose.Imaging لأغراض تجارية؟
 
 ج٥: نعم، يمكنك استخدام Aspose.Imaging لـ Java للمشاريع التجارية. للحصول على ترخيص، يمكنك زيارة [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

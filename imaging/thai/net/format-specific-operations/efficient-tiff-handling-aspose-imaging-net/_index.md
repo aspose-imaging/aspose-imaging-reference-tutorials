@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การจัดการภาพ TIFF ด้วย Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ image.Save(outputPath, new TiffOptions(TiffExpectedFormat.Default));
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณเพื่อเพิ่มประสิทธิภาพการจัดการ TIFF ด้วย Aspose.Imaging ใน .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

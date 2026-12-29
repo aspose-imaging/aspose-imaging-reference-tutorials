@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके SVG कैनवास पर रास्टर छवियाँ कैसे बनाएँ
 
 ## परिचय
@@ -190,11 +185,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging for .NET के साथ अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में छवियों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

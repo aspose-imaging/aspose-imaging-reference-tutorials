@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε συμπίεση GIF με απώλειες χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -146,11 +141,3 @@ using (Image image = Image.Load("@YOUR_DOCUMENT_DIRECTORY/anim_orig.gif"))
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το](https://releases.aspose.com/imaging/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Κάντε ερωτήσεις](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

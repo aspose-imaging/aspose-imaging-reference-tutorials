@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Imaging का उपयोग करके PSD के रूप में छवियों को कैसे लोड और सेव करें
 
 ## परिचय
@@ -196,11 +191,3 @@ try {
 - **सहयता मंच:** [समुदाय से सहायता प्राप्त करें](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड का पालन करके, आप Aspose.Imaging का उपयोग करके अपने जावा अनुप्रयोगों में शक्तिशाली छवि प्रसंस्करण क्षमताओं को एकीकृत करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

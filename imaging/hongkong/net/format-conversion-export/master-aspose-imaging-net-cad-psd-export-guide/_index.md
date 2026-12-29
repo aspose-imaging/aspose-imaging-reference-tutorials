@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET：CAD 轉 PSD 指南
 
 ## 介紹
@@ -176,11 +171,3 @@ if (File.Exists(outputFilePath))
 - **購買和免費試用**：造訪試用版或透過以下方式購買許可證 [Aspose 購買](https://purchase.aspose.com/buy) 和 [免費試用](https://releases。aspose.com/imaging/net/).
 - **臨時執照**：申請臨時許可證 [Aspose 臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**：獲取協助 [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

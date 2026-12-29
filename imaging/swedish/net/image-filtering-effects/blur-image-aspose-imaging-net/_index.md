@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man suddigar en bild med Aspose.Imaging för .NET
 
 Att sudda ut bilder kan förbättra deras estetiska tilltal eller effektivt dölja känslig information – ett vanligt krav vid bildbehandling. Den här omfattande guiden visar hur du använder Aspose.Imaging-biblioteket för .NET för att tillämpa Gaussiska oskärpaeffekter.
@@ -154,11 +149,3 @@ Du har lärt dig hur man suddigar en bild med Aspose.Imaging för .NET, komplett
 - **Gratis provperiod**: [Starta en gratis provperiod](https://releases.aspose.com/imaging/net/)
 - **Tillfällig licens**: [Skaffa din tillfälliga licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

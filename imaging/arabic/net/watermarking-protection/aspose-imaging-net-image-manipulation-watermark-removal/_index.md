@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging .NET: دليل شامل لمعالجة الصور وإزالة العلامات المائية
 
 ## مقدمة
@@ -170,11 +165,3 @@ File.Delete(Path.Combine(dataDir, "ball.png")); // تنظيف الملف الأ�
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/imaging/14)
 
 باستكشاف هذه الموارد، ستحصل على أساس متين لإتقان Aspose.Imaging وإمكاناته. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

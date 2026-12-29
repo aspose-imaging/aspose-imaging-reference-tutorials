@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie ein TIFF-Bild mit Aspose.Imaging für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -91,11 +86,3 @@ Definieren Sie zunächst den Pfad zu Ihrer TIFF-Eingabedatei. Ersetzen Sie `YOUR
 ```csharp
 string inputFileName = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

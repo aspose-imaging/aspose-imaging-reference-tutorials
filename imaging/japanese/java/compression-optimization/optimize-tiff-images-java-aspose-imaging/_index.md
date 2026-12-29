@@ -13,11 +13,6 @@ url: /ja/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java と Aspose.Imaging で TIFF 画像を効率的にリサイズする方法
 
 ## はじめに
@@ -218,14 +213,6 @@ A: コミュニティと公式サポートが利用できる [Aspose.Imaging For
 - 一時ライセンス: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 このガイドを使えば、Java で TIFF 画像を効率的に読み込み、リサイズ、保存し、メモリ使用量を抑えることができます。コーディングをお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

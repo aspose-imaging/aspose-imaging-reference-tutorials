@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ Wiener फ़िल्टर से रंगीन छवियों को बेहतर बनाएँ
 
 यदि आप अपनी रंगीन छवियों की गुणवत्ता को बढ़ाना चाहते हैं और शोर को कम करना चाहते हैं, तो Aspose.Imaging for Java आपके लिए है। इस चरण-दर-चरण ट्यूटोरियल में, हम आपको रंगीन छवियों पर वीनर फ़िल्टर लगाने की प्रक्रिया से परिचित कराएँगे। वीनर फ़िल्टरिंग एक शक्तिशाली तकनीक है जो छवि गुणवत्ता में उल्लेखनीय सुधार कर सकती है। चलिए शुरू करते हैं!
@@ -111,11 +105,3 @@ A4: यदि आपके पास कोई प्रश्न है या 
 ### प्रश्न 5: क्या मैं व्यावसायिक उद्देश्यों के लिए Aspose.Imaging का उपयोग कर सकता हूँ?
 
 A5: हाँ, आप व्यावसायिक परियोजनाओं के लिए Aspose.Imaging for Java का उपयोग कर सकते हैं। लाइसेंस प्राप्त करने के लिए, आप यहाँ जा सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging Java : Dessiner des ellipses avec des contours pointillés et continus
 
 ## Introduction
@@ -209,11 +204,3 @@ En suivant ce guide, vous avez appris à dessiner des ellipses avec des contours
 - **Soutien**: https://forum.aspose.com/c/imaging/14
 
 Nous espérons que ce tutoriel vous a été utile. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

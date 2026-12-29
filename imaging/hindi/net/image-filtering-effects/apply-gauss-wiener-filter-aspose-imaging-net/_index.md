@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके रंगीन छवियों पर गॉस वीनर फ़िल्टर कैसे लागू करें
 
 ## परिचय
@@ -161,11 +156,3 @@ Aspose.Imaging की क्षमताओं का अन्वेषण ज�
 - **सहयता मंच:** [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 अपनी समझ को गहरा करने और अपनी इमेज प्रोसेसिंग परियोजनाओं को बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

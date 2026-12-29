@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đo lường văn bản trong hình ảnh với Aspose.Imaging cho .NET
 
 Nếu bạn là nhà phát triển .NET đang tìm cách xử lý hình ảnh và đo văn bản một cách chính xác, Aspose.Imaging cho .NET là một giải pháp mạnh mẽ. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách đo văn bản bằng Aspose.Imaging, bắt đầu với các điều kiện tiên quyết và kết thúc bằng một ví dụ thực tế. Hãy cùng bắt đầu ngay!
@@ -103,11 +97,3 @@ A4: Nếu bạn có thắc mắc hoặc cần hỗ trợ, hãy truy cập [Diễ
 ### Câu hỏi 5: Làm thế nào để tải xuống Aspose.Imaging cho .NET?
 
 A5: Bạn có thể tải xuống Aspose.Imaging cho .NET từ [trang tải xuống](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

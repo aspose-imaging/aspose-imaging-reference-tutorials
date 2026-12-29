@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 加载带有自定义字体源的图像
 
 ## 介绍
@@ -196,11 +191,3 @@ img.save(outputPath + "/" + fileName + ".png", new PngOptions() {
 - [免费试用和临时许可证](https://releases.aspose.com/imaging/java/)
 
 我们希望本指南能够提供信息并对您有所帮助。如果您还有其他问题，请随时联系 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14).祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

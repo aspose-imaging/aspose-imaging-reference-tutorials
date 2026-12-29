@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में DICOM इमेज मैनिपुलेशन में महारत हासिल करना: Aspose.Imaging के साथ XMP मेटाडेटा जोड़ें और प्रबंधित करें
 
 आज के डिजिटल हेल्थकेयर परिवेश में, मेडिकल इमेज को कुशलतापूर्वक प्रबंधित करना महत्वपूर्ण है। जब आपको बेहतर डेटा प्रबंधन के लिए कस्टम मेटाडेटा जोड़ने की आवश्यकता होती है, तो डिजिटल इमेजिंग और कम्युनिकेशंस इन मेडिसिन (DICOM) फ़ाइलों को संभालना और भी जटिल हो जाता है। यह ट्यूटोरियल जावा के लिए Aspose.Imaging का उपयोग करके DICOM छवियों को लोड, संशोधित और सहेजने का तरीका बताता है। आप सीखेंगे कि अपने DICOM वर्कफ़्लो में XMP मेटाडेटा को सहजता से कैसे एकीकृत किया जाए।
@@ -231,11 +226,3 @@ new File(outDir + "/output.dcm").delete();
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 आज ही इन शक्तिशाली छवि प्रसंस्करण क्षमताओं को अपने जावा अनुप्रयोगों में एकीकृत करना शुरू करें, और DICOM छवियों को संभालने के तरीके को बेहतर बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

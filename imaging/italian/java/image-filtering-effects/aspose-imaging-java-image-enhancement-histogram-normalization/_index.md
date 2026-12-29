@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il miglioramento delle immagini: caricare e normalizzare l'istogramma di un'immagine utilizzando Aspose.Imaging Java
 
 ## Introduzione
@@ -187,11 +182,3 @@ Passa all'azione oggi stesso, provando queste tecniche nei tuoi progetti di imma
 - **Supporto**: [Unisciti al Forum](https://forum.aspose.com/c/imaging/14)
 
 Seguendo queste linee guida, sarai pronto a migliorare le tue immagini utilizzando le funzionalità di normalizzazione degli istogrammi di Aspose.Imaging Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

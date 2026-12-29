@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วาดภาพแรสเตอร์บน WMF ใน Aspose.Imaging สำหรับ .NET
-
 
 ในแวดวงการพัฒนา .NET Aspose.Imaging ถือเป็นเครื่องมืออเนกประสงค์ที่ช่วยให้ผู้พัฒนาสามารถจัดการและทำงานกับรูปภาพในรูปแบบต่างๆ ได้ ในบรรดาความสามารถมากมาย Aspose.Imaging มีคุณสมบัติในการวาดภาพแรสเตอร์บนเอกสาร Windows Metafile (WMF) ฟังก์ชันนี้มีประโยชน์อย่างยิ่งเมื่อคุณต้องซ้อนรูปภาพลงบนเอกสารแบบเวกเตอร์ ซึ่งเปิดโลกแห่งความเป็นไปได้ในการสร้างสรรค์
 
@@ -122,14 +115,4 @@ using (WmfImage resultImage = graphics.EndRecording())
 ### ฉันสามารถค้นหาการสนับสนุนและแหล่งข้อมูลเพิ่มเติมสำหรับ Aspose.Imaging สำหรับ .NET ได้จากที่ใด
    - คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและขอความช่วยเหลือจากชุมชน Aspose.Imaging ได้ที่ [ฟอรั่มสนับสนุน Aspose.Imaging](https://forum-aspose.com/).
 
-
 ตอนนี้ คุณมีความรู้ในการผสานรวมการวาดภาพลงในแอปพลิเคชัน .NET ของคุณได้อย่างราบรื่นโดยใช้ Aspose.Imaging สำหรับ .NET ความสามารถเชิงสร้างสรรค์นี้จะเปิดประตูสู่โลกแห่งความเป็นไปได้ในการปรับปรุงโครงการของคุณด้วยการซ้อนภาพ หากคุณมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติม อย่าลังเลที่จะติดต่อชุมชน Aspose.Imaging บนฟอรัมสนับสนุน ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

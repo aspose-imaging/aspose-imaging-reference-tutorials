@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh độ tương phản hình ảnh DICOM với Aspose.Imaging cho .NET
 
 Trong thế giới hình ảnh y khoa, việc kiểm soát chính xác chất lượng hình ảnh là tối quan trọng. Aspose.Imaging for .NET cung cấp giải pháp mạnh mẽ để thao tác hình ảnh DICOM một cách dễ dàng. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình điều chỉnh độ tương phản của hình ảnh DICOM bằng Aspose.Imaging for .NET. Hướng dẫn này được thiết kế cho những người muốn tăng cường khả năng hiển thị của hình ảnh y khoa cho mục đích chẩn đoán hoặc nghiên cứu. 
@@ -120,11 +114,3 @@ A4: Có, Aspose.Imaging for .NET cung cấp nhiều tính năng chỉnh sửa h�
 ### Câu hỏi 5: Tôi có thể sử dụng Aspose.Imaging cho .NET để xử lý hình ảnh không dùng cho mục đích y tế không?
 
 A5: Chắc chắn rồi! Mặc dù Aspose.Imaging rất linh hoạt trong việc xử lý hình ảnh y tế, nhưng nó cũng có thể được sử dụng cho các tác vụ chỉnh sửa hình ảnh nói chung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van beeldsegmentatie met Aspose.Imaging .NET: een uitgebreide handleiding voor automatisch maskeren van grafieksnedes
 
 ## Invoering
@@ -179,11 +174,3 @@ Volgende stappen? Experimenteer met verschillende configuraties of integreer dez
 - **Download**: Krijg toegang tot de nieuwste releases via [Aspose-releases](https://releases.aspose.com/imaging/net/).
 - **Aankoop & gratis proefperiode**: Overweeg om het uit te proberen of te kopen via de officiële [Aspose Aankooppagina](https://purchase.aspose.com/buy) En [Gratis proefperiodes](https://releases.aspose.com/imaging/net/).
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 載入和儲存映像為 PSD
 
 ## 介紹
@@ -196,11 +191,3 @@ try {
 - **支援論壇：** [獲取社區協助](https://forum.aspose.com/c/imaging/14)
 
 遵循本指南，您將能夠使用 Aspose.Imaging 將強大的圖像處理功能整合到您的 Java 應用程式中。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

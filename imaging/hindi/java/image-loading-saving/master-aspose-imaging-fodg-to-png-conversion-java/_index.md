@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ इमेज प्रोसेसिंग में महारत हासिल करना: FODG फ़ाइलों को PNG के रूप में लोड करना और सहेजना
 
 ## परिचय
@@ -216,11 +211,3 @@ public class FeatureSaveImageAsPng {
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 इन तकनीकों में महारत हासिल करके, आप जावा में जटिल इमेज प्रोसेसिंग कार्यों के लिए Aspose.Imaging का लाभ उठाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

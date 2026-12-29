@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan alkalmazzunk elforgatott szöveges vízjelet .NET-ben az Aspose.Imaging használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Sikeresen megtanultad, hogyan alkalmazhatsz elforgatott szöveges vízjelet egy 
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Próbáld meg megvalósítani ezeket a lépéseket, és nézd meg, hogyan egyszerűsítheti az Aspose.Imaging a képfeldolgozási feladataidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

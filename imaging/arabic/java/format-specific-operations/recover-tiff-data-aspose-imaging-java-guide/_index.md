@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ استعادة بيانات Java TIFF باستخدام Aspose.Imaging: دليل شامل
 
 ## مقدمة
@@ -239,11 +234,3 @@ tiffImage.close();
 - **يدعم**: https://forum.aspose.com/c/imaging/14
 
 ابدأ رحلتك لإتقان استعادة صور TIFF باستخدام Aspose.Imaging for Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger une image ICO et l'enregistrer au format TIFF avec Aspose.Imaging Java
 
 ## Introduction
@@ -184,11 +179,3 @@ Prêt à essayer ? Mettez en pratique ce que vous avez appris aujourd'hui et co
 - [Forum d'assistance et de communauté](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide, vous serez désormais équipé pour gérer efficacement les conversions de formats d'images avec Aspose.Imaging Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

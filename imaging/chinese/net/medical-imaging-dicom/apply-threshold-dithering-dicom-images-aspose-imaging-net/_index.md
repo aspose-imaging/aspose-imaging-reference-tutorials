@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 将阈值抖动应用于 DICOM 图像
 
 ## 介绍
@@ -157,11 +152,3 @@ image.Save(outputDir + "/DitheringForDICOMImage_out.bmp", new BmpOptions());
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 本综合指南为您提供了使用 Aspose.Imaging for .NET 将阈值抖动应用于 DICOM 图像所需的一切，从而增强了您的图像处理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java onder de knie krijgen: TIFF-frames laden, kopiëren en opslaan
 
 ## Invoering
@@ -212,11 +207,3 @@ In deze tutorial hebben we de basisprincipes behandeld van het laden, kopiëren 
 - **Gratis proefperiode**: Begin met een gratis proefperiode om functies te testen op [De website van Aspose](https://releases.aspose.com/imaging/java/)
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie voor uitgebreide evaluatie van [hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Neem deel aan discussies of zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

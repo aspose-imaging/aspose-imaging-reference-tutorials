@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение фильтра Винера к изображениям с помощью Aspose.Imaging для Java
-
 
 В мире цифровой обработки изображений фильтр Винера является мощным инструментом для повышения качества изображений за счет снижения шума и улучшения их четкости. Aspose.Imaging for Java, ведущая библиотека обработки изображений Java, предоставляет разработчикам возможность легко применять фильтр Винера к изображениям. В этом пошаговом руководстве мы проведем вас через процесс применения фильтра Винера к изображениям с помощью Aspose.Imaging for Java.
 
@@ -113,11 +106,3 @@ A4: Aspose.Imaging для Java разработан так, чтобы быть 
 ### В5: Как я могу получить поддержку по Aspose.Imaging для Java?
 
 A5: Вы можете найти поддержку и помощь в [Форумы Aspose.Imaging для Java](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

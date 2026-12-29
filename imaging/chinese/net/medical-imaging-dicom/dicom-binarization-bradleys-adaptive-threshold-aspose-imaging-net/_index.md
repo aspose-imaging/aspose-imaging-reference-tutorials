@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Bradley 自适应阈值和 Aspose.Imaging .NET 对 DICOM 图像进行二值化
 
 ## 介绍
@@ -170,11 +165,3 @@ A5：虽然有效，但它最适合局部对比度变化明显的图像。请务
 - **支持**：如有任何疑问，请访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 踏上 Aspose.Imaging for .NET 之旅，解锁医学成像的新功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

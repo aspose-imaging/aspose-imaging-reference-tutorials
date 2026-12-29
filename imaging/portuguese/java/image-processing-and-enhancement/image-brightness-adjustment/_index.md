@@ -10,12 +10,6 @@ url: /pt/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ajustar o Brilho de Imagens com Aspose.Imaging para Java
 
 ## Introdução
@@ -142,11 +136,3 @@ Neste **tutorial de processamento de imagens java** demonstramos **como ajustar 
 **Última atualização:** 2026-01-17  
 **Testado com:** Aspose.Imaging para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

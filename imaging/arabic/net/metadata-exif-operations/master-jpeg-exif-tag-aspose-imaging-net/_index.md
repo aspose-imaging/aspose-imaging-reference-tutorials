@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة علامات JPEG EXIF باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -157,11 +152,3 @@ A3: قم بتنفيذ كتل try-catch حول كود تحميل الصور ال�
 - **تحميل**:احصل على أحدث إصدار من [هذه الصفحة](https://releases.aspose.com/imaging/net/).
 - **شراء**:للحصول على ترخيص، قم بزيارة [موقع شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:متوفر في [هذه الروابط](https://releases.aspose.com/imaging/net/) و [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

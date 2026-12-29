@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να χειριστείτε διαδρομές γραφικών από εικόνες TIFF χρησιμοποιώντας το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ A: Ενώ υπάρχουν και άλλες βιβλιοθήκες, το Aspose
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Imaging για .NET σήμερα και ξεκλειδώστε νέες δυνατότητες στην επεξεργασία εικόνας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

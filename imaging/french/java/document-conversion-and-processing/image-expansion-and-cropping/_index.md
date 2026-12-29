@@ -39,12 +39,6 @@ url: /fr/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bibliothèque de manipulation d'images Java – Agrandir et recadrer des images avec Aspose.Imaging
 
 Manipuler des images est un besoin quotidien pour les développeurs web, les designers et toute personne travaillant avec des médias numériques. Dans ce tutoriel, vous apprendrez **comment agrandir une image** et ensuite la recadrer efficacement avec Aspose.Imaging pour Java, une bibliothèque **image manipulation library java** de premier plan. Nous parcourrons le flux de travail complet — du chargement de l'image source à la mise en cache des données, en passant par la définition d'un rectangle de recadrage, jusqu'à l'enregistrement du résultat recadré.
@@ -161,17 +155,8 @@ Explorez davantage en expérimentant d’autres transformations telles que la ro
 **Testé avec :** Aspose.Imaging pour Java 24.11  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Traitement d'images Java avec Aspose.Imaging : Chargement, mise en cache et recadrage](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Maîtriser le traitement d'images avec Aspose.Imaging pour Java : Chargement, enregistrement & suppression d'arrière‑plans](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Traitement d'images parallèle en Java avec Aspose.Imaging : Multithreading & gestion par lots](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

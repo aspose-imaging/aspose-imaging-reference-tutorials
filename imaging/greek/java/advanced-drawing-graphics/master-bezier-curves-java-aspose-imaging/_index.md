@@ -78,10 +78,6 @@ url: /el/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το χρώμα της καμπύλης Bezier σε Java με το Aspose.Imaging
 
 ## Εισαγωγή
@@ -270,10 +266,3 @@ image.save();
 - [Μάθετε να δημιουργείτε προχωρημένα σχέδια με το Aspose.Imaging for Java](/imaging/java/advanced-drawing-graphics/)
 - [Κατακτήστε τη σχεδίαση γραμμών σε Java με το Aspose.Imaging: Οδηγός βήμα‑βήμα](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Δημιουργία γραφικών WMF σε Java με το Aspose.Imaging: Αναλυτικός οδηγός](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

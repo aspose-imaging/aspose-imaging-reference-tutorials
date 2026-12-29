@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về che hình ảnh thủ công với Aspose.Imaging .NET để kiểm soát độ trong suốt liền mạch
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Bây giờ bạn đã học cách che hình ảnh thủ công bằng các hình 
 - **Tài liệu**: [Tài liệu Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Tải về**: [Aspose.Imaging phát hành](https://releases.aspose.com/imaging/net/)
 - **Mua**: [Mua giấy phép](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

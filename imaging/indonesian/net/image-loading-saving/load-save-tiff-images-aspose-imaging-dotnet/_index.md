@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan untuk Memuat dan Menyimpan Gambar TIFF Menggunakan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -158,11 +153,3 @@ A5: Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) unt
 - **Uji Coba Gratis:** [Unduhan Uji Coba](https://releases.aspose.com/imaging/net/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

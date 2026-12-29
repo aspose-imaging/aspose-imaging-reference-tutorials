@@ -10,12 +10,6 @@ url: /vi/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm Chủ Vẽ Đường trong Aspose.Imaging cho .NET
 
 Nếu bạn đang muốn **create image aspose.imaging** và thêm các đường nét ấn tượng, chính xác vào ứng dụng .NET của mình, Aspose.Imaging cho .NET là một công cụ mạnh mẽ giúp bạn đạt được điều này. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình vẽ đường bằng Aspose.Imaging cho .NET. Hướng dẫn từng bước này sẽ bao gồm mọi thứ từ việc thiết lập các namespace cần thiết đến việc tạo ra các hình ảnh đẹp với các đường.
@@ -148,14 +142,6 @@ A: Có, bạn có thể thử Aspose.Imaging cho .NET bằng cách tải phiên 
 Vẽ các đường bằng Aspose.Imaging cho .NET là một quy trình đơn giản, như đã minh họa trong hướng dẫn từng bước này. Bằng cách làm theo các bước, bạn có thể **create image aspose.imaging** các đối tượng, vẽ các đường chính xác và tùy chỉnh chúng để đáp ứng yêu cầu cụ thể của bạn.
 
 Nếu bạn có bất kỳ câu hỏi nào hoặc gặp khó khăn, bạn có thể tìm kiếm hỗ trợ trên [diễn đàn Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

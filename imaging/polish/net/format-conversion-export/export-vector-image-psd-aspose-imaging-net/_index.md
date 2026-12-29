@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksportuj obrazy wektorowe do PSD za pomocą Aspose.Imaging .NET
 
 Witamy w kompleksowym przewodniku dotyczącym eksportowania obrazów wektorowych z formatu CDR do PSD z zachowaniem ich właściwości wektorowych za pomocą Aspose.Imaging .NET.
@@ -169,11 +164,3 @@ Następnym krokiem może być eksperymentowanie z innymi formatami obsługiwanym
 - **Wsparcie**:Dołącz do społeczności w [Fora Aspose](https://forum.aspose.com/c/imaging/14) po pomoc i dyskusję.
 
 Mamy nadzieję, że ten przewodnik pomoże Ci zintegrować funkcjonalność eksportu obrazów wektorowych z Twoimi projektami. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

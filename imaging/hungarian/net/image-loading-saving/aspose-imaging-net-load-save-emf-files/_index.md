@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: EMF fájlok egyszerű betöltése és mentése
 
 ## Bevezetés
@@ -155,11 +150,3 @@ Készen állsz, hogy elkezdd alkalmazni ezt a megoldást a projektjeidben? Merü
 - **Támogatási fórum:** [Aspose Közösség](https://forum.aspose.com/c/imaging/14)
 
 Indulj el az Aspose.Imaging for .NET segítségével még ma, és emeld alkalmazásad képfeldolgozási képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

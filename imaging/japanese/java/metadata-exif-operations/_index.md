@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用した Java 画像メタデータと EXIF チュートリアル
 
 メタデータとEXIFに関するチュートリアルは、JavaでAspose.Imagingを用いて画像情報を管理するための包括的なガイダンスを提供します。これらの詳細なガイドでは、EXIFデータの読み書き、XMPメタデータの管理、サムネイル情報の処理、画像処理中のメタデータ保持の実装方法を説明します。各チュートリアルには、一般的なメタデータシナリオに対応した完全なJavaコードサンプルが含まれており、処理ワークフロー全体を通して重要な画像情報を維持する堅牢なアプリケーションの構築に役立ちます。
@@ -42,11 +37,3 @@ Aspose.Imaging for Javaを使用してJPEG画像のメタデータを効率的�
 - [Aspose.Imagingフォーラム](https://forum.aspose.com/c/imaging)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

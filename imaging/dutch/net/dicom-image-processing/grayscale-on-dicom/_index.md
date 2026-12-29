@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grijswaarden DICOM-afbeeldingen met Aspose.Imaging voor .NET
 
 Als u met medische beeldgegevens in DICOM-formaat werkt en grijswaardentransformaties moet uitvoeren, biedt Aspose.Imaging voor .NET een krachtige oplossing. In deze stapsgewijze tutorial leiden we u door het proces van het grijsschalen van een DICOM-afbeelding met Aspose.Imaging. Deze bibliotheek is een veelzijdige tool waarmee u met verschillende afbeeldingsformaten, waaronder DICOM, in een .NET-omgeving kunt werken. Aan de slag!
@@ -93,11 +87,3 @@ A4: Ja, u kunt toegang krijgen tot een [gratis proefversie van Aspose.Imaging](h
 ### V5: Hoe kan ik ondersteuning krijgen voor Aspose.Imaging?
 
 A5: Als u vragen heeft of hulp nodig heeft, kunt u terecht op de [Aspose.Imaging forum](https://forum.aspose.com/) om hulp te vragen aan de community of contact op te nemen met hun ondersteuningsteam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

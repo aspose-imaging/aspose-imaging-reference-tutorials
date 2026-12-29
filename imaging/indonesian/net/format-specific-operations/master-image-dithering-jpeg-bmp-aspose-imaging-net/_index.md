@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Image Dithering dengan Aspose.Imaging .NET: Ubah JPEG ke BMP
 
 ## Perkenalan
@@ -153,11 +148,3 @@ A5: Dokumentasi terperinci dapat ditemukan di [Dokumentasi Aspose.Imaging .NET](
 - **Forum Dukungan**: [Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Selamat membuat kode, dan nikmatilah bereksperimen dengan Aspose.Imaging untuk mewujudkan kebutuhan pemrosesan gambar Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM-bildbehandling med Aspose.Imaging för .NET
-
 
 Är du ivrig att bemästra konsten att bearbeta DICOM-bilder med Aspose.Imaging för .NET? Leta inte längre! I den här serien av handledningar guidar vi dig genom olika tekniker för att enkelt förbättra och manipulera medicinska bilder. Oavsett om du är läkare, utvecklare eller bara en nyfiken elev, kommer dessa handledningar att utrusta dig med den kunskap och de färdigheter som krävs för att få ut det mesta av Aspose.Imaging för .NET.
 
@@ -116,11 +109,3 @@ Lär dig hur du exporterar bilder till DICOM-format i .NET med Aspose.Imaging. K
 Lär dig hur du utför gråskala på DICOM-bilder med Aspose.Imaging för .NET, ett kraftfullt bildbehandlingsbibliotek.
 ### [Stöd för lagring av XMP-taggar i Aspose.Imaging för .NET](./support-storing-xmp-tags/)
 Lär dig hur du lägger till XMP-metadata till DICOM-bilder med Aspose.Imaging för .NET. Optimera bildhantering och organisation med den här steg-för-steg-guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

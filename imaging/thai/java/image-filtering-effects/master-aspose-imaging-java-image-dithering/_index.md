@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Imaging Java สำหรับการสั่นภาพและเส้นทางที่กำหนดค่าได้
 
 ### การแนะนำ
@@ -206,11 +201,3 @@ configExampleImage.save(YOUR_OUTPUT_DIRECTORY + "ProcessedImage_out.bmp");
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 เริ่มสำรวจความเป็นไปได้ด้วย Aspose.Imaging สำหรับ Java วันนี้ และปรับปรุงโครงการประมวลผลภาพของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

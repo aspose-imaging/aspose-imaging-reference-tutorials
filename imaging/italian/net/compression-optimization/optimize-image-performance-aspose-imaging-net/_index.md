@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ottimizzare le prestazioni delle immagini in .NET con Aspose.Imaging: caricamento e regolazione del contrasto
 
 ## Introduzione
@@ -173,11 +168,3 @@ Per ulteriori approfondimenti, valuta l'idea di approfondire le funzionalità pi
 - **Forum di supporto**: [Supporto Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Fai il passo successivo implementando queste ottimizzazioni nei tuoi progetti .NET e scopri come Aspose.Imaging può migliorare le tue attività di elaborazione delle immagini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

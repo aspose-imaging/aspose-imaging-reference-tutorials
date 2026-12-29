@@ -46,11 +46,6 @@ url: /ja/java/format-specific-operations/aspose-imaging-java-png-processing-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 画像処理ガイド: PNG と Aspose.Imaging for Java
 
 **イントロダクション**
@@ -213,11 +208,3 @@ png.save("YOUR_OUTPUT_DIRECTORY/ApplyFilterMethod_out.png", options);
 - [Aspose.Imaging を使用した Java 画像処理: 読み込み、強化、保存](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Aspose.Imaging を使用した Java で PNG を JPEG に変換: 包括的ガイド](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
 - [Aspose.Imaging を使用した Java で PNG を PDF に変換: 完全ガイド](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

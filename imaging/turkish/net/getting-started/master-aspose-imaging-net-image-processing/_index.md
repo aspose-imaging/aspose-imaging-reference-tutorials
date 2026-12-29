@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Etkili Görüntü İşleme için Aspose.Imaging .NET'te Ustalaşma: Yükleme, Filtreleme ve Kaydetme
 
 ## giriiş
@@ -167,11 +162,3 @@ Artık Aspose.Imaging .NET kullanarak görüntüleri nasıl yükleyeceğinizi, f
 - **Lisans Satın Al**: Doğrudan satın alma bağlantısı şu adreste mevcuttur: [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**: Şu adreste mevcuttur: [Sürüm sayfası](https://releases.aspose.com/imaging/net/) Ve [Geçici Lisans bölümü](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이미지 투명도 마스터하기: Aspose.Imaging Java를 구현하여 PNG 불투명도 표시
 
 ## 소개
@@ -180,11 +175,3 @@ Aspose.Imaging for Java를 활용하여 PNG 불투명도 레벨을 효과적으�
 - **지원하다**: 토론에 참여하고 질문을 하세요. [Aspose 포럼](https://forum.aspose.com/c/imaging/14).
 
 이 포괄적인 가이드를 통해 이제 Aspose.Imaging을 사용하여 Java에서 이미지 투명도를 완벽하게 구현할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

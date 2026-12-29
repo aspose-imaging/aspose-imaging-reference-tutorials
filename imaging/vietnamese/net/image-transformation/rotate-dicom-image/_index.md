@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay hình ảnh DICOM với Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ A4: Chắc chắn rồi! Aspose.Imaging dành cho .NET phục vụ cho các nhà
 ### Câu hỏi 5: Có tùy chọn cấp phép nào cho Aspose.Imaging dành cho .NET không?
 
 A5: Có, bạn có thể khám phá các tùy chọn cấp phép, bao gồm dùng thử miễn phí và mua hàng, trên [Trang mua hàng Aspose.Imaging](https://purchase.aspose.com/buy) Và [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

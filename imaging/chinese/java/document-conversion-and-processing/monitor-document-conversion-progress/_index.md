@@ -8,12 +8,6 @@ url: /zh/java/document-conversion-and-processing/monitor-document-conversion-pro
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 监控 Java 中的图像转换
 
 在本教程中，您将了解如何使用 Aspose.Imaging **监控 Java 中的图像转换**。无论您需要 **将 JPG 转换为 PNG**、更改图像格式，还是仅仅跟踪加载进度，我们都会一步步引导您，解释每个环节的重要性，并展示如何在转换运行时获取实时反馈。
@@ -163,11 +157,3 @@ static void exportProgressCallback(ProgressEventHandlerInfo info) {
 **Last Updated:** 2025-12-20  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

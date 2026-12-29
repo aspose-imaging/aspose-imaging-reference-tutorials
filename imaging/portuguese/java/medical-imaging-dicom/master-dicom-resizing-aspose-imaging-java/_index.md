@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Título: Dominando o redimensionamento de imagens DICOM com Aspose.Imaging Java
 
 ## Introdução
@@ -183,11 +178,3 @@ Pronto para aprimorar suas habilidades? Experimente estas técnicas e veja como 
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia abrangente, você agora estará equipado para gerenciar com eficiência tarefas de processamento de imagens DICOM usando o Aspose.Imaging para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

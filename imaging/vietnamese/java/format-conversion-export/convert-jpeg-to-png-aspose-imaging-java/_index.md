@@ -14,11 +14,6 @@ url: /vi/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm Chủ Xử Lý Ảnh với Aspose.Imaging Java: Chuyển Đổi và Lưu Ảnh JPEG
 
 ## Giới Thiệu
@@ -272,11 +267,3 @@ Bạn đã học cách lưu ảnh JPEG với hồ sơ màu CMYK và YCCK và chu
 **Cập nhật lần cuối:** 2026-04-02  
 **Kiểm tra với:** Aspose.Imaging 25.5 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

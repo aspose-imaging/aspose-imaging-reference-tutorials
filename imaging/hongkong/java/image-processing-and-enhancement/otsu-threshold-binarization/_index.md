@@ -9,12 +9,6 @@ url: /zh-hant/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Imaging for Java 中套用 Otsu 閾值二值化
 
 如果您需要在 Java 專案中 **套用 Otsu 閾值** 到圖片，您來對地方了。本教學將逐步說明完整流程——載入影像、快取以加速存取、自動判斷最佳閾值，最後儲存二值化結果。完成後，您將擁有可直接使用的程式碼片段，能無縫整合至任何基於 Java 的影像處理管線。
@@ -114,11 +108,3 @@ A: 當然可以。在呼叫 `binarizeOtsu()` 前先套用濾鏡（例如 `filter
 **最後更新：** 2026-01-17  
 **測試環境：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

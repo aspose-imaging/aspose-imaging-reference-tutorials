@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的图像处理：Aspose.Imaging Java 教程
 
 ## 介绍
@@ -181,11 +176,3 @@ A5：虽然 Aspose.Imaging 本身没有硬性限制，但处理非常大的图�
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 按照本指南操作，您现在就可以使用 Aspose.Imaging 在 Java 应用程序中实现有效的图像处理了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

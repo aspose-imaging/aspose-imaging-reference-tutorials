@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire WMF in WebP utilizzando Aspose.Imaging per .NET: una guida completa
 
 ## Introduzione
@@ -194,11 +189,3 @@ Pronti a mettere in pratica le vostre nuove competenze? Provate a implementare q
 - [Forum di supporto](https://forum.aspose.com/c/imaging/14)
 
 Sfrutta queste risorse per approfondire la tua comprensione e migliorare l'implementazione di Aspose.Imaging per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

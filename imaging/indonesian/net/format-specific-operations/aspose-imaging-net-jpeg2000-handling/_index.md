@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Penanganan Gambar JPEG2000 di .NET menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -185,12 +180,3 @@ Untuk bantuan, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) at
 - **Dokumentasi:** Jelajahi panduan terperinci di [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/)
 - **Unduh Perpustakaan:** Akses versi terbaru di [Rilis Aspose](https://releases.aspose.com/imaging/net/)
 - **Beli Lisensi:** Untuk penggunaan komersial, kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/product/aspose-imaging-for-net) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

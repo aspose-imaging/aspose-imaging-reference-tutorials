@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการปรับขนาดภาพตามสัดส่วนโดยใช้ Aspose.Imaging สำหรับ .NET
 ## การแนะนำ
 การปรับขนาดภาพโดยยังคงสัดส่วนเดิมไว้ถือเป็นสิ่งสำคัญในแอปพลิเคชันต่างๆ เช่น การเพิ่มประสิทธิภาพเว็บ การสร้างภาพขนาดย่อ หรือการเตรียมพิมพ์ ด้วย Aspose.Imaging สำหรับ .NET คุณสามารถปรับขนาดภาพตามสัดส่วนได้อย่างง่ายดาย ทำให้ภาพของคุณยังคงคมชัดและเป็นมืออาชีพ
@@ -129,11 +124,3 @@ image.Save("YOUR_OUTPUT_DIRECTORY/SimpleResizeImageProportionally_out.png");
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/imaging/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

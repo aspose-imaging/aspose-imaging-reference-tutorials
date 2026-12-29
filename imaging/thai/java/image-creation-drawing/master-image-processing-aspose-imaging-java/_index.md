@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพด้วย Aspose.Imaging Java: โหลดและแปลงไฟล์ PNG เป็นไบนารี
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ A5: ประมวลผลภาพตามลำดับและจัด�
 - **สนับสนุน:** [ฟอรั่มชุมชน](https://forum.aspose.com/c/imaging/14)
 
 การใช้ประโยชน์จากทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจและใช้งาน Aspose.Imaging สำหรับ Java ได้ดียิ่งขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

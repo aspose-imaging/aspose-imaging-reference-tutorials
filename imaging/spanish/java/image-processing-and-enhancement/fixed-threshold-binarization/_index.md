@@ -10,12 +10,6 @@ url: /es/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominio de la Binarización por Umbral Fijo con Aspose.Imaging para Java
 
 ## Introducción
@@ -140,11 +134,3 @@ Si encuentras algún problema, no dudes en solicitar ayuda en el [Foro de soport
 **Última actualización:** 2026-01-14
 **Probado con:** Aspose.Imaging para Java 24.11 (más reciente al momento de escribir este artículo)
 **Autor:** Aspose 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

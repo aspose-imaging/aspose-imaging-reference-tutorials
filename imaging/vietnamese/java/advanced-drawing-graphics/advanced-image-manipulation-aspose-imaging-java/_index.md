@@ -50,10 +50,6 @@ url: /vi/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt màu nền java với Aspose.Imaging
 
 ## Giới thiệu
@@ -307,11 +303,3 @@ A: Đặt `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` trư�
 - [Xử lý ảnh Java: Vẽ hình dạng với Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [Tải và Lưu Ảnh dưới dạng PDF với Aspose.Imaging trong Java: Hướng dẫn toàn diện](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [Thành thạo xử lý ảnh với Aspose.Imaging cho Java: Tải, Lưu & Xóa nền](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

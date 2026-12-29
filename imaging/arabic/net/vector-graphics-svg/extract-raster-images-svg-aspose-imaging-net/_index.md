@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج الصور النقطية من SVG باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -144,11 +139,3 @@ foreach (var resource in imageResources)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 صُمم هذا البرنامج التعليمي لإرشادك إلى كيفية استخدام Aspose.Imaging لـ .NET بفعالية، مما يضمن لك الاستفادة القصوى من هذه المكتبة الفعّالة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

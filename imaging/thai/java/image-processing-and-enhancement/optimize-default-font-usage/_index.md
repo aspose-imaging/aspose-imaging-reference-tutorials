@@ -11,12 +11,6 @@ url: /th/java/image-processing-and-enhancement/optimize-default-font-usage/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเอกสารเป็น PNG และเพิ่มประสิทธิภาพการใช้ฟอนต์เริ่มต้นด้วย Aspose.Imaging สำหรับ Java
 
 ในกระบวนการประมวลผลเอกสารสมัยใหม่, **การแปลงเอกสารเป็น PNG** มักเป็นขั้นตอนแรกในการสร้างตัวอย่างสำหรับ, รูปย่อ, หรือสิน Java ทำให้การแปลงนี้ง่ายดายฟอนต์เริ่มต้น, และแสดงตัวอย่างที่คุณสามารถนำไปใช้ในโปรเจกต์ของคุณได้ทันที.
@@ -141,11 +135,3 @@ A: หากต้องการความช่วยเหลือหร�
 **อัปเดตล่าสุด:** 2026-01-19  
 **ทดสอบด้วย:** Aspose.Imaging สำหรับ Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

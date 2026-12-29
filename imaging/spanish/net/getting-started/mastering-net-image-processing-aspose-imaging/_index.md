@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio del procesamiento de imágenes .NET: Carga y recuperación de fechas de modificación con Aspose.Imaging
 
 ## Introducción
@@ -136,11 +131,3 @@ A: Aspose.Imaging admite operaciones por lotes a través de bucles y paralelismo
 - **Foro de soporte**: [Haga preguntas aquí](https://forum.aspose.com/c/imaging/14)
 
 ¡Comience a utilizar Aspose.Imaging hoy mismo para mejorar sus aplicaciones .NET con sólidas capacidades de procesamiento de imágenes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

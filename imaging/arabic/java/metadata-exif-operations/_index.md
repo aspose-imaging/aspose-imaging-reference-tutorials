@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس جافا لبيانات الصور الوصفية وEXIF باستخدام Aspose.Imaging
 
 توفر دروسنا التعليمية حول البيانات الوصفية وملفات EXIF إرشادات شاملة لإدارة معلومات الصور باستخدام Aspose.Imaging في Java. توضح هذه الأدلة التفصيلية كيفية قراءة بيانات EXIF وكتابتها، وإدارة بيانات XMP الوصفية، ومعالجة معلومات الصور المصغرة، وحفظ البيانات الوصفية أثناء معالجة الصور. يتضمن كل درس أمثلة برمجية كاملة بلغة Java لحالات البيانات الوصفية الشائعة، مما يساعدك على بناء تطبيقات قوية تحافظ على معلومات الصور المهمة طوال سير عمل المعالجة.
@@ -42,11 +37,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

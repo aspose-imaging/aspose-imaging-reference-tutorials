@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 将过滤器应用于 DICOM 图像
 
 如果您想使用 Aspose.Imaging for .NET 提升图像处理技能，那么您来对地方了。在本分步教程中，我们将指导您完成将滤镜应用于 DICOM 图像的过程。这个强大的库可以让您轻松操作和处理各种图像格式，包括 DICOM。我们将把整个过程分解成易于操作的步骤，确保您彻底掌握每个概念。让我们开始吧！
@@ -98,11 +92,3 @@ A4：您可以访问文档 [这里](https://reference。aspose.com/imaging/net/)
 ### 问题5：如何获得 Aspose.Imaging 的临时许可证？
 
 A5：您可以从 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 .NET 中的 Aspose.Imaging 实现 WMF 到 PNG 的高效转换
 
 ## 介绍
@@ -132,11 +127,3 @@ image.Save(outputFileNamePng, new PngOptions() { VectorRasterizationOptions = ra
 - **购买许可证：** 通过以下方式购买完全访问权限 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用：** 从 Aspose 的免费试用版开始测试功能。
 - **临时执照：** 如果您正在评估要购买的产品，请申请临时许可证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

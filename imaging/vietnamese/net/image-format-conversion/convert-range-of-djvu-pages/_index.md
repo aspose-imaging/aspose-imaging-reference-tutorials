@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi phạm vi các trang DJVU trong Aspose.Imaging cho .NET
-
 
 Nếu bạn đang muốn chuyển đổi một loạt các trang DJVU sang một định dạng khác, Aspose.Imaging for .NET là công cụ hoàn hảo cho công việc này. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách thực hiện nhiệm vụ này một cách hiệu quả. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay là người mới tham gia thế giới Aspose.Imaging, chúng tôi sẽ chia nhỏ quy trình cho bạn. 
 
@@ -113,11 +106,3 @@ Aspose.Imaging for .NET hỗ trợ nhiều định dạng hình ảnh, bao gồm
 ### Câu hỏi 5: Tôi có thể sử dụng Aspose.Imaging để xử lý hàng loạt hình ảnh không?
 
 Có, Aspose.Imaging for .NET cung cấp khả năng mạnh mẽ để xử lý hàng loạt hình ảnh, phù hợp với nhiều tác vụ tự động hóa và chỉnh sửa hình ảnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

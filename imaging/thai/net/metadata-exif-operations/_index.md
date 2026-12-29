@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับข้อมูลเมตาของภาพและ EXIF ของ .NET ด้วย Aspose.Imaging
 
 บทช่วยสอนเมตาเดตาและ EXIF ของเรามีคำแนะนำที่ครอบคลุมสำหรับการจัดการข้อมูลภาพโดยใช้ Aspose.Imaging ใน .NET คำแนะนำโดยละเอียดเหล่านี้แสดงให้เห็นถึงวิธีการอ่านและเขียนข้อมูล EXIF การจัดการเมตาเดตา XMP จัดการข้อมูลรูปขนาดย่อ และการนำการรักษาเมตาเดตาไปใช้ในระหว่างการประมวลผลภาพ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่สมบูรณ์สำหรับสถานการณ์เมตาเดตาทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่แข็งแกร่งซึ่งรักษาข้อมูลภาพที่สำคัญตลอดเวิร์กโฟลว์การประมวลผล
@@ -48,11 +43,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

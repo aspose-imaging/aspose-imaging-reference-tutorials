@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger des images avec des sources de polices personnalisées à l'aide d'Aspose.Imaging Java
 
 ## Introduction
@@ -196,11 +191,3 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités pl
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/imaging/java/)
 
 Nous espérons que ce guide vous aura été utile et instructif. Pour toute question, n'hésitez pas à nous contacter. [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

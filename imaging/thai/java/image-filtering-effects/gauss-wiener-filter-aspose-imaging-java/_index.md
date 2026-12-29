@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การประมวลผลภาพ: การใช้ Gauss Wiener Filter กับ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ A: ซื้อการสมัครสมาชิกจาก [หน้า
 - **ซื้อใบอนุญาต:** เยี่ยม [การซื้อ Aspose](https://purchase.aspose.com/buy) สำหรับตัวเลือกการออกใบอนุญาต
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** เริ่มต้นด้วยการทดลองใช้ฟรีหรือรับใบอนุญาตชั่วคราวได้ที่ [การทดลองใช้และการออกใบอนุญาต Aspose ฟรี](https://releases-aspose.com/imaging/java/).
 - **ฟอรั่มการสนับสนุน:** มีส่วนร่วมกับชุมชนบน [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

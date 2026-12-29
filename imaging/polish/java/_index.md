@@ -77,10 +77,6 @@ url: /pl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompletny przewodnik po przetwarzaniu obrazów w Javie z Aspose.Imaging
 
 ## Przekształć swoje aplikacje Java przy użyciu profesjonalnego przetwarzania obrazów
@@ -152,42 +148,42 @@ Aspose.Imaging zawiera gotowe filtry, takie jak rozmycie Gaussa, filtr Wienera i
 Nasza starannie zbudowana ścieżka nauki prowadzi Cię od podstawowych koncepcji po zaawansowane wdrożenia korporacyjne:
 
 ### Podstawy i konfiguracja
-- [Getting Started]({{< relref "getting-started/_index.md" >}}) - Szybka instalacja, konfiguracja licencji i Twoja pierwsza aplikacja przetwarzająca obrazy
-- [Image Loading & Saving]({{< relref "image-loading-saving/_index.md" >}}) - Opanuj efektywne zarządzanie plikami, przetwarzanie strumieni i techniki optymalizacji pamięci
+- [Getting Started](getting-started/) - Szybka instalacja, konfiguracja licencji i Twoja pierwsza aplikacja przetwarzająca obrazy
+- [Image Loading & Saving](image-loading-saving/) - Opanuj efektywne zarządzanie plikami, przetwarzanie strumieni i techniki optymalizacji pamięci
 
 ### Podstawowe operacje na obrazach
-- [Image Creation & Drawing]({{< relref "image-creation-drawing/_index.md" >}}) - Generuj obrazy programowo przy użyciu zaawansowanych operacji graficznych i własnych narzędzi rysunkowych
-- [Image Transformations]({{< relref "image-transformations/_index.md" >}}) - Implementuj precyzyjne skalowanie, rotację, przycinanie i korekcje perspektywy
-- [Color & Brightness Adjustments]({{< relref "color-brightness-adjustments/_index.md" >}}) - Profesjonalne zarządzanie kolorami, wyrównywanie histogramu i automatyczne ulepszanie
+- [Image Creation & Drawing](image-creation-drawing/) - Generuj obrazy programowo przy użyciu zaawansowanych operacji graficznych i własnych narzędzi rysunkowych
+- [Image Transformations](image-transformations/) - Implementuj precyzyjne skalowanie, rotację, przycinanie i korekcje perspektywy
+- [Color & Brightness Adjustments](color-brightness-adjustments/) - Profesjonalne zarządzanie kolorami, wyrównywanie histogramu i automatyczne ulepszanie
 
 ### Zaawansowane techniki przetwarzania
-- [Image Filtering & Effects]({{< relref "image-filtering-effects/_index.md" >}}) - Zastosuj zaawansowane filtry, w tym rozmycie Gaussa, filtr Wienera, wykrywanie krawędzi i własne jądra konwolucji
-- [Image Masking & Transparency]({{< relref "image-masking-transparency/_index.md" >}}) - Zaawansowane narzędzia zaznaczania, manipulacja kanałem alfa i złożone operacje kompozycji
-- [Compression & Optimization]({{< relref "compression-optimization/_index.md" >}}) - Inteligentne algorytmy kompresji, które równoważą rozmiar pliku i jakość dla optymalnej wydajności
+- [Image Filtering & Effects](image-filtering-effects/) - Zastosuj zaawansowane filtry, w tym rozmycie Gaussa, filtr Wienera, wykrywanie krawędzi i własne jądra konwolucji
+- [Image Masking & Transparency](image-masking-transparency/) - Zaawansowane narzędzia zaznaczania, manipulacja kanałem alfa i złożone operacje kompozycji
+- [Compression & Optimization](compression-optimization/) - Inteligentne algorytmy kompresji, które równoważą rozmiar pliku i jakość dla optymalnej wydajności
 
 ### Specjalistyczne zastosowania
-- [Medical Imaging (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - Przetwarzanie DICOM zgodne z wymogami opieki zdrowotnej, z manipulacją tagami i zgodnością ze standardami
-- [Vector Graphics & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - Przetwarzanie wektorowe skalowalne, optymalizacja SVG i konwersja wektor‑do‑rastra
-- [Animation & Multi-frame Images]({{< relref "animation-multi-frame-images/_index.md" >}}) - Tworzenie animacji GIF, manipulacja klatkami TIFF oraz generowanie dynamicznej zawartości
+- [Medical Imaging (DICOM)](medical-imaging-dicom/) - Przetwarzanie DICOM zgodne z wymogami opieki zdrowotnej, z manipulacją tagami i zgodnością ze standardami
+- [Vector Graphics & SVG](vector-graphics-svg/) - Przetwarzanie wektorowe skalowalne, optymalizacja SVG i konwersja wektor‑do‑rastra
+- [Animation & Multi-frame Images](animation-multi-frame-images/) - Tworzenie animacji GIF, manipulacja klatkami TIFF oraz generowanie dynamicznej zawartości
 
 ### Wiedza specjalistyczna o formatach
-- [Format‑Specific Operations]({{< relref "format-specific-operations/_index.md" >}}) - Optymalizowana obsługa JPEG, PNG, TIFF i innych formatów z wykorzystaniem funkcji specyficznych dla formatu
-- [Format Conversion & Export]({{< relref "format-conversion-export/_index.md" >}}) - Bezproblemowa konwersja między formatami z zachowaniem metadanych i optymalizacją jakości
-- [Metadata & EXIF Operations]({{< relref "metadata-exif-operations/_index.md" >}}) - Pełne zarządzanie metadanymi dla przepływów pracy z zasobami cyfrowymi
+- [Format‑Specific Operations](format-specific-operations/) - Optymalizowana obsługa JPEG, PNG, TIFF i innych formatów z wykorzystaniem funkcji specyficznych dla formatu
+- [Format Conversion & Export](format-conversion-export/) - Bezproblemowa konwersja między formatami z zachowaniem metadanych i optymalizacją jakości
+- [Metadata & EXIF Operations](metadata-exif-operations/) - Pełne zarządzanie metadanymi dla przepływów pracy z zasobami cyfrowymi
 
 ### Rozwiązania korporacyjne
-- [Batch Processing & Multi‑threading]({{< relref "batch-processing-multi-threading/_index.md" >}}) - Przepływy pracy o dużej objętości z równoległym wykonywaniem i monitorowaniem postępu
-- [Memory Management & Performance]({{< relref "memory-management-performance/_index.md" >}}) - Strategie optymalizacji JVM dla aplikacji przetwarzających obrazy na dużą skalę
-- [Watermarking & Protection]({{< relref "watermarking-protection/_index.md" >}}) - Zarządzanie prawami cyfrowymi, ochrona praw autorskich i implementacja zabezpieczeń marki
+- [Batch Processing & Multi‑threading](batch-processing-multi-threading/) - Przepływy pracy o dużej objętości z równoległym wykonywaniem i monitorowaniem postępu
+- [Memory Management & Performance](memory-management-performance/) - Strategie optymalizacji JVM dla aplikacji przetwarzających obrazy na dużą skalę
+- [Watermarking & Protection](watermarking-protection/) - Zarządzanie prawami cyfrowymi, ochrona praw autorskich i implementacja zabezpieczeń marki
 
 ### Zaawansowany rozwój
-- [Advanced Drawing & Graphics]({{< relref "advanced-drawing-graphics/_index.md" >}}) - Złożone programowanie graficzne, własne kształty i zaawansowane techniki renderowania
-- [Image Conversion and Optimization]({{< relref "image-conversion-and-optimization/_index.md" >}}) - Inteligentna konwersja formatów z automatycznymi strategiami optymalizacji
-- [Image Processing and Enhancement]({{< relref "image-processing-and-enhancement/_index.md" >}}) - Algorytmy poprawy jakości, redukcja szumów i techniki przywracania
+- [Advanced Drawing & Graphics](advanced-drawing-graphics/) - Złożone programowanie graficzne, własne kształty i zaawansowane techniki renderowania
+- [Image Conversion and Optimization](image-conversion-and-optimization/) - Inteligentna konwersja formatów z automatycznymi strategiami optymalizacji
+- [Image Processing and Enhancement](image-processing-and-enhancement/) - Algorytmy poprawy jakości, redukcja szumów i techniki przywracania
 
 ### Integracja i przepływy pracy
-- [Document Conversion and Processing]({{< relref "document-conversion-and-processing/_index.md" >}}) - Przepływy pracy związane z obrazowaniem dokumentów dla zarządzania treścią korporacyjną
-- [Metafile and Vector Image Handling]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - Zaawansowane wsparcie formatów wektorowych, w tym WMF, EMF i przetwarzanie własnych metaplików
+- [Document Conversion and Processing](document-conversion-and-processing/) - Przepływy pracy związane z obrazowaniem dokumentów dla zarządzania treścią korporacyjną
+- [Metafile and Vector Image Handling](metafile-and-vector-image-handling/) - Zaawansowane wsparcie formatów wektorowych, w tym WMF, EMF i przetwarzanie własnych metaplików
 
 ## Praktyczne zastosowania i przypadki użycia
 
@@ -236,10 +232,3 @@ A: Darmowa licencja ewaluacyjna wystarcza do rozwoju; licencja komercyjna jest w
 - [Resize JPG & Create TIFF with Aspose.Imaging Java: Complete Guide](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/) – Zmien rozmiar JPG i utwórz TIFF przy użyciu Aspose.Imaging Java: Kompletny przewodnik
 - [Efficient Image Manipulation in Java with Aspose.Imaging: A Complete Guide](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/) – Efektywna manipulacja obrazami w Javie z Aspose.Imaging: Kompletny przewodnik
 - [Java Image Processing Tutorial: JPEG to PNG using Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/) – Samouczek przetwarzania obrazów w Javie: JPEG do PNG przy użyciu Aspose.Imaging
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

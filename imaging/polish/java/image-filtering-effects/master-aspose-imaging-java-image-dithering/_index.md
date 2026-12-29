@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj Aspose.Imaging Java do ditheringu obrazów i konfigurowalnych ścieżek
 
 ### Wstęp
@@ -206,11 +201,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Forum wsparcia:** [Wsparcie Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Zacznij już dziś odkrywać możliwości Aspose.Imaging for Java i udoskonalaj swoje projekty przetwarzania obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

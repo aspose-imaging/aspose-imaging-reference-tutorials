@@ -15,11 +15,6 @@ url: /pl/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować, zmieniać rozmiar, buforować i zapisywać obrazy efektywnie przy użyciu Aspose.Imaging dla Javy
 
 ## Wprowadzenie
@@ -272,14 +267,6 @@ Omówiliśmy, jak efektywnie zarządzać obrazami w aplikacjach Java przy użyci
 - **Wsparcie**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze przygotowany, aby rozpocząć integrację Aspose.Imaging w swoich projektach Java w celu efektywnego zarządzania obrazami. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

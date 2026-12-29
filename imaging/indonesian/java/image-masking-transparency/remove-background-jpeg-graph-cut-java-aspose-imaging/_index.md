@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar di Java dengan Aspose.Imaging: Hapus Latar Belakang Menggunakan Graph Cut
 
 Selamat datang di panduan lengkap ini yang dirancang untuk membantu Anda menguasai manipulasi gambar menggunakan pustaka Aspose.Imaging yang canggih di Java. Jika Anda pernah kesulitan dengan penghapusan latar belakang secara manual atau mencari cara yang lebih otomatis untuk memproses gambar, tutorial ini cocok untuk Anda. Kami akan mendalami pemanfaatan kemampuan masking otomatis Aspose.Imaging dengan algoritma Graph Cut untuk menghapus latar belakang dari gambar Anda dengan mudah.
@@ -215,11 +210,3 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitu
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda dengan Aspose.Imaging hari ini dan buka potensi penuh pemrosesan gambar di Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

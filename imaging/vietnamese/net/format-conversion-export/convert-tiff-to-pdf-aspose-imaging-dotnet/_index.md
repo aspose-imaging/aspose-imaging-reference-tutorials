@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi hình ảnh TIFF sang PDF bằng Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ A5: Mặc dù mạnh mẽ, một số tính năng nâng cao có thể yêu cầu
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn này cung cấp cho bạn mọi thông tin cần thiết để bắt đầu chuyển đổi hình ảnh TIFF sang PDF bằng Aspose.Imaging cho .NET, giúp nâng cao giải pháp quản lý tài liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

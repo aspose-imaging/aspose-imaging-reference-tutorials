@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een rasterafbeelding laden en tekenen op een EMF-canvas met Aspose.Imaging voor Java
 
 ## Invoering
@@ -194,11 +189,3 @@ Veelvoorkomende problemen zijn onder andere het onjuist afhandelen van de verwij
 - **Steun**: https://forum.aspose.com/c/imaging/14
 
 We hopen dat je deze gids nuttig vindt voor je projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

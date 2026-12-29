@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της διαφάνειας εικόνας: Υλοποίηση του Aspose.Imaging Java για την εμφάνιση αδιαφάνειας PNG
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ if (opacity == 0) {
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις και υποβάλετε ερωτήσεις σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14).
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον έτοιμοι να τελειοποιήσετε τη διαφάνεια εικόνας σε Java χρησιμοποιώντας το Aspose.Imaging. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

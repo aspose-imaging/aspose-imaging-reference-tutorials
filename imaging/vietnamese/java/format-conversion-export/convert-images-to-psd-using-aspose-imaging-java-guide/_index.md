@@ -14,11 +14,6 @@ url: /vi/java/format-conversion-export/convert-images-to-psd-using-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển Đổi Hình Ảnh Sang PSD Sử Dụng Aspose.Imaging Java: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -263,11 +258,3 @@ A7: Phiên bản 25.5 (hoặc mới hơn) hỗ trợ đầy đủ PSD version�
 **Last Updated:** 2026-04-02  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

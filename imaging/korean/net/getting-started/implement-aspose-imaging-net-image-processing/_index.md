@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET을 위한 Aspose.Imaging 마스터링: 이미지 로딩 및 이진화 기술
 ## 소개
 디지털 시대에 효율적인 이미지 처리는 웹 개발 및 데이터 분석과 같은 다양한 애플리케이션에 필수적입니다. 이 튜토리얼은 **.NET용 Aspose.Imaging** 오츠 임계값 처리를 통해 이미지를 로드, 캐시하고 이진화합니다. 이는 이미지 처리 작업의 명확성을 향상시키는 강력한 방법입니다.
@@ -128,11 +123,3 @@ rasterCachedImage.Save(outputPath + "/BinarizationWithOtsuThreshold_out.jpg");
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose.Imaging 지원 포럼](https://forum.aspose.com/c/imaging/14)
 이 가이드를 따라 하면 Aspose.Imaging을 사용하여 .NET 애플리케이션에서 효율적인 이미지 처리를 구현하는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

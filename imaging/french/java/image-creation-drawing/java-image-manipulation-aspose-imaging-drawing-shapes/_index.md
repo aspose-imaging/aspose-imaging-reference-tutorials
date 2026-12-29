@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation d'images avec Aspose.Imaging Java : guide complet pour dessiner des formes
 
 ## Introduction
@@ -240,11 +235,3 @@ Prêt à passer à l'étape suivante ? Essayez d'appliquer ces compétences dan
 ---
 
 Avec ce guide complet, vous êtes prêt à commencer à dessiner et à manipuler des images comme un pro en utilisant Aspose.Imaging pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

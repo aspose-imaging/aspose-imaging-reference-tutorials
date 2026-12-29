@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládněte kreslení obrázků s Aspose.Imaging pro .NET
 
 tomto tutoriálu se podíváme na to, jak vytvářet úžasné grafické kresby pomocí Aspose.Imaging pro .NET. Aspose.Imaging je výkonná knihovna, která poskytuje širokou škálu funkcí pro práci s obrázky a grafikou v .NET aplikacích. Zaměříme se na kreslení pomocí třídy GraphicsPath a rozebereme jednotlivé kroky, abyste mohli snadno vytvářet vizuálně přitažlivou grafiku.
@@ -129,11 +123,3 @@ A4: Ano, můžete si vyzkoušet Aspose.Imaging pro .NET stažením bezplatné zk
 ### Q5: Jak si mohu zakoupit licenci pro Aspose.Imaging pro .NET?
 
 A5: Licenci pro Aspose.Imaging pro .NET si můžete zakoupit na webových stránkách na adrese [tento odkaz](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

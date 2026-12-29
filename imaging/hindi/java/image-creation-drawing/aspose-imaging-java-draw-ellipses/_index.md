@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java में महारत हासिल करना: बिंदीदार और निरंतर रूपरेखा के साथ दीर्घवृत्त बनाना
 
 ## परिचय
@@ -209,11 +204,3 @@ Aspose.Imaging का उपयोग करते समय, निम्नल
 - **सहायता**: https://forum.aspose.com/c/imaging/14
 
 हमें उम्मीद है कि आपको यह ट्यूटोरियल उपयोगी लगा होगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

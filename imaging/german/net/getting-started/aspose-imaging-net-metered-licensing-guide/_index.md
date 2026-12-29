@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementierung einer getakteten Lizenzierung in Aspose.Imaging für .NET
 
 ## Einführung
@@ -171,11 +166,3 @@ A5: Besuch [Asposes Dokumentation](https://reference.aspose.com/imaging/net/) un
 - **Kaufen**: Lizenzen kaufen über [Aspose Einkaufsportal](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversionen](https://releases.aspose.com/imaging/net/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz über [Asposes Website](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

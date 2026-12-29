@@ -51,10 +51,6 @@ url: /ru/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как реализовать Aspose.Imaging Java: загрузка, сохранение и удаление изображений
 
 ## Введение
@@ -220,11 +216,3 @@ A: Visit the [Aspose purchase page](https://purchase.aspose.com/buy) to buy a fu
 - [Эффективная обработка изображений в Java с Aspose.Imaging: загрузка, фильтрация, сохранение](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Учебник по обработке изображений в Java: JPEG в PNG с использованием Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Учебник по обработке изображений в Java — многопоточный экспорт изображений с Aspose.Imaging для Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie grafiki WMF z Aspose.Imaging dla .NET: Tworzenie i rysowanie obrazów wektorowych
 
 ## Wstęp
@@ -208,11 +203,3 @@ Ten samouczek zawiera kompleksowy przewodnik po tworzeniu i manipulowaniu grafik
 - „Grafika WMF”
 - „Aspose.Imaging dla .NET”
 - „Obrazy wektorowe”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

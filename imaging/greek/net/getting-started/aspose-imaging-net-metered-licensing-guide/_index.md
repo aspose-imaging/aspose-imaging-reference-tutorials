@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση αδειοδότησης με μετρητή στο Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ A5: Επίσκεψη [Τεκμηρίωση του Aspose](https://reference.aspo
 - **Αγορά**Αγοράστε άδειες χρήσης μέσω [Πύλη αγορών Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/imaging/net/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια μέσω [Ιστότοπος του Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

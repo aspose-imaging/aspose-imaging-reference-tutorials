@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια λειτουργία πρόσμειξης εικόνας με το Aspose.Imaging .NET: Μετατροπή JPEG σε BMP
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ A5: Λεπτομερής τεκμηρίωση μπορείτε να βρείτε
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Καλή κωδικοποίηση και απολαύστε τον πειραματισμό με το Aspose.Imaging για να ζωντανέψετε τις ανάγκες σας σε επεξεργασία εικόνας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

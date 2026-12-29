@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 画像処理のマスター: Aspose.Imaging による変更日付の読み込みと取得
 
 ## 導入
@@ -136,11 +131,3 @@ A: Aspose.Imaging は、.NET アプリケーションでのループとタスク
 - **サポートフォーラム**： [質問はこちら](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Aspose.Imaging を使い始め、強力な画像処理機能で .NET アプリケーションを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

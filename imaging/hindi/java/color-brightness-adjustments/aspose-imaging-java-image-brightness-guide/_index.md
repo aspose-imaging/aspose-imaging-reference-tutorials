@@ -45,10 +45,6 @@ url: /hi/java/color-brightness-adjustments/aspose-imaging-java-image-brightness-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ चमक कैसे समायोजित करें
 
 ## परिचय
@@ -265,11 +261,3 @@ A: `BitsPerSample` सेट करना भूल जाना या अस�
 - [Aspose.Imaging के साथ Java में TIFF इमेज को कुशलतापूर्वक लोड और सहेजें](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [Aspose.Imaging के साथ Java इमेज प्रोसेसिंग: लोडिंग, एन्हांसिंग और सहेजना](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Aspose.Imaging के साथ Java इमेज प्रोसेसिंग: लोड, कैश और क्रॉप](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

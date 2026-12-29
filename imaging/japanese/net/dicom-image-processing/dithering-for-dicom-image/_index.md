@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DICOM 画像のディザリングを簡単に
 
 ディザリングは、画像の色数を減らしつつ画質を維持する基本的な画像処理技術です。このステップバイステップガイドでは、Aspose.Imaging for .NETを用いてDICOM画像にディザリングを施す方法を解説します。この強力なライブラリは、画像の操作と処理のための幅広い機能を提供しており、医用画像を扱う開発者にとって最適な選択肢となります。 
@@ -100,11 +94,3 @@ A4: Aspose.Imaging for .NET の代替としては、ImageMagick、OpenCV、AForg
 ### Q5: Aspose.Imaging for .NET のサポートを受けるにはどうすればよいですか?
 
 A5: ヘルプとサポートについては、 [Aspose.Imaging フォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

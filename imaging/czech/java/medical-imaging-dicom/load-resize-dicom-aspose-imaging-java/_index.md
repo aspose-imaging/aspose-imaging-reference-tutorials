@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a změnit velikost obrázku DICOM pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -202,11 +197,3 @@ Jste připraveni to vyzkoušet? Implementujte tato řešení a prozkoumejte víc
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Tento tutoriál vás vybaví znalostmi pro manipulaci s DICOM obrázky pomocí Aspose.Imaging v Javě a zajistí, že vaše aplikace budou efektivní a škálovatelné. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

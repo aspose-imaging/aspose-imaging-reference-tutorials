@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrazy DICOM w skali szarości z Aspose.Imaging dla .NET
 
 Jeśli pracujesz z danymi obrazowania medycznego w formacie DICOM i musisz wykonać transformacje w skali szarości, Aspose.Imaging dla .NET oferuje potężne rozwiązanie. W tym samouczku krok po kroku przeprowadzimy Cię przez proces przekształcania obrazu DICOM w skalę szarości przy użyciu Aspose.Imaging. Ta biblioteka to wszechstronne narzędzie, które umożliwia pracę z różnymi formatami obrazów, w tym DICOM, w środowisku .NET. Zaczynajmy!
@@ -93,11 +87,3 @@ A4: Tak, możesz uzyskać dostęp do [bezpłatna wersja próbna Aspose.Imaging](
 ### P5: Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Imaging?
 
 A5: Jeśli masz jakieś pytania lub potrzebujesz pomocy, możesz odwiedzić stronę [Forum Aspose.Imaging](https://forum.aspose.com/) aby zwrócić się o pomoc do społeczności lub skontaktować się z jej zespołem wsparcia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

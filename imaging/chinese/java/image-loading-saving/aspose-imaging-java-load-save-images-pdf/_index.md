@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的图像处理：使用 Aspose.Imaging 加载和保存图像为 PDF
 
 ## 介绍
@@ -163,11 +158,3 @@ A5：在生产环境中不间断使用需要有效的许可证。请考虑购买
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 利用 Aspose.Imaging Java 的强大功能来提升您的图像处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

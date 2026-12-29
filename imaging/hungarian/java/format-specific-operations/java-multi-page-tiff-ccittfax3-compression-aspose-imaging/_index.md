@@ -50,10 +50,6 @@ url: /hu/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compress
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A többoldalas TIFF létrehozásának elsajátítása ccittfax3 tömörítéssel Java-ban az Aspose.Imaging használatával
 
 ## Bevezetés
@@ -274,12 +270,3 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyamattal a többolda
 - [Hogyan hozzunk létre többoldalas TIFF-et az Aspose.Imaging for Java segítségével – Teljes útmutató](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Hogyan csökkentsük a képfájl méretét LZW tömörítéssel Java-ban](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Többoldalas TIFF keretek szétválasztása az Aspose.Imaging for Java segítségével](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

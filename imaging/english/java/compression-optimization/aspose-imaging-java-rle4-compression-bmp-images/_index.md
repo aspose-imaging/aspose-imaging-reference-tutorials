@@ -12,11 +12,6 @@ keywords:
 - Image Compression Techniques
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Implement RLE4 Compression for BMP Images
 
 ## Introduction
@@ -176,11 +171,3 @@ A: The official [Aspose.Imaging Java Reference](https://reference.aspose.com/ima
 **Last Updated:** 2026-03-18  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rotera bilder i .NET med Aspose.Imaging: En omfattande guide
 
 ## Introduktion
@@ -159,11 +154,3 @@ För vidare läsning och hjälp:
 - **Stöd**Besök [Aspose-forumet](https://forum.aspose.com/c/imaging/14) för hjälp och diskussioner i samhället.
 
 Genom att behärska dessa tekniker kommer du att vara väl rustad att ta itu med en mängd olika bildbehandlingsuppgifter med självförtroende. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

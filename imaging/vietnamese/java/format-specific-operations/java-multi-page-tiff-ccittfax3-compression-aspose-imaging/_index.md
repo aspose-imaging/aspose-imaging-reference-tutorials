@@ -50,10 +50,6 @@ url: /vi/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compress
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc tạo TIFF đa trang với nén ccittfax3 trong Java sử dụng Aspose.Imaging
 
 ## Giới thiệu
@@ -274,12 +270,3 @@ Bây giờ bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho sản 
 - [Cách tạo TIFF đa trang với Aspose.Imaging cho Java – Hướng dẫn đầy đủ](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Cách giảm kích thước tệp ảnh bằng nén LZW trong Java](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Tách các khung TIFF đa trang với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

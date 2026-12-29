@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a manipulação de imagens com Aspose.Imaging Java: carregar, cortar EMF e converter para PNG
 
 ## Introdução
@@ -212,11 +207,3 @@ Agora você já domina como carregar, recortar arquivos EMF e convertê-los para
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Aproveite o poder do Aspose.Imaging Java para elevar seus recursos de processamento de imagens hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

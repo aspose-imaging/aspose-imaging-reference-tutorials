@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا باستخدام Aspose.Imaging: التحميل، والتخزين المؤقت، والقص
 
 ## مقدمة
@@ -193,11 +188,3 @@ public class FeatureCreateRectangleAndSave {
 - **يدعم:** [منتدى Aspose للتصوير](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك نحو معالجة الصور المتقدمة باستخدام Aspose.Imaging for Java واكتشف الإمكانات الجديدة في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

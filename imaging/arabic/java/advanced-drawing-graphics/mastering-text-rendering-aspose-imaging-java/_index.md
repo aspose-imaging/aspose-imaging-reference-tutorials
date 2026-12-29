@@ -76,10 +76,6 @@ url: /ar/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان النصوص مع الخطوط في جافا باستخدام Aspose.Imaging
 
 ## المقدمة
@@ -305,11 +301,3 @@ try {
 - [إتقان خطوط ونصوص EMF في جافا باستخدام Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [دروس رسومات متجهة جافا ومعالجة SVG لـ Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [دليل معالجة صور جافا - تصدير صور متعدد الخيوط باستخدام Aspose.Imaging لجافا](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

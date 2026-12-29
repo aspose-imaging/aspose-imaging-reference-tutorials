@@ -35,11 +35,6 @@ url: /fr/java/format-conversion-export/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de conversion et d'exportation de formats d'image Java pour Aspose.Imaging
 
 Si vous devez **effectuer une conversion JPEG CMYK en Java** à l'aide d'Aspose.Imaging, vous êtes au bon endroit. Ce hub rassemble tous les guides pratiques dont vous avez besoin pour transformer des images entre différents formats — que vous passiez de JPEG à CMYK/YCCK, que vous convertissiez du SVG en PDF ou que vous exportiez des fichiers DICOM médicaux. Chaque tutoriel vous guide à travers le code, explique le pourquoi de chaque étape et met en avant des astuces de performance afin que vous puissiez créer des applications Java robustes capables de gérer n'importe quel format d'image en toute confiance.
@@ -235,11 +230,3 @@ R : Utilisez la méthode `Image.load` avec `LoadOptions` pour activer le charg
 - [Aspose.Imaging Java&#58; Convertir JPEG en CMYK/YCCK et enregistrer en PNG](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Convertir JPEG en JPEG‑LS CMYK avec Aspose.Imaging Java](/imaging/java/format-conversion-export/aspose-imaging-java-cmyk-jpeg-ls-conversion/)
 - [Traitement d'images JPEG en Java : Maîtriser les techniques Aspose.Imaging](/imaging/java/format-specific-operations/master-jpeg-processing-java-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

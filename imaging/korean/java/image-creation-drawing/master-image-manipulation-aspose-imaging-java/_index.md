@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 활용한 Java 이미지 조작 마스터하기
 
 **소개**
@@ -210,11 +205,3 @@ Aspose.Imaging for Java가 매우 유용하게 활용될 수 있는 몇 가지 �
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Imaging을 사용하여 오늘부터 Java 프로젝트에 강력한 이미지 조작 기술을 구현해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

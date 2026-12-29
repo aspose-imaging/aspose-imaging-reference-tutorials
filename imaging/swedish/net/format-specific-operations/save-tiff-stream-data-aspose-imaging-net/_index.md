@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Spara TIFF-strömdata med Aspose.Imaging i .NET
 
 ## Introduktion
@@ -151,11 +146,3 @@ Använd buffrade strömmar och säkerställ korrekt hantering av resurser för a
 - **Stöd:** [Aspose Forum Support](https://forum.aspose.com/c/imaging/14)
 
 Den här guiden är utformad för att hjälpa dig att utnyttja Aspose.Imagings fulla potential för dina .NET-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

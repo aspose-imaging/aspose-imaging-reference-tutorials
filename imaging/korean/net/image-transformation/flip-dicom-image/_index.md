@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET을 사용하여 DICOM 이미지 뒤집기
 
 ## 소개
@@ -107,11 +101,3 @@ A4: 예, Aspose.Imaging for .NET의 무료 평가판 버전을 받을 수 있습
 
 ### Q5: Aspose.Imaging for .NET은 어떤 다른 이미지 조작 기능을 제공합니까?
 A5: Aspose.Imaging for .NET은 크기 조정, 자르기, 필터링 등 다양한 기능을 제공합니다. 라이브러리의 전체 기능은 설명서에서 확인하실 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /sv/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sparande av rasterbildramar med Aspose.Imaging för Java
 
 ## Snabba svar
@@ -126,11 +120,3 @@ I den här handledningen utforskade vi hur man **process multi-page tiff java** 
 **Last Updated:** 2026-01-01  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

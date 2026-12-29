@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képek forgatása az Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -102,11 +96,3 @@ A4: Teljesen egyetértek! Az Aspose.Imaging for .NET minden képzettségi szint�
 ### 5. kérdés: Vannak licencelési lehetőségek az Aspose.Imaging for .NET-hez?
 
 5. válasz: Igen, megtekintheti a licencelési lehetőségeket, beleértve az ingyenes próbaverziót és a vásárlást is, a következő címen: [Aspose.Imaging vásárlási oldal](https://purchase.aspose.com/buy) és [ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compatibilidad de encabezados BMP con Aspose.Imaging para Java
 
 ## Introducción
@@ -107,11 +101,3 @@ A4: Aspose.Imaging admite varios formatos de imagen, como JPEG, TIFF, GIF y más
 ### Q5: ¿Cómo obtengo una licencia temporal para Aspose.Imaging?
 
 A5: Puede obtener una licencia temporal para fines de prueba y desarrollo de [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

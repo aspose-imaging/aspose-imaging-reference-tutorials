@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuste o brilho da imagem DICOM com Aspose.Imaging para .NET
 
 No mundo da imagem médica, o manuseio de arquivos DICOM (Digital Imaging and Communications in Medicine) é de extrema importância. Esses arquivos contêm dados médicos vitais e, às vezes, é necessário fazer ajustes nas imagens, como alterar o brilho. Neste guia passo a passo, mostraremos como ajustar o brilho de uma imagem DICOM usando o Aspose.Imaging for .NET.
@@ -103,11 +97,3 @@ A4: Você pode obter suporte e se conectar com a comunidade Aspose.Imaging no [F
 ### P5: Quais outros recursos de manipulação de imagem o Aspose.Imaging oferece?
 
 A5: O Aspose.Imaging oferece uma ampla gama de recursos para manipulação de imagens, incluindo redimensionamento, corte, rotação e várias opções de filtragem, tornando-se uma solução abrangente para trabalhar com imagens médicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

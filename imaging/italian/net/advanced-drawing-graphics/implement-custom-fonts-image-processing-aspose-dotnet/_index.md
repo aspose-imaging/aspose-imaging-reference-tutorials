@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare directory di font personalizzati ed elaborazione delle immagini con Aspose.Imaging per .NET
 
 ## Introduzione
@@ -163,11 +158,3 @@ Hai ora scoperto come sfruttare Aspose.Imaging per .NET per impostare font perso
 - [Forum di supporto](https://forum.aspose.com/c/imaging/14)
 
 Ci auguriamo che questo tutorial vi abbia fornito spunti preziosi per utilizzare al meglio Aspose.Imaging per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

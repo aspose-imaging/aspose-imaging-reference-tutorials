@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images : application du filtre Gauss-Wiener avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -185,11 +180,3 @@ A : Achetez un abonnement auprès de [Page d'achat d'Aspose](https://purchase.as
 - **Licence d'achat :** Visite [Achat Aspose](https://purchase.aspose.com/buy) pour les options de licence.
 - **Essai gratuit et licence temporaire :** Commencez par un essai gratuit ou obtenez une licence temporaire sur [Essai gratuit et licence d'Aspose](https://releases.aspose.com/imaging/java/).
 - **Forum d'assistance :** Engagez-vous avec la communauté sur [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DICOM 画像を Bradley の適応閾値で二値化する
 
 Aspose.Imaging for .NET を使用して、DICOM 画像に Bradley の適応閾値法を適用してみませんか？この包括的なチュートリアルでは、その手順をステップごとに詳しく説明します。このガイドを読み終える頃には、DICOM 画像を効率的に二値化できるようになります。前提条件から名前空間のインポート、そして各例を複数のステップに分解するまで、あらゆる内容を網羅しています。
@@ -32,7 +26,6 @@ Aspose.Imaging for .NETがシステムにインストールされていること
 ## 名前空間のインポート
 
 このセクションでは、Aspose.Imaging for .NET を使用するために必要な名前空間をインポートします。この手順は、すべての機能をコードで利用できるようにするために不可欠です。
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: はい、無料試用版をご利用いただけます [ここ](https://rele
 ### Q5: Aspose.Imaging for .NET のサポートを受けるにはどうすればよいですか?
 
 A5: Asposeコミュニティに参加して、他の開発者からのサポートを受けることができます。 [Asposeフォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

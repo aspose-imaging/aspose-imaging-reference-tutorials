@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP címkék tárolásának támogatása az Aspose.Imaging for .NET fájlban
 
 Az Aspose.Imaging for .NET egy hatékony könyvtár, amely lehetővé teszi a különféle képformátumok használatát a .NET környezetben. Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan támogatható az XMP (Extensible Metadata Platform) címkék tárolása az Aspose.Imaging for .NET-ben. Az XMP címkék elengedhetetlenek a metaadat-információk képekhez való hozzáadásához, megkönnyítve a digitális eszközök rendszerezését és kezelését. A folyamatot több lépésre bontjuk, hogy segítsünk megérteni, hogyan érhető el ez.
@@ -122,12 +116,3 @@ A4: Meglátogathatja a [Aspose.Imaging .NET fórum](https://forum.aspose.com/) h
 ### 5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Imaging for .NET-hez?
 
 5. válasz: Ideiglenes Aspose.Imaging for .NET licencet a következő címen szerezhet be: [ez a link](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

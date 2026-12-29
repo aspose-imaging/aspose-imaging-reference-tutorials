@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java 마스터하기: 계량형 라이선스 및 사용량
 
 ## 소개
@@ -209,11 +204,3 @@ Aspose.Imaging의 계량형 라이선스는 다재다능합니다. 실제 적용
 - **구매 및 무료 체험**: 무료 체험판을 시작하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 
 이 포괄적인 가이드를 통해 이제 Java 애플리케이션에서 Aspose.Imaging의 계량형 라이선스를 효율적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

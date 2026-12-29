@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita vektorbild till rasterbild i Aspose.Imaging för .NET
-
 
 Vill du enkelt konvertera vektorbilder till rasterbilder i dina .NET-applikationer? Aspose.Imaging för .NET erbjuder en effektiv lösning för denna uppgift. I den här steg-för-steg-guiden guidar vi dig genom processen att rita vektorbilder till rasterbilder med Aspose.Imaging för .NET. 
 
@@ -119,12 +112,3 @@ Om du behöver ett tillfälligt körkort kan du skaffa ett [här](https://purcha
 
 ### Var kan jag få support för Aspose.Imaging för .NET?
 För support eller frågor kan du besöka [Aspose.Imaging-forum](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

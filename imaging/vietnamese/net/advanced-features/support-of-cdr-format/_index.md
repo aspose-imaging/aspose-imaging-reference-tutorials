@@ -9,14 +9,6 @@ url: /vi/net/advanced-features/support-of-cdr-format/
 weight: 13
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Tệp CDR với Aspose.Imaging cho .NET
 
 Trong thế giới đồ họa đang phát triển nhanh ngày nay, khả năng **đọc tệp CDR** (định dạng CorelDRAW) trực tiếp từ ứng dụng .NET của bạn là một bước tăng năng suất lớn. Dù bạn là nhà thiết kế tự động hoá việc chuyển đổi hàng loạt hay là nhà phát triển xây dựng trình xem tùy chỉnh, việc biết *cách đọc cdr* giúp bạn tích hợp tài nguyên CorelDRAW mà không cần các bước xuất thủ công. Trong hướng dẫn này, chúng tôi sẽ trình bày các bước chính xác để tải một tệp CDR, xác minh định dạng của nó, và xác nhận rằng bạn thực sự đang làm việc với tài liệu CorelDRAW — tất cả đều sử dụng Aspose.Imaging cho .NET.
@@ -134,11 +126,3 @@ A: Thời gian tải thường dưới 200 ms cho các tệp lên tới 10 M
 **Last Updated:** 2026-02-12  
 **Tested With:** Aspose.Imaging 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

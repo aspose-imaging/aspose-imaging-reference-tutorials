@@ -50,10 +50,6 @@ url: /ar/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ Aspose.Imaging Java: تحميل، حفظ، وحذف الصور
 
 ## مقدمة
@@ -219,11 +215,3 @@ Utils.deleteFile(outputPath);
 - [معالجة الصور بكفاءة في Java باستخدام Aspose.Imaging: التحميل، الفلترة، الحفظ](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [دروس معالجة الصور في Java: JPEG إلى PNG باستخدام Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [دروس معالجة الصور في Java - تصدير صور متعدد الخيوط باستخدام Aspose.Imaging لـ Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

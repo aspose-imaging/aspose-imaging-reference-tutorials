@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 DICOM 이미지를 BMP로 조정하고 저장하기: 포괄적인 가이드
 
 ## 소개
@@ -182,11 +177,3 @@ DICOM 이미지를 BMP 형식으로 변환하면 DICOM을 기본적으로 지원
 - **선적 서류 비치**: [Aspose.Imaging 문서](https://reference.aspose.com/imaging/net/)
 - **라이브러리 다운로드**: [출시](https://releases.aspose.com/imaging/net/)
 - **라이센스 구매**: [Aspose 구매 포털](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

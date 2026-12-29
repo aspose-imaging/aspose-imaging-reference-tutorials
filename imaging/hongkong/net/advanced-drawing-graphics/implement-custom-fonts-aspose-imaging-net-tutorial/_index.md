@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 在圖像中實現自訂字體
 ## 介紹
 使用 Aspose.Imaging for .NET 將自訂字體整合到映像處理中，增強您的 .NET 應用程式。本教程提供了全面的指南，幫助您配置和使用自訂字體來源，以實現豐富的文字渲染和精美的視覺輸出。
@@ -151,11 +146,3 @@ public static CustomFontData[] GetFontSource(params object[] args)
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 擁抱 Aspose.Imaging for .NET 的強大功能並立即提升您的影像處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

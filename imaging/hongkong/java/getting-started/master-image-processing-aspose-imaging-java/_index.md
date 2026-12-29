@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 掌握影像處理：調整 JPG 大小並建立 TIFF 幀
 
 ## 介紹
@@ -210,11 +205,3 @@ try (TiffImage tiffImage = new TiffImage(outputSettings, newWidth, newHeight)) {
    透過將多幅影像合併為一個文件，可以更輕鬆地處理和分發大量相關影像。
 
 有關更多資源，請參閱 Aspose.Imaging 的 [文件](https://reference.aspose.com/imaging/java/) 並探索他們的 [下載頁面](https://releases.aspose.com/imaging/java/) 取得最新更新。如有任何支持疑問，請訪問 [Aspose 論壇](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

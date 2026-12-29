@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Imaging Java: Lisensi & Penggunaan Terukur
 
 ## Perkenalan
@@ -209,11 +204,3 @@ Langkah selanjutnya termasuk mengeksplorasi fungsionalitas tambahan dari pustaka
 - **Pembelian dan Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 
 Dengan panduan lengkap ini, Anda kini siap menerapkan lisensi terukur Aspose.Imaging dalam aplikasi Java Anda secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

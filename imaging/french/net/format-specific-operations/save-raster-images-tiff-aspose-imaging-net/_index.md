@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enregistrer des images raster au format TIFF à l'aide d'Aspose.Imaging .NET avec la compression AdobeDeflate
 
 ## Introduction
@@ -171,11 +166,3 @@ Prêt à mettre en œuvre ces techniques ? Essayez de les appliquer à vos proj
 - **Essai gratuit :** [Essayez-le maintenant](https://releases.aspose.com/imaging/net/)
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Poser des questions](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

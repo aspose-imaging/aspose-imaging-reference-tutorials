@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst obrázky JPEG a přistupovat k jejich datům EXIF pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -175,11 +170,3 @@ Pro podrobnější informace se podívejte na tyto zdroje:
 - **Podpora:** [Podpora fóra Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni pro práci s obrázky JPEG a jejich metadaty pomocí Aspose.Imaging pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

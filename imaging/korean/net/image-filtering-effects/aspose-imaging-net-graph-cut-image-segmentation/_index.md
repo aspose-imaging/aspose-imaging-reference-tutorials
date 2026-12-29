@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 활용한 이미지 분할 마스터링: 그래프 컷 자동 마스킹에 대한 포괄적인 가이드
 
 ## 소개
@@ -179,11 +174,3 @@ Aspose.Imaging을 사용할 때 최적의 성능을 보장하려면:
 - **다운로드**: 최신 릴리스에 액세스하세요 [Aspose 릴리스](https://releases.aspose.com/imaging/net/).
 - **구매 및 무료 체험**: 공식 판매처를 통해 직접 체험해보거나 구매해보는 것을 고려해 보세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 그리고 [무료 체험판](https://releases.aspose.com/imaging/net/).
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

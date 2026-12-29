@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM-beeldgamma aanpassen met Aspose.Imaging voor .NET
 
 Bij het werken met medische beelden zijn vaak nauwkeurige aanpassingen nodig om de kwaliteit en helderheid te verbeteren. Aspose.Imaging voor .NET is een krachtige bibliotheek waarmee u verschillende beeldformaten kunt bewerken, waaronder DICOM (Digital Imaging and Communications in Medicine). In deze stapsgewijze handleiding leiden we u door het proces van het aanpassen van de gamma van een DICOM-afbeelding met Aspose.Imaging voor .NET.
@@ -106,11 +100,3 @@ A4: Aspose.Imaging voor .NET biedt een breed scala aan functies, waaronder het b
 ### V5: Hoe kan ik technische ondersteuning krijgen voor Aspose.Imaging voor .NET?
 
 A5: Voor technische assistentie en community-ondersteuning kunt u terecht op de [Aspose.Imaging forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

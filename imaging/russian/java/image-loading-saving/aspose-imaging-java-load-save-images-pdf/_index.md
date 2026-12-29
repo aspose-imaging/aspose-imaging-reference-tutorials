@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений в Java: загрузка и сохранение изображений в формате PDF с помощью Aspose.Imaging
 
 ## Введение
@@ -163,11 +158,3 @@ A5: Для бесперебойного использования в произ
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/imaging/14)
 
 Воспользуйтесь возможностями Aspose.Imaging Java, чтобы расширить свои возможности обработки изображений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

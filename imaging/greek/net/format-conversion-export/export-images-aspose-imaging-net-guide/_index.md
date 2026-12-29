@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για την εξαγωγή εικόνων χρησιμοποιώντας το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ A4: Απολύτως! Μπορείτε να επεξεργαστείτε πολ�
 
 **Ε5: Πώς μπορώ να αντιμετωπίσω συνηθισμένα προβλήματα με το Aspose.Imaging;**
 A5: Ελέγξτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/imaging/14) για λύσεις σε συνηθισμένα προβλήματα και συμβουλευτείτε την εκτενή [απόδειξη με έγγραφα](https://reference.aspose.com/imaging/net/) για καθοδήγηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengurangi Motion Blur pada Gambar Menggunakan Aspose.Imaging Java
 
 ## Perkenalan
@@ -240,11 +235,3 @@ Untuk eksplorasi dan dukungan lebih lanjut, lihat sumber daya berikut:
 - **Forum Dukungan:** [Komunitas Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Panduan lengkap ini akan membekali Anda dengan pengetahuan untuk mengurangi keburaman gerakan pada gambar Anda secara efektif menggunakan Aspose.Imaging untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

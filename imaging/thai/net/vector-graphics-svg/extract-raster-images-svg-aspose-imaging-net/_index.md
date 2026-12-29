@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกภาพแรสเตอร์จาก SVG โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -144,11 +139,3 @@ foreach (var resource in imageResources)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 บทช่วยสอนนี้ได้รับการออกแบบมาเพื่อแนะนำคุณในการใช้งาน Aspose.Imaging สำหรับ .NET อย่างมีประสิทธิภาพ ช่วยให้คุณได้รับประโยชน์สูงสุดจากไลบรารีอันทรงพลังนี้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

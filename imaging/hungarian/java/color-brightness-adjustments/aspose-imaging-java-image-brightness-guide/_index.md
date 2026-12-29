@@ -46,10 +46,6 @@ url: /hu/java/color-brightness-adjustments/aspose-imaging-java-image-brightness-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a fényerőt az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -263,12 +259,3 @@ V: Ha elfelejti beállítani a `BitsPerSample`‑t vagy egy nem támogatott `Pho
 - [Hatékony TIFF képek betöltése és mentése Java-ban az Aspose.Imaging segítségével](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [Java képfeldolgozás az Aspose.Imaging‑kel: betöltés, javítás és mentés](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Java képfeldolgozás az Aspose.Imaging‑kel: betöltés, gyorsítótárazás és vágás](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Teks dan Pengukuran dengan Aspose.Imaging .NET
-
 
 Apakah Anda tertarik dengan ide mengukur teks dalam gambar secara akurat? Nah, Anda berada di tempat yang tepat! Dalam artikel ini, kita akan mempelajari dunia pengukuran teks menggunakan Aspose.Imaging untuk .NET. Kita akan menjelajahi pustaka .NET yang canggih ini, yang menawarkan kemampuan pengukuran teks yang tepat dan efisien. Setelah selesai membaca, Anda akan menjadi ahli dalam pengukuran teks.
 
@@ -36,11 +29,3 @@ Artikel ini telah menjadi panduan Anda untuk menguasai pengukuran teks menggunak
 ## Tutorial Teks dan Pengukuran
 ### [Mengukur Teks di Aspose.Imaging untuk .NET](./measure-text/)
 Mengukur teks dalam gambar menggunakan Aspose.Imaging untuk .NET. Pustaka .NET yang canggih. Pengukuran teks yang tepat dan efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

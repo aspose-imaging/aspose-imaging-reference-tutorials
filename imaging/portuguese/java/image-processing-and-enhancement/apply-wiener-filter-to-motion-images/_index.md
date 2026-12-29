@@ -10,12 +10,6 @@ url: /pt/java/image-processing-and-enhancement/apply-wiener-filter-to-motion-ima
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Processamento de Imagem em Java: Wiener Filter
 
 Neste **java image processing tutorial**, mostraremos como melhorar fotos com desfoque de movimento aplicando o filtro Wiener com Aspose.Imaging for Java. Você verá código passo a passo, aprenderá por que o filtro funciona e descobrirá como **convert image grayscale java** quando necessário. Ao final, você terá uma imagem limpa e nítida pronta para uso posterior.
@@ -143,11 +137,3 @@ Para detalhes mais aprofundados, explore a documentação oficial: [Aspose.Imagi
 **Last Updated:** 2026-01-09  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

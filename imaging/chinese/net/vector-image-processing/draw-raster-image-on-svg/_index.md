@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Imaging for .NET 中在 SVG 上绘制光栅图像
-
 
 在 .NET 编程领域，Aspose.Imaging 是一个可靠且功能强大的库，可用于处理各种图像相关任务。它提供的一项引人入胜的功能是在 SVG 画布上绘制光栅图像。在本分步指南中，我们将引导您完成使用 Aspose.Imaging for .NET 在 SVG 上绘制光栅图像的过程。
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### 如何获得 Aspose.Imaging for .NET 的临时许可证？
    您可以从 [这里](https://purchase。aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

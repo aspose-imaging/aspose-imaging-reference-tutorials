@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การโหลดและบันทึกภาพ TIFF ด้วยตัวเลือกดั้งเดิมใน Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ Utils.deleteFile(output1);
 - **สนับสนุน**- [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 คู่มือนี้ออกแบบมาเพื่อให้ข้อมูลทุกอย่างที่จำเป็นแก่คุณเพื่อเริ่มต้นใช้งานรูปภาพ TIFF ใน Java ได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

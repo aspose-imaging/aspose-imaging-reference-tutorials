@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή SVG σε καμβά HTML5 με το Aspose.Imaging για Java: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ image.save(outputDir + "/Sample.html", htmlOptions); // Αποθηκεύστε �
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Imaging για Java στη μετατροπή SVG σε στοιχεία καμβά HTML5. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

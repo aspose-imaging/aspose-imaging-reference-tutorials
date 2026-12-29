@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý hình ảnh trong Java với Aspose.Imaging
 
 **Giới thiệu**
@@ -210,11 +205,3 @@ Xin chúc mừng! Bạn đã học cách tải, thao tác và lưu hình ảnh b
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu triển khai các kỹ thuật chỉnh sửa hình ảnh mạnh mẽ này vào các dự án Java của bạn ngay hôm nay với Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

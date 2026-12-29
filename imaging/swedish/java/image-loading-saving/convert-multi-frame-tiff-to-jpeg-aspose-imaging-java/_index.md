@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar TIFF-bilder med flera bilder till JPEG med Aspose.Imaging för Java
 
 ## Introduktion
@@ -259,11 +254,3 @@ Redo att implementera den här lösningen? Testa den och se hur den förbättrar
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Med dessa resurser och din nya kunskap är du väl rustad att börja konvertera TIFF-bilder till JPEG med hjälp av Aspose.Imaging för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a nakreslit rastrový obrázek na plátno EMF pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -194,11 +189,3 @@ Mezi běžné problémy patří nesprávné zpracování likvidace obrazů, což
 - **Podpora**https://forum.aspose.com/c/imaging/14
 
 Doufáme, že vám tento průvodce pomůže ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

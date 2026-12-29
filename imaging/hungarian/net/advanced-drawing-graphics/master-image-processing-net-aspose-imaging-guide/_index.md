@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása .NET-ben az Aspose.Imaging segítségével: Átfogó fejlesztői útmutató
 
 ## Bevezetés
@@ -182,11 +177,3 @@ A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/ima
 - **Letöltés:** Szerezd meg az Aspose.Imaging legújabb verzióját innen: [itt](https://releases.aspose.com/imaging/net/).
 - **Vásárlás:** Vásároljon kereskedelmi használatra licenceket a következő címen: [Az Aspose beszerzési portálja](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Próbálja ki a funkciókat egy ideiglenes licenccel, amely elérhető a következő címen: [Aspose próbaoldala](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Làm chủ Rasterization trang với Aspose.Imaging Java: Hướng dẫn đầy đủ về hình ảnh nhiều trang vector
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ Sẵn sàng đưa dự án hình ảnh của bạn lên tầm cao mới? Hãy th
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để tận dụng Aspose.Imaging Java hiệu quả trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

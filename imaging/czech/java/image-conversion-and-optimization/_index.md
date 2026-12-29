@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverze a optimalizace obrázků
-
 
 # Zavedení
 
@@ -94,11 +87,3 @@ Zvládněte umění ukládání rastrových snímků pomocí Aspose.Imaging pro 
 Naučte se, jak převádět rastrové obrázky do formátu TIFF v Javě pomocí Aspose.Imaging pro Javu. Komplexní průvodce manipulací s obrázky.
 ### [Rozdělení rámců obrázku TIFF](./tiff-image-frame-splitting/)
 Naučte se, jak rozdělit snímky obrázků TIFF pomocí Aspose.Imaging pro Javu. Podrobný návod s předpoklady, příkladem kódu a nejčastějšími dotazy pro vývojáře.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

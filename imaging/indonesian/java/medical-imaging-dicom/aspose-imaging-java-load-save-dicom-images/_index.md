@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Imaging Java: Memuat dan Menyimpan Gambar DICOM
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Dalam tutorial ini, Anda mempelajari cara memuat dan menyimpan gambar DICOM meng
 - **Forum Dukungan:** [Komunitas Aspose](https://forum.aspose.com/c/imaging/14)
 
 Panduan komprehensif ini telah membekali Anda dengan keterampilan yang dibutuhkan untuk mengelola gambar DICOM secara efisien dalam aplikasi Java menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldmanipulatie onder de knie krijgen met Aspose.Imaging Java: een uitgebreide handleiding voor het tekenen van vormen
 
 ## Invoering
@@ -240,11 +235,3 @@ Klaar voor de volgende stap? Probeer deze vaardigheden in je eigen projecten of 
 ---
 
 Met deze uitgebreide gids bent u klaar om als een professional afbeeldingen te tekenen en te bewerken met Aspose.Imaging voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

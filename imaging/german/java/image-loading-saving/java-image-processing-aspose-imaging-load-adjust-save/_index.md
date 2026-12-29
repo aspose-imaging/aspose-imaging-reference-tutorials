@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-Bildverarbeitung mit Aspose.Imaging meistern: Bilder laden und verbessern
 
 ## Einführung
@@ -218,11 +213,3 @@ Sie beherrschen nun die Grundlagen der Java-Bildverarbeitung mit Aspose.Imaging.
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich mit Aspose.Imaging auf Ihre Reise in die Java-Bildverarbeitung und erschließen Sie neue Möglichkeiten der digitalen Bildbearbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

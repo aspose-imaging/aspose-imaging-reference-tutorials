@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений в Java: полное руководство по Aspose.Imaging Java
 
 ## Введение
@@ -185,11 +180,3 @@ Aspose.Imaging поддерживает различные форматы, вк�
 - **Поддерживать:** [Поддержка форума Aspose](https://forum.aspose.com/c/imaging/14) 
 
 С этим всеобъемлющим руководством вы хорошо подготовлены к использованию Aspose.Imaging для Java в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

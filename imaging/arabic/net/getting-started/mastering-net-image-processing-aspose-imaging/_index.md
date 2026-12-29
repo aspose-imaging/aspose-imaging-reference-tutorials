@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في .NET: تحميل تواريخ التعديل واسترجاعها باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -136,11 +131,3 @@ Console.WriteLine("Last modified date from XMP metadata: " + modifyDateXmp);
 - **منتدى الدعم**: [اطرح الأسئلة هنا](https://forum.aspose.com/c/imaging/14)
 
 ابدأ باستخدام Aspose.Imaging اليوم لتعزيز تطبيقات .NET الخاصة بك بإمكانيات معالجة الصور القوية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarize images with Otsu using Aspose Imaging for Java
 
 ## Introduction
@@ -270,11 +266,3 @@ A: Visit [Aspose](https://purchase.aspose.com/buy) to explore licensing options 
 - [Bradley Threshold Binarization with Aspose.Imaging for Java: Step‑By‑Step Guide](/imaging/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/)
 - [Comprehensive Guide: Aspose.Imaging Java for Image Processing & Exporting](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Load and Process Images in Java with Aspose.Imaging – Advanced Guide](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte efektivní načítání a změnu velikosti obrázků v .NET s Aspose.Imaging
 
 ## Zavedení
@@ -169,11 +164,3 @@ Pro více informací se podívejte na tyto zdroje:
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Ponořte se do Aspose.Imaging pro .NET a posuňte své schopnosti zpracování obrazu na další úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

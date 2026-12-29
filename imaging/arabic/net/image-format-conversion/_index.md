@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تحويل تنسيق الصور
-
 
 هل سئمت من صعوبة التعامل مع صيغ الصور غير المتوافقة؟ هل تحتاج إلى حل موثوق لتحويل صورك بسلاسة؟ لا داعي للبحث أكثر! في هذا الدليل الشامل، سنشرح لك خطوة بخطوة عملية تحويل صيغ الصور المختلفة باستخدام Aspose.Imaging لـ .NET.
 
@@ -65,11 +58,3 @@ Aspose.Imaging for .NET هو أداتك الأمثل لجميع احتياجات
 اكتشف كيفية تحويل صفحات DJVU إلى صور منفصلة باستخدام Aspose.Imaging لـ .NET. دليل خطوة بخطوة، وأمثلة برمجية، وأسئلة شائعة.
 ### [تحويل جزء محدد من صفحة DJVU في Aspose.Imaging لـ .NET](./convert-specific-portion-of-djvu-page/)
 تعرّف على كيفية تحويل أجزاء محددة من صفحات DJVU باستخدام Aspose.Imaging لـ .NET. اتبع دليلنا خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

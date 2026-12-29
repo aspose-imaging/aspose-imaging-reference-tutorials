@@ -14,11 +14,6 @@ url: /id/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar dengan Aspose.Imaging Java: Mengonversi dan Menyimpan Gambar JPEG
 
 ## Pendahuluan
@@ -272,11 +267,3 @@ A: Ya, dengan manajemen sumber daya yang tepat, dapat menangani tugas pemrosesan
 **Last Updated:** 2026-04-02  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

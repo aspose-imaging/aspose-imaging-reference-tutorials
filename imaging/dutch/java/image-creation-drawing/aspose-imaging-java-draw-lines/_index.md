@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbluffende afbeeldingen maken met Aspose.Imaging Java: een uitgebreide handleiding voor het tekenen van lijnen
 
 ## Invoering
@@ -237,11 +232,3 @@ In deze tutorial hebben we besproken hoe je bitmapopties configureert en lijnen 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Door gebruik te maken van deze bronnen kunt u uw begrip en gebruik van Aspose.Imaging voor Java in uw projecten verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

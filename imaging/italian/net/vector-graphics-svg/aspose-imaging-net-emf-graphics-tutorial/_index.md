@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare e salvare grafica EMF con testo utilizzando Aspose.Imaging .NET: una guida completa
 
 ## Introduzione
@@ -152,11 +147,3 @@ Pronti a iniziare? Provate a implementare questa soluzione nel vostro prossimo p
 - [Forum di supporto](https://forum.aspose.com/c/imaging/14) 
 
 Esplora queste risorse per approfondire le funzionalità di Aspose.Imaging e migliorare subito le tue applicazioni .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak DICOM Görüntülerinde Gamma Nasıl Ayarlanır
 
 ## giriiş
@@ -141,11 +136,3 @@ Bilginizi daha da geliştirmek için Aspose.Imaging'in sunduğu diğer özellikl
 - **Destek**: [Aspose.Görüntüleme Forumu](https://forum.aspose.com/c/imaging/14)
 
 Keyifli kodlamalar ve Aspose.Imaging ile DICOM görüntülerinizi geliştirmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

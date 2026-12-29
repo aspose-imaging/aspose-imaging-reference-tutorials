@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o tratamento de imagens TIFF com Aspose.Imaging para .NET
 
 ## Introdução
@@ -196,11 +191,3 @@ Experimente implementar essas soluções em seus projetos hoje mesmo!
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Embarque hoje mesmo em sua jornada para otimizar o processamento de TIFF com o Aspose.Imaging no .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

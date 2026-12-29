@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการวาดสี่เหลี่ยมในไฟล์ BMP โดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 ตอนนี้คุณมีเครื่องมือและความรู้ทั้งหมดแล้ว เริ่มทดลองใช้ Aspose.Imaging สำหรับ Java เพื่อปลดปล่อยความคิดสร้างสรรค์ของคุณในการประมวลผลภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

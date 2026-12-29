@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penggantian Font Utama dalam Metafile Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -200,11 +195,3 @@ A1: Gunakan blok try-catch di sekitar `Image.Load` metode untuk mengelola kesala
 
 **Q2: Dapatkah saya menggunakan font selain "Comic Sans MS" untuk mengganti font yang hilang?**
 A2: Ya, Anda dapat mengatur font apa pun yang terinstal sebagai font fallback default dengan memodifikasi `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

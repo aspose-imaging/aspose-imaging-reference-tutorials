@@ -10,12 +10,6 @@ url: /id/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyesuaikan Kecerahan Gambar dengan Aspose.Imaging untuk Java
 
 ## Pengantar
@@ -142,11 +136,3 @@ Dalam **java image processing tutorial** ini kami memperlihatkan **cara menyesua
 **Terakhir Diperbarui:** 2026-01-17  
 **Diuji Dengan:** Aspose.Imaging untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation d'images avec Aspose.Imaging Java : charger, recadrer des fichiers EMF et convertir au format PNG
 
 ## Introduction
@@ -212,11 +207,3 @@ Vous maîtrisez désormais le chargement, le recadrage et la conversion de fichi
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 Adoptez la puissance d'Aspose.Imaging Java pour améliorer vos capacités de traitement d'images dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

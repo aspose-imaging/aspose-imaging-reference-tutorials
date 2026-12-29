@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhat APNG-t GIF-be az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG2000 és TI
 - **Ingyenes próbaverzió**: [Szerezd meg az Aspose.Imaging ingyenes próbaverzióját](https://releases.aspose.com/imaging/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

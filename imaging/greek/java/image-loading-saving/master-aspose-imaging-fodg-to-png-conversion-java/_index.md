@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας με το Aspose.Imaging Java: Φόρτωση και αποθήκευση αρχείων FODG ως PNG
 
 ## Εισαγωγή
@@ -216,11 +211,3 @@ public class FeatureSaveImageAsPng {
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Κατακτώντας αυτές τις τεχνικές, είστε σε καλό δρόμο για να αξιοποιήσετε το Aspose.Imaging για εξελιγμένες εργασίες επεξεργασίας εικόνας σε Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

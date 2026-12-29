@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การประมวลผลภาพด้วย Aspose.Imaging Java: การกำหนดค่าตัวเลือก BMP และการวาดรูปทรง
 
 ## การแนะนำ
@@ -217,11 +212,3 @@ A: แน่นอนครับ รองรับไฟล์ภาพหล�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 ตอนนี้คุณได้รับความรู้ดังกล่าวแล้ว ลองนำคุณลักษณะเหล่านี้ไปใช้ในแอปพลิเคชัน Java ของคุณได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

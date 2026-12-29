@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Imaging Java: licenze e utilizzo a consumo
 
 ## Introduzione
@@ -209,11 +204,3 @@ I prossimi passi prevedono l'esplorazione di funzionalità aggiuntive della libr
 - **Acquisto e prova gratuita**: Inizia con una prova gratuita su [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
 
 Con questa guida completa, ora sei pronto a implementare in modo efficiente le licenze a consumo di Aspose.Imaging nelle tue applicazioni Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

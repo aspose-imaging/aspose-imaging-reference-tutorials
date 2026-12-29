@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 在 Java 中管理 DICOM 元數據
 
 在當今的數位醫療領域，高效管理醫學影像至關重要。隨著 DICOM（醫學數位成像與通訊）文件的日益普及，開發人員需要強大的解決方案來有效地處理這些影像，尤其是在保存或操作元資料方面。本教學將指導您使用 Aspose.Imaging for Java 輕鬆管理 DICOM 元資料。
@@ -184,11 +179,3 @@ image.save(outputPath, exportOptions);
 - **臨時執照**：透過 [臨時執照頁面](https://purchase.aspose.com/temporary-license/)
 
 深入研究並開始使用 Aspose.Imaging for Java 高效管理 DICOM 元資料！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

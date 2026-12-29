@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y guardar imágenes como PSD usando Aspose.Imaging para Java
 
 ## Introducción
@@ -196,11 +191,3 @@ Aprendió a cargar imágenes, configurar opciones de guardado y guardarlas como 
 - **Foro de soporte:** [Obtenga ayuda de la comunidad](https://forum.aspose.com/c/imaging/14)
 
 Siguiendo esta guía, estará bien preparado para integrar potentes funciones de procesamiento de imágenes en sus aplicaciones Java con Aspose.Imaging. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

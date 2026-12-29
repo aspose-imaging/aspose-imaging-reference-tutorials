@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Gambar Deskew Menggunakan Aspose.Imaging di Java
 
 ## Perkenalan
@@ -185,11 +180,3 @@ A: Setelah membeli atau memperoleh lisensi sementara, konfigurasikan aplikasi An
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Kami harap panduan ini membantu Anda menerapkan fitur deskewing secara efisien dalam aplikasi Java Anda menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

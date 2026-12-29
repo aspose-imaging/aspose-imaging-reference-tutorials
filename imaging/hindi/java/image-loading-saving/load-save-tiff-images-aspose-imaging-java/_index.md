@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके TIFF छवियों को कैसे लोड और सेव करें
 
 ## परिचय
@@ -174,11 +169,3 @@ image.save(outDir + "/TiffOptionsConfiguration_out.tiff", options); // कॉन
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 यह ट्यूटोरियल आपको अपने जावा अनुप्रयोगों में TIFF इमेज प्रोसेसिंग को कुशलतापूर्वक लागू करने के ज्ञान से लैस करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

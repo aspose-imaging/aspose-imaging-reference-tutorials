@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ bộ lọc tích chập và giải tích chập với Aspose.Imaging cho Java
 
 Trong thời đại kỹ thuật số ngày nay, xử lý hình ảnh là một kỹ năng thiết yếu trong nhiều ngành công nghiệp khác nhau như nhiếp ảnh, thiết kế đồ họa và phát triển phần mềm. Cho dù bạn là nhà phát triển muốn cải thiện hình ảnh theo chương trình hay nhà thiết kế muốn tự động hóa quy trình làm việc của mình, việc hiểu cách áp dụng bộ lọc tích chập có thể mang tính chuyển đổi. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Imaging cho Java để làm chủ bộ lọc tích chập và giải tích chập, giúp nâng cao khả năng xử lý hình ảnh của bạn một cách dễ dàng.
@@ -198,11 +193,3 @@ A: Thư viện này mạnh mẽ nhưng có thể có hạn chế về hiệu su�
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường làm chủ khả năng xử lý hình ảnh mạnh mẽ được cung cấp bởi Aspose.Imaging cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst obrázky s vlastními zdroji písem pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -196,11 +191,3 @@ Další kroky by mohly zahrnovat prozkoumání pokročilejších funkcí Aspose.
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/imaging/java/)
 
 Doufáme, že tento průvodce byl informativní a užitečný. Máte-li další otázky, neváhejte se obrátit na [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشف سحر تحويل الصور باستخدام Aspose.Imaging .NET
-
 
 هل أنت مستعد للتعمق في عالم تحويل الصور؟ يفتح Aspose.Imaging لـ .NET الباب أمام معالجة سلسة وفعالة لصور DICOM، مصممة للتطبيقات الطبية وغيرها. في هذا البرنامج التعليمي الشامل، سنرشدك خلال تقنيتين أساسيتين لتحويل الصور: قلب وتدوير صور DICOM. 
 
@@ -45,11 +38,3 @@
 ## خاتمة
 
 يُمكّنك Aspose.Imaging for .NET من إتقان فن تحويل الصور، مما يجعله أداةً قيّمةً للمتخصصين في المجال الطبي والمطورين على حدٍ سواء. سواءً كنتَ بحاجةٍ إلى قلب أو تدوير صور DICOM، يُقدّم هذا البرنامج التعليمي رحلةً سلسةً في عالم معالجة الصور. ارتقِ بتطبيقاتك الطبية ومعالجة صورك مع Aspose.Imaging for .NET اليوم. أطلق العنان لسحر تحويل الصور الآن!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

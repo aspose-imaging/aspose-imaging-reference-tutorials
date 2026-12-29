@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแปลง JPEG เป็น CMYK JPEG-LS โดยใช้ Aspose.Imaging สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -189,11 +184,3 @@ JPEG-LS ในรูปแบบ CMYK มีประโยชน์อย่า
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 คู่มือนี้ควรช่วยให้คุณนำการแปลงไฟล์ JPEG-LS CMYK ไปใช้กับแอปพลิเคชัน .NET ได้อย่างมีประสิทธิภาพ ส่งผลให้ทั้งคุณภาพและประสิทธิภาพดีขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

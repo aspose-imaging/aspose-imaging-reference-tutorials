@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Título: Dominando Aspose.Imaging Java: Cargar y dibujar imágenes raster en WMF
 
 ## Introducción
@@ -162,11 +157,3 @@ Siguiendo este tutorial, has aprendido a cargar y dibujar imágenes raster en un
 - **Foro de soporte:** https://forum.aspose.com/c/imaging/14
 
 Al aprovechar Aspose.Imaging para Java, puede mejorar sus aplicaciones con capacidades avanzadas de procesamiento de imágenes. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

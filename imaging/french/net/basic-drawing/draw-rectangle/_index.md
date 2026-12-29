@@ -10,12 +10,6 @@ url: /fr/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une image vierge Aspose – Dessiner des rectangles en .NET
 
 Créer et manipuler des images dans les applications .NET peut sembler intimidant, mais avec Aspose.Imaging vous pouvez **créer une image vierge Aspose** en quelques lignes de code seulement, puis dessiner des formes dessus. Dans ce tutoriel, nous parcourrons l’ensemble du processus — de la configuration d’une toile vierge au dessin de rectangles—afin que vous puissiez commencer à ajouter des graphiques à vos projets .NET immédiatement.
@@ -125,14 +119,6 @@ R : Remplacez `BmpOptions` par `PngOptions` et ajustez l’extension du fichie
 
 **Q : Où puis‑je trouver une documentation plus détaillée ?**  
 R : Accédez à la référence complète de l’API [ici](https://reference.aspose.com/imaging/net/) et rejoignez la communauté sur le [forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

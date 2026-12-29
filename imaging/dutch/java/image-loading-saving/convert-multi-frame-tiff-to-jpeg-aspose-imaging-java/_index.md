@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u multi-frame TIFF-afbeeldingen naar JPEG kunt converteren met Aspose.Imaging voor Java
 
 ## Invoering
@@ -259,11 +254,3 @@ Klaar om deze oplossing te implementeren? Probeer het eens uit en zie hoe het uw
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Met deze hulpmiddelen en uw nieuwe kennis bent u goed toegerust om TIFF-afbeeldingen naar JPEG te converteren met Aspose.Imaging voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

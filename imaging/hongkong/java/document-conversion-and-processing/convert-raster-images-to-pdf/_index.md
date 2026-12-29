@@ -12,12 +12,6 @@ url: /zh-hant/java/document-conversion-and-processing/convert-raster-images-to-p
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 將點陣圖轉換為 PDF
 
 將點陣圖轉換為 PDF 是在需要可攜帶、可搜尋且可在任何平台檢視的文件時的常見需求。在本教學中，您將學習 **如何將點陣圖轉換為 PDF**，使用 Aspose.Imaging for Java，這是一個強大的函式庫，可讓此過程簡單且可靠。無論您處理的是 GIF、PNG 或 BMP 檔案，以下步驟都將指引您完成乾淨且高品質的轉換。
@@ -144,11 +138,3 @@ A: 支援，Aspose.Imaging 可處理多頁 TIFF，並將每頁轉換為單獨的
 **最後更新：** 2026-05-03  
 **測試於：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Die Kunst des Bogenzeichnens mit Aspose.Imaging in .NET meistern
 
 ## Einführung
@@ -184,11 +179,3 @@ Wenn Sie mit Aspose.Imaging vertrauter werden, können Sie weitere Funktionen wi
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Wir hoffen, dass dieser Leitfaden Ihnen bei Ihrer Arbeit mit Aspose.Imaging für .NET hilft. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

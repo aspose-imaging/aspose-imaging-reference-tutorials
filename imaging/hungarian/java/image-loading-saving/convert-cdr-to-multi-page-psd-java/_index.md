@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # CDR-kép betöltése és mentése többoldalas PSD-ként az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -209,11 +204,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Ima
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezt az útmutatót követve felkészült leszel a CDR képbetöltési és -konvertálási feladatok kezelésére Java alkalmazásaidban az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

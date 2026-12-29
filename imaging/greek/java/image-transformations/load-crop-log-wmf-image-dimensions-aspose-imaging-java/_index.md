@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε, να περικόψετε και να καταγράψετε τις διαστάσεις μιας εικόνας WMF χρησιμοποιώντας το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ int height = image.getHeight();
 - Φόρουμ υποστήριξης: [Υποστήριξη Κοινότητας Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Τώρα που έχετε τα εργαλεία και τις γνώσεις, δοκιμάστε να εφαρμόσετε αυτήν τη λύση στο επόμενο έργο σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

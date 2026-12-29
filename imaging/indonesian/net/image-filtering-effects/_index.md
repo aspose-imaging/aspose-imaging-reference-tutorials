@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Penyaringan dan Efek Gambar .NET untuk Aspose.Imaging
 
 Pelajari cara menerapkan efek gambar profesional dengan tutorial pemfilteran Aspose.Imaging .NET kami. Panduan terperinci ini menunjukkan cara menerapkan berbagai jenis filter, menerapkan efek blur dan penajaman, mengurangi noise dengan filter Wiener dan Gaussian, dan membuat algoritme penyempurnaan gambar khusus. Setiap tutorial menyertakan contoh kode C# yang berfungsi yang menunjukkan cara membuat gambar yang memukau secara visual dengan kemampuan pemfilteran tingkat lanjut yang menyempurnakan aplikasi pemrosesan gambar .NET Anda.
@@ -45,11 +40,3 @@ Pelajari cara menerapkan binerisasi ambang batas Otsu ke gambar DICOM menggunaka
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

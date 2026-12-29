@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงและเพิ่มประสิทธิภาพภาพ
-
 
 # การแนะนำ
 
@@ -94,11 +87,3 @@ Aspose.Imaging สำหรับ Java ช่วยให้คุณสาม�
 เรียนรู้วิธีแปลงภาพแรสเตอร์เป็นรูปแบบ TIFF ใน Java โดยใช้ Aspose.Imaging สำหรับ Java คำแนะนำที่ครอบคลุมสำหรับการจัดการรูปภาพ
 ### [การแบ่งเฟรมภาพ TIFF](./tiff-image-frame-splitting/)
 เรียนรู้วิธีแบ่งเฟรมภาพ TIFF โดยใช้ Aspose.Imaging สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมข้อกำหนดเบื้องต้น ตัวอย่างโค้ด และคำถามที่พบบ่อยสำหรับนักพัฒนา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

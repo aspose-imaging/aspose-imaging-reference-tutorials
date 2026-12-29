@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa metadat DICOM v Javě pomocí Aspose.Imaging
 
 dnešní digitální zdravotní péči je efektivní správa lékařských snímků klíčová. Vzhledem k rostoucímu používání souborů DICOM (Digital Imaging and Communications in Medicine) potřebují vývojáři robustní řešení pro efektivní zpracování těchto snímků – zejména pokud jde o uchovávání nebo manipulaci s metadaty. Tento tutoriál vás provede používáním Aspose.Imaging for Java pro snadnou správu metadat DICOM.
@@ -184,11 +179,3 @@ Správa metadat DICOM pomocí Aspose.Imaging pro Javu je výkonná funkce, kter�
 - **Dočasná licence**Získejte jeden k otestování prostřednictvím [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
 
 Ponořte se do toho a začněte efektivně spravovat metadata DICOM s Aspose.Imaging pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

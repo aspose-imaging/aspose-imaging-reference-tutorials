@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας: Προσαρμογή φωτεινότητας DICOM με το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ image.save(outputFile, new BmpOptions());
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Αγκαλιάστε τη δύναμη του Aspose.Imaging για Java για να αναβαθμίσετε τις εργασίες επεξεργασίας εικόνας σας με ευκολία και ακρίβεια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

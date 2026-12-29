@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας: Εφαρμογή του φίλτρου Gauss Wiener με το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ A: Το Aspose.Imaging υποστηρίζει Java 8 και νεότερες ε�
 - **Άδεια Αγοράς:** Επίσκεψη [Αγορά Aspose](https://purchase.aspose.com/buy) για επιλογές αδειοδότησης.
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Ξεκινήστε με μια δωρεάν δοκιμή ή αποκτήστε μια προσωρινή άδεια χρήσης στο [Δωρεάν δοκιμή και αδειοδότηση Aspose](https://releases.aspose.com/imaging/java/).
 - **Φόρουμ υποστήριξης:** Αλληλεπιδράστε με την κοινότητα στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

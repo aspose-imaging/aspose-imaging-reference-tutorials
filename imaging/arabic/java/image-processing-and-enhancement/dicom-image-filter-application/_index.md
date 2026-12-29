@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصفية صور DICOM باستخدام Aspose.Imaging لـ Java
 
 مع تطور مجال التصوير الطبي، تزداد أهمية معالجة صور DICOM (التصوير الرقمي والاتصالات في الطب). تزخر صور DICOM بالمعلومات الطبية، ولكنها تتطلب أحيانًا تحسينات وفلاتر لتحسين جودتها أو استخراج خصائص محددة. في هذا الدليل الشامل، سنشرح لك عملية تطبيق الفلاتر على صور DICOM باستخدام Aspose.Imaging لجافا. توفر هذه المكتبة القوية مجموعة واسعة من الميزات لمعالجة الصور وتعديلها، مما يجعلها أداة قيّمة لمتخصصي الرعاية الصحية والباحثين والمطورين.
@@ -117,11 +111,3 @@ A3: Aspose.Imaging for Java هي مكتبة تجارية، ويمكنك العث
 ### س5: أين يمكنني الحصول على الدعم لـ Aspose.Imaging لـ Java؟
 
 ج5: يمكنك زيارة منتدى مجتمع Aspose.Imaging [هنا](https://forum.aspose.com/) لطرح الأسئلة وطلب المساعدة والتفاعل مع المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

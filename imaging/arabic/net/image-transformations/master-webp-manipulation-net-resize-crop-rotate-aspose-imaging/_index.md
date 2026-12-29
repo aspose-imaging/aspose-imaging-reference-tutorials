@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة صور WebP في .NET: تغيير الحجم والقص والتدوير باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -219,11 +214,3 @@ using (MemoryStream ms = new MemoryStream())
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك في معالجة الصور بثقة باستخدام Aspose.Imaging لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

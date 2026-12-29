@@ -77,10 +77,6 @@ url: /zh-hant/java/format-specific-operations/create-multi-page-tiff-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 建立多頁 TIFF
 
 ## 介紹
@@ -217,14 +213,6 @@ A: 有，將 `Image` 寫入 `OutputStream`（例如 servlet 回應）而非檔�
 **測試環境：** Aspose.Imaging 25.5 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
   <groupId>com.aspose</groupId>
@@ -278,11 +266,3 @@ try (Image multipageImage = Image.create(images.toArray(new Image[0]), true)) {
 - [使用 Aspose.Imaging 在 Java 中以 CCITTFAX3 壓縮建立多頁 TIFF](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
 - [使用 Aspose.Imaging for Java 分割多頁 TIFF 影格](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [使用 Aspose.Imaging for Java 將多頁 TIFF 轉換為 BMP](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

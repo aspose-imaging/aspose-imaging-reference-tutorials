@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst obrázek pomocí Aspose.Imaging v Javě: Podrobný návod
 
 ## Zavedení
@@ -178,11 +173,3 @@ Doporučujeme vám vyzkoušet implementaci tohoto řešení a prozkoumat pokroč
 - **Stáhnout**Získejte nejnovější knihovnu Aspose.Imaging z [Aspose Releases](https://releases.aspose.com/imaging/java/).
 - **Nákup a bezplatná zkušební verze**Více informací o získání licence naleznete na [stránka nákupu](https://purchase.aspose.com/buy) nebo začněte s bezplatnou zkušební verzí.
 - **Podpora**V případě dotazů se obraťte na [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

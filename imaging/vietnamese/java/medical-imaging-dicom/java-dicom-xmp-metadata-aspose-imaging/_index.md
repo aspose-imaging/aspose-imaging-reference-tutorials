@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý hình ảnh DICOM trong Java: Thêm và quản lý siêu dữ liệu XMP với Aspose.Imaging
 
 Trong môi trường chăm sóc sức khỏe kỹ thuật số ngày nay, việc quản lý hình ảnh y tế hiệu quả là rất quan trọng. Việc xử lý các tệp Digital Imaging and Communications in Medicine (DICOM) trở nên phức tạp hơn nữa khi bạn cần thêm siêu dữ liệu tùy chỉnh để quản lý dữ liệu tốt hơn. Hướng dẫn này khám phá cách tải, sửa đổi và lưu hình ảnh DICOM bằng Aspose.Imaging for Java. Bạn sẽ học cách tích hợp siêu dữ liệu XMP một cách liền mạch vào quy trình làm việc DICOM của mình.
@@ -231,11 +226,3 @@ Trong hướng dẫn này, bạn đã học cách tải, sửa đổi và lưu h
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu tích hợp các khả năng xử lý hình ảnh mạnh mẽ này vào các ứng dụng Java của bạn ngay hôm nay và cải thiện cách bạn xử lý hình ảnh DICOM!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

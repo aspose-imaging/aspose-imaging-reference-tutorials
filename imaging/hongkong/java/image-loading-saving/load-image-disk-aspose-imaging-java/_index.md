@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 從磁碟載入映像
 
 ## 介紹
@@ -185,11 +180,3 @@ Aspose.Imaging for Java 可用於各種場景：
 - [社區支持](https://forum.aspose.com/c/imaging/14)
 
 遵循本指南，您將能夠在專案中充分發揮 Aspose.Imaging for Java 的強大功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

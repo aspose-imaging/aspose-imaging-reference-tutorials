@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des images en Java : tutoriel Java Aspose.Imaging
 
 ## Introduction
@@ -181,11 +176,3 @@ A5 : Bien qu'Aspose.Imaging n'impose aucune limite stricte, le traitement d'ima
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide, vous êtes désormais prêt à implémenter une gestion d'images efficace dans vos applications Java avec Aspose.Imaging. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

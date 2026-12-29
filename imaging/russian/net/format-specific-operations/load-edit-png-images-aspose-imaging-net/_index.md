@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Загрузка и редактирование изображений PNG с помощью Aspose.Imaging .NET: подробное руководство
 
 Добро пожаловать в это подробное руководство по использованию **Aspose.Imaging для .NET** для эффективной загрузки и редактирования изображений PNG. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете свой путь в разработке программного обеспечения, освоение методов обработки изображений может значительно улучшить ваши проекты. Это руководство проведет вас через доступ к пиксельным данным существующих изображений PNG и создание новых с определенными настройками разрешения.
@@ -151,11 +146,3 @@ png.Save("YOUR_OUTPUT_DIRECTORY/SettingResolution_output.png", options);
 - [Бесплатная пробная версия](https://releases.aspose.com/imaging/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки сообщества](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

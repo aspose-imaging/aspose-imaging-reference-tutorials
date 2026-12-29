@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 掌握比例影像調整
 
 ## 介紹
@@ -203,11 +198,3 @@ import com.aspose.imaging.examples.Utils;
 - **免費試用和臨時許可證：** [免費試用 Aspose.Imaging](https://releases.aspose.com/imaging/java/) 和 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 
 確信您擁有合適的工具，因此您可以充滿信心地踏上影像處理之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

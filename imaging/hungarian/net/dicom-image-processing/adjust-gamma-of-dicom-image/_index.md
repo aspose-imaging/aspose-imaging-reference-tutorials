@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képgamma beállítása az Aspose.Imaging for .NET segítségével
 
 Orvosi képekkel való munka során gyakran szükség van precíz beállításokra a minőségük és tisztaságuk javítása érdekében. Az Aspose.Imaging for .NET egy hatékony könyvtár, amely lehetővé teszi különféle képformátumok, köztük a DICOM (Digital Imaging and Communications in Medicine) kezelését. Ebben a lépésről lépésre bemutatjuk, hogyan állíthatja be a DICOM kép gammaértékét az Aspose.Imaging for .NET segítségével.
@@ -106,11 +100,3 @@ A4: Az Aspose.Imaging for .NET számos funkciót kínál, beleértve a képvág�
 ### 5. kérdés: Hogyan kaphatok technikai támogatást az Aspose.Imaging for .NET-hez?
 
 V5: Technikai segítségért és közösségi támogatásért látogassa meg a következőt: [Aspose.Imaging fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

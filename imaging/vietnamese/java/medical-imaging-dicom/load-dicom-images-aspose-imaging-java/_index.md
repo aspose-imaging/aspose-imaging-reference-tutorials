@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải hình ảnh DICOM bằng Aspose.Imaging Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để đ
 - **Ủng hộ:** Tham gia cộng đồng Aspose trên diễn đàn hỗ trợ của họ để được trợ giúp.
 
 Bằng cách làm theo hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu tận dụng các khả năng của Aspose.Imaging trong các ứng dụng Java của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging في جافا: كيفية فتح صورة باستخدام دفق
 
 ## مقدمة
@@ -161,11 +156,3 @@ image.close();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 يجب أن يساعدك هذا الدليل الشامل في تنفيذ Aspose.Imaging Java والاستفادة منه بكفاءة لمعالجة الصور المستندة إلى التدفق، مما يعزز أداء تطبيقاتك وقدراتها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

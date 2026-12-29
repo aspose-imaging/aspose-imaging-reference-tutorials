@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile .NET'te Görüntü İşlemede Ustalaşma: Yükleme ve Kaydetme Kılavuzu
 
 ## giriiş
@@ -173,11 +168,3 @@ Bu eğitimde, Aspose.Imaging for .NET kullanarak görüntüleri yükleme ve kayd
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, artık Aspose.Imaging for .NET kullanarak .NET görüntü işlemeyi güvenle yapabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengukuran Teks dalam Gambar dengan Aspose.Imaging untuk .NET
 
 Jika Anda seorang pengembang .NET yang ingin memanipulasi gambar dan mengukur teks dengan presisi, Aspose.Imaging untuk .NET adalah solusi yang hebat. Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara mengukur teks menggunakan Aspose.Imaging, dimulai dengan prasyarat dan diakhiri dengan contoh praktis. Mari kita langsung mulai!
@@ -103,11 +97,3 @@ A4: Jika Anda memiliki pertanyaan atau memerlukan bantuan, kunjungi [Forum Aspos
 ### Q5: Bagaimana cara mengunduh Aspose.Imaging untuk .NET?
 
 A5: Anda dapat mengunduh Aspose.Imaging untuk .NET dari [halaman unduhan](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

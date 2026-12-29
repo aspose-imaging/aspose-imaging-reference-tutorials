@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató a DICOM konverzióhoz tömörítési beállításokkal az Aspose.Imaging .NET használatával
 
 ## Bevezetés
@@ -208,11 +203,3 @@ A következő lépések magukban foglalhatják az Aspose.Imaging fejlett funkci�
 ## GYIK szekció
 1. **Ingyenesen használhatom az Aspose.Imaging-et?**
    - Igen, elkezdheted egy [ingyenes próba](https://purchase.aspose.com/temporary-license/), amely lehetővé teszi a funkciók értékelését a vásárlás előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

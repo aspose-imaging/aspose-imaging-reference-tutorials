@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Mengubah Ukuran Gambar DICOM Menggunakan Aspose.Imaging Java
 
 ## Perkenalan
@@ -202,11 +197,3 @@ Siap untuk mencobanya? Terapkan solusi ini dan pelajari lebih lanjut tentang kem
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Tutorial ini membekali Anda dengan pengetahuan untuk memanipulasi gambar DICOM menggunakan Aspose.Imaging Java, memastikan aplikasi Anda efisien dan dapat diskalakan. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Konvertieren Sie Vektorgrafiken mit benutzerdefinierten Schriftarten in PNG
 
 ## Einführung
@@ -213,11 +208,3 @@ Nächste Schritte? Versuchen Sie, diese Funktionen in ein Beispielprojekt zu int
 
 **5. Was soll ich tun, wenn meine exportierten PNG-Dateien verschwommen oder verpixelt erscheinen?**
 - Erhöhen Sie die Auflösungseinstellungen in `PngOptions` um die Bildschärfe zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

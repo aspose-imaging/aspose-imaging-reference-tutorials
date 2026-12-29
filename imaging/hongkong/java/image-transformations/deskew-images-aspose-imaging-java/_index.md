@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Imaging 校正影像傾斜
 
 ## 介紹
@@ -185,11 +180,3 @@ image.save(outputFileName);
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 希望本指南能幫助您使用 Aspose.Imaging 在 Java 應用程式中高效實現去歪斜功能。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

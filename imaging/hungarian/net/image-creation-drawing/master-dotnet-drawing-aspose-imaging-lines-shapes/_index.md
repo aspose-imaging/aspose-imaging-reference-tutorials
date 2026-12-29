@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rajzolás elsajátítása .NET-ben az Aspose.Imaging segítségével: Vonalak és alakzatok
 
 ## Bevezetés
@@ -258,11 +253,3 @@ Ez az útmutató végigvezetett a vonalak és alakzatok rajzolásának és PDF f
 - Fedezze fel az Aspose.Imaging által kínált funkciók teljes skáláját.
 - Fontolja meg ezen rajzolási képességek integrálását a meglévő projektjeibe.
 - Oszd meg alkotásaidat, vagy kérj visszajelzést a fejlesztői közösségektől a készségeid fejlesztése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

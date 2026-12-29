@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM PNG-vé konvertálása Aspose.Imaging for .NET segítségével
 
 Az orvosi képalkotás világában a DICOM (Digital Imaging and Communications in Medicine) egy széles körben használt formátum az orvosi képek tárolására és megosztására. Amikor azonban a DICOM fájlokat elterjedtebb képformátumokba, például PNG-be kell konvertálni, az Aspose.Imaging for .NET jöhet a segítségünkre. Ez az oktatóanyag végigvezeti Önt a DICOM fájlok PNG formátumba konvertálásának folyamatán az Aspose.Imaging for .NET segítségével.
@@ -105,11 +99,3 @@ V2: Igen, az Aspose.Imaging for .NET támogatja a kötegelt feldolgozást. Több
 ### 5. kérdés: Konvertálhatom a DICOM fájlokat a PNG-n kívül más képformátumokba is?
 
 V5: Igen, az Aspose.Imaging for .NET különféle képformátumokat támogat. A DICOM fájlokat igényeitől függően JPEG, BMP, TIFF és más formátumokba konvertálhatja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter des images DICOM avec Aspose.Imaging .NET : Guide du développeur
 
 ## Introduction
@@ -148,11 +143,3 @@ Visite [Achat Aspose](https://purchase.aspose.com/buy) pour obtenir des informat
 - **Télécharger:** Obtenez la dernière version d'Aspose.Imaging à partir de [Page des communiqués](https://releases.aspose.com/imaging/net/).
 - **Achat et licence :** Plus de détails sur les options d'achat sont disponibles sur [Achat](https://purchase.aspose.com/buy) et [Permis temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Pour toute question ou problème, visitez le [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

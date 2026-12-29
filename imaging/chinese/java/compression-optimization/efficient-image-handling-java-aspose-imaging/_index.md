@@ -12,11 +12,6 @@ url: /zh/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 高效加载、调整大小、缓存和保存图像
 
 ## Introduction
@@ -269,14 +264,6 @@ A: The free trial is unrestricted for development and testing. Production deploy
 - **Support**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)  
 
 有了这份完整指南，您已经具备将 Aspose.Imaging 集成到 Java 项目中进行高效图像管理的全部能力。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

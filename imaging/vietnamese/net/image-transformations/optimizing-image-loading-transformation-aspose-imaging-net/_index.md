@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa việc tải và chuyển đổi hình ảnh bằng Aspose.Imaging .NET để xử lý phương tiện hiệu quả
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ A5: Cài đặt thư viện thông qua NuGet hoặc Package Manager và làm the
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình làm chủ xử lý hình ảnh với Aspose.Imaging cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

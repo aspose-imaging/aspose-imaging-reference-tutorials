@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra effektiv bildinläsning och storleksändring i .NET med Aspose.Imaging
 
 ## Introduktion
@@ -169,11 +164,3 @@ För mer information, kolla in dessa resurser:
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Dyk ner i Aspose.Imaging för .NET och ta dina bildbehandlingsmöjligheter till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

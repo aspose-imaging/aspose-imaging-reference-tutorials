@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa Tải hình ảnh/Bộ nhớ đệm & Điều chỉnh Gamma với Aspose.Imaging cho .NET
 
 ## Làm chủ các kỹ thuật C#: Nâng cao các ứng dụng .NET của bạn
@@ -220,11 +215,3 @@ Bằng cách tận dụng Aspose.Imaging cho .NET, bạn đã học được cá
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã được trang bị để triển khai các tính năng xử lý hình ảnh nâng cao trong các ứng dụng .NET của mình bằng Aspose.Imaging. Hãy tận hưởng việc khám phá sâu hơn và cải thiện các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

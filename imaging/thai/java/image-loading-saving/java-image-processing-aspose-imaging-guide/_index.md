@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การประมวลผลภาพใน Java: คู่มือที่ครอบคลุมสำหรับการใช้ Aspose.Imaging
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ rasterImage.save(outputDir + "filtered_image.jpg");
 - **สนับสนุน**- [ฟอรั่มการถ่ายภาพ Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางสู่การประมวลผลภาพด้วยความมั่นใจ โดยรู้ว่าคุณมีเครื่องมือและความรู้ที่จำเป็นเพื่อให้ประสบความสำเร็จ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的 DjVu 影像轉換：Aspose.Imaging 使用指南
 
 ## 介紹
@@ -209,11 +204,3 @@ A5：訪問 [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14) 尋求�
 - **購買：** 購買許可證以獲得完全訪問權限和支持 [這裡](https://purchase。aspose.com/buy).
 - **免費試用：** 開始免費試用測試功能 [這裡](https://releases。aspose.com/imaging/java/).
 - **臨時執照：** 取得臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

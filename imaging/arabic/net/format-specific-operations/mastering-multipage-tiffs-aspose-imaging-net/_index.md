@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور باستخدام Aspose.Imaging .NET: إنشاء ملفات TIFF متعددة الصفحات
 
 ## مقدمة
@@ -161,11 +156,3 @@ using (Image image = Image.Create(images.ToArray(), true))
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 سيزودك هذا الدليل الشامل بالمعرفة اللازمة لاستخدام Aspose.Imaging لـ .NET بفعالية في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Aspose.Imaging Java meistern: JPEG-Miniaturansichten laden und speichern
 
 ## Einführung
@@ -205,11 +200,3 @@ Bereit zur Umsetzung? Besuchen Sie die [Aspose.Imaging-Dokumentation](https://re
 - Unterstützung: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um Aspose.Imaging in Ihren Java-Projekten optimal zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

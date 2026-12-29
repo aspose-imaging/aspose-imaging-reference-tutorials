@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 从 TIFF 文件创建动画 PNG
 
 ## 介绍
@@ -179,11 +174,3 @@ string outputFile = Path.Combine(outDir, "img4.tif.500ms.png");
 - **免费试用**： [免费开始](https://releases.aspose.com/imaging/net/)
 - **临时执照**： [在此申请](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

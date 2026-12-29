@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e salvar imagens usando Aspose.Imaging para Java
 
 ## Introdução
@@ -198,11 +193,3 @@ Os próximos passos podem incluir explorar recursos mais avançados do Aspose.Im
 - **Fórum de suporte:** Obtenha ajuda e compartilhe ideias sobre [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14).
 
 Ao seguir este tutorial, você adquiriu habilidades valiosas em processamento de imagens usando o Aspose.Imaging para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

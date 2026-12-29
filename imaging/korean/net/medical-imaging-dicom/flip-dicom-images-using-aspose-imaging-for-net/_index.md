@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 의료 영상 애플리케이션에서 Aspose.Imaging for .NET을 사용하여 DICOM 이미지를 반전하는 방법
 
 ## 소개
@@ -87,11 +82,3 @@ DICOM 파일을 사용하여 엽니다. `FileStream` 지정한 디렉토리에�
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

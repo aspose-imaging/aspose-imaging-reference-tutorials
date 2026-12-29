@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：加载和保存 CDR 文件为 PNG
 
 在数字成像领域，高效处理矢量图形至关重要。本教程将指导您使用 Aspose.Imaging for Java 加载 CorelDRAW (CDR) 文件并将其保存为高质量的 PNG 图像。无论您是希望将图形处理功能集成到项目中的开发人员，还是寻求自动化解决方案的设计师，本分步指南都适合您。
@@ -200,11 +195,3 @@ A5：访问 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14) 寻求�
 - **支持论坛：** 与社区互动寻求帮助 [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 立即踏上您的 Aspose.Imaging Java 之旅，让您的数字成像项目焕发生机！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

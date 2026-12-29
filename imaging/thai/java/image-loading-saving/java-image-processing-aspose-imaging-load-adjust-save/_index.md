@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพ Java ด้วย Aspose.Imaging: การโหลดและปรับปรุงภาพ
 
 ## การแนะนำ
@@ -218,11 +213,3 @@ rasterImage.save(outputDir, tiffOptions);
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางสู่การประมวลผลภาพ Java ของคุณด้วย Aspose.Imaging และปลดล็อคความเป็นไปได้ใหม่ๆ ในการจัดการภาพดิจิทัล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

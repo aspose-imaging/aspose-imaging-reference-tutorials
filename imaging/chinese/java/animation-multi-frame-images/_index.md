@@ -76,10 +76,6 @@ url: /zh/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建多页 TIFF 和动画 GIF Java – Aspose.Imaging 动画教程
 
 如果您想要 **create animated GIF Java** 项目——或需要 **create multi page tiff** 文件用于报告、归档或批量图像处理——本指南将为您提供帮助。我们将逐步讲解关键概念，说明为何 Aspose.Imaging 是 Java 动画和多帧图像处理的首选库，并为您指向实战教程，演示从 GIF 帧控制到多页 TIFF 创建的全部内容。
@@ -146,13 +142,13 @@ public class CreateMultiPageTiff {
 5. **Save** 将动画保存到磁盘或输出流。
 
 ## 其他资源
-- [使用 Aspose.Imaging 的 Java 高级 GIF 编辑：帧和循环控制]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [使用 Aspose.Imaging 在 Java 中将 TIFF 转换为 BMP 帧]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [使用 Aspose.Imaging for Java 从帧创建动画 GIF（教程）]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [使用 Aspose.Imaging 在 Java 中创建动画 PNG：综合指南]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [使用 Aspose.Imaging for Java 创建多页 TIFF：完整指南]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [使用 Aspose.Imaging 在 Java 中创建动画 PNG：开发者指南]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [使用 Aspose.Imaging 在 Java 中高效处理多帧 TIFF]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [使用 Aspose.Imaging 的 Java 高级 GIF 编辑：帧和循环控制](./gif-manipulation-java-aspose-imaging-guide/)
+- [使用 Aspose.Imaging 在 Java 中将 TIFF 转换为 BMP 帧](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [使用 Aspose.Imaging for Java 从帧创建动画 GIF（教程）](./create-gif-from-frames-aspose-imaging-java/)
+- [使用 Aspose.Imaging 在 Java 中创建动画 PNG：综合指南](./aspose-imaging-java-animated-png-guide/)
+- [使用 Aspose.Imaging for Java 创建多页 TIFF：完整指南](./create-multi-page-tiff-aspose-imaging-java/)
+- [使用 Aspose.Imaging 在 Java 中创建动画 PNG：开发者指南](./create-animated-png-aspose-imaging-java-guide/)
+- [使用 Aspose.Imaging 在 Java 中高效处理多帧 TIFF](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Aspose.Imaging for Java 文档](https://docs.aspose.com/imaging/java/)
 - [Aspose.Imaging for Java API 参考](https://reference.aspose.com/imaging/java/)
 - [下载 Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/)
@@ -194,12 +190,3 @@ A: 支持，您可以保存到 `OutputStream`，以避免将整个文件加载�
 - [使用 Aspose.Imaging for Java 将多页 TIFF 转换为 BMP](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [使用 Aspose.Imaging for Java 拆分多页 TIFF 帧](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java 多页 TIFF Ccittfax3 压缩 Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

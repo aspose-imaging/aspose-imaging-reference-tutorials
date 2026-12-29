@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar di Java dengan Aspose.Imaging: Menggambar Elips Menggunakan Opsi BMP
 
 ## Perkenalan
@@ -194,11 +189,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fungsi menggambar l
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan memanfaatkan Aspose.Imaging, Anda dapat meningkatkan aplikasi Java Anda dengan fitur manipulasi gambar yang tangguh. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

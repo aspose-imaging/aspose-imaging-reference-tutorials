@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking in Java onder de knie krijgen met Aspose.Imaging
 
 **Ontgrendel de kracht van Aspose.Imaging om verschillende afbeeldingsformaten te laden en identificeren met behulp van Java**
@@ -190,11 +185,3 @@ Voor meer informatie en hulpmiddelen kunt u de [Aspose.Imaging-documentatie](htt
    - Bezoek de [Aspose.Imaging GitHub-repository](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) voor uitgebreide codevoorbeelden en use cases.
 
 Verdiep u verder in deze bronnen om uw begrip te verdiepen en uw Java-toepassingen te verbeteren met krachtige beeldverwerkingsmogelijkheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

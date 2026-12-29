@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 제목: Aspose.Imaging Java를 사용하여 다양한 정렬을 가진 문자열 그리기 마스터하기
 
 ## 소개
@@ -207,11 +202,3 @@ image.save();
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14) 
 
 Aspose.Imaging for Java에 대한 이해와 역량을 키우려면 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

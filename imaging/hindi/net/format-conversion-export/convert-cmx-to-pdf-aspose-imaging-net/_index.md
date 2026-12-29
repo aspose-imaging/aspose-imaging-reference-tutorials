@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके CMX को PDF में कैसे बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -178,11 +173,3 @@ Aspose.Imaging के साथ काम करते समय, प्रद�
 - **सहायता**: [एस्पोज इमेजिंग फोरम](https://forum.aspose.com/c/imaging/14) 
 
 इस गाइड का पालन करके, आप आसानी से CMX से PDF रूपांतरण करने के लिए सुसज्जित हो जाएंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

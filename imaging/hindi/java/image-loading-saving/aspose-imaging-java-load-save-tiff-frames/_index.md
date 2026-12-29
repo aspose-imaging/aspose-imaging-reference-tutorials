@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java में महारत हासिल करना: TIFF फ़्रेम लोड करना, कॉपी करना और सेव करना
 
 ## परिचय
@@ -212,11 +207,3 @@ Aspose.Imaging के साथ TIFF छवियों में हेरफ�
 - **मुफ्त परीक्षण**: सुविधाओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें [Aspose की वेबसाइट](https://releases.aspose.com/imaging/java/)
 - **अस्थायी लाइसेंस**: विस्तारित मूल्यांकन के लिए अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

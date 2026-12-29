@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et enregistrer une image BigTIFF avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -193,11 +188,3 @@ Pour améliorer encore vos capacités, explorez les fonctionnalités supplément
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 Explorez ces ressources pour approfondir votre compréhension d'Aspose.Imaging pour Java, en vous assurant d'être équipé pour gérer tous les besoins de traitement d'images BigTIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak łączyć obrazy za pomocą Aspose.Imaging Java: samouczek krok po kroku
 
 ## Wstęp
@@ -180,11 +175,3 @@ Gotowy do rozpoczęcia wdrażania? Zanurz się w świecie przetwarzania obrazu z
 - **Wsparcie:** https://forum.aspose.com/c/imaging/14
 
 Zacznij eksperymentować z Aspose.Imaging for Java już dziś i odkryj nowe możliwości przetwarzania obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

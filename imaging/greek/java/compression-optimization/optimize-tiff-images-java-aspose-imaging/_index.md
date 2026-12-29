@@ -14,11 +14,6 @@ url: /el/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Αλλάξετε το Μέγεθος των Εικόνων TIFF Αποτελεσματικά σε Java με το Aspose.Imaging
 
 ## Εισαγωγή
@@ -217,14 +212,6 @@ A: Επισκεφθείτε το [Aspose.Imaging Forum](https://forum.aspose.com
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 Με αυτόν τον οδηγό, είστε έτοιμοι να φορτώνετε, να αλλάζετε το μέγεθος και να αποθηκεύετε εικόνες TIFF αποδοτικά σε Java ενώ διατηρείτε τη χρήση μνήμης υπό έλεγχο. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

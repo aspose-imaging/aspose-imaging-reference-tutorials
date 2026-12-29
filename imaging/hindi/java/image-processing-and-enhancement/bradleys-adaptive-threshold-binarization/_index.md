@@ -9,12 +9,6 @@ url: /hi/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ इमेज को बाइनराइज़ कैसे करें
 
 इमेज डिजिटल दुनिया में एक महत्वपूर्ण भूमिका निभाती हैं, चाहे वह वेबसाइटों पर हों, दस्तावेज़ों में, या विभिन्न अनुप्रयोगों का हिस्सा हों। यदि आप **how to binarize image** को प्रभावी ढंग से करने के बारे में सोच रहे हैं, विशेष रूप से DICOM जैसे मेडिकल फ़ॉर्मेट्स के लिए, तो आप सही जगह पर आए हैं। इमेज बाइनराइज़ेशन एक चित्र को काली‑और‑सफ़ेद प्रतिनिधित्व में बदलकर सरल बनाता है, जो डाउनस्ट्रीम विश्लेषण, OCR, या स्टोरेज ऑप्टिमाइज़ेशन के लिए आदर्श है। इस ट्यूटोरियल में हम Aspose.Imaging for Java के Bradley’s Adaptive Threshold Binarization का उपयोग करके पूरी प्रक्रिया को समझेंगे।
@@ -126,11 +120,3 @@ image.save(outputFile, new com.aspose.imaging.imageoptions.BmpOptions());
 **अंतिम अपडेट:** 2026-01-09  
 **परीक्षित संस्करण:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod obrázků TIFF RGB do CMYK pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -143,11 +138,3 @@ Naučili jste se, jak převádět obrázky TIFF RGB do CMYK pomocí knihovny Asp
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu budete dobře vybaveni k zvládnutí převodu barevného prostoru obrázků pomocí Aspose.Imaging pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

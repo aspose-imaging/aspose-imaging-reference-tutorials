@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل نطاق صفحات DJVU إلى صور منفصلة في Aspose.Imaging لـ .NET
 
 إذا كنت تبحث عن مكتبة .NET فعّالة لتحويل الصور ومعالجتها، فإن Aspose.Imaging for .NET هو الخيار الأمثل. في هذا البرنامج التعليمي، سنرشدك خلال عملية تحويل مجموعة من صفحات DJVU إلى صور منفصلة باستخدام Aspose.Imaging. ستجد تعليمات خطوة بخطوة ومقاطع برمجية لمساعدتك في إنجاز هذه المهمة.
@@ -116,11 +110,3 @@ A4: يدعم Aspose.Imaging for .NET مجموعة واسعة من تنسيقات
 ### س5: هل يمكنني الحصول على الدعم والمساعدة إذا واجهت مشاكل؟
 
 ج5: نعم، يمكنك طلب المساعدة والتواصل مع المجتمع على [منتدى Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

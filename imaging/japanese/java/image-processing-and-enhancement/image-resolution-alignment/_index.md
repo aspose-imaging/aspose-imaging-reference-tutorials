@@ -9,12 +9,6 @@ url: /ja/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 画像解像度 – Aspose.Imaging for Java によるマスター画像解像度の整合
 
 デジタル画像の絶えず進化する領域において、**java image resolution** の整合は、鮮明な印刷と完璧な画面表示を実現するための重要なステップです。写真、スキャンした文書、ベクターアートワークを扱う場合でも、水平と垂直の DPI 値が一致していることを確認することで、歪みを防ぎ、一貫した品質が保証されます。Aspose.Imaging for Java は、画像 DPI を整合、検証、変更するためのシンプルな API を提供します。このチュートリアルでは、前提条件から完全な実行可能コード例まで、必要なすべてを順に説明しますので、数分で java image resolution の取り扱いをマスターできます。
@@ -138,11 +132,3 @@ A5: Aspose.Imaging for Java は幅広い画像フォーマットとサイズに�
 **最終更新日:** 2026-01-14  
 **テスト環境:** Aspose.Imaging for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /tr/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-c
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java ile Görüntü Dönüştürmeyi Ustalıkla Öğrenin: Görüntüleri AdobeDeflate Sıkıştırmasıyla TIFF'e Dönüştürme
 
 Modern dijital iş akışlarında, görüntüleri TIFF'e dönüştürürken **how to apply deflate** sıkıştırmasını uygulamak sık bir gereksinimdir. Tıbbi taramaları arşivliyor, baskıya hazır grafikler hazırlıyor ya da ağ üzerinden büyük fotoğraf partileri gönderiyor olun, TIFF ve AdobeDeflate birleşimi size daha küçük bir alan ayak iziyle kayıpsız kalite sunar. Bu öğretici, Aspose.Imaging for Java'yı kurmaktan bir raster görüntüyü yüklemeye, TIFF seçeneklerini yapılandırmaya ve nihayet sıkıştırılmış dosyayı kaydetmeye kadar tüm süreci adım adım gösterir.
@@ -229,10 +225,3 @@ Bu bağlantıları keşfederek bilginizi derinleştirin ve Aspose.Imaging for Ja
 - [Java ile Çok Sayfalı TIFF ve Animasyonlu GIF Oluşturmayı Öğrenin – Aspose.Imaging Animasyon Öğreticileri](/imaging/java/animation-multi-frame-images/)
 - [aspose imaging java – TIFF'i BMP Çerçevelerine Dönüştürme](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Aspose.Imaging Java ile TIFF'i GraphicsPath'e Dönüştürme](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

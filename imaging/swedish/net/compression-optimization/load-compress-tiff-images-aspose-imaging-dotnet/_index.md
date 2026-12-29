@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och komprimerar TIFF-bilder med Aspose.Imaging .NET: En omfattande guide
 
 ## Introduktion
@@ -166,11 +161,3 @@ A5: Ja, Aspose.Imaging stöder ett brett utbud av format, inklusive JPEG, PNG, B
 - **Gratis provperiod**Testa funktioner genom att ladda ner från [Utgåvor](https://releases.aspose.com/imaging/net/).
 - **Tillfällig licens**Ansök om en tillfällig licens på [Aspose-licensiering](https://purchase.aspose.com/temporary-license/).
 - **Stöd och gemenskap**Delta i diskussioner eller sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

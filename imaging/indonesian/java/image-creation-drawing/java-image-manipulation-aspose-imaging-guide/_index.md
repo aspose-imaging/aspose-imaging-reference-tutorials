@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar Java dengan Aspose.Imaging: Panduan Lengkap
 
 ## Perkenalan
@@ -246,11 +241,3 @@ A5: Anda dapat menggunakan `setTransparentColor()` metode, menentukan warna yang
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/imaging/14)
 
 Kami harap panduan ini bermanfaat bagi Anda dalam perjalanan Anda memanipulasi gambar Java menggunakan Aspose.Imaging. Jika Anda memiliki pertanyaan, jangan ragu untuk menghubungi kami melalui forum dukungan atau memeriksa dokumentasi untuk informasi yang lebih terperinci. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

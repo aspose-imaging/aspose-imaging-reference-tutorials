@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahieren von EXIF-Tags aus JPEG-Bildern mit Aspose.Imaging .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -184,11 +179,3 @@ Sie beherrschen nun das Laden von JPEG-Bildern und das Extrahieren ihrer EXIF-Ta
 - [Kostenloser Testdownload](https://releases.aspose.com/imaging/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

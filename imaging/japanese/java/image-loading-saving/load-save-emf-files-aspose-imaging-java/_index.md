@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して拡張メタファイル (EMF) を読み込み、保存する方法
 
 ## 導入
@@ -199,11 +194,3 @@ EMF はベクター グラフィックスにスケーラビリティと高品質
 - **サポート**議論に参加する [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
 
 これらのリソースを活用することで、Aspose.Imaging for Java を使った画像処理をより深く理解できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

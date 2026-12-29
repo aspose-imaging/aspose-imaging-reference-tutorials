@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildtransparenz meistern: Implementieren von Aspose.Imaging Java zur Anzeige der PNG-Deckkraft
 
 ## Einführung
@@ -180,11 +175,3 @@ Bereit für weitere Erkundungen? Versuchen Sie die Implementierung dieser Lösun
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und stellen Sie Fragen zum [Aspose-Forum](https://forum.aspose.com/c/imaging/14).
 
 Mit diesem umfassenden Leitfaden sind Sie nun bereit, Bildtransparenz in Java mit Aspose.Imaging zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

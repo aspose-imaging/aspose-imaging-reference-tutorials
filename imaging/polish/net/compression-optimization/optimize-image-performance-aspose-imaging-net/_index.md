@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja wydajności obrazu w .NET z Aspose.Imaging: ładowanie i dostosowywanie kontrastu
 
 ## Wstęp
@@ -173,11 +168,3 @@ Aby uzyskać dalsze informacje, rozważ zanurzenie się w bardziej zaawansowanyc
 - **Forum wsparcia**: [Wsparcie Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Zrób kolejny krok, wdrażając te optymalizacje w swoich projektach .NET i przekonaj się, jak Aspose.Imaging może usprawnić zadania związane z przetwarzaniem obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

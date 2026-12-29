@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildkonvertering och optimering
-
 
 # Introduktion
 
@@ -94,11 +87,3 @@ Bemästra konsten att spara rasterbilder med Aspose.Imaging för Java. Lär dig 
 Lär dig hur du konverterar rasterbilder till TIFF-format i Java med hjälp av Aspose.Imaging för Java. En omfattande guide för bildmanipulation.
 ### [TIFF-bildrutedelning](./tiff-image-frame-splitting/)
 Lär dig hur du delar TIFF-bildramar med Aspose.Imaging för Java. Steg-för-steg-guide med förkunskapskrav, kodexempel och vanliga frågor för utvecklare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

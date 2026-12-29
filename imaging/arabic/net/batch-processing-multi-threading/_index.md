@@ -8,11 +8,6 @@ url: /ar/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ تعدد الخيوط في Aspose.Imaging على .NET: معالجة الدُفعات ودروس تعدد الخيوط
 
 في هذا الدليل، ستكتشف **كيفية تنفيذ تعدد الخيوط في Aspose.Imaging على .NET** لتتمكن من تسريع سير عمل معالجة الصور على دفعات، تقليل الضغط على الذاكرة، والاستفادة القصوى من المعالجات الحديثة متعددة النوى. سنستعرض المفاهيم الأساسية، نوضح لك لماذا معالجة الصور متعددة الخيوط مهمة، ونوجهك إلى دروس جاهزة للاستخدام تُظهر التقنية في مشاريع حقيقية.
@@ -73,11 +68,3 @@ weight: 14
 **آخر تحديث:** 2026-02-12  
 **تم الاختبار مع:** Aspose.Imaging 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

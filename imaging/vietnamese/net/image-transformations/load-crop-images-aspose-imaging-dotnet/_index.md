@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và cắt ảnh hiệu quả với Aspose.Imaging cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ Bạn đã học cách tải, lưu trữ đệm, cắt và lưu hình ảnh bằ
 - **Diễn đàn hỗ trợ:** https://forum.aspose.com/c/imaging/14
 
 Hãy bắt đầu tích hợp các kỹ thuật xử lý hình ảnh này vào dự án của bạn ngay hôm nay và xem sự khác biệt về hiệu suất và hiệu quả!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

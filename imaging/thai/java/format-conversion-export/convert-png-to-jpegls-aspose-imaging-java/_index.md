@@ -13,11 +13,6 @@ url: /th/java/format-conversion-export/convert-png-to-jpegls-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ชื่อเรื่อง: เชี่ยวชาญการแปลงภาพด้วย Aspose Imaging Java: การแปลง PNG เป็น JPEG-LS
 
 ## บทนำ
@@ -242,11 +237,3 @@ finally {
 **อัปเดตล่าสุด:** 2026-04-05  
 **ทดสอบกับ:** Aspose Imaging 25.5 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

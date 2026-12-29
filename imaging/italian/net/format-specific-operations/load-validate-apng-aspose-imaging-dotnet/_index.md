@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Caricare e convalidare APNG con Aspose.Imaging in .NET: guida per sviluppatori
 
 ## Introduzione
@@ -205,11 +200,3 @@ Sì, integra Aspose.Imaging nei tuoi script di build per convalidare automaticam
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguendo questa guida, avrai acquisito le competenze per gestire efficacemente le immagini APNG nelle tue applicazioni .NET utilizzando Aspose.Imaging. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

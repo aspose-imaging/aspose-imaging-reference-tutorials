@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet kiegyenesíteni a képeket az Aspose.Imaging használatával Java-ban
 
 ## Bevezetés
@@ -185,11 +180,3 @@ A: Miután megvásárolt vagy ideiglenes licencet kapott, konfigurálja az alkal
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Reméljük, hogy ez az útmutató segít hatékonyan megvalósítani a kiegyenesítési funkciókat Java-alkalmazásaidban az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

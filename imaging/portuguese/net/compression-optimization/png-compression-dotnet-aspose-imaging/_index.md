@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otimize o tamanho do arquivo PNG no .NET usando Aspose.Imaging
 
 ## Introdução
@@ -157,11 +152,3 @@ A5: Embora seja altamente versátil, revise sempre o [documentação](https://re
 - **Teste grátis**: Teste o Aspose.Imaging sem limitações baixando um [Teste grátis](https://releases.aspose.com/imaging/net/).
 - **Licença Temporária**: Obtenha uma licença temporária para avaliação estendida de [Licenças Temporárias](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Entre em contato com a comunidade ou procure ajuda em [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bradley'nin Uyarlamalı Eşiğini Kullanarak DICOM Görüntülerini Aspose.Imaging .NET ile İkili Hale Getirme
 
 ## giriiş
@@ -170,11 +165,3 @@ A5: Etkili olsa da, yerel kontrast değişimlerinin belirgin olduğu görüntül
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET ile yolculuğunuza başlayın ve tıbbi görüntülemede yeni yeteneklerin kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

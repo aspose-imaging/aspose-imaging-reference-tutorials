@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Speichern Sie TIFF-Stream-Daten mit Aspose.Imaging in .NET
 
 ## Einführung
@@ -151,11 +146,3 @@ Nutzen Sie gepufferte Streams und stellen Sie eine ordnungsgemäße Verteilung d
 - **Unterstützung:** [Aspose Forum-Support](https://forum.aspose.com/c/imaging/14)
 
 Dieser Leitfaden soll Ihnen helfen, das volle Potenzial von Aspose.Imaging für Ihre .NET-Projekte auszuschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,11 +14,6 @@ url: /ru/java/compression-optimization/aspose-imaging-java-rle4-compression-bmp-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging Java: Реализация сжатия RLE4 для BMP‑изображений
 
 ## Введение
@@ -180,11 +175,3 @@ image.save("YOUR_OUTPUT_DIRECTORY\\output.bmp", options);
 **Последнее обновление:** 2026-03-18  
 **Тестировано с:** Aspose.Imaging 25.5 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

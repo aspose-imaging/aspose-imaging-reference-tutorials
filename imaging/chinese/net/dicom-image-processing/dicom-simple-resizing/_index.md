@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 调整 DICOM 图像大小
 
 在不断发展的医学成像领域，处理 DICOM（医学数字成像和通信）文件的灵活性和精确度至关重要。Aspose.Imaging for .NET 是一款强大的解决方案，提供一套全面的医学图像处理工具。在本教程中，我们将探索使用 Aspose.Imaging for .NET 调整 DICOM 图像大小的简单流程。 
@@ -122,11 +116,3 @@ A3：不，一旦您使用 Aspose.Imaging 调整了 DICOM 图像的大小，生�
 ### Q5：在哪里可以找到更多 Aspose.Imaging for .NET 教程？
 
 A5：您可以探索   [Aspose.Imaging for .NET 文档](https://reference.aspose.com/imaging/net/) 提供各种教程和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

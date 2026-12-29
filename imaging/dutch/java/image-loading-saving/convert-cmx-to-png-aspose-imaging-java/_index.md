@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Aspose.Imaging Java onder de knie krijgen: CMX-bestanden naar PNG converteren
 
 ## Invoering
@@ -221,11 +216,3 @@ A: Maak gebruik van batchverwerking en optimaliseer de geheugeninstellingen om g
 - **Steun**: Doe mee aan de discussie over de uitdagingen op het gebied van beeldverwerking in [Aspose Forums](https://forum.aspose.com/c/imaging/14)
 
 Begin vol vertrouwen aan je volgende project, wetende dat je de tools en kennis hebt om CMX-bestanden naadloos te converteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

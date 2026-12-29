@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cắt ảnh WMF bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời cho mục đích đánh giá tại [Mua Aspose](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn sẽ được trang bị để xử lý hình ảnh WMF hiệu quả trong các ứng dụng .NET của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

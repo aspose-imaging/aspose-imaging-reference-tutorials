@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar di Java dengan Aspose.Imaging: Memuat dan Menyimpan Frame TIFF sebagai JPEG
 
 ### Perkenalan
@@ -255,11 +250,3 @@ Jelajahi lebih banyak fitur Aspose.Imaging dengan menyelami [dokumentasi](https:
 - **Unduh:** Dapatkan versi terbaru dari [Rilis Aspose.Imaging](https://releases.aspose.com/imaging/java/).
 - **Pembelian dan Uji Coba:** Akses opsi pembelian atau mulai dengan uji coba gratis di [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) Dan [Uji Coba Gratis](https://releases.aspose.com/imaging/java/).
 - **Mendukung:** Untuk pertanyaan, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan rajzoljunk ellipsziseket képekre az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -164,11 +159,3 @@ A következő lépések magukban foglalhatják a funkció integrálását egy na
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Próbáld ki ezeket a technikákat a következő projektedben, és nézd meg, hogyan javíthatja az Aspose.Imaging for .NET a képfeldolgozási képességeidet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

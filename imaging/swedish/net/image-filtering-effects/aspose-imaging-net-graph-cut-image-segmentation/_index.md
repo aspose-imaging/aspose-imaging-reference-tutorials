@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Segmentation with Aspose.Imaging .NET: En omfattande guide till automatisk maskering av grafklipp
 
 ## Introduktion
@@ -179,11 +174,3 @@ Nästa steg? Experimentera med olika konfigurationer eller integrera den här fu
 - **Ladda ner**Få tillgång till de senaste utgåvorna via [Aspose-utgåvor](https://releases.aspose.com/imaging/net/).
 - **Köp och gratis provperiod**Överväg att prova eller köpa via den officiella [Aspose köpsida](https://purchase.aspose.com/buy) och [Gratis provperioder](https://releases.aspose.com/imaging/net/).
 - **Stöd**För eventuella frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

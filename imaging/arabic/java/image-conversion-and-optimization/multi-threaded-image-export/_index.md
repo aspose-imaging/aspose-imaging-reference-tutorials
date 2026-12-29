@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الصور متعددة الخيوط باستخدام Aspose.Imaging لـ Java
 
 في عالم تطوير البرمجيات، يُعد التعامل مع الصور أمرًا شائعًا. سواءً كنت تُنشئ تطبيقات لمعالجة الصور أو تحتاج فقط إلى تعديلها، فإن امتلاك الأدوات المناسبة أمرٌ بالغ الأهمية. Aspose.Imaging for Java هي مكتبة فعّالة تُمكّن المطورين من العمل مع الصور بكفاءة وفعالية. في هذا الدليل المُفصّل، سنشرح لك عملية تصدير الصور متعددة الخيوط باستخدام Aspose.Imaging for Java.
@@ -126,11 +120,3 @@ A2: يمكنك الحصول على ترخيص مؤقت لـ Aspose.Imaging for J
 ### 5. هل يمكنني تجربة Aspose.Imaging لـJava مجانًا؟
 
 ج5: نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Imaging for Java من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 创建 WMF 图像
 
 您是否想使用 Java 应用程序创建 WMF（Windows 图元文件）图像？Aspose.Imaging for Java 是一款功能强大的工具，可让您轻松生成 WMF 图像。在本分步指南中，我们将引导您完成使用 Aspose.Imaging for Java 创建 WMF 图元文件图像的过程。 
@@ -208,11 +202,3 @@ A4：是的，Aspose.Imaging for Java 为企业和开发者提供商业许可证
 ### Q5：在哪里可以获得有关 Aspose.Imaging for Java 的支持或询问有关它的问题？
 
 A5：您可以在以下位置找到支持并参与 Aspose 社区 [Aspose.Imaging 论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

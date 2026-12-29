@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη κεφαλίδας BMP με Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -107,11 +101,3 @@ A4: Το Aspose.Imaging υποστηρίζει διάφορες μορφές ε�
 ### Ε5: Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Imaging;
 
 A5: Μπορείτε να λάβετε μια προσωρινή άδεια χρήσης για σκοπούς δοκιμών και ανάπτυξης από [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF képek betöltése és mentése az Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet hatékonyan betölten
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ez az oktatóanyag felvértezi Önt azzal a tudással, amellyel hatékonyan megvalósíthatja a TIFF képfeldolgozást Java alkalmazásaiban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

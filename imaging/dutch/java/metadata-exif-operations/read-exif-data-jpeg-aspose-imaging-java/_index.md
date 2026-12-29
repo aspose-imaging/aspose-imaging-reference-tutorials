@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EXIF-gegevens uit JPEG-afbeeldingen lezen met Aspose.Imaging voor Java
 
 ## Invoering
@@ -147,11 +142,3 @@ In deze tutorial heb je geleerd hoe je Aspose.Imaging voor Java kunt gebruiken o
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, kunt u op efficiënte wijze EXIF-gegevens lezen in uw Java-toepassingen met behulp van Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

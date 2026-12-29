@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Imaging Java ให้เชี่ยวชาญ: การออกใบอนุญาตและการใช้งานแบบมีการวัดปริมาณ
 
 ## การแนะนำ
@@ -209,11 +204,3 @@ public class CheckConsumptionAfterProcessing {
 - **สั่งซื้อและทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [หน้าจัดซื้อ Aspose](https://purchase-aspose.com/buy).
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณก็พร้อมที่จะนำระบบการออกใบอนุญาตแบบมิเตอร์ของ Aspose.Imaging ไปใช้กับแอปพลิเคชัน Java ของคุณอย่างมีประสิทธิภาพแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

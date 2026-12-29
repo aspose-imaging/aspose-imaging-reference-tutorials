@@ -16,12 +16,6 @@ url: /de/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild auf ein Rechteck zuschneidet mit Aspose.Imaging für Java
 
 In der heutigen schnelllebigen digitalen Welt ist das Wissen, **wie man ein Bild zuschneidet** schnell und zuverlässig, eine Kernanforderung für jeden Java‑basierten Bild‑Workflow. Egal, ob Sie benutzer‑hochgeladene Fotos für einen Web‑Service zuschneiden, konsistente Thumbnails für einen E‑Commerce‑Katalog erzeugen oder Assets für eine Marketing‑Kampagne vorbereiten, Aspose.Imaging für Java bietet eine saubere, hochperformante API, um die Aufgabe zu erledigen. In diesem Tutorial führen wir Sie durch das Zuschneiden eines Rechtecks aus einem Bild und das Erweitern einer Bild‑Canvas – perfekt für alle, die Java‑Bildverarbeitungstechniken meistern möchten.
@@ -137,11 +131,3 @@ Sie haben nun gelernt, **wie man ein Bild zuschneidet** auf ein Rechteck und sog
 **Zuletzt aktualisiert:** 2026-05-03  
 **Getestet mit:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging के साथ छवि लोडिंग और आकार बदलने को कैसे लागू करें
 
 ## परिचय
@@ -179,11 +174,3 @@ A5: बिल्कुल। इसे अन्य पुस्तकालय�
 - **सहायता**: [सामुदायिक मंच](https://forum.aspose.com/c/imaging/14)
 
 इस व्यापक गाइड के साथ, अब आप Aspose.Imaging का उपयोग करके जावा में छवि लोड करने और उसका आकार बदलने में महारत हासिल करने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

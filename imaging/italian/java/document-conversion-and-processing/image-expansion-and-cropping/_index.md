@@ -38,12 +38,6 @@ url: /it/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Libreria di Manipolazione Immagini Java – Espandi e Ritaglia Immagini con Aspose.Imaging
 
 Manipolare le immagini è una necessità quotidiana per sviluppatori web, designer e chiunque lavori con i media digitali. In questo tutorial imparerai **come espandere le immagini** e poi ritagliarle in modo efficiente con Aspose.Imaging per Java, una delle principali **image manipulation library java**. Seguiremo l’intero flusso di lavoro — dal caricamento dell’immagine sorgente alla memorizzazione nella cache, alla definizione di un rettangolo di ritaglio e infine al salvataggio del risultato ritagliato.
@@ -160,17 +154,8 @@ Esplora ulteriormente sperimentando altre trasformazioni come rotazione, waterma
 **Testato con:** Aspose.Imaging per Java 24.11  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Elaborazione Immagini Java con Aspose.Imaging: Carica, Cache e Ritaglia](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Master Image Processing con Aspose.Imaging per Java: Carica, Salva & Rimuovi Sfondo](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Elaborazione Immagini Parallelamente in Java con Aspose.Imaging: Multithreading & Gestione Batch](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

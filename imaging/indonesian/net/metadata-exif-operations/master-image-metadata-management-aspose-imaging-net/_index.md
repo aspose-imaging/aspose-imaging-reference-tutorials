@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Metadata Gambar dengan Aspose.Imaging .NET untuk File DICOM
 
 ## Perkenalan
@@ -198,11 +193,3 @@ Langkah selanjutnya termasuk mengintegrasikan solusi ini ke dalam proyek yang le
 - **Mendukung:** [Forum Komunitas](https://forum.aspose.com/c/imaging/14)
 
 Kami harap panduan ini memberdayakan Anda untuk mengelola metadata gambar dengan percaya diri menggunakan Aspose.Imaging untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

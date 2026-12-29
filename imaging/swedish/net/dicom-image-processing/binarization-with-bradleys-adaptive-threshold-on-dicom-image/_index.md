@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binärisering med Bradleys adaptiva tröskelvärde på DICOM-bild i Aspose.Imaging för .NET
 
 Vill du tillämpa Bradleys adaptiva tröskelvärde på en DICOM-bild med hjälp av Aspose.Imaging för .NET? I den här omfattande handledningen kommer vi att guida dig genom processen steg för steg. I slutet av guiden kommer du att kunna utföra binarisering på DICOM-bilder effektivt. Vi kommer att täcka allt från förutsättningar till att importera namnrymder och dela upp varje exempel i flera steg.
@@ -32,7 +26,6 @@ Förbered DICOM-bilden som du vill binärisera. Du bör ha sökvägen till DICOM
 ## Importera namnrymder
 
 det här avsnittet importerar vi de namnrymder som behövs för att fungera med Aspose.Imaging för .NET. Det här steget är viktigt för att göra alla funktioner tillgängliga för din kod.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Ja, du kan få tillgång till en gratis testversion [här](https://releases.
 ### F5: Hur kan jag få support för Aspose.Imaging för .NET?
 
 A5: Du kan gå med i Aspose-communityn och få stöd från andra utvecklare på [Aspose-forumet](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

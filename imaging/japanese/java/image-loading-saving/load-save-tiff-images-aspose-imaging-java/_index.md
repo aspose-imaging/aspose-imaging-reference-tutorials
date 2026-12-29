@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用して TIFF 画像を読み込み、保存する方法
 
 ## 導入
@@ -174,11 +169,3 @@ JPEG RGB 圧縮による TIFF イメージの読み込みと保存が有益と�
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このチュートリアルでは、JavaアプリケーションでTIFF画像処理を効率的に実装するための知識を習得できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

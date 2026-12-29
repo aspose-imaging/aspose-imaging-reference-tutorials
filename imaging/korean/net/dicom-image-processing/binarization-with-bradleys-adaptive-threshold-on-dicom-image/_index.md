@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET에서 DICOM 이미지에 대한 Bradley의 적응 임계값을 사용한 이진화
 
 Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 Bradley의 적응형 임계값을 적용하고 싶으신가요? 이 포괄적인 튜토리얼에서는 단계별로 과정을 안내해 드립니다. 이 가이드를 마치면 DICOM 이미지에 대한 이진화를 효율적으로 수행할 수 있게 될 것입니다. 사전 요구 사항부터 네임스페이스 가져오기, 그리고 각 예제를 여러 단계로 나누는 것까지 모든 것을 다룹니다.
@@ -32,7 +26,6 @@ Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 Bradley의 적응형 
 ## 네임스페이스 가져오기
 
 이 섹션에서는 Aspose.Imaging for .NET을 사용하는 데 필요한 네임스페이스를 가져옵니다. 이 단계는 코드에서 모든 기능을 사용할 수 있도록 하는 데 필수적입니다.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: 네, 무료 체험판을 이용하실 수 있습니다. [여기](https://rel
 ### 질문 5: Aspose.Imaging for .NET에 대한 지원을 받으려면 어떻게 해야 하나요?
 
 A5: Aspose 커뮤니티에 가입하면 다른 개발자로부터 지원을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

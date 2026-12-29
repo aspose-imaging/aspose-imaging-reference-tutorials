@@ -84,10 +84,6 @@ url: /de/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein GIF aus Einzelbildern mit Aspose.Imaging für Java erstellt
 
 ## Einführung
@@ -265,11 +261,3 @@ Durch das Beherrschen der obigen Schritte können Sie nun **gif aus Einzelbilder
 - [Wie man animierte GIFs mit Aspose.Imaging Java erstellt: Frame‑ und Schleifensteuerung](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [PNG in Java laden, animierte PNGs mit Aspose.Imaging erstellen](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [Wie man Multi‑Page‑TIFF mit Aspose.Imaging für Java erstellt – Ein vollständiger Leitfaden](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

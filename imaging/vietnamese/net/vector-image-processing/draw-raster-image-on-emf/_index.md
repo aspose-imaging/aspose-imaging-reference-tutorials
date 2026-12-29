@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ hình ảnh Raster trên EMF với Aspose.Imaging cho .NET
-
 
 ## Giới thiệu
 
@@ -129,12 +122,3 @@ Có, bạn có thể vẽ đồ họa vector và hình dạng ngoài hình ảnh
 ### 5. Tôi có thể nhận hỗ trợ cho Aspose.Imaging ở đâu?
 
 Để được hỗ trợ và trợ giúp, bạn có thể truy cập diễn đàn Aspose.Imaging [đây](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

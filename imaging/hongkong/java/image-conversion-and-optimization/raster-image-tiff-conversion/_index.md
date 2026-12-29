@@ -9,12 +9,6 @@ url: /zh-hant/java/image-conversion-and-optimization/raster-image-tiff-conversio
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Imaging 從光柵檔案建立 TIFF 圖像
 
 如果您需要在 Java 應用程式中 **建立 TIFF 圖像** 檔案，Aspose.Imaging for Java 可讓此工作變得簡單。本文將逐步說明整個流程——從環境設定、載入光柵圖像、配置 TIFF 選項，到最終將結果儲存為 TIFF 檔案。完成後，您不僅了解如何 **將光柵轉換為 TIFF**，還能微調壓縮、解析度以及其他 TIFF 專屬設定。
@@ -150,11 +144,3 @@ A: 可加入 [Aspose.Imaging 論壇](https://forum.aspose.com/) 取得協助。
 **最後更新：** 2026-01-04  
 **測試環境：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

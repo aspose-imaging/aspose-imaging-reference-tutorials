@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować i narysować obraz rastrowy na płótnie EMF przy użyciu Aspose.Imaging dla Java
 
 ## Wstęp
@@ -194,11 +189,3 @@ Do typowych problemów zalicza się niewłaściwą obsługę usuwania obrazów, 
 - **Wsparcie**: https://forum.aspose.com/c/imaging/14
 
 Mamy nadzieję, że ten przewodnik okaże się pomocny w Twoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

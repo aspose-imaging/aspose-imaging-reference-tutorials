@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 加载和裁剪 WMF 图像：综合指南
 
 ## 介绍
@@ -189,11 +184,3 @@ using (WmfImage image = (WmfImage)Image.Load(dataDir + "File.wmf"))
 - **支持论坛**： [Aspose 成像支持](https://forum.aspose.com/c/imaging/14)
 
 立即踏上 Aspose.Imaging 之旅，释放 .NET 中图像处理的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

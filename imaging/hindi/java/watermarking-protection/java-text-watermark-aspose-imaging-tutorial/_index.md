@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके जावा में एक प्रभावी टेक्स्ट वॉटरमार्क बनाएं
 
 ## परिचय
@@ -246,11 +241,3 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/sample.bmp")) {
 - **मुफ्त परीक्षण**बिना किसी सीमा के सुविधाओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें।
 - **अस्थायी लाइसेंस**: अपने मूल्यांकन अवधि के दौरान पूर्ण पहुँच के लिए एक अस्थायी लाइसेंस प्राप्त करें।
 - **सहायता**: समुदाय में शामिल हों और मदद लें [Aspose फ़ोरम](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

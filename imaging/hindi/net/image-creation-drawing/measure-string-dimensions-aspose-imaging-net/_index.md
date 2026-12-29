@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging के साथ स्ट्रिंग आयाम कैसे मापें
 ## परिचय
 गतिशील UI डिज़ाइन करने, ग्राफ़िक्स बनाने या प्रिंट लेआउट प्रबंधित करने के लिए रेंडर किए जाने पर टेक्स्ट के एक टुकड़े द्वारा घेरे जाने वाले स्थान को मापना महत्वपूर्ण है। यह ट्यूटोरियल आपको अपने अनुप्रयोगों में स्ट्रिंग आयामों को सटीक रूप से मापने के लिए .NET के लिए Aspose.Imaging का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -132,11 +127,3 @@ SizeF size = gr.MeasureString(
 - [मुफ्त परीक्षण](https://releases.aspose.com/imaging/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

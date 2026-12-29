@@ -10,12 +10,6 @@ url: /hu/java/image-processing-and-enhancement/dicom-image-contrast-adjustment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a kontrasztot DICOM képeken az Aspose.Imaging for Java segítségével
 
 A modern orvosi képalkotásban a **kontraszt beállítása** döntő lehet egy egyértelmű diagnózis és egy elmaradt részlet között. Ez az útmutató lépésről lépésre bemutatja, hogyan állítható be a kontraszt DICOM fájlokban az Aspose.Imaging for Java használatával, és megmutatja, hogyan konvertálhatók ezek a DICOM képek BMP formátumba a könnyű megtekintés vagy további feldolgozás érdekében. A végére egy kész‑használatra készen álló kódrészletet kap, amelyet bármely Java projektbe beilleszthet.
@@ -131,11 +125,3 @@ A: Az Aspose.Imaging for Java közösségi fórum átfogó dokumentációt és m
 **Utolsó frissítés:** 2026-01-12  
 **Tesztelt verzió:** Aspose.Imaging for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

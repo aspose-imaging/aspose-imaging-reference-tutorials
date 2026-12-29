@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a manipulação de imagens em .NET com Aspose.Imaging para gráficos avançados
 
 ## Introdução
@@ -152,11 +147,3 @@ Pronto para começar a implementar? Mergulhe no Aspose.Imaging e libere todo o s
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Boa programação com Aspose.Imaging para .NET! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

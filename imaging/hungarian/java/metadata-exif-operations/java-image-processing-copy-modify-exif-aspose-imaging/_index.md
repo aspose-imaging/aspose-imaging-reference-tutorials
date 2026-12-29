@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java képfeldolgozás elsajátítása: EXIF adatok másolása és módosítása az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -208,11 +203,3 @@ Kísérletezz különböző EXIF mezőkkel, és fedezd fel az Aspose.Imaging ál
 - **Ingyenes próbaverzió és ideiglenes licenc**: [Ismerkedés az Aspose-szal](https://releases.aspose.com/imaging/java/)
 
 Kezdje el az útját a Java képfeldolgozás elsajátítása felé még ma az Aspose.Imaging segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen proportioneel aanpassen met Aspose.Imaging voor .NET
 ## Invoering
 Het aanpassen van de grootte van afbeeldingen met behoud van de oorspronkelijke verhoudingen is cruciaal in verschillende toepassingen, zoals weboptimalisatie, het maken van miniaturen of het voorbereiden van afdrukken. Met Aspose.Imaging voor .NET kunt u moeiteloos proportionele afbeeldingsgrootten aanpassen, zodat uw beelden scherp en professioneel blijven.
@@ -129,11 +124,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 - [Gratis proefperiode](https://releases.aspose.com/imaging/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

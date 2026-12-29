@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ändrar storlek på bilder i Java med hjälp av Aspose.Imaging och Lanczos-metoden
 
 ## Introduktion
@@ -190,11 +185,3 @@ Redo att omsätta dina färdigheter i praktiken? Försök att implementera den h
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din bildbehandlingsresa med självförtroende genom att utnyttja Aspose.Imaging för Java och Lanczos kraftfulla resampling-metod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

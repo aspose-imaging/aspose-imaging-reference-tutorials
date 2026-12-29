@@ -28,12 +28,6 @@ Also tables: translate headers and cells.
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te Çizgi Çizimini Ustalıkla Öğrenme
 
 .NET uygulamanızda **create image aspose.imaging** oluşturmak ve çarpıcı, hassas çizgiler eklemek istiyorsanız, Aspose.Imaging for .NET bu konuda size yardımcı olabilecek güçlü bir araçtır. Bu öğreticide, Aspose.Imaging for .NET kullanarak çizgi çizme sürecini adım adım anlatacağız. Bu rehber, gerekli ad alanlarını ayarlamaktan çizgili güzel görüntüler oluşturmaya kadar her şeyi kapsayacak.
@@ -166,14 +160,6 @@ C: Evet, ücretsiz deneme sürümünü [buradan](https://releases.aspose.com/) i
 Aspose.Imaging for .NET ile çizgi çizmek, bu adım‑adım rehberde gösterildiği gibi basit bir süreçtir. Bu adımları izleyerek **create image aspose.imaging** nesneleri oluşturabilir, hassas çizgiler çizebilir ve ihtiyaçlarınıza göre özelleştirebilirsiniz.
 
 Herhangi bir sorunuz varsa veya bir sorunla karşılaşırsanız, [Aspose.Imaging forumunda](https://forum.aspose.com/) yardım alabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

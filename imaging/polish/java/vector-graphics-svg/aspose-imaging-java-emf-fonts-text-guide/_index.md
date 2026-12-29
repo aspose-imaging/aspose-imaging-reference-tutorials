@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po tworzeniu czcionek EMF i tekstu za pomocą Aspose.Imaging dla Java
 
 ## Wstęp
@@ -247,11 +242,3 @@ tym samouczku opisano, jak skonfigurować i używać Aspose.Imaging for Java do 
 - **Wsparcie**: [Forum wsparcia Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Wykorzystując Aspose.Imaging for Java, możesz bezproblemowo zintegrować wysokiej jakości renderowanie czcionek EMF i tekstu ze swoimi aplikacjami, zwiększając zarówno funkcjonalność, jak i atrakcyjność wizualną.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

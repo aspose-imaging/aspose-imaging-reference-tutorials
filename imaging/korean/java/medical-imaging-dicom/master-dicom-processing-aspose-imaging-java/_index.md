@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 활용한 DICOM 이미지 처리 마스터하기
 
 ## 소개
@@ -178,11 +173,3 @@ DICOM 파일과 같은 대용량 데이터 세트를 다룰 때는 성능 최적
 - **지원하다:** 토론에 참여하고 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/imaging/14).
 
 이 가이드를 따라 하면 Aspose.Imaging for Java를 사용하여 DICOM 이미지를 쉽게 처리할 수 있게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

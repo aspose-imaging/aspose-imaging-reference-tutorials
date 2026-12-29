@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε τον χειρισμό εικόνων με το Aspose.Imaging Java: Φόρτωση, περικοπή EMF και μετατροπή σε PNG
 
 ## Εισαγωγή
@@ -212,11 +207,3 @@ rasterizationOptions.setPageSize(metaImage.getSize());
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Αγκαλιάστε τη δύναμη του Aspose.Imaging Java για να βελτιώσετε τις δυνατότητες επεξεργασίας εικόνας σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

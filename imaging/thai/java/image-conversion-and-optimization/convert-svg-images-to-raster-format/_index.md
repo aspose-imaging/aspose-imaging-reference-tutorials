@@ -9,12 +9,6 @@ url: /th/java/image-conversion-and-optimization/convert-svg-images-to-raster-for
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PNG จาก SVG ด้วย Aspose.Imaging สำหรับ Java
 
 ในโลกดิจิทัลวันนี้ การทำงานกับรูปภาพในรูปแบบต่าง ๆ เป็นงานประจำสำหรับนักพัฒนา **หากคุณต้องการสร้าง PNG จาก SVG** Aspose.Imaging สำหรับ Java ทำให้การทำงานรวดเร็ว เชื่อถือได้ และเป็นมิตรต่อโค้ด ในบทเรียนนี้คุณจะได้เรียนรู้วิธี **แปลง SVG เป็น PNG** จัดการตัวเลือกการเรสเตอร์ไลซ์ และรวมกระบวนการนี้เข้าในโปรเจกต์ Java ของคุณ มาดูขั้นตอนทั้งหมดร่วมกัน
@@ -121,11 +115,3 @@ image.save("Your Document Directory" + "ConvertingSVGToRasterImages_out.png", pn
 **Last Updated:** 2025-12-30  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

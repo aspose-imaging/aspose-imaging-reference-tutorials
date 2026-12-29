@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε το Aspose.Imaging Java για φόρτωση και αποθήκευση εικόνων PNG
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ try {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Εφαρμόστε αυτές τις τεχνικές στα έργα Java σας για να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.Imaging για απρόσκοπτη επεξεργασία και χειρισμό εικόνων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

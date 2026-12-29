@@ -55,11 +55,6 @@ url: /ko/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF 내보내기 방법 – Java에서 Aspose.Imaging을 사용해 DjVu 페이지 로드 및 내보내기
 
 ## 소개
@@ -216,15 +211,7 @@ DjVu 페이지를 TIFF로 내보내는 것은 다양한 시나리오에서 유�
 **테스트 환경:** Aspose.Imaging 25.5 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 - [Aspose.Imaging for Java를 사용한 다중 페이지 TIFF 만들기: 완전 가이드](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Aspose.Imaging for Java를 사용한 DjVu를 PDF로 변환 - 단계별 가이드](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [Aspose.Imaging을 사용한 Java에서 DJVU를 BMP로 변환: 단계별 가이드](/imaging/java/format-conversion-export/export-djvu-pages-bmp-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

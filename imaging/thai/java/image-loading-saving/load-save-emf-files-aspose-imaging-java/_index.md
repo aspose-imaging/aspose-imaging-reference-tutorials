@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและบันทึก Enhanced Metafile (EMF) โดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -199,11 +194,3 @@ EMF ช่วยเพิ่มความสามารถในการป�
 - **สนับสนุน**:เข้าร่วมการสนทนาได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมสำหรับการเจาะลึกการประมวลผลภาพด้วย Aspose.Imaging สำหรับ Java สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,11 +40,6 @@ url: /hu/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan tömörítsük a JPEG képeket az Aspose.Imaging for Java segítségével
 
 ## Gyors válaszok
@@ -133,17 +128,8 @@ A: Az ingyenes ideiglenes licenc eltávolítja a kiértékelési korlátokat a t
 **Tesztelve a következővel:** Aspose.Imaging 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [JPEG konvertálása PNG-re az Aspose.Imaging Java segítségével: Fejlesztői útmutató](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [TIFF képek tömörítése Java-ban az Aspose.Imaging segítségével: LZW tömörítési útmutató](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [JPEG2000 képek optimalizálása az Aspose.Imaging for Java segítségével](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 SVG에서 래스터 이미지를 추출하는 방법
 
 ## 소개
@@ -144,11 +139,3 @@ SVG에서 래스터 이미지를 추출하는 것이 유익한 실제 시나리�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/imaging/14)
 
 이 튜토리얼은 Aspose.Imaging for .NET을 효과적으로 사용하는 방법을 안내하고, 이 강력한 라이브러리를 최대한 활용할 수 있도록 설계되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

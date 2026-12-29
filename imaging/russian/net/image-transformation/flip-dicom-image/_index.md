@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Переворачивайте изображения DICOM с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -107,11 +101,3 @@ A4: Да, вы можете получить бесплатную пробную
 
 ### В5: Какие еще функции обработки изображений предлагает Aspose.Imaging for .NET?
 A5: Aspose.Imaging для .NET предоставляет широкий спектр функций, включая изменение размера, обрезку, фильтрацию и многое другое. Вы можете изучить все возможности библиотеки в документации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

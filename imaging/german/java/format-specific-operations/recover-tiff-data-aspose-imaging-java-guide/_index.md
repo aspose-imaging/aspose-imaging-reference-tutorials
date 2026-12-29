@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementierung der Java TIFF-Datenwiederherstellung mit Aspose.Imaging: Ein umfassender Leitfaden
 
 ## Einführung
@@ -239,11 +234,3 @@ Entdecken Sie als Nächstes die erweiterten Funktionen von Aspose.Imaging oder i
 - **Unterstützung**: https://forum.aspose.com/c/imaging/14
 
 Begeben Sie sich noch heute auf die Reise zur Meisterung der TIFF-Bildwiederherstellung mit Aspose.Imaging für Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 掌握 JPEG 基线压缩
 
 ## 介绍
@@ -150,11 +145,3 @@ image.Save(outputFile, new JpegOptions { CompressionType = JpegCompressionMode.B
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 本指南将帮助您掌握使用 Aspose.Imaging for .NET 进行 JPEG 基线压缩的正确方法。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

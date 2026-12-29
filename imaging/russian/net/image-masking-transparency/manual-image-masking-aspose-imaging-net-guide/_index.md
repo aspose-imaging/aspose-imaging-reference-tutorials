@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по ручному маскированию изображений с помощью Aspose.Imaging .NET для бесшовного управления прозрачностью
 
 ## Введение
@@ -175,11 +170,3 @@ using (RasterImage image = (RasterImage)Image.Load(sourceFileName))
 - **Документация**: [Документация Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Скачать**: [Релизы Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Покупка**: [Купить лицензию](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

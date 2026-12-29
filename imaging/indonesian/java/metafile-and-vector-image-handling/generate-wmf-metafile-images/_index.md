@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Gambar WMF dengan Aspose.Imaging untuk Java
 
 Apakah Anda ingin membuat gambar WMF (Windows Metafile) dengan aplikasi Java Anda? Aspose.Imaging untuk Java adalah alat canggih yang memungkinkan Anda membuat gambar WMF dengan mudah. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses penggunaan Aspose.Imaging untuk Java untuk membuat gambar metafile WMF. 
@@ -208,11 +202,3 @@ A4: Ya, Aspose.Imaging untuk Java menawarkan lisensi komersial untuk bisnis dan 
 ### Q5: Di mana saya bisa mendapatkan dukungan atau mengajukan pertanyaan tentang Aspose.Imaging untuk Java?
 
 A5: Anda dapat menemukan dukungan dan terlibat dengan komunitas Aspose di [Forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

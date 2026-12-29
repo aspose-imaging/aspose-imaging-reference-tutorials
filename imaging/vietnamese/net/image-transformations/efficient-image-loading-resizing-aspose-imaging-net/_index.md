@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và thay đổi kích thước hình ảnh hiệu quả với Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai các giải p
    - Có, bằng cách chọn phương pháp lấy mẫu lại phù hợp như Lanczos hoặc Nearest Neighbor dựa trên nhu cầu của bạn.
 3. **Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.Imaging cho .NET không?**
    - Mặc dù cung cấp bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép từ trang web của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

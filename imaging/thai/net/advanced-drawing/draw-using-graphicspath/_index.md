@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วาดภาพอย่างมืออาชีพด้วย Aspose.Imaging สำหรับ .NET
 
 ในบทช่วยสอนนี้ เราจะมาเรียนรู้วิธีการสร้างภาพวาดกราฟิกที่สวยงามโดยใช้ Aspose.Imaging สำหรับ .NET Aspose.Imaging เป็นไลบรารีอันทรงพลังที่มีคุณลักษณะมากมายสำหรับการทำงานกับรูปภาพและกราฟิกในแอปพลิเคชัน .NET เราจะเน้นที่การวาดภาพโดยใช้คลาส GraphicsPath โดยแบ่งขั้นตอนต่างๆ ออกเป็นส่วนๆ เพื่อช่วยให้คุณสร้างกราฟิกที่ดึงดูดสายตาได้อย่างง่ายดาย
@@ -129,11 +123,3 @@ A4: ใช่ คุณสามารถลองใช้ Aspose.Imaging ส�
 ### คำถามที่ 5: ฉันจะซื้อใบอนุญาตสำหรับ Aspose.Imaging สำหรับ .NET ได้อย่างไร
 
 A5: คุณสามารถซื้อใบอนุญาตสำหรับ Aspose.Imaging สำหรับ .NET ได้จากเว็บไซต์ที่ [ลิงค์นี้](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

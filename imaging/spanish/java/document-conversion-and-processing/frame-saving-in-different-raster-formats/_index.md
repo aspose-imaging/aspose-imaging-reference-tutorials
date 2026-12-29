@@ -15,12 +15,6 @@ url: /es/java/document-conversion-and-processing/frame-saving-in-different-raste
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff a png java – Convertir TIFF a PNG y Guardar Fotogramas en Diferentes Formatos Raster
 
 Trabajar con archivos TIFF de varias páginas es un escenario común en aplicaciones con gran cantidad de documentos. Si necesitas **convertir tiff a png**—o extraer fotogramas individuales y almacenarlos en otros formatos raster—Aspose.Imaging for Java hace que el proceso sea sencillo y eficiente. En este tutorial recorreremos los pasos exactos para cargar un TIFF, iterar sus fotogramas y guardar cada uno como PNG (puedes cambiar fácilmente a BMP o GIF más adelante). Al final también verás cómo **convertir tiff** a cualquiera de los formatos raster compatibles con solo unas pocas líneas de código.
@@ -118,11 +112,3 @@ A: Para cualquier pregunta, problema o asistencia con Aspose.Imaging for Java, p
 **Última actualización:** 2026-04-28  
 **Probado con:** Aspose.Imaging for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

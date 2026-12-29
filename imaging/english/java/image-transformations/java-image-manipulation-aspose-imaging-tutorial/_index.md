@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Manipulation in Java with Aspose.Imaging
 
 ## Introduction
@@ -223,11 +218,3 @@ Ready to put what you've learned into practice? Try integrating these features i
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Embark on your journey with Aspose.Imaging for Java and unlock the full potential of image manipulation in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

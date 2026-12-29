@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการเมตาไฟล์และภาพเวกเตอร์
 
 ## การแนะนำ
@@ -63,11 +57,3 @@ Aspose.Imaging สำหรับ Java ช่วยให้คุณสาม�
 เรียนรู้วิธีแปลง SVG เป็น EMF โดยใช้ Aspose.Imaging สำหรับ Java รักษาคุณภาพและความสามารถในการปรับขนาดของภาพได้อย่างง่ายดาย
 ### [ซิงโครไนซ์คุณสมบัติรากในรูปภาพ](./synchronize-root-property-in-images/)
 เรียนรู้วิธีการซิงโครไนซ์คุณสมบัติรูทในรูปภาพโดยใช้ Aspose.Imaging สำหรับ Java รับรองการประมวลผลรูปภาพที่ปลอดภัยต่อเธรดด้วยคู่มือทีละขั้นตอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

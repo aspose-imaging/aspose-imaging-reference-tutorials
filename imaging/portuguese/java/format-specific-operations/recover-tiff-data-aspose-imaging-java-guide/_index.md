@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando a recuperação de dados TIFF Java com Aspose.Imaging: um guia completo
 
 ## Introdução
@@ -239,11 +234,3 @@ Em seguida, considere explorar recursos mais avançados do Aspose.Imaging ou int
 - **Apoiar**: https://forum.aspose.com/c/imaging/14
 
 Embarque hoje mesmo em sua jornada para dominar a recuperação de imagens TIFF com o Aspose.Imaging para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

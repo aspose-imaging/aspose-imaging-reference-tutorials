@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi kích thước hình ảnh DICOM bằng Aspose.Imaging cho .NET
 
 Trong lĩnh vực hình ảnh y tế đang không ngừng phát triển, nhu cầu về tính linh hoạt và độ chính xác trong việc xử lý các tệp DICOM (Hình ảnh kỹ thuật số và Truyền thông trong Y học) là tối quan trọng. Aspose.Imaging for .NET nổi lên như một giải pháp mạnh mẽ, cung cấp một bộ công cụ toàn diện để làm việc với hình ảnh y tế. Trong hướng dẫn này, chúng ta sẽ khám phá quy trình đơn giản để thay đổi kích thước hình ảnh DICOM bằng Aspose.Imaging for .NET. 
@@ -122,11 +116,3 @@ A4: Aspose.Imaging cho .NET tương thích với nhiều phiên bản khác nhau
 ### Câu hỏi 5: Tôi có thể tìm thêm hướng dẫn về Aspose.Imaging cho .NET ở đâu?
 
 A5: Bạn có thể khám phá   [Aspose.Imaging cho tài liệu .NET](https://reference.aspose.com/imaging/net/) để có nhiều hướng dẫn và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

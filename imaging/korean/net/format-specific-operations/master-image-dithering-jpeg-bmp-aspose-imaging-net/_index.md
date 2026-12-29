@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용한 마스터 이미지 디더링: JPEG를 BMP로 변환
 
 ## 소개
@@ -153,11 +148,3 @@ A5: 자세한 문서는 다음에서 찾을 수 있습니다. [Aspose.Imaging .N
 - **지원 포럼**: [Aspose.Imaging 지원](https://forum.aspose.com/c/imaging/14)
 
 즐거운 코딩을 하시고, Aspose.Imaging을 사용하여 실험하며 이미지 처리 요구 사항을 실현해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

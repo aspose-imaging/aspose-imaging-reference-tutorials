@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 從單一圖片建立動畫 PNG（APNG）
 
 從靜態影像建立動態視覺效果可以增強您的專案效果，尤其是在您需要動畫效果而又不想佔用大量影片檔案資源的情況下。本指南將指導您如何使用 Aspose.Imaging for .NET 從單張圖片產生動畫 PNG (APNG)。
@@ -175,11 +170,3 @@ apngImage.Save();
 - **支援**：加入討論或提問 [Aspose 論壇](https://forum。aspose.com/c/imaging/10).
 
 踏上使用 Aspose.Imaging for .NET 創建迷人動畫的旅程，增強您的技術技能和專案成果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

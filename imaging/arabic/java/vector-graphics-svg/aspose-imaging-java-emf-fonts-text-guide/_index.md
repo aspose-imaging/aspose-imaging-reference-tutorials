@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لإنشاء خطوط ونصوص EMF باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -247,11 +242,3 @@ new File("YOUR_OUTPUT_DIRECTORY/result.png").delete();
 - **يدعم**: [منتدى دعم Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 من خلال الاستفادة من Aspose.Imaging for Java، يمكنك دمج خطوط EMF عالية الجودة وعرض النصوص بسلاسة في تطبيقاتك، مما يعزز كل من الوظائف والجاذبية البصرية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 裁切 DICOM 影像
 
 裁切醫學影像（尤其是 DICOM 影像）是醫療保健產業中至關重要的任務。它使醫療保健專業人員能夠專注於特定感興趣的區域，去除不需要的元素，並增強診斷數據的視覺呈現。在本教學中，我們將探索如何使用 Aspose.Imaging for .NET 裁剪 DICOM 映像。 Aspose.Imaging for .NET 是一個功能強大的函式庫，可以簡化 .NET 應用程式中的映像處理任務。
@@ -108,11 +102,3 @@ A4：您可以在以下網址尋求支援並加入 Aspose.Imaging for .NET 的�
 ### 問題5：我可以在非醫學影像處理應用程式中使用 Aspose.Imaging for .NET 嗎？
 
 A5：當然！ Aspose.Imaging for .NET 不僅非常適合醫學成像，還可以用於各個領域的各種影像處理任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képkészítési és rajzolási oktatóanyagok az Aspose.Imaging for .NET segítségével
 
 Képkészítési és rajzolási oktatóanyagaink átfogó útmutatást nyújtanak a képek és grafikák programozott létrehozásához .NET-ben. Kövesse ezeket a lépésről lépésre szóló útmutatókat, hogy megtanulja, hogyan hozhat létre képeket a nulláról, hogyan rajzolhat alapvető alakzatokat, hogyan valósíthat meg speciális grafikai műveleteket és hogyan dolgozhat rajzi felületekkel. Ezek a gyakorlati oktatóanyagok teljes kódpéldákat tartalmaznak a grafikakészítéshez, segítve a robusztus képgenerálási képességek kiépítését .NET alkalmazásaiban.
@@ -63,11 +58,3 @@ Tanulja meg, hogyan hozhat létre és manipulálhat Windows Metafile (WMF) grafi
 - [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

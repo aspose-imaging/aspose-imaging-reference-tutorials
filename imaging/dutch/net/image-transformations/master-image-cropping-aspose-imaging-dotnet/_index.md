@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van het bijsnijden van afbeeldingen in .NET met Aspose.Imaging
 
 ## Invoering
@@ -151,11 +146,3 @@ A5: Taken omvatten onder andere het aanpassen van het formaat, het converteren v
 - **Gratis proefperiode:** Begin met een proefperiode via [hier](https://releases.aspose.com/imaging/net/).
 - **Tijdelijke licentie:** Vraag er een aan voor uitgebreide tests via [deze link](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Sluit je aan bij het communityforum op [Aspose-ondersteuning](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा में छवि हेरफेर में महारत हासिल करें
 
 **परिचय**
@@ -210,11 +205,3 @@ try (Image image = Image.load(dataDir + "sampleTiff1.tiff")) {
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Imaging के साथ आज ही अपने जावा प्रोजेक्ट्स में इन शक्तिशाली छवि हेरफेर तकनीकों को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

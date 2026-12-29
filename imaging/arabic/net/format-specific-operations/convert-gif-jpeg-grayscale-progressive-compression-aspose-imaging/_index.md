@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل: تحويل صور GIF إلى صور JPEG باستخدام الضغط الرمادي والضغط التدريجي باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -156,11 +151,3 @@ original.Save("YOUR_DOCUMENT_DIRECTORY/ConvertedImage.jpg", jpegOptions);
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 بإتقان عملية التحويل باستخدام Aspose.Imaging، ستتمكن من التعامل بكفاءة مع مهام معالجة الصور المعقدة في تطبيقات .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

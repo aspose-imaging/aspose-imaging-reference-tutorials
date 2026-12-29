@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-afbeeldingsmaskering en transparantie-tutorials voor Aspose.Imaging
 
 Onze tutorials over beeldmaskering en transparantie laten zien hoe u geavanceerde selectie- en maskertechnieken implementeert met Aspose.Imaging in Java. Deze praktische handleidingen laten zien hoe u automatische en handmatige maskers maakt, toverstafselectietools implementeert, met alfakanalen werkt en transparantie-effecten toepast. Elke tutorial bevat gedetailleerde Java-codevoorbeelden voor veelvoorkomende maskerscenario's, waarmee u geavanceerde beeldbewerkingstoepassingen met professionele selectiemogelijkheden kunt bouwen.
@@ -36,11 +31,3 @@ Leer hoe je moeiteloos afbeeldingen van achtergronden verwijdert in Java met de 
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

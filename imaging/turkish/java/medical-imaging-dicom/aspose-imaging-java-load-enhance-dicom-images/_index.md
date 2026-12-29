@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java'da Ustalaşma: DICOM Görüntülerini Yükleme ve Geliştirme
 
 ## giriiş
@@ -206,11 +201,3 @@ Bu çözümü uygulamaya hazır mısınız? Deneyin ve projelerinizi nasıl geli
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu eğitimle artık Aspose.Imaging'i kullanarak Java uygulamalarınızı güçlü görüntü işleme yetenekleriyle geliştirmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

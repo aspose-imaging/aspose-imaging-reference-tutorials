@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 将光栅图像转换为 SVG
 
 ## 介绍
@@ -170,11 +165,3 @@ foreach (string path in paths)
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 有了这份全面的指南，您就可以开始在项目中使用 Aspose.Imaging for .NET 了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

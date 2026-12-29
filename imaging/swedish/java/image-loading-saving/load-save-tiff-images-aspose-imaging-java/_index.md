@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och sparar TIFF-bilder med Aspose.Imaging i Java
 
 ## Introduktion
@@ -174,11 +169,3 @@ I den här handledningen utforskade vi hur man effektivt laddar och sparar TIFF-
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Den här handledningen ger dig kunskapen för att effektivt implementera TIFF-bildbehandling i dina Java-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

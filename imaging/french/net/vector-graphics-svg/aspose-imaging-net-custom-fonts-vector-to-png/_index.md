@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET : Conversion de graphiques vectoriels au format PNG à l'aide de polices personnalisées
 
 ## Introduction
@@ -213,11 +208,3 @@ Prochaines étapes ? Essayez d'intégrer ces fonctionnalités dans un exemple d
 
 **5. Que dois-je faire si mes fichiers PNG exportés apparaissent flous ou pixellisés ?**
 - Augmentez les paramètres de résolution dans `PngOptions` pour améliorer la clarté de l'image.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

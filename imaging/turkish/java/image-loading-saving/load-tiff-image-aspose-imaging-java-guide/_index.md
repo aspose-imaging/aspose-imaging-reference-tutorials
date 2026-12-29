@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak Bir TIFF Görüntüsü Nasıl Yüklenir: Adım Adım Eğitim
 
 ## giriiş
@@ -199,11 +194,3 @@ Sonraki adımlarda, bu özelliği mevcut bir projeye entegre etmeyi deneyin veya
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Anlayışınızı derinleştirmek ve uygulamanızın görüntü işleme yeteneklerini daha da geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,11 +72,6 @@ url: /vi/java/format-specific-operations/aspose-imaging-java-set-bmp-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi hình ảnh sang BMP bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -252,17 +247,8 @@ A: Có các thư viện khác, nhưng Aspose.Imaging cung cấp hỗ trợ đị
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi khung TIFF sang BMP bằng Aspose.Imaging trong Java](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Triển khai nén RLE4 trong Java với Aspose.Imaging cho ảnh BMP](/imaging/java/compression-optimization/aspose-imaging-java-rle4-compression-bmp-images/)
 - [Chuyển đổi DICOM sang BMP trong Java với Aspose.Imaging: Hướng dẫn đầy đủ](/imaging/java/format-conversion-export/aspose-imaging-java-dicom-to-bmp-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

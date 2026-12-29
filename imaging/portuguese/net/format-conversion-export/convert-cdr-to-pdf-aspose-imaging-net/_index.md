@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converter CDR em PDF usando Aspose.Imaging para .NET: um guia passo a passo
 
 ## Introdução
@@ -176,11 +171,3 @@ Neste tutorial, exploramos como converter arquivos CDR em PDFs usando o Aspose.I
 - **Download**: [Últimos lançamentos](https://releases.aspose.com/imaging/net/)
 - **Comprar**: [Compre Aspose.Imaging](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Experimente o Aspose.Imaging](https://purchase.aspose.com/pricing)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

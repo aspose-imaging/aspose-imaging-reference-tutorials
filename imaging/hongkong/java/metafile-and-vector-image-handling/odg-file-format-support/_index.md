@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 將 ODG 轉換為 PNG 和 PDF
 
 在文件轉換領域，Aspose.Imaging for Java 是一款功能強大的工具，可協助您輕鬆將 ODG（開放文件圖形）文件轉換為 PNG 和 PDF 格式。本教學將逐步指導您使用 Aspose.Imaging for Java 完成轉換過程。無論您是開發人員，還是只想轉換 ODG 文件，本文都能幫助您實現目標。
@@ -123,11 +117,3 @@ A4：Aspose.Imaging for Java 支援多種影像和文件格式，包括 BMP、JP
 ### 問題5：我可以在我的商業專案中使用 Aspose.Imaging for Java 嗎？
 
 A5：是的，購買適當的許可證後，您可以在商業專案中使用 Aspose.Imaging for Java。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

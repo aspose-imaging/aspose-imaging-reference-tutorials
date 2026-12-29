@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Kullanarak .NET'te Progress Events ile Görüntü Yükleme ve Kaydetmede Ustalaşma
 
 ## giriiş
@@ -214,11 +209,3 @@ Bu eğitim, Aspose.Imaging for .NET kullanarak ilerleme olaylarıyla görüntü 
    - Format dönüştürme, düzenleme ve meta veri işleme gibi çeşitli görüntü işleme görevleri için güçlü bir kütüphanedir.
 4. **Aspose.Imaging'i ticari bir projede kullanabilir miyim?**
    - Evet, bir lisans satın aldıktan sonra. Değerlendirme için geçici bir lisans talep edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

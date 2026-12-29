@@ -46,10 +46,6 @@ url: /vi/java/format-specific-operations/emf-image-manipulation-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thành thạo việc xử lý ảnh EMF trong Java với Aspose.Imaging
 
 ## Giới thiệu
@@ -265,10 +261,3 @@ A: Chắc chắn – thư viện hỗ trợ hơn 50 định dạng đầu ra, ba
 - [Image Manipulation Library Java – Expand and Crop Images Using Aspose.Imaging](/imaging/java/document-conversion-and-processing/image-expansion-and-cropping/)  
 - [java image conversion library – Convert JPEG to CMYK/YCCK and Save as PNG with Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)  
 - [Efficient WebP Image Processing in Java with Aspose.Imaging Library](/imaging/java/format-specific-operations/java-webp-image-processing-aspose-imaging/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

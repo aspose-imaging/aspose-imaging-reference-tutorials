@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Penyesuaian Warna dan Kecerahan .NET dengan Aspose.Imaging
 
 Temukan cara meningkatkan kualitas gambar melalui penyesuaian warna dan kecerahan menggunakan tutorial Aspose.Imaging .NET kami yang komprehensif. Panduan langkah demi langkah ini mengajarkan Anda cara menyesuaikan nilai kecerahan, kontras, dan gamma, menerapkan koreksi otomatis, dan menyempurnakan properti warna secara terprogram. Setiap tutorial menyediakan contoh kode C# praktis untuk skenario peningkatan umum, membantu Anda membangun aplikasi yang lebih efektif yang dapat meningkatkan kualitas gambar dan daya tarik visual.
@@ -39,11 +34,3 @@ Pelajari cara memuat, menyimpan gambar dalam cache, dan menyesuaikan pengaturan 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

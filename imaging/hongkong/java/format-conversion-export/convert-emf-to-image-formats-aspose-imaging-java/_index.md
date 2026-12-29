@@ -12,11 +12,6 @@ url: /zh-hant/java/format-conversion-export/convert-emf-to-image-formats-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 將 EMF 轉換為多種圖像格式
 
 ## 簡介
@@ -287,11 +282,3 @@ A6: 使用 `JpegOptions` 設定 `quality` 屬性（例如 75），並在支援�
 - **免費試用**: [Get a Free Trial of Aspose.Imaging](https://releases.aspose.com/imaging/java/)  
 - **臨時授權**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **支援**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

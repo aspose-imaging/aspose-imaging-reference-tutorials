@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ CDR को PDF में परिवर्तित करना
 
 ग्राफिक डिज़ाइन और दस्तावेज़ प्रसंस्करण की दुनिया में, CorelDRAW (CDR) फ़ाइलों को PDF फ़ॉर्मेट में बदलने की ज़रूरत एक आम बात है। Aspose.Imaging for .NET इस रूपांतरण को सहजता से प्राप्त करने के लिए एक शक्तिशाली समाधान प्रदान करता है। इस ट्यूटोरियल में, हम आपको Aspose.Imaging for .NET का उपयोग करके CDR फ़ाइलों को PDF में बदलने की प्रक्रिया के बारे में बताएँगे। हम प्रत्येक चरण को तोड़ेंगे, प्रक्रिया को आसान बनाने के लिए स्पष्ट स्पष्टीकरण और कोड उदाहरण प्रदान करेंगे।
@@ -126,11 +120,3 @@ A4: बिल्कुल! आप एकाधिक छवि फ़ाइल�
 ### प्रश्न 5: मुझे अतिरिक्त दस्तावेज और सहायता कहां मिल सकती है?
 
 A5: आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/imaging/net/), और सहायता के लिए, आप यहां जा सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

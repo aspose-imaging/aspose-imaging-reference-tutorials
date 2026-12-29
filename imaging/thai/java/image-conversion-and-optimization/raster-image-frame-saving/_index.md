@@ -9,12 +9,6 @@ url: /th/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกเฟรมภาพเรสเตอร์ด้วย Aspose.Imaging สำหรับ Java
 
 ในโลกของการประมวลผลและการจัดการภาพ บทแนะนำนี้จะแสดงวิธี **process multi-page tiff java** ด้วย Aspose.Imaging สำหรับ Java ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้น เราจะพาคุณผ่านขั้นตอนทั้งหมด—from การโหลดไฟล์ TIFF หลายหน้า ไปจนถึงการทำ **tiff to png conversion** และสุดท้ายการบันทึกแต่ละเฟรมเป็นไฟล์ PNG แยกกัน เมื่อเสร็จสิ้นคุณจะพร้อมนำกระบวนการนี้ไปผสานในโซลูชันการประมวลผลภาพใด ๆ ที่ใช้ Java มาเริ่มกันเลย!
@@ -135,11 +129,3 @@ A5: มีทางเลือกเช่น ไลบรารีในตั
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

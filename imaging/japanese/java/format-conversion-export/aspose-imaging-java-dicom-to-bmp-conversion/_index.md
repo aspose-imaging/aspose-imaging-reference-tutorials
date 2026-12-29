@@ -12,11 +12,6 @@ url: /ja/java/format-conversion-export/aspose-imaging-java-dicom-to-bmp-conversi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用して DICOM 画像を BMP に読み込み再保存する方法
 
 ## はじめに
@@ -217,11 +212,3 @@ A: Aspose.Imaging は `image.getMetaData()` で DICOM タグを読み取れま�
 **最終更新日:** 2026-03-28  
 **テスト環境:** Aspose.Imaging 25.5 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

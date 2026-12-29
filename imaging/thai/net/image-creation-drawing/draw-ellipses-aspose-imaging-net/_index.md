@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการวาดวงรีบนรูปภาพโดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ using (FileStream stream = new FileStream("YOUR_OUTPUT_DIRECTORY\DrawingEllipse_
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ลองนำเทคนิคเหล่านี้ไปใช้ในโครงการถัดไปของคุณแล้วดูว่า Aspose.Imaging สำหรับ .NET จะช่วยปรับปรุงความสามารถในการประมวลผลภาพของคุณได้อย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

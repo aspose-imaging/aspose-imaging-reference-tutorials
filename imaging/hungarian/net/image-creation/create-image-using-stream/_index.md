@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép létrehozása Stream használatával az Aspose.Imaging for .NET-ben
 
 Szeretnéd kihasználni az Aspose.Imaging for .NET erejét, hogy könnyedén lenyűgöző képeket készíthess? Jó helyen jársz! Ebben az átfogó útmutatóban végigvezetünk a képek Aspose.Imaging for .NET használatával történő létrehozásának folyamatán. Először az előfeltételekkel kezdjük, majd lépésről lépésre bemutatjuk a folyamatot, példánként lebontva, hogy biztosan tisztában legyél a fogalmakkal.
@@ -116,12 +110,3 @@ A4: A részletes dokumentációt itt tekintheti meg: [ez a link](https://referen
 ### 5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Imaging for .NET-hez?
 
 A5: Ideiglenes licencet szerezhet be az Aspose weboldalán a következő címen: [ez a link](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

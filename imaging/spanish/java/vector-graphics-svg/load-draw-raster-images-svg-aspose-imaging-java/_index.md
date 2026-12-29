@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y dibujar una imagen rasterizada en un lienzo SVG usando Aspose.Imaging para Java
 
 ## Introducción
@@ -190,11 +185,3 @@ En este tutorial, exploramos cómo cargar y dibujar una imagen rasterizada en un
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Siguiendo esta guía, ya estarás bien preparado para integrar imágenes raster en lienzos SVG con Aspose.Imaging para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

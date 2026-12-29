@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Imaging Java: Carregar, Girar Automaticamente e Salvar Imagens JPEG
 
 ## Introdução
@@ -187,11 +182,3 @@ Pronto para o próximo desafio? Implemente estas técnicas e veja sua produtivid
 - **Apoiar**: Participe do fórum da comunidade para obter assistência em [Fórum Aspose](https://forum.aspose.com/c/imaging/14). 
 
 Com este guia completo, você estará bem equipado para lidar com o processamento de imagens JPEG com o Aspose.Imaging para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

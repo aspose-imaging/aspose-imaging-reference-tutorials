@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ładowanie i sprawdzanie poprawności APNG za pomocą Aspose.Imaging w .NET: Podręcznik programisty
 
 ## Wstęp
@@ -205,11 +200,3 @@ Tak, zintegruj Aspose.Imaging ze skryptami kompilacji, aby automatycznie weryfik
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dzięki temu przewodnikowi uzyskałeś umiejętności efektywnego zarządzania obrazami APNG w aplikacjach .NET przy użyciu Aspose.Imaging. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

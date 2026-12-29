@@ -69,10 +69,6 @@ url: /cs/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení obrázku java s Aspose.Imaging – pokročilý průvodce
 
 ## Úvod
@@ -250,12 +246,3 @@ A: Zapomenutí zavřít image streamy, ignorování specifických vlastností fo
 - [Efektivní zpracování obrázků v Java s Aspose.Imaging: načtení, filtr, uložení](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Optimalizace obrázků v Java s Aspose.Imaging: načtení, změna velikosti, cache, uložení](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Pokročilá manipulace s obrázky Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

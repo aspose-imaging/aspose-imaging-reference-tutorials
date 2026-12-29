@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF kép betöltése, vágása és méretezése Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -171,11 +166,3 @@ A következő lépések magukban foglalhatják az Aspose.Imaging által támogat
 - Támogatási fórum: [Aspose.Imaging közösségi támogatás](https://forum.aspose.com/c/imaging/14)
 
 Most, hogy megvannak az eszközök és a tudás, próbáld meg megvalósítani ezt a megoldást a következő projektedben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

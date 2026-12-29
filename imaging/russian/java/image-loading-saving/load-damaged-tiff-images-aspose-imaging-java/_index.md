@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить поврежденное изображение TIFF с помощью Aspose.Imaging Java
 
 **Введение**
@@ -158,11 +153,3 @@ try (Image image = Image.load(dataDir, loadOptions)) {
 - **Форум поддержки**: https://forum.aspose.com/c/imaging/14
 
 Это руководство снабжает вас знаниями и инструментами для обработки поврежденных изображений TIFF с помощью Aspose.Imaging для Java. Начните экспериментировать и интегрировать эти возможности в свои приложения уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

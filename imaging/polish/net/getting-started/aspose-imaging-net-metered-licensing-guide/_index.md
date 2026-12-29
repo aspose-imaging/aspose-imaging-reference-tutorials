@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wdrażanie licencjonowania licznikowego w Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -171,11 +166,3 @@ A5: Wizyta [Dokumentacja Aspose'a](https://reference.aspose.com/imaging/net/) i 
 - **Zakup**:Kup licencje za pośrednictwem [Portal zakupów Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/imaging/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera konvolutionsfilter med Aspose.Imaging .NET: En omfattande guide
 
 ## Introduktion
@@ -224,11 +219,3 @@ Genom att följa den här guiden kan du effektivt implementera faltningsfilter m
 - Experimentera med olika kärnor och filterkombinationer för att se deras effekter på bilder.
 - Integrera dessa filtreringstekniker i större projekt eller applikationer där bildmanipulation krävs.
 - Utforska Aspose.Imagings andra funktioner, som bildkonvertering och metadataredigering, för att ytterligare förbättra din verktygslåda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมในการบีบอัดไฟล์ SVG โดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -214,11 +209,3 @@ image.save("YOUR_OUTPUT_DIRECTORY" + "/Sample.svgz", svgOptions);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 โดยการใช้ทรัพยากรเหล่านี้ คุณสามารถสำรวจความสามารถของ Aspose.Imaging เพิ่มเติมและปรับปรุงแอปพลิเคชัน Java ของคุณด้วยฟังก์ชันการประมวลผลภาพที่ทรงพลัง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

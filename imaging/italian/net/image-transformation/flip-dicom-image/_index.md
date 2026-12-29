@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Capovolgi le immagini DICOM con Aspose.Imaging per .NET
 
 ## Introduzione
@@ -107,11 +101,3 @@ A4: Sì, puoi ottenere una versione di prova gratuita di Aspose.Imaging per .NET
 
 ### D5: Quali altre funzionalità di manipolazione delle immagini offre Aspose.Imaging per .NET?
 A5: Aspose.Imaging per .NET offre un'ampia gamma di funzionalità, tra cui ridimensionamento, ritaglio, filtraggio e molto altro. È possibile esplorare tutte le funzionalità della libreria nella documentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

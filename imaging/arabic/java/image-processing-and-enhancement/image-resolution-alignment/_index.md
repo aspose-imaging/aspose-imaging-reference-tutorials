@@ -9,12 +9,6 @@ url: /ar/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java image resolution – إتقان محاذاة دقة الصورة مع Aspose.Imaging for Java
 
 في عالم التصوير الرقمي المتطور باستمرار، تُعد محاذاة **java image resolution** خطوة حاسمة للحصول على طباعة واضحة وعرض على الشاشة بلا عيوب. سواء كنت تتعامل مع الصور الفوتوغرافية أو المستندات الممسوحة ضوئياً أو الرسومات المتجهية، فإن ضمان تطابق قيم DPI الأفقية والعمودية يمنع التشويه ويضمن جودة ثابتة. توفر لك Aspose.Imaging for Java واجهة برمجة تطبيقات (API) بسيطة لمحاذاة DPI والتحقق منه وتعديله. في هذا البرنامج التعليمي سنستعرض كل ما تحتاجه—من المتطلبات المسبقة إلى مثال كامل وقابل للتنفيذ—حتى تتمكن من إتقان التعامل مع java image resolution في دقائق.
@@ -140,11 +134,3 @@ Aspose.Imaging for Java يدعم مجموعة واسعة من صيغ وأحجا�
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

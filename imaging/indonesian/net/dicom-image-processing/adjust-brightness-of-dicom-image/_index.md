@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Kecerahan Gambar DICOM dengan Aspose.Imaging untuk .NET
 
 Dalam dunia pencitraan medis, penanganan berkas DICOM (Digital Imaging and Communications in Medicine) merupakan hal yang sangat penting. Berkas-berkas ini berisi data medis yang vital, dan terkadang, perlu dilakukan penyesuaian pada gambar di dalamnya, seperti mengubah kecerahannya. Dalam panduan langkah demi langkah ini, kami akan menunjukkan kepada Anda cara menyesuaikan kecerahan gambar DICOM menggunakan Aspose.Imaging for .NET.
@@ -103,11 +97,3 @@ A4: Anda bisa mendapatkan dukungan dan terhubung dengan komunitas Aspose.Imaging
 ### Q5: Fitur manipulasi gambar apa lagi yang ditawarkan Aspose.Imaging?
 
 A5: Aspose.Imaging menyediakan berbagai fitur untuk manipulasi gambar, termasuk mengubah ukuran, memotong, memutar, dan berbagai opsi pemfilteran, menjadikannya solusi komprehensif untuk bekerja dengan gambar medis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java Kullanarak JPEG Görüntülerinden EXIF Verileri Nasıl Okunur
 
 ## giriiş
@@ -147,11 +142,3 @@ Bu eğitimde, JPEG görüntülerinden EXIF verilerini çıkarmak ve görüntüle
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, Aspose.Imaging'i kullanarak Java uygulamalarınızda EXIF veri okumasını verimli bir şekilde uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

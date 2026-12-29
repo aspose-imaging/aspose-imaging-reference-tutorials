@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 中的 PNG 影像處理
 
 ## 介紹
@@ -205,11 +200,3 @@ try (Image image = Image.load(imageFilePath)) {
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/imaging/14)
 
 有了這份全面的指南，您現在就可以使用 Aspose.Imaging 在 Java 中掌握 PNG 圖像處理了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

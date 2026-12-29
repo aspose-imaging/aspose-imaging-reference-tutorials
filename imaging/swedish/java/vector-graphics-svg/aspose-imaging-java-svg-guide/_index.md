@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Omfattande guide till att ladda och spara SVG-bilder med Aspose.Imaging för Java
 
 ## Introduktion
@@ -202,11 +197,3 @@ Redo att ta dina Java-projekt till nästa nivå? Fördjupa dig i att implementer
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Börja integrera Aspose.Imaging för Java idag och effektivisera dina arbetsflöden för bildbehandling!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

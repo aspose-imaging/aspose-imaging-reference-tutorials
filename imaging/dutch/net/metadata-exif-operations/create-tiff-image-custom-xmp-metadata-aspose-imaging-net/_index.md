@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak en sla TIFF-afbeeldingen op met aangepaste XMP-metagegevens met Aspose.Imaging .NET
 ## Invoering
 Wilt u afbeeldingsmetadata effectief beheren terwijl u werkt aan softwareontwikkeling of digitaal assetbeheer? Het verwerken van afbeeldingsmetadata is essentieel voor nauwkeurige manipulatie en organisatie. Deze tutorial begeleidt u bij het maken en opslaan van TIFF-afbeeldingen met aangepaste XMP-metadata met Aspose.Imaging voor .NET, waardoor uw workflow wordt verbeterd en u moeiteloos uitgebreide metadatarecords kunt onderhouden.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## Conclusie
 In deze tutorial hebben we uitgelegd hoe je TIFF-afbeeldingen met aangepaste XMP-metadata kunt maken en opslaan met Aspose.Imaging voor .NET. Door de beschreven stappen te volgen, kun je je mogelijkheden voor beeldbeheer verbeteren en zorgen voor uitgebreide metadatarecords. Om je kennis te verdiepen, kun je verder experimenteren met verschillende soorten metadatapakketten en de extra functies van Aspose.Imaging verkennen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 JPEG2000 이미지 처리 마스터하기
 
 ## 소개
@@ -185,12 +180,3 @@ using (Image image = Image.Load(Path.Combine(dataDir, "inputFile.jp2"),
 - **선적 서류 비치:** 자세한 가이드를 살펴보세요 [Aspose 문서](https://reference.aspose.com/imaging/net/)
 - **라이브러리 다운로드:** 최신 버전에 접속하세요 [Aspose 릴리스](https://releases.aspose.com/imaging/net/)
 - **라이센스 구매:** 상업적 용도로는 다음을 방문하세요. [Aspose 구매 페이지](https://purchase.aspose.com/product/aspose-imaging-for-net) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren von SVG in HTML5 Canvas mit Aspose.Imaging für Java: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -172,11 +167,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie SVG-Dateien mit Aspose.Imaging f�
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um die Leistungsfähigkeit von Aspose.Imaging für Java bei der Umwandlung von SVGs in HTML5-Canvas-Elemente zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

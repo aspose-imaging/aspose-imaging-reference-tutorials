@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Поворот изображений DICOM с помощью Aspose.Imaging .NET: руководство разработчика
 
 ## Введение
@@ -148,11 +143,3 @@ Aspose.Imaging совместим с .NET Standard, что делает его �
 - **Скачать:** Получите последнюю версию Aspose.Imaging с сайта [Страница релизов](https://releases.aspose.com/imaging/net/).
 - **Покупка и лицензирование:** Более подробную информацию о вариантах приобретения можно найти на сайте [Покупка](https://purchase.aspose.com/buy) и [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Если у вас есть вопросы или проблемы, посетите [Форум Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET 中的 DICOM 壓縮
 
 在醫學影像領域，DICOM（醫學數位成像和通訊）標準對於儲存和共享醫學影像至關重要。 Aspose.Imaging for .NET 是一個強大的 .NET 函式庫，為處理 DICOM 映像提供全面的支援。本教學將引導您使用 Aspose.Imaging for .NET 完成 DICOM 壓縮的過程。我們將分解每個步驟並詳細解釋整個過程。
@@ -159,11 +153,3 @@ A4：您可以訪問 [Aspose.Imaging 論壇](https://forum.aspose.com/) 獲得�
 ### 問題5：是否有可供測試的 Aspose.Imaging for .NET 試用版？
 
 A5：是的，您可以獲得 [免費試用許可證](https://releases.aspose.com/) 在購買之前測試 Aspose.Imaging for .NET。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

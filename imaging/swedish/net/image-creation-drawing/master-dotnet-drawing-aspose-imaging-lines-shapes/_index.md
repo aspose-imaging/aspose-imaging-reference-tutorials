@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra ritning i .NET med Aspose.Imaging: Linjer och former
 
 ## Introduktion
@@ -258,11 +253,3 @@ Den här guiden har guidat dig genom processen att rita linjer och former, och s
 - Utforska hela utbudet av funktioner som erbjuds av Aspose.Imaging.
 - Överväg att integrera dessa ritfunktioner i dina befintliga projekt.
 - Dela dina skapelser eller sök feedback från utvecklarcommunities för att förbättra dina färdigheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące metadanych obrazów .NET i EXIF z Aspose.Imaging
 
 Nasze samouczki dotyczące metadanych i EXIF zapewniają kompleksowe wskazówki dotyczące zarządzania informacjami o obrazie przy użyciu Aspose.Imaging w .NET. Te szczegółowe przewodniki pokazują, jak odczytywać i zapisywać dane EXIF, zarządzać metadanymi XMP, obsługiwać informacje o miniaturach i wdrażać zachowywanie metadanych podczas przetwarzania obrazu. Każdy samouczek zawiera kompletne przykłady kodu C# dla typowych scenariuszy metadanych, pomagając w budowaniu solidnych aplikacji, które utrzymują krytyczne informacje o obrazie w całym procesie przetwarzania.
@@ -48,11 +43,3 @@ Dowiedz się, jak bez wysiłku zapisywać i modyfikować dane EXIF dla obrazów 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý hình ảnh vector
-
 
 ## Giải phóng sự sáng tạo của bạn với Xử lý hình ảnh Vector
 
@@ -49,11 +42,3 @@ Tìm hiểu cách chuyển đổi hình ảnh vector sang hình ảnh raster tro
 ## Phần kết luận
 
 Aspose.Imaging for .NET trao quyền cho bạn kiểm soát quá trình xử lý hình ảnh vector, giúp bạn dễ dàng truy cập và hiệu quả cho các dự án của mình. Cho dù bạn là nhà phát triển web, nhà thiết kế đồ họa hay người muốn nâng cao ứng dụng .NET của mình, các hướng dẫn này đều cung cấp nguồn tài nguyên giá trị. Hãy bắt đầu hành trình vào thế giới xử lý hình ảnh vector và nâng cao khả năng sáng tạo của bạn với Aspose.Imaging for .NET ngay hôm nay.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

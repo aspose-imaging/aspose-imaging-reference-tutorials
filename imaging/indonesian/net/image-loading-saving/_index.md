@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Memuat dan Menyimpan Gambar .NET untuk Aspose.Imaging
 
 Kuasai pengoperasian berkas gambar dengan tutorial Aspose.Imaging .NET kami yang terperinci. Panduan langkah demi langkah ini menunjukkan cara memuat gambar dari berbagai sumber, menyimpan dalam berbagai format, menangani aliran gambar, dan menerapkan alur kerja pemrosesan berkas yang efisien. Setiap tutorial mencakup contoh kode C# yang berfungsi, catatan implementasi, dan praktik terbaik untuk membantu Anda membangun aplikasi yang mengelola berkas gambar secara efisien dengan kode yang bersih dan mudah dipelihara.
@@ -105,11 +100,3 @@ Pelajari cara menyimpan gambar TIFF multi-frame secara efisien sebagai file PNG 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

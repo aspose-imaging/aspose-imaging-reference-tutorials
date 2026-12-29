@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में DjVu इमेज रूपांतरण में महारत हासिल करना: Aspose.Imaging का उपयोग करने के लिए एक गाइड
 
 ## परिचय
@@ -209,11 +204,3 @@ A5: पर जाएँ [Aspose समर्थन मंच](https://forum.aspo
 - **खरीदना:** पूर्ण पहुँच और समर्थन के लिए लाइसेंस खरीदें [यहाँ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** सुविधाओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें [यहाँ](https://releases.aspose.com/imaging/java/).
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

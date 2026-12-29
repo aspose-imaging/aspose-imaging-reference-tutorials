@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So zeichnen Sie Ellipsen auf Bildern mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -164,11 +159,3 @@ Die nächsten Schritte könnten die Integration dieser Funktion in eine größer
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Versuchen Sie, diese Techniken in Ihrem nächsten Projekt zu implementieren, und sehen Sie, wie Aspose.Imaging für .NET Ihre Bildverarbeitungsfunktionen verbessern kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

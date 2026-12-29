@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Görüntülerde Özel Yazı Tiplerinin Uygulanması
 ## giriiş
 Aspose.Imaging for .NET ile görüntü işlemeye özel yazı tiplerini dahil ederek .NET uygulamalarınızı geliştirin. Bu eğitim, zengin metin oluşturma ve cilalı görsel çıktılar elde etmek için özel yazı tipi kaynaklarını yapılandırma ve kullanma konusunda kapsamlı bir kılavuz sağlar.
@@ -151,11 +146,3 @@ Bu çözümleri projelerinizde uygulamaya hazır mısınız? Deneyin!
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET'in gücünü kucaklayın ve görüntü işleme yeteneklerinizi bugün yükseltin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

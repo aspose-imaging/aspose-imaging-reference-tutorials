@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένο Σχέδιο
-
 
 Αν ποτέ θέλατε να εμβαθύνετε στον συναρπαστικό κόσμο του προηγμένου σχεδίου και της επεξεργασίας εικόνας χρησιμοποιώντας το Aspose.Imaging για .NET, βρίσκεστε στο σωστό μέρος. Αυτό το άρθρο θα σας ταξιδέψει στα πάντα για να αξιοποιήσετε τη δύναμη του Aspose.Imaging για να δημιουργήσετε εκπληκτικά γραφικά, είτε είστε έμπειρος προγραμματιστής είτε μόλις ξεκινάτε.
 
@@ -46,11 +39,3 @@
 Εξερευνήστε τη δημιουργία και τον χειρισμό εικόνων με το Aspose.Imaging για .NET. Μάθετε να σχεδιάζετε και να επεξεργάζεστε εικόνες σε C# με ευκολία.
 ### [Σχεδίαση χρησιμοποιώντας GraphicsPath στο Aspose.Imaging για .NET](./draw-using-graphicspath/)
 Δημιουργήστε εκπληκτικά γραφικά σε .NET με το Aspose.Imaging. Εξερευνήστε αναλυτικά εκπαιδευτικά βίντεο και ξεκλειδώστε τη δύναμη της επεξεργασίας εικόνας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

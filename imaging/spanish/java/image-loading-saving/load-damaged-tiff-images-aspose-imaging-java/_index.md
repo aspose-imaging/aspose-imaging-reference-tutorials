@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar una imagen TIFF dañada usando Aspose.Imaging Java
 
 **Introducción**
@@ -158,11 +153,3 @@ Los próximos pasos incluyen explorar características adicionales de Aspose.Ima
 - **Foro de soporte**: https://forum.aspose.com/c/imaging/14
 
 Esta guía le proporciona los conocimientos y las herramientas para gestionar imágenes TIFF dañadas con Aspose.Imaging para Java. ¡Comience a experimentar e integrar estas funciones en sus aplicaciones hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

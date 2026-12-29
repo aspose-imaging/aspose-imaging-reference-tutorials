@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مزامنة خاصية الجذر في الصور باستخدام Aspose.Imaging لـ Java
 
 في مجال معالجة الصور وتعديلها، يُعدّ Aspose.Imaging for Java مجموعة أدوات فعّالة تُمكّن المطورين من العمل مع مختلف تنسيقات الصور بسهولة. ومن أهمّ جوانب هذه المجموعة مزامنة خاصية الجذر في الصور. في هذا الدليل الشامل، سنستكشف تعقيدات مزامنة خاصية الجذر باستخدام Aspose.Imaging for Java.
@@ -98,11 +92,3 @@ A1: Aspose.Imaging for Java هي مكتبة Java توفر إمكانيات شا�
 ### س5: كيف يمكنني الحصول على الدعم لـ Aspose.Imaging لـ Java؟
 
 ج5: لأي مساعدة أو استفسار يمكنك زيارة منتدى الدعم [هنا](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

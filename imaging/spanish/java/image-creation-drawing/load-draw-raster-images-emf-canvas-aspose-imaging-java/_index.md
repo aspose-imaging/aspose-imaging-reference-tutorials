@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y dibujar una imagen rasterizada en un lienzo EMF usando Aspose.Imaging para Java
 
 ## Introducción
@@ -194,11 +189,3 @@ Los problemas comunes incluyen el manejo inadecuado de la eliminación de imáge
 - **Apoyo**: https://forum.aspose.com/c/imaging/14
 
 Esperamos que esta guía te sea útil en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

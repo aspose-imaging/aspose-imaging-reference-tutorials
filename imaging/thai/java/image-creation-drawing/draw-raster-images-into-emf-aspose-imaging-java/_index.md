@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีวาดภาพแรสเตอร์ลงใน EMF โดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -217,11 +212,3 @@ try (EmfImage emfMetafileImage = emfRecorderGraphics.endRecording()) {
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose.Imaging](https://forum.aspose.com/c/imaging/14) 
 
 ร่วมออกเดินทางกับ Aspose.Imaging สำหรับ Java วันนี้ และปลดล็อกศักยภาพใหม่ในการประมวลผลภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen des Ladens und Castings von Bildern mit Aspose.Imaging für Java
 
 ## Einführung
@@ -170,11 +165,3 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren. Weite
 - **Unterstützung**: Holen Sie sich Hilfe durch die [Aspose Forum](https://forum.aspose.com/c/imaging/14).
 
 Mit Aspose.Imaging für Java können Sie komplexe Bildverarbeitungsaufgaben einfach und effizient erledigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

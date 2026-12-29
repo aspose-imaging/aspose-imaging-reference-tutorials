@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG átalakítása HTML5 vászonná az Aspose.Imaging for Java segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz SVG fájlokat H
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezzel az átfogó útmutatóval felkészülhetsz arra, hogy kihasználd az Aspose.Imaging for Java erejét az SVG-k HTML5 vászonelemekké alakításában. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية رسم القطع الناقص على الصور باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -164,11 +159,3 @@ using (FileStream stream = new FileStream("YOUR_OUTPUT_DIRECTORY\DrawingEllipse_
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 حاول تنفيذ هذه التقنيات في مشروعك التالي وشاهد كيف يمكن لـ Aspose.Imaging for .NET تعزيز قدرات معالجة الصور لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini in Java: una guida completa all'utilizzo di Aspose.Imaging
 
 ## Introduzione
@@ -184,11 +179,3 @@ Pronti a fare il passo successivo? Provate a implementare queste tecniche nelle 
 - **Supporto**: [Forum di imaging Aspose](https://forum.aspose.com/c/imaging/14)
 
 Intraprendi il tuo percorso nell'elaborazione delle immagini con fiducia, sapendo di avere gli strumenti e le conoscenze per avere successo. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

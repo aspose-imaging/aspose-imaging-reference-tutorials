@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير ملفات EMF إلى تنسيقات نقطية باستخدام Aspose.Imaging لـ .NET: دليل كامل
 
 ## مقدمة
@@ -178,11 +173,3 @@ image.Save(outputfile + ".webp", new WebPOptions { VectorRasterizationOptions = 
 - **شراء**:للحصول على ترخيص كامل، قم بزيارة [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لتقييم Aspose.Imaging في [تجارب مجانية لـ Aspose](https://releases.aspose.com/imaging/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للوصول الشامل عبر [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

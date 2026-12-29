@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # GIF-afbeeldingen laden en bewerken in .NET met Aspose.Imaging: een complete handleiding
 
 ## Invoering
@@ -156,11 +151,3 @@ A5: Ja, er zijn diverse optimalisatietechnieken beschikbaar om het geheugengebru
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Til uw .NET-toepassingen naar een hoger niveau door beeldverwerking onder de knie te krijgen met Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

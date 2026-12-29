@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε σχεδίαση γραμμών και σχημάτων σε Java με το Aspose.Imaging
 
 ## Εισαγωγή
@@ -244,11 +239,3 @@ try (EmfImage image = graphics.endRecording()) {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Τώρα που έχετε έναν ολοκληρωμένο οδηγό για την υλοποίηση λειτουργιών σχεδίασης με το Aspose.Imaging για Java, ξεκινήστε να πειραματίζεστε και να ενσωματώνετε αυτές τις τεχνικές στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

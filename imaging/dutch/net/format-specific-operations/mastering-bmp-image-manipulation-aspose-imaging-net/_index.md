@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor BMP-beeldmanipulatie met Aspose.Imaging .NET
 
 ## Invoering
@@ -211,11 +206,3 @@ Als volgende stap kunt u meer geavanceerde functies verkennen in de [officiële 
 
 - [Documentatie](https://reference.aspose.com/imaging/net/)
 - [Download Bibliotheek](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

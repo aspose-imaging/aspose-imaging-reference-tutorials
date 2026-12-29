@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Poznaj optymalizację obrazu dzięki Aspose.Imaging .NET: ładowanie, buforowanie i przycinanie
 
 ## Wstęp
@@ -126,11 +121,3 @@ public class ExpandOrCropImageFeature
             // Zapisz zmodyfikowany obraz w formacie JPEG
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка гаммы изображения DICOM с помощью Aspose.Imaging для .NET
 
 При работе с медицинскими изображениями часто требуются точные настройки для улучшения их качества и четкости. Aspose.Imaging для .NET — это мощная библиотека, которая позволяет вам манипулировать различными форматами изображений, включая DICOM (Digital Imaging and Communications in Medicine). В этом пошаговом руководстве мы проведем вас через процесс настройки гаммы изображения DICOM с помощью Aspose.Imaging для .NET.
@@ -106,11 +100,3 @@ A4: Aspose.Imaging для .NET предлагает широкий спектр 
 ### В5: Как я могу получить техническую поддержку по Aspose.Imaging для .NET?
 
 A5: Для получения технической помощи и поддержки сообщества вы можете посетить [Форум Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

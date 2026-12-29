@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie ein CDR-Bild und speichern es als mehrseitiges PSD mit Aspose.Imaging für Java
 
 ## Einführung
@@ -209,11 +204,3 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Imaging für Java CD
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Wenn Sie dieser Anleitung folgen, sind Sie gut gerüstet, um CDR-Image-Lade- und Konvertierungsaufgaben in Ihren Java-Anwendungen mit Aspose.Imaging zu bewältigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

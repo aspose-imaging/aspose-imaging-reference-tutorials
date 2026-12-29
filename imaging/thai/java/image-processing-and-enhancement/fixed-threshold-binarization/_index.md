@@ -9,12 +9,6 @@ url: /th/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำ Fixed Threshold Binarization ขั้นสูงด้วย Aspose.Imaging สำหรับ Java
 
 ## บทนำ
@@ -139,11 +133,3 @@ A: ไลบรารีรองรับการปรับขนาด, ก
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

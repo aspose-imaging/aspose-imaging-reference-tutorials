@@ -79,11 +79,6 @@ url: /hu/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozzunk létre jpeg-et az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -248,17 +243,8 @@ A: Teljesen. A `ExifData` osztály lehetővé teszi a szabványos EXIF címkék,
 **Tesztelve ezzel:** Aspose.Imaging 24.10 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hatékony JPEG feldolgozás Java-ban az Aspose.Imaging segítségével: betöltés, mentés és optimalizálás](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Teljes körű Java képfeldolgozási útmutató az Aspose.Imaging for Java-val](/imaging/java/)
 - [Mesteri képműveletek Java-ban az Aspose.Imaging segítségével: részletes útmutató](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

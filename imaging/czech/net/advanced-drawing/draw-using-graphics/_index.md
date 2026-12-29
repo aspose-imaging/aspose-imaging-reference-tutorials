@@ -10,12 +10,6 @@ url: /cs/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kreslit grafiku pomocí Aspose.Imaging pro .NET
 
 ## Rychlé odpovědi
@@ -146,14 +140,6 @@ A: Aspose.Imaging pro .NET nabízí funkce jako tvorba, úprava a konverze obrá
 Nyní máte kompletní, připravený příklad pro produkci, který ukazuje **jak kreslit grafiku** pomocí Aspose.Imaging pro .NET. Nastavením možností obrázku, vymazáním povrchu, aplikací lineárního gradientu a kreslením tvarů můžete vytvořit vše od jednoduchých diagramů po složité, programově generované umělecké dílo. Pokud narazíte na nějaké potíže, komunita Aspose je skvělým místem, kde se můžete zeptat na pomoc.
 
 Pokud narazíte na problémy nebo máte otázky, neváhejte navštívit [Aspose.Imaging support forum](https://forum.aspose.com/) pro pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

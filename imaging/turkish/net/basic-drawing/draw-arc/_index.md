@@ -10,12 +10,6 @@ url: /tr/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET ile Yay Çizme
 
 Görüntü işleme dünyasında, **yay nasıl çizilir** yaygın bir görevdir ve herhangi bir grafiğe görsel çekicilik katabilir. Aspose.Imaging for .NET ile sadece birkaç C# satırıyla BMP görüntüler oluşturabilir, görüntü boyutunu ayarlayabilir ve bir kalemle yay çizebilirsiniz. Bu öğreticinin sonunda yay nasıl çizilir, grafik arka planı nasıl ayarlanır ve ortaya çıkan BMP dosyasını sorunsuz bir şekilde nasıl kaydedilir, tam olarak öğreneceksiniz.
@@ -151,11 +145,3 @@ A5: Destek ve tartışmalar için Aspose.Imaging forumunu [buradan](https://foru
 **Son Güncelleme:** 2026-02-09  
 **Test Edilen Versiyon:** Aspose.Imaging 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

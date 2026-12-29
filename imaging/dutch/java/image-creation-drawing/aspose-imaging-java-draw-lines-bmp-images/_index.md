@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak verbluffende BMP-afbeeldingen met Aspose.Imaging Java: lijnen tekenen en opslaan
 
 ## Invoering
@@ -214,11 +209,3 @@ De volgende stappen zijn het verkennen van geavanceerdere functies, zoals het ve
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u goed toegerust om Aspose.Imaging te integreren in uw Java-projecten voor robuuste mogelijkheden voor beeldmanipulatie. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

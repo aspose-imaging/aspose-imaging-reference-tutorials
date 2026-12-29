@@ -8,15 +8,6 @@ url: /id/net/compression-optimization/
 weight: 13
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Kompresi dan Optimasi Gambar .NET untuk Aspose.Imaging
 
 Mengoptimalkan gambar sangat penting untuk halaman web yang cepat dimuat, biaya penyimpanan yang lebih rendah, dan pengalaman pengguna yang lebih mulus. Di pusat ini Anda akan **membuat palet GIF khusus**, menjelajahi metode kompresi lossless dan lossy, serta menemukan trik peningkatan kinerja untuk berbagai format—semua menggunakan pustaka Aspose.Imaging yang kuat untuk .NET.
@@ -76,11 +67,3 @@ Pelajari cara mengoptimalkan gambar PNG Anda secara efektif menggunakan pustaka 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

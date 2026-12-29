@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile Görüntü İşlemede Ustalaşma: Gauss Wiener Filtresini Uygulama
 
 ## giriiş
@@ -215,11 +210,3 @@ Artık görüntüleri yüklemek, bunları işlenebilir bir biçime dönüştürm
 - **Destek Forumu**: [Aspose.Görüntüleme Topluluğu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzun projelerinizi gelişmiş görüntü işleme yetenekleriyle geliştirmenize yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

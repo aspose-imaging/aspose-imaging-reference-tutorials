@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EMF fájlok egyszerű SVG-vé konvertálása az Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -192,11 +187,3 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Prób�
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével felkészült leszel az Aspose.Imaging .NET használatával végzett összetett képkonverziók kezelésére. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

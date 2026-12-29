@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu v Javě s Aspose.Imaging: Komplexní průvodce
 
 ## Zavedení
@@ -230,11 +225,3 @@ Nyní jste zvládli základní techniky používání Aspose.Imaging pro Javu, o
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Tato příručka poskytuje komplexní základ pro využití Aspose.Imaging v Javě. Pochopením těchto technik můžete vylepšit své aplikace o výkonné funkce pro zpracování obrazu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

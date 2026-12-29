@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم منحنيات بيزير في Aspose.Imaging لـ .NET
 
 Aspose.Imaging for .NET هي مكتبة فعّالة توفر دعمًا شاملاً لمعالجة الصور. في هذا البرنامج التعليمي، سنرشدك خلال عملية رسم منحنيات بيزير باستخدام Aspose.Imaging for .NET. تُعد منحنيات بيزير أساسية لإنشاء رسومات سلسة وجذابة بصريًا في تطبيقات .NET.
@@ -134,11 +128,3 @@ image.Save();
 ### س5: أين يمكنني العثور على موارد ودعم إضافي لـ Aspose.Imaging لـ .NET؟
 
 أ5: يمكنك استكشاف [التوثيق](https://reference.aspose.com/imaging/net/) لـ Aspose.Imaging لـ .NET واطلب المساعدة في [منتدى Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

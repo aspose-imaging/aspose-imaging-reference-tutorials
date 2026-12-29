@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een afbeelding met behulp van Stream in Aspose.Imaging voor .NET
 
 Wilt u de kracht van Aspose.Imaging voor .NET benutten om moeiteloos verbluffende afbeeldingen te maken? Dan bent u hier aan het juiste adres! In deze uitgebreide handleiding leiden we u door het proces van het maken van afbeeldingen met Aspose.Imaging voor .NET. We beginnen met de vereisten en gaan vervolgens dieper in op het stapsgewijze proces, waarbij we elk voorbeeld uitsplitsen om ervoor te zorgen dat u de concepten goed beheerst.
@@ -116,12 +110,3 @@ A4: U kunt de gedetailleerde documentatie bekijken op [deze link](https://refere
 ### V5: Hoe verkrijg ik een tijdelijke licentie voor Aspose.Imaging voor .NET?
 
 A5: U kunt een tijdelijke licentie verkrijgen via de Aspose-website op [deze link](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

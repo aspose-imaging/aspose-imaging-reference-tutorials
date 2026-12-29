@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní zpracování obrázků v .NET pomocí Aspose.Imaging
 
 ## Zavedení
@@ -164,11 +159,3 @@ Pro další informace a pomoc:
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k řešení úloh zpracování obrazu ve vašich .NET aplikacích s jistotou a efektivitou. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging Java: تحميل صور JPEG وتدويرها تلقائيًا وحفظها
 
 ## مقدمة
@@ -187,11 +182,3 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo.jpg")) {
 - **يدعم**:انضم إلى منتدى المجتمع للحصول على المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14). 
 
 مع هذا الدليل الشامل، أنت جاهز تمامًا لمعالجة صور JPEG باستخدام Aspose.Imaging لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

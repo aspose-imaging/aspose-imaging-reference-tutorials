@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak TIFF Karelerini JPEG'lere Dönüştürme: Kapsamlı Bir Eğitim
 
 ## giriiş
@@ -227,11 +222,3 @@ Artık Aspose.Imaging for .NET kullanarak TIFF karelerini JPEG'lere etkili bir �
    - Dönüştürme ve düzenleme görevleri de dahil olmak üzere görüntü düzenleme işlemlerini basitleştiren güçlü bir kütüphanedir.
 2. **Aspose.Imaging kullanarak TIFF görüntülerini JPEG dışındaki formatlara dönüştürebilir miyim?**
    - Evet, Aspose.Imaging dönüştürme için geniş yelpazede görüntü formatlarını destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

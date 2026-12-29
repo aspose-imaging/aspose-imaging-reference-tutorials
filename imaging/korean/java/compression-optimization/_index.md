@@ -39,11 +39,6 @@ url: /ko/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용한 JPEG 이미지 압축 방법
 
 이 가이드에서는 **JPEG 파일을 시각적 품질을 유지하면서 효율적으로 압축하는 방법**을 배우게 되며, **JPEG 이미지를 최적화**, **이미지 파일 크기 감소**, 그리고 **PNG를 다른 형식으로 변환**하거나 **WebP 이미지를 생성**하는 방법도 확인할 수 있습니다. Aspose.Imaging for Java는 배치 처리, 프로그레시브 인코딩, 무손실 옵션 등을 지원하는 풍부한 API를 제공하며, 외부 네이티브 라이브러리가 필요하지 않습니다.
@@ -132,16 +127,8 @@ A: 무료 임시 라이선스로 테스트 시 평가 제한을 해제할 수 �
 **Tested With:** Aspose.Imaging 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Imaging Java를 사용한 JPEG를 PNG로 변환: 개발자 가이드](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Aspose.Imaging을 사용한 Java에서 TIFF 이미지 압축: LZW 압축 가이드](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Aspose.Imaging for Java를 사용한 JPEG2000 이미지 최적화](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

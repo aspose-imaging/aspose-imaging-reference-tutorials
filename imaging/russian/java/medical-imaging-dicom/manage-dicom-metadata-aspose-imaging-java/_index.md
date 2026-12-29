@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление метаданными DICOM в Java с помощью Aspose.Imaging
 
 В современном цифровом здравоохранении эффективное управление медицинскими изображениями имеет решающее значение. С ростом использования файлов DICOM (Digital Imaging and Communications in Medicine) разработчикам нужны надежные решения для эффективной обработки этих изображений, особенно когда речь идет о сохранении или манипулировании метаданными. Это руководство проведет вас по использованию Aspose.Imaging для Java для простого управления метаданными DICOM.
@@ -184,11 +179,3 @@ image.save(outputPath, exportOptions);
 - **Временная лицензия**: Получите один для тестирования через [временная страница лицензии](https://purchase.aspose.com/temporary-license/)
 
 Погрузитесь в мир и начните эффективно управлять метаданными DICOM с помощью Aspose.Imaging для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

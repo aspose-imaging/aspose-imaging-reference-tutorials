@@ -9,12 +9,6 @@ url: /cs/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Základní kreslení s Aspose.Imaging pro .NET
 
 Pokud jste někdy obdivovali krásu digitální grafiky a přemýšleli, jak ji vytvořit, jste na správném místě. **V tomto průvodci se naučíte, jak vytvořit elipsu pomocí Aspose.Imaging pro .NET** a zároveň ovládnout další základní kreslicí primitivy. Aspose.Imaging pro .NET otevírá svět možností, který vám umožní uvolnit vaši kreativitu prostřednictvím kreslení. Ať už jste zkušený vývojář nebo teprve začínáte ve světě .NET grafiky, tyto krok‑za‑krokem návody proces usnadní a zpříjemní.
@@ -85,11 +79,3 @@ A: Podívejte se na podrobné pod‑návody uvedené výše nebo navštivte ofic
 **Poslední aktualizace:** 2026-02-09  
 **Testováno s:** Aspose.Imaging for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

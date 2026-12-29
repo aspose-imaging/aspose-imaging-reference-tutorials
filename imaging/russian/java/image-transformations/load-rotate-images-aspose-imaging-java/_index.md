@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация загрузки и поворота изображений с помощью Aspose.Imaging для Java: руководство разработчика
 
 ## Введение
@@ -196,11 +191,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **Поддерживать:** Присоединяйтесь к сообществу и получите помощь по [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому руководству, вы сможете эффективно интегрировать Aspose.Imaging в свои проекты Java для легкой обработки загрузки и поворота изображений. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

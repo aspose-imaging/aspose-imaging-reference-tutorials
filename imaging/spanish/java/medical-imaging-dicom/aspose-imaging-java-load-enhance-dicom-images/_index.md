@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Imaging Java: Cargar y mejorar imágenes DICOM
 
 ## Introducción
@@ -206,11 +201,3 @@ Ya domina los conceptos básicos de carga, ajuste y almacenamiento de imágenes 
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
 
 Con este tutorial, ya estás preparado para mejorar tus aplicaciones Java con potentes funciones de procesamiento de imágenes usando Aspose.Imaging. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

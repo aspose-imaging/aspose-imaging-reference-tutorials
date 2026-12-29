@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Экспорт векторных изображений в PSD с помощью Aspose.Imaging .NET
 
 Добро пожаловать в это подробное руководство по экспорту векторных изображений из формата CDR в PSD с сохранением их векторных свойств с помощью Aspose.Imaging .NET.
@@ -169,11 +164,3 @@ File.Delete(outputDir + "result.psd");
 - **Поддерживать**: Присоединяйтесь к сообществу в [Форумы Aspose](https://forum.aspose.com/c/imaging/14) за помощь и обсуждения.
 
 Мы надеемся, что это руководство поможет вам интегрировать функцию экспорта векторных изображений в ваши проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de texto y medidas con Aspose.Imaging .NET
-
 
 ¿Te intriga la idea de medir texto con precisión dentro de imágenes? ¡Estás en el lugar correcto! En este artículo, profundizaremos en el mundo de la medición de texto con Aspose.Imaging para .NET. Exploraremos esta potente biblioteca .NET, que ofrece capacidades de medición de texto precisas y eficientes. Al terminar de leer, estarás en el camino correcto para convertirte en un experto en medición de texto.
 
@@ -36,11 +29,3 @@ Este artículo te ha guiado para dominar la medición de texto con Aspose.Imagin
 ## Tutoriales de texto y medidas
 ### [Medir texto en Aspose.Imaging para .NET](./measure-text/)
 Mida texto en imágenes con Aspose.Imaging para .NET. Una potente biblioteca .NET. Medición de texto precisa y eficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

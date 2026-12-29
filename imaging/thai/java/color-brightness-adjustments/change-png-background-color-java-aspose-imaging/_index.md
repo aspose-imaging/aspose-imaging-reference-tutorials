@@ -14,11 +14,6 @@ url: /th/java/color-brightness-adjustments/change-png-background-color-java-aspo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เปลี่ยนสีพื้นหลัง PNG ใน Java ด้วย Aspose.Imaging
 
 ## บทนำ
@@ -216,11 +211,3 @@ A: [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) มีการ
 **อัปเดตล่าสุด:** 2026-03-04  
 **ทดสอบกับ:** Aspose.Imaging 25.5 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

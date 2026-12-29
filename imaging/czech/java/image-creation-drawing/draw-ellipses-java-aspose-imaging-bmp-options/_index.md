@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky v Javě s Aspose.Imaging: Kreslení elips pomocí možností BMP
 
 ## Zavedení
@@ -194,11 +189,3 @@ Jako další kroky zvažte prozkoumání dalších kreslicích funkcí poskytova
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Využitím Aspose.Imaging můžete vylepšit své Java aplikace o robustní funkce pro manipulaci s obrázky. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation d'images : utiliser Aspose.Imaging Java pour faire pivoter et ajouter des filigranes
 
 ## Introduction
@@ -261,11 +256,3 @@ A5 : Envisagez de traiter les images volumineuses en morceaux plus petits, en t
 - **Forum d'assistance :** [Prise en charge d'Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Nous espérons que ce tutoriel vous aura permis d'améliorer vos tâches de traitement d'images avec Aspose.Imaging pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

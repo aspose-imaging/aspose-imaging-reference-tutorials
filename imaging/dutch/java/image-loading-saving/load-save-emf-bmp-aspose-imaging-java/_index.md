@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: EMF-bestanden laden en opslaan als BMP met Aspose.Imaging Java
 
 ## Invoering
@@ -175,11 +170,3 @@ A: Test altijd met verschillende bestandsgrootten, ga zorgvuldig om met uitzonde
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Door deze tutorial te volgen, bent u in staat om efficiënt met EMF-bestanden om te gaan en de krachtige functies van Aspose.Imaging in uw Java-projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

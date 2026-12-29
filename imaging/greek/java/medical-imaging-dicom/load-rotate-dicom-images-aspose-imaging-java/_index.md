@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να περιστρέψετε μια εικόνα DICOM χρησιμοποιώντας το Aspose.Imaging για Java
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό χρήσης **Aspose.Imaging για Java** για να φορτώνετε, να περιστρέφετε και να αποθηκεύετε εικόνες DICOM αποτελεσματικά. Είτε είστε νέοι στην ιατρική απεικόνιση είτε θέλετε να βελτιώσετε τα υπάρχοντα έργα σας, αυτό το σεμινάριο θα σας εξοπλίσει με τις απαραίτητες δεξιότητες για να χειρίζεστε αρχεία DICOM χωρίς κόπο.
@@ -187,11 +182,3 @@ A5: Ελέγξτε ξανά τον κώδικά σας για σφάλματα �
 - **Υποστήριξη**: Ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14).
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να χειρίζεστε περιστροφές εικόνων DICOM σε Java με σιγουριά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

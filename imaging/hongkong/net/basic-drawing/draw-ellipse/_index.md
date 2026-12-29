@@ -8,13 +8,6 @@ url: /zh-hant/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for .NET 繪製橢圓
 
 在本教學中，我們將示範 **如何繪製橢圓**，使用 Aspose.Imaging for .NET。Aspose.Imaging 是一個功能強大的函式庫，允許您在 .NET 應用程式中操作與建立各種格式的影像。我們將先介紹概念與先決條件，然後將每個範例分解為多個步驟，以確保清晰易懂。
@@ -161,14 +154,6 @@ Aspose.Imaging for .NET 提供多項功能，包括影像建立、操作、轉�
 ### Q5：若遇到問題，如何取得 Aspose.Imaging for .NET 的支援？
 
 您可在 [forum](https://forum.aspose.com/) 向 Aspose 社群尋求協助與支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

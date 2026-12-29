@@ -10,12 +10,6 @@ url: /es/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar una marca de agua – Marca de agua diagonal en imágenes (Java)
 
 Si buscas **how to add watermark** a tus imágenes con una elegante orientación diagonal, Aspose.Imaging for Java lo hace sin complicaciones. En este tutorial paso a paso, te mostraremos cómo agregar una marca de agua de texto rotada 45 grados a una imagen JPG (o cualquier formato compatible). No necesitas ser un experto en Java; cada bloque se explica en lenguaje sencillo para que puedas replicar el resultado en minutos.
@@ -174,11 +168,3 @@ Al abrir `AddDiagonalWatermarkToImage_out.jpg` verás el texto rojo, semitranspa
 **Última actualización:** 2026-01-09  
 **Probado con:** Aspose.Imaging for Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

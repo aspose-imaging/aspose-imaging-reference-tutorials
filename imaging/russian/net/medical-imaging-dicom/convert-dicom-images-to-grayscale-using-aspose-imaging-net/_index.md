@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Руководство по преобразованию изображений DICOM в оттенки серого с использованием Aspose.Imaging .NET для медицинской визуализации
 
 Добро пожаловать в наш подробный учебник по преобразованию изображений DICOM в оттенки серого с использованием мощной библиотеки Aspose.Imaging в .NET. Это руководство поможет вам справиться с общими проблемами, связанными с данными медицинских изображений, независимо от того, обрабатываете ли вы большие наборы данных или интегрируете обработку изображений в приложение для здравоохранения.
@@ -151,11 +146,3 @@ dicomImage.Save(@"YOUR_OUTPUT_DIRECTORY/GrayscalingOnDICOM_out.bmp", new BmpOpti
 - [Бесплатная пробная версия](https://releases.aspose.com/imaging/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

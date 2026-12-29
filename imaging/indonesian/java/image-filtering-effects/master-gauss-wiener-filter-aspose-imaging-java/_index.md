@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar dengan Aspose.Imaging Java: Menerapkan Filter Gauss Wiener
 
 ## Perkenalan
@@ -215,11 +210,3 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Imaging untuk Java guna mem
 - **Forum Dukungan**: [Komunitas Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Kami harap panduan ini memberdayakan Anda untuk menyempurnakan proyek Anda dengan kemampuan pemrosesan gambar yang canggih. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

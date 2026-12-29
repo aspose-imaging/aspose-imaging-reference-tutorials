@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить и извлечь данные JPEG EXIF с помощью Aspose.Imaging Java
 
 ## Введение
@@ -222,11 +217,3 @@ A5: Форум сообщества Aspose — отличное место, гд
 - **Бесплатная пробная версия**: протестируйте функции Aspose.Imaging с помощью бесплатной пробной версии, доступной по адресу [Загрузки Aspose](https://releases.aspose.com/imaging/java/)
 - **Временная лицензия**: Подать заявку на расширенный доступ через [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Взаимодействуйте с сообществом [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

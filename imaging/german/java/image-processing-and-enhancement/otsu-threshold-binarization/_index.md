@@ -10,12 +10,6 @@ url: /de/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Otsu Threshold Binarisierung mit Aspose.Imaging für Java anwendet
 
 Wenn Sie **Otsu‑Schwellenwert anwenden** auf ein Bild in einem Java‑Projekt benötigen, sind Sie hier genau richtig. In diesem Tutorial führen wir Sie durch den gesamten Workflow – Laden eines Bildes, Zwischenspeichern für schnellen Zugriff, automatisches Bestimmen des optimalen Schwellenwerts und schließlich das Speichern des binarisierten Ergebnisses. Am Ende haben Sie ein einsatzbereites Snippet, das nahtlos in jede Java‑basierte Bildverarbeitungspipeline passt.
@@ -115,11 +109,3 @@ A: Absolut. Wenden Sie Filter (z. B. `filterGaussianBlur`) vor dem Aufruf von 
 **Zuletzt aktualisiert:** 2026-01-17  
 **Getestet mit:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

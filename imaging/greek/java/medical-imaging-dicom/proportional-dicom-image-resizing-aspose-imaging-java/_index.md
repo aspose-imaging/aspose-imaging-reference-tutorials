@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την αλλαγή μεγέθους εικόνας DICOM με το Aspose.Imaging Java
 
 Δυσκολεύεστε να αλλάξετε αναλογικά το μέγεθος εικόνων DICOM στις εφαρμογές Java που χρησιμοποιείτε; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες κατά τον χειρισμό αρχείων ιατρικής απεικόνισης όπως το DICOM λόγω της εξειδικευμένης μορφής τους και της ανάγκης για ακρίβεια. Σε αυτόν τον ολοκληρωμένο οδηγό, θα εξερευνήσουμε πώς να αλλάξετε αποτελεσματικά το μέγεθος εικόνων DICOM χρησιμοποιώντας το Aspose.Imaging για Java, εστιάζοντας στις αναλογικές ρυθμίσεις ύψους διατηρώντας παράλληλα την ακεραιότητα της εικόνας.
@@ -207,11 +202,3 @@ public class FeatureResizeHeightProportional {
 - **Υποστήριξη**: https://forum.aspose.com/c/imaging/14
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να εμβαθύνετε την κατανόησή σας και να εφαρμόσετε αποτελεσματικά το Aspose.Imaging στις εφαρμογές Java σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

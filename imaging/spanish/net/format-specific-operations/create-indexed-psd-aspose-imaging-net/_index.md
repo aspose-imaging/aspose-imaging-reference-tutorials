@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear archivos PSD indexados con Aspose.Imaging para .NET: guía paso a paso
 
 ## Introducción
@@ -153,11 +148,3 @@ Ya dominas los fundamentos de la creación de archivos PSD indexados con Aspose.
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese hoy en su viaje de imágenes con Aspose.Imaging y descubra nuevas posibilidades en la manipulación de imágenes digitales!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

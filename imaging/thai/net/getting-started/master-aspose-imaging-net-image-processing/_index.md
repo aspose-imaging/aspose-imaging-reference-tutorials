@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Imaging .NET เพื่อการประมวลผลภาพที่มีประสิทธิภาพ: โหลด กรอง และบันทึก
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ Aspose.Imaging สามารถใช้งานได้ในสถาน�
 - **ซื้อใบอนุญาต**:มีลิงค์ซื้อโดยตรงที่ [หน้าการซื้อของ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**: มีจำหน่ายที่ [หน้าวางจำหน่าย](https://releases.aspose.com/imaging/net/) และ [ส่วนใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**: หากมีข้อสงสัยใด ๆ โปรดเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

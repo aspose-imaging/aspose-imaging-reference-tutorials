@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ukládání rámců TIFF jako PNG pomocí Aspose.Imaging v .NET
 
 ## Zvládnutí zpracování obrazu v .NET: Podrobný návod k ukládání snímků TIFF jako souborů PNG pomocí Aspose.Imaging
@@ -183,11 +178,3 @@ Udělejte další krok a začněte toto řešení implementovat do svých projek
 - [Bezplatná zkušební verze](https://releases.aspose.com/imaging/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

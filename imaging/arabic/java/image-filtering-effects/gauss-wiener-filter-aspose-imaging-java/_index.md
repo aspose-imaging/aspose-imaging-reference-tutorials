@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور: تطبيق مرشح Gauss Wiener باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -185,11 +180,3 @@ image.save(outputDir);
 - **رخصة الشراء:** يزور [شراء Aspose](https://purchase.aspose.com/buy) للحصول على خيارات الترخيص.
 - **النسخة التجريبية المجانية والترخيص المؤقت:** ابدأ بفترة تجريبية مجانية أو احصل على ترخيص مؤقت من [النسخة التجريبية المجانية والترخيص لبرنامج Aspose](https://releases.aspose.com/imaging/java/).
 - **منتدى الدعم:** التفاعل مع المجتمع على [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

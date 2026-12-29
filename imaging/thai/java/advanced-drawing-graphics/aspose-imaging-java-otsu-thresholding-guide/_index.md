@@ -65,10 +65,6 @@ url: /th/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภาพเป็นสีทึบด้วย Otsu โดยใช้ Aspose Imaging for Java
 
 ## บทนำ
@@ -269,10 +265,3 @@ A: เยี่ยมชม [Aspose](https://purchase.aspose.com/buy) เพื�
 - [การแปลงสีทึบด้วย Bradley Threshold ด้วย Aspose.Imaging for Java: คู่มือขั้นตอนโดยขั้นตอน](/imaging/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/)
 - [คู่มือครบวงจร: Aspose.Imaging Java สำหรับการประมวลผลและส่งออกภาพ](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [โหลดและประมวลผลภาพใน Java ด้วย Aspose.Imaging – คู่มือขั้นสูง](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

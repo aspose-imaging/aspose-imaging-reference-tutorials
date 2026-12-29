@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας με το Aspose.Imaging Java: Φόρτωση και δυαδοποίηση PNG
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ A5: Επεξεργαστείτε εικόνες διαδοχικά και δια
 - **Υποστήριξη:** [Φόρουμ Κοινότητας](https://forum.aspose.com/c/imaging/14)
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να βελτιώσετε περαιτέρω την κατανόηση και την εφαρμογή του Aspose.Imaging για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

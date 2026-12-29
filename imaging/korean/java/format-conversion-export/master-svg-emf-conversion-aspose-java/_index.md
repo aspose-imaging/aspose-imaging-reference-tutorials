@@ -65,11 +65,6 @@ url: /ko/java/format-conversion-export/master-svg-emf-conversion-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 활용한 SVG → EMF 변환 마스터하기
 
 ## 소개
@@ -279,9 +274,3 @@ A: 멀티스레드 처리를 활성화하고, 단일 `EmfOptions` 인스턴스�
 - [Load SVG Image in Java with Aspose.Imaging: A Step‑By‑Step Guide](/imaging/java/vector-graphics-svg/load-svg-image-aspose-imaging-java/)
 - [Java EMF to SVG Conversion with Aspose.Imaging: A Complete Guide](/imaging/java/vector-graphics-svg/emf-to-svg-conversion-java-aspose-imaging/)
 - [Convert EMF to Multiple Formats with Aspose.Imaging Java: Complete Guide](/imaging/java/format-conversion-export/convert-emf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

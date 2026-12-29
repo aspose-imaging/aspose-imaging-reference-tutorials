@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการรูปภาพใน Java ด้วย Aspose.Imaging: การวาดวงรีโดยใช้ตัวเลือก BMP
 
 ## การแนะนำ
@@ -194,11 +189,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 การใช้ประโยชน์จาก Aspose.Imaging ช่วยให้คุณยกระดับแอปพลิเคชัน Java ของคุณด้วยฟีเจอร์การจัดการรูปภาพที่มีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

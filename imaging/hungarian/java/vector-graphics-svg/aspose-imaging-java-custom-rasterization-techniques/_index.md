@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Aspose.Imaging Java segítségével: Egyedi raszterezési technikák
 
 ## Bevezetés
@@ -234,11 +229,3 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be alapértelmezett be
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével felkészült leszel az összetett képfeldolgozási feladatok kezelésére Java nyelven az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

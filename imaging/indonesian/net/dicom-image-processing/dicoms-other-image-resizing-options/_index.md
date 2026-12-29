@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi Pengubahan Ukuran Gambar Lain DICOM di Aspose.Imaging untuk .NET
 
 Apakah Anda ingin bekerja dengan gambar DICOM (Digital Imaging and Communications in Medicine) dalam aplikasi .NET Anda? Aspose.Imaging untuk .NET menyediakan seperangkat alat yang hebat untuk memanipulasi gambar DICOM secara efisien. Dalam tutorial ini, kita akan membahas "Opsi Pengubahan Ukuran Gambar Lain DICOM" menggunakan Aspose.Imaging untuk .NET. Kita akan membahas prasyarat, mengimpor namespace, dan menyediakan panduan langkah demi langkah untuk membantu Anda memahami dan menerapkan pengubahan ukuran gambar DICOM secara efektif.
@@ -115,11 +109,3 @@ A4: Ya, Aspose.Imaging for .NET umumnya digunakan dalam aplikasi perawatan keseh
 ### Q5: Dapatkah saya memperoleh lisensi sementara untuk Aspose.Imaging untuk .NET?
 aku
 A5: Ya, Anda dapat memperoleh lisensi sementara untuk keperluan pengujian dan evaluasi. Kunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk informasi lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM tömörítés az Aspose.Imaging for .NET programban
 
 Az orvosi képalkotás világában a DICOM (Digital Imaging and Communications in Medicine) szabvány kiemelkedő fontosságú az orvosi képek tárolásában és megosztásában. Az Aspose.Imaging for .NET, egy hatékony .NET könyvtár, átfogó támogatást nyújt a DICOM képekkel való munkához. Ez az oktatóanyag végigvezeti Önt a DICOM tömörítés folyamatán az Aspose.Imaging for .NET használatával. Részletesen lebontjuk az egyes lépéseket, és elmagyarázzuk a folyamatot.
@@ -159,11 +153,3 @@ A4: Meglátogathatja a [Aspose.Imaging fórumok](https://forum.aspose.com/) hogy
 ### 5. kérdés: Van elérhető próbaverzió az Aspose.Imaging for .NET-ből tesztelésre?
 
 A5: Igen, beszerezhet egy [ingyenes próbalicenc](https://releases.aspose.com/) az Aspose.Imaging .NET-hez való tesztelésére vásárlás előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

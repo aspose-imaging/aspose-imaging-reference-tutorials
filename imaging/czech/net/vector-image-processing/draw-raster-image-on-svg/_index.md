@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit rastrový obrázek na SVG v Aspose.Imaging pro .NET
-
 
 Ve světě programování v .NET je Aspose.Imaging spolehlivou a všestrannou knihovnou pro zpracování různých úloh souvisejících s obrázky. Jednou z fascinujících funkcí, které nabízí, je možnost kreslení rastrového obrázku na SVG plátno. V tomto podrobném návodu vás provedeme procesem kreslení rastrového obrázku na SVG pomocí Aspose.Imaging pro .NET.
 
@@ -106,14 +99,3 @@ Pro více informací a podrobnou dokumentaci navštivte [Dokumentace k Aspose.Im
 
 ### Jak mohu získat dočasnou licenci pro Aspose.Imaging pro .NET?
    Dočasné povolení můžete získat od [zde](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

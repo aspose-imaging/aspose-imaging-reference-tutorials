@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET-afbeeldingsmetagegevens en EXIF-zelfstudies met Aspose.Imaging
 
 Onze metadata- en EXIF-tutorials bieden uitgebreide begeleiding bij het beheren van beeldinformatie met Aspose.Imaging in .NET. Deze gedetailleerde handleidingen laten zien hoe u EXIF-gegevens kunt lezen en schrijven, XMP-metadata kunt beheren, miniatuurinformatie kunt verwerken en metadatabehoud kunt implementeren tijdens beeldverwerking. Elke tutorial bevat complete C#-codevoorbeelden voor veelvoorkomende metadatascenario's, waarmee u robuuste applicaties kunt bouwen die kritieke beeldinformatie behouden tijdens verwerkingsworkflows.
@@ -48,11 +43,3 @@ Leer hoe u moeiteloos EXIF-gegevens voor JPEG-afbeeldingen schrijft en wijzigt m
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

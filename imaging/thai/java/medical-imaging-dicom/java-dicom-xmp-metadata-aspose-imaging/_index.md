@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การจัดการภาพ DICOM ใน Java: เพิ่มและจัดการข้อมูลเมตา XMP ด้วย Aspose.Imaging
 
 ในสภาพแวดล้อมการดูแลสุขภาพแบบดิจิทัลในปัจจุบัน การจัดการภาพทางการแพทย์อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ การจัดการไฟล์ Digital Imaging and Communications in Medicine (DICOM) จะซับซ้อนยิ่งขึ้นเมื่อคุณต้องเพิ่มข้อมูลเมตาแบบกำหนดเองเพื่อการจัดการข้อมูลที่ดีขึ้น บทช่วยสอนนี้จะอธิบายวิธีการโหลด แก้ไข และบันทึกภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ Java คุณจะได้เรียนรู้วิธีการผสานรวมข้อมูลเมตา XMP เข้ากับเวิร์กโฟลว์ DICOM ของคุณอย่างราบรื่น
@@ -231,11 +226,3 @@ new File(outDir + "/output.dcm").delete();
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มบูรณาการความสามารถในการประมวลผลภาพที่ทรงพลังเหล่านี้ลงในแอปพลิเคชัน Java ของคุณวันนี้ และปรับปรุงวิธีการจัดการภาพ DICOM ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

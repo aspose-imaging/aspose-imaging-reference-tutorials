@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ hình ảnh FODG với Aspose.Imaging cho Java
 
 Nếu bạn đang muốn tận dụng sức mạnh của Aspose.Imaging for Java để thao tác và chuyển đổi hình ảnh hiệu quả, bạn đã đến đúng nơi rồi. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình làm việc với Aspose.Imaging for Java, từ các điều kiện tiên quyết đến việc nhập các gói và chia nhỏ từng ví dụ thành nhiều bước dễ thực hiện.
@@ -121,11 +115,3 @@ Aspose.Imaging for Java hỗ trợ nhiều định dạng hình ảnh, bao gồm
 ### Câu hỏi 5: Aspose.Imaging cho Java có phù hợp để xử lý hình ảnh hàng loạt không?
 
 Có, Aspose.Imaging for Java rất phù hợp để xử lý hình ảnh hàng loạt. Bạn có thể sử dụng nó để tự động hóa việc xử lý và chuyển đổi nhiều hình ảnh một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

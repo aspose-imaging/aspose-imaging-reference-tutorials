@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG-Bildverarbeitung in .NET mit Aspose.Imaging meistern
 
 ## Einführung
@@ -204,11 +199,3 @@ Wenn Sie diese Techniken beherrschen, können Sie Aspose.Imaging für .NET nutze
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Entdecken Sie diese Ressourcen und wenden Sie sich bei Fragen an unseren Support. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

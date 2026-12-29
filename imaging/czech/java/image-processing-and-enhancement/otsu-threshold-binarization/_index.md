@@ -10,12 +10,6 @@ url: /cs/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Otsu Threshold Binarizaci s Aspose.Imaging pro Java
 
 Pokud potřebujete **aplikovat Otsu threshold** na obrázek v Java projektu, jste na správném místě. V tomto tutoriálu projdeme celý postup – načtení obrázku, jeho cachování pro rychlý přístup, automatické určení optimálního prahu a nakonec uložení binarizovaného výstupu. Na konci budete mít připravený úryvek kódu, který se snadno integruje do jakéhokoli Java‑založeného pipeline pro zpracování obrazu.
@@ -115,11 +109,3 @@ A: Rozhodně. Aplikujte filtry (např. `filterGaussianBlur`) před voláním `bi
 **Last Updated:** 2026-01-17  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

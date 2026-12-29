@@ -44,12 +44,6 @@ url: /ar/java/document-conversion-and-processing/understanding-rgb-color-system/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دورة معالجة الصور بجافا: فهم نظام الألوان RGB
 
 في مشهد البرمجيات سريع التطور اليوم، **Java image processing tutorial** ضرورية للمطورين الذين يحتاجون إلى معالجة الصور برمجياً. سواء كنت تبني خدمة ويب تُعيد تحجيم ملفات المستخدمين، أو تطبيقًا محمولًا يضيف فلاتر، أو أداة سطح مكتب تُحوِّل الصيغ القديمة، فإن إتقان التعامل مع الصور باستخدام Aspose.Imaging for Java يمنحك أساسًا موثوقًا وعالي الأداء. في هذا الدليل سنستعرض المتطلبات المسبقة، نستورد الحزم المطلوبة، ونقودك عبر مثال عملي يحول صورة TIFF إلى نسخة CMYK.
@@ -156,11 +150,3 @@ try {
 - [إتقان معالجة الصور بجافا باستخدام Aspose.Imaging: تقنيات التحميل والتظليل](/imaging/java/getting-started/aspose-imaging-java-image-processing/)
 - [إدارة ألوان الصور بجافا: إتقان ملفات ICC مع Aspose.Imaging](/imaging/java/color-brightness-adjustments/aspose-imaging-java-image-color-management/)
 - [تحويل الصور إلى تدرجات الرمادي في جافا باستخدام Aspose.Imaging: دليل شامل](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

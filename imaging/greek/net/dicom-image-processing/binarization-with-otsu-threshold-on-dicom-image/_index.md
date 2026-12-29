@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυαδοποίηση με Otsu Threshold σε εικόνα DICOM στο Aspose.Imaging για .NET
 
 Στον κόσμο της επεξεργασίας και χειρισμού εικόνων, τα αποτελεσματικά εργαλεία και οι βιβλιοθήκες είναι απαραίτητα. Το Aspose.Imaging για .NET είναι μια τέτοια ισχυρή βιβλιοθήκη που δίνει τη δυνατότητα στους προγραμματιστές να εργάζονται με διάφορες μορφές εικόνας, συμπεριλαμβανομένων αρχείων DICOM (Ψηφιακή Απεικόνιση και Επικοινωνίες στην Ιατρική). Σε αυτόν τον ολοκληρωμένο οδηγό, θα εξερευνήσουμε τη διαδικασία δυαδοποίησης με το Otsu Threshold σε μια εικόνα DICOM χρησιμοποιώντας το Aspose.Imaging για .NET. Θα αναλύσουμε τη διαδικασία σε εύκολα βήματα, διασφαλίζοντας ότι μπορείτε να εφαρμόσετε αυτήν τη λειτουργία απρόσκοπτα στα έργα σας.
@@ -98,11 +92,3 @@ A4: Για τεκμηρίωση, επισκεφθείτε την ιστοσελ�
 ### Ε5: Μπορώ να δοκιμάσω το Aspose.Imaging για .NET πριν από την αγορά;
 
 A5: Ναι, μπορείτε να εξερευνήσετε τις δυνατότητες του Aspose.Imaging για .NET κατεβάζοντας μια δωρεάν δοκιμαστική έκδοση από το [αυτός ο σύνδεσμος](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

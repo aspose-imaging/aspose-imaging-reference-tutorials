@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Blur an Image Using Aspose.Imaging for .NET
 
 Blurring images can enhance their aesthetic appeal or obscure sensitive information efficiently—a common requirement in image processing tasks. This comprehensive guide will show you how to use the Aspose.Imaging library for .NET to apply Gaussian blur effects.
@@ -159,11 +154,3 @@ You've learned how to blur an image using Aspose.Imaging for .NET, complete with
 - **Free Trial**: [Start a Free Trial](https://releases.aspose.com/imaging/net/)
 - **Temporary License**: [Get Your Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

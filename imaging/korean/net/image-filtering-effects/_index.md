@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 위한 .NET 이미지 필터링 및 효과 튜토리얼
 
 Aspose.Imaging .NET 필터링 튜토리얼을 통해 전문적인 이미지 효과를 적용하는 방법을 알아보세요. 이 상세한 가이드에서는 다양한 필터 유형을 구현하고, 흐림 및 선명 효과를 적용하고, 위너 및 가우시안 필터를 사용하여 노이즈를 줄이고, 사용자 지정 이미지 향상 알고리즘을 만드는 방법을 보여줍니다. 각 튜토리얼에는 고급 필터링 기능을 통해 시각적으로 멋진 이미지를 만드는 방법을 보여주는 C# 코드 예제가 포함되어 있어 .NET 이미지 처리 애플리케이션을 더욱 효과적으로 활용할 수 있습니다.
@@ -45,11 +40,3 @@ Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 Otsu 임계값 이진
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

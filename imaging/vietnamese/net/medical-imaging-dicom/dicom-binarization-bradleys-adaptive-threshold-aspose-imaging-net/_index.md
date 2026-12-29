@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhị phân hóa hình ảnh DICOM bằng cách sử dụng ngưỡng thích ứng của Bradley với Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ A5: Mặc dù hiệu quả, nhưng nó phù hợp nhất với những hình ả
 - **Ủng hộ**: Nếu có bất kỳ câu hỏi nào, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Imaging cho .NET và mở khóa những khả năng mới trong hình ảnh y tế!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

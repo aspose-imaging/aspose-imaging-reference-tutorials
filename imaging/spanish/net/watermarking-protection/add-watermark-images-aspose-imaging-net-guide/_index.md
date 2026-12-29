@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir una marca de agua a las imágenes con Aspose.Imaging para .NET: una guía completa
 
 ## Introducción
@@ -161,11 +156,3 @@ Siguiendo esta guía, ha aprendido a añadir marcas de agua a imágenes con Aspo
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Al aprovechar estos recursos, podrá explorar y dominar la biblioteca Aspose.Imaging para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alinhamento de strings mestre em .NET usando Aspose.Imaging
 
 ## Introdução
@@ -185,11 +180,3 @@ Pronto para experimentar? Implemente esta solução no seu próximo projeto e ve
    - Uma biblioteca poderosa para processamento de imagens, incluindo desenho de texto com vários alinhamentos.
 2. **Como configuro o Aspose.Imaging para .NET?**
    - Instale via Gerenciador de Pacotes NuGet ou CLI, conforme descrito na seção de configuração.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

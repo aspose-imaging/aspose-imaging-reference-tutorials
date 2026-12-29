@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java Kullanarak BMP Dosyalarında Dikdörtgenler Nasıl Çizilir
 
 ## giriiş
@@ -185,11 +180,3 @@ Bu kılavuzu takip ederek, BMP dosyalarında dikdörtgenler çizmek için Aspose
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/imaging/14)
 
 Artık tüm araçlara ve bilgiye sahip olduğunuza göre, görüntü işlemede yaratıcılığınızı ortaya çıkarmak için Aspose.Imaging for Java'yı denemeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

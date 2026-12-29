@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak DICOM Görüntüsü Nasıl Yüklenir: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -172,11 +167,3 @@ Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/imaging/14) Destek a
 - **Destek:** Yardım için Aspose topluluğunun destek forumuna katılın.
 
 Bu kılavuzu takip ederek, Java uygulamalarınızda Aspose.Imaging'in yeteneklerinden yararlanmaya başlamak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

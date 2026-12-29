@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：計量許可和使用
 
 ## 介紹
@@ -209,11 +204,3 @@ Aspose.Imaging 的計量許可功能非常靈活。以下是一些實際應用�
 - **購買和免費試用**：立即開始免費試用 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 
 有了這份全面的指南，您現在就可以在 Java 應用程式中有效地實現 Aspose.Imaging 的計量許可。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

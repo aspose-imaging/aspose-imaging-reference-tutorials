@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging का उपयोग करके DICOM छवि को कैसे लोड और घुमाएँ
 
 उपयोग करने के बारे में इस व्यापक गाइड में आपका स्वागत है **जावा के लिए Aspose.Imaging** DICOM छवियों को कुशलतापूर्वक लोड, घुमाएँ और सहेजें। चाहे आप मेडिकल इमेजिंग में नए हों या अपनी मौजूदा परियोजनाओं को बेहतर बनाना चाहते हों, यह ट्यूटोरियल आपको DICOM फ़ाइलों को आसानी से मैनिपुलेट करने के लिए आवश्यक कौशल से लैस करेगा।
@@ -187,11 +182,3 @@ A5: वाक्यविन्यास त्रुटियों के ल�
 - **सहायता**: पर मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14).
 
 इस गाइड का पालन करके, अब आप जावा में DICOM इमेज रोटेशन को आत्मविश्वास के साथ संभालने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

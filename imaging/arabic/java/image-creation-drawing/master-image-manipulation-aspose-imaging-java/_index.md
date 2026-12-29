@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا باستخدام Aspose.Imaging
 
 **مقدمة**
@@ -210,11 +205,3 @@ try (Image image = Image.load(dataDir + "sampleTiff1.tiff")) {
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 ابدأ بتنفيذ تقنيات معالجة الصور القوية هذه في مشاريع Java الخاصة بك اليوم مع Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

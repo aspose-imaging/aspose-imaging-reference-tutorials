@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 효율적인 이미지 로딩 및 크기 조정 마스터하기
 
 ## 소개
@@ -169,11 +164,3 @@ image.Save(outputPath);
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 .NET용 Aspose.Imaging을 살펴보고 이미지 처리 역량을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

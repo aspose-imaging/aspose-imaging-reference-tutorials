@@ -80,10 +80,6 @@ url: /hi/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Imaging के साथ PNG रिज़ॉल्यूशन कैसे सेट करें
 
 ## परिचय
@@ -308,11 +304,3 @@ PNG रिज़ॉल्यूशन सेट करने, पिक्से
 - [Java में Aspose.Imaging लाइब्रेरी के साथ PNG अपारदर्शिता में महारत](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java इमेज रिज़ॉल्यूशन – Aspose.Imaging for Java के साथ इमेज रिज़ॉल्यूशन एलाइनमेंट में महारत](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Java में Aspose.Imaging के साथ इमेज लोडिंग में महारत: स्टेप‑बाय‑स्टेप गाइड](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

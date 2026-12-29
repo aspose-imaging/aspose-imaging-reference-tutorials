@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας σε Java με το Aspose.Imaging
 
 **Ξεκλειδώστε τη δύναμη του Aspose.Imaging για φόρτωση και αναγνώριση διαφόρων μορφών εικόνας χρησιμοποιώντας Java**
@@ -190,11 +185,3 @@ for (int hint : textRenderingHints) {
    - Επισκεφθείτε το [Αποθετήριο Aspose.Imaging GitHub](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) για ολοκληρωμένα δείγματα κώδικα και περιπτώσεις χρήσης.
 
 Εξερευνήστε αυτούς τους πόρους περαιτέρω για να εμβαθύνετε την κατανόησή σας και να βελτιώσετε τις εφαρμογές Java που χρησιμοποιείτε με ισχυρές δυνατότητες επεξεργασίας εικόνας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

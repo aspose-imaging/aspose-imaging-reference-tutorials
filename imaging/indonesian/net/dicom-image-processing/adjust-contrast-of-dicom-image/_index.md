@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyesuaian Kontras Gambar DICOM dengan Aspose.Imaging untuk .NET
 
 Dalam dunia pencitraan medis, kontrol yang tepat atas kualitas gambar adalah yang terpenting. Aspose.Imaging untuk .NET menyediakan solusi yang hebat untuk memanipulasi gambar DICOM dengan mudah. Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses penyesuaian kontras gambar DICOM menggunakan Aspose.Imaging untuk .NET. Tutorial ini dirancang bagi mereka yang ingin meningkatkan visibilitas gambar medis untuk tujuan diagnostik atau penelitian. 
@@ -120,11 +114,3 @@ A4: Ya, Aspose.Imaging untuk .NET menyediakan berbagai fitur manipulasi gambar, 
 ### Q5: Dapatkah saya menggunakan Aspose.Imaging for .NET untuk pemrosesan gambar nonmedis?
 
 A5: Tentu saja! Meskipun Aspose.Imaging serbaguna untuk pemrosesan gambar medis, ia juga dapat digunakan untuk tugas manipulasi gambar umum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

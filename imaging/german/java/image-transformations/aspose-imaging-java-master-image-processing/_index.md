@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung meistern mit Aspose.Imaging für Java: Hintergrund laden, speichern und entfernen
 
 ## Einführung
@@ -220,11 +215,3 @@ Besuchen [Aspose-Unterstützung](https://forum.aspose.com/c/imaging/14) um Hilfe
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, die leistungsstarken Bildverarbeitungsfunktionen von Aspose.Imaging für Java in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

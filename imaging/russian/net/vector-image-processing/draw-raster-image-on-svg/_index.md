@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать растровое изображение на SVG в Aspose.Imaging для .NET
-
 
 В мире программирования .NET Aspose.Imaging выступает в качестве надежной и универсальной библиотеки для обработки различных задач, связанных с изображениями. Одной из ее увлекательных возможностей является возможность рисовать растровые изображения на холсте SVG. В этом пошаговом руководстве мы проведем вас через процесс рисования растровых изображений на SVG с помощью Aspose.Imaging для .NET.
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### Как получить временную лицензию на Aspose.Imaging для .NET?
    Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

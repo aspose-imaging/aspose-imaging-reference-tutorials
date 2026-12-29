@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا: دليل شامل لـ Aspose.Imaging Java
 
 ## مقدمة
@@ -185,11 +180,3 @@ public class ResizeImage {
 - **يدعم:** [دعم منتدى Aspose](https://forum.aspose.com/c/imaging/14) 
 
 مع هذا الدليل الشامل، أنت جاهز تمامًا لبدء استخدام Aspose.Imaging لـ Java في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

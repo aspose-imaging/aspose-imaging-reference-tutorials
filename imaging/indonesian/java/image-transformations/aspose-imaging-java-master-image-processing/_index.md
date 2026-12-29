@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar dengan Aspose.Imaging untuk Java: Memuat, Menyimpan, dan Menghapus Latar Belakang
 
 ## Perkenalan
@@ -220,11 +215,3 @@ Mengunjungi [Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk menca
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan kemampuan pemrosesan gambar Aspose.Imaging for Java yang canggih dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

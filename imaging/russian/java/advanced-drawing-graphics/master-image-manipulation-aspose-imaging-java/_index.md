@@ -78,10 +78,6 @@ url: /ru/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить размер изображения java с помощью Aspose Imaging и прочитать размер
 
 ## Введение
@@ -331,11 +327,3 @@ A: Убедитесь, что ваша конфигурация Maven или Gra
 - [Учебник по обработке изображений Java: JPEG в PNG с помощью Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Мастер загрузки изображений в Java с Aspose.Imaging: пошаговое руководство](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [Мастер манипуляций изображениями в Java с Aspose.Imaging: полное руководство](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

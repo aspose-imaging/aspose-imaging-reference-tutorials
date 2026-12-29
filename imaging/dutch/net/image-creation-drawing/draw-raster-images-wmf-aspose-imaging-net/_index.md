@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rasterafbeeldingen tekenen op WMF-bestanden met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -190,11 +185,3 @@ Ja, u kunt hulp zoeken op [Aspose's forums](https://forum.aspose.com/c/imaging/1
 - **Aankooplicentie**: Koop een licentie voor voortgezet gebruik op [deze link](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Test de functies door een proefversie te downloaden [hier](https://releases.aspose.com/imaging/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan voor volledige toegang tot de functies [hier](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

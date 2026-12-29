@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod CDR do PDF pomocí Aspose.Imaging pro .NET: Podrobný návod
 
 ## Zavedení
@@ -176,11 +171,3 @@ V tomto tutoriálu jsme se podívali na to, jak převést soubory CDR do PDF pom
 - **Stáhnout**: [Nejnovější vydání](https://releases.aspose.com/imaging/net/)
 - **Nákup**: [Koupit Aspose.Imaging](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Imaging](https://purchase.aspose.com/pricing)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

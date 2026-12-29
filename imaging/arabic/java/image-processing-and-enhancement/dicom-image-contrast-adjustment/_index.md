@@ -9,12 +9,6 @@ url: /ar/java/image-processing-and-enhancement/dicom-image-contrast-adjustment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل التباين في صور DICOM باستخدام Aspose.Imaging for Java
 
 في التصوير الطبي الحديث، **كيفية تعديل التباين** يمكن أن تكون الفارق بين تشخيص واضح وتفصيل مفقود. يشرح هذا الدليل الخطوات الدقيقة لتعديل التباين في ملفات DICOM باستخدام Aspose.Imaging for Java، ويظهر لك كيفية تحويل تلك الصور إلى BMP لسهولة العرض أو المعالجة الإضافية. في النهاية، ستحصل على مقتطف شفرة جاهز للاستخدام يمكنك إدراجه في أي مشروع Java.
@@ -131,11 +125,3 @@ image.save(outputFile, new BmpOptions());
 **آخر تحديث:** 2026-01-12  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

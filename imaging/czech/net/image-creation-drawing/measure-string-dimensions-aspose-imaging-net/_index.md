@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak měřit dimenze řetězců pomocí Aspose.Imaging pro .NET
 ## Zavedení
 Měření prostoru, který text zabírá při vykreslování, je klíčové pro návrh dynamických uživatelských rozhraní, vytváření grafiky nebo správu rozvržení tisku. Tento tutoriál vás provede používáním Aspose.Imaging pro .NET k přesnému měření rozměrů řetězců ve vašich aplikacích.
@@ -132,11 +127,3 @@ Dodržováním tohoto návodu jste se naučili, jak měřit dimenze řetězců p
 - [Bezplatná zkušební verze](https://releases.aspose.com/imaging/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

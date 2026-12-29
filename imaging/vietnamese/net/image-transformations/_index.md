@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn chuyển đổi hình ảnh .NET cho Aspose.Imaging
 
 Hướng dẫn chuyển đổi hình ảnh của chúng tôi cung cấp hướng dẫn chi tiết để thao tác hình học và kích thước hình ảnh bằng .NET. Thực hiện theo các hướng dẫn thực tế này để tìm hiểu cách thay đổi kích thước hình ảnh theo tỷ lệ, cắt các vùng cụ thể, xoay hình ảnh ở các góc chính xác và triển khai các phép biến đổi hình học phức tạp. Các hướng dẫn này bao gồm các ví dụ mã C# hoàn chỉnh cho các hoạt động biến đổi phổ biến, giúp bạn xây dựng các ứng dụng có thể kiểm soát chính xác hình ảnh và kích thước.
@@ -66,11 +61,3 @@ Tìm hiểu cách xoay ảnh JPEG 270 độ bằng Aspose.Imaging for Java. Hư�
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

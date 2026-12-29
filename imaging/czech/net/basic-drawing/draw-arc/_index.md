@@ -10,12 +10,6 @@ url: /cs/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit oblouk pomocí Aspose.Imaging pro .NET
 
 Ve světě zpracování obrazu je **how to draw arc** běžný úkol, který může dodat vizuální šmrnc jakémukoli grafickému prvku. S Aspose.Imaging pro .NET můžete generovat BMP obrázky, nastavit velikost obrázku a nakreslit oblouk pomocí pera během několika řádků C#. Na konci tohoto tutoriálu budete přesně vědět, jak nakreslit oblouk, nastavit pozadí grafiky a snadno uložit výsledný BMP soubor.
@@ -153,11 +147,3 @@ A5: Fórum Aspose.Imaging můžete navštívit pro podporu a diskuze [zde](https
 **Poslední aktualizace:** 2026-02-09  
 **Testováno s:** Aspose.Imaging 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

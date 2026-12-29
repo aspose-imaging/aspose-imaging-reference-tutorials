@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassendes Tutorial: Implementieren von Aspose.Imaging mit Java für manuelle Bildmaskierung und -export
 
 ## Einführung
@@ -219,11 +214,3 @@ Obwohl die Software sehr vielseitig ist, kann die Leistung je nach Bildgröße u
 - [Kostenloser Testzugang](https://releases.aspose.com/imaging/java/)
 - [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging के साथ छवि लोडिंग और कास्टिंग में महारत हासिल करना
 
 ## परिचय
@@ -170,11 +165,3 @@ RasterImage rasterImage = (RasterImage) image;
 - **सहायता**: के माध्यम से सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14).
 
 Java के लिए Aspose.Imaging का लाभ उठाकर, आप जटिल इमेज प्रोसेसिंग कार्यों को आसानी और दक्षता से संभालने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

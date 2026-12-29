@@ -9,12 +9,6 @@ url: /ar/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التثبيت الثابت للحد الثنائي باستخدام Aspose.Imaging للغة Java
 
 ## المقدمة
@@ -139,11 +133,3 @@ rasterCachedImage.save("Your Document Directory" + "BinarizationWithFixedThresho
 **آخر تحديث:** 2026-01-14  
 **تم الاختبار مع:** Aspose.Imaging للغة Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

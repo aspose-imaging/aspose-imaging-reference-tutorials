@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come modificare in modo efficiente lo sfondo di un'immagine PNG utilizzando Aspose.Imaging .NET
 
 ## Introduzione
@@ -157,11 +152,3 @@ A: Utilizza i blocchi try-catch per gestire le eccezioni in modo efficiente e ma
 - **Prova gratuita**: [Inizia gratis](https://releases.aspose.com/imaging/net/)
 - **Licenza temporanea**: [Acquisire la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

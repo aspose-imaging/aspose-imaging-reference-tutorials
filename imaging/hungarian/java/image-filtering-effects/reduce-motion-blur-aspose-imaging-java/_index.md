@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan csökkenthető a mozgás okozta elmosódás a képeken az Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -240,11 +235,3 @@ További információkért és támogatásért tekintse meg a következő forrá
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/imaging/14)
 
 Ez az átfogó útmutató felvértezi Önt azzal a tudással, amellyel hatékonyan csökkentheti a képei elmosódását az Aspose.Imaging for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa hình ảnh chính với Aspose.Imaging .NET: Tải, Lưu trữ đệm và Cắt
 
 ## Giới thiệu
@@ -126,11 +121,3 @@ public class ExpandOrCropImageFeature
             // Lưu hình ảnh đã chỉnh sửa ở định dạng JPEG
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

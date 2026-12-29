@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat, Memotong, dan Menyimpan Gambar DICOM sebagai BMP Menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -223,11 +218,3 @@ Dalam tutorial ini, kami mempelajari cara memuat, memotong, dan menyimpan gambar
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan panduan lengkap ini, Anda kini siap menerapkan pemrosesan gambar DICOM di Java menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

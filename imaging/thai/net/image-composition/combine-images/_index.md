@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมภาพด้วย Aspose.Imaging สำหรับ .NET
 
 ในยุคดิจิทัลทุกวันนี้ การประมวลผลและปรับแต่งภาพเป็นส่วนสำคัญของแอปพลิเคชันมากมาย ตั้งแต่การพัฒนาเว็บไปจนถึงการออกแบบกราฟิก Aspose.Imaging สำหรับ .NET เป็นไลบรารีอันทรงพลังที่ช่วยให้ผู้พัฒนา .NET สามารถดำเนินการกับรูปภาพได้หลากหลาย ในคู่มือทีละขั้นตอนนี้ เราจะมาสำรวจวิธีการรวมรูปภาพโดยใช้ Aspose.Imaging สำหรับ .NET 
@@ -140,11 +134,3 @@ A4: ใช่ คุณสามารถค้นหาความช่วย
 ### คำถามที่ 5: ฉันสามารถใช้ Aspose.Imaging สำหรับ .NET ร่วมกับเฟรมเวิร์ก .NET อื่นๆ เช่น ASP.NET หรือ WinForms ได้หรือไม่
 
 A5: แน่นอน Aspose.Imaging สำหรับ .NET เข้ากันได้กับเฟรมเวิร์ก .NET ต่างๆ ทำให้มีความยืดหยุ่นสำหรับแอปพลิเคชันประเภทต่างๆ รวมถึงแอปพลิเคชันเว็บ ASP.NET และแอปพลิเคชันเดสก์ท็อป Windows Forms
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

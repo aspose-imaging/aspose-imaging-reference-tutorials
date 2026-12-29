@@ -79,10 +79,6 @@ url: /th/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ multi page tiff และ animated gif java – บทแนะนำการทำแอนิเมชันด้วย Aspose.Imaging
 
 หากคุณกำลังมองหาโครงการ **create animated GIF Java** —หรือจำเป็นต้อง **create multi page tiff** สำหรับการรายงาน การจัดเก็บ หรือการประมวลผลภาพแบบแบตช์—คู่มือนี้ครอบคลุมทุกอย่าง เราจะอธิบายแนวคิดสำคัญ ทำไม Aspose.Imaging จึงเป็นไลบรารีที่ต้องใช้สำหรับแอนิเมชัน Java และการจัดการภาพหลายเฟรม และแนะนำบทแนะนำเชิงปฏิบัติที่สาธิตทุกอย่างตั้งแต่การควบคุมเฟรม GIF จนถึงการสร้าง multi‑page TIFF
@@ -149,13 +145,13 @@ public class CreateMultiPageTiff {
 5. **Save** the animation to disk or an output stream.
 
 ## แหล่งข้อมูลเพิ่มเติม
-- [การแก้ไข GIF ขั้นสูงใน Java ด้วย Aspose.Imaging: การควบคุมเฟรมและลูป]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [แปลง TIFF เป็น BMP Frames ด้วย Aspose.Imaging ใน Java]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [สร้าง Animated GIF จากเฟรมด้วย Aspose.Imaging for Java (Tutorial)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [สร้าง animated PNGs ใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [สร้าง Multi‑Page TIFF ด้วย Aspose.Imaging for Java: คู่มือครบถ้วน]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [สร้าง animated PNGs ใน Java ด้วย Aspose.Imaging: คู่มือสำหรับนักพัฒนา]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [การประมวลผล Multi‑frame TIFF อย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [การแก้ไข GIF ขั้นสูงใน Java ด้วย Aspose.Imaging: การควบคุมเฟรมและลูป](./gif-manipulation-java-aspose-imaging-guide/)
+- [แปลง TIFF เป็น BMP Frames ด้วย Aspose.Imaging ใน Java](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [สร้าง Animated GIF จากเฟรมด้วย Aspose.Imaging for Java (Tutorial)](./create-gif-from-frames-aspose-imaging-java/)
+- [สร้าง animated PNGs ใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์](./aspose-imaging-java-animated-png-guide/)
+- [สร้าง Multi‑Page TIFF ด้วย Aspose.Imaging for Java: คู่มือครบถ้วน](./create-multi-page-tiff-aspose-imaging-java/)
+- [สร้าง animated PNGs ใน Java ด้วย Aspose.Imaging: คู่มือสำหรับนักพัฒนา](./create-animated-png-aspose-imaging-java-guide/)
+- [การประมวลผล Multi‑frame TIFF อย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Aspose.Imaging for Java Documentation](https://docs.aspose.com/imaging/java/)
 - [Aspose.Imaging for Java API Reference](https://reference.aspose.com/imaging/java/)
 - [Download Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/)
@@ -197,11 +193,3 @@ A: Yes, you can save to an `OutputStream` to avoid loading the entire file into 
 - [แปลง Multi Page TIFF เป็น BMP ด้วย Aspose.Imaging for Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [แยก Multi Page TIFF Frames ด้วย Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java Multi Page Tiff Ccittfax3 Compression Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

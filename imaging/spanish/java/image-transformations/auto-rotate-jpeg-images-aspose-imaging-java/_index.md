@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Imaging Java: Cargar, rotar automáticamente y guardar imágenes JPEG
 
 ## Introducción
@@ -187,11 +182,3 @@ Ahora cuenta con una base sólida para usar Aspose.Imaging para Java y gestionar
 - **Apoyo**Únase al foro de la comunidad para obtener ayuda en [Foro de Aspose](https://forum.aspose.com/c/imaging/14). 
 
 Con esta guía completa, estarás bien preparado para abordar el procesamiento de imágenes JPEG con Aspose.Imaging para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

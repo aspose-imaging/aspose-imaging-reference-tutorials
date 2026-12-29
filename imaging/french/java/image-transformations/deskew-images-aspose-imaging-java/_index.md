@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment redresser des images avec Aspose.Imaging en Java
 
 ## Introduction
@@ -185,11 +180,3 @@ R : Après avoir acheté ou obtenu une licence temporaire, configurez votre app
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Nous espérons que ce guide vous aidera à implémenter efficacement les fonctionnalités de redressement dans vos applications Java avec Aspose.Imaging. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

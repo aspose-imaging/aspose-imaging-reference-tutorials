@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الرسم المتقدم
-
 
 إذا كنت ترغب في التعمق في عالم الرسم المتقدم ومعالجة الصور باستخدام Aspose.Imaging لـ .NET، فأنت في المكان المناسب. ستأخذك هذه المقالة في رحلة عبر تفاصيل استخدام Aspose.Imaging لإنشاء رسومات مذهلة، سواء كنت مطورًا محترفًا أو مبتدئًا.
 
@@ -46,11 +39,3 @@
 استكشف إنشاء الصور ومعالجتها باستخدام Aspose.Imaging لـ .NET. تعلم رسم الصور وتحريرها بلغة C# بسهولة.
 ### [الرسم باستخدام GraphicsPath في Aspose.Imaging لـ .NET](./draw-using-graphicspath/)
 أنشئ رسومات مذهلة في .NET باستخدام Aspose.Imaging. استكشف الدروس التعليمية خطوة بخطوة واكتشف قوة معالجة الصور.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging Java: загрузка, автоматический поворот и сохранение изображений JPEG
 
 ## Введение
@@ -187,11 +182,3 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo.jpg")) {
 - **Поддерживать**: Присоединяйтесь к форуму сообщества для получения помощи по адресу [Форум Aspose](https://forum.aspose.com/c/imaging/14). 
 
 С этим всеобъемлющим руководством вы будете хорошо подготовлены к обработке изображений JPEG с помощью Aspose.Imaging для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

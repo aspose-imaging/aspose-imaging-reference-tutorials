@@ -9,12 +9,6 @@ url: /id/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Binarisasi Ambang Batas Tetap dengan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -139,11 +133,3 @@ Jika Anda mengalami masalah, jangan ragu untuk meminta bantuan di [forum dukunga
 **Terakhir Diperbarui:** 14-01-2026
 **Diuji Dengan:** Aspose.Imaging untuk Java 24.11 (versi terbaru saat penulisan)
 **Penulis:** Beranggapan  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

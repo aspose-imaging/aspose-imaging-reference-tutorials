@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar la carga y el guardado de imágenes en .NET con eventos de progreso mediante Aspose.Imaging
 
 ## Introducción
@@ -214,11 +209,3 @@ Este tutorial le ha guiado en la implementación de la carga y el guardado de im
    - Es una potente biblioteca para diversas tareas de procesamiento de imágenes, incluida la conversión de formato, la edición y la manipulación de metadatos.
 4. **¿Puedo utilizar Aspose.Imaging en un proyecto comercial?**
    - Sí, después de adquirir una licencia, puede solicitar una licencia temporal para evaluación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

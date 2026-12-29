@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging Java: загрузка, копирование и сохранение кадров TIFF
 
 ## Введение
@@ -212,11 +207,3 @@ public class SaveConcatenatedTIFFImages {
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы протестировать функции [Сайт Aspose](https://releases.aspose.com/imaging/java/)
 - **Временная лицензия**: Получите временную лицензию для расширенной оценки от [здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждениям или обратитесь за помощью на [Форум Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

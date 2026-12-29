@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi WMF ke PNG yang Efisien Menggunakan Aspose.Imaging di .NET
 
 ## Perkenalan
@@ -132,11 +127,3 @@ Anda telah berhasil mempelajari cara mengonversi file WMF ke PNG menggunakan Asp
 - **Beli Lisensi:** Beli lisensi untuk akses penuh melalui [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis:** Mulailah dengan uji coba gratis Aspose untuk menguji fitur-fiturnya.
 - **Lisensi Sementara:** Minta lisensi sementara jika Anda mengevaluasi produk untuk dibeli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

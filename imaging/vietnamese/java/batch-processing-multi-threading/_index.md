@@ -72,10 +72,6 @@ url: /vi/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý ảnh song song java với Aspose.Imaging
 
 Xử lý hàng ngàn ảnh liên tiếp nhanh chóng trở thành nút thắt trong các ứng dụng Java hiện đại. **Parallel image processing java** phân phối khối lượng công việc trên tất cả các lõi CPU có sẵn, giảm thời gian thực thi đáng kể trong khi giữ mức sử dụng bộ nhớ ổn định. Trong hướng dẫn này bạn sẽ thấy cách Aspose.Imaging cho Java làm cho việc xử lý batch, thay đổi kích thước và tối ưu hiệu năng trở nên đơn giản, và bạn sẽ đi qua một quy trình hoàn chỉnh, sẵn sàng cho sản xuất.
@@ -114,16 +110,16 @@ Mở rộng quy trình ảnh không chỉ cần threading; bạn còn phải gi�
 
 ## Các hướng dẫn có sẵn
 
-### [Xử lý hàng loạt tệp TIFF với Aspose.Imaging cho Java - Hướng dẫn]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [Xử lý hàng loạt tệp TIFF với Aspose.Imaging cho Java - Hướng dẫn](./batch-process-export-tiff-aspose-imaging-java/)
 Tìm hiểu cách batch xử lý và xuất ảnh TIFF một cách hiệu quả bằng Aspose.Imaging trong Java. Tinh giản quy trình xử lý ảnh của bạn.
 
-### [Quản lý ảnh trong java với Aspose.Imaging: batch & đa luồng]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [Quản lý ảnh trong java với Aspose.Imaging: batch & đa luồng](./aspose-imaging-java-image-management/)
 Tìm hiểu cách tải, lưu và xóa ảnh một cách hiệu quả bằng Aspose.Imaging cho Java. Nâng cao ứng dụng Java của bạn với các kỹ thuật quản lý ảnh mạnh mẽ.
 
-### [Xử lý ảnh song song trong java với Aspose.Imaging: đa luồng & batch]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [Xử lý ảnh song song trong java với Aspose.Imaging: đa luồng & batch](./parallel-image-processing-aspose-imaging-java/)
 Tìm hiểu cách tăng hiệu suất xử lý ảnh bằng Aspose.Imaging và ExecutorService cho các tác vụ song song trong Java. Tăng năng suất với kỹ thuật đa luồng.
 
-### [Truy cập stream đồng bộ trong java với Aspose.Imaging: hướng dẫn toàn diện]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [Truy cập stream đồng bộ trong java với Aspose.Imaging: hướng dẫn toàn diện](./implement-synchronized-stream-access-aspose-imaging-java/)
 Tìm hiểu cách triển khai truy cập stream đồng bộ bằng Aspose.Imaging cho Java. Đảm bảo các thao tác an toàn luồng và nâng cao hiệu năng trong ứng dụng đa luồng của bạn.
 
 ## Tài nguyên bổ sung
@@ -158,14 +154,6 @@ A: Hướng dẫn “Xử lý ảnh song song trong java với Aspose.Imaging 
 **Được kiểm tra với:** Aspose.Imaging 24.12 for Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -189,11 +177,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Java Image Processing Tutorial - Multi-Threaded Image Export with Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Java Image Processing with Aspose.Imaging: Load & Extract Pixels Efficiently](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Master Aspose.Imaging for Java: Image Processing Techniques & Optimization](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

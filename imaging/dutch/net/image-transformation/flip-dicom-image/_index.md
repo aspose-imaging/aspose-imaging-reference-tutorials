@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM-afbeeldingen spiegelen met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -107,11 +101,3 @@ A4: Ja, u kunt een gratis proefversie van Aspose.Imaging voor .NET verkrijgen vi
 
 ### V5: Welke andere functies voor beeldmanipulatie biedt Aspose.Imaging voor .NET?
 A5: Aspose.Imaging voor .NET biedt een breed scala aan functies, waaronder formaat wijzigen, bijsnijden, filteren en nog veel meer. U kunt de volledige mogelijkheden van de bibliotheek verkennen in de documentatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

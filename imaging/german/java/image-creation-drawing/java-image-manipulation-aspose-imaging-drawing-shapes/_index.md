@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildbearbeitung mit Aspose.Imaging Java meistern: Ein umfassender Leitfaden zum Zeichnen von Formen
 
 ## Einführung
@@ -240,11 +235,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Fähigkeiten in Ihren ei
 ---
 
 Mit diesem umfassenden Handbuch können Sie mit Aspose.Imaging für Java wie ein Profi mit dem Zeichnen und Bearbeiten von Bildern beginnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

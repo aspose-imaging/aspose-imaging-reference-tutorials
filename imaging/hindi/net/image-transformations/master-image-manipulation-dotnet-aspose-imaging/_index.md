@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में मास्टर इमेज मैनिपुलेशन: BMP फ़ाइलों के लिए Aspose.Imaging का उपयोग करना
 
 ## परिचय
@@ -230,11 +225,3 @@ Aspose.Imaging की अतिरिक्त सुविधाओं का �
    - Aspose.Imaging कई प्रारूपों का समर्थन करता है; देखें [Aspose का दस्तावेज़ीकरण](https://reference.aspose.com/imaging/net/) विशिष्ट विधियों के लिए.
 4. **क्या RLE4 संपीड़न उच्च-रिज़ॉल्यूशन छवियों के लिए उपयुक्त है?**  
    - यह सीमित रंग पैलेट वाली छवियों, जैसे आइकन या आरेख, के लिए सबसे उपयुक्त है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

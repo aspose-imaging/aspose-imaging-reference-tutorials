@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور باستخدام Aspose.Imaging .NET: تحويل JPEG إلى BMP
 
 ## مقدمة
@@ -153,11 +148,3 @@ image.Save(outputPath);
 - **منتدى الدعم**: [دعم Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 استمتع بالبرمجة السعيدة، واستمتع بالتجربة مع Aspose.Imaging لإضفاء الحيوية على احتياجات معالجة الصور الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

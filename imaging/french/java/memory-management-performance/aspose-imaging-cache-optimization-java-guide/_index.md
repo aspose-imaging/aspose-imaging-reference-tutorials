@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimiser le cache Aspose.Imaging en Java : guide complet
 
 ## Introduction
@@ -236,11 +231,3 @@ Prêt à mettre en œuvre ces solutions ? Essayez d'optimiser vos paramètres d
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Grâce à ce guide, vous serez bien équipé pour optimiser efficacement le cache Aspose.Imaging en Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

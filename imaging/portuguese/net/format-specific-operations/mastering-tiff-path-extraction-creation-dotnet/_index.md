@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a extração e criação de caminhos TIFF com .NET usando Aspose.Imaging
 
 ## Introdução
@@ -214,11 +209,3 @@ Experimente implementar esta solução em seu próximo projeto para ver como ela
 - **Download:** [Lançamentos do Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Comprar:** [Compre Aspose.Total](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Experimente o Aspose.Imaging para .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε αρχεία PSD με ευρετήριο χρησιμοποιώντας το Aspose.Imaging για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ using (var psd = Image.Create(createOptions, 500, 500))
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας στην απεικόνιση με το Aspose.Imaging σήμερα και ξεκλειδώστε νέες δυνατότητες στον ψηφιακό χειρισμό εικόνας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,12 +15,6 @@ url: /hi/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ आयत में छवि को कैसे क्रॉप करें
 
 आज की तेज़ी से बदलती डिजिटल दुनिया में, **छवि को कैसे क्रॉप करें** को जल्दी और भरोसेमंद तरीके से जानना किसी भी Java‑आधारित इमेज वर्कफ़्लो की मुख्य आवश्यकता है। चाहे आप वेब सेवा के लिए उपयोगकर्ता‑अपलोड की गई तस्वीरें ट्रिम कर रहे हों, ई‑कॉमर्स कैटलॉग के लिए सुसंगत थंबनेल बना रहे हों, या मार्केटिंग अभियान के लिए एसेट तैयार कर रहे हों, Aspose.Imaging for Java एक साफ़, उच्च‑प्रदर्शन API प्रदान करता है जिससे काम पूरा हो जाता है। इस ट्यूटोरियल में हम छवि से आयत को क्रॉप करने और इमेज कैनवास को विस्तारित करने की प्रक्रिया देखेंगे—जो उन सभी के लिए उपयुक्त है जो Java इमेज प्रोसेसिंग तकनीकों में निपुण होना चाहते हैं।
@@ -136,11 +130,3 @@ A: हाँ, आप फ्री ट्रायल के साथ लाइ�
 **अंतिम अपडेट:** 2026-05-03  
 **परीक्षित संस्करण:** Aspose.Imaging for Java 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

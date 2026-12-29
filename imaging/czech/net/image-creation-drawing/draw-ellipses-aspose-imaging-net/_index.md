@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kreslit elipsy na obrázky pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -164,11 +159,3 @@ Dalšími kroky by mohla být integrace této funkce do větší aplikace nebo p
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Zkuste tyto techniky implementovat ve svém dalším projektu a uvidíte, jak vám Aspose.Imaging pro .NET může vylepšit možnosti zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके .NET के साथ TIFF पथ निष्कर्षण और निर्माण में निपुणता प्राप्त करना
 
 ## परिचय
@@ -214,11 +209,3 @@ private static VectorPathRecord CreateBezierRecord(PointF point)
 - **डाउनलोड करना:** [Aspose.Imaging रिलीज़](https://releases.aspose.com/imaging/net/)
 - **खरीदना:** [Aspose.Total खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [.NET के लिए Aspose.Imaging आज़माएँ](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

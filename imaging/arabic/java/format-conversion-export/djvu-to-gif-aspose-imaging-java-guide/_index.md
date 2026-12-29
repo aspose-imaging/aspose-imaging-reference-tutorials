@@ -47,11 +47,6 @@ url: /ar/java/format-conversion-export/djvu-to-gif-aspose-imaging-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل DjVu إلى GIF باستخدام Aspose.Imaging للـ Java
 
 ## المقدمة
@@ -278,11 +273,3 @@ image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions)
 - [تحويل DjVu إلى BMP باستخدام Aspose.Imaging في Java: دليل شامل](/imaging/java/format-conversion-export/export-djvu-to-bmp-aspose-imaging-java/)
 - [تحويل DjVu إلى PDF باستخدام Aspose.Imaging للـ Java - دليل خطوة بخطوة](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [دليل شامل: Aspose.Imaging Java لمعالجة الصور والتصدير](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

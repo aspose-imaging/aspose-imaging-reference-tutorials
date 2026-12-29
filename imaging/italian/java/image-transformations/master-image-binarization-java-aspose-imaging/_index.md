@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la binarizzazione delle immagini con soglia fissa utilizzando Aspose.Imaging Java
 
 **Introduzione**
@@ -194,11 +189,3 @@ R5: Sì, Aspose.Imaging supporta un'ampia gamma di formati immagine, tra cui JPE
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguendo questo tutorial, avrai acquisito le competenze necessarie per affrontare efficacemente le attività di binarizzazione delle immagini utilizzando Aspose.Imaging per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

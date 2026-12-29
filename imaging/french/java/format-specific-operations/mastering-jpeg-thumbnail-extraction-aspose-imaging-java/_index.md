@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titre : Maîtriser Aspose.Imaging Java : charger et enregistrer des miniatures JPEG
 
 ## Introduction
@@ -205,11 +200,3 @@ Prêt à commencer la mise en œuvre ? Rendez-vous sur [Documentation d'Aspose.
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Grâce à ces ressources, vous serez prêt à exploiter pleinement Aspose.Imaging dans vos projets Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

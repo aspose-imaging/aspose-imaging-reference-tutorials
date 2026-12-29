@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение загрузки и сохранения изображений в .NET с помощью событий прогресса с использованием Aspose.Imaging
 
 ## Введение
@@ -214,11 +209,3 @@ public class ImageSavingProgressFeature
    - Это мощная библиотека для различных задач обработки изображений, включая преобразование форматов, редактирование и работу с метаданными.
 4. **Могу ли я использовать Aspose.Imaging в коммерческом проекте?**
    - Да, после покупки лицензии. Вы можете запросить временную лицензию для оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

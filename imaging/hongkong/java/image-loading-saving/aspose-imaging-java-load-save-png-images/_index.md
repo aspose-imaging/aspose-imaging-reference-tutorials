@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何實作 Aspose.Imaging Java 來載入和儲存 PNG 圖像
 
 ## 介紹
@@ -181,11 +176,3 @@ Aspose.Imaging for Java 可以整合到各種實際場景：
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 在您的 Java 專案中實施這些技術，以充分利用 Aspose.Imaging 的潛力，實現無縫影像處理和操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

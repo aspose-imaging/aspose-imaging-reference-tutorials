@@ -7,11 +7,6 @@ url: /ko/java/image-loading-saving/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging용 Java 이미지 로드 및 저장 튜토리얼
 
 If you're working with Java and need to **convert CDR to PNG**, you’ve come to the right place. This hub gathers all the essential Aspose.Imaging for Java tutorials—from basic image loading and saving to advanced format conversions such as **convert djvu to pdf**, **optimize webp images**, **convert emf to bmp**, **convert wmf to png**, and **convert tiff to jpeg**. Whether you’re building a batch‑processing pipeline or a single‑file converter, these step‑by‑step guides give you clean, maintainable code you can drop straight into your project.
@@ -79,11 +74,3 @@ Converting CorelDRAW (CDR) files to PNG is a common task when you need web‑rea
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 라이선스](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

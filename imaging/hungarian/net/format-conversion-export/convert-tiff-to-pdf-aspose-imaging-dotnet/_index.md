@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhatunk TIFF képet PDF-be az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -168,11 +163,3 @@ A4: A PDF-be konvertálás biztosítja a kompatibilitást a különböző platfo
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/imaging/14)
 
 Ez az útmutató minden szükséges információt tartalmaz ahhoz, hogy elkezdhesse TIFF képek PDF formátumba konvertálását az Aspose.Imaging for .NET segítségével, és ezáltal hatékonyabbá tegye dokumentumkezelési megoldásait.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

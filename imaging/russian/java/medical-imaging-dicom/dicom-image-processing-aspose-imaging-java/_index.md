@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений DICOM с помощью Aspose.Imaging Java
 
 В быстро развивающемся мире медицинской визуализации эффективная обработка и сжатие изображений без потери качества имеет решающее значение. Независимо от того, являетесь ли вы медицинским работником, разработчиком программного обеспечения или аналитиком данных, понимание того, как работать с файлами Digital Imaging and Communications in Medicine (DICOM) с использованием таких мощных инструментов, как Aspose.Imaging for Java, может значительно оптимизировать ваш рабочий процесс. Это руководство проведет вас через загрузку и сохранение изображений DICOM с различными вариантами сжатия с помощью Aspose.Imaging for Java. Вы узнаете, как управлять качеством изображения, оптимизируя размер файла, обеспечивая более быструю обработку и хранение.
@@ -240,11 +235,3 @@ A5: Существуют бесплатные пробные версии, но 
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию Aspose.Imaging для Java в задачах обработки DICOM. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

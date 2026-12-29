@@ -51,10 +51,6 @@ url: /tr/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da arka plan rengini ayarlama Aspose.Imaging ile
 
 ## Giriş
@@ -308,10 +304,3 @@ C: Arka plan rengini uygulamadan önce `image.getGraphics().setSmoothingMode(Smo
 - [Java Image Manipulation: Drawing Shapes with Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [Load and Save Images as PDF with Aspose.Imaging in Java: A Comprehensive Guide](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [Master Image Processing with Aspose.Imaging for Java: Load, Save & Remove Backgrounds](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

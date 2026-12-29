@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके WMF छवि के आयामों को कैसे लोड, क्रॉप और लॉग करें
 
 ## परिचय
@@ -171,11 +166,3 @@ WMF छवियों के आयामों को लोड करने, 
 - सहयता मंच: [Aspose.Imaging सामुदायिक सहायता](https://forum.aspose.com/c/imaging/14)
 
 अब जब आपके पास उपकरण और ज्ञान है, तो अपने अगले प्रोजेक्ट में इस समाधान को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

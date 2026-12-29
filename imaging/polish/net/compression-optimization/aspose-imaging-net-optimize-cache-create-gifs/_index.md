@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja przetwarzania obrazu za pomocą Aspose.Imaging dla .NET: Ustawienia pamięci podręcznej i niestandardowe palety GIF
 
 ## Wstęp
@@ -195,11 +190,3 @@ Poznaj więcej funkcji oferowanych przez Aspose.Imaging w ich [oficjalna dokumen
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij przygodę z Aspose.Imaging .NET już dziś i odkryj nowe możliwości w zakresie przetwarzania obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

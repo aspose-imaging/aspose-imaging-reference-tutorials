@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging ile Görüntü Yükleme ve Yeniden Boyutlandırma Nasıl Uygulanır
 
 ## giriiş
@@ -179,11 +174,3 @@ A5: Kesinlikle. Diğer kütüphanelerle kolayca entegre edilebilecek ve kullanı
 - **Destek**: [Topluluk Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kapsamlı kılavuzla artık Aspose.Imaging kullanarak Java'da resim yükleme ve yeniden boyutlandırma konusunda uzmanlaşacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /vi/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Median Filter Java – Áp dụng Bộ lọc Trung vị và Wiener
 
 Trong lĩnh vực xử lý ảnh, việc loại bỏ nhiễu và cải thiện chất lượng ảnh là những nhiệm vụ quan trọng. Với **median filter java**, bạn có thể hiệu quả làm sạch các bức ảnh nhiễu bằng Aspose.Imaging for Java. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình áp dụng bộ lọc Median và Wiener để loại bỏ nhiễu ảnh, giúp bạn đạt được kết quả chuyên nghiệp mà không cần viết mã phức tạp.
@@ -121,11 +115,3 @@ A5: Có, bạn có thể tích hợp Aspose.Imaging for Java vào các ứng d�
 **Cập nhật lần cuối:** 2026-01-17  
 **Kiểm tra với:** Aspose.Imaging for Java 24.11  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

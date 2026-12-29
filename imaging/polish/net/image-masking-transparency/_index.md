@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące maskowania i przezroczystości obrazu .NET dla Aspose.Imaging
 
 Nasze samouczki dotyczące maskowania i przezroczystości obrazu pokazują, jak wdrażać zaawansowane techniki selekcji i maskowania przy użyciu Aspose.Imaging w .NET. Te praktyczne przewodniki pokazują, jak tworzyć automatyczne i ręczne maski, wdrażać narzędzia selekcji magicznej różdżki, pracować z kanałami alfa i stosować efekty przezroczystości. Każdy samouczek zawiera szczegółowe przykłady kodu C# dla typowych scenariuszy maskowania, pomagając w tworzeniu zaawansowanych aplikacji do edycji obrazów z możliwościami selekcji klasy profesjonalnej.
@@ -45,11 +40,3 @@ Dowiedz się, jak ustawić przezroczystość w obrazach rastrowych za pomocą As
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

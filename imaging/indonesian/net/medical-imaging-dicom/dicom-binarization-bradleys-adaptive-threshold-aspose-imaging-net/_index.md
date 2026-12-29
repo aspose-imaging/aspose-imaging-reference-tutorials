@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binerisasi Gambar DICOM Menggunakan Bradley's Adaptive Threshold dengan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -170,11 +165,3 @@ A5: Meskipun efektif, metode ini paling cocok untuk gambar yang memiliki variasi
 - **Mendukung**:Untuk pertanyaan apa pun, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda dengan Aspose.Imaging untuk .NET dan buka kemampuan baru dalam pencitraan medis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

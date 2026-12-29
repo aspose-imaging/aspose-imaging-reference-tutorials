@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh DJVU đa luồng với Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Bằng cách triển khai xử lý DJVU đa luồng với Aspose.Imaging .NET, b
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Bắt đầu hành trình xử lý hình ảnh hiệu quả với Aspose.Imaging và khai thác toàn bộ tiềm năng của xử lý hình ảnh DJVU đa luồng trong .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

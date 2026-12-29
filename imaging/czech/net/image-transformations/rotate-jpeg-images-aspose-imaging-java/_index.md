@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otáčení obrázků JPEG pomocí Aspose.Imaging v Javě: Podrobný návod
 
 ## Zavedení
@@ -177,11 +172,3 @@ Pro více informací a další prozkoumání:
 - **Stáhnout Aspose.Imaging**: [Stránka s vydáními](https://releases.aspose.com/imaging/net/)
 - **Možnosti zakoupení licencí**: [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**Podívejte se na možnosti zkušební verze na [Sekce ke stažení](https://releases.aspose.com/imaging/net/) nebo získat dočasnou licenci prostřednictvím [Žádost o licenci](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

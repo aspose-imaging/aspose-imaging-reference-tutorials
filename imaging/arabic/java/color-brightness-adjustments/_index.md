@@ -11,11 +11,6 @@ url: /ar/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير لون خلفية PNG وضبط السطوع باستخدام Aspose.Imaging Java
 
 اكتشف كيفية تحسين جودة الصورة من خلال تعديل اللون والسطوع باستخدام دروسنا الشاملة حول Aspose.Imaging Java. في هذا الدليل ستقوم **بتغيير لون خلفية PNG** بينما تتعلم أيضًا تعديل قيم السطوع والتباين والجاما برمجياً. كل درس يقدم أمثلة عملية على كود Java لسيناريوهات التحسين الشائعة، مما يساعدك على بناء تطبيقات أكثر فاعلية يمكنها تحسين جودة الصورة وجاذبيتها البصرية.
@@ -84,11 +79,3 @@ weight: 5
 **آخر تحديث:** 2026-04-22  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando Licenciamento Medido no Aspose.Imaging para .NET
 
 ## Introdução
@@ -171,11 +166,3 @@ A5: Visita [Documentação do Aspose](https://reference.aspose.com/imaging/net/)
 - **Comprar**: Compre licenças através de [Portal de Compras Aspose](https://purchase.aspose.com/buy).
 - **Teste grátis**: Comece com um teste gratuito em [Testes gratuitos do Aspose](https://releases.aspose.com/imaging/net/).
 - **Licença Temporária**: Obtenha uma licença temporária através de [Site da Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

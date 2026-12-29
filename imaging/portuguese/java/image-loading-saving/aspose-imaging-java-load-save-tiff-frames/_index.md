@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Imaging Java: Carregar, Copiar e Salvar Quadros TIFF
 
 ## Introdução
@@ -212,11 +207,3 @@ Neste tutorial, abordamos os fundamentos do carregamento, cópia e salvamento de
 - **Teste grátis**: Comece com um teste gratuito para testar os recursos em [Site da Aspose](https://releases.aspose.com/imaging/java/)
 - **Licença Temporária**: Obtenha uma licença temporária para avaliação estendida de [aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Participe de discussões ou procure ajuda no [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

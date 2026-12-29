@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como desfocar uma imagem usando Aspose.Imaging para .NET
 
 Desfocar imagens pode aumentar seu apelo estético ou ocultar informações confidenciais de forma eficiente — um requisito comum em tarefas de processamento de imagens. Este guia completo mostrará como usar a biblioteca Aspose.Imaging para .NET para aplicar efeitos de desfoque gaussiano.
@@ -154,11 +149,3 @@ Você aprendeu como desfocar uma imagem usando o Aspose.Imaging para .NET, com e
 - **Teste grátis**: [Comece um teste gratuito](https://releases.aspose.com/imaging/net/)
 - **Licença Temporária**: [Obtenha sua licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

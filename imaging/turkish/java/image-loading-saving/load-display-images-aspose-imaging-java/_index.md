@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging Kullanarak Bir Görüntüyü Yükleme ve Görüntüleme
 
 ## giriiş
@@ -176,11 +171,3 @@ A5: Kullanım `image.resize(width, height)` İhtiyaç halinde boyutları ayarlam
 - **Destek**: https://forum.aspose.com/c/görüntüleme/10
 
 Bu kılavuzu takip ederek, Aspose.Imaging kullanarak Java uygulamalarınızdaki görüntüleri etkili bir şekilde yönetme yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

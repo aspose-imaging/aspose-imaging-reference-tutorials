@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ पैनटोन गोए कोटेड पैलेट को मास्टर करना
 
 क्या आप .NET के लिए Aspose.Imaging के साथ रंगों की जीवंत दुनिया में गोता लगाने के लिए तैयार हैं? इस चरण-दर-चरण ट्यूटोरियल में, हम Aspose.Imaging का उपयोग करके पैनटोन गोए कोटेड पैलेट के साथ काम करने का तरीका जानेंगे। यह शक्तिशाली लाइब्रेरी आपको आसानी से छवियों को हेरफेर करने और बनाने के लिए आवश्यक उपकरण प्रदान करती है। 
@@ -100,11 +94,3 @@ A4: आप Aspose.Imaging for .NET के लिए लाइसेंस खर
 ### प्रश्न 5: मैं सहायता कहां प्राप्त कर सकता हूं या प्रश्न कहां पूछ सकता हूं?
 
 A5: आप Aspose.Imaging for .NET समुदाय फ़ोरम पर जा सकते हैं [Aspose.Imaging समर्थन](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

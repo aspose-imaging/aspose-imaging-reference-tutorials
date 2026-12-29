@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ الترخيص المقنن في Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -171,11 +166,3 @@ A1: يتتبع الترخيص المقيس استخدام واجهة برمجة 
 - **شراء**: شراء التراخيص عبر [بوابة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [تجارب مجانية لـ Aspose](https://releases.aspose.com/imaging/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من خلال [موقع Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

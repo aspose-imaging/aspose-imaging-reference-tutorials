@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αντικατάσταση κύριας γραμματοσειράς σε μετααρχεία χρησιμοποιώντας το Aspose.Imaging για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -200,11 +195,3 @@ A1: Χρησιμοποιήστε μπλοκ try-catch γύρω από το `Imag
 
 **Ε2: Μπορώ να χρησιμοποιήσω γραμματοσειρές διαφορετικές από το "Comic Sans MS" για την αντικατάσταση γραμματοσειρών που λείπουν;**
 A2: Ναι, μπορείτε να ορίσετε οποιαδήποτε εγκατεστημένη γραμματοσειρά ως την προεπιλεγμένη γραμματοσειρά εναλλακτικής τροποποίησης `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

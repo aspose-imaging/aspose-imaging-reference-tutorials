@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de polices personnalisées dans les images avec Aspose.Imaging .NET
 ## Introduction
 Améliorez vos applications .NET en intégrant des polices personnalisées au traitement d'images avec Aspose.Imaging pour .NET. Ce tutoriel fournit un guide complet sur la configuration et l'utilisation de sources de polices personnalisées pour obtenir un rendu de texte riche et des résultats visuels soignés.
@@ -151,11 +146,3 @@ Prêt à mettre en œuvre ces solutions dans vos projets ? Essayez-les !
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Bénéficiez de la puissance d'Aspose.Imaging pour .NET et améliorez vos capacités de traitement d'images dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

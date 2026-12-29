@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggambar Gambar Raster ke File WMF Menggunakan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Ya, Anda dapat mencari bantuan di [Forum Aspose](https://forum.aspose.com/c/imag
 - **Beli Lisensi**: Beli lisensi untuk penggunaan berkelanjutan di [tautan ini](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Uji coba fitur dengan mengunduh versi uji coba [Di Sini](https://releases.aspose.com/imaging/net/)
 - **Lisensi Sementara**: Minta lisensi sementara untuk akses fitur lengkap [Di Sini](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte úžasné obrázky BMP s Aspose.Imaging v Javě: Kreslení a ukládání čar
 
 ## Zavedení
@@ -214,11 +209,3 @@ Další kroky zahrnují prozkoumání pokročilejších funkcí, jako je práce 
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu budete dobře vybaveni k integraci Aspose.Imaging do svých projektů v Javě a získání robustních funkcí pro manipulaci s obrázky. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

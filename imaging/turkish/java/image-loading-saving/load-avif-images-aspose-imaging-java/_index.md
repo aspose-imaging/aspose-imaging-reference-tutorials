@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging Kullanarak AVIF Görüntüleri Nasıl Yüklenir: Eksiksiz Bir Geliştirici Kılavuzu
 
 ## giriiş
@@ -201,11 +196,3 @@ Becerilerinizi ve anlayışınızı daha da geliştirmek için şu kaynakları i
 - **Destek:** Toplulukla etkileşim kurun ve destek arayın [Aspose'nin forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kaynaklarla projelerinizde Aspose.Imaging for Java'nın gücünden yararlanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF grafika elsajátítása Aspose.Imaging for .NET segítségével: Vektorképek létrehozása és rajzolása
 
 ## Bevezetés
@@ -208,11 +203,3 @@ Ez az oktatóanyag átfogó útmutatást nyújtott a WMF grafikák Aspose.Imagin
 - "WMF grafika"
 - „Aspose.Imaging .NET-hez”
 - "Vektor alapú képek"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

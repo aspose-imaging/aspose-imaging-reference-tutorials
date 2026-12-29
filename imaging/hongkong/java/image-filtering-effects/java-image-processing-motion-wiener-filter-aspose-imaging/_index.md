@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 實作運動維納濾波器
 
 ## 介紹
@@ -180,11 +175,3 @@ A：優化參數，大量處理圖片，以獲得更好的效能。
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 本綜合指南將協助您有效地應用運動維納濾波器，並透過 Aspose.Imaging 增強基於 Java 的影像處理專案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

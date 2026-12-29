@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyimpan Data Aliran TIFF Menggunakan Aspose.Imaging di .NET
 
 ## Perkenalan
@@ -151,11 +146,3 @@ Memanfaatkan aliran yang di-buffer dan memastikan pembuangan sumber daya yang te
 - **Mendukung:** [Dukungan Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Panduan ini dirancang untuk membantu Anda memanfaatkan potensi penuh Aspose.Imaging untuk proyek .NET Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

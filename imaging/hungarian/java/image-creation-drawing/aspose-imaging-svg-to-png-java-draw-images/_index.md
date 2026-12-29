@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmanipuláció elsajátítása: SVG konvertálása PNG-vé és képekre rajzolás az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -239,11 +234,3 @@ Fontolja meg az Aspose.Imaging további funkcióinak felfedezését, hogy még t
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ez az átfogó útmutató segít zökkenőmentesen integrálni az Aspose.Imaging for Java programot a projektjeidbe, lehetővé téve a hatékony és sokoldalú képszerkesztési lehetőségeket. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

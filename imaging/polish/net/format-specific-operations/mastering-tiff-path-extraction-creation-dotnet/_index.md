@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie ekstrakcji i tworzenia ścieżek TIFF za pomocą .NET przy użyciu Aspose.Imaging
 
 ## Wstęp
@@ -214,11 +209,3 @@ Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie i zobacz, jak zmie
 - **Pobierać:** [Aspose.Imaging publikuje](https://releases.aspose.com/imaging/net/)
 - **Zakup:** [Kup Aspose.Total](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Imaging dla .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

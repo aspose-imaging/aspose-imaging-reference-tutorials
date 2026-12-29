@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging का उपयोग करके JPEG छवियों से EXIF डेटा कैसे पढ़ें
 
 ## परिचय
@@ -147,11 +142,3 @@ EXIF डेटा निष्कर्षण के कई वास्तव�
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड का पालन करके, आप Aspose.Imaging का उपयोग करके अपने जावा अनुप्रयोगों में EXIF डेटा रीडिंग को कुशलतापूर्वक कार्यान्वित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

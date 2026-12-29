@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion et optimisation d'images
-
 
 # Introduction
 
@@ -94,11 +87,3 @@ Maîtrisez l'art de l'enregistrement d'images matricielles avec Aspose.Imaging p
 Apprenez à convertir des images raster au format TIFF en Java avec Aspose.Imaging pour Java. Un guide complet pour la manipulation d'images.
 ### [Fractionnement d'images TIFF](./tiff-image-frame-splitting/)
 Apprenez à fractionner des images TIFF avec Aspose.Imaging pour Java. Guide étape par étape avec prérequis, exemple de code et FAQ pour les développeurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e salvar imagens TIFF usando Aspose.Imaging Java
 
 ## Introdução
@@ -174,11 +169,3 @@ Neste tutorial, exploramos como carregar e salvar imagens TIFF de forma eficaz u
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Este tutorial equipa você com o conhecimento necessário para implementar o processamento de imagens TIFF em seus aplicativos Java com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

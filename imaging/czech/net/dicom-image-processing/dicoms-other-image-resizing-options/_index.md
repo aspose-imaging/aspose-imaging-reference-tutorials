@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Další možnosti změny velikosti obrázků v Aspose.Imaging pro .NET v DICOMu
 
 Chcete ve své .NET aplikaci pracovat s obrázky DICOM (Digitální zobrazování a komunikace v medicíně)? Aspose.Imaging pro .NET nabízí výkonnou sadu nástrojů pro efektivní manipulaci s obrázky DICOM. V tomto tutoriálu se ponoříme do „Dalších možností změny velikosti obrázků v DICOM“ pomocí Aspose.Imaging pro .NET. Probereme předpoklady, importujeme jmenné prostory a poskytneme podrobný návod, který vám pomůže efektivně pochopit a implementovat změnu velikosti obrázků DICOM.
@@ -115,11 +109,3 @@ A4: Ano, Aspose.Imaging pro .NET se běžně používá ve zdravotnických aplik
 ### Q5: Mohu získat dočasnou licenci pro Aspose.Imaging pro .NET?
 w
 A5: Ano, můžete získat dočasnou licenci pro účely testování a hodnocení. Navštivte [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/) pro více informací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

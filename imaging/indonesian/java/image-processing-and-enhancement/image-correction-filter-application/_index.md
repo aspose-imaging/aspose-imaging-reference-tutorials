@@ -10,12 +10,6 @@ url: /id/java/image-processing-and-enhancement/image-correction-filter-applicati
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplikasi Filter Koreksi Gambar dengan Aspose.Imaging untuk Java
 
 Di dunia gambar digital, kebutuhan akan koreksi dan peningkatan gambar selalu ada. Baik Anda seorang fotografer profesional, desainer grafis, atau seseorang yang suka mengutak‑atik foto, mengetahui **cara meningkatkan foto** sangat penting. Aspose.Imaging untuk Java adalah pustaka kuat yang dapat membantu Anda mencapai hal tersebut. Dalam panduan langkah‑demi‑langkah ini, kami akan menunjukkan cara menerapkan filter koreksi, menyesuaikan kontras, dan bahkan **kode sharpen image Java** untuk mendapatkan hasil terbaik.
@@ -162,11 +156,3 @@ J: Konstruktor `SharpenFilterOptions` menerima parameter untuk radius dan amount
 **Terakhir Diperbarui:** 2026-01-14  
 **Diuji Dengan:** Aspose.Imaging untuk Java 24.12 (versi terbaru pada saat penulisan)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

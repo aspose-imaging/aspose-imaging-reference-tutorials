@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la transparence des images : implémentation d'Aspose.Imaging Java pour afficher l'opacité des fichiers PNG
 
 ## Introduction
@@ -180,11 +175,3 @@ Prêt à explorer davantage ? Essayez cette solution et découvrez comment elle
 - **Soutien**:Rejoignez les discussions et posez des questions sur le [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Grâce à ce guide complet, vous êtes désormais prêt à maîtriser la transparence des images en Java avec Aspose.Imaging. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

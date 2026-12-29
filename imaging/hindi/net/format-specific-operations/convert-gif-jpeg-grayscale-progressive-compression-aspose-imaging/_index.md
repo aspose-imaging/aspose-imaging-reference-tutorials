@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # व्यापक गाइड: Aspose.Imaging .NET का उपयोग करके ग्रेस्केल और प्रगतिशील संपीड़न के साथ GIF को JPEG में परिवर्तित करें
 
 ## परिचय
@@ -156,11 +151,3 @@ original.Save("YOUR_DOCUMENT_DIRECTORY/ConvertedImage.jpg", jpegOptions);
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging के साथ रूपांतरण प्रक्रिया में महारत हासिल करके, आप अपने .NET अनुप्रयोगों में जटिल छवि प्रसंस्करण कार्यों को कुशलतापूर्वक संभालने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

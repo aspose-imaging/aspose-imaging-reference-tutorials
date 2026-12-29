@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vícevláknového zpracování obrazu DJVU s Aspose.Imaging .NET
 
 ## Zavedení
@@ -192,11 +187,3 @@ Implementací vícevláknového zpracování DJVU s Aspose.Imaging .NET můžete
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Vydejte se na cestu k efektivnímu zpracování obrazu s Aspose.Imaging a odemkněte plný potenciál vícevláknového zpracování obrazu DJVU v .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

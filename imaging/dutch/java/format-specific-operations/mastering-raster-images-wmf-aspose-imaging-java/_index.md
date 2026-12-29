@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Aspose.Imaging Java onder de knie krijgen: rasterafbeeldingen laden en tekenen op WMF
 
 ## Invoering
@@ -162,11 +157,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je rasterafbeeldingen laadt en 
 - **Ondersteuningsforum:** https://forum.aspose.com/c/imaging/14
 
 Door Aspose.Imaging voor Java te gebruiken, kunt u uw applicaties uitbreiden met geavanceerde beeldverwerkingsmogelijkheden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

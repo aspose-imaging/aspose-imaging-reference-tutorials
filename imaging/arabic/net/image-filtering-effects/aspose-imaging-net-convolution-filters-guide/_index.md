@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ مرشحات الالتفاف باستخدام Aspose.Imaging .NET: دليل شامل
 
 ## مقدمة
@@ -224,11 +219,3 @@ namespace ImageProcessing.Filters
 - قم بتجربة أنوية مختلفة ومجموعات مرشحة لرؤية تأثيرها على الصور.
 - دمج تقنيات التصفية هذه في مشاريع أو تطبيقات أكبر حيث تكون هناك حاجة إلى معالجة الصور.
 - استكشف ميزات Aspose.Imaging الأخرى، مثل تحويل الصور وتحرير البيانات الوصفية، لتحسين مجموعة أدواتك بشكل أكبر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

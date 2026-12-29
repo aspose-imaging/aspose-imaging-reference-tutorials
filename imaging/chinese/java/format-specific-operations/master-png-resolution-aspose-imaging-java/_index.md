@@ -76,10 +76,6 @@ url: /zh/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Imaging 设置 PNG 分辨率
 
 ## 介绍
@@ -305,10 +301,3 @@ A: 该库是线程安全的；您可以并发处理数十个文件，唯一限�
 - [掌握 Java 中 Aspose.Imaging 库的 PNG 不透明度](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java 图像分辨率 – 使用 Aspose.Imaging for Java 实现图像分辨率对齐](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [掌握 Java 中 Aspose.Imaging 的图像加载：一步步指南](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

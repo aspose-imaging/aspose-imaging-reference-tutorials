@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging .NET pour une manipulation efficace des images DICOM
 
 Dans le domaine de l'imagerie médicale, la gestion des fichiers DICOM (Digital Imaging and Communications in Medicine) est essentielle pour optimiser les soins de santé. Que vous soyez développeur de logiciels médicaux ou informaticien gérant des données radiologiques, savoir charger, modifier et enregistrer des images DICOM par programmation peut considérablement améliorer vos flux de travail. Ce guide complet vous guidera dans l'utilisation d'Aspose.Imaging pour .NET, une bibliothèque performante conçue pour simplifier ces tâches.
@@ -129,11 +124,3 @@ R : L'opération échouera, il est donc conseillé de vérifier si la balise exi
 - **Soutien**: Pour toute question, visitez le [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Grâce à ce guide complet, vous êtes prêt à exploiter Aspose.Imaging pour .NET dans vos projets de manipulation d'images DICOM. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

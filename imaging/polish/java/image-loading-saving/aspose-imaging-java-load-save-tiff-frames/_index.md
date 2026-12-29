@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging Java: ładowanie, kopiowanie i zapisywanie ramek TIFF
 
 ## Wstęp
@@ -212,11 +207,3 @@ tym samouczku omówiliśmy podstawy ładowania, kopiowania i zapisywania ramek T
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego, aby przetestować funkcje na [Strona internetowa Aspose](https://releases.aspose.com/imaging/java/)
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzoną ocenę od [Tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji lub poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

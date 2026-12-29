@@ -80,10 +80,6 @@ url: /it/java/batch-processing-multi-threading/parallel-image-processing-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare Aspose.Imaging Java: elaborazione di immagini in parallelo e gestione efficiente dei file
 
 ## Introduzione
@@ -303,11 +299,3 @@ Pronto a potenziare la tua pipeline di immagini? Implementa i passaggi sopra, re
 - [Tutorial di elaborazione immagini Java - Esportazione di immagini multithread con Aspose.Imaging per Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Converti DJVU in PNG usando Aspose.Imaging in Java](/imaging/java/image-loading-saving/convert-djvu-to-png-aspose-imaging-java/)
 - [Converti DJVU in PNG e ottimizza le immagini con Aspose.Imaging per Java](/imaging/java/image-conversion-and-optimization/improve-djvu-image-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

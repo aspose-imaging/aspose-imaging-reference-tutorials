@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java onder de knie krijgen: een afbeelding openen met behulp van een stream
 
 ## Invoering
@@ -161,11 +156,3 @@ In deze tutorial hebben we onderzocht hoe je afbeeldingen kunt openen en verwerk
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Deze uitgebreide handleiding helpt u bij het efficiënt implementeren en gebruiken van Aspose.Imaging Java voor streamgebaseerde beeldverwerking, waardoor de prestaties en mogelijkheden van uw toepassingen worden verbeterd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

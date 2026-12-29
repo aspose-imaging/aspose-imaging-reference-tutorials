@@ -65,10 +65,6 @@ url: /ko/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose Imaging 라이선스를 사용하여 애니메이션 PNG 만들기
 
 ## 소개
@@ -244,12 +240,3 @@ A: 물론입니다—Spring, Apache Commons, JavaFX와 같은 UI 프레임워크
 - [Aspose.Imaging Java로 애니메이션 GIF 만들기: 프레임 및 루프 제어](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Aspose.Imaging for Java로 다중 페이지 TIFF 만들기 – 완전 가이드](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Aspose.Imaging을 사용하여 Java에서 다중 프레임 TIFF 처리](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

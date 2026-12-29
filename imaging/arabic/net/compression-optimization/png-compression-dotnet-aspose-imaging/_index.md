@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين حجم ملف PNG في .NET باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -157,11 +152,3 @@ A5: على الرغم من تنوعها الكبير، راجع دائمًا [ا
 - **نسخة تجريبية مجانية**:قم بتجربة Aspose.Imaging بدون أي قيود عن طريق تنزيل [نسخة تجريبية مجانية](https://releases.aspose.com/imaging/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للتقييم الموسع من [التراخيص المؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:تواصل مع المجتمع أو اطلب المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

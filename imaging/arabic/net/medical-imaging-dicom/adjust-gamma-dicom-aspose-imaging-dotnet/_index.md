@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضبط جاما في صور DICOM باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -141,11 +136,3 @@ image.Save(Path.Combine(dataDir, "output_image.bmp"), new BmpOptions());
 - **يدعم**: [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 استمتع بالبرمجة السعيدة، وعزز صور DICOM الخاصة بك باستخدام Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

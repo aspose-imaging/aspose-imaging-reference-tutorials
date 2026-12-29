@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja filtrów splotowych za pomocą Aspose.Imaging .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -224,11 +219,3 @@ Postępując zgodnie z tym przewodnikiem, możesz skutecznie wdrożyć filtry sp
 - Eksperymentuj z różnymi kombinacjami jąder i filtrów, aby zobaczyć ich wpływ na obrazy.
 - Zintegruj te techniki filtrowania w większych projektach lub aplikacjach, w których wymagana jest manipulacja obrazem.
 - Poznaj inne funkcje Aspose.Imaging, takie jak konwersja obrazów i edycja metadanych, aby jeszcze bardziej udoskonalić swój zestaw narzędzi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

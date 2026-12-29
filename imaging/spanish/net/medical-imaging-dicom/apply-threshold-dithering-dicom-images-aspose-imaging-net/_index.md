@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo aplicar tramado de umbral a imágenes DICOM con Aspose.Imaging para .NET
 
 ## Introducción
@@ -157,11 +152,3 @@ Aprendió a aplicar tramado de umbral a imágenes DICOM con Aspose.Imaging para 
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
 
 Esta guía completa le proporciona todo lo que necesita para aplicar el tramado de umbral a las imágenes DICOM utilizando Aspose.Imaging para .NET, mejorando sus capacidades de procesamiento de imágenes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

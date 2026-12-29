@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter un filigrane aux images avec Aspose.Imaging pour .NET : guide complet
 
 ## Introduction
@@ -161,11 +156,3 @@ En suivant ce guide, vous avez appris à ajouter des filigranes aux images avec 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 En exploitant ces ressources, vous pourrez explorer et maîtriser davantage la bibliothèque Aspose.Imaging pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adjusting Image Brightness with Aspose.Imaging for .NET
 
 **Introduction**
@@ -180,11 +175,3 @@ A: While technically feasible, extreme adjustments may degrade image quality.
 - **Support Forum**: [Aspose.Imaging Community](https://forum.aspose.com/c/imaging/14)
 
 This guide should serve as a comprehensive resource for mastering brightness adjustments with Aspose.Imaging for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

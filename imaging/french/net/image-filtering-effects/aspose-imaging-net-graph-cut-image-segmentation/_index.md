@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la segmentation d'images avec Aspose.Imaging .NET : Guide complet sur le masquage automatique des découpes graphiques
 
 ## Introduction
@@ -179,11 +174,3 @@ Prochaines étapes ? Expérimentez différentes configurations ou intégrez cet
 - **Télécharger**:Accédez aux dernières versions via [Sorties d'Aspose](https://releases.aspose.com/imaging/net/).
 - **Achat et essai gratuit**: Pensez à essayer ou à acheter via le site officiel [Page d'achat d'Aspose](https://purchase.aspose.com/buy) et [Essais gratuits](https://releases.aspose.com/imaging/net/).
 - **Soutien**: Pour toute question, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

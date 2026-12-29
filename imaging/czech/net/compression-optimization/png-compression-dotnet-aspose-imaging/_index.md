@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizace velikosti souboru PNG v .NET pomocí Aspose.Imaging
 
 ## Zavedení
@@ -157,11 +152,3 @@ A5: I když je to velmi všestranné, vždy si to zkontrolujte [dokumentace](htt
 - **Bezplatná zkušební verze**Vyzkoušejte si Aspose.Imaging bez omezení stažením [Bezplatná zkušební verze](https://releases.aspose.com/imaging/net/).
 - **Dočasná licence**Získejte dočasnou licenci pro rozšířené hodnocení od [Dočasné licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Obraťte se na komunitu nebo vyhledejte pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

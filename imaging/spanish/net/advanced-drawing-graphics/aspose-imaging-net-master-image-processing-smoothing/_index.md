@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el procesamiento de imágenes en .NET con Aspose.Imaging: Carga y aplicación de suavizado
 
 En la era digital actual, la gestión eficiente de diversos formatos de imagen es esencial para desarrolladores de sectores como el diseño gráfico, la edición y el desarrollo de software. Este tutorial muestra cómo cargar diversos tipos de imágenes y aplicar técnicas de suavizado con Aspose.Imaging para .NET.
@@ -172,11 +167,3 @@ Al dominar estas técnicas, podrá optimizar significativamente sus flujos de tr
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
 
 Siguiendo esta guía, estará bien preparado para aprovechar el potencial de Aspose.Imaging para .NET en sus tareas de procesamiento de imágenes. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

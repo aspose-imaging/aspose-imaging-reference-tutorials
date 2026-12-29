@@ -9,12 +9,6 @@ url: /ar/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ إطارات الصورة النقطية باستخدام Aspose.Imaging للغة Java
 
 في مجال معالجة الصور وتعديلها، يوضح لك هذا الدليل كيفية **process multi-page tiff java** باستخدام Aspose.Imaging للغة Java. سواء كنت مطورًا متمرسًا أو مبتدئًا، سنرشدك خلال سير العمل الكامل — من تحميل ملف TIFF متعدد الصفحات إلى إجراء **tiff to png conversion** وأخيرًا حفظ كل إطار كملف PNG منفصل. في النهاية، ستكون جاهزًا لدمج هذه العملية في أي حل تصويري يعتمد على Java. لنبدأ الآن!
@@ -128,11 +122,3 @@ A5: نعم، هناك بدائل مثل المكتبات المدمجة في Jav
 **آخر تحديث:** 2026-01-01  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

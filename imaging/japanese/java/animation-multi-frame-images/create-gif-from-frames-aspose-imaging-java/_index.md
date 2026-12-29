@@ -82,10 +82,6 @@ url: /ja/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フレームから gif を作成する方法（Aspose.Imaging for Java 使用）
 
 ## はじめに
@@ -263,10 +259,3 @@ A: もちろんです—メモリを適切に管理し、途中のオブジェ�
 - [Aspose.Imaging Java でアニメーション GIF を作成する方法：フレームとループ制御](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Java で PNG を読み込み、Aspose.Imaging でアニメーション PNG を作成する](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [Aspose.Imaging for Java でマルチページ TIFF を作成する方法 – 完全ガイド](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les E/S de fichiers Java avec les bibliothèques Aspose : un tutoriel complet
 
 ## Introduction
@@ -159,11 +154,3 @@ Explorez davantage en intégrant ces techniques dans vos projets ou en expérime
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 En maîtrisant ces concepts, vous serez sur la bonne voie pour créer des applications Java performantes qui gèrent efficacement les opérations d'entrée/sortie de fichiers. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

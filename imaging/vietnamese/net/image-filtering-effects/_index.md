@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về Lọc hình ảnh và Hiệu ứng .NET cho Aspose.Imaging
 
 Tìm hiểu cách áp dụng hiệu ứng hình ảnh chuyên nghiệp với hướng dẫn lọc Aspose.Imaging .NET của chúng tôi. Những hướng dẫn chi tiết này trình bày cách triển khai nhiều loại bộ lọc khác nhau, áp dụng hiệu ứng làm mờ và làm sắc nét, giảm nhiễu bằng bộ lọc Wiener và Gaussian và tạo các thuật toán nâng cao hình ảnh tùy chỉnh. Mỗi hướng dẫn bao gồm các ví dụ mã C# đang hoạt động cho thấy cách tạo hình ảnh đẹp mắt với khả năng lọc nâng cao giúp tăng cường các ứng dụng xử lý hình ảnh .NET của bạn.
@@ -45,11 +40,3 @@ Tìm hiểu cách áp dụng ngưỡng nhị phân Otsu cho hình ảnh DICOM b�
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

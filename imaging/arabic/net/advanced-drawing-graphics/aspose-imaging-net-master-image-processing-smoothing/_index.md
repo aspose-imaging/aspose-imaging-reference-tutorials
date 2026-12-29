@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في .NET باستخدام Aspose.Imaging: تحميل التنعيم وتطبيقه
 
 في عصرنا الرقمي، تُعدّ الإدارة الفعّالة لتنسيقات الصور المتنوعة أمرًا بالغ الأهمية للمطورين في مختلف القطاعات، مثل التصميم الجرافيكي والنشر وتطوير البرمجيات. يوضح هذا البرنامج التعليمي كيفية تحميل أنواع مختلفة من الصور وتطبيق تقنيات التنعيم باستخدام Aspose.Imaging لـ .NET.
@@ -172,11 +167,3 @@ foreach (string fileName in files)
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من قوة Aspose.Imaging لـ .NET في مهام معالجة الصور. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

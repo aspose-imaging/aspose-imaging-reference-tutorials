@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Название: Мастер рисования строк с различным выравниванием с использованием Aspose.Imaging Java
 
 ## Введение
@@ -207,11 +202,3 @@ image.save();
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Изучите эти ресурсы, чтобы углубить свои знания и возможности с Aspose.Imaging для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

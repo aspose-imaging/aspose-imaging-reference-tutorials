@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Aspose.Imaging Java onder de knie krijgen: moeiteloos afbeeldingen laden en bijsnijden
 
 ## Invoering
@@ -158,11 +153,3 @@ Klaar om deze oplossing te implementeren? Experimenteer met verschillende afbeel
 - **Gratis proefversie en tijdelijke licentie:** Begin met een proefperiode of vraag een tijdelijke licentie aan op [Aspose-proeven](https://releases.aspose.com/imaging/java/) En [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
 
 Door deze uitgebreide handleiding te volgen, bent u nu in staat om beeldverwerkingsuitdagingen eenvoudig aan te pakken met Aspose.Imaging voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

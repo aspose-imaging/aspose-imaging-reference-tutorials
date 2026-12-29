@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके छवियों को कैसे मिश्रित करें: एक संपूर्ण ट्यूटोरियल
 
 ## परिचय
@@ -213,11 +208,3 @@ Aspose.Imaging के साथ काम करते समय, प्रद�
 - **सहयता मंच**: [एस्पोज इमेजिंग सहायता](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड के साथ, आप Aspose.Imaging for Java का उपयोग करके छवियों को मिश्रित करना शुरू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

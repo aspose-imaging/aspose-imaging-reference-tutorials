@@ -16,12 +16,6 @@ url: /id/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-form
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi TIFF Multi Halaman ke BMP Menggunakan Aspose.Imaging untuk Java
 
 Jika Anda perlu **convert multi page tiff** menjadi gambar BMP terpisah saat bekerja di lingkungan Java, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan menjelaskan langkah‑langkah tepat untuk mengekstrak setiap frame TIFF dan menyimpannya sebagai file BMP menggunakan pustaka Aspose.Imaging untuk Java yang kuat. Pada akhir tutorial, Anda tidak hanya akan memahami *how to convert tiff* secara programatis, tetapi juga mengapa pendekatan ini andal untuk tugas pemrosesan gambar secara batch.
@@ -166,11 +160,3 @@ A: Lisensi Aspose.Imaging untuk Java berbayar diperlukan untuk penggunaan produk
 **Terakhir Diperbarui:** 2026-05-03  
 **Diuji Dengan:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

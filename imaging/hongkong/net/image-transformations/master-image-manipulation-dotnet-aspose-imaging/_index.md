@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握.NET中的影像處理：使用Aspose.Imaging處理BMP文件
 
 ## 介紹
@@ -230,11 +225,3 @@ namespace FeatureDeletingBMPImageFile
    - Aspose.Imaging 支援多種格式；請參閱 [Aspose 的文檔](https://reference.aspose.com/imaging/net/) 具體方法。
 4. **RLE4 壓縮適合高解析度影像嗎？**  
    - 它最適合調色板有限的圖像，例如圖標或圖表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

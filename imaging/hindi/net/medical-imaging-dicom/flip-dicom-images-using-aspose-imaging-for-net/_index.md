@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मेडिकल इमेजिंग अनुप्रयोगों में .NET के लिए Aspose.Imaging का उपयोग करके DICOM छवियों को कैसे फ़्लिप करें
 
 ## परिचय
@@ -87,11 +82,3 @@ DICOM फ़ाइल को खोलें `FileStream` अपनी निर
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

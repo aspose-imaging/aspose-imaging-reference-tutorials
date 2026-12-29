@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Image Dithering met Aspose.Imaging .NET: JPEG naar BMP converteren
 
 ## Invoering
@@ -153,11 +148,3 @@ A5: Gedetailleerde documentatie is te vinden op [Aspose.Imaging .NET-documentati
 - **Ondersteuningsforum**: [Aspose.Imaging-ondersteuning](https://forum.aspose.com/c/imaging/14)
 
 Veel plezier met coderen en geniet van het experimenteren met Aspose.Imaging om uw beeldverwerkingsbehoeften tot leven te brengen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

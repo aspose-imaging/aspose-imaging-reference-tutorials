@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képjavítás elsajátítása: Kép hisztogramjának betöltése és normalizálása Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -187,11 +182,3 @@ Cselekedj még ma, és próbáld ki ezeket a technikákat a saját képalkotási
 - **Támogatás**: [Csatlakozz a fórumhoz](https://forum.aspose.com/c/imaging/14)
 
 Ezen irányelvek követésével jól felkészült leszel arra, hogy az Aspose.Imaging Java hisztogram-normalizálási funkcióival javítsd a képeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

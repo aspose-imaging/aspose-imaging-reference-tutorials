@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DICOM 画像のガンマを調整する
 
 医用画像を扱う際には、画質と鮮明さを向上させるために、精密な調整が求められることがよくあります。Aspose.Imaging for .NETは、DICOM（Digital Imaging and Communications in Medicine）を含む様々な画像形式を操作できる強力なライブラリです。このステップバイステップガイドでは、Aspose.Imaging for .NETを使用してDICOM画像のガンマを調整する手順を詳しく説明します。
@@ -106,11 +100,3 @@ A4: Aspose.Imaging for .NET には、画像の切り取り、サイズ変更、�
 ### Q5: Aspose.Imaging for .NET のテクニカル サポートを受けるにはどうすればよいですか?
 
 A5: 技術サポートやコミュニティサポートについては、 [Aspose.Imagingフォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

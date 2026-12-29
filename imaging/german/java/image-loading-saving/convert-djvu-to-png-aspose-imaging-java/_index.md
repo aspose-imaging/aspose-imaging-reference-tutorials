@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und speichern Sie DJVU-Bilder als PNGs mit Aspose.Imaging Java
 
 Im digitalen Zeitalter ist die effiziente Verwaltung von Dokumentbildern für verschiedene Anwendungen wie Archivierung, Freigabe oder Bearbeitung gescannter Dokumente unerlässlich geworden. Das DJVU-Format wird häufig aufgrund seines ausgewogenen Verhältnisses zwischen Bildqualität und Dateigröße verwendet. Die Konvertierung dieser Dateien in allgemein unterstützte Formate wie PNG kann jedoch die Zugänglichkeit und Benutzerfreundlichkeit verbessern. Dieses Tutorial führt Sie durch das Laden eines DJVU-Bildes und das Speichern jeder Seite als einzelnes PNG mit Aspose.Imaging für Java – einer robusten Bibliothek für die einfache Bearbeitung von Bildverarbeitungsaufgaben.
@@ -216,11 +211,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren 
 - **Support-Forum**: Bei Fragen besuchen Sie das Aspose-Supportforum unter [Aspose-Foren](https://forum.aspose.com/c/imaging/14).
 
 Wenn Sie dieser Anleitung folgen, können Sie DJVU-Bilder mit Aspose.Imaging für Java effizient verwalten und konvertieren und so Ihre Dokumentverarbeitungs-Workflows mühelos verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

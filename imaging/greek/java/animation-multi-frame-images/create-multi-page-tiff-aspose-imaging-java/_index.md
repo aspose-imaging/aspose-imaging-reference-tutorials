@@ -78,10 +78,6 @@ url: /el/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα tiff πολλαπλών σελίδων χρησιμοποιώντας το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -309,13 +305,6 @@ tiffImage.save("YOUR_OUTPUT_DIRECTORY/output.tiff");
 **Δοκιμασμένο με:** Aspose.Imaging για Java 25.5  
 **Συγγραφέας:** Aspose
 
-
-
-
-
-
-
-
 ```java
 // Example: load and save a TIFF
 Image img = Image.load("input.png");
@@ -327,11 +316,3 @@ img.save("output.tiff");
 - [Φόρτωση Εικόνων TIFF σε Java με Aspose.Imaging: Πλήρης Οδηγός](/imaging/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/)
 - [Επεξεργασία πολυ‑καρέ TIFF σε Java χρησιμοποιώντας Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [Μετατροπή Πολυ‑Καρέ TIFF σε JPEG με Aspose.Imaging για Java - Πλήρης Οδηγός](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

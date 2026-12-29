@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # छवि संवर्द्धन में महारत हासिल करना: Aspose.Imaging Java का उपयोग करके छवि का हिस्टोग्राम लोड और सामान्यीकृत करना
 
 ## परिचय
@@ -187,11 +182,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **सहायता**: [फोरम में शामिल हों](https://forum.aspose.com/c/imaging/14)
 
 इन दिशा-निर्देशों का पालन करके, आप Aspose.Imaging Java के हिस्टोग्राम सामान्यीकरण सुविधाओं का उपयोग करके अपनी छवियों को बेहतर बनाने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

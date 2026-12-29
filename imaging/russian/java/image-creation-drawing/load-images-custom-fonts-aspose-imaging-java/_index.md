@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить изображения с пользовательскими источниками шрифтов с помощью Aspose.Imaging Java
 
 ## Введение
@@ -196,11 +191,3 @@ img.save(outputPath + "/" + fileName + ".png", new PngOptions() {
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/imaging/java/)
 
 Мы надеемся, что это руководство было информативным и полезным. Если у вас есть дополнительные вопросы, не стесняйтесь обращаться к [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14). Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

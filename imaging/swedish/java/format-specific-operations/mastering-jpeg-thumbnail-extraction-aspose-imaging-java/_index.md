@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Mastering Aspose.Imaging Java: Ladda och spara JPEG-miniatyrer
 
 ## Introduktion
@@ -205,11 +200,3 @@ Redo att börja implementera? Gå till [Aspose.Imaging-dokumentation](https://re
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Med dessa resurser är du rustad att få ut det mesta av Aspose.Imaging i dina Java-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

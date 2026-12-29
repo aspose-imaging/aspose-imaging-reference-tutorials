@@ -14,12 +14,6 @@ url: /zh-hant/java/document-conversion-and-processing/extract-tiff-frames-to-bmp
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 將多頁 TIFF 轉換為 BMP
 
 如果您需要在 Java 環境中將 **轉換多頁 TIFF** 檔案轉換為單獨的 BMP 圖像，您來對地方了。在本教學中，我們將逐步說明如何提取每個 TIFF 幀並使用功能強大的 Aspose.Imaging for Java 函式庫將其保存為 BMP 檔案。完成後，您不僅能了解 *如何轉換 TIFF* 檔案，還能明白此方法為批量影像處理任務提供的可靠性。
@@ -162,11 +156,3 @@ A：生產環境需要付費的 Aspose.Imaging for Java 授權。開發期間可
 **最後更新：** 2026-05-03  
 **測試環境：** Aspose.Imaging for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

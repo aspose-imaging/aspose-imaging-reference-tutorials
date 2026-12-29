@@ -9,12 +9,6 @@ url: /ar/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم القطع الناقص باستخدام Aspose.Imaging لـ .NET
 
 في هذا البرنامج التعليمي، سنوضح لك **كيفية رسم القطع الناقص** باستخدام Aspose.Imaging لـ .NET. Aspose.Imaging هي مكتبة قوية تتيح لك تعديل وإنشاء الصور بمختلف الصيغ داخل تطبيقات .NET الخاصة بك. سنبدأ بتقديم المفهوم والمتطلبات المسبقة، ثم نقسم كل مثال إلى عدة خطوات لضمان فهم واضح.
@@ -161,14 +155,6 @@ image.Save();
 ### س5: كيف يمكنني الحصول على الدعم لـ Aspose.Imaging لـ .NET إذا واجهت مشاكل؟
 
 يمكنك طلب الدعم والتفاعل مع مجتمع Aspose على [المنتدى](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

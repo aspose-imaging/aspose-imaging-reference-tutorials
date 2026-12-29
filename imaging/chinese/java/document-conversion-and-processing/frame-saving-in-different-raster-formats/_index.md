@@ -12,12 +12,6 @@ url: /zh/java/document-conversion-and-processing/frame-saving-in-different-raste
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff to png java – 将 TIFF 转换为 PNG 并在不同光栅格式中保存帧
 
 在文档密集型应用程序中，处理多页 TIFF 文件是常见情形。如果您需要 **convert tiff to png**——或提取单个帧并将其存储为其他光栅格式——Aspose.Imaging for Java 使该过程简洁且高效。在本教程中，我们将逐步演示加载 TIFF、遍历其帧并将每帧保存为 PNG（您可以轻松切换为 BMP 或 GIF）。最后，您还将看到如何仅用几行代码将 **how to convert tiff** 转换为任何受支持的光栅格式。
@@ -115,11 +109,3 @@ A: 如有任何问题、故障或需要帮助，您可以访问 [Aspose Imaging 
 **最后更新:** 2026-04-28  
 **测试环境:** Aspose.Imaging for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

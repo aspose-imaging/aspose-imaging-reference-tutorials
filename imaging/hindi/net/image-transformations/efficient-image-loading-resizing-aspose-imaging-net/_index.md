@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging के साथ कुशल छवि लोडिंग और आकार बदलना
 
 ## परिचय
@@ -199,11 +194,3 @@ imageHeight.Save(outputDirHeight + "/ResizeHeight_out.png");
    - हां, अपनी आवश्यकताओं के आधार पर लैंक्ज़ोस या निकटतम पड़ोसी जैसी उपयुक्त पुनः नमूनाकरण विधियों का चयन करके।
 3. **क्या .NET के लिए Aspose.Imaging का उपयोग करने में कोई लागत जुड़ी है?**
    - यद्यपि यह निःशुल्क परीक्षण प्रदान करता है, लेकिन दीर्घकालिक उपयोग के लिए उनकी वेबसाइट से लाइसेंस खरीदना आवश्यक होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

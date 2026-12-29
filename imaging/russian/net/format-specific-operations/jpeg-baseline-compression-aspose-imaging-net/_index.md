@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер-класс по базовому сжатию JPEG с Aspose.Imaging .NET
 
 ## Введение
@@ -150,11 +145,3 @@ image.Save(outputFile, new JpegOptions { CompressionType = JpegCompressionMode.B
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Это всеобъемлющее руководство направит вас на верный путь к освоению базового сжатия JPEG с помощью Aspose.Imaging для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

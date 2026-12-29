@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o Aspose.Imaging Java para Dithering de Imagens e Caminhos Configuráveis
 
 ### Introdução
@@ -206,11 +201,3 @@ Para mais exploração e suporte:
 - **Fórum de suporte:** [Suporte Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Comece a explorar as possibilidades do Aspose.Imaging para Java hoje mesmo e aprimore seus projetos de processamento de imagens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

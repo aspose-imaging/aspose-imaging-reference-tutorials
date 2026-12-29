@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إجراء عملية التحويل الثنائي باستخدام عتبة ثابتة على صور DICOM باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -174,11 +169,3 @@ image.save(outputFile, new BmpOptions());
 - **نسخة تجريبية مجانية وترخيص مؤقت**:جرب قبل أن تشتري في [الإصدارات](https://releases.aspose.com/imaging/java/) أو الحصول على ترخيص مؤقت من [التراخيص المؤقتة](https://purchase.aspose.com/temporary-license/).
 
 باتباع هذا البرنامج التعليمي، ستكون الآن جاهزًا لتطبيق ثنائيات العتبات الثابتة على صور DICOM باستخدام Aspose.Imaging لـ Java بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /th/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลภาพแบบขนานใน Java ด้วย Aspose.Imaging
 
 การประมวลผลภาพหลายพันภาพต่อเนื่องกันอย่างรวดเร็วกลายเป็นคอขวดในแอปพลิเคชัน Java สมัยใหม่ **Parallel image processing java** จะกระจายภาระงานไปยังคอร์ CPU ที่มีอยู่ทั้งหมด ลดเวลาในการทำงานอย่างมากในขณะที่การใช้หน่วยความจำยังคงคาดเดาได้ ในบทเรียนนี้คุณจะได้เห็นว่า Aspose.Imaging สำหรับ Java ทำให้การจัดการแบบแบตช์, การปรับขนาด, และการปรับประสิทธิภาพเป็นเรื่องง่าย และคุณจะได้ทำตามขั้นตอนการทำงานที่สมบูรณ์พร้อมใช้งานในผลิตภัณฑ์
@@ -111,16 +107,16 @@ ExecutorService คืออินเทอร์เฟซความพร้�
 
 ## บทเรียนที่พร้อมใช้งาน
 
-### [ประมวลผลไฟล์ TIFF เป็นชุดด้วย Aspose.Imaging สำหรับ Java - บทเรียน]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [ประมวลผลไฟล์ TIFF เป็นชุดด้วย Aspose.Imaging สำหรับ Java - บทเรียน](./batch-process-export-tiff-aspose-imaging-java/)
 เรียนรู้วิธีการแบตช์ประมวลผลและส่งออกภาพ TIFF อย่างมีประสิทธิภาพด้วย Aspose.Imaging ใน Java. ทำให้กระบวนการประมวลผลภาพของคุณเป็นระเบียบ
 
-### [เชี่ยวชาญการจัดการภาพใน Java ด้วย Aspose.Imaging: แบตช์และมัลติ-เธรด]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [เชี่ยวชาญการจัดการภาพใน Java ด้วย Aspose.Imaging: แบตช์และมัลติ-เธรด](./aspose-imaging-java-image-management/)
 เรียนรู้วิธีการโหลด, บันทึก, และลบภาพอย่างมีประสิทธิภาพด้วย Aspose.Imaging สำหรับ Java. ปรับปรุงแอปพลิเคชัน Java ของคุณด้วยเทคนิคการจัดการภาพที่ทรงพลัง
 
-### [การประมวลผลภาพแบบขนานใน Java ด้วย Aspose.Imaging: มัลติ-เธรดและการจัดการแบตช์]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [การประมวลผลภาพแบบขนานใน Java ด้วย Aspose.Imaging: มัลติ-เธรดและการจัดการแบตช์](./parallel-image-processing-aspose-imaging-java/)
 เรียนรู้วิธีเพิ่มประสิทธิภาพการประมวลผลภาพโดยใช้ Aspose.Imaging และ ExecutorService สำหรับงานขนานใน Java. เพิ่มผลผลิตด้วยเทคนิคมัลติ-เธรด
 
-### [การเข้าถึงสตรีมแบบซิงโครไนซ์ใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [การเข้าถึงสตรีมแบบซิงโครไนซ์ใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์](./implement-synchronized-stream-access-aspose-imaging-java/)
 เรียนรู้วิธีการทำการเข้าถึงสตรีมแบบซิงโครไนซ์โดยใช้ Aspose.Imaging สำหรับ Java. รับประกันการทำงานที่ปลอดภัยต่อเธรดและเพิ่มประสิทธิภาพในแอปพลิเคชันมัลติ-เธรดของคุณ
 
 ## แหล่งข้อมูลเพิ่มเติม
@@ -154,14 +150,6 @@ ExecutorService คืออินเทอร์เฟซความพร้�
 **ทดสอบด้วย:** Aspose.Imaging 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -185,11 +173,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [บทแนะนำการประมวลผลภาพ Java - การส่งออกภาพแบบมัลติ-เธรดด้วย Aspose.Imaging สำหรับ Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [การประมวลผลภาพ Java ด้วย Aspose.Imaging: โหลดและสกัดพิกเซลอย่างมีประสิทธิภาพ](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [เชี่ยวชาญ Aspose.Imaging สำหรับ Java: เทคนิคการประมวลผลภาพและการเพิ่มประสิทธิภาพ](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

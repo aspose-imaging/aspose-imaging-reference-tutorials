@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst obrázky AVIF pomocí Aspose.Imaging pro Javu: Kompletní průvodce pro vývojáře
 
 ## Zavedení
@@ -201,11 +196,3 @@ Pro další rozšíření svých dovedností a znalostí si prohlédněte tyto z
 - **Podpora:** Zapojte se do komunity a vyhledejte podporu [Asposeovo fórum](https://forum.aspose.com/c/imaging/14)
 
 S těmito zdroji jste dobře vybaveni k využití síly Aspose.Imaging pro Javu ve svých projektech. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

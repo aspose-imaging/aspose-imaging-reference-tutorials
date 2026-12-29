@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Manipulation with Aspose.Imaging Java: A Comprehensive Guide to Drawing Shapes
 
 ## Introduction
@@ -247,11 +242,3 @@ Ready to take the next step? Try implementing these skills in your own projects 
 ---
 
 With this comprehensive guide, you're ready to start drawing and manipulating images like a pro using Aspose.Imaging for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

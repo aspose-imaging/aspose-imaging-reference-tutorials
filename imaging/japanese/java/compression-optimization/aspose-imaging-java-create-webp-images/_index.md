@@ -12,11 +12,6 @@ url: /ja/java/compression-optimization/aspose-imaging-java-create-webp-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用した画像の WebP 変換
 
 ## Introduction
@@ -179,14 +174,6 @@ WebP は同等またはそれ以上の視覚品質でファイルサイズを小
 - **Support:** コミュニティディスカッションは [Aspose Forum](https://forum.aspose.com/c/imaging/14) へ参加してください。
 
 次のプロジェクトでこれらの手順を試し、Aspose.Imaging Java が画像処理ワークフローをどれだけ効率化・高度化できるかをご体感ください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

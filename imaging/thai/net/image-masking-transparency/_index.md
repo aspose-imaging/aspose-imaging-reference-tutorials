@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับการสร้างภาพมาสก์และความโปร่งใสของ .NET สำหรับ Aspose.Imaging
 
 บทช่วยสอนการมาสก์ภาพและความโปร่งใสของเราจะแสดงให้คุณเห็นถึงวิธีการนำเทคนิคการเลือกและการมาสก์ขั้นสูงมาใช้โดยใช้ Aspose.Imaging ใน .NET คำแนะนำที่เป็นประโยชน์เหล่านี้จะแสดงวิธีการสร้างมาสก์อัตโนมัติและด้วยตนเอง การใช้เครื่องมือการเลือกด้วยไม้กายสิทธิ์ การทำงานกับช่องอัลฟ่า และใช้เอฟเฟกต์ความโปร่งใส บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# โดยละเอียดสำหรับสถานการณ์การมาสก์ทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันการแก้ไขภาพที่ซับซ้อนพร้อมความสามารถในการเลือกระดับมืออาชีพ
@@ -45,11 +40,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

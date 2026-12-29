@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Imaging Java: การวาดวงรีด้วยเส้นประและเส้นต่อเนื่อง
 
 ## การแนะนำ
@@ -209,11 +204,3 @@ try (BmpOptions bmpCreateOptions = new BmpOptions()) {
 - **สนับสนุน**: https://forum.aspose.com/c/imaging/14
 
 เราหวังว่าคุณจะพบว่าบทช่วยสอนนี้มีประโยชน์ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

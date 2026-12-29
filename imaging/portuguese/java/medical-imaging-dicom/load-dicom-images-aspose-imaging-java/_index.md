@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar uma imagem DICOM usando Aspose.Imaging Java: um guia completo
 
 ## Introdução
@@ -172,11 +167,3 @@ Visite o [Fóruns Aspose](https://forum.aspose.com/c/imaging/14) para obter supo
 - **Apoiar:** Junte-se à comunidade Aspose no fórum de suporte para obter assistência.
 
 Seguindo este guia, você estará bem equipado para começar a aproveitar os recursos do Aspose.Imaging em seus aplicativos Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

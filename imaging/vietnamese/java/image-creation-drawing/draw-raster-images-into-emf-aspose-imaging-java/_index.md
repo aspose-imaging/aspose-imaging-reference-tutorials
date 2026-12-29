@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách vẽ hình ảnh Raster vào EMF bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -217,11 +212,3 @@ Bạn đã sẵn sàng áp dụng những gì đã học chưa? Hãy thử áp d
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14) 
 
 Hãy bắt đầu hành trình cùng Aspose.Imaging for Java ngay hôm nay và khám phá những tiềm năng mới trong xử lý hình ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

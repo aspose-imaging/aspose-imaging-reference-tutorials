@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اقلب صور DICOM باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -107,11 +101,3 @@ A4: نعم، يمكنك الحصول على نسخة تجريبية مجانية
 
 ### س5: ما هي ميزات معالجة الصور الأخرى التي يوفرها Aspose.Imaging لـ .NET؟
 ج٥: توفر مكتبة Aspose.Imaging لـ .NET مجموعة واسعة من الميزات، بما في ذلك تغيير الحجم، والقص، والتصفية، وغيرها الكثير. يمكنك استكشاف جميع إمكانيات المكتبة في الوثائق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

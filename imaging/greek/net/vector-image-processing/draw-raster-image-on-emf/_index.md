@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχεδιάστε εικόνες ράστερ σε EMF με το Aspose.Imaging για .NET
-
 
 ## Εισαγωγή
 
@@ -129,12 +122,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 ### 5. Πού μπορώ να λάβω υποστήριξη για το Aspose.Imaging;
 
 Για υποστήριξη και βοήθεια, μπορείτε να επισκεφθείτε το φόρουμ Aspose.Imaging [εδώ](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

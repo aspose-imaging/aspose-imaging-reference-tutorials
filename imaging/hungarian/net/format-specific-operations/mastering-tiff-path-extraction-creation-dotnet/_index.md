@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF elérési utak kinyerésének és létrehozásának elsajátítása .NET-tel az Aspose.Imaging használatával
 
 ## Bevezetés
@@ -214,11 +209,3 @@ Próbáld ki ezt a megoldást a következő projektedben, hogy lásd, hogyan ala
 - **Letöltés:** [Aspose.Imaging kiadások](https://releases.aspose.com/imaging/net/)
 - **Vásárlás:** [Vásároljon Aspose.Total-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Imaging .NET-et](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

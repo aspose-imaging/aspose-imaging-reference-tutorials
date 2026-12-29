@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java ile Wiener Filtresi ile Renkli Görüntüleri Geliştirin
 
 Renkli görüntülerinizin kalitesini artırmak ve gürültüyü azaltmak istiyorsanız, Aspose.Imaging for Java tam size göre. Bu adım adım eğitimde, renkli görüntülere Wiener filtresini uygulama sürecini adım adım anlatacağız. Wiener filtreleme, görüntü kalitesini önemli ölçüde artırabilen güçlü bir tekniktir. Başlayalım!
@@ -111,11 +105,3 @@ A4: Aspose.Imaging for Java kullanırken herhangi bir sorunuz varsa veya sorunla
 ### S5: Aspose.Imaging'i ticari amaçlarla kullanabilir miyim?
 
 A5: Evet, ticari projeler için Aspose.Imaging for Java'yı kullanabilirsiniz. Lisans almak için şu adresi ziyaret edebilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

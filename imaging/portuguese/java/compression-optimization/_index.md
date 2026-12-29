@@ -39,11 +39,6 @@ url: /pt/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Compactar Imagens JPEG com Aspose.Imaging para Java
 
 ## Respostas Rápidas
@@ -132,17 +127,8 @@ R: Uma licença temporária gratuita remove limites de avaliação para testes; 
 **Testado com:** Aspose.Imaging 24.12 para Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Convert JPEG to PNG Using Aspose.Imaging Java: A Developer's Guide](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Compress TIFF Images in Java with Aspose.Imaging: LZW Compression Guide](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Optimize JPEG2000 Images with Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

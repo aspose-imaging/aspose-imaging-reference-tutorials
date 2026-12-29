@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไบนารีด้วย Otsu Threshold บนภาพ DICOM ใน Aspose.Imaging สำหรับ .NET
 
 ในโลกของการประมวลผลและปรับแต่งภาพ เครื่องมือและไลบรารีที่มีประสิทธิภาพถือเป็นสิ่งสำคัญ Aspose.Imaging for .NET เป็นไลบรารีที่มีประสิทธิภาพตัวหนึ่งที่ช่วยให้ผู้พัฒนาสามารถทำงานกับรูปแบบภาพต่างๆ ได้ รวมถึงไฟล์ DICOM (Digital Imaging and Communications in Medicine) ในคู่มือฉบับสมบูรณ์นี้ เราจะมาสำรวจกระบวนการแปลงไฟล์เป็นไบนารีด้วย Otsu Threshold บนภาพ DICOM โดยใช้ Aspose.Imaging for .NET เราจะแบ่งกระบวนการออกเป็นขั้นตอนที่ทำตามได้ง่าย เพื่อให้คุณสามารถนำฟีเจอร์นี้ไปใช้กับโปรเจ็กต์ของคุณได้อย่างราบรื่น
@@ -98,11 +92,3 @@ A4: สำหรับเอกสารประกอบ โปรดไปท
 ### คำถามที่ 5: ฉันสามารถลองใช้ Aspose.Imaging สำหรับ .NET ก่อนซื้อได้หรือไม่
 
 A5: ใช่ คุณสามารถสำรวจความสามารถของ Aspose.Imaging สำหรับ .NET ได้โดยดาวน์โหลดรุ่นทดลองใช้งานฟรีจาก [ลิงค์นี้](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

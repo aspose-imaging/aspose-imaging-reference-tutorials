@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용한 효율적인 이미지 로딩 및 크기 조정
 
 ## 소개
@@ -199,11 +194,3 @@ imageHeight.Save(outputDirHeight + "/ResizeHeight_out.png");
    - 네, 필요에 따라 Lanczos나 Nearest Neighbor와 같은 적절한 리샘플링 방법을 선택하면 됩니다.
 3. **.NET에 Aspose.Imaging을 사용하는 데 비용이 발생합니까?**
    - 무료 체험판을 제공하지만, 장기간 사용하려면 해당 웹사이트에서 라이선스를 구매해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /tr/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET ile Grafik Çizme
 
 Görsel işleme ve manipülasyon dünyasında, Aspose.Imaging for .NET kullanarak **grafik çizme** .NET geliştiricileri arasında sık sorulan bir sorudur. Bu öğretici, bir bitmap oluşturmayı, görüntü seçeneklerini ayarlamayı, görüntü yüzeyini temizlemeyi, lineer bir degrade uygulamayı ve C#'ta şekil çizmeyi adım adım gösterir. Sonunda, kendi projelerinizde uyarlayabileceğiniz sağlam, uygulamalı bir örnek elde edeceksiniz.
@@ -147,14 +141,6 @@ A: Aspose.Imaging for .NET, görüntü oluşturma, düzenleme ve dönüştürme,
 Artık Aspose.Imaging for .NET ile **grafik çizme** konusunda eksiksiz, üretim‑hazır bir örneğe sahipsiniz. Görüntü seçeneklerini ayarlayarak, yüzeyi temizleyerek, lineer bir degrade uygulayarak ve şekiller çizerek, basit diyagramlardan karmaşık, programatik olarak oluşturulmuş sanat eserlerine kadar her şeyi inşa edebilirsiniz. Herhangi bir zorlukla karşılaşırsanız, Aspose topluluğu yardım almak için harika bir yerdir.
 
 Herhangi bir sorunla karşılaşırsanız veya sorularınız olursa, yardım için [Aspose.Imaging destek forumunu](https://forum.aspose.com/) ziyaret etmekten çekinmeyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

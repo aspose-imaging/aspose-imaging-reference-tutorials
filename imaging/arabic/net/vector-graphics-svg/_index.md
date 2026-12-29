@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول معالجة رسومات المتجهات .NET وSVG لـ Aspose.Imaging
 
 تعلم كيفية التعامل مع الرسومات المتجهة بفعالية باستخدام دروس Aspose.Imaging SVG لـ .NET. توضح لك هذه الأدلة الشاملة كيفية تحميل ملفات SVG ومعالجتها، والتحويل بين صيغ المتجهات والنقطية، ومعالجة عناصر المتجهات، والحفاظ على قابلية التوسع عبر مختلف درجات الدقة. يتضمن كل درس أمثلة عملية لأكواد C# توضح كيفية تطبيق إمكانيات معالجة الرسومات المتجهة الاحترافية في تطبيقات .NET.
@@ -60,11 +55,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření úžasných obrázků s Aspose.Imaging v Javě: Komplexní průvodce kreslením čar
 
 ## Zavedení
@@ -237,11 +232,3 @@ V tomto tutoriálu jsme prozkoumali, jak konfigurovat možnosti bitmapy a kresli
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Využitím těchto zdrojů si můžete prohloubit znalosti a používání Aspose.Imaging pro Javu ve svých projektech. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

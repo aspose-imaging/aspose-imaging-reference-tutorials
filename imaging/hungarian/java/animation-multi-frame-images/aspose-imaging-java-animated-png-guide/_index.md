@@ -67,10 +67,6 @@ url: /hu/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animált PNG létrehozása Java-ban egy Aspose Imaging licenccel
 
 ## Bevezetés
@@ -247,11 +243,3 @@ A: Teljesen—kombinálhatod Spring‑kel, Apache Commons‑szal vagy bármely U
 - [Hogyan hozzunk létre animált GIF-et az Aspose.Imaging Java-val: Képkocka és ciklus vezérlés](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Hogyan hozzunk létre többoldalas TIFF-et az Aspose.Imaging for Java‑val – Teljes útmutató](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Többkeretes TIFF feldolgozása Java-ban az Aspose.Imaging használatával](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

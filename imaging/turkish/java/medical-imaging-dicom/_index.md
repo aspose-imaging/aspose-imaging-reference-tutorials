@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging için Java Tıbbi Görüntüleme ve DICOM İşleme Eğitimleri
 
 Tıbbi görüntüleme eğitimlerimiz, Java'da Aspose.Imaging kullanarak DICOM dosyalarını nasıl işleyeceğinizi gösterir. Bu özel kılavuzlar, tıbbi görüntü ayarlamaları, DICOM etiketi manipülasyonu, sıkıştırma teknikleri ve tıbbi görüntüleme iş akışlarına özgü biçim dönüşümlerini ele alır. Her eğitim, tıbbi görüntüleme senaryoları için ayrıntılı Java kod örnekleri içerir ve tanı kalitesini korurken tıbbi görüntü verilerini etkili bir şekilde işleyebilen ve yönetebilen sağlık uygulamaları oluşturmanıza yardımcı olur.
@@ -90,11 +85,3 @@ Aspose.Imaging for Java kullanarak DICOM görüntülerini nasıl verimli bir şe
 - [Aspose.Görüntüleme Forumu](https://forum.aspose.com/c/imaging)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

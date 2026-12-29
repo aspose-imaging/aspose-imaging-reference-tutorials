@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile Java'da Görüntü İşlemede Ustalaşma: TIFF Karelerini JPEG Olarak Yükleme ve Kaydetme
 
 ### giriiş
@@ -255,11 +250,3 @@ Aspose.Imaging'in daha fazla özelliğini keşfetmek için derinlemesine incelem
 - **İndirmek:** En son sürümü şu adresten edinin: [Aspose.Görüntüleme Sürümleri](https://releases.aspose.com/imaging/java/).
 - **Satın Alma ve Deneme:** Satın alma seçeneklerine erişin veya ücretsiz denemeye başlayın [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy) Ve [Ücretsiz Deneme](https://releases.aspose.com/imaging/java/).
 - **Destek:** Sorularınız için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

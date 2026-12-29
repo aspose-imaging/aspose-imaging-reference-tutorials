@@ -48,10 +48,6 @@ url: /zh-hant/java/format-specific-operations/efficient-emf-image-management-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Java 中的資源管理：使用 Aspose.Imaging 高效處理 EMF 圖像
 
 ## 簡介
@@ -230,11 +226,3 @@ Load the EMF using `new EmfImage("input.emf")`, execute your processing logic in
 - [Aspose.Imaging 的 Java 向量圖形與 SVG 處理教學](/imaging/java/vector-graphics-svg/)
 - [Aspose.Imaging 的 Java 記憶體管理與效能最佳化教學](/imaging/java/memory-management-performance/)
 - [使用 Aspose.Imaging Java 將 EMF 轉換為 PDF 的逐步指南](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

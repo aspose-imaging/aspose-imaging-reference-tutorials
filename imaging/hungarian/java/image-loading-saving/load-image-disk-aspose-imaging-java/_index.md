@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan töltsünk be egy képet lemezről az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a 
 - [Közösségi támogatás](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével minden szükséges eszközzel kiaknázhatod az Aspose.Imaging for Java erejét a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /pl/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zaimplementować Aspose.Imaging Java: ładowanie, zapisywanie i usuwanie obrazów
 
 ## Wprowadzenie
@@ -223,12 +219,3 @@ Korzystając z tego przewodnika, masz teraz solidne podstawy do **load images as
 - [Efektywne przetwarzanie obrazów w Javie z Aspose.Imaging: ładowanie, filtrowanie, zapisywanie](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Samouczek przetwarzania obrazów w Javie: JPEG do PNG przy użyciu Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Samouczek przetwarzania obrazów w Javie – wielowątkowy eksport obrazów z Aspose.Imaging dla Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

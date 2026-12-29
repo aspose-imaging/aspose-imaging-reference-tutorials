@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging .NET 載入和壓縮 TIFF 圖像：綜合指南
 
 ## 介紹
@@ -166,11 +161,3 @@ A5：是的，Aspose.Imaging 支援多種格式，包括 JPEG、PNG、BMP、GIF 
 - **免費試用**：透過下載測試功能 [發布](https://releases。aspose.com/imaging/net/).
 - **臨時執照**：申請臨時駕照 [Aspose 許可](https://purchase。aspose.com/temporary-license/).
 - **支持和社區**：加入討論或尋求協助 [Aspose 論壇](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

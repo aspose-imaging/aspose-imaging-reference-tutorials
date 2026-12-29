@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการรูปภาพ Java อย่างเชี่ยวชาญด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -246,11 +241,3 @@ A5: คุณสามารถใช้ `setTransparentColor()` วิธีก
 - **ฟอรั่มสนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/imaging/14)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ต่อคุณในการจัดการรูปภาพใน Java โดยใช้ Aspose.Imaging หากคุณมีคำถามใดๆ โปรดติดต่อผ่านฟอรัมสนับสนุนหรือตรวจสอบเอกสารเพื่อดูข้อมูลโดยละเอียดเพิ่มเติม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

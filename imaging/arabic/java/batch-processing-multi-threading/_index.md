@@ -70,10 +70,6 @@ url: /ar/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصور المتوازية في جافا باستخدام Aspose.Imaging
 
 معالجة آلاف الصور واحدة تلو الأخرى تصبح بسرعة عنق زجاجة في تطبيقات جافا الحديثة. **Parallel image processing java** يوزع عبء العمل عبر جميع نوى المعالج المتاحة، مما يقلل وقت التنفيذ بشكل كبير مع الحفاظ على استهلاك الذاكرة متوقعًا. في هذا الدرس ستتعرف على كيفية جعل Aspose.Imaging for Java معالجة الدفعات، والتحجيم، وضبط الأداء أمرًا بسيطًا، وستتبع سير عمل كامل جاهز للإنتاج.
@@ -112,10 +108,10 @@ ExecutorService هو واجهة تزامن في جافا تدير مجموعة �
 
 ## الدروس المتاحة
 
-### [معالجة دفعة ملفات TIFF باستخدام Aspose.Imaging لجافا - درس]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
-### [إتقان إدارة الصور في جافا باستخدام Aspose.Imaging: دفعات وتعدد الخيوط]({{< relref "./aspose-imaging-java-image-management/" >}})
-### [معالجة الصور المتوازية في جافا باستخدام Aspose.Imaging: تعدد الخيوط ومعالجة الدفعات]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
-### [الوصول المتزامن إلى التدفق في جافا باستخدام Aspose.Imaging: دليل كامل]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [معالجة دفعة ملفات TIFF باستخدام Aspose.Imaging لجافا - درس](./batch-process-export-tiff-aspose-imaging-java/)
+### [إتقان إدارة الصور في جافا باستخدام Aspose.Imaging: دفعات وتعدد الخيوط](./aspose-imaging-java-image-management/)
+### [معالجة الصور المتوازية في جافا باستخدام Aspose.Imaging: تعدد الخيوط ومعالجة الدفعات](./parallel-image-processing-aspose-imaging-java/)
+### [الوصول المتزامن إلى التدفق في جافا باستخدام Aspose.Imaging: دليل كامل](./implement-synchronized-stream-access-aspose-imaging-java/)
 
 ## موارد إضافية
 - [توثيق Aspose.Imaging لجافا](https://docs.aspose.com/imaging/java/)
@@ -148,14 +144,6 @@ ExecutorService هو واجهة تزامن في جافا تدير مجموعة �
 **تم الاختبار مع:** Aspose.Imaging 24.12 for Java  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -179,11 +167,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [دورة معالجة الصور في جافا - تصدير صور متعدد الخيوط باستخدام Aspose.Imaging لجافا](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [معالجة الصور في جافا باستخدام Aspose.Imaging: التحميل واستخراج البكسلات بكفاءة](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [إتقان Aspose.Imaging لجافا: تقنيات معالجة الصور والتحسين](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

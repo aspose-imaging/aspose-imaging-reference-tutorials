@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Extraction from SVG Files in Java using Aspose.Imaging
 
 Are you looking to efficiently manage and extract embedded images within SVG files using Java? This guide will walk you through leveraging the power of Aspose.Imaging for Java, a robust library designed specifically for image processing tasks. By following this comprehensive tutorial, you'll learn how to seamlessly load an SVG file, extract its embedded raster images, save them individually, and clean up temporary files afterward.
@@ -260,11 +255,3 @@ A: Consider using batch processing techniques and optimizing memory usage to ens
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Implement these features in your Java projects to unlock new capabilities and streamline image processing workflows using Aspose.Imaging. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

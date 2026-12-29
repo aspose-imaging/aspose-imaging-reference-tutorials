@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java elsajátítása: Ellipszisek rajzolása pontozott és folytonos körvonalakkal
 
 ## Bevezetés
@@ -209,11 +204,3 @@ Ezzel az útmutatóval megtanultad, hogyan rajzolhatsz pontozott és folytonos k
 - **Támogatás**https://forum.aspose.com/c/imaging/14
 
 Reméljük, hasznosnak találtad ezt az oktatóanyagot. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

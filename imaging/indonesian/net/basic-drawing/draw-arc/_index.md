@@ -10,12 +10,6 @@ url: /id/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Busur dengan Aspose.Imaging for .NET
 
 Dalam dunia pemrosesan gambar, **cara menggambar busur** adalah tugas umum yang dapat menambahkan sentuhan visual pada grafik apa pun. Dengan Aspose.Imaging for .NET Anda dapat menghasilkan gambar BMP, mengatur ukuran gambar, dan menggambar busur dengan pena dalam beberapa baris kode C#. Pada akhir tutorial ini Anda akan mengetahui cara menggambar busur, mengatur latar belakang grafik, dan menyimpan file BMP yang dihasilkan dengan mudah.
@@ -150,11 +144,3 @@ A5: Anda dapat mengunjungi forum Aspose.Imaging untuk dukungan dan diskusi [di s
 **Terakhir Diperbarui:** 2026-02-09  
 **Diuji Dengan:** Aspose.Imaging 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,12 +59,6 @@ url: /vi/java/document-conversion-and-processing/recovering-tiff-image-data/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Khôi Phục Hình Ảnh TIFF với Aspose.Imaging cho Java
 
 Khi bạn cần **cách khôi phục tiff** các tệp đã trở nên không đọc được, bạn không phải bắt đầu lại từ đầu. Dù bạn đang làm việc với ảnh chụp độ phân giải cao, tài liệu quét lưu trữ, hay các tài liệu đa trang lớn, Aspose.Imaging cho Java cung cấp giải pháp thuần Java, không phụ thuộc native, có thể đọc luồng bị hỏng, tái tạo dữ liệu pixel thiếu và cung cấp cho bạn một hình ảnh có thể sử dụng chỉ trong vài dòng mã. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình khôi phục, giải thích tại sao thư viện là lựa chọn đáng tin cậy nhất, và cho bạn thấy cách tùy chỉnh quy trình cho dự án của mình.
@@ -183,17 +177,8 @@ Khôi phục dữ liệu hình ảnh TIFF là điều thiết yếu cho bất k�
 **Kiểm tra với:** Aspose.Imaging cho Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Compress TIFF Images in Java with Aspose.Imaging: LZW Compression Guide](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Concatenate TIFF Images in Java with Aspose.Imaging: A Complete Guide](/imaging/java/format-specific-operations/concatenate-tiff-images-java-aspose-imaging/)
 - [Advanced TIFF Image Processing in Java with Aspose.Imaging](/imaging/java/format-specific-operations/mastering-tiff-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

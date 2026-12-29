@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация фильтров свертки с помощью Aspose.Imaging .NET: подробное руководство
 
 ## Введение
@@ -224,11 +219,3 @@ namespace ImageProcessing.Filters
 - Поэкспериментируйте с различными ядрами и комбинациями фильтров, чтобы увидеть их влияние на изображения.
 - Интегрируйте эти методы фильтрации в более крупные проекты или приложения, где требуется обработка изображений.
 - Изучите другие функции Aspose.Imaging, такие как преобразование изображений и редактирование метаданных, чтобы еще больше расширить свой инструментарий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

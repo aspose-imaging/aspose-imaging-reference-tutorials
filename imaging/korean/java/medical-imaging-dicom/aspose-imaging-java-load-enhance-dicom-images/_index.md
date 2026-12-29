@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java 마스터링: DICOM 이미지 로드 및 향상
 
 ## 소개
@@ -206,11 +201,3 @@ try (FileInputStream fis = new FileInputStream(file)) {
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 튜토리얼을 통해 Aspose.Imaging을 사용하여 강력한 이미지 처리 기능으로 Java 애플리케이션을 향상시킬 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

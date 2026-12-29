@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して DICOM 画像を読み込み、回転する方法
 
 使用方法に関する包括的なガイドへようこそ **Aspose.Imaging for Java** DICOM画像を効率的に読み込み、回転、保存する方法を学びます。医用画像処理の初心者の方でも、既存のプロジェクトを強化したい方でも、このチュートリアルを読めば、DICOMファイルをスムーズに操作するために必要なスキルを身につけることができます。
@@ -187,11 +182,3 @@ A5: コードに構文エラーがないか再確認し、すべての依存関�
 - **サポート**助けを求める [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
 
 このガイドに従うことで、JavaでDICOM画像の回転を自信を持って処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

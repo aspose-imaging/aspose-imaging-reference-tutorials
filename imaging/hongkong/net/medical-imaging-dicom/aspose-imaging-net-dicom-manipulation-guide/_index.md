@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging .NET 實現高效的 DICOM 影像處理
 
 在醫學影像領域，處理醫學數位影像和通訊 (DICOM) 檔案對於簡化醫療服務至關重要。無論您是開發醫療軟體的開發人員，還是管理放射學資料的 IT 專業人員，了解如何以程式設計方式載入、修改和保存 DICOM 影像都可以顯著提升您的工作流程。本指南將指導您使用 Aspose.Imaging for .NET——一個旨在簡化這些任務的強大函式庫。
@@ -129,11 +124,3 @@ File.Delete(outputDir + "/output.dcm");
 - **支援**：如有疑問，請訪問 [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 有了這份全面的指南，您就可以開始在 DICOM 影像處理專案中使用 Aspose.Imaging for .NET 了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

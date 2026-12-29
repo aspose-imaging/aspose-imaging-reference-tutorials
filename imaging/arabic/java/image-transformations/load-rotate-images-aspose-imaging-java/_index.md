@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ تحميل الصور وتدويرها باستخدام Aspose.Imaging لـ Java: دليل المطور
 
 ## مقدمة
@@ -196,11 +191,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **يدعم:** انضم إلى المجتمع واحصل على المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، يمكنك دمج Aspose.Imaging بفعالية في مشاريع Java الخاصة بك لتسهيل تحميل الصور وتدويرها. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

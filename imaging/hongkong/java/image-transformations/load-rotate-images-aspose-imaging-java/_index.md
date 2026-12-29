@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 實作映像載入和旋轉：開發人員指南
 
 ## 介紹
@@ -196,11 +191,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **支持：** 加入社群並獲得協助 [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 按照本指南，您可以有效地將 Aspose.Imaging 整合到您的 Java 專案中，輕鬆處理圖像載入和旋轉。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

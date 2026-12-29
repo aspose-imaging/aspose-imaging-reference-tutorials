@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по управлению памятью Java и оптимизации производительности для Aspose.Imaging
 
 Научитесь создавать высокопроизводительные приложения обработки изображений с помощью наших учебных пособий по оптимизации Aspose.Imaging для Java. Эти практические руководства демонстрируют эффективные методы управления памятью, стратегии оптимизации кэша, шаблоны утилизации ресурсов и подходы к мониторингу производительности. Каждое учебное пособие включает подробные примеры кода Java и передовые методы оптимизации критических аспектов производительности, гарантируя, что ваши приложения будут оставаться отзывчивыми и надежными даже при обработке больших или многочисленных изображений.
@@ -30,11 +25,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

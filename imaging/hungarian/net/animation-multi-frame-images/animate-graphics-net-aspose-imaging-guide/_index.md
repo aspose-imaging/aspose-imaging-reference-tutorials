@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafikák animálása .NET-ben az Aspose.Imaging segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -195,11 +190,3 @@ Megtanultad, hogyan készíthetsz animált grafikákat az Aspose.Imaging for .NE
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével most már képes leszel dinamikus animált grafikákat létrehozni .NET alkalmazásaidban az Aspose.Imaging segítségével. Fedezd fel és újítsd fel ezeket a technikákat a projektjeidbe integrálva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

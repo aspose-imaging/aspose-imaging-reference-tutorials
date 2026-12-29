@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titre : Dessin de chaînes de caractères avec différents alignements à l'aide d'Aspose.Imaging Java
 
 ## Introduction
@@ -207,11 +202,3 @@ Vous savez désormais dessiner des chaînes de caractères avec différents alig
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Explorez ces ressources pour approfondir votre compréhension et vos compétences avec Aspose.Imaging pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

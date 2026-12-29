@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyrównanie głównego ciągu w .NET przy użyciu Aspose.Imaging
 
 ## Wstęp
@@ -185,11 +180,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie 
    - Potężna biblioteka do przetwarzania obrazów, w tym rysowania tekstu z różnymi wyrównaniami.
 2. **Jak skonfigurować Aspose.Imaging dla platformy .NET?**
    - Zainstaluj za pomocą Menedżera pakietów NuGet lub interfejsu CLI, zgodnie z opisem w sekcji dotyczącej instalacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

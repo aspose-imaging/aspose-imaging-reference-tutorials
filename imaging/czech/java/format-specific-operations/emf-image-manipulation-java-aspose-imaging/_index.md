@@ -46,10 +46,6 @@ url: /cs/java/format-specific-operations/emf-image-manipulation-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání manipulace s EMF obrázky v Javě pomocí Aspose.Imaging
 
 ## Úvod
@@ -265,11 +261,3 @@ A: Rozhodně – knihovna podporuje více než 50 výstupních formátů, včetn
 - [Knihovna pro manipulaci s obrázky v Javě – Rozšíření a ořez obrázků pomocí Aspose.Imaging](/imaging/java/document-conversion-and-processing/image-expansion-and-cropping/)
 - [java knihovna pro konverzi obrázků – Převod JPEG na CMYK/YCCK a uložení jako PNG s Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Efektivní zpracování WebP obrázků v Javě s knihovnou Aspose.Imaging](/imaging/java/format-specific-operations/java-webp-image-processing-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

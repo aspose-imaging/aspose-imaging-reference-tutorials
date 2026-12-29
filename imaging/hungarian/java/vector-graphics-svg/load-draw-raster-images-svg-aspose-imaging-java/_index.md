@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres kép betöltése és rajzolása SVG vászonra Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet raszteres képet bet�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével most már felkészült leszel arra, hogy raszteres képeket integrálj SVG vásznakba az Aspose.Imaging for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

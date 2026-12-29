@@ -69,10 +69,6 @@ url: /ar/java/batch-processing-multi-threading/implement-synchronized-stream-acc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء تدفق متزامن باستخدام Aspose.Imaging للغة Java
 
 ## مقدمة
@@ -231,10 +227,3 @@ public class SyncRootPropertyExample {
 - [دليل معالجة الصور في Java - تصدير الصور متعدد الخيوط باستخدام Aspose.Imaging للغة Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [دليل شامل: Aspose.Imaging Java لمعالجة وتصدير الصور](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [إنشاء صور BMP في Java باستخدام Aspose.Imaging: دليل خطوة بخطوة](/imaging/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

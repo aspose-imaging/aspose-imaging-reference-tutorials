@@ -7,12 +7,6 @@ weight: 10
 url: /net/advanced-features/get-original-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Aspose.Imaging for .NET A Guide to Getting Original Image Options
 
 If you're a .NET developer seeking to enhance your image processing capabilities, Aspose.Imaging for .NET is your go-to solution. This powerful library provides a wide array of features, and one of the first steps to harness its full potential is understanding how to obtain the original options of an image. In this step-by-step guide, we'll walk you through the process of getting original options in Aspose.Imaging for .NET, breaking it down into simple, easy-to-follow steps.
@@ -121,11 +115,3 @@ A4: If you need a temporary license for evaluation or testing purposes, you can 
 ### Q5: Is Aspose.Imaging for .NET suitable for both beginners and experienced developers?
 
 A5: Yes, Aspose.Imaging for .NET is designed to cater to the needs of both beginners and experienced developers. Its user-friendly API and extensive documentation make it accessible to developers of all skill levels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

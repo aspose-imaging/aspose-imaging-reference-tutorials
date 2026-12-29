@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ODG Dosyaları Aspose.Imaging for .NET Kullanılarak PNG ve PDF'ye Nasıl Dönüştürülür
 
 ## giriiş
@@ -213,12 +208,3 @@ Denemeye hazır mısınız? Aspose.Imaging'i indirerek başlayın ve bu öğreti
    - Dosyaları toplu olarak işlemeyi ve nesneleri derhal elden çıkararak bellek kullanımını optimize etmeyi düşünün.
 3. **Birden fazla ODG dosyasını aynı anda dönüştürebilir miyim?**
    - Evet, toplu işlem dönüştürmeleri için bir ODG dosyaları koleksiyonu üzerinde yineleme yapabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

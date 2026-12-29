@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DICOM 画像を回転する
 
 ## 導入
@@ -102,11 +96,3 @@ A4: もちろんです! Aspose.Imaging for .NET は、あらゆるスキル レ�
 ### Q5: Aspose.Imaging for .NET にはライセンス オプションがありますか?
 
 A5: はい、無料トライアルや購入を含むライセンスオプションについては、 [Aspose.Imaging 購入ページ](https://purchase.aspose.com/buy) そして [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

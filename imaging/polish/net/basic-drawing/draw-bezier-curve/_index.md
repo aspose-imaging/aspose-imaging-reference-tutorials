@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysowanie krzywych Beziera w Aspose.Imaging dla .NET
 
 Aspose.Imaging for .NET to potężna biblioteka, która zapewnia kompleksowe wsparcie dla manipulacji i przetwarzania obrazów. W tym samouczku przeprowadzimy Cię przez proces rysowania krzywych Beziera przy użyciu Aspose.Imaging for .NET. Krzywe Beziera są niezbędne do tworzenia płynnych i atrakcyjnych wizualnie grafik w aplikacjach .NET.
@@ -134,11 +128,3 @@ A4: Tak, Aspose.Imaging dla .NET obsługuje szeroką gamę formatów obrazów, w
 ### P5: Gdzie mogę znaleźć dodatkowe zasoby i pomoc dotyczącą Aspose.Imaging dla platformy .NET?
 
 A5: Możesz eksplorować [dokumentacja](https://reference.aspose.com/imaging/net/) dla Aspose.Imaging for .NET i poszukaj pomocy w [Forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

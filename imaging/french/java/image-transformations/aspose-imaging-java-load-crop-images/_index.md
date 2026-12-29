@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titre : Maîtriser Aspose.Imaging Java : charger et recadrer des images sans effort
 
 ## Introduction
@@ -158,11 +153,3 @@ Prêt à mettre en œuvre cette solution ? Commencez à expérimenter différen
 - **Essai gratuit et licence temporaire :** Commencez par un essai ou demandez une licence temporaire à [Essais Aspose](https://releases.aspose.com/imaging/java/) et [Page de licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide complet, vous serez désormais équipé pour relever facilement les défis du traitement d'images avec Aspose.Imaging pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

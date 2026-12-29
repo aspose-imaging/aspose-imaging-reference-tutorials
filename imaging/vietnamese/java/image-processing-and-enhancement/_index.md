@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý và nâng cao hình ảnh
 
 ## Giới thiệu 
@@ -124,11 +118,3 @@ Tìm hiểu cách điều chỉnh độ sáng hình ảnh bằng Aspose.Imaging 
 Tìm hiểu cách áp dụng bộ lọc cho hình ảnh DICOM bằng Aspose.Imaging for Java. Nâng cao hình ảnh y tế một cách dễ dàng.
 ### [Nhị phân hóa hình ảnh](./bradleys-adaptive-threshold-binarization/)
 Tìm hiểu về nhị phân hóa hình ảnh với Aspose.Imaging cho Java. Chuyển đổi hình ảnh DICOM dễ dàng. Khám phá hướng dẫn từng bước với các ví dụ về mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

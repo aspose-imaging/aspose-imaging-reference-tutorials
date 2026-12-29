@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के लिए .NET छवि रूपांतरण ट्यूटोरियल
 
 हमारे इमेज ट्रांसफ़ॉर्मेशन ट्यूटोरियल .NET के साथ इमेज ज्यामिति और आयामों में हेरफेर करने के लिए विस्तृत मार्गदर्शन प्रदान करते हैं। छवियों का आनुपातिक रूप से आकार बदलने, विशिष्ट क्षेत्रों को क्रॉप करने, छवियों को सटीक कोणों पर घुमाने और जटिल ज्यामितीय परिवर्तनों को लागू करने के तरीके जानने के लिए इन व्यावहारिक मार्गदर्शिकाओं का पालन करें। इन ट्यूटोरियल में सामान्य परिवर्तन संचालन के लिए पूर्ण C# कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो छवि उपस्थिति और आयामों को सटीक रूप से नियंत्रित कर सकते हैं।
@@ -66,11 +61,3 @@ Aspose.Imaging for Java का उपयोग करके JPEG छवियो
 - [Aspose.Imaging फ़ोरम](https://forum.aspose.com/c/imaging)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

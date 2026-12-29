@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gauss Wiener-szűrő alkalmazása színes képeken az Aspose.Imaging .NET használatával
 
 ## Bevezetés
@@ -161,11 +156,3 @@ V: A próbalicenc teljes hozzáférést biztosít teszteléshez, de vízjeleket 
 - **Támogatási fórum:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd a tudásodat és fejleszd a képfeldolgozási projektjeidet. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

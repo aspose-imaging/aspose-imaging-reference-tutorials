@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanılarak Renkli Görüntülere Gauss Wiener Filtresi Nasıl Uygulanır
 
 ## giriiş
@@ -161,11 +156,3 @@ C: Deneme lisansı test için tam erişime izin verir ancak filigran veya kullan
 - **Destek Forumu:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Anlayışınızı derinleştirmek ve görüntü işleme projelerinizi geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके BMP छवियाँ बनाने और संसाधित करने के लिए व्यापक गाइड
 
 ## परिचय
@@ -200,11 +195,3 @@ Aspose.Imaging BMP, PNG, JPEG, TIFF, आदि सहित कई प्रा�
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण लाइसेंस प्राप्त करें](https://releases.aspose.com/imaging/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose.Imaging सहायता फ़ोरम](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

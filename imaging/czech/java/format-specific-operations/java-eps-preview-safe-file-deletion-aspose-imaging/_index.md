@@ -74,10 +74,6 @@ url: /cs/java/format-specific-operations/java-eps-preview-safe-file-deletion-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Náhled EPS obrázků a mazání souborů pomocí aspose imaging java
 
 ## Úvod
@@ -297,11 +293,3 @@ A: Povolit `LoadOptions.setUseEmbeddedColorManagement(true)`, aby se respektoval
 - [Jak načíst a zobrazit obrázky pomocí Aspose.Imaging pro Java | Průvodce krok za krokem](/imaging/java/image-loading-saving/load-display-images-aspose-imaging-java/)
 - [Převod EMF na PDF pomocí Aspose.Imaging Java - Průvodce krok za krokem](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
 - [Extrahování JPEG miniatur pomocí Aspose.Imaging pro Java: Průvodce krok za krokem](/imaging/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

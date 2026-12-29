@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và xác thực APNG với Aspose.Imaging trong .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Có, hãy tích hợp Aspose.Imaging vào tập lệnh xây dựng của bạn �
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn đã có được các kỹ năng để quản lý hiệu quả hình ảnh APNG trong các ứng dụng .NET của mình bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

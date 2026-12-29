@@ -9,12 +9,6 @@ url: /ko/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용한 PNG 이미지 블렌딩 방법
 
 PNG 파일을 블렌딩하는 것은 복합 그래픽, 워터마크 또는 동적 UI 요소를 만들 때 흔히 수행되는 작업입니다. 이 튜토리얼에서는 **PNG 이미지를 블렌딩**하는 방법을 Aspose.Imaging for Java를 사용해 배우게 되며, 투명도 제어가 가능한 오버레이 이미지를 포함합니다. 환경 설정부터 최종 블렌딩된 이미지를 저장하는 단계까지 차근차근 진행하므로 바로 전문가 수준의 비주얼을 만들 수 있습니다.
@@ -149,11 +143,3 @@ Aspose.Imaging for Java를 사용한 PNG 이미지 블렌딩은 간단하면서�
 **Last Updated:** 2026-01-09  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

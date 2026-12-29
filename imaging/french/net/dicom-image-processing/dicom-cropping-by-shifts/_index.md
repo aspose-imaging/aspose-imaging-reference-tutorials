@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recadrer des images DICOM avec Aspose.Imaging pour .NET
 
 Le recadrage d'images médicales, notamment d'images DICOM, est une tâche cruciale dans le secteur de la santé. Il permet aux professionnels de santé de se concentrer sur des zones d'intérêt spécifiques, de supprimer les éléments indésirables et d'améliorer la représentation visuelle des données diagnostiques. Dans ce tutoriel, nous découvrirons comment recadrer des images DICOM avec Aspose.Imaging pour .NET, une puissante bibliothèque qui simplifie le traitement d'images dans les applications .NET.
@@ -108,11 +102,3 @@ A4 : Vous pouvez demander de l'aide et participer aux discussions sur Aspose.Im
 ### Q5 : Puis-je utiliser Aspose.Imaging pour .NET dans des applications de traitement d’images non médicales ?
 
 A5 : Absolument ! Bien qu'idéal pour l'imagerie médicale, Aspose.Imaging pour .NET peut être utilisé pour un large éventail de tâches de traitement d'images dans divers domaines.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

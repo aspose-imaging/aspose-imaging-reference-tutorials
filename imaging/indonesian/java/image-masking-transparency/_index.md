@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Masking dan Transparansi Gambar Java untuk Aspose.Imaging
 
 Tutorial masking dan transparansi gambar kami menunjukkan kepada Anda cara menerapkan teknik seleksi dan masking tingkat lanjut menggunakan Aspose.Imaging di Java. Panduan praktis ini menunjukkan cara membuat masking otomatis dan manual, menerapkan alat seleksi magic wand, bekerja dengan saluran alfa, dan menerapkan efek transparansi. Setiap tutorial menyertakan contoh kode Java terperinci untuk skenario masking umum, membantu Anda membangun aplikasi penyuntingan gambar canggih dengan kemampuan seleksi tingkat profesional.
@@ -36,11 +31,3 @@ Pelajari cara menghapus latar belakang gambar dengan mudah di Java dengan metode
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

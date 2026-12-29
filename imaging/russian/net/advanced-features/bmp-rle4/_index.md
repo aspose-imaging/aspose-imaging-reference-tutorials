@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сжатие BMP RLE4 в Aspose.Imaging для .NET Учебное пособие
 
 Aspose.Imaging для .NET — это мощная библиотека, которая позволяет разработчикам работать с различными форматами изображений, включая BMP. В этом руководстве мы рассмотрим технику сжатия BMP RLE4 и то, как ее использовать в Aspose.Imaging для .NET. Это пошаговое руководство проведет вас через процесс работы со сжатием BMP RLE4, от настройки среды до создания и сохранения сжатых изображений BMP.
@@ -120,11 +114,3 @@ A4: Если у вас возникли какие-либо проблемы и�
 ### В5: Как получить временную лицензию на Aspose.Imaging для .NET?
 
 A5: Вы можете получить временную лицензию на Aspose.Imaging для .NET, посетив [временная страница лицензии](https://purchase.aspose.com/temporary-license/) на сайте Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

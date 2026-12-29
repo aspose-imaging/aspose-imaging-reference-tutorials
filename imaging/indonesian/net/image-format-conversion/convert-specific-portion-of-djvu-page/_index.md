@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Bagian Tertentu dari Halaman DJVU di Aspose.Imaging untuk .NET
 
 Jika Anda ingin memanipulasi gambar DJVU dalam aplikasi .NET Anda, Aspose.Imaging for .NET menyediakan seperangkat alat yang hebat untuk menyelesaikan pekerjaan tersebut. Dalam panduan langkah demi langkah ini, kami akan menunjukkan kepada Anda cara mengonversi bagian tertentu dari halaman DJVU ke format lain menggunakan Aspose.Imaging for .NET.
@@ -119,11 +113,3 @@ A4: Untuk mendapatkan lisensi sementara, kunjungi [tautan ini](https://purchase.
 ### Q5: Di mana saya bisa mendapatkan dukungan atau mengajukan pertanyaan terkait Aspose.Imaging for .NET?
 
 A5: Anda bisa mendapatkan dukungan dan mengajukan pertanyaan di [Forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

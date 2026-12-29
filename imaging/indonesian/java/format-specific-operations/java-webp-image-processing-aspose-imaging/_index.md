@@ -78,10 +78,6 @@ url: /id/java/format-specific-operations/java-webp-image-processing-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Pemrosesan Gambar WebP di Java dengan Perpustakaan Aspose.Imaging
 
 ## Pendahuluan
@@ -301,11 +297,3 @@ Butuh bantuan lebih lanjut? Kunjungi [Aspose Support Forum](https://forum.aspose
 - [Dependensi Maven Aspose Imaging: Mengonversi WebP ke GIF di Java – Panduan Langkah‑per‑Langkah](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [Cara Mengonversi WebP ke PDF Menggunakan Aspose.Imaging di Java – Panduan Langkah‑per‑Langkah](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
 - [Panduan Lengkap Memuat & Mengubah Ukuran Gambar dengan Aspose.Imaging untuk Java](/imaging/java/image-transformations/implement-image-loading-resizing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

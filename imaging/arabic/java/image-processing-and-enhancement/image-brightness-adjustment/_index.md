@@ -9,12 +9,6 @@ url: /ar/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل سطوع الصور باستخدام Aspose.Imaging for Java
 
 ## المقدمة
@@ -141,11 +135,3 @@ image.save(outputFile, new BmpOptions());
 **آخر تحديث:** 2026-01-17  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

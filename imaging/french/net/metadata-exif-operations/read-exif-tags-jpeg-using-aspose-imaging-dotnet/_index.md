@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lire les balises EXIF des images JPEG avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -148,11 +143,3 @@ A5 : Traitez les images en parallèle lorsque cela est possible et assurez-vous
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Imaging pour .NET et commencez à exploiter la puissance des métadonnées d'image !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

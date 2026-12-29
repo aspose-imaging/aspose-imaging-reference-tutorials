@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare il caricamento e il ridimensionamento delle immagini con Aspose.Imaging per Java
 
 ## Introduzione
@@ -179,11 +174,3 @@ A5: Assolutamente sì. È progettato per essere facilmente integrato e utilizzat
 - **Supporto**: [Forum della comunità](https://forum.aspose.com/c/imaging/14)
 
 Con questa guida completa, ora sei pronto a padroneggiare il caricamento e il ridimensionamento delle immagini in Java utilizzando Aspose.Imaging. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

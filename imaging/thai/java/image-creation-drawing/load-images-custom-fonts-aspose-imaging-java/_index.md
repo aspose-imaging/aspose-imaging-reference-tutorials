@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดรูปภาพด้วยแหล่งที่มาของแบบอักษรที่กำหนดเองโดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ img.save(outputPath + "/" + fileName + ".png", new PngOptions() {
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/imaging/java/)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์และให้ข้อมูลแก่คุณ หากคุณมีคำถามเพิ่มเติม โปรดติดต่อ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14). สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

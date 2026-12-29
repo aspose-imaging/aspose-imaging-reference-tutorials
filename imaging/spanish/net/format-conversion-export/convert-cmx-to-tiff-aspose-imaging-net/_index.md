@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conversión eficiente de CMX a TIFF con Aspose.Imaging .NET
 
 En la imagen digital, la conversión entre formatos es una necesidad frecuente que puede ser compleja y requerir mucho tiempo. Ya sea que archive imágenes o las prepare para su publicación, convertir archivos de imagen de varias páginas como CMX (Continuous Media eXchange) al formato TIFF, estándar de la industria, abre nuevas posibilidades para compartir y preservar la calidad. Este tutorial le guía en el uso de Aspose.Imaging .NET para convertir archivos CMX sin problemas y personalizar las opciones de rasterización de página para obtener resultados óptimos.
@@ -190,11 +185,3 @@ Siguiendo esta guía, ha aprendido a convertir imágenes CMX a TIFF eficazmente 
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Acceso de prueba gratuito](https://releases.aspose.com/imaging/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

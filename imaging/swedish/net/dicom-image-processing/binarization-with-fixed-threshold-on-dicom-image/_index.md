@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binärisering med fast tröskelvärde på DICOM-bild i Aspose.Imaging för .NET
 
 Är du redo att dyka in i den digitala bildbehandlingens värld med Aspose.Imaging för .NET? I den här steg-för-steg-handledningen utforskar vi hur man utför binarisering med ett fast tröskelvärde på en DICOM-bild. Binarisering är en grundläggande bildbehandlingsteknik som konverterar en gråskalebild till en binär bild, vilket gör den till ett viktigt verktyg för olika tillämpningar, från medicinsk avbildning till dokumentanalys.
@@ -114,12 +108,3 @@ Absolut! Även om Aspose.Imaging ofta används inom sjukvården är det ett mån
 ### F5: Finns det en testversion av Aspose.Imaging för .NET tillgänglig?
 
 Ja, du kan prova Aspose.Imaging för .NET genom att ladda ner testversionen från [här](https://releases.aspose.com/)Det låter dig utforska dess funktioner och funktionaliteter innan du gör ett köp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

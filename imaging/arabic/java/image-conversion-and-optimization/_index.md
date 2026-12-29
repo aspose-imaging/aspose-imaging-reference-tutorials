@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصور وتحسينها
-
 
 # مقدمة
 
@@ -94,11 +87,3 @@
 تعلّم كيفية تحويل الصور النقطية إلى صيغة TIFF في جافا باستخدام Aspose.Imaging for Java. دليل شامل لمعالجة الصور.
 ### [تقسيم إطار صورة TIFF](./tiff-image-frame-splitting/)
 تعرّف على كيفية تقسيم إطارات صور TIFF باستخدام Aspose.Imaging لجافا. دليل خطوة بخطوة يتضمن المتطلبات الأساسية، ومثالًا برمجيًا، والأسئلة الشائعة للمطورين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

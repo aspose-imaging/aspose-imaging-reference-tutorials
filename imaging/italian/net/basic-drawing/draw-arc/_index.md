@@ -10,12 +10,6 @@ url: /it/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare un arco con Aspose.Imaging per .NET
 
 Nel mondo dell'elaborazione delle immagini, **come disegnare un arco** è un compito comune che può aggiungere un tocco visivo a qualsiasi grafica. Con Aspose.Imaging per .NET puoi generare immagini BMP, impostare le dimensioni dell'immagine e disegnare un arco con una penna in poche righe di C#. Alla fine di questo tutorial saprai esattamente come disegnare un arco, impostare lo sfondo della grafica e salvare il file BMP risultante senza sforzo.
@@ -153,11 +147,3 @@ A5: Puoi visitare il forum di Aspose.Imaging per supporto e discussioni [qui](ht
 **Last Updated:** 2026-02-09  
 **Tested With:** Aspose.Imaging 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

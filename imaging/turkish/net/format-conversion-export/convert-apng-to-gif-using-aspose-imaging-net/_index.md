@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # APNG'yi Aspose.Imaging for .NET Kullanarak GIF'e Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -172,11 +167,3 @@ Aspose.Imaging, JPEG2000 ve TIFF animasyonları da dahil olmak üzere çok çeş
 - **Ücretsiz Deneme**: [Aspose.Imaging'in Ücretsiz Deneme Sürümünü Edinin](https://releases.aspose.com/imaging/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose.Görüntüleme Forumu](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

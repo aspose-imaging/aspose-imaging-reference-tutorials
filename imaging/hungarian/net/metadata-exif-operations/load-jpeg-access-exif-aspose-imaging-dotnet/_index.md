@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG képek betöltése és EXIF adataik elérése az Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Részletesebb információkért tekintse meg ezeket a forrásokat:
 - **Támogatás:** [Aspose Fórum Támogatás](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével felkészült leszel a JPEG képek és metaadataik kezelésére az Aspose.Imaging for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

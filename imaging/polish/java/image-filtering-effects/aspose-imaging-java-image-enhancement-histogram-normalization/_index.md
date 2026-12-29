@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie ulepszania obrazu: ładowanie i normalizacja histogramu obrazu za pomocą Aspose.Imaging Java
 
 ## Wstęp
@@ -187,11 +182,3 @@ Zacznij działać już dziś, wypróbowując te techniki we własnych projektach
 - **Wsparcie**: [Dołącz do forum](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tymi wskazówkami, będziesz dobrze wyposażony do ulepszania swoich obrazów za pomocą funkcji normalizacji histogramu Aspose.Imaging Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

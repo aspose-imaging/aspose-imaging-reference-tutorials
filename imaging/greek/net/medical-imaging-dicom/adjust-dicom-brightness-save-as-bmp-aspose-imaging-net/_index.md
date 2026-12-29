@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμογή και αποθήκευση εικόνων DICOM ως BMP χρησιμοποιώντας το Aspose.Imaging για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ license.SetLicense("PathToYourLicenseFile.lic");
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Λήψη βιβλιοθήκης**: [Κυκλοφορίες](https://releases.aspose.com/imaging/net/)
 - **Αγορά Άδειας Χρήσης**: [Πύλη αγορών Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

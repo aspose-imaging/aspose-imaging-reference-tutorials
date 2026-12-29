@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -230,11 +225,3 @@ try (RasterImage image = (RasterImage) Image.load("YOUR_DOCUMENT_DIRECTORY/src.p
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 คู่มือนี้ให้พื้นฐานที่ครอบคลุมสำหรับการใช้ประโยชน์จาก Aspose.Imaging ใน Java เมื่อเข้าใจเทคนิคเหล่านี้แล้ว คุณสามารถปรับปรุงแอปพลิเคชันของคุณด้วยความสามารถในการประมวลผลภาพอันทรงพลัง ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้าง PNG แบบเคลื่อนไหวจากไฟล์ TIFF โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ A: ดูที่ฟอรัมสนับสนุน [ที่นี่](h
 - **ทดลองใช้งานฟรี**- [เริ่มต้นฟรี](https://releases.aspose.com/imaging/net/)
 - **ใบอนุญาตชั่วคราว**- [สมัครที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

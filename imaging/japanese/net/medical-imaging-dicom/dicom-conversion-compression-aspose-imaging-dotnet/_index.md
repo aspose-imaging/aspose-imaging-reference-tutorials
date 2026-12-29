@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET を使用した圧縮オプション付き DICOM 変換の包括的なガイド
 
 ## 導入
@@ -208,11 +203,3 @@ Aspose.Imaging .NET を用いて、様々な圧縮オプションで画像を DI
 ## FAQセクション
 1. **Aspose.Imaging を無料で使用できますか?**
    - はい、まずは [無料トライアル](https://purchase.aspose.com/temporary-license/)、購入前に機能を評価できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

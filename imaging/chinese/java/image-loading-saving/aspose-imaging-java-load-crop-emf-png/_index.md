@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Imaging Java 进行图像处理：加载、裁剪 EMF 并转换为 PNG
 
 ## 介绍
@@ -212,11 +207,3 @@ Aspose.Imaging for Java 可用于各种场景：
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 立即利用 Aspose.Imaging Java 的强大功能来提升您的图像处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

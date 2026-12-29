@@ -70,11 +70,6 @@ url: /ko/java/format-specific-operations/aspose-imaging-java-set-bmp-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용하여 이미지 BMP 변환
 
 ## 소개
@@ -252,17 +247,8 @@ A: 다른 라이브러리도 존재하지만, Aspose.Imaging은 포괄적인 포
 **테스트 환경:** Aspose.Imaging 25.5 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.Imaging을 사용하여 TIFF를 BMP 프레임으로 변환](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [Java에서 Aspose.Imaging을 사용하여 BMP 이미지에 RLE4 압축 구현](/imaging/java/compression-optimization/aspose-imaging-java-rle4-compression-bmp-images/)
 - [Java에서 Aspose.Imaging을 사용하여 DICOM을 BMP로 변환: 완전 가이드](/imaging/java/format-conversion-export/aspose-imaging-java-dicom-to-bmp-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

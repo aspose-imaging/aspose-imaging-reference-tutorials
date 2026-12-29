@@ -62,10 +62,6 @@ url: /vi/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc thao tác GIF với Aspose.Imaging Java: hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -251,11 +247,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [Tạo GIF từ các khung Aspose Imaging Java](/imaging/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging-java/)
 - [Hướng dẫn PNG động Aspose Imaging Java](/imaging/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guide/)
 - [Chuyển đổi GIF sang khung Tiff Aspose Imaging Java](/imaging/java/format-specific-operations/convert-gif-to-tiff-frames-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

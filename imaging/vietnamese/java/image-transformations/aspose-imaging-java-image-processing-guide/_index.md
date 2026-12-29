@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh trong Java với thư viện Aspose.Imaging
 
 ## Giới thiệu
@@ -267,11 +262,3 @@ Khám phá thêm nhiều tài nguyên và tùy chọn hỗ trợ tại:
 - **Ủng hộ:** https://forum.aspose.com/c/imaging/14
 
 Nâng cao khả năng xử lý hình ảnh Java của bạn bằng cách tận dụng các tính năng mạnh mẽ của Aspose.Imaging ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

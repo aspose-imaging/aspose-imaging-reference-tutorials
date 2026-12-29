@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إتقان معالجة الصور باستخدام Aspose.Imaging Java: تغيير حجم ملفات JPG وإنشاء إطارات TIFF
 
 ## مقدمة
@@ -210,11 +205,3 @@ try (TiffImage tiffImage = new TiffImage(outputSettings, newWidth, newHeight)) {
    من خلال دمج صور متعددة في ملف واحد، يصبح من الأسهل التعامل مع مجموعات كبيرة من الصور ذات الصلة وتوزيعها.
 
 لمزيد من الموارد، راجع Aspose.Imaging's [التوثيق](https://reference.aspose.com/imaging/java/) واستكشافهم [صفحة التحميل](https://releases.aspose.com/imaging/java/) للحصول على آخر التحديثات. لأي استفسارات دعم، تفضل بزيارة [منتدى Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

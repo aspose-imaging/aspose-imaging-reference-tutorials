@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyimpan Gambar TIFF dengan Metadata XMP Kustom Menggunakan Aspose.Imaging .NET
 ## Perkenalan
 Apakah Anda ingin mengelola metadata gambar secara efektif saat mengerjakan pengembangan perangkat lunak atau manajemen aset digital? Penanganan metadata gambar sangat penting untuk manipulasi dan pengaturan yang tepat. Tutorial ini akan memandu Anda dalam membuat dan menyimpan gambar TIFF dengan metadata XMP khusus menggunakan Aspose.Imaging for .NET, meningkatkan alur kerja Anda, dan memelihara rekaman metadata yang komprehensif dengan mudah.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## Kesimpulan
 Dalam tutorial ini, kami mengeksplorasi cara membuat dan menyimpan gambar TIFF dengan metadata XMP khusus menggunakan Aspose.Imaging untuk .NET. Dengan mengikuti langkah-langkah yang diuraikan, Anda dapat meningkatkan kemampuan pengelolaan gambar dan memastikan rekaman metadata yang komprehensif. Untuk memperdalam pemahaman Anda, bereksperimenlah lebih lanjut dengan berbagai jenis paket metadata dan jelajahi fitur tambahan yang ditawarkan oleh Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja ładowania i obracania obrazów za pomocą Aspose.Imaging dla Java: Podręcznik programisty
 
 ## Wstęp
@@ -196,11 +191,3 @@ Wypróbuj już dziś zastosowanie tych technik w swoich projektach i przekonaj s
 - **Wsparcie:** Dołącz do społeczności i uzyskaj pomoc w [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie włączyć Aspose.Imaging do swoich projektów Java, aby z łatwością obsługiwać ładowanie i obracanie obrazów. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

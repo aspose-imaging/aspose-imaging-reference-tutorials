@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và lưu đồ họa EMF có văn bản bằng Aspose.Imaging .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này vào d
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14) 
 
 Khám phá các tài nguyên này để tìm hiểu sâu hơn về khả năng của Aspose.Imaging và nâng cao ứng dụng .NET của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

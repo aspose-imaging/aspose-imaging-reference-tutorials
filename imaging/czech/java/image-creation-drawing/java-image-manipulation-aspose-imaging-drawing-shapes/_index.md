@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky s Aspose.Imaging v Javě: Komplexní průvodce kreslením tvarů
 
 ## Zavedení
@@ -240,11 +235,3 @@ Jste připraveni udělat další krok? Zkuste tyto dovednosti implementovat do s
 ---
 
 S tímto komplexním průvodcem jste připraveni začít kreslit a manipulovat s obrázky jako profesionál pomocí Aspose.Imaging pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

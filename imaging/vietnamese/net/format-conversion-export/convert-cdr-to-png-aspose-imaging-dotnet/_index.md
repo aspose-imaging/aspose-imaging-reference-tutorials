@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi tệp CDR sang PNG bằng Aspose.Imaging cho .NET
 
 Chuyển đổi đồ họa vector từ các tệp CorelDRAW (CDR) sang các định dạng raster được hỗ trợ rộng rãi như PNG là điều cần thiết trong thời đại kỹ thuật số. Quá trình này giúp duy trì chất lượng hình ảnh đồng thời đảm bảo khả năng tương thích trên nhiều nền tảng. Trong hướng dẫn toàn diện này, chúng tôi sẽ trình bày cách chuyển đổi các tệp CDR sang hình ảnh PNG bằng Aspose.Imaging cho .NET, một thư viện mạnh mẽ giúp hợp lý hóa các tác vụ xử lý hình ảnh.
@@ -177,11 +172,3 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi tệp CDR sang
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Bắt đầu hành trình chuyển đổi hình ảnh của bạn với Aspose.Imaging cho .NET và mở ra những khả năng mới trong ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

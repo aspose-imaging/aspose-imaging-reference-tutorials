@@ -9,12 +9,6 @@ url: /ar/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج صور PNG باستخدام Aspose.Imaging للـ Java
 
 دمج ملفات PNG هو مهمة شائعة عندما تحتاج إلى إنشاء رسومات مركبة، أو علامات مائية، أو عناصر واجهة مستخدم ديناميكية. في هذا الدرس ستتعلم **كيفية دمج صور PNG** باستخدام Aspose.Imaging للـ Java، مع التحكم في شفافية الصورة المتراكبة. سنستعرض كل خطوة، من إعداد البيئة إلى حفظ الصورة المدمجة النهائية، حتى تتمكن من إنشاء رسومات ذات مظهر احترافي فورًا.
@@ -149,11 +143,3 @@ Utils.deleteFile(outDir + "/blended.png");
 **آخر تحديث:** 2026-01-09  
 **تم الاختبار مع:** Aspose.Imaging للـ Java 24.11 (الأحدث)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

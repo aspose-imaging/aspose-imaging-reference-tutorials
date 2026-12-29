@@ -9,12 +9,6 @@ url: /th/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มลายน้ำ – การใส่ลายน้ำภาพแบบทแยง (Java)
 
 หากคุณกำลังมองหา **how to add watermark** ให้กับรูปภาพของคุณด้วยการจัดวางแบบทแยงที่สวยงาม Aspose.Imaging for Java ทำให้เป็นเรื่องง่าย ในบทแนะนำแบบขั้นตอนนี้ เราจะอธิบายการเพิ่มลายน้ำข้อความที่หมุน 45 องศาให้กับไฟล์ JPG (หรือไฟล์ที่รองรับ) คุณไม่จำเป็นต้องเป็นผู้เชี่ยวชาญ Java – แต่ละบล็อกอธิบายด้วยภาษาง่าย ๆ เพื่อให้คุณทำตามได้ในไม่กี่นาที.
@@ -159,11 +153,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **อัปเดตล่าสุด:** 2026-01-09  
 **ทดสอบด้วย:** Aspose.Imaging for Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić obrazy rastrowe z SVG przy użyciu Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -144,11 +139,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie 
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ten samouczek został zaprojektowany, aby poprowadzić Cię przez efektywne korzystanie z Aspose.Imaging dla .NET, zapewniając, że w pełni wykorzystasz tę potężną bibliotekę. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

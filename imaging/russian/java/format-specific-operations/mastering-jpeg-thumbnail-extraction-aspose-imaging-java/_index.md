@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Название: Освоение Aspose.Imaging Java: загрузка и сохранение эскизов JPEG
 
 ## Введение
@@ -205,11 +200,3 @@ try (JpegImage image = (JpegImage) Image.load("YOUR_DOCUMENT_DIRECTORY/aspose-lo
 - Поддерживать: [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 С этими ресурсами вы готовы максимально эффективно использовать Aspose.Imaging в своих проектах Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

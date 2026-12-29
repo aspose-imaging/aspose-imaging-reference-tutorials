@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول التصوير الطبي .NET ومعالجة DICOM لبرنامج Aspose.Imaging
 
 توضح لك دروسنا التعليمية في التصوير الطبي كيفية معالجة ملفات DICOM باستخدام Aspose.Imaging في .NET. تشرح هذه الأدلة المتخصصة تعديلات الصور الطبية، ومعالجة علامات DICOM، وتقنيات الضغط، وتحويلات التنسيقات الخاصة بسير عمل التصوير الطبي. يتضمن كل درس أمثلة مفصلة لأكواد C# لسيناريوهات التصوير الطبي، مما يساعدك على بناء تطبيقات رعاية صحية قادرة على معالجة بيانات الصور الطبية وإدارتها بفعالية مع الحفاظ على جودة التشخيص.
@@ -81,11 +76,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

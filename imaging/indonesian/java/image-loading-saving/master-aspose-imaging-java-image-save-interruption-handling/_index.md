@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Operasi Penyimpanan Gambar dengan Penanganan Interupsi Menggunakan Aspose.Imaging Java
 
 ## Perkenalan
@@ -240,11 +235,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengimplementasikan J
 - **Pembelian dan Lisensi:** Untuk membeli atau mendapatkan lisensi uji coba, kunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) atau meminta lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 
 Panduan komprehensif ini membekali Anda dengan pengetahuan untuk mengimplementasikan penanganan interupsi dalam tugas pemrosesan gambar menggunakan Aspose.Imaging Java secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

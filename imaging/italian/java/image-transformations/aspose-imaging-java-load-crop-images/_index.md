@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titolo: Padroneggiare Aspose.Imaging Java: caricare e ritagliare le immagini senza sforzo
 
 ## Introduzione
@@ -158,11 +153,3 @@ Pronti a implementare questa soluzione? Iniziate a sperimentare diversi tipi di 
 - **Prova gratuita e licenza temporanea:** Inizia con una prova o richiedi una licenza temporanea su [Prove di Aspose](https://releases.aspose.com/imaging/java/) E [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Seguendo questa guida completa, sarai ora in grado di affrontare con facilità le sfide dell'elaborazione delle immagini utilizzando Aspose.Imaging per Java. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

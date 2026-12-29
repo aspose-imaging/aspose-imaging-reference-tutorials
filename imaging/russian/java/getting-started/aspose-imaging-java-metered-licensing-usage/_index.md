@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging Java: лицензионное соглашение и использование
 
 ## Введение
@@ -209,11 +204,3 @@ public class CheckConsumptionAfterProcessing {
 - **Покупка и бесплатная пробная версия**: Начните с бесплатной пробной версии на [Страница покупки Aspose](https://purchase.aspose.com/buy).
 
 С этим всеобъемлющим руководством вы теперь готовы эффективно внедрить измеренное лицензирование Aspose.Imaging в свои приложения Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

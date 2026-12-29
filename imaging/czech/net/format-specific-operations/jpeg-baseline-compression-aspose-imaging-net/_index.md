@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte základní kompresi JPEGu s Aspose.Imaging .NET
 
 ## Zavedení
@@ -150,11 +145,3 @@ Jste připraveni posunout své dovednosti v oblasti zpracování obrazu na dalš
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tato komplexní příručka vás nasměruje na správnou cestu k zvládnutí základní komprese JPEGu s Aspose.Imaging pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

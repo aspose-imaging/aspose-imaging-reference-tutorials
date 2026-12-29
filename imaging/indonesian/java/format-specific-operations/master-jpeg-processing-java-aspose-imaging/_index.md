@@ -49,10 +49,6 @@ url: /id/java/format-specific-operations/master-jpeg-processing-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial manipulasi gambar Java dengan Aspose.Imaging
 
 Di era digital saat ini, penanganan file gambar secara efisien sangat penting bagi pengembang yang bekerja di berbagai industri. Baik Anda membangun aplikasi web yang memerlukan pemrosesan gambar dinamis maupun alat desktop di mana kualitas dan kinerja gambar menjadi faktor, menguasai **image manipulation Java** dapat membuat proyek Anda menonjol. Panduan ini akan membawa Anda melalui penggunaan Aspose.Imaging untuk Java untuk memuat, mendekode, membaca opsi dari gambar JPEG, dan mengonversinya ke format PNG. Pada akhir tutorial, Anda akan memiliki pemahaman yang kuat tentang cara mengimplementasikan fungsionalitas ini secara efektif.
@@ -241,11 +237,3 @@ jpegImage.save(outputPngRectFileName, new PngOptions(), quarter);
 - [Master Image Loading with Aspose.Imaging for Java: Ultimate Guide](/imaging/java/image-loading-saving/load-images-aspose-imaging-java-guide/)
 - [Master Image Manipulation in Java with Aspose.Imaging: A Detailed Guide](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
 - [java image conversion library – Convert JPEG to CMYK/YCCK and Save as PNG with Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /ar/java/color-brightness-adjustments/aspose-imaging-java-image-brightness-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل السطوع باستخدام Aspose.Imaging for Java
 
 ## مقدمة
@@ -263,12 +259,3 @@ void saveAsTiff(RasterImage rasterImage) {
 - [تحميل وحفظ صور TIFF بكفاءة في Java باستخدام Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [معالجة صور Java باستخدام Aspose.Imaging: التحميل، التحسين والحفظ](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [معالجة صور Java باستخدام Aspose.Imaging: التحميل، التخزين المؤقت والقص](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képkezelés elsajátítása .NET-ben az Aspose.Imaging segítségével: Betöltési és mentési útmutató
 
 ## Bevezetés
@@ -173,11 +168,3 @@ Ebből az oktatóanyagból megismerkedtél a képek Aspose.Imaging for .NET hasz
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével most már magabiztosan kezelheti a .NET képfeldolgozást az Aspose.Imaging for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

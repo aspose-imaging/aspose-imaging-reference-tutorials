@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 中的 Aspose.Imaging 创建 BMP 图像：分步指南
 
 ## 介绍
@@ -242,11 +237,3 @@ Aspose.Imaging 可以集成到各种系统中，例如：
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 通过遵循本指南，您现在应该拥有在 Java 项目中使用 Aspose.Imaging 高效创建和管理 BMP 图像的坚实基础。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

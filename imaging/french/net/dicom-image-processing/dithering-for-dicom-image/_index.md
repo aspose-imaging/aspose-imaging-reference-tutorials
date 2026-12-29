@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tramage d'images DICOM simplifié avec Aspose.Imaging pour .NET
 
 Le tramage est une technique fondamentale de traitement d'image permettant de réduire le nombre de couleurs d'une image tout en préservant sa qualité visuelle. Dans ce guide étape par étape, nous allons découvrir comment appliquer le tramage sur une image DICOM avec Aspose.Imaging pour .NET. Cette puissante bibliothèque offre un large éventail de fonctionnalités pour la manipulation et le traitement d'images, ce qui en fait un excellent choix pour les développeurs travaillant avec des images médicales. 
@@ -100,11 +94,3 @@ A4 : Certaines alternatives à Aspose.Imaging pour .NET incluent ImageMagick, O
 ### Q5 : Comment puis-je obtenir de l’aide pour Aspose.Imaging pour .NET ?
 
 A5 : Vous pouvez trouver de l'aide et du soutien sur le [Forums Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

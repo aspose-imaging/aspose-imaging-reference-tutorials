@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा इमेज प्रोसेसिंग में महारत हासिल करना: Aspose.Imaging के साथ EXIF डेटा की प्रतिलिपि बनाना और उसे संशोधित करना
 
 ## परिचय
@@ -208,11 +203,3 @@ Aspose.Imaging के साथ काम करते समय प्रदर
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: [Aspose के साथ आरंभ करें](https://releases.aspose.com/imaging/java/)
 
 आज Aspose.Imaging के साथ जावा इमेज प्रोसेसिंग में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

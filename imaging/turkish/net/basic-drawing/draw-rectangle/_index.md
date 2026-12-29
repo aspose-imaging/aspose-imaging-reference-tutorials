@@ -10,12 +10,6 @@ url: /tr/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş Görüntü Aspose Oluşturma – .NET'te Dikdörtgen Çizme
 
 .NET uygulamalarında görüntü oluşturmak ve manipüle etmek zorlayıcı görünebilir, ancak Aspose.Imaging ile sadece birkaç satır kodla **create blank image Aspose** oluşturabilir ve üzerine şekiller çizebilirsiniz. Bu öğreticide, boş bir tuval oluşturulmasından dikdörtgen çizimine kadar tüm süreci adım adım göstereceğiz—böylece .NET projelerinize hemen grafik eklemeye başlayabilirsiniz.
@@ -125,14 +119,6 @@ C: `BmpOptions` yerine `PngOptions` kullanın ve dosya uzantısını buna göre 
 
 **S: Daha ayrıntılı belgeleri nereden bulabilirim?**  
 C: Tam API referansına [buradan](https://reference.aspose.com/imaging/net/) ulaşabilir ve topluluğa [Aspose.Imaging forumunda](https://forum.aspose.com/) katılabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

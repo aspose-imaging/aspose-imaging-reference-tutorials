@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java का उपयोग करके DICOM छवियों पर निश्चित सीमा के साथ बाइनरीकरण कैसे करें
 
 ## परिचय
@@ -174,11 +169,3 @@ DICOM छवियों के बाइनरीकरण के कई व्
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: खरीदने से पहले आज़माएँ [विज्ञप्ति](https://releases.aspose.com/imaging/java/) या अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 
 इस ट्यूटोरियल का पालन करके, अब आप Aspose.Imaging for Java का उपयोग करके DICOM छवियों पर निश्चित सीमा बाइनरीकरण को प्रभावी ढंग से लागू करने में सक्षम हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

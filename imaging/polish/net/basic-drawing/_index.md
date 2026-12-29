@@ -16,12 +16,6 @@ Now produce final content with all translations.
 
 Let's assemble.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podstawowe rysowanie przy użyciu Aspose.Imaging dla .NET
 
 Jeśli kiedykolwiek zachwycała Cię piękno grafiki cyfrowej i zastanawiałeś się, jak ją tworzyć, jesteś we właściwym miejscu. **W tym przewodniku nauczysz się, jak tworzyć elipsę przy użyciu Aspose.Imaging dla .NET** oraz opanujesz inne niezbędne prymitywy rysowania. Aspose.Imaging dla .NET otwiera świat możliwości, pozwalając uwolnić Twoją kreatywność poprzez rysowanie. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz przygodę z grafiką .NET, te krok‑po‑kroku przewodniki uczynią proces prostym i przyjemnym.
@@ -92,11 +86,3 @@ A: Sprawdź szczegółowe pod‑tutoriale wymienione powyżej lub odwiedź oficj
 **Ostatnia aktualizacja:** 2026-02-09  
 **Testowano z:** Aspose.Imaging for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

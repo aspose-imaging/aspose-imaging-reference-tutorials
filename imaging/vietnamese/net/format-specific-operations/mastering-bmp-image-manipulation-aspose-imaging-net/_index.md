@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về thao tác hình ảnh BMP với Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -211,11 +206,3 @@ Bước tiếp theo, hãy khám phá các tính năng nâng cao hơn trong [tài
 
 - [Tài liệu](https://reference.aspose.com/imaging/net/)
 - [Tải xuống Thư viện](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # कुशल मीडिया प्रसंस्करण के लिए Aspose.Imaging .NET का उपयोग करके छवि लोडिंग और रूपांतरण को अनुकूलित करें
 
 ## परिचय
@@ -183,11 +178,3 @@ A5: NuGet या पैकेज मैनेजर के माध्यम �
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging for .NET के साथ इमेज प्रोसेसिंग में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

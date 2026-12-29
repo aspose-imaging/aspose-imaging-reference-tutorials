@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用してインデックス付き PSD ファイルを作成する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -153,11 +148,3 @@ Aspose.Imaging for .NET を使ったインデックス付き PSD ファイル作
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Aspose.Imaging でイメージングの旅に乗り出し、デジタル画像操作の新たな可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

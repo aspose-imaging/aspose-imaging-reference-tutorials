@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile Verimli Görüntü Yükleme ve Yeniden Boyutlandırma
 
 ## giriiş
@@ -199,11 +194,3 @@ Denemeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya ba�
    - Evet, ihtiyaçlarınıza göre Lanczos veya En Yakın Komşu gibi uygun yeniden örnekleme yöntemlerini seçerek.
 3. **Aspose.Imaging for .NET kullanmanın herhangi bir maliyeti var mı?**
    - Ücretsiz deneme imkânı sunmasına rağmen, uzun vadeli kullanım için web sitelerinden lisans satın almak gerekiyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /pl/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obrócić strony TIFF w Javie i wyeksportować przy użyciu Aspose
 
 ### Wprowadzenie
@@ -242,12 +238,3 @@ O: Odwiedź [forum wsparcia](https://forum.aspose.com/c/imaging/14) dla pomocy s
 - [Przetwarzanie wielostronicowego TIFF w Javie z Aspose.Imaging](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [Rozdzielanie klatek wielostronicowego TIFF z Aspose.Imaging dla Javy](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Efektywne przetwarzanie klatek TIFF w Javie z Aspose.Imaging](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

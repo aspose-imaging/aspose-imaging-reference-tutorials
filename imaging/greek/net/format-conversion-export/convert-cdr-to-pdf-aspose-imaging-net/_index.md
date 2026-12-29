@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή CDR σε PDF χρησιμοποιώντας το Aspose.Imaging για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ image.Save(outputFileName, pdfOptions);
 - **Λήψη**: [Τελευταίες κυκλοφορίες](https://releases.aspose.com/imaging/net/)
 - **Αγορά**: [Αγοράστε Aspose.Imaging](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Imaging](https://purchase.aspose.com/pricing)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

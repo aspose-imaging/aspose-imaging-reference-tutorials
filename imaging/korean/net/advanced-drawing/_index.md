@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고급 드로잉
-
 
 Aspose.Imaging for .NET을 사용하여 고급 드로잉 및 이미지 조작의 매혹적인 세계를 탐험해 보고 싶으셨다면, 바로 여기가 정답입니다. 이 글에서는 숙련된 개발자든 이제 막 시작하는 개발자든 Aspose.Imaging의 강력한 기능을 활용하여 멋진 그래픽을 제작하는 방법을 자세히 안내해 드립니다.
 
@@ -46,11 +39,3 @@ Aspose.Imaging for .NET을 사용하여 고급 드로잉 및 이미지 조작의
 Aspose.Imaging for .NET을 사용하여 이미지를 만들고 조작하는 방법을 알아보세요. C#으로 이미지를 쉽게 그리고 편집하는 방법을 배우세요.
 ### [Aspose.Imaging에서 GraphicsPath를 사용하여 .NET 그리기](./draw-using-graphicspath/)
 Aspose.Imaging을 사용하여 .NET에서 멋진 그래픽을 만들어 보세요. 단계별 튜토리얼을 살펴보고 이미지 처리의 힘을 최대한 활용하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

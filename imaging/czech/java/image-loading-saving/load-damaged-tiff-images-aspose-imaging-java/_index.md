@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst poškozený obrázek TIFF pomocí Aspose.Imaging v Javě
 
 **Zavedení**
@@ -158,11 +153,3 @@ Vyzkoušejte toto řešení implementovat do svých projektů ještě dnes!
 - **Fórum podpory**https://forum.aspose.com/c/imaging/14
 
 Tato příručka vás vybaví znalostmi a nástroji pro práci s poškozenými obrázky TIFF pomocí Aspose.Imaging pro Javu. Začněte experimentovat a integrovat tyto funkce do svých aplikací ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

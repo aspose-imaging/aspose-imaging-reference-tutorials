@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบีบอัด DICOM ใน Aspose.Imaging สำหรับ .NET
 
 ในโลกของการถ่ายภาพทางการแพทย์ มาตรฐาน DICOM (การถ่ายภาพดิจิทัลและการสื่อสารในทางการแพทย์) ถือเป็นสิ่งสำคัญอย่างยิ่งสำหรับการจัดเก็บและแชร์ภาพทางการแพทย์ Aspose.Imaging สำหรับ .NET ซึ่งเป็นไลบรารี .NET ที่ทรงพลัง ให้การสนับสนุนที่ครอบคลุมสำหรับการทำงานกับภาพ DICOM บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการบีบอัด DICOM โดยใช้ Aspose.Imaging สำหรับ .NET เราจะแบ่งแต่ละขั้นตอนและอธิบายกระบวนการโดยละเอียด
@@ -159,11 +153,3 @@ A4: คุณสามารถเยี่ยมชม [ฟอรั่ม Aspo
 ### คำถามที่ 5: มี Aspose.Imaging เวอร์ชันทดลองใช้สำหรับ .NET เพื่อการทดสอบหรือไม่
 
 A5: ใช่ คุณสามารถรับได้ [ใบอนุญาตทดลองใช้งานฟรี](https://releases.aspose.com/) ทดสอบ Aspose.Imaging สำหรับ .NET ก่อนตัดสินใจซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рисование растровых изображений на EMF с помощью Aspose.Imaging для .NET
-
 
 ## Введение
 
@@ -129,12 +122,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 ### 5. Где я могу получить поддержку по Aspose.Imaging?
 
 Для получения поддержки и помощи вы можете посетить форум Aspose.Imaging [здесь](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

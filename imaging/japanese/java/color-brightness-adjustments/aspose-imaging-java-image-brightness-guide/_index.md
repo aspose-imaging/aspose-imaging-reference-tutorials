@@ -43,10 +43,6 @@ url: /ja/java/color-brightness-adjustments/aspose-imaging-java-image-brightness-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 用 Aspose.Imaging で明るさを調整する方法
 
 ## はじめに
@@ -262,12 +258,3 @@ A: `BitsPerSample` を設定し忘れたり、サポートされていない `Ph
 - [Aspose.Imaging を使用した Java での TIFF 画像の効率的な読み込みと保存](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [Aspose.Imaging を使用した Java 画像処理：読み込み、強化、保存](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Aspose.Imaging を使用した Java 画像処理：読み込み、キャッシュ、クロップ](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

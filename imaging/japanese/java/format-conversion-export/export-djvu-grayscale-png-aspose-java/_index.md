@@ -60,11 +60,6 @@ url: /ja/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して DjVu をグレースケール PNG にエクスポートする方法
 
 ## はじめに
@@ -272,17 +267,8 @@ A: もちろんです。サンプルコードを `for` ループで囲むか、�
 **テスト環境:** Aspose.Imaging for Java 25.5  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Imaging for Java を使用した効率的な PNG 画像処理 - ステップバイステップガイド](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Aspose.Imaging を使用した Java のグレースケール画像変換：包括的ガイド](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
 - [Aspose.Imaging を使用した Java の効率的な画像変換：完全ガイド](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

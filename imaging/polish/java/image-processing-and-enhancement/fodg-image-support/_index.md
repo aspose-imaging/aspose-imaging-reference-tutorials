@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa obrazów FODG z Aspose.Imaging dla Java
 
 Jeśli chcesz wykorzystać moc Aspose.Imaging for Java do wydajnego manipulowania obrazami i ich konwersji, trafiłeś we właściwe miejsce. W tym kompleksowym samouczku przeprowadzimy Cię przez proces pracy z Aspose.Imaging for Java, od wymagań wstępnych po importowanie pakietów i rozbicie każdego przykładu na wiele łatwych do wykonania kroków.
@@ -121,11 +115,3 @@ Aspose.Imaging for Java obsługuje szeroki zakres formatów obrazów, w tym popu
 ### P5: Czy Aspose.Imaging for Java nadaje się do przetwarzania wsadowego obrazów?
 
 Tak, Aspose.Imaging for Java jest dobrze przystosowany do przetwarzania wsadowego obrazów. Możesz go używać do automatyzacji manipulacji i konwersji wielu obrazów w sposób wydajny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

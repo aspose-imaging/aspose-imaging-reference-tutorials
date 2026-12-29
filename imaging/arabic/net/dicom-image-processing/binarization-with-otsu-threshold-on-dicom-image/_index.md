@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل الثنائي باستخدام عتبة أوتسو على صورة DICOM في Aspose.Imaging لـ .NET
 
 في عالم معالجة الصور ومعالجتها، تُعد الأدوات والمكتبات الفعّالة أساسية. تُعد Aspose.Imaging for .NET إحدى هذه المكتبات القوية التي تُمكّن المطورين من العمل مع تنسيقات صور متنوعة، بما في ذلك ملفات DICOM (التصوير الرقمي والاتصالات في الطب). في هذا الدليل الشامل، سنستكشف عملية التحويل الثنائي باستخدام Otsu Threshold على صورة DICOM باستخدام Aspose.Imaging for .NET. سنُقسّم العملية إلى خطوات سهلة، لضمان إمكانية تطبيق هذه الميزة بسلاسة في مشاريعك.
@@ -98,11 +92,3 @@ A1: DICOM (التصوير الرقمي والاتصالات في الطب) هو 
 ### س5: هل يمكنني تجربة Aspose.Imaging لـ .NET قبل الشراء؟
 
 ج5: نعم، يمكنك استكشاف إمكانيات Aspose.Imaging لـ .NET عن طريق تنزيل نسخة تجريبية مجانية من [هذا الرابط](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

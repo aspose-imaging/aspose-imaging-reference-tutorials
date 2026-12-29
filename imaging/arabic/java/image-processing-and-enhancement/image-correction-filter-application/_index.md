@@ -9,12 +9,6 @@ url: /ar/java/image-processing-and-enhancement/image-correction-filter-applicati
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق مرشح تصحيح الصورة باستخدام Aspose.Imaging للـ Java
 
 في عالم الصور الرقمية، الحاجة إلى تصحيح الصور وتعزيزها موجودة دائمًا. سواء كنت مصورًافًا، مصممًا جرافيكيًا، أو شخصًا يستمتع بتعديل صوره، فإن معرفة **how to enhance photos** أمر أساسي. Aspose.Imaging للـ Java هي مكتبة قوية يمكنها مساعدتك في تحقيق ذلك. في هذا الدليل خطوة بخطوة، سنرشدك إلى تطبيق مرشحات التصحيح، ضبط التباين، وحتى كود **sharpen image Java** للحصول على أفضل نتيجة ممكنة.
@@ -161,11 +155,3 @@ rasterImage.save("Your Document Directory" + "a1_out.jpg");
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldmanipulatie in Java onder de knie krijgen met Aspose.Imaging
 
 ## Invoering
@@ -216,11 +211,3 @@ Klaar om wat je hebt geleerd in de praktijk te brengen? Probeer deze functies va
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Ga op reis met Aspose.Imaging voor Java en ontgrendel het volledige potentieel van beeldmanipulatie in uw applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

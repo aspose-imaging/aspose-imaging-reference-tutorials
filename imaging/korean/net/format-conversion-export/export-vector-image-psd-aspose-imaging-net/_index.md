@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 벡터 이미지를 PSD로 내보내기
 
 Aspose.Imaging .NET을 사용하여 벡터 속성을 유지하면서 CDR 형식의 벡터 이미지를 PSD로 내보내는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다.
@@ -169,11 +164,3 @@ Aspose.Imaging .NET을 사용하여 CDR 형식의 벡터 이미지를 PSD로 내
 - **지원하다**: 커뮤니티에 가입하세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14) 도움과 토론을 위해.
 
 이 가이드가 벡터 이미지 내보내기 기능을 프로젝트에 통합하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

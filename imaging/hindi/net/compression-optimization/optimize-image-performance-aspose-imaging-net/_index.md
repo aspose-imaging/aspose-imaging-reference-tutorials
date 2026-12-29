@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ .NET में छवि प्रदर्शन को अनुकूलित करें: कंट्रास्ट लोड करना और समायोजित करना
 
 ## परिचय
@@ -173,11 +168,3 @@ using (Image image = Image.Load(dataDir + "/aspose-logo.jpg"))
 - **सहयता मंच**: [Aspose.Imaging समर्थन](https://forum.aspose.com/c/imaging/14)
 
 अपने .NET प्रोजेक्ट्स में इन अनुकूलनों को लागू करके अगला कदम उठाएँ और जानें कि Aspose.Imaging आपके इमेज प्रोसेसिंग कार्यों को कैसे उन्नत कर सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

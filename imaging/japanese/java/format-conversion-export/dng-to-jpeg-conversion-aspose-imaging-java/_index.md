@@ -73,11 +73,6 @@ url: /ja/java/format-conversion-export/dng-to-jpeg-conversion-aspose-imaging-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java の使い方：DNG を JPEG に変換 – 包括的ガイド
 
 ## はじめに
@@ -270,17 +265,8 @@ A: コミュニティ支援は [Aspose.Imaging forum](https://forum.aspose.com/c
 **テスト環境:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [包括的ガイド：Aspose.Imaging Java の画像処理とエクスポート](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Aspose.Imaging Java を使用した JPEG から PNG への変換：開発者ガイド](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Aspose.Imaging を使用した Java の PNG から JPEG への変換：包括的ガイド](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

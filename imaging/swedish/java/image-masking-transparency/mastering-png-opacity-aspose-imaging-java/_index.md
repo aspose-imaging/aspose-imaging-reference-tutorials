@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildtransparens: Implementera Aspose.Imaging Java för att visa PNG-opacitet
 
 ## Introduktion
@@ -180,11 +175,3 @@ Redo att utforska vidare? Testa att implementera den här lösningen och se hur 
 - **Stöd**Delta i diskussioner och ställ frågor om [Aspose-forumet](https://forum.aspose.com/c/imaging/14).
 
 Med den här omfattande guiden är du nu redo att bemästra bildtransparens i Java med hjälp av Aspose.Imaging. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

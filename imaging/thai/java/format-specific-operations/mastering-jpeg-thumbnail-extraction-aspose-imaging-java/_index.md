@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ชื่อเรื่อง: Mastering Aspose.Imaging Java: โหลดและบันทึกภาพขนาดย่อ JPEG
 
 ## การแนะนำ
@@ -205,11 +200,3 @@ try (JpegImage image = (JpegImage) Image.load("YOUR_DOCUMENT_DIRECTORY/aspose-lo
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมสำหรับการใช้งาน Aspose.Imaging ในโครงการ Java ของคุณอย่างเต็มที่ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

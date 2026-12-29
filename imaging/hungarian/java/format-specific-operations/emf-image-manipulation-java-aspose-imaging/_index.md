@@ -47,10 +47,6 @@ url: /hu/java/format-specific-operations/emf-image-manipulation-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az EMF képek manipulálásának elsajátítása Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -266,11 +262,3 @@ A: Teljesen – a könyvtár több mint 50 kimeneti formátumot támogat, többe
 - [Java képmódosító könyvtár – Képek kiterjesztése és vágása az Aspose.Imaging használatával](/imaging/java/document-conversion-and-processing/image-expansion-and-cropping/)
 - [java képkonvertáló könyvtár – JPEG konvertálása CMYK/YCCK formátumba és mentése PNG-ként az Aspose.Imaging Java-val](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Hatékony WebP képfeldolgozás Java-ban az Aspose.Imaging könyvtárral](/imaging/java/format-specific-operations/java-webp-image-processing-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a uložit obrázky TIFF pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -174,11 +169,3 @@ V tomto tutoriálu jsme prozkoumali, jak efektivně načítat a ukládat obrázk
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tento tutoriál vás vybaví znalostmi pro efektivní implementaci zpracování obrázků TIFF ve vašich aplikacích v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

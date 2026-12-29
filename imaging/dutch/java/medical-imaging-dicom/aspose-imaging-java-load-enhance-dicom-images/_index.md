@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java onder de knie krijgen: DICOM-afbeeldingen laden en verbeteren
 
 ## Invoering
@@ -206,11 +201,3 @@ Klaar om deze oplossing te implementeren? Probeer het uit en zie hoe het uw proj
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Met deze tutorial bent u nu klaar om uw Java-applicaties te verbeteren met krachtige beeldverwerkingsmogelijkheden met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

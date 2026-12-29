@@ -74,10 +74,6 @@ url: /ko/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF에서 Aspose.Imaging for Java를 사용하여 클리핑 경로 만들기
 
 이 포괄적인 가이드에서는 **TIFF 파일에서 클리핑 경로를 만드는 방법**과 Aspose.Imaging for Java를 사용하여 기존 경로를 추출하는 방법을 배웁니다. 끝까지 읽으면 TIFF 이미지를 완전히 편집 가능한 PSD 파일로 변환하여 Photoshop이나 기타 벡터 인식 편집기에서 사용할 수 있게 됩니다.
@@ -277,11 +273,3 @@ A: 복잡한 형태는 생성 후 수동 조정이 필요할 수 있습니다; A
 - [Convert Image to PSD with Aspose.Imaging for Java – Step‑by‑Step Guide](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [How to Convert TIFF to GraphicsPath with Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Efficiently Load & Save TIFF Images in Java with Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

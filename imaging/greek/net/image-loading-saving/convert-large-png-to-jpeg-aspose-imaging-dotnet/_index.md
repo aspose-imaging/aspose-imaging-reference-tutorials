@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή μεγάλων αρχείων PNG σε JPEG με το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -141,11 +136,3 @@ using (var image = Aspose.Imaging.Image.Load(dataDir + "/halfGigImage.png"))
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 
 Δοκιμάστε να εφαρμόσετε αυτήν τη λύση στα έργα σας για να αξιοποιήσετε τη δύναμη του Aspose.Imaging για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

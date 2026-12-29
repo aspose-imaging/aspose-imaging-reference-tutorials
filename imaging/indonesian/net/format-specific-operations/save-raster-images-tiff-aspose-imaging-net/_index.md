@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyimpan Gambar Raster sebagai TIFF Menggunakan Aspose.Imaging .NET dengan Kompresi AdobeDeflate
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Siap menerapkan teknik ini? Cobalah terapkan pada proyek Anda dan rasakan manfaa
 - **Uji Coba Gratis:** [Cobalah Sekarang](https://releases.aspose.com/imaging/net/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Ajukan Pertanyaan](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

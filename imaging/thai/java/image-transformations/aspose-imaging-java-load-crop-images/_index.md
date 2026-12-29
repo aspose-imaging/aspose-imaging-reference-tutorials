@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ชื่อเรื่อง: Mastering Aspose.Imaging Java: โหลดและครอบตัดรูปภาพอย่างง่ายดาย
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ image.crop(new Rectangle(92, 179, 260, 197));
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** เริ่มต้นด้วยการทดลองใช้หรือขอใบอนุญาตชั่วคราวได้ที่ [การทดลอง Aspose](https://releases.aspose.com/imaging/java/) และ [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้แล้ว คุณก็พร้อมที่จะรับมือกับความท้าทายในการประมวลผลภาพได้อย่างง่ายดายโดยใช้ Aspose.Imaging สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

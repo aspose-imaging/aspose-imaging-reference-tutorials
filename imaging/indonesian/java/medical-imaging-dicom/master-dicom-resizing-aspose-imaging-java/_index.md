@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Pengubahan Ukuran Gambar DICOM dengan Aspose.Imaging Java
 
 ## Perkenalan
@@ -183,11 +178,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah teknik-teknik ini
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan komprehensif ini, Anda sekarang akan siap untuk mengelola tugas pemrosesan gambar DICOM secara efisien menggunakan Aspose.Imaging untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

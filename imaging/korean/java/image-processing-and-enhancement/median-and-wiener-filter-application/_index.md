@@ -9,12 +9,6 @@ url: /ko/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Median Filter Java – Median 및 Wiener 필터 적용
 
 이미지 처리 분야에서 노이즈 제거와 이미지 품질 향상은 중요한 작업입니다. **median filter java**를 사용하면 Aspose.Imaging for Java를 이용해 노이즈가 많은 사진을 효과적으로 정리할 수 있습니다. 이 튜토리얼에서는 이미지의 노이즈를 제거하기 위해 Median 및 Wiener 필터를 적용하는 과정을 단계별로 안내하여 복잡한 코드를 작성하지 않고도 전문가 수준의 결과를 얻을 수 있도록 합니다.
@@ -120,11 +114,3 @@ A5: 예, Aspose.Imaging for Java를 웹 애플리케이션에 통합하여 서�
 **마지막 업데이트:** 2026-01-17  
 **테스트 환경:** Aspose.Imaging for Java 24.11  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

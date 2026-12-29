@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で SVG にラスター イメージを描画する方法
-
 
 .NETプログラミングの世界では、Aspose.Imagingは、様々な画像関連タスクを処理するための信頼性と汎用性に優れたライブラリとして知られています。中でも魅力的な機能の一つは、SVGキャンバスにラスター画像を描画できることです。このステップバイステップガイドでは、Aspose.Imaging for .NETを使用してSVGにラスター画像を描画する手順を解説します。
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### Aspose.Imaging for .NET の一時ライセンスを取得するにはどうすればよいですか?
    臨時免許証は以下から取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

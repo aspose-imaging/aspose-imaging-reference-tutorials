@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar Aspose.Imaging i Java för att ladda och spara PNG-bilder
 
 ## Introduktion
@@ -181,11 +176,3 @@ Redo att implementera dessa lösningar? Testa det i ditt nästa projekt!
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Implementera dessa tekniker i dina Java-projekt för att utnyttja Aspose.Imagings fulla potential för sömlös bildbehandling och manipulation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

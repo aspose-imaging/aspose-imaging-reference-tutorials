@@ -14,11 +14,6 @@ url: /tr/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile Görüntüleri Önbelleğe Alma ve Gri Tonlamaya Çevirme
 
 ## Introduction
@@ -182,11 +177,3 @@ C: Düzenli olarak [Aspose.Imaging releases page](https://releases.aspose.com/im
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

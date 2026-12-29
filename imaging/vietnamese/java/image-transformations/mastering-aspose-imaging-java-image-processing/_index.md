@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh trong Java với Aspose.Imaging
 
 **Mở khóa sức mạnh của Aspose.Imaging để tải và xác định nhiều định dạng hình ảnh khác nhau bằng Java**
@@ -190,11 +185,3 @@ Bằng cách làm chủ các tính năng này của Aspose.Imaging for Java, b�
    - Ghé thăm [Kho lưu trữ GitHub Aspose.Imaging](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) để có các mẫu mã toàn diện và các trường hợp sử dụng.
 
 Khám phá thêm các tài nguyên này để hiểu sâu hơn và cải thiện các ứng dụng Java của bạn với khả năng xử lý hình ảnh mạnh mẽ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Girar imagens JPEG usando Aspose.Imaging em Java: um guia passo a passo
 
 ## Introdução
@@ -177,11 +172,3 @@ Para mais informações e para explorar mais:
 - **Baixar Aspose.Imaging**: [Página de Lançamentos](https://releases.aspose.com/imaging/net/)
 - **Opções de licenciamento de compra**: [Comprar agora](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária**: Confira as opções de teste no [Seção de downloads](https://releases.aspose.com/imaging/net/) ou adquirir uma licença temporária através do [Formulário de solicitação de licença](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

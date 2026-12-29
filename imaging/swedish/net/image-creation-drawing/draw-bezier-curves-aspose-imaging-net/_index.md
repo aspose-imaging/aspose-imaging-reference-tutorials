@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rita Bezier-kurvor i .NET med Aspose.Imaging: En utvecklarguide
 
 ## Introduktion
@@ -180,11 +175,3 @@ Redo att tillämpa dessa färdigheter? Börja skapa anpassade grafiska element i
 - **Gratis provperiod**: [Prova Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

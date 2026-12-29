@@ -9,12 +9,6 @@ url: /tr/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET ile Temel Çizim
 
 Dijital grafiklerin güzelliğine hayran kaldıysanız ve bunları nasıl oluşturacağınızı merak ettiyseniz, doğru yerdesiniz. **Bu rehberde Aspose.Imaging for .NET ile elips oluşturmayı öğreneceksiniz** ve diğer temel çizim primitiflerini de ustalaşacaksınız. Aspose.Imaging for .NET, yaratıcılığınızı çizimle ortaya çıkarmanızı sağlayan bir dünya sunar. İster deneyimli bir geliştirici olun, ister .NET grafik dünyasına yeni adım atıyor olun, bu adım‑adım rehberler süreci kolay ve keyifli hâle getirecek.
@@ -85,11 +79,3 @@ Aspose.Imaging for .NET'te dikdörtgenleri nasıl çizeceğinizi öğrenin – .
 **Son Güncelleme:** 2026-02-09  
 **Test Edilen:** Aspose.Imaging for .NET (latest release)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

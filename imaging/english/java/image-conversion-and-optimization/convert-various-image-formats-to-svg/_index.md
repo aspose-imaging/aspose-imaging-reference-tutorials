@@ -8,12 +8,6 @@ url: /java/image-conversion-and-optimization/convert-various-image-formats-to-sv
 date: 2025-12-30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save SVG: Convert Images with Aspose.Imaging for Java
 
 In today's digital age, **how to save SVG** files programmatically is a frequent question for developers building responsive web apps, reporting tools, or any solution that needs scalable graphics. Aspose.Imaging for Java offers a fast, reliable way to **convert image to SVG**, turning raster pictures like PNG or JPEG into crisp vector graphics. In this guide, we’ll walk through the entire process— from setting up your environment to generating an SVG file—so you can integrate image‑to‑vector conversion into your Java projects with confidence.
@@ -113,11 +107,3 @@ In this tutorial, we explored **how to save SVG** and **convert image to SVG** u
 **Last Updated:** 2025-12-30  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Konversi DICOM dengan Opsi Kompresi Menggunakan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -208,11 +203,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur lanjutan Aspose.Imag
 ## Bagian FAQ
 1. **Dapatkah saya menggunakan Aspose.Imaging secara gratis?**
    - Ya, Anda bisa memulai dengan [uji coba gratis](https://purchase.aspose.com/temporary-license/), yang memungkinkan Anda mengevaluasi fitur sebelum membeli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

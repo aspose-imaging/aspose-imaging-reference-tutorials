@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して DICOM 画像のコントラストを調整する方法: ステップバイステップガイド
 
 ## 導入
@@ -163,11 +158,3 @@ A5: その通りです。堅牢な機能セットとパフォーマンスの最�
 - **サポート**： [Aspose.Imaging サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 これらのリソースとガイドがあれば、.NETでAspose.Imagingを使用してDICOM画像を扱う準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

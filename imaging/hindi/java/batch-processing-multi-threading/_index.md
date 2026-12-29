@@ -70,10 +70,6 @@ url: /hi/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Imaging के साथ समानांतर छवि प्रसंस्करण
 
 Processing thousands of images one after another quickly becomes a bottleneck in modern Java applications. **Parallel image processing java** spreads the workload across all available CPU cores, cutting execution time dramatically while keeping memory usage predictable. In this tutorial you’ll see how Aspose.Imaging for Java makes batch handling, scaling, and performance tuning straightforward, and you’ll walk through a complete, production‑ready workflow.
@@ -112,16 +108,16 @@ ExecutorService एक Java concurrency इंटरफ़ेस है जो �
 
 ## उपलब्ध ट्यूटोरियल
 
-### [जावा के लिए Aspose.Imaging के साथ TIFF फ़ाइलों को बैच प्रोसेस करें - ट्यूटोरियल]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [जावा के लिए Aspose.Imaging के साथ TIFF फ़ाइलों को बैच प्रोसेस करें - ट्यूटोरियल](./batch-process-export-tiff-aspose-imaging-java/)
 Aspose.Imaging का उपयोग करके जावा में TIFF छवियों को कुशलता से बैच प्रोसेस और एक्सपोर्ट करना सीखें। अपने इमेज प्रोसेसिंग वर्कफ़्लो को सुव्यवस्थित करें।
 
-### [जावा में Aspose.Imaging के साथ इमेज मैनेजमेंट में महारत: बैच और मल्टी‑थ्रेडिंग]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [जावा में Aspose.Imaging के साथ इमेज मैनेजमेंट में महारत: बैच और मल्टी‑थ्रेडिंग](./aspose-imaging-java-image-management/)
 Aspose.Imaging for Java का उपयोग करके छवियों को कुशलता से लोड, सेव और डिलीट करना सीखें। अपने जावा एप्लिकेशन को शक्तिशाली इमेज मैनेजमेंट तकनीकों से सुधारें।
 
-### [जावा में Aspose.Imaging के साथ समानांतर छवि प्रसंस्करण: मल्टीथ्रेडिंग और बैच हैंडलिंग]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [जावा में Aspose.Imaging के साथ समानांतर छवि प्रसंस्करण: मल्टीथ्रेडिंग और बैच हैंडलिंग](./parallel-image-processing-aspose-imaging-java/)
 जावा में समानांतर टास्क के लिए Aspose.Imaging और ExecutorService का उपयोग करके इमेज प्रोसेसिंग दक्षता को बढ़ाना सीखें। मल्टीथ्रेडिंग तकनीकों से उत्पादकता बढ़ाएँ।
 
-### [जावा में Aspose.Imaging के साथ सिंक्रनाइज़्ड स्ट्रीम एक्सेस: एक पूर्ण गाइड]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [जावा में Aspose.Imaging के साथ सिंक्रनाइज़्ड स्ट्रीम एक्सेस: एक पूर्ण गाइड](./implement-synchronized-stream-access-aspose-imaging-java/)
 जावा के लिए Aspose.Imaging का उपयोग करके सिंक्रनाइज़्ड स्ट्रीम एक्सेस को लागू करना सीखें। थ्रेड‑सेफ़ ऑपरेशन्स सुनिश्चित करें और अपने मल्टी‑थ्रेडेड एप्लिकेशन में प्रदर्शन बढ़ाएँ।
 
 ## अतिरिक्त संसाधन
@@ -177,10 +173,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [जावा इमेज प्रोसेसिंग ट्यूटोरियल - Aspose.Imaging for Java के साथ मल्टी‑थ्रेडेड इमेज एक्सपोर्ट](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Aspose.Imaging के साथ जावा इमेज प्रोसेसिंग: लोड और पिक्सेल्स को कुशलता से एक्सट्रैक्ट करें](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Aspose.Imaging for Java में महारत: इमेज प्रोसेसिंग तकनीकें और ऑप्टिमाइज़ेशन](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

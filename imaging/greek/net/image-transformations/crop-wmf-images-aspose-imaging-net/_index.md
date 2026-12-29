@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να περικόψετε εικόνες WMF χρησιμοποιώντας το Aspose.Imaging για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ public static void CropWMFImage()
 - **Προσωρινή Άδεια:** Αποκτήστε προσωρινή άδεια για σκοπούς αξιολόγησης στο [Αγορά Aspose](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, θα πρέπει πλέον να είστε σε θέση να χειρίζεστε εικόνες WMF αποτελεσματικά στις εφαρμογές .NET σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

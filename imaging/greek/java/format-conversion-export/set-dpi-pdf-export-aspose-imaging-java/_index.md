@@ -63,11 +63,6 @@ url: /el/java/format-conversion-export/set-dpi-pdf-export-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε DPI στις εξαγωγές PDF χρησιμοποιώντας το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -216,17 +211,8 @@ if (file.exists()) {
 **Tested With:** Aspose.Imaging for Java 25.5  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Extract and Set PNG Resolution in Java with Aspose.Imaging](/imaging/java/format-specific-operations/master-png-resolution-aspose-imaging-java/)
 - [Aspose.Imaging Java: Configure BMP Options for Optimal Image Processing](/imaging/java/format-specific-operations/aspose-imaging-java-set-bmp-options/)
 - [java image resolution – Master Image Resolution Alignment with Aspose.Imaging for Java](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

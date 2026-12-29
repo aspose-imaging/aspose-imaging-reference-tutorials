@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ bản vẽ trong .NET với Aspose.Imaging: Đường nét và hình khối
 
 ## Giới thiệu
@@ -258,11 +253,3 @@ Hướng dẫn này hướng dẫn bạn quy trình vẽ đường, hình dạng
 - Khám phá đầy đủ các tính năng được cung cấp bởi Aspose.Imaging.
 - Hãy cân nhắc tích hợp các khả năng vẽ này vào các dự án hiện tại của bạn.
 - Chia sẻ sáng tạo của bạn hoặc tìm kiếm phản hồi từ cộng đồng nhà phát triển để cải thiện kỹ năng của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

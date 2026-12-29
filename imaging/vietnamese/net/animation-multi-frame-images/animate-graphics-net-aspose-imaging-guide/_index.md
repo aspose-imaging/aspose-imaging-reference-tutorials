@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoạt hình đồ họa trong .NET với Aspose.Imaging: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ Bạn đã học cách tạo đồ họa động bằng Aspose.Imaging cho .NET.
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tạo đồ họa hoạt hình động trong các ứng dụng .NET của mình bằng Aspose.Imaging. Khám phá và đổi mới bằng cách tích hợp các kỹ thuật này vào các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

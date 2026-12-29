@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG 이미지 로딩 및 저장을 위한 Aspose.Imaging Java 구현 방법
 
 ## 소개
@@ -181,11 +176,3 @@ Aspose.Imaging을 사용하면 애플리케이션 성능을 최적화할 수 있
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이러한 기술을 Java 프로젝트에 구현하여 Aspose.Imaging의 모든 잠재력을 활용하여 원활한 이미지 처리 및 조작을 실현하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

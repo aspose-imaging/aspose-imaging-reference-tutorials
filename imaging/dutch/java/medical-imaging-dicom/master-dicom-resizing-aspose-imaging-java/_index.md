@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: DICOM-afbeeldingsformaatwijziging onder de knie krijgen met Aspose.Imaging Java
 
 ## Invoering
@@ -183,11 +178,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze technieken eens uit
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Als u deze uitgebreide handleiding volgt, bent u in staat om DICOM-beeldverwerkingstaken efficiënt te beheren met Aspose.Imaging voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عمليات حفظ الصور مع معالجة المقاطعات باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -240,11 +235,3 @@ try {
 - **الشراء والتراخيص:** لشراء أو الحصول على تراخيص تجريبية، قم بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/buy) أو طلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 
 يُزوِّدك هذا الدليل الشامل بالمعرفة اللازمة لتطبيق معالجة الانقطاعات في مهام معالجة الصور باستخدام Aspose.Imaging Java بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

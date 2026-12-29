@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap: Mengonversi GIF ke JPEG dengan Skala Abu-abu dan Kompresi Progresif Menggunakan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -156,11 +151,3 @@ A: Ya, aplikasi ini dirancang untuk bekerja di berbagai versi .NET Framework dan
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan menguasai proses konversi dengan Aspose.Imaging, Anda siap menangani tugas pemrosesan gambar yang rumit secara efisien dalam aplikasi .NET Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके छवियों को कैसे संयोजित करें: एक चरण-दर-चरण ट्यूटोरियल
 
 ## परिचय
@@ -180,11 +175,3 @@ image.save();
 - **सहायता:** https://forum.aspose.com/c/imaging/14
 
 आज ही Aspose.Imaging for Java के साथ प्रयोग करना शुरू करें और इमेज प्रोसेसिंग में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

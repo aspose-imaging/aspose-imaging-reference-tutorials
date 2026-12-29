@@ -76,10 +76,6 @@ url: /th/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การควบคุมข้อความด้วยฟอนต์ใน Java โดยใช้ Aspose.Imaging
 
 ## บทนำ
@@ -310,12 +306,3 @@ try {
 - [Mastering EMF Fonts & Text in Java with Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Java Vector Graphics and SVG Processing Tutorials for Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Java Image Processing Tutorial - Multi-Threaded Image Export with Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

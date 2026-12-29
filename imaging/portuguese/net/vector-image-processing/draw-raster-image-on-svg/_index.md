@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar uma imagem raster em SVG no Aspose.Imaging para .NET
-
 
 No mundo da programação .NET, o Aspose.Imaging se destaca como uma biblioteca confiável e versátil para lidar com diversas tarefas relacionadas a imagens. Um recurso fascinante que ele oferece é a capacidade de desenhar uma imagem raster em uma tela SVG. Neste guia passo a passo, mostraremos o processo de desenho de uma imagem raster em um SVG usando o Aspose.Imaging para .NET.
 
@@ -106,14 +99,3 @@ Para obter mais informações e documentação detalhada, visite o [Documentaç�
 
 ### Como posso obter uma licença temporária para o Aspose.Imaging for .NET?
    Você pode obter uma licença temporária em [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

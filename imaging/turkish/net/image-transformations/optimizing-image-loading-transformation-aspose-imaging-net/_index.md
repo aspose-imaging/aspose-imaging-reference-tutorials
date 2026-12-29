@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verimli Medya İşleme için Aspose.Imaging .NET Kullanarak Görüntü Yükleme ve Dönüşümünü Optimize Edin
 
 ## giriiş
@@ -183,11 +178,3 @@ C5: Kütüphaneyi NuGet veya Paket Yöneticisi aracılığıyla yükleyin ve sor
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET ile görüntü işleme konusunda ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

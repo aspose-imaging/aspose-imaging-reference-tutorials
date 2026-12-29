@@ -38,12 +38,6 @@ url: /hi/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज मैनिपुलेशन लाइब्रेरी जावा – Aspose.Imaging का उपयोग करके इमेज को विस्तारित और क्रॉप करें
 
 ## त्वरित उत्तर
@@ -154,17 +148,8 @@ A: क्लासेज़ और मेथड्स की पूरी सू
 **परीक्षण किया गया:** Aspose.Imaging for Java 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Imaging के साथ जावा इमेज प्रोसेसिंग: लोड, कैश, और क्रॉप](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Aspose.Imaging for Java के साथ इमेज प्रोसेसिंग में महारत: लोड, सेव & बैकग्राउंड हटाएँ](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Aspose.Imaging के साथ जावा में समानांतर इमेज प्रोसेसिंग: मल्टीथ्रेडिंग & बैच हैंडलिंग](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

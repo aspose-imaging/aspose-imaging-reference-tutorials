@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل وتدوير صورة DICOM باستخدام Aspose.Imaging لـ Java
 
 مرحبًا بكم في هذا الدليل الشامل حول استخدام **Aspose.Imaging لـ Java** لتحميل صور DICOM وتدويرها وحفظها بكفاءة. سواء كنت جديدًا في مجال التصوير الطبي أو ترغب في تحسين مشاريعك الحالية، سيزودك هذا البرنامج التعليمي بالمهارات اللازمة للتعامل مع ملفات DICOM بسهولة.
@@ -187,11 +182,3 @@ A5: تحقق جيدًا من الكود الخاص بك بحثًا عن أخطا
 - **يدعم**:اطلب المساعدة على [منتدى Aspose](https://forum.aspose.com/c/imaging/14).
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع تدويرات صور DICOM في Java بثقة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

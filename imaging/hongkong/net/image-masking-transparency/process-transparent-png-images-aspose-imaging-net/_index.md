@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 處理和建立透明 PNG 圖像
 
 ## 介紹
@@ -166,11 +161,3 @@ Aspose.Imaging for .NET 功能多樣，可應用於多種實際場景：
 - [免費試用](https://releases.aspose.com/imaging/net/)
 - [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [支援和社區論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

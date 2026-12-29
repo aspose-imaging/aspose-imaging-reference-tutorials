@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać podpis do obrazów za pomocą Aspose.Imaging .NET
 
 ## Wstęp
@@ -164,11 +159,3 @@ Aby kontynuować eksplorację, rozważ eksperymentowanie z innymi funkcjami ofer
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Dzięki tym zasobom jesteś dobrze wyposażony, aby eksplorować dalej i wykorzystać cały potencjał Aspose.Imaging do swoich potrzeb przetwarzania obrazu. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как считывать значения пикселей из 16-битных изображений TIFF с помощью Aspose.Imaging для .NET
 ## Введение
 Хотите извлечь значения пикселей из 16-битного изображения TIFF с помощью .NET? Обработка изображений с высокой глубиной цвета, таких как TIFF, может быть сложной. С **Aspose.Imaging для .NET**вы упрощаете этот процесс, получая точный контроль над данными изображения, не углубляясь в ручную обработку битов.
@@ -136,11 +131,3 @@ using (RasterImage image = (RasterImage)Image.Load(dataDir + fileName, loadOptio
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Начните свой путь к освоению обработки изображений с Aspose.Imaging для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

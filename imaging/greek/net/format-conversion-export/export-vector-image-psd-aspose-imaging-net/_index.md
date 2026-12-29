@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή διανυσματικών εικόνων σε PSD με το Aspose.Imaging .NET
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό για την εξαγωγή διανυσματικών εικόνων από μορφή CDR σε PSD διατηρώντας παράλληλα τις διανυσματικές τους ιδιότητες χρησιμοποιώντας το Aspose.Imaging .NET.
@@ -169,11 +164,3 @@ File.Delete(outputDir + "result.psd");
 - **Υποστήριξη**: Γίνετε μέλος της κοινότητας στο [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14) για βοήθεια και συζητήσεις.
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να ενσωματώσετε τη λειτουργικότητα εξαγωγής διανυσματικών εικόνων στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

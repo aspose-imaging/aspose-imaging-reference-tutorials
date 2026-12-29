@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load JPEG Images and Access Their EXIF Data with Aspose.Imaging for .NET
 
 ## Introduction
@@ -180,11 +175,3 @@ For more detailed information, check out these resources:
 - **Support:** [Aspose Forum Support](https://forum.aspose.com/c/imaging/14)
 
 By following this guide, you should be well-equipped to handle JPEG images and their metadata using Aspose.Imaging for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

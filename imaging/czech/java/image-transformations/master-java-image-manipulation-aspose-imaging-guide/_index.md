@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky v Javě pomocí Aspose.Imaging: Komplexní průvodce
 
 ## Zavedení
@@ -216,11 +211,3 @@ Pro další zkoumání a pokročilé techniky se podívejte na následující:
 - **Podpora**Zapojte se do diskuse v [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Začněte experimentovat a odemkněte nové kreativní možnosti s Aspose.Imaging pro Javu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

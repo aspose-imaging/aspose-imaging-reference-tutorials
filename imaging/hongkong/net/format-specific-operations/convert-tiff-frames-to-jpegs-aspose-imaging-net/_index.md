@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 將 TIFF 影格轉換為 JPEG：綜合教學
 
 ## 介紹
@@ -227,11 +222,3 @@ Aspose.Imaging 可以整合到各種需要影像處理的系統中。以下是�
    - 它是一個強大的庫，可以簡化圖像處理，包括轉換和編輯任務。
 2. **我可以使用 Aspose.Imaging 將 TIFF 影像轉換為 JPEG 以外的格式嗎？**
    - 是的，Aspose.Imaging 支援多種影像格式的轉換。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

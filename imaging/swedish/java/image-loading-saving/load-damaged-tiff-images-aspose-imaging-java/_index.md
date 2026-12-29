@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar en skadad TIFF-bild med Aspose.Imaging Java
 
 **Introduktion**
@@ -158,11 +153,3 @@ Försök att implementera den här lösningen i dina projekt idag!
 - **Supportforum**: https://forum.aspose.com/c/imaging/14
 
 Den här guiden utrustar dig med kunskapen och verktygen för att hantera skadade TIFF-bilder med Aspose.Imaging för Java. Börja experimentera och integrera dessa funktioner i dina applikationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

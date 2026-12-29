@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne łączenie obrazów TIFF z Aspose.Imaging .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -239,11 +234,3 @@ Selektywne ładowanie i przetwarzanie ramek pozwala na staranne zarządzanie wyk
 
 **3. Czy tę metodę można stosować do innych formatów obrazów?**
 Tak, Aspose.Imaging obsługuje różne formaty, takie jak JPEG, PNG, BMP itp., o podobnej funkcjonalności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

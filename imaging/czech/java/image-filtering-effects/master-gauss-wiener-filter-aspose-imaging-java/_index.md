@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu s Aspose.Imaging v Javě: Aplikace Gaussova Wienerova filtru
 
 ## Zavedení
@@ -215,11 +210,3 @@ Nyní jste se naučili, jak využít Aspose.Imaging pro Javu k načítání obr�
 - **Fórum podpory**: [Komunita Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Doufáme, že vám tento průvodce pomůže vylepšit vaše projekty sofistikovanými funkcemi pro zpracování obrazu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento y mejora de imágenes
 
 ## Introducción 
@@ -124,11 +118,3 @@ Aprenda a ajustar el brillo de las imágenes con Aspose.Imaging para Java. Mejor
 Aprenda a aplicar filtros a imágenes DICOM con Aspose.Imaging para Java. Mejore sus imágenes médicas fácilmente.
 ### [Binarización de imágenes](./bradleys-adaptive-threshold-binarization/)
 Aprenda la binarización de imágenes con Aspose.Imaging para Java. Transforme imágenes DICOM fácilmente. Explore una guía paso a paso con ejemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

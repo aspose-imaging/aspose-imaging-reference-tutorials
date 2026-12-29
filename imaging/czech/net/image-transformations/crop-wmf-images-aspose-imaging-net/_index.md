@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak oříznout obrázky WMF pomocí Aspose.Imaging pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -148,11 +143,3 @@ Jako další krok zvažte prozkoumání dalších funkcí Aspose.Imaging, jako j
 - **Dočasná licence:** Získejte dočasnou licenci pro účely hodnocení na adrese [Nákup Aspose](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto komplexního průvodce byste nyní měli být vybaveni pro efektivní práci s obrázky WMF ve vašich .NET aplikacích. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

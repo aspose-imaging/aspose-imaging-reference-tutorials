@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: EMF 파일을 쉽게 로드하고 저장하는 방법
 
 ## 소개
@@ -155,11 +150,3 @@ image.Save(outputPath, new EmfOptions());
 - **지원 포럼:** [Aspose 커뮤니티](https://forum.aspose.com/c/imaging/14)
 
 지금 Aspose.Imaging for .NET을 사용하여 여정을 시작하고 애플리케이션의 이미지 처리 기능을 향상시키세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

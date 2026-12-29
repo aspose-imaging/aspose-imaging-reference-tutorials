@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Batch TIFF-conversie in .NET onder de knie krijgen met Aspose.Imaging
 
 ## Invoering
@@ -150,11 +145,3 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Implementeer deze opl
 - Gratis proefperiode: [Probeer Aspose.Imaging voor .NET](https://releases.aspose.com/imaging/net/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forums](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

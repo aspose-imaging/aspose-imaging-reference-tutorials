@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyesuaikan dan Menyimpan Gambar DICOM sebagai BMP Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -182,11 +177,3 @@ Untuk eksplorasi dan dukungan lebih lanjut:
 - **Dokumentasi**: [Dokumentasi Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Unduh Perpustakaan**: [Rilis](https://releases.aspose.com/imaging/net/)
 - **Beli Lisensi**: [Portal Pembelian Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

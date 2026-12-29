@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Imaging Java: caricamento di metafile e accesso ai dati dei font
 
 ## Introduzione
@@ -240,11 +235,3 @@ R5: Sebbene le operazioni di Aspose.Imaging non siano intrinsecamente thread-saf
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Inizia oggi stesso il tuo viaggio con Aspose.Imaging per Java e sfrutta appieno il potenziale dell'elaborazione delle immagini nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

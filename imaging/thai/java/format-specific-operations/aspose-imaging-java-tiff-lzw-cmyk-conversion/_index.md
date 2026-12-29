@@ -65,11 +65,6 @@ url: /th/java/format-specific-operations/aspose-imaging-java-tiff-lzw-cmyk-conve
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การบีบอัด Lzw ด้วย Java: แปลง TIFF เป็น CMYK ด้วย Aspose
 
 ## บทนำ
@@ -285,17 +280,8 @@ try {
 **Tested With:** Aspose.Imaging for Java 23.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การเพิ่มประสิทธิภาพภาพ TIFF อย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging](/imaging/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/)
 - [การประมวลผล TIFF หลายเฟรมอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [แปลงภาพเป็น TIFF ด้วย Aspose.Imaging Java พร้อมการบีบอัด AdobeDeflate](/imaging/java/format-specific-operations/aspose-imaging-java-tiff-adobedeflate-compression/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

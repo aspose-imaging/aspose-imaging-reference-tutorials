@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí ořezávání obrázků v .NET s Aspose.Imaging
 
 ## Zavedení
@@ -151,11 +146,3 @@ A5: Úkoly zahrnují změnu velikosti, převod formátů a pokročilé úpravy, 
 - **Bezplatná zkušební verze:** Začněte se zkušební verzí prostřednictvím [zde](https://releases.aspose.com/imaging/net/).
 - **Dočasná licence:** Požádejte o jeden pro prodloužené testování prostřednictvím [tento odkaz](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Připojte se ke komunitnímu fóru na adrese [Podpora Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

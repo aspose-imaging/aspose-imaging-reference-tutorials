@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по настройке цвета и яркости .NET с помощью Aspose.Imaging
 
 Узнайте, как улучшить качество изображения с помощью настройки цвета и яркости, используя наши комплексные руководства Aspose.Imaging .NET. Эти пошаговые руководства научат вас, как настраивать значения яркости, контрастности и гаммы, внедрять автоматические исправления и программно настраивать свойства цвета. Каждое руководство содержит практические примеры кода C# для распространенных сценариев улучшения, помогая вам создавать более эффективные приложения, которые могут улучшить качество изображения и его визуальную привлекательность.
@@ -39,11 +34,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

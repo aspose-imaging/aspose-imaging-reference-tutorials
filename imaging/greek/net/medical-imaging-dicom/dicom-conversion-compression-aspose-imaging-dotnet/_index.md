@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τη μετατροπή DICOM με επιλογές συμπίεσης χρησιμοποιώντας το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ license.SetLicense("Aspose.Total.lic");
 ## Ενότητα Συχνών Ερωτήσεων
 1. **Μπορώ να χρησιμοποιήσω το Aspose.Imaging δωρεάν;**
    - Ναι, μπορείτε να ξεκινήσετε με ένα [δωρεάν δοκιμή](https://purchase.aspose.com/temporary-license/), το οποίο σας επιτρέπει να αξιολογήσετε τα χαρακτηριστικά πριν από την αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

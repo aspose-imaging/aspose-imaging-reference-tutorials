@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carregamento e corte eficientes de imagens com Aspose.Imaging para .NET: um guia passo a passo
 
 ## Introdução
@@ -183,11 +178,3 @@ Para expandir ainda mais suas habilidades, considere explorar recursos adicionai
 - **Fórum de suporte:** https://forum.aspose.com/c/imaging/14
 
 Comece a integrar essas técnicas de tratamento de imagens em seus projetos hoje mesmo e veja a diferença em desempenho e eficiência!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة توقيع إلى الصور باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -164,11 +159,3 @@ canvas.Save("YOUR_OUTPUT_DIRECTORY\\AddSignatureToImage_out.png", new PngOptions
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 بفضل هذه الموارد، ستكون جاهزًا لاستكشاف المزيد والاستفادة من إمكانات Aspose.Imaging الكاملة لتلبية احتياجاتك في معالجة الصور. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

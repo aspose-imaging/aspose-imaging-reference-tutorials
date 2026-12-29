@@ -9,12 +9,6 @@ url: /pt/java/metafile-and-vector-image-handling/generate-wmf-metafile-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Imagens WMF com Aspose.Imaging para Java
 
 Você está procurando **aprender como criar imagens WMF (Windows Metafile)** com suas aplicações Java? Aspose.Imaging para Java queF**, desde a configuração da para avaliação; uma licença comercial é necessária para produção.  
@@ -216,11 +210,3 @@ A5: Você pode encontrar suporte e interagir com a comunidade nos [fóruns Aspos
 
 **Últmais recente)  
 **Autor:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

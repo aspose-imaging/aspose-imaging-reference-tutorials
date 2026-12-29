@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Imaging Java untuk Dithering Gambar dan Jalur yang Dapat Dikonfigurasi
 
 ### Perkenalan
@@ -206,11 +201,3 @@ Untuk eksplorasi dan dukungan lebih lanjut:
 - **Forum Dukungan:** [Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Mulailah menjelajahi kemungkinan dengan Aspose.Imaging untuk Java hari ini dan tingkatkan proyek pemrosesan gambar Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

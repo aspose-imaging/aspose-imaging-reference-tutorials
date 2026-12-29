@@ -76,10 +76,6 @@ url: /de/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines Clipping-Pfads in TIFF mit Aspose.Imaging für Java
 
 In diesem umfassenden Leitfaden lernen Sie **wie man einen Clipping-Pfad erstellt** in einer TIFF-Datei und wie man vorhandene Pfade mit Aspose.Imaging für Java extrahiert. Am Ende können Sie TIFF-Bilder in vollständig editierbare PSD-Dateien konvertieren, sodass sie für Photoshop oder jeden vektor‑fähigen Editor bereit sind.
@@ -281,11 +277,3 @@ A: Komplexe Formen können nach der Erstellung manuelle Anpassungen erfordern; d
 - [Bild zu PSD konvertieren mit Aspose.Imaging für Java – Schritt‑für‑Schritt‑Anleitung](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Wie man TIFF zu GraphicsPath mit Aspose.Imaging Java konvertiert](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [TIFF‑Bilder in Java effizient laden & speichern mit Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

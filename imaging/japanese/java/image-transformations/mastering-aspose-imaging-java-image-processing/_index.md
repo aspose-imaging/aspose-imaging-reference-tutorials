@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用した Java 画像処理の習得
 
 **Aspose.Imaging のパワーを活用して、Java でさまざまな画像形式を読み込み、識別する**
@@ -190,11 +185,3 @@ Aspose.Imaging for Javaのこれらの機能を習得することで、アプリ
    - 訪問 [Aspose.Imaging GitHub リポジトリ](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) 包括的なコード サンプルとユース ケースについては、こちらをご覧ください。
 
 これらのリソースをさらに詳しく調べて理解を深め、強力な画像処理機能を使用して Java アプリケーションを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /id/java/document-conversion-and-processing/monitor-document-conversion-pro
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memantau Konversi Gambar di Java
 
 Dalam tutorial ini Anda akan menemukan **cara memantau konversi gambar di Java** dengan Aspose.Imaging. Baik Anda perlu **mengonversi JPG ke PNG**, mengubah format gambar, atau sekadar melacak kemajuan pemuatan, kami akan memandu Anda melalui setiap langkah, menjelaskan mengapa setiap bagian penting, dan menunjukkan cara mendapatkan umpan balik waktu‑nyata saat konversi berlangsung.
@@ -167,11 +161,3 @@ J: Forum [dukungan Aspose](https://forum.aspose.com/) adalah tempat yang bagus u
 **Penulis:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

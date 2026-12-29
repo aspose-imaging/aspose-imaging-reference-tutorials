@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Custom Fonts Directories and Image Processing with Aspose.Imaging for .NET
 
 ## Introduction
@@ -168,11 +163,3 @@ You've now explored how to leverage Aspose.Imaging for .NET to set custom fonts 
 - [Support Forum](https://forum.aspose.com/c/imaging/14)
 
 We hope this tutorial has provided you with valuable insights into using Aspose.Imaging for .NET effectively. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

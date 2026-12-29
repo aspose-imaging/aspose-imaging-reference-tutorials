@@ -70,11 +70,6 @@ url: /hi/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-convers
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Imaging का उपयोग करके PNG को JPEG में संपीड़ित कैसे करें
 
 ## परिचय
@@ -276,17 +271,8 @@ Aspose.Imaging इमेज को स्ट्रीमिंग फ़ैश�
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Imaging for Java के साथ कुशल PNG इमेज प्रोसेसिंग - चरण-दर-चरण गाइड](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Aspose.Imaging के साथ जावा में कुशल JPEG प्रोसेसिंग: लोड, सेव, और ऑप्टिमाइज़](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Aspose.Imaging के साथ जावा में कुशल इमेज रूपांतरण: एक पूर्ण गाइड](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

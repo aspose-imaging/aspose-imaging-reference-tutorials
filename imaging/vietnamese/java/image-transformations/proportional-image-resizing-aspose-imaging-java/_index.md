@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc thay đổi kích thước hình ảnh theo tỷ lệ với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -203,11 +198,3 @@ Sẵn sàng để thử nó? Hãy đến [Tài liệu Aspose.Imaging](https://re
 - **Dùng thử miễn phí & Giấy phép tạm thời:** [Hãy thử Aspose.Imaging miễn phí](https://releases.aspose.com/imaging/java/) Và [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy tự tin bắt đầu hành trình xử lý hình ảnh của bạn khi biết rằng bạn có những công cụ phù hợp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

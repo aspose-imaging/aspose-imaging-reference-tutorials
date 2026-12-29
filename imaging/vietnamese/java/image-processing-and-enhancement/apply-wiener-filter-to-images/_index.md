@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Bộ lọc Wiener cho Hình ảnh với Aspose.Imaging cho Java
-
 
 Trong thế giới xử lý hình ảnh kỹ thuật số, bộ lọc Wiener là một công cụ mạnh mẽ để nâng cao chất lượng hình ảnh bằng cách giảm nhiễu và cải thiện độ rõ nét của chúng. Aspose.Imaging for Java, một thư viện hình ảnh Java hàng đầu, cung cấp cho các nhà phát triển khả năng áp dụng bộ lọc Wiener vào hình ảnh một cách dễ dàng. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình áp dụng bộ lọc Wiener vào hình ảnh bằng Aspose.Imaging for Java.
 
@@ -113,11 +106,3 @@ A4: Aspose.Imaging for Java được thiết kế thân thiện với người d
 ### Câu hỏi 5: Làm thế nào tôi có thể nhận được hỗ trợ cho Aspose.Imaging cho Java?
 
 A5: Bạn có thể tìm thấy sự hỗ trợ và trợ giúp trong [Diễn đàn Aspose.Imaging cho Java](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

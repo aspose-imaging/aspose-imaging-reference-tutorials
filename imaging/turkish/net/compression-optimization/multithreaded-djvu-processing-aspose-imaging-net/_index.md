@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Çok İş Parçacıklı DJVU Görüntü İşlemede Ustalaşma
 
 ## giriiş
@@ -192,11 +187,3 @@ Aspose.Imaging .NET ile çok iş parçacıklı DJVU işlemeyi uygulayarak, gör�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) 
 
 Aspose.Imaging ile verimli görüntü işleme yolculuğunuza çıkın ve .NET'te çok iş parçacıklı DJVU görüntü işlemenin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

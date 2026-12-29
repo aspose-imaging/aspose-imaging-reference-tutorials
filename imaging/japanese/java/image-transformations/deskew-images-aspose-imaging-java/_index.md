@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Imagingを使用して画像の傾きを修正する方法
 
 ## 導入
@@ -185,11 +180,3 @@ A: 一時ライセンスを購入または取得した後、Aspose ドキュメ�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このガイドが、Aspose.Imaging を使用した Java アプリケーションで傾き補正機能を効率的に実装する一助になれば幸いです。コーディングを楽しみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

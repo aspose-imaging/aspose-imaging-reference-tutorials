@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка яркости изображения с помощью Aspose.Imaging для .NET
 
 **Введение**
@@ -175,11 +170,3 @@ A: Хотя это технически осуществимо, чрезмерн
 - **Форум поддержки**: [Сообщество Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Это руководство должно служить всеобъемлющим ресурсом для освоения настроек яркости с помощью Aspose.Imaging для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

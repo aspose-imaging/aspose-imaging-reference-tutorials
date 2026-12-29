@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging ile DICOM Görüntü İşlemede Ustalaşma
 
 ## giriiş
@@ -178,11 +173,3 @@ Hemen harekete geçin ve bu çözümü uygulamaya çalışın!
 - **Destek:** Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/imaging/14).
 
 Bu kılavuzu takip ederek, Aspose.Imaging for Java kullanarak DICOM görüntülerini kolaylıkla işlemek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

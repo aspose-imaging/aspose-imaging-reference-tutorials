@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimiser les images PNG à l'aide du filtre Paeth avec Aspose.Imaging
 ## Comment optimiser les images PNG avec le filtre Paeth et Aspose.Imaging .NET
 ### Introduction
@@ -135,11 +130,3 @@ Prêt à mettre ces compétences en pratique ? Implémentez la solution dès ma
 - **Essai gratuit**: [Commencez votre essai gratuit](https://releases.aspose.com/imaging/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

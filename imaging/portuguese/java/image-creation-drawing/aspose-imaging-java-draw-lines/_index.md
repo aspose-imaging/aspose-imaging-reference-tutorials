@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando Imagens Impressionantes com Aspose.Imaging Java: Um Guia Completo para Desenhar Linhas
 
 ## Introdução
@@ -237,11 +232,3 @@ Ao longo deste tutorial, exploramos como configurar opções de bitmap e desenha
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Aproveitando esses recursos, você pode aprimorar sua compreensão e utilização do Aspose.Imaging para Java em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

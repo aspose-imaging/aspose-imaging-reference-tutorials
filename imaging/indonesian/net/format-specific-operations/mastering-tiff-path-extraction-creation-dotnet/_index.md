@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Ekstraksi dan Pembuatan Jalur TIFF dengan .NET Menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -214,11 +209,3 @@ Cobalah menerapkan solusi ini di proyek Anda berikutnya untuk melihat bagaimana 
 - **Unduh:** [Rilis Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Pembelian:** [Beli Aspose.Total](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Coba Aspose.Imaging untuk .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

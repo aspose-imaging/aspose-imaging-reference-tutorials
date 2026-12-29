@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-beeldmanipulatie onder de knie krijgen met Aspose.Imaging: een uitgebreide gids
 
 ## Invoering
@@ -246,11 +241,3 @@ A5: Je kunt de `setTransparentColor()` methode, waarbij u de kleur opgeeft die u
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/imaging/14)
 
 We hopen dat deze handleiding nuttig is geweest voor je ervaring met Java-beeldmanipulatie met Aspose.Imaging. Heb je vragen? Neem dan gerust contact met ons op via het supportforum of raadpleeg de documentatie voor meer gedetailleerde informatie. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

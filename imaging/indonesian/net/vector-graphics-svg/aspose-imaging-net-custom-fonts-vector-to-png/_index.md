@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Mengonversi Grafik Vektor ke PNG Menggunakan Font Kustom
 
 ## Perkenalan
@@ -213,11 +208,3 @@ Langkah selanjutnya? Coba integrasikan fitur-fitur ini ke dalam proyek contoh at
 
 **5. Apa yang harus saya lakukan jika file PNG yang saya ekspor tampak buram atau berpiksel?**
 - Tingkatkan pengaturan resolusi di `PngOptions` untuk meningkatkan kejelasan gambar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

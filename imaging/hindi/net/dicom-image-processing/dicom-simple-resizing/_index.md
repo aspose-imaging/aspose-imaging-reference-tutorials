@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM छवियों का आकार बदलें
 
 मेडिकल इमेजिंग के निरंतर विकसित होते क्षेत्र में, DICOM (डिजिटल इमेजिंग और मेडिसिन में संचार) फ़ाइलों को संभालने में लचीलेपन और सटीकता की आवश्यकता सर्वोपरि है। Aspose.Imaging for .NET एक शक्तिशाली समाधान के रूप में उभरता है, जो मेडिकल छवियों के साथ काम करने के लिए उपकरणों का एक व्यापक सेट प्रदान करता है। इस ट्यूटोरियल में, हम Aspose.Imaging for .NET का उपयोग करके DICOM छवियों का आकार बदलने की सीधी प्रक्रिया का पता लगाएंगे। 
@@ -122,11 +116,3 @@ A4: Aspose.Imaging for .NET .NET फ्रेमवर्क के विभि
 ### प्रश्न 5: मैं और अधिक Aspose.Imaging for .NET ट्यूटोरियल कहां पा सकता हूं?
 
 A5: आप खोज कर सकते हैं   [Aspose.Imaging for .NET दस्तावेज़](https://reference.aspose.com/imaging/net/) ट्यूटोरियल और उदाहरणों की एक विस्तृत श्रृंखला के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

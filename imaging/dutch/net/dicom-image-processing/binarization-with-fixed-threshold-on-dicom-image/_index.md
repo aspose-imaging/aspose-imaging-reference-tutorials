@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarisatie met vaste drempelwaarde op DICOM-afbeelding in Aspose.Imaging voor .NET
 
 Ben je klaar om je te verdiepen in de wereld van digitale beeldverwerking met Aspose.Imaging voor .NET? In deze stapsgewijze tutorial laten we zien hoe je binarisatie met een vaste drempelwaarde uitvoert op een DICOM-afbeelding. Binarisatie is een fundamentele beeldverwerkingstechniek die een grijswaardenafbeelding omzet in een binaire afbeelding, waardoor het een essentiële tool is voor diverse toepassingen, van medische beeldvorming tot documentanalyse.
@@ -114,12 +108,3 @@ Absoluut! Hoewel Aspose.Imaging veel gebruikt wordt in de medische sector, is he
 ### V5: Is er een proefversie van Aspose.Imaging voor .NET beschikbaar?
 
 Ja, u kunt Aspose.Imaging voor .NET uitproberen door de proefversie te downloaden van [hier](https://releases.aspose.com/)kunt de functies en mogelijkheden ervan uitproberen voordat u tot aankoop overgaat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

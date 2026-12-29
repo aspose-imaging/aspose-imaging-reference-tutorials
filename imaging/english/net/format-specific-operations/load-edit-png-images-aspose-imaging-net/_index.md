@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Load & Edit PNG Images Using Aspose.Imaging .NET: A Comprehensive Guide
 
 Welcome to this detailed tutorial on leveraging **Aspose.Imaging for .NET** to load and edit PNG images efficiently. Whether you're a seasoned developer or just beginning your journey in software development, mastering image manipulation techniques can significantly enhance your projects. This guide will walk you through accessing pixel data of existing PNG images and creating new ones with specific resolution settings.
@@ -156,11 +151,3 @@ You’ve now learned how to load, access, and manipulate pixel data in PNG files
 - [Free Trial](https://releases.aspose.com/imaging/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

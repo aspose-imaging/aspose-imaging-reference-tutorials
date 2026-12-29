@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 的 .NET 影像轉換教學
 
 我們的影像轉換教學提供了使用 .NET 操作影像幾何形狀和尺寸的詳細指南。遵循這些實用指南，學習如何按比例調整影像大小、裁剪特定區域、以精確角度旋轉影像以及實現複雜的幾何變換。這些教程包含常見轉換操作的完整 C# 程式碼範例，可協助您建立能夠精確控制影像外觀和尺寸的應用程式。
@@ -66,11 +61,3 @@
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

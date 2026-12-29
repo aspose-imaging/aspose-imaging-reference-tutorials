@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναστροφή εικόνων DICOM με το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -107,11 +101,3 @@ A4: Ναι, μπορείτε να αποκτήσετε μια δωρεάν δο�
 
 ### Ε5: Ποιες άλλες δυνατότητες επεξεργασίας εικόνας προσφέρει το Aspose.Imaging για .NET;
 A5: Το Aspose.Imaging για .NET παρέχει ένα ευρύ φάσμα λειτουργιών, όπως αλλαγή μεγέθους, περικοπή, φιλτράρισμα και πολλά άλλα. Μπορείτε να εξερευνήσετε όλες τις δυνατότητες της βιβλιοθήκης στην τεκμηρίωση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

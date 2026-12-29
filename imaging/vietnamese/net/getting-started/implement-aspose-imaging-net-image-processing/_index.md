@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging cho .NET: Kỹ thuật tải hình ảnh và nhị phân hóa
 ## Giới thiệu
 Trong kỷ nguyên số, xử lý hình ảnh hiệu quả là điều cần thiết cho nhiều ứng dụng khác nhau như phát triển web và phân tích dữ liệu. Hướng dẫn này hướng dẫn bạn cách sử dụng **Aspose.Imaging cho .NET** để tải, lưu vào bộ nhớ đệm và nhị phân hóa hình ảnh bằng ngưỡng Otsu—một phương pháp mạnh mẽ giúp tăng cường độ rõ nét trong các tác vụ xử lý hình ảnh.
@@ -128,11 +123,3 @@ Bộ nhớ đệm giúp giảm thời gian tải và sử dụng tài nguyên, c
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường triển khai xử lý hình ảnh hiệu quả trong các ứng dụng .NET của mình bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

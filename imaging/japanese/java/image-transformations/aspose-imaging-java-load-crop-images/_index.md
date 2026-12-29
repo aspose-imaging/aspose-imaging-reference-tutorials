@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # タイトル: Aspose.Imaging Java をマスターする: 画像の読み込みと切り取りを簡単に行う
 
 ## 導入
@@ -158,11 +153,3 @@ Aspose.Imagingを使用してJavaで画像を読み込み、切り抜くため�
 - **無料トライアルと一時ライセンス:** トライアルから始めるか、一時ライセンスをリクエストしてください。 [Aspose トライアル](https://releases.aspose.com/imaging/java/) そして [一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 
 この包括的なガイドに従うことで、Aspose.Imaging for Java を使って画像処理の課題に容易に取り組むことができるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

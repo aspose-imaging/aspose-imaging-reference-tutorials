@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recortar imágenes DICOM con Aspose.Imaging para .NET
 
 Recortar imágenes médicas, en particular las imágenes DICOM, es una tarea crucial en el sector sanitario. Permite a los profesionales sanitarios centrarse en áreas de interés específicas, eliminar elementos no deseados y mejorar la representación visual de los datos de diagnóstico. En este tutorial, exploraremos cómo recortar imágenes DICOM con Aspose.Imaging para .NET, una potente biblioteca que simplifica el procesamiento de imágenes en aplicaciones .NET.
@@ -108,11 +102,3 @@ A4: Puede buscar ayuda y unirse a discusiones sobre Aspose.Imaging para .NET en 
 ### P5: ¿Puedo utilizar Aspose.Imaging para .NET en aplicaciones de procesamiento de imágenes no médicas?
 
 A5: ¡Por supuesto! Si bien es excelente para imágenes médicas, Aspose.Imaging para .NET puede usarse para una amplia gama de tareas de procesamiento de imágenes en diversos ámbitos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

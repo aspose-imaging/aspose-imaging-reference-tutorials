@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación de Aspose.Imaging para la recuperación de TIFF en .NET: Guía para desarrolladores
 
 ## Introducción
@@ -199,11 +194,3 @@ Para mejorar aún más sus habilidades con Aspose.Imaging, considere explorar fu
    - Si bien Aspose.Imaging es poderoso, su efectividad puede variar dependiendo del alcance y la naturaleza de la corrupción.
 3. **¿Se requiere una licencia para utilizar Aspose.Imaging?**
    - Se necesita una licencia de prueba o una compra completa para las funciones que no son de evaluación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

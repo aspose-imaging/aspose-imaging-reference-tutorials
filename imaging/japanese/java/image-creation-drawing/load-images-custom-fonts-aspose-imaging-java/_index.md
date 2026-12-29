@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用してカスタムフォントソースを含む画像を読み込む方法
 
 ## 導入
@@ -196,11 +191,3 @@ Aspose.Imaging を使用する場合は、次のパフォーマンス最適化�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/imaging/java/)
 
 このガイドが皆様のお役に立てば幸いです。ご質問がございましたら、お気軽にお問い合わせください。 [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

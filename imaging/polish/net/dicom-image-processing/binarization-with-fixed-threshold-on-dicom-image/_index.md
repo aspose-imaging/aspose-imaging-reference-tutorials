@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binaryzacja ze stałym progiem na obrazie DICOM w Aspose.Imaging dla .NET
 
 Czy jesteś gotowy, aby zanurzyć się w świecie przetwarzania obrazu cyfrowego przy użyciu Aspose.Imaging dla .NET? W tym samouczku krok po kroku zbadamy, jak wykonać binaryzację ze stałym progiem na obrazie DICOM. Binaryzacja to podstawowa technika przetwarzania obrazu, która konwertuje obraz w skali szarości na obraz binarny, co czyni ją niezbędnym narzędziem w różnych zastosowaniach, od obrazowania medycznego po analizę dokumentów.
@@ -114,12 +108,3 @@ Oczywiście! Podczas gdy Aspose.Imaging jest powszechnie używany w medycynie, j
 ### P5: Czy jest dostępna wersja próbna Aspose.Imaging dla platformy .NET?
 
 Tak, możesz wypróbować Aspose.Imaging dla .NET, pobierając wersję próbną ze strony [Tutaj](https://releases.aspose.com/)Pozwala zapoznać się z jego funkcjami i funkcjonalnościami przed dokonaniem zakupu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

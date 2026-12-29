@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم صور FODG مع Aspose.Imaging لـ Java
 
 إذا كنت ترغب في الاستفادة من قوة Aspose.Imaging for Java لمعالجة الصور وتحويلها بكفاءة، فأنت في المكان المناسب. في هذا البرنامج التعليمي الشامل، سنرشدك خلال عملية استخدام Aspose.Imaging for Java، بدءًا من المتطلبات الأساسية ووصولًا إلى استيراد الحزم، وتقسيم كل مثال إلى عدة خطوات سهلة.
@@ -121,11 +115,3 @@ Aspose.Imaging لجافا هي مكتبة تجارية. يمكنك استكشا�
 ### س5: هل Aspose.Imaging for Java مناسب لمعالجة الصور بالدفعات؟
 
 نعم، يُعد Aspose.Imaging for Java مثاليًا لمعالجة الصور دفعةً واحدة. يمكنك استخدامه لأتمتة معالجة وتحويل صور متعددة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /hu/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vágóútvonal létrehozása TIFF-ben az Aspose.Imaging for Java segítségével
 
 Ebben a részletes útmutatóban megtanulja, **hogyan hozhat létre vágóútvonalat** egy TIFF fájlban, és hogyan nyerheti ki a meglévő útvonalakat az Aspose.Imaging for Java használatával. A végére képes lesz a TIFF képeket teljesen szerkeszthető PSD fájlokká konvertálni, így készen állnak a Photoshopra vagy bármely vektoralapú szerkesztőre.
@@ -281,10 +277,3 @@ A: Összetett alakzatok manuális igazítást igényelhetnek a létrehozás utá
 - [Kép konvertálása PSD‑re az Aspose.Imaging for Java‑val – Lépésről‑lépésre útmutató](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Hogyan konvertáljuk a TIFF‑et GraphicsPath‑re az Aspose.Imaging Java‑val](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Hatékony TIFF képek betöltése és mentése Java‑ban az Aspose.Imaging‑el](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

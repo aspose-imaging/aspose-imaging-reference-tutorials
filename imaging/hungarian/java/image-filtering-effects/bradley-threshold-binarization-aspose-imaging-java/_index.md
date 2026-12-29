@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képbinárisítás elsajátítása Bradley-küszöb algoritmussal Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -201,11 +196,3 @@ A4: Igen, az Aspose.Imaging különféle képformátumokat támogat. Győződjö
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd a tudásodat és fejleszd a képfeldolgozási projektjeidet az Aspose.Imaging for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

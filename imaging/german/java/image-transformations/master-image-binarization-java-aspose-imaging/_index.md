@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Bildbinarisierung mit festem Schwellenwert mit Aspose.Imaging Java
 
 **Einführung**
@@ -194,11 +189,3 @@ A5: Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten, darunter JPE
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Durch das Durcharbeiten dieses Tutorials haben Sie sich die Fähigkeiten angeeignet, Bildbinarisierungsaufgaben mit Aspose.Imaging für Java effektiv zu bewältigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

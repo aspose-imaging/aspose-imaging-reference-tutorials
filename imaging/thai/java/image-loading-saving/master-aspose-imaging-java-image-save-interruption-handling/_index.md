@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การบันทึกภาพด้วยการจัดการการขัดจังหวะโดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -240,11 +235,3 @@ try {
 - **การซื้อและใบอนุญาต:** หากต้องการซื้อหรือรับใบอนุญาตทดลองใช้งาน โปรดไปที่ [หน้าการซื้อของ Aspose](https://purchase.aspose.com/buy) หรือขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณมีความรู้ในการนำการจัดการการขัดจังหวะไปใช้ในงานประมวลผลภาพโดยใช้ Aspose.Imaging Java อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा में DICOM मेटाडेटा का प्रबंधन
 
 आज के डिजिटल हेल्थकेयर परिदृश्य में, मेडिकल इमेज को कुशलतापूर्वक प्रबंधित करना महत्वपूर्ण है। DICOM (डिजिटल इमेजिंग और मेडिसिन में संचार) फ़ाइलों के बढ़ते उपयोग के साथ, डेवलपर्स को इन छवियों को प्रभावी ढंग से संभालने के लिए मजबूत समाधानों की आवश्यकता होती है - खासकर जब मेटाडेटा को संरक्षित या हेरफेर करने की बात आती है। यह ट्यूटोरियल आपको DICOM मेटाडेटा को आसानी से प्रबंधित करने के लिए Aspose.Imaging for Java का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -184,11 +179,3 @@ Aspose.Imaging for Java के साथ DICOM मेटाडेटा को �
 - **अस्थायी लाइसेंस**: के माध्यम से परीक्षण के लिए एक प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Imaging for Java के साथ DICOM मेटाडेटा को कुशलतापूर्वक प्रबंधित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

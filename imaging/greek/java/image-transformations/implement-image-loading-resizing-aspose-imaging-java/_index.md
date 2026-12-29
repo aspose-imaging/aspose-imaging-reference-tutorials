@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε τη φόρτωση και την αλλαγή μεγέθους εικόνας με το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ A5: Απολύτως. Έχει σχεδιαστεί για εύκολη ενσω
 - **Υποστήριξη**: [Φόρουμ Κοινότητας](https://forum.aspose.com/c/imaging/14)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να τελειοποιήσετε τη φόρτωση και την αλλαγή μεγέθους εικόνων σε Java χρησιμοποιώντας το Aspose.Imaging. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

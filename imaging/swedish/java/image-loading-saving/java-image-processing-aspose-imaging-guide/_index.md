@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Processing in Java: En omfattande guide till att använda Aspose.Imaging
 
 ## Introduktion
@@ -184,11 +179,3 @@ Redo att ta nästa steg? Försök att implementera dessa tekniker i dina egna Ja
 - **Stöd**: [Aspose Bildforum](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din bildbehandlingsresa med självförtroende, i vetskapen om att du har verktygen och kunskapen för att lyckas. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

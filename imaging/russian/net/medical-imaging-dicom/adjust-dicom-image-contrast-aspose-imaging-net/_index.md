@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить контрастность изображения DICOM с помощью Aspose.Imaging для .NET: пошаговое руководство
 
 ## Введение
@@ -163,11 +158,3 @@ A5: Конечно. Его надежный набор функций и опт�
 - **Поддерживать**: [Форум поддержки Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 С этими ресурсами и этим руководством вы хорошо подготовлены к работе с изображениями DICOM с помощью Aspose.Imaging в .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

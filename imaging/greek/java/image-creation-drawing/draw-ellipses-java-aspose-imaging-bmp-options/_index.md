@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξειδίκευση στη Διαχείριση Εικόνων σε Java με το Aspose.Imaging: Σχεδίαση Ελλειπτικών Χρησιμοποιώντας Επιλογές BMP
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Αξιοποιώντας το Aspose.Imaging, μπορείτε να αναβαθμίσετε τις εφαρμογές Java σας με ισχυρές λειτουργίες χειρισμού εικόνας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

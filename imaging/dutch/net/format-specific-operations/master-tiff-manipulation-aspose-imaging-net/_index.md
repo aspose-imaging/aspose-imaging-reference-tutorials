@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF-beeldmanipulatie onder de knie krijgen met Aspose.Imaging .NET
 
 ## Invoering
@@ -171,11 +166,3 @@ Ontdek meer functies van Aspose.Imaging of integreer deze mogelijkheden in uw be
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Deze tutorial heeft je de tools gegeven om TIFF-afbeeldingen efficiënt te bewerken met Aspose.Imaging .NET. Implementeer deze technieken in je projecten en ontdek de verdere mogelijkheden van deze krachtige bibliotheek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,11 +12,6 @@ url: /ja/java/compression-optimization/optimize-png-aspose-imaging-java-indexed-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # java 画像処理チュートリアル – PNG インデックスカラー
 
 ## はじめに
@@ -227,11 +222,3 @@ A: 圧縮しすぎるとバンディングが発生することがあります�
 **最終更新日:** 2026-03-20  
 **テスト環境:** Aspose.Imaging 25.5 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

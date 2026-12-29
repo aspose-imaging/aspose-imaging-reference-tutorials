@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a uložit obrázky jako PSD pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -196,11 +191,3 @@ Jste připraveni implementovat toto výkonné řešení? Ponořte se do Aspose.I
 - **Fórum podpory:** [Získejte pomoc od komunity](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu budete dobře vybaveni k integraci výkonných funkcí pro zpracování obrazu do vašich Java aplikací pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

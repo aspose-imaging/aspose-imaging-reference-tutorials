@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging का उपयोग करके छवि को कैसे लोड और प्रदर्शित करें
 
 ## परिचय
@@ -176,11 +171,3 @@ A5: उपयोग करें `image.resize(width, height)` आवश्य�
 - **सहायता**: https://forum.aspose.com/c/imaging/14
 
 इस गाइड का पालन करके, आप Aspose.Imaging का उपयोग करके अपने जावा अनुप्रयोगों में छवियों को प्रभावी ढंग से प्रबंधित करने के अपने रास्ते पर अच्छी तरह से आगे बढ़ेंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ritar en rasterbild på en EMF-duk med hjälp av Aspose.Imaging .NET
 
 ## Introduktion
@@ -159,11 +154,3 @@ Den primära begränsningen kommer från tillgängliga systemresurser snarare ä
 
 **5. Vilka filformat stöder Aspose.Imaging för rasterbilder?**
 Aspose.Imaging stöder ett brett utbud av rasterformat, inklusive PNG, JPEG, BMP och TIFF, bland andra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

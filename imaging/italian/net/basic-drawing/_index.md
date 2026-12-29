@@ -9,12 +9,6 @@ url: /it/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disegno di base con Aspose.Imaging per .NET
 
 Se ti sei mai meravigliato della bellezza della grafica digitale e ti sei chiesto come crearla, sei nel posto giusto. **In questa guida imparerai a creare ellipse con Aspose.Imaging per .NET** mentre padroneggi anche altri primitivi di disegno essenziali. Aspose.Imaging per .NET apre un mondo di possibilità, permettendoti di liberare la tua creatività attraverso il disegno. Che tu sia uno sviluppatore esperto o appena alle prime armi nel mondo della grafica .NET, queste guide passo‑passo renderanno il processo facile e piacevole.
@@ -85,11 +79,3 @@ A: Controlla i sotto‑tutorial dettagliati elencati sopra o visita la documenta
 **Ultimo aggiornamento:** 2026-02-09  
 **Testato con:** Aspose.Imaging for .NET (latest release)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

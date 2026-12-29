@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como realizar a binarização com limite fixo em imagens DICOM usando Aspose.Imaging para Java
 
 ## Introdução
@@ -174,11 +169,3 @@ Pronto para experimentar? Implemente esta solução no seu projeto hoje mesmo!
 - **Teste gratuito e licença temporária**: Experimente antes de comprar em [Lançamentos](https://releases.aspose.com/imaging/java/) ou obter uma licença temporária de [Licenças Temporárias](https://purchase.aspose.com/temporary-license/).
 
 Seguindo este tutorial, você estará preparado para implementar a binarização de limite fixo em imagens DICOM usando o Aspose.Imaging para Java com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

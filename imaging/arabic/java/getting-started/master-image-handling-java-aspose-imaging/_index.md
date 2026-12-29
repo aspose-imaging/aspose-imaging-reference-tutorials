@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع الصور في جافا: برنامج تعليمي لـ Aspose.Imaging في جافا
 
 ## مقدمة
@@ -181,11 +176,3 @@ A4: تم تصميمه ليكون فعالاً مع الموارد، ولكن ا�
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، أنت الآن جاهز لتطبيق معالجة فعّالة للصور في تطبيقات Java باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

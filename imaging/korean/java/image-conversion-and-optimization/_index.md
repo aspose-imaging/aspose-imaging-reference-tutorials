@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 변환 및 최적화
-
 
 # 소개
 
@@ -94,11 +87,3 @@ Aspose.Imaging for Java를 사용하여 래스터 이미지 프레임을 저장�
 Aspose.Imaging for Java를 사용하여 Java에서 래스터 이미지를 TIFF 형식으로 변환하는 방법을 알아보세요. 이미지 조작에 대한 종합적인 가이드입니다.
 ### [TIFF 이미지 프레임 분할](./tiff-image-frame-splitting/)
 Aspose.Imaging for Java를 사용하여 TIFF 이미지 프레임을 분할하는 방법을 알아보세요. 개발자를 위한 필수 구성 요소, 코드 예제, FAQ가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

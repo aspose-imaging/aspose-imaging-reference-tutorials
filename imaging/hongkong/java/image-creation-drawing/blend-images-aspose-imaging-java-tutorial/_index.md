@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 混合圖像：完整教學課程
 
 ## 介紹
@@ -213,11 +208,3 @@ background.save(outDir + "/blended.png", pngOptions);
 - **支援論壇**： [Aspose 成像支持](https://forum.aspose.com/c/imaging/14)
 
 有了本指南，您就可以開始使用 Aspose.Imaging for Java 進行圖像混合了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

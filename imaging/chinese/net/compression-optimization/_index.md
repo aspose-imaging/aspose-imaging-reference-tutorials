@@ -6,11 +6,6 @@ url: /zh/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 图像压缩与优化教程（适用于 Aspose.Imaging）
 
 优化图像对于快速加载的网页、降低存储成本以及更流畅的用户体验至关重要。在本中心，您将**创建自定义 GIF 调色板**，探索无损和有损压缩方法，并发现针对各种格式的性能提升技巧——全部使用强大的 Aspose.Imaging .NET 库。
@@ -61,11 +56,3 @@ Aspose.Imaging 提供了一个高级 API，抽象了 GIF 编码的底层细节�
 - [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging)
 - [免费支持](https://forum.aspose.com/)
 - [临时许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

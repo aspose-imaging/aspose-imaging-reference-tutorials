@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как выровнять изображения с помощью Aspose.Imaging в Java
 
 ## Введение
@@ -185,11 +180,3 @@ A: После покупки или получения временной лиц
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/imaging/14)
 
 Мы надеемся, что это руководство поможет вам эффективно реализовать функции выравнивания в ваших приложениях Java с помощью Aspose.Imaging. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

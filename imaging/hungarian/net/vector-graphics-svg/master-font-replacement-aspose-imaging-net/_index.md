@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fő betűtípus-csere metafájlokban az Aspose.Imaging for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -200,11 +195,3 @@ A1: Használj try-catch blokkokat a `Image.Load` módszer a felmerülő hibák s
 
 **2. kérdés: Használhatok a hiányzó betűtípus-helyettesítéshez a „Comic Sans MS”-től eltérő betűtípusokat?**
 2. válasz: Igen, bármelyik telepített betűtípust beállíthatja alapértelmezett tartalék betűtípusként a következő módosításával: `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

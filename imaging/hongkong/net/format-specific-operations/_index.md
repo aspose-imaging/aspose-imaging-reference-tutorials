@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 格式特定影像處理教學課程（適用於 Aspose.Imaging）
 
 透過我們針對 .NET 開發人員的 Aspose.Imaging 綜合教程，掌握特定格式的影像處理。這些逐步指南涵蓋了主要影像格式的專門操作，包括 TIFF 幀操作、PNG 透明度處理、JPEG 品質優化、GIF 動畫創建和元資料管理。每個教學課程都提供了針對特定格式場景的實用 C# 程式碼範例，可協助您建立能夠充分利用不同影像檔案格式獨特功能的應用程式。
@@ -150,11 +145,3 @@
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

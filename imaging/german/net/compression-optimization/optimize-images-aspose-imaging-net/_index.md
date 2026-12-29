@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die Bildoptimierung mit Aspose.Imaging .NET: Laden, Zwischenspeichern und Zuschneiden
 
 ## Einführung
@@ -126,11 +121,3 @@ public class ExpandOrCropImageFeature
             // Speichern Sie das geänderte Bild im JPEG-Format
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

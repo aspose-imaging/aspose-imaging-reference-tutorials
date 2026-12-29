@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ JPEG बेसलाइन संपीड़न में महारत हासिल करें
 
 ## परिचय
@@ -150,11 +145,3 @@ image.Save(outputFile, new JpegOptions { CompressionType = JpegCompressionMode.B
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 यह व्यापक गाइड आपको .NET के लिए Aspose.Imaging के साथ JPEG बेसलाइन संपीड़न में महारत हासिल करने के लिए सही रास्ते पर ले जाएगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

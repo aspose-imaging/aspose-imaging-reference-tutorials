@@ -58,12 +58,6 @@ url: /zh/java/document-conversion-and-processing/convert-png-images-to-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 将 PNG 图像创建为 PDF
 
 在现代应用程序中，您经常需要**create PDF from PNG**文件，以用于报告、归档或共享。Aspose.Imaging for Java 使此转换变得简单，能够处理高分辨率图形并在不需要额外依赖的情况下保留透明度。通过本教程，您将了解确切的先决条件、导入语句以及将 PNG 图像以编程方式转换为 PDF 文档的每一步。
@@ -183,11 +177,3 @@ pngImage.save(dataDir + "output.pdf", exportOptions);
 - [使用 Aspose.Imaging for Java 将光栅图像转换为 PDF](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
 - [Java 中的 PNG 图像处理：Aspose.Imaging 综合指南](/imaging/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/)
 - [使用 Aspose.Imaging 将 WebP 转换为 PDF（Java）：分步指南](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

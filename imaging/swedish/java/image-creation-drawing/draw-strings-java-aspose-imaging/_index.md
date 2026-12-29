@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Behärska ritandet av strängar med olika justeringar med Aspose.Imaging Java
 
 ## Introduktion
@@ -207,11 +202,3 @@ Nu har du kunskapen att rita strängar med olika justeringar på bilder med Aspo
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/imaging/14) 
 
 Utforska dessa resurser för att fördjupa din förståelse och dina färdigheter med Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

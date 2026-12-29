@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van Java TIFF-gegevensherstel met Aspose.Imaging: een uitgebreide handleiding
 
 ## Invoering
@@ -239,11 +234,3 @@ Overweeg vervolgens om de meer geavanceerde functies van Aspose.Imaging te verke
 - **Steun**: https://forum.aspose.com/c/imaging/14
 
 Begin vandaag nog met het onder de knie krijgen van TIFF-imageherstel met Aspose.Imaging voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

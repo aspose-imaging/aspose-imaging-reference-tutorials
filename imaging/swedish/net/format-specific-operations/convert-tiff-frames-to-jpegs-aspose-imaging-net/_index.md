@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera TIFF-ramar till JPEG-bilder med Aspose.Imaging .NET: En omfattande handledning
 
 ## Introduktion
@@ -227,11 +222,3 @@ Du har nu lärt dig hur du effektivt konverterar TIFF-ramar till JPEG-filer med 
    - Det är ett kraftfullt bibliotek som förenklar bildmanipulation, inklusive konvertering och redigering.
 2. **Kan jag konvertera TIFF-bilder till andra format än JPEG med hjälp av Aspose.Imaging?**
    - Ja, Aspose.Imaging stöder ett brett utbud av bildformat för konvertering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

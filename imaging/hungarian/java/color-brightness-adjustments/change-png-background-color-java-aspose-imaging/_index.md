@@ -14,11 +14,6 @@ url: /hu/java/color-brightness-adjustments/change-png-background-color-java-aspo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG háttérszín módosítása Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -223,11 +218,3 @@ V: A [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) közösségi 
 **Legutóbb frissítve:** 2026-03-04  
 **Tesztelve:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

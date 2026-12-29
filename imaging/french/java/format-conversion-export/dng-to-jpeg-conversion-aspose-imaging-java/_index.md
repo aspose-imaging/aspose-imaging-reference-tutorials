@@ -73,11 +73,6 @@ url: /fr/java/format-conversion-export/dng-to-jpeg-conversion-aspose-imaging-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment utiliser Aspose.Imaging pour Java : convertir DNG en JPEG – guide complet
 
 ## Introduction
@@ -270,16 +265,8 @@ R : Consultez le [forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 **Testé avec :** Aspose.Imaging for Java 24.12 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Guide complet : Aspose.Imaging Java pour le traitement d’images et l’exportation](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Convertir JPEG en PNG avec Aspose.Imaging Java : guide du développeur](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Convertir PNG en JPEG en Java avec Aspose.Imaging : guide complet](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

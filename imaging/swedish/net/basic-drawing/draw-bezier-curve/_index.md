@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita Bezier-kurvor i Aspose.Imaging för .NET
 
 Aspose.Imaging för .NET är ett kraftfullt bibliotek som ger omfattande stöd för bildmanipulation och -bearbetning. I den här handledningen guidar vi dig genom processen att rita Bezier-kurvor med Aspose.Imaging för .NET. Bezier-kurvor är viktiga för att skapa smidig och visuellt tilltalande grafik i dina .NET-applikationer.
@@ -134,11 +128,3 @@ A4: Ja, Aspose.Imaging för .NET stöder ett brett utbud av bildformat, inklusiv
 ### F5: Var kan jag hitta ytterligare resurser och support för Aspose.Imaging för .NET?
 
 A5: Du kan utforska [dokumentation](https://reference.aspose.com/imaging/net/) för Aspose.Imaging för .NET och sök hjälp i [Aspose.Imaging-forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

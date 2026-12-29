@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar una imagen WebP usando Aspose.Imaging .NET
 
 ## Introducción
@@ -191,11 +186,3 @@ Ya aprendió a crear y guardar imágenes WebP con Aspose.Imaging .NET, con espec
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese hoy en su viaje con Aspose.Imaging y descubra todo el potencial del procesamiento de imágenes en .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí binarizace obrazu s pevným prahem pomocí Aspose.Imaging v Javě
 
 **Zavedení**
@@ -194,11 +189,3 @@ A5: Ano, Aspose.Imaging podporuje širokou škálu obrazových formátů včetn�
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto tutoriálu jste si osvojili dovednosti pro efektivní řešení úloh binarizace obrázků pomocí Aspose.Imaging pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

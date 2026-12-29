@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images avec Aspose.Imaging pour Java : charger, enregistrer et supprimer l'arrière-plan
 
 ## Introduction
@@ -220,11 +215,3 @@ Visite [Assistance Aspose](https://forum.aspose.com/c/imaging/14) pour demander 
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide, vous serez parfaitement équipé pour exploiter les puissantes capacités de traitement d'images d'Aspose.Imaging pour Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation du chargement et de la rotation d'images avec Aspose.Imaging pour Java : Guide du développeur
 
 ## Introduction
@@ -196,11 +191,3 @@ Essayez d’implémenter ces techniques dans vos projets dès aujourd’hui et d
 - **Soutien:** Rejoignez la communauté et obtenez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide, vous pourrez intégrer efficacement Aspose.Imaging à vos projets Java pour gérer facilement le chargement et la rotation des images. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

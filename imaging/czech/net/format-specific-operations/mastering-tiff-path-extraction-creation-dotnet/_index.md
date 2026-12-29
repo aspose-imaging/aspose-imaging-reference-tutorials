@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí extrakce a vytváření cest TIFF pomocí .NET s využitím Aspose.Imaging
 
 ## Zavedení
@@ -214,11 +209,3 @@ Zkuste toto řešení implementovat ve svém dalším projektu a uvidíte, jak p
 - **Stáhnout:** [Aspose.Imaging Releases](https://releases.aspose.com/imaging/net/)
 - **Nákup:** [Koupit Aspose.Total](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Imaging pro .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

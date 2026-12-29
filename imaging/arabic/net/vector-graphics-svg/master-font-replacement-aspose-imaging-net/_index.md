@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استبدال الخطوط الرئيسية في ملفات التعريف باستخدام Aspose.Imaging لـ .NET: دليل شامل
 
 ## مقدمة
@@ -200,11 +195,3 @@ for (int i = 0; i < files.Length; i++) {
 
 **س2: هل يمكنني استخدام خطوط أخرى غير "Comic Sans MS" لاستبدال الخط المفقود؟**
 ج2: نعم، يمكنك تعيين أي خط مثبت كخط احتياطي افتراضي عن طريق تعديل `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

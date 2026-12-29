@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: カスタムフォントを使用してベクターグラフィックをPNGに変換する
 
 ## 導入
@@ -213,11 +208,3 @@ Aspose.Imaging for .NET を使用したカスタムフォントの設定とベ�
 
 **5. エクスポートした PNG ファイルがぼやけたりピクセル化されている場合はどうすればよいですか?**
 - 解像度設定を上げる `PngOptions` 画像の鮮明さを向上させます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

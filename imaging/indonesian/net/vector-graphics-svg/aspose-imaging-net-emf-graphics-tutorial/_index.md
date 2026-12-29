@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyimpan Grafik EMF dengan Teks Menggunakan Aspose.Imaging .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -152,11 +147,3 @@ Siap untuk memulai? Coba terapkan solusi ini di proyek Anda berikutnya!
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14) 
 
 Jelajahi sumber daya ini untuk mendalami lebih jauh kemampuan Aspose.Imaging dan tingkatkan aplikasi .NET Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

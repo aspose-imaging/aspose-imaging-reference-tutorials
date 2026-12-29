@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní načítání a ořezávání obrázků pomocí Aspose.Imaging pro .NET: Podrobný návod
 
 ## Zavedení
@@ -183,11 +178,3 @@ Chcete-li si dále rozšířit dovednosti, zvažte prozkoumání dalších funkc
 - **Fórum podpory:** https://forum.aspose.com/c/imaging/14
 
 Začněte tyto techniky zpracování obrazu integrovat do svých projektů ještě dnes a uvidíte rozdíl ve výkonu a efektivitě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

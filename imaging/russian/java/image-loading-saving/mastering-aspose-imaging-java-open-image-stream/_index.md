@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging Java: как открыть изображение с помощью потока
 
 ## Введение
@@ -161,11 +156,3 @@ image.close();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Это подробное руководство поможет вам эффективно внедрить и использовать Aspose.Imaging Java для потоковой обработки изображений, повышая производительность и возможности ваших приложений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

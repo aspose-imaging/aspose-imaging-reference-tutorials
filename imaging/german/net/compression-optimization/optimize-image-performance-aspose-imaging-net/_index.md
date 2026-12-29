@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimieren Sie die Bildleistung in .NET mit Aspose.Imaging: Laden und Anpassen des Kontrasts
 
 ## Einführung
@@ -173,11 +168,3 @@ Für weitere Informationen können Sie sich mit den erweiterten Funktionen von A
 - **Support-Forum**: [Aspose.Imaging-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Machen Sie den nächsten Schritt, indem Sie diese Optimierungen in Ihren .NET-Projekten implementieren und erkunden Sie, wie Aspose.Imaging Ihre Bildverarbeitungsaufgaben verbessern kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

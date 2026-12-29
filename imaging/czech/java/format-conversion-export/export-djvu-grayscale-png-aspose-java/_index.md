@@ -63,11 +63,6 @@ url: /cs/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak exportovat DjVu do odstínů šedi PNG pomocí Aspose.Imaging pro Java
 
 ## Úvod
@@ -269,17 +264,8 @@ Explore these resources to deepen your understanding and mastery of Aspose.Imagi
 **Testováno s:** Aspose.Imaging for Java 25.5  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Efektivní zpracování PNG obrázků s Aspose.Imaging pro Java – krok za krokem](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Konverze obrázků do odstínů šedi v Javě s Aspose.Imaging: komplexní průvodce](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
 - [Efektivní konverze obrázků v Javě s Aspose.Imaging: kompletní průvodce](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

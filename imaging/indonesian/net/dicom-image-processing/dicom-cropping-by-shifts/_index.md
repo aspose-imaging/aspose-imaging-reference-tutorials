@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memotong Gambar DICOM dengan Aspose.Imaging untuk .NET
 
 Memotong gambar medis, khususnya gambar DICOM, merupakan tugas penting dalam industri perawatan kesehatan. Hal ini memungkinkan para profesional perawatan kesehatan untuk fokus pada area tertentu yang diminati, menghapus elemen yang tidak diinginkan, dan meningkatkan representasi visual data diagnostik. Dalam tutorial ini, kita akan membahas cara memotong gambar DICOM menggunakan Aspose.Imaging for .NET, pustaka canggih yang menyederhanakan tugas pemrosesan gambar dalam aplikasi .NET.
@@ -108,11 +102,3 @@ A4: Anda dapat mencari dukungan dan bergabung dalam diskusi tentang Aspose.Imagi
 ### Q5: Dapatkah saya menggunakan Aspose.Imaging untuk .NET dalam aplikasi pemrosesan gambar nonmedis?
 
 A5: Tentu saja! Meskipun sangat bagus untuk pencitraan medis, Aspose.Imaging for .NET dapat digunakan untuk berbagai tugas pemrosesan gambar di berbagai domain.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

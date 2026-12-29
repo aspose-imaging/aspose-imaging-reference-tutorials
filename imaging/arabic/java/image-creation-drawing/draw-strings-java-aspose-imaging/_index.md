@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # العنوان: إتقان رسم السلاسل بمحاذات مختلفة باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -207,11 +202,3 @@ image.save();
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14) 
 
 استكشف هذه الموارد لتعزيز فهمك وقدراتك مع Aspose.Imaging لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

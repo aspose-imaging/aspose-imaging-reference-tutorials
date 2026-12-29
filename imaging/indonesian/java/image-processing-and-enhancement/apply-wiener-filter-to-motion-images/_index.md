@@ -10,12 +10,6 @@ url: /id/java/image-processing-and-enhancement/apply-wiener-filter-to-motion-ima
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Pengolahan Gambar Java: Filter Wiener
 
 ## Jawaban Cepat
@@ -141,11 +135,3 @@ Untuk detail lebih dalam, jelajahi dokumentasi resmi: [Aspose.Imaging for Java d
 **Terakhir Diperbarui:** 2026-01-09  
 **Diuji Dengan:** Aspose.Imaging for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

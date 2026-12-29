@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xử lý hình ảnh chuyên nghiệp với Aspose.Imaging Java: Tải và lưu khung TIFF dưới dạng PNG
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Bây giờ, bạn đã hiểu rõ cách tải hình ảnh TIFF và lưu từng k
 - **Ủng hộ**: Tham gia thảo luận và tìm kiếm sự trợ giúp tại [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Imaging bằng Java ngay hôm nay và thay đổi cách bạn xử lý các tác vụ xử lý hình ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiener-szűrő alkalmazása képekre az Aspose.Imaging segítségével Java-ban
-
 
 digitális képfeldolgozás világában a Wiener-szűrő egy hatékony eszköz a képek minőségének javítására a zaj csökkentésével és a tisztaságuk javításával. Az Aspose.Imaging for Java, egy vezető Java képalkotó könyvtár, lehetővé teszi a fejlesztők számára, hogy könnyedén alkalmazzák a Wiener-szűrőt a képekre. Ebben a lépésről lépésre bemutató útmutatóban végigvezetjük Önt a Wiener-szűrő képekre való alkalmazásának folyamatán az Aspose.Imaging for Java segítségével.
 
@@ -113,11 +106,3 @@ A4: Az Aspose.Imaging for Java-t úgy tervezték, hogy felhasználóbarát legye
 ### 5. kérdés: Hogyan kaphatok támogatást az Aspose.Imaging for Java-hoz?
 
 A5: Támogatást és segítséget találhat a következő helyen: [Aspose.Imaging Java fórumokhoz](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

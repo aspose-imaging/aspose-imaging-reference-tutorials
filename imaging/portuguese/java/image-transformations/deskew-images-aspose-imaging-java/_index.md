@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Desnivelar Imagens Usando Aspose.Imaging em Java
 
 ## Introdução
@@ -185,11 +180,3 @@ R: Após comprar ou obter uma licença temporária, configure seu aplicativo par
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que este guia ajude você a implementar recursos de suavização de distorção com eficiência em seus aplicativos Java usando Aspose.Imaging. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide till att konvertera DICOM-bilder till gråskala med Aspose.Imaging .NET för medicinsk avbildning
 
 Välkommen till vår detaljerade handledning om hur du konverterar DICOM-bilder till gråskala med hjälp av det kraftfulla Aspose.Imaging-biblioteket i .NET. Den här guiden hjälper dig att navigera bland vanliga utmaningar som är förknippade med medicinska bilddata, oavsett om du hanterar stora datamängder eller integrerar bildbehandling i en vårdapplikation.
@@ -151,11 +146,3 @@ Utforska ytterligare funktioner i Aspose.Imaging eller integrera andra bildbehan
 - [Gratis provperiod](https://releases.aspose.com/imaging/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

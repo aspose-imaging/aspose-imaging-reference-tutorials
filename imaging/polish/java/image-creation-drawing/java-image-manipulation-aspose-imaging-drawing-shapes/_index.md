@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji obrazami za pomocą Aspose.Imaging Java: kompleksowy przewodnik po rysowaniu kształtów
 
 ## Wstęp
@@ -240,11 +235,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te umiejętności we własnych projek
 ---
 
 Dzięki temu kompleksowemu przewodnikowi będziesz gotowy zacząć rysować i edytować obrazy jak profesjonalista, korzystając z Aspose.Imaging for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

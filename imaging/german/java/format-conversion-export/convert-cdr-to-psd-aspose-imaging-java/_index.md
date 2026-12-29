@@ -14,11 +14,6 @@ url: /de/java/format-conversion-export/convert-cdr-to-psd-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung der Vektor‑Bildverarbeitung mit Aspose.Imaging Java: CDR nach PSD konvertieren
 
 Möchten Sie **CDR nach PSD** nahtlos konvertieren, ohne dabei die feinen Vektordetails zu verlieren? Mit der Leistungsfähigkeit von Aspose.Imaging für Java können Sie CorelDRAW‑Dateien laden und als Photoshop‑PSD speichern, wobei alle Vektoreigenschaften erhalten bleiben. Dieser Leitfaden führt Sie Schritt für Schritt durch den Prozess und sorgt für einen reibungslosen Übergang von CDR zu PSD.
@@ -214,14 +209,6 @@ A: Absolut – Aspose.Imaging unterstützt ebenfalls die Konvertierung nach PDF,
 - **Temporäre Lizenz:** **[Request Now](https://purchase.aspose.com/temporary-license/)**  
 
 Starten Sie Ihre Reise mit Aspose.Imaging für Java und eröffnen Sie neue Möglichkeiten in der Vektor‑Bildverarbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

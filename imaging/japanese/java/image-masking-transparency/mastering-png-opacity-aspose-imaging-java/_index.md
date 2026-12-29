@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 画像の透明度をマスターする: Aspose.Imaging Java を実装して PNG の不透明度を表示する
 
 ## 導入
@@ -180,11 +175,3 @@ Aspose.Imaging for Javaを活用してPNGの不透明度レベルを効果的に
 - **サポート**ディスカッションに参加したり、質問したりしましょう [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
 
 この包括的なガイドを読めば、Aspose.Imagingを使ってJavaで画像の透過処理をマスターできます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

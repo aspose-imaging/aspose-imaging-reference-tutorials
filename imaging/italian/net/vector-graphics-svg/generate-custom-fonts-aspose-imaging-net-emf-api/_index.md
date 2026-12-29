@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generare font personalizzati in .NET utilizzando Aspose.Imaging e l'API EMF
 
 ## Introduzione
@@ -184,11 +179,3 @@ Pronti a migliorare le vostre competenze? Implementate queste tecniche e scoprit
 - [Forum di supporto](https://forum.aspose.com/c/imaging/14)
 
 Intraprendi subito il tuo viaggio con Aspose.Imaging e porta le tue applicazioni .NET a nuovi livelli!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

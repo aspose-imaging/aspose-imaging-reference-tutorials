@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рисование главного изображения с помощью Aspose.Imaging для .NET
 
 В этом уроке мы рассмотрим, как создавать потрясающие графические рисунки с помощью Aspose.Imaging для .NET. Aspose.Imaging — это мощная библиотека, которая предоставляет широкий спектр функций для работы с изображениями и графикой в приложениях .NET. Мы сосредоточимся на рисовании с использованием класса GraphicsPath, разбивая каждый шаг, чтобы помочь вам с легкостью создавать визуально привлекательную графику.
@@ -129,11 +123,3 @@ A4: Да, вы можете попробовать Aspose.Imaging для .NET, �
 ### В5: Как приобрести лицензию на Aspose.Imaging для .NET?
 
 A5: Вы можете приобрести лицензию на Aspose.Imaging для .NET на веб-сайте по адресу [эта ссылка](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

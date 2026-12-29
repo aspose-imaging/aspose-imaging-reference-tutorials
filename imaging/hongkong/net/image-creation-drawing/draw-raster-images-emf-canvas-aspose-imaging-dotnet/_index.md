@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging .NET 在 EMF 畫布上繪製光柵影像
 
 ## 介紹
@@ -159,11 +154,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 
 **5. Aspose.Imaging 支援哪些光柵影像檔案格式？**
 Aspose.Imaging 支援多種光柵格式，包括 PNG、JPEG、BMP 和 TIFF 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

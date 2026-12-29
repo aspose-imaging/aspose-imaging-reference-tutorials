@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके PNG छवियों को लोड और संपादित करें: एक व्यापक गाइड
 
 लीवरेजिंग पर इस विस्तृत ट्यूटोरियल में आपका स्वागत है **.NET के लिए Aspose.Imaging** PNG छवियों को कुशलतापूर्वक लोड और संपादित करने के लिए। चाहे आप एक अनुभवी डेवलपर हों या सॉफ़्टवेयर डेवलपमेंट में अपनी यात्रा की शुरुआत कर रहे हों, छवि हेरफेर तकनीकों में महारत हासिल करना आपके प्रोजेक्ट को काफी हद तक बेहतर बना सकता है। यह मार्गदर्शिका आपको मौजूदा PNG छवियों के पिक्सेल डेटा तक पहुँचने और विशिष्ट रिज़ॉल्यूशन सेटिंग्स के साथ नई छवियाँ बनाने के बारे में बताएगी।
@@ -151,11 +146,3 @@ png.Save("YOUR_OUTPUT_DIRECTORY/SettingResolution_output.png", options);
 - [मुफ्त परीक्षण](https://releases.aspose.com/imaging/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

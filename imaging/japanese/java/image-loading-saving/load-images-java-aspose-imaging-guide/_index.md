@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して画像を読み込む方法: ステップバイステップガイド
 
 ## 導入
@@ -164,11 +159,3 @@ Java 開発を次のレベルに引き上げる準備はできていますか? �
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/imaging/java/)
 
 ご質問等ございましたら、 [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # العنوان: رسم أقواس احترافية باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -185,11 +180,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 لا تتردد في الاطلاع على هذه الموارد لمزيد من المعلومات والدعم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

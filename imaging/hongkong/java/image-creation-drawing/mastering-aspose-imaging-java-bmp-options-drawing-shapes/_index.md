@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握影像處理：配置 BMP 選項和繪製形狀
 
 ## 介紹
@@ -217,11 +212,3 @@ image.save(outputDirectory);
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 現在您已經掌握了這些知識，請繼續嘗試在您的 Java 應用程式中實現這些功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

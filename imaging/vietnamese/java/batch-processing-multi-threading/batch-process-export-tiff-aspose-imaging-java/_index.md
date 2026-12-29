@@ -65,10 +65,6 @@ url: /vi/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách quay các trang TIFF trong Java và xuất với Aspose
 
 ### Giới thiệu
@@ -243,11 +239,3 @@ A: Truy cập [support forum](https://forum.aspose.com/c/imaging/14) để nhậ
 - [Xử lý tiff đa trang java với Aspose.Imaging](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [Tách khung TIFF đa trang với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Xử lý khung TIFF hiệu quả trong Java với Aspose.Imaging](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

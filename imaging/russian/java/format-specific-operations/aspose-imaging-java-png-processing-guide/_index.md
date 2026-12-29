@@ -50,11 +50,6 @@ url: /ru/java/format-specific-operations/aspose-imaging-java-png-processing-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Руководство по обработке изображений: PNG с Aspose.Imaging для Java
 
 **Введение**
@@ -217,12 +212,3 @@ A: Абсолютно — задайте разные типы фильтров 
 - [Обработка изображений Java с Aspose.Imaging: загрузка, улучшение и сохранение изображений](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Конвертация PNG в JPEG в Java с Aspose.Imaging: полное руководство](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
 - [Конвертация PNG в PDF в Java с Aspose.Imaging: полное руководство](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

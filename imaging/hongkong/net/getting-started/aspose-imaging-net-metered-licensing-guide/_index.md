@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Imaging for .NET 中實作計量許可
 
 ## 介紹
@@ -171,11 +166,3 @@ A5：參觀 [Aspose 的文檔](https://reference.aspose.com/imaging/net/) 並探
 - **購買**：透過以下方式購買許可證 [Aspose 購買門戶](https://purchase。aspose.com/buy).
 - **免費試用**：立即開始免費試用 [Aspose 免費試用](https://releases。aspose.com/imaging/net/).
 - **臨時執照**：透過以下方式取得臨時許可證 [Aspose的網站](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

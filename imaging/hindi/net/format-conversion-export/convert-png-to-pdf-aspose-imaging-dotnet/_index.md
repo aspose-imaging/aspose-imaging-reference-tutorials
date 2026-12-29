@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके PNG को PDF में कैसे बदलें
 
 ## परिचय
@@ -169,11 +164,3 @@ PNG को PDF में परिवर्तित करने के कई 
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging के साथ अपनी यात्रा शुरू करें और अपने इमेज प्रोसेसिंग कार्यों को सुव्यवस्थित वर्कफ़्लो में बदलें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

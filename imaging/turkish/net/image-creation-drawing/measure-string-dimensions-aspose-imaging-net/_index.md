@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile Dize Boyutları Nasıl Ölçülür
 ## giriiş
 Bir metin parçasının işlendiğinde kaplayacağı alanı ölçmek, dinamik kullanıcı arayüzleri tasarlamak, grafikler oluşturmak veya baskı düzenlerini yönetmek için çok önemlidir. Bu eğitim, uygulamalarınızda dize boyutlarını doğru bir şekilde ölçmek için Aspose.Imaging for .NET'i kullanma konusunda size rehberlik eder.
@@ -132,11 +127,3 @@ Bu kılavuzu takip ederek, .NET için Aspose.Imaging kullanarak dize boyutların
 - [Ücretsiz Deneme](https://releases.aspose.com/imaging/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

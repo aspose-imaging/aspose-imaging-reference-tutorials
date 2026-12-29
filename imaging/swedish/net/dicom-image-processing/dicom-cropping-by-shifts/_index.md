@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beskär DICOM-bilder med Aspose.Imaging för .NET
 
 Att beskära medicinska bilder, särskilt DICOM-bilder, är en viktig uppgift inom sjukvården. Det gör det möjligt för sjukvårdspersonal att fokusera på specifika intresseområden, ta bort oönskade element och förbättra den visuella representationen av diagnostiska data. I den här handledningen kommer vi att utforska hur man beskär DICOM-bilder med hjälp av Aspose.Imaging för .NET, ett kraftfullt bibliotek som förenklar bildbehandlingsuppgifter i .NET-applikationer.
@@ -108,11 +102,3 @@ A4: Du kan söka support och delta i diskussioner om Aspose.Imaging för .NET p�
 ### F5: Kan jag använda Aspose.Imaging för .NET i icke-medicinska bildbehandlingsprogram?
 
 A5: Absolut! Även om det är utmärkt för medicinsk avbildning, kan Aspose.Imaging för .NET användas för en mängd olika bildbehandlingsuppgifter inom olika områden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

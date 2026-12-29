@@ -14,11 +14,6 @@ url: /hi/java/compression-optimization/optimize-gif-compression-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके जावा में लॉसी GIF संपीड़न कैसे करें
 
 ## Introduction
@@ -197,14 +192,6 @@ A5: हाँ, आप टिप्स और समस्या निवार�
 - **Support:** चर्चा में शामिल हों [Aspose Imaging Support Forum](https://forum.aspose.com/c/imaging/14)
 
 इन चरणों का पालन करके, आप Aspose.Imaging for Java का उपयोग करके **compress animated gif** फ़ाइलों को कुशलतापूर्वक संपीड़ित कर सकते हैं, जिससे छोटे आकार के साथ वह दृश्य गुणवत्ता बनी रहती है जिसकी आपके उपयोगकर्ता अपेक्षा करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

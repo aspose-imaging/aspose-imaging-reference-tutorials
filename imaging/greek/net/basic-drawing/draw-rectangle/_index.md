@@ -10,12 +10,6 @@ url: /el/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Κενής Εικόνας Aspose – Σχεδίαση Ορθογωνίων σε .NET
 
 Η δημιουργία και η επεξεργασία εικόνων σε εφαρμογές .NET μπορεί να φαίνεται δύσκολη, αλλά με το Aspose.Imaging μπορείτε να **create blank image Aspose** με λίγες μόνο γραμμές κώδικα και στη συνέχεια να σχεδιάζετε σχήματα πάνω της. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία — από τη δημιουργία ενός κεντρικού καμβά μέχρι το σχεδιασμό ορθογωνίων—ώστε να μπορείτε να προσθέσετε γραφικά στα .NET projects σας αμέσως.
@@ -126,14 +120,6 @@ A: Αντικαταστήστε το `BmpOptions` με `PngOptions` και πρ�
 
 **Q: Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;**  
 A: Πρόσβαση στην πλήρη αναφορά API [εδώ](https://reference.aspose.com/imaging/net/) και συμμετοχή στην κοινότητα στο [Aspose.Imaging forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

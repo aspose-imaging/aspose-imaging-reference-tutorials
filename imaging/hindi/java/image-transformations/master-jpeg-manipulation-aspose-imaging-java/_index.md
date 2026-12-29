@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ JPEG इमेज कैसे बनाएं और उनमें हेरफेर करें
 
 ## परिचय
@@ -201,11 +196,3 @@ Aspose.Imaging for Java की क्षमताएं बहुत व्य�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 इस व्यापक गाइड के साथ, अब आप जावा में Aspose.Imaging का उपयोग करके छवि हेरफेर में महारत हासिल करने के लिए अच्छी तरह से तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

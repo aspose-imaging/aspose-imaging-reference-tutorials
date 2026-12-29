@@ -65,10 +65,6 @@ url: /vi/java/format-specific-operations/create-tiff-images-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo TIFF trong Java bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -281,11 +277,3 @@ Bạn đã có một hướng dẫn đầy đủ, sẵn sàng cho sản xuất �
 - [Thành thạo xử lý ảnh TIFF trong Java với Aspose.Imaging](/imaging/java/image-loading-saving/load-save-tiff-images-aspose-imaging-java/)
 - [Xử lý ảnh TIFF nâng cao trong Java với Aspose.Imaging](/imaging/java/format-specific-operations/mastering-tiff-image-processing-java-aspose-imaging/)
 - [Xử lý ảnh Java với Aspose.Imaging: Tải, Nâng cao & Lưu ảnh](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

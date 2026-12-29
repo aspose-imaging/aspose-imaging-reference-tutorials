@@ -75,10 +75,6 @@ url: /nl/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een knippad in TIFF met Aspose.Imaging voor Java
 
 In deze uitgebreide gids leer je **hoe je een knippad maakt** in een TIFF‑bestand en hoe je bestaande paden kunt extraheren met Aspose.Imaging voor Java. Aan het einde kun je TIFF‑afbeeldingen omzetten naar volledig bewerkbare PSD‑bestanden, klaar voor Photoshop of elke vector‑bewuste editor.
@@ -280,11 +276,3 @@ A: Complexe vormen kunnen handmatige aanpassing vereisen na creatie; de API verw
 - [Convert Image to PSD with Aspose.Imaging for Java – Step‑by‑Step Guide](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [How to Convert TIFF to GraphicsPath with Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Efficiently Load & Save TIFF Images in Java with Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

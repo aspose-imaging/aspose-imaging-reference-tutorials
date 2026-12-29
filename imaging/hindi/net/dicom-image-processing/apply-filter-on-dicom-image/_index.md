@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM छवियों पर फ़िल्टर लागू करना
 
 यदि आप Aspose.Imaging for .NET का उपयोग करके इमेज प्रोसेसिंग में अपने कौशल को बढ़ाना चाहते हैं, तो आप सही जगह पर आए हैं। इस चरण-दर-चरण ट्यूटोरियल में, हम आपको DICOM छवियों पर फ़िल्टर लगाने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे। यह शक्तिशाली लाइब्रेरी आपको DICOM सहित विभिन्न छवि प्रारूपों में आसानी से हेरफेर और प्रक्रिया करने की अनुमति देती है। हम प्रक्रिया को प्रबंधनीय चरणों में विभाजित करेंगे, यह सुनिश्चित करते हुए कि आप प्रत्येक अवधारणा को अच्छी तरह से समझते हैं। आइए गोता लगाएँ!
@@ -98,11 +92,3 @@ A4: आप दस्तावेज़ तक पहुँच सकते ह�
 ### प्रश्न 5: मैं Aspose.Imaging के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 
 A5: आप यहाँ से अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

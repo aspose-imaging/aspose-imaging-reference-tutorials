@@ -14,11 +14,6 @@ url: /vi/java/format-conversion-export/convert-emf-to-image-formats-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Chuyển Đổi EMF Sang Nhiều Định Dạng Ảnh Sử Dụng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -289,11 +284,3 @@ Trong hướng dẫn này, bạn đã học cách **convert emf to bmp**, **conv
 - **Free Trial**: [Get a Free Trial of Aspose.Imaging](https://releases.aspose.com/imaging/java/)  
 - **Temporary License**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Support**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

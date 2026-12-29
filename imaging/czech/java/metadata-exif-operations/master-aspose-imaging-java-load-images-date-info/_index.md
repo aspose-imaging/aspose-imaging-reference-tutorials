@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Imaging v Javě: Načítání obrázků a načítání informací o datu
 
 ## Zavedení
@@ -177,11 +172,3 @@ Nyní jste se naučili, jak načítat obrázky a získávat data posledních úp
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Neváhejte si prohlédnout tyto zdroje, kde najdete podrobnější informace a podporu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

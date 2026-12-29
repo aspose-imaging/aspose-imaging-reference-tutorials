@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otáčení obrázků DICOM pomocí Aspose.Imaging .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -148,11 +143,3 @@ Návštěva [Nákup Aspose](https://purchase.aspose.com/buy) pro informace o ná
 - **Stáhnout:** Získejte nejnovější verzi Aspose.Imaging z [Stránka s vydáními](https://releases.aspose.com/imaging/net/).
 - **Nákup a licencování:** Více informací o možnostech nákupu naleznete na [Nákup](https://purchase.aspose.com/buy) a [Dočasná licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** V případě dotazů nebo problémů navštivte [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment dessiner une image raster sur un canevas EMF avec Aspose.Imaging .NET
 
 ## Introduction
@@ -159,11 +154,3 @@ La principale limitation provient des ressources système disponibles plutôt qu
 
 **5. Quels formats de fichiers Aspose.Imaging prend-il en charge pour les images raster ?**
 Aspose.Imaging prend en charge une large gamme de formats raster, notamment PNG, JPEG, BMP et TIFF, entre autres.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

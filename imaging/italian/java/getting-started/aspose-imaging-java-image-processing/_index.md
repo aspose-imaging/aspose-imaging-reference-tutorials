@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini con Aspose.Imaging Java: caricamento e dithering delle immagini raster
 
 ## Introduzione
@@ -195,11 +190,3 @@ Pronti a portare le vostre competenze di elaborazione delle immagini a un livell
 - **Prova gratuita**: Inizia con una prova gratuita per esplorare le funzionalità di [Download di Aspose](https://releases.aspose.com/imaging/java/).
 - **Licenza temporanea**: Richiedi una licenza temporanea per test estesi presso [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alla comunità e chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

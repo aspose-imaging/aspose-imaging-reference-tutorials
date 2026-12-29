@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment flouter une image avec Aspose.Imaging pour .NET
 
 Flouter des images peut améliorer leur esthétique ou masquer efficacement des informations sensibles, une exigence courante dans les tâches de traitement d'images. Ce guide complet vous explique comment utiliser la bibliothèque Aspose.Imaging pour .NET afin d'appliquer des effets de flou gaussien.
@@ -154,11 +149,3 @@ Vous avez appris à flouter une image avec Aspose.Imaging pour .NET, avec les é
 - **Essai gratuit**: [Commencez un essai gratuit](https://releases.aspose.com/imaging/net/)
 - **Permis temporaire**: [Obtenez votre permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

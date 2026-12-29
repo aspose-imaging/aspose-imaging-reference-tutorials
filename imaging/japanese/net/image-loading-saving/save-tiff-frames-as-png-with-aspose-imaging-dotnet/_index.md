@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET の Aspose.Imaging を使用して TIFF フレームを PNG として保存する
 
 ## .NET での画像処理をマスターする: Aspose.Imaging を使用して TIFF フレームを PNG ファイルとして保存する手順ガイド
@@ -183,11 +178,3 @@ foreach (var tiffFrame in multiImage.Frames)
 - [無料試用版](https://releases.aspose.com/imaging/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

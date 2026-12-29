@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile .NET'te Çizimde Ustalaşma: Çizgiler ve Şekiller
 
 ## giriiş
@@ -258,11 +253,3 @@ Bu kılavuz, Aspose.Imaging for .NET kullanarak çizgiler, şekiller çizme ve b
 - Aspose.Imaging'in sunduğu tüm özellikleri keşfedin.
 - Bu çizim yeteneklerini mevcut projelerinize entegre etmeyi düşünün.
 - Yaratımlarınızı paylaşın veya becerilerinizi geliştirmek için geliştirici topluluklarından geri bildirim isteyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

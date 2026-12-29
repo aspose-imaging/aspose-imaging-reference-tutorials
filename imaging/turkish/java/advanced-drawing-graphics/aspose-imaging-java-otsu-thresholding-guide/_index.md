@@ -66,10 +66,6 @@ url: /tr/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otsu kullanarak Aspose Imaging for Java ile Görüntüleri İkili Hale Getirme
 
 ## Giriş
@@ -268,10 +264,3 @@ C: Lisans seçeneklerini incelemek ve satın alma işlemini tamamlamak için [As
 - [Bradley Eşik Binarizasyonu Aspose.Imaging for Java ile: Adım‑Adım Kılavuz](/imaging/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/)
 - [Kapsamlı Rehber: Aspose.Imaging Java ile Görüntü İşleme & Dışa Aktarma](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Java'da Aspose.Imaging ile Görüntü Yükleme ve İşleme – İleri Düzey Kılavuz](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

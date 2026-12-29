@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте DICOM в PNG с помощью Aspose.Imaging для .NET
 
 В мире медицинской визуализации DICOM (Digital Imaging and Communications in Medicine) — это широко используемый формат для хранения и обмена медицинскими изображениями. Однако, когда вам нужно преобразовать файлы DICOM в более распространенные форматы изображений, такие как PNG, на помощь приходит Aspose.Imaging for .NET. Это руководство проведет вас через процесс преобразования файлов DICOM в PNG с помощью Aspose.Imaging for .NET.
@@ -105,11 +99,3 @@ A4: Вы можете реализовать обработку ошибок в 
 ### В5: Могу ли я конвертировать файлы DICOM в другие форматы изображений, помимо PNG?
 
 A5: Да, Aspose.Imaging for .NET поддерживает различные форматы изображений. Вы можете конвертировать файлы DICOM в форматы JPEG, BMP, TIFF и другие, в зависимости от ваших потребностей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /nl/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de kleur van een Bézier‑curve te wijzigen in Java met Aspose.Imaging
 
 ## Introductie
@@ -276,10 +272,3 @@ Begin vandaag nog met het tekenen van die curves en til je Java‑projecten naar
 - [Leer geavanceerde tekeningen maken met Aspose.Imaging voor Java](/imaging/java/advanced-drawing-graphics/)
 - [Beheers het tekenen van lijnen in Java met Aspose.Imaging: Een stapsgewijze gids](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Maak WMF‑graphics in Java met Aspose.Imaging: Een uitgebreide gids](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

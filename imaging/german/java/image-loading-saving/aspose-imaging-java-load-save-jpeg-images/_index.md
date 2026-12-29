@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und speichern Sie Bilder mit Aspose.Imaging für Java
 
 ## Einführung
@@ -179,11 +174,3 @@ A: Überwachen Sie die Ressourcennutzung, optimieren Sie die Bildverarbeitungslo
 - **Unterstützung:** [Aspose-Forum für Support](https://forum.aspose.com/c/imaging/14)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, die Bildverarbeitung mit Aspose.Imaging in Java zu meistern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

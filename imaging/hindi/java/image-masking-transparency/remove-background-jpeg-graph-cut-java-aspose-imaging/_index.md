@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ जावा में छवि हेरफेर मास्टर: ग्राफ कट का उपयोग कर पृष्ठभूमि निकालें
 
 जावा में शक्तिशाली Aspose.Imaging लाइब्रेरी का उपयोग करके छवि हेरफेर में महारत हासिल करने में आपकी मदद करने के लिए डिज़ाइन की गई इस व्यापक मार्गदर्शिका में आपका स्वागत है। यदि आपने कभी मैन्युअल बैकग्राउंड हटाने से संघर्ष किया है या छवियों को संसाधित करने के लिए अधिक स्वचालित तरीका खोजा है, तो यह ट्यूटोरियल आपके लिए है। हम आपकी छवियों से पृष्ठभूमि को सहजता से हटाने के लिए ग्राफ कट एल्गोरिदम के साथ Aspose.Imaging की ऑटो मास्किंग क्षमताओं का लाभ उठाने में गोता लगाएँगे।
@@ -215,11 +210,3 @@ public class RemoveBackgroundGraphCut {
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging के साथ अपनी यात्रा शुरू करें और जावा में इमेज प्रोसेसिंग की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

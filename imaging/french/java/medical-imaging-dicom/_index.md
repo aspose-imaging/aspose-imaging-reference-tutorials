@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels d'imagerie médicale Java et de traitement DICOM pour Aspose.Imaging
 
 Nos tutoriels d'imagerie médicale vous expliquent comment traiter les fichiers DICOM avec Aspose.Imaging en Java. Ces guides spécialisés abordent les ajustements d'images médicales, la manipulation des balises DICOM, les techniques de compression et les conversions de formats spécifiques aux workflows d'imagerie médicale. Chaque tutoriel inclut des exemples de code Java détaillés pour des scénarios d'imagerie médicale, vous aidant à créer des applications de santé capables de traiter et de gérer efficacement les données d'images médicales tout en préservant la qualité diagnostique.
@@ -90,11 +85,3 @@ Apprenez à charger, faire pivoter et enregistrer efficacement des images DICOM 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

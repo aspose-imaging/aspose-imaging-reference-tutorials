@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 合併影像
 
 在當今的數位時代，影像處理和操作已成為許多應用程式不可或缺的一部分，從 Web 開發到圖形設計。 Aspose.Imaging for .NET 是一個功能強大的程式庫，可協助 .NET 開發人員執行各種映像操作。在本逐步指南中，我們將探索如何使用 Aspose.Imaging for .NET 組合圖片。 
@@ -140,11 +134,3 @@ A4：是的，您可以在 [Aspose.Imaging 社群論壇](https://forum.aspose.co
 ### 問題5：我可以將 Aspose.Imaging for .NET 與其他 .NET 框架（如 ASP.NET 或 WinForms）一起使用嗎？
 
 A5：當然。 Aspose.Imaging for .NET 與各種 .NET 框架相容，因此可以靈活地應用於不同類型的應用程序，包括 ASP.NET Web 應用程式和 Windows Forms 桌面應用程式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

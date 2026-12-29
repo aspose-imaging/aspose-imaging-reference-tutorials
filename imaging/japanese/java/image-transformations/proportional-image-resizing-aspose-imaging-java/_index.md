@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java で画像の比例サイズ変更をマスターする
 
 ## 導入
@@ -203,11 +198,3 @@ import com.aspose.imaging.examples.Utils;
 - **無料トライアルと一時ライセンス:** [Aspose.Imagingを無料でお試しください](https://releases.aspose.com/imaging/java/) そして [一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 
 適切なツールが揃っているので、自信を持って画像処理の旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

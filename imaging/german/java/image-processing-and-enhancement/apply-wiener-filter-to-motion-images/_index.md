@@ -10,12 +10,6 @@ url: /de/java/image-processing-and-enhancement/apply-wiener-filter-to-motion-ima
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Bildverarbeitungs‑Tutorial: Wiener‑Filter
 
 In diesem **java image processing tutorial** zeigen wir Ihnen, wie Sie bewegungsverwischte Fotos durch Anwendung des Wiener‑Filters mit Aspose.Imaging für Java verbessern können. Sie sehen Schritt‑für‑Schritt‑Code, erfahren, warum der Filter funktioniert, und entdecken, wie man **convert image grayscale java**‑Stil bei Bedarf verwendet. Am Ende haben Sie ein sauberes, geschärftes Bild, das für die Weiterverarbeitung bereit ist.
@@ -139,11 +133,3 @@ Für weitere Details lesen Sie die offizielle Dokumentation: [Aspose.Imaging for
 **Letzte Aktualisierung:** 2026-01-09  
 **Getestet mit:** Aspose.Imaging für Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

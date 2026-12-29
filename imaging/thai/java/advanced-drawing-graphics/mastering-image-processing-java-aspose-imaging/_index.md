@@ -67,10 +67,6 @@ url: /th/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดภาพ java ด้วย Aspose.Imaging – คู่มือขั้นสูง
 
 ## บทนำ
@@ -254,11 +250,3 @@ A: การลืมปิดสตรีมของภาพ, การละ
 - [การประมวลผลภาพอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging: โหลด, กรอง, บันทึก](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [การปรับแต่งภาพ Java ด้วย Aspose.Imaging: โหลด, ปรับขนาด, แคช, บันทึก](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [การจัดการภาพขั้นสูง Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

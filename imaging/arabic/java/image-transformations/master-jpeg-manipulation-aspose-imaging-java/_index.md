@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء صور JPEG ومعالجتها باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -201,11 +196,3 @@ try (JpegImage image = new JpegImage(1000, 1000)) {
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 مع هذا الدليل الشامل، أنت الآن جاهز لإتقان معالجة الصور باستخدام Aspose.Imaging في Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xử lý hình ảnh DICOM động với Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -220,11 +215,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử áp dụng các kỹ th
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn này sẽ giúp bạn bắt đầu vẽ và xử lý hình ảnh DICOM bằng Aspose.Imaging cho .NET, cung cấp nền tảng để xây dựng các ứng dụng xử lý hình ảnh phức tạp hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

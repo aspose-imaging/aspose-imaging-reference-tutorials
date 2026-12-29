@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 实现高效的 CMX 到 TIFF 转换
 
 在数字成像领域，格式转换是一项经常需要完成的工作，既复杂又耗时。无论您是存档图像还是准备发布，将 CMX（连续媒体交换）等多页图像文件转换为行业标准的 TIFF 格式，都能为共享和质量保存开辟新的可能性。本教程将指导您使用 Aspose.Imaging .NET 无缝转换 CMX 文件，同时自定义页面光栅化选项以获得最佳效果。
@@ -190,11 +185,3 @@ image.Save(outputFilePath, tiffOptions);
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用](https://releases.aspose.com/imaging/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

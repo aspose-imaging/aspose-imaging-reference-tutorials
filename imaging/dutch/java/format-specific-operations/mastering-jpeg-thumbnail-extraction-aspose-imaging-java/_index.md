@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Aspose.Imaging Java onder de knie krijgen: JPEG-miniaturen laden en opslaan
 
 ## Invoering
@@ -205,11 +200,3 @@ Klaar om te beginnen met implementeren? Ga naar de [Aspose.Imaging-documentatie]
 - Steun: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Met deze hulpmiddelen bent u klaar om Aspose.Imaging optimaal te benutten in uw Java-projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

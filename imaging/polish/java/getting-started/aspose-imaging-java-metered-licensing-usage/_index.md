@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging Java: Licencjonowanie i użytkowanie z uwzględnieniem opłat
 
 ## Wstęp
@@ -209,11 +204,3 @@ Kolejne kroki obejmują eksplorację dodatkowych funkcjonalności biblioteki Asp
 - **Zakup i bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby skutecznie wdrożyć licencjonowanie Aspose.Imaging w swoich aplikacjach Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

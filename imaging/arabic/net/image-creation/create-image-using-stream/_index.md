@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة باستخدام Stream في Aspose.Imaging لـ .NET
 
 هل ترغب في الاستفادة من قوة Aspose.Imaging for .NET لإنشاء صور مذهلة بسهولة؟ أنت في المكان المناسب! في هذا الدليل الشامل، سنشرح لك عملية إنشاء الصور باستخدام Aspose.Imaging for .NET. سنبدأ بالمتطلبات الأساسية، ثم نتعمق في العملية خطوة بخطوة، مع شرح كل مثال بالتفصيل لضمان فهمك التام للمفاهيم.
@@ -116,12 +110,3 @@ A1:يدعم Aspose.Imaging for .NET مجموعة واسعة من تنسيقات 
 ### س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Imaging لـ .NET؟
 
 A5: يمكنك الحصول على ترخيص مؤقت من موقع Aspose على [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

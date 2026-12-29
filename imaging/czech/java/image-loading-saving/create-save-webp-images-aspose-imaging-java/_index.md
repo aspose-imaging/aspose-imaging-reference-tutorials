@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření a uložení obrázku WebP pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -189,11 +184,3 @@ A5: I když jsou pokročilé funkce vysoce výkonné, mohou vyžadovat komerčn�
 - **Podpora**: [Fórum pro zobrazování Aspose](https://forum.aspose.com/c/imaging/14)
 
 S těmito zdroji a touto příručkou jste dobře vybaveni k zahájení integrace obrázků WebP do vašich projektů v Javě pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

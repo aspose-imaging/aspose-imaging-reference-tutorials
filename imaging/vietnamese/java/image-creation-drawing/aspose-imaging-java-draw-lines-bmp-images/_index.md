@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình ảnh BMP tuyệt đẹp với Aspose.Imaging Java: Vẽ và lưu các đường
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn nh
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tích hợp Aspose.Imaging vào các dự án Java của mình để có khả năng xử lý hình ảnh mạnh mẽ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,13 +9,6 @@ url: /ar/net/basic-drawing/
 weight: 22
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الرسم الأساسي باستخدام Aspose.Imaging لـ .NET
 
 إذا كنت قد أُعجبت يومًا بجمال الرسومات الرقمية وتساءلت كيف تُنشئها، فأنت في المكان الصحيح. **في هذا الدليل ستتعلم كيفية إنشاء إهليلج باستخدام Aspose.Imaging لـ .NET** بالإضافة إلى إتقان باقي العناصر الأساسية للرسم. يفتح Aspose.Imaging لـ .NET عالمًا من الإمكانيات، مما يتيح لك إطلاق إبداعك من خلال الرسم. سواء كنت مطورًا متمرسًا أو مجرد مبتدئ في عالم رسومات .NET، فإن هذه الأدلة خطوة بخطوة ستجعل العملية سهلة وممتعة.
@@ -90,11 +83,3 @@ Aspose.Imaging لـ .NET هي مكتبة معالجة صور قوية تتيح �
 **آخر تحديث:** 2026-02-09  
 **تم الاختبار مع:** Aspose.Imaging for .NET (latest release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

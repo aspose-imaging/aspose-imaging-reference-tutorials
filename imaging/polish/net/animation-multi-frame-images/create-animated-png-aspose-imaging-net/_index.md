@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie animowanych obrazów PNG (APNG) z pojedynczych obrazów przy użyciu Aspose.Imaging dla .NET
 
 Tworzenie dynamicznych wizualizacji ze statycznych obrazów może ulepszyć Twoje projekty, szczególnie gdy potrzebujesz animacji bez narzutu plików wideo. Ten kompleksowy przewodnik przeprowadzi Cię przez generowanie animowanego PNG (APNG) z pojedynczego obrazu przy użyciu Aspose.Imaging dla .NET.
@@ -175,11 +170,3 @@ Teraz wiesz, jak utworzyć APNG z pojedynczego obrazu za pomocą Aspose.Imaging 
 - **Wsparcie**:Dołącz do dyskusji lub zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Rozpocznij przygodę z tworzeniem porywających animacji z Aspose.Imaging for .NET. Udoskonalisz swoje umiejętności techniczne i poprawisz wyniki projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

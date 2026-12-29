@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 加载和保存 TIFF 图像
 
 ## 介绍
@@ -174,11 +169,3 @@ image.save(outDir + "/TiffOptionsConfiguration_out.tiff", options); // 使用配
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 本教程将帮助您在 Java 应用程序中高效地实现 TIFF 图像处理。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

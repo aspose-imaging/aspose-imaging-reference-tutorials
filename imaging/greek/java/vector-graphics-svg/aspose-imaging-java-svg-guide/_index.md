@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τη φόρτωση και αποθήκευση εικόνων SVG με το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -202,11 +197,3 @@ public class SaveImageExample {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε την ενσωμάτωση του Aspose.Imaging για Java σήμερα και βελτιστοποιήστε τις ροές εργασίας επεξεργασίας εικόνας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

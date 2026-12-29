@@ -19,11 +19,6 @@ Now produce final content with Arabic translations.
 
 Let's assemble.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس ضغط وتحسين الصور في .NET باستخدام Aspose.Imaging
 
 تحسين الصور ضروري لصفحات ويب سريعة التحميل، وتقليل تكاليف التخزين، وتوفير تجارب مستخدم أكثر سلاسة. في هذه الصفحة ستقوم **بإنشاء لوحات ألوان GIF مخصصة**، وتستكشف طرق الضغط غير الفاقد والفاقد، وتكتشف حيلًا لتعزيز الأداء لمجموعة واسعة من الصيغ—كل ذلك باستخدام مكتبة Aspose.Imaging القوية لـ .NET.
@@ -83,11 +78,3 @@ Aspose.Imaging توفر واجهة برمجة تطبيقات عالية المس
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

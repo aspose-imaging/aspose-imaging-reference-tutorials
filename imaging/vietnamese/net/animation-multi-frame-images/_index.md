@@ -8,11 +8,6 @@ url: /vi/net/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn Hoạt hình .NET và Hình ảnh Đa khung cho Aspose.Imaging
 
 Tạo nội dung hình ảnh động là một yêu cầu phổ biến cho các ứng dụng .NET hiện đại—cho dù bạn cần PNG động (APNG) bắt mắt, GIF lặp lại, hoặc TIFF đa khung. Trong hướng dẫn này, bạn sẽ học **cách tạo tệp APNG** với Aspose.Imaging, và cũng sẽ khám phá các kỹ thuật liên quan như **đặt số vòng lặp GIF**, **chuyển đổi TIFF sang APNG**, và **tạo GIF động trong .NET**. Mỗi tutorial dưới đây sẽ dẫn bạn qua một kịch bản thực tế với mã C# sẵn sàng chạy, để bạn có thể bắt đầu xây dựng đồ họa hấp dẫn ngay lập tức.
@@ -86,11 +81,3 @@ A: Giấy phép thương mại đầy đủ loại bỏ các hạn chế đánh 
 **Cập nhật lần cuối:** 2026-02-06  
 **Đã kiểm tra với:** Aspose.Imaging 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

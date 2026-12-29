@@ -69,10 +69,6 @@ url: /hu/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java képek betöltése az Aspose.Imaging segítségével – haladó útmutató
 
 ## Bevezetés
@@ -252,11 +248,3 @@ A: Az image stream‑ek bezárásának elhagyása, a formátum‑specifikus saj�
 - [Hatékony képfeldolgozás Java-ban az Aspose.Imaging segítségével: betöltés, szűrés, mentés](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)  
 - [Java képek optimalizálása az Aspose.Imaging segítségével: betöltés, átméretezés, gyorsítótárazás, mentés](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)  
 - [Haladó képműveletek Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

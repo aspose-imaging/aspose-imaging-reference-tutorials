@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java による画像の読み込みと回転の実装: 開発者ガイド
 
 ## 導入
@@ -196,11 +191,3 @@ Aspose.Imaging for Java を使った画像の読み込みと回転の基本を�
 - **サポート：** コミュニティに参加して助けを得ましょう [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このガイドに従うことで、Aspose.ImagingをJavaプロジェクトに効果的に組み込み、画像の読み込みと回転を簡単に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

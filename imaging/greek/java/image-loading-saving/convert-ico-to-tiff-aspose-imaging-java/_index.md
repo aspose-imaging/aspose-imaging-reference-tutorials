@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε μια εικόνα ICO και να την αποθηκεύσετε ως TIFF χρησιμοποιώντας το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ license.setLicense("path/to/your/license/file.lic");
 - [Φόρουμ Υποστήριξης και Κοινότητας](https://forum.aspose.com/c/imaging/14)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να χειρίζεστε αποτελεσματικά τις μετατροπές μορφής εικόνας χρησιμοποιώντας το Aspose.Imaging Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

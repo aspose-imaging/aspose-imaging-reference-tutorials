@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # शीर्षक: Aspose.Imaging Java के साथ आर्क्स का मास्टर आरेखण
 
 ## परिचय
@@ -185,11 +180,3 @@ The `BmpOptions` क्लास आपकी BMP छवि निर्मा�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 अधिक विस्तृत जानकारी और सहायता के लिए इन संसाधनों में गोता लगाने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

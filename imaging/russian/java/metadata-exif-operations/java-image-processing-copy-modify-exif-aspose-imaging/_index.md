@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений Java: копирование и изменение данных EXIF с помощью Aspose.Imaging
 
 ## Введение
@@ -208,11 +203,3 @@ try (Image image = Image.load(workFile)) {
 - **Бесплатная пробная версия и временная лицензия**: [Начните работу с Aspose](https://releases.aspose.com/imaging/java/)
 
 Начните свой путь к освоению обработки изображений Java с Aspose.Imaging уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tytuł: Opanowanie Aspose.Imaging Java: ładowanie i rysowanie obrazów rastrowych w WMF
 
 ## Wstęp
@@ -162,11 +157,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak ładować i rysować obrazy rastr
 - **Forum wsparcia:** https://forum.aspose.com/c/imaging/14
 
 Wykorzystując Aspose.Imaging dla Java, możesz ulepszyć swoje aplikacje dzięki zaawansowanym możliwościom przetwarzania obrazu. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

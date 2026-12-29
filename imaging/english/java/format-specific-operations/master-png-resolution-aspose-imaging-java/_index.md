@@ -81,10 +81,6 @@ url: /java/format-specific-operations/master-png-resolution-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set PNG resolution in Java with Aspose.Imaging
 
 ## Introduction
@@ -310,11 +306,3 @@ A: The library is thread‑safe; you can process dozens concurrently, limited on
 - [Master PNG Opacity in Java with Aspose.Imaging Library](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java image resolution – Master Image Resolution Alignment with Aspose.Imaging for Java](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Master Image Loading in Java with Aspose.Imaging: Step‑By‑Step Guide](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

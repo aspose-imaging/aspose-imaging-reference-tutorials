@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحميل الصور وإرسالها باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -170,11 +165,3 @@ RasterImage rasterImage = (RasterImage) image;
 - **يدعم**:احصل على المساعدة من خلال [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14).
 
 باستخدام Aspose.Imaging لجافا، ستتمكن من التعامل مع مهام معالجة الصور المعقدة بسهولة وكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

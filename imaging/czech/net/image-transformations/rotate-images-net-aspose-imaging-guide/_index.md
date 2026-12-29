@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otáčení obrázků v .NET pomocí Aspose.Imaging: Komplexní průvodce
 
 ## Zavedení
@@ -159,11 +154,3 @@ Pro další čtení a pomoc:
 - **Podpora**Navštivte [Fórum Aspose](https://forum.aspose.com/c/imaging/14) pro pomoc a diskuze v komunitě.
 
 Zvládnutím těchto technik budete dobře vybaveni k tomu, abyste s jistotou zvládli širokou škálu úkolů zpracování obrazu. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

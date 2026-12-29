@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 EMF 이미지 로드 및 자르기: 포괄적인 가이드
 
 ## 소개
@@ -189,11 +184,3 @@ Aspose.Imaging을 사용할 때:
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 종합 가이드는 EMF 이미지 처리 기능을 .NET 애플리케이션에 효과적으로 통합하는 데 필요한 지식과 기술을 제공하도록 설계되었습니다. Aspose.Imaging을 사용하여 개발 툴킷을 확장하고 프로젝트의 기능을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

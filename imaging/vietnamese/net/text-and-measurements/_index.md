@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về Văn bản và Đo lường với Aspose.Imaging .NET
-
 
 Bạn có thấy hứng thú với ý tưởng đo lường chính xác văn bản trong hình ảnh không? Vâng, bạn đã đến đúng nơi rồi! Trong bài viết này, chúng ta sẽ đi sâu vào thế giới đo lường văn bản bằng Aspose.Imaging cho .NET. Chúng ta sẽ khám phá thư viện .NET mạnh mẽ này, cung cấp khả năng đo lường văn bản chính xác và hiệu quả. Khi bạn đọc xong, bạn sẽ trở thành chuyên gia đo lường văn bản.
 
@@ -36,11 +29,3 @@ Bài viết này là hướng dẫn của bạn để thành thạo việc đo l
 ## Hướng dẫn về Văn bản và Đo lường
 ### [Đo văn bản trong Aspose.Imaging cho .NET](./measure-text/)
 Đo văn bản trong hình ảnh bằng Aspose.Imaging cho .NET. Một thư viện .NET mạnh mẽ. Đo văn bản chính xác và hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

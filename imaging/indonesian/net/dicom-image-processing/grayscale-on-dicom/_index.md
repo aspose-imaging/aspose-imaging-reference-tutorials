@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar DICOM Skala Abu-abu dengan Aspose.Imaging untuk .NET
 
 Jika Anda bekerja dengan data pencitraan medis dalam format DICOM dan perlu melakukan transformasi skala abu-abu, Aspose.Imaging for .NET menawarkan solusi yang hebat. Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses penskalaan abu-abu gambar DICOM menggunakan Aspose.Imaging. Pustaka ini adalah alat serbaguna yang memungkinkan Anda bekerja dengan berbagai format gambar, termasuk DICOM, dalam lingkungan .NET. Mari kita mulai!
@@ -93,11 +87,3 @@ A4: Ya, Anda dapat mengakses [uji coba gratis Aspose.Imaging](https://releases.a
 ### Q5: Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Imaging?
 
 A5: Jika Anda memiliki pertanyaan atau memerlukan bantuan, Anda dapat mengunjungi [Forum Aspose.Imaging](https://forum.aspose.com/) untuk mencari bantuan dari komunitas atau menghubungi tim dukungan mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

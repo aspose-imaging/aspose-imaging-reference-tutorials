@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Spara rasterbilder som TIFF med Aspose.Imaging .NET med AdobeDeflate-komprimering
 
 ## Introduktion
@@ -171,11 +166,3 @@ Redo att implementera dessa tekniker? Försök att tillämpa dem i dina projekt 
 - **Gratis provperiod:** [Prova det nu](https://releases.aspose.com/imaging/net/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Ställ frågor](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

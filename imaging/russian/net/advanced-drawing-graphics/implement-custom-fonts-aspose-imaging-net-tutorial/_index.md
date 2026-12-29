@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация пользовательских шрифтов в изображениях с помощью Aspose.Imaging .NET
 ## Введение
 Улучшите свои приложения .NET, включив пользовательские шрифты в обработку изображений с помощью Aspose.Imaging для .NET. Это руководство содержит всеобъемлющее руководство по настройке и использованию источников пользовательских шрифтов для достижения богатой текстовой визуализации и отточенных визуальных результатов.
@@ -151,11 +146,3 @@ public static CustomFontData[] GetFontSource(params object[] args)
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Воспользуйтесь возможностями Aspose.Imaging для .NET и расширьте свои возможности обработки изображений уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

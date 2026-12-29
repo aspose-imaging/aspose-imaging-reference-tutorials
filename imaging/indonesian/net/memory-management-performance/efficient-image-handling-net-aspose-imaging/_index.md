@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penanganan Gambar yang Efisien di .NET Menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Untuk informasi dan bantuan lebih lanjut:
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap untuk menangani tugas pemrosesan gambar dalam aplikasi .NET Anda dengan percaya diri dan efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

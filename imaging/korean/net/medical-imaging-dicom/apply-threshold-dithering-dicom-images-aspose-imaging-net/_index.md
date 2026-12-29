@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 임계값 디더링을 적용하는 방법
 
 ## 소개
@@ -157,11 +152,3 @@ DICOM 이미지 처리 기술을 더욱 발전시킬 준비가 되셨나요? 지
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 포괄적인 가이드는 Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 임계값 디더링을 적용하는 데 필요한 모든 것을 제공하여 이미지 처리 역량을 향상시킵니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

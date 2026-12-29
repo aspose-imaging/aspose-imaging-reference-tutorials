@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukový program: Jak načíst a uložit soubory EMF jako BMP pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -175,11 +170,3 @@ A: Vždy testujte s různými velikostmi souborů, elegantně zpracovávejte vý
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto tutoriálu budete vybaveni k efektivní práci se soubory EMF a k využití výkonných funkcí Aspose.Imaging ve vašich projektech v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pemberian Tanda Air dan Perlindungan Gambar .NET untuk Aspose.Imaging
 
 Kuasai teknik perlindungan gambar dengan tutorial pemberian tanda air Aspose.Imaging kami untuk pengembang .NET. Panduan langkah demi langkah ini menunjukkan cara menambahkan tanda air teks dan gambar, menerapkan tanda air diagonal, membuat tanda tangan pelindung, dan menerapkan berbagai strategi pemberian tanda air. Setiap tutorial menyediakan contoh kode C# yang berfungsi untuk skenario perlindungan umum, membantu Anda membangun aplikasi yang dapat mengamankan dan memberi merek pada konten gambar secara efektif sambil mempertahankan kualitas visual.
@@ -36,11 +31,3 @@ Pelajari cara melindungi gambar Anda dengan tanda air teks yang diputar mengguna
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

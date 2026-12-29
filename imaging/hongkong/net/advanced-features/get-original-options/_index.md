@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Imaging for .NET 取得原始影像選項的指南
 
 如果您是 .NET 開發人員，希望提升影像處理能力，Aspose.Imaging for .NET 是您的理想選擇。這個強大的庫提供了豐富的功能，而要充分發揮其潛力，第一步就是了解如何獲取圖像的原始選項。在本逐步指南中，我們將引導您完成在 Aspose.Imaging for .NET 中取得原始選項的過程，並將其分解為簡單易懂的步驟。
@@ -121,11 +115,3 @@ A4：如果您需要臨時許可證用於評估或測試目的，您可以從 [�
 ### 問題5：Aspose.Imaging for .NET 是否適合初學者和有經驗的開發人員？
 
 答5：是的，Aspose.Imaging for .NET 旨在滿足初學者和經驗豐富的開發人員的需求。其用戶友好的 API 和豐富的文件使所有技能水平的開發人員都能輕鬆上手。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

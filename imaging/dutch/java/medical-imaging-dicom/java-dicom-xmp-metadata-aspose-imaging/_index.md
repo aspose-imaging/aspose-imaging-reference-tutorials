@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM-beeldmanipulatie in Java onder de knie krijgen: XMP-metadata toevoegen en beheren met Aspose.Imaging
 
 In de huidige digitale zorgomgeving is efficiënt beheer van medische beelden cruciaal. Het verwerken van DICOM-bestanden (Digital Imaging and Communications in Medicine) wordt nog complexer wanneer u aangepaste metadata moet toevoegen voor beter gegevensbeheer. Deze tutorial onderzoekt hoe u DICOM-beelden kunt laden, wijzigen en opslaan met Aspose.Imaging voor Java. U leert hoe u XMP-metadata naadloos kunt integreren in uw DICOM-workflow.
@@ -231,11 +226,3 @@ In deze tutorial hebt u geleerd hoe u DICOM-afbeeldingen kunt laden, wijzigen en
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Integreer vandaag nog deze krachtige beeldverwerkingsmogelijkheden in uw Java-applicaties en verbeter de manier waarop u DICOM-afbeeldingen verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

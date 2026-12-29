@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanarak AdobeDeflate Sıkıştırması ile TIFF Görüntüsü Nasıl Oluşturulur
 
 ## giriiş
@@ -180,11 +175,3 @@ Bu kaynaklarla Aspose.Imaging hakkında daha fazla bilgi edinin:
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, Aspose.Imaging for .NET kullanarak AdobeDeflate sıkıştırmasıyla TIFF görüntüleri oluşturmak ve yönetmek için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

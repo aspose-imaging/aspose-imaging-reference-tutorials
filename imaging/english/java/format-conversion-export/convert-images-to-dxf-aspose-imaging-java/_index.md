@@ -12,11 +12,6 @@ keywords:
 - Aspose.Imaging for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Convert Image to DXF Using Aspose.Imaging for Java
 
 ## Introduction
@@ -216,10 +211,3 @@ Start implementing these steps today and unlock the full potential of image‑to
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

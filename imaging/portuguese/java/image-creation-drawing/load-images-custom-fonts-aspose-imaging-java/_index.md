@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar imagens com fontes personalizadas usando Aspose.Imaging Java
 
 ## Introdução
@@ -196,11 +191,3 @@ Os próximos passos podem incluir explorar recursos mais avançados do Aspose.Im
 - [Teste gratuito e licença temporária](https://releases.aspose.com/imaging/java/)
 
 Esperamos que este guia tenha sido informativo e útil. Caso tenha mais alguma dúvida, entre em contato com o [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14). Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guia completo de processamento de imagens .NET com Aspose.Imaging
 
 ## Potencialize seus aplicativos .NET com processamento de imagens profissional
@@ -196,11 +190,3 @@ Transforme imagens entre vários formatos perfeitamente com o Aspose.Imaging par
 
 ### [Gerenciamento de memória e desempenho](./memory-management-performance/)
 Crie aplicações de processamento de imagens de alto desempenho com Aspose.Imaging para .NET. Aprenda técnicas eficientes de gerenciamento de memória, otimização de cache e monitoramento de desempenho.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

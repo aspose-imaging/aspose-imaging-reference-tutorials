@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging का उपयोग करके DjVu छवियों को PDF में कैसे परिवर्तित करें
 
 ## परिचय
@@ -209,11 +204,3 @@ Aspose.Imaging के दस्तावेज़ों में अतिर�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 अपने जावा प्रोजेक्ट्स में Aspose.Imaging को लागू करते समय अतिरिक्त मार्गदर्शन और सहायता के लिए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

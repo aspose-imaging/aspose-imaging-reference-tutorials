@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उन्नत ड्राइंग
-
 
 यदि आप कभी भी Aspose.Imaging for .NET का उपयोग करके उन्नत ड्राइंग और छवि हेरफेर की आकर्षक दुनिया में जाना चाहते हैं, तो आप सही जगह पर हैं। यह लेख आपको आश्चर्यजनक ग्राफ़िक्स बनाने के लिए Aspose.Imaging की शक्ति का उपयोग करने के बारे में विस्तार से बताएगा, चाहे आप एक अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों।
 
@@ -46,11 +39,3 @@
 Aspose.Imaging for .NET के साथ छवि निर्माण और हेरफेर का अन्वेषण करें। C# में आसानी से चित्र बनाना और संपादित करना सीखें।
 ### [.NET के लिए Aspose.Imaging में GraphicsPath का उपयोग करके आरेख बनाएं](./draw-using-graphicspath/)
 Aspose.Imaging के साथ .NET में शानदार ग्राफ़िक्स बनाएँ। चरण-दर-चरण ट्यूटोरियल देखें और इमेज प्रोसेसिंग की शक्ति को अनलॉक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

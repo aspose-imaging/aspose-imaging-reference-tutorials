@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn điều chỉnh màu sắc và độ sáng .NET với Aspose.Imaging
 
 Khám phá cách nâng cao chất lượng hình ảnh thông qua việc điều chỉnh màu sắc và độ sáng bằng cách sử dụng hướng dẫn toàn diện về Aspose.Imaging .NET của chúng tôi. Các hướng dẫn từng bước này sẽ hướng dẫn bạn cách điều chỉnh độ sáng, độ tương phản và giá trị gamma, triển khai các hiệu chỉnh tự động và tinh chỉnh các thuộc tính màu theo chương trình. Mỗi hướng dẫn cung cấp các ví dụ mã C# thực tế cho các tình huống nâng cao phổ biến, giúp bạn xây dựng các ứng dụng hiệu quả hơn có thể cải thiện chất lượng hình ảnh và tính hấp dẫn trực quan.
@@ -39,11 +34,3 @@ Tìm hiểu cách tải, lưu trữ hình ảnh và điều chỉnh cài đặt 
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace Wienerova filtru pohybu s Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -180,11 +175,3 @@ A: Zkontrolujte [Dokumentace k Aspose.Imaging](https://reference.aspose.com/imag
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tato komplexní příručka by vám měla pomoci efektivně aplikovat Wienerův filtr Motion a vylepšit vaše projekty zpracování obrazu v Javě pomocí Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

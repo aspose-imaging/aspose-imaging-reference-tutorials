@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 加载和保存增强型图元文件 (EMF)
 
 ## 介绍
@@ -199,11 +194,3 @@ EMF 为矢量图形提供了可扩展性和高质量，使其成为可打印文�
 - **支持**加入讨论 [Aspose 论坛](https://forum。aspose.com/c/imaging/10).
 
 有了这些资源，您就可以更好地利用 Aspose.Imaging for Java 进行图像处理。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

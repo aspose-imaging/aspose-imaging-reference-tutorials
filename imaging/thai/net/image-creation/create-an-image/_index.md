@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างภาพด้วย Aspose.Imaging สำหรับ .NET
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างและปรับแต่งรูปภาพเป็นข้อกำหนดทั่วไปสำหรับแอปพลิเคชันต่างๆ Aspose.Imaging สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่จะช่วยให้คุณทำงานนี้ได้อย่างราบรื่น ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการสร้างรูปภาพโดยใช้ Aspose.Imaging สำหรับ .NET ก่อนที่เราจะเจาะลึกขั้นตอนต่างๆ เรามาตรวจสอบก่อนว่าคุณได้เตรียมสิ่งที่จำเป็นทั้งหมดไว้แล้ว
@@ -32,7 +26,6 @@
 ## นำเข้าเนมสเปซ
 
 ขั้นแรก คุณต้องนำเข้าเนมสเปซที่จำเป็นสำหรับการใช้งาน Aspose.Imaging เพิ่มเนมสเปซต่อไปนี้ที่ด้านบนของไฟล์ C# ของคุณ:
-
 
 ```csharp
 using Aspose.Imaging;
@@ -108,11 +101,3 @@ A4: ใช่ คุณสามารถดาวน์โหลดเวอร
 ### คำถามที่ 5: มีตัวเลือกการสนับสนุนอะไรบ้างสำหรับ Aspose.Imaging สำหรับ .NET?
 
 A5: คุณสามารถหาการสนับสนุนและรับคำตอบสำหรับคำถามของคุณได้ในฟอรัมชุมชน Aspose [ที่นี่](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

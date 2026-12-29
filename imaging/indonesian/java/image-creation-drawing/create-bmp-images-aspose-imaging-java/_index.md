@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Gambar BMP Menggunakan Aspose.Imaging Java: Tutorial Langkah demi Langkah
 
 ## Perkenalan
@@ -181,11 +176,3 @@ A5: Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untu
 - **Lisensi Sementara:** Minta satu melalui [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk membuat dan mengelola gambar BMP di aplikasi Java Anda menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

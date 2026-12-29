@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regolazione della gamma delle immagini DICOM con Aspose.Imaging per .NET
 
 Quando si lavora con immagini mediche, spesso sono necessarie regolazioni precise per migliorarne la qualità e la nitidezza. Aspose.Imaging per .NET è una potente libreria che consente di manipolare vari formati di immagine, incluso DICOM (Digital Imaging and Communications in Medicine). In questa guida passo passo, vi guideremo attraverso il processo di regolazione del gamma di un'immagine DICOM utilizzando Aspose.Imaging per .NET.
@@ -106,11 +100,3 @@ A4: Aspose.Imaging per .NET offre un'ampia gamma di funzionalità, tra cui il ri
 ### D5: Come posso ottenere supporto tecnico per Aspose.Imaging per .NET?
 
 A5: Per assistenza tecnica e supporto della comunità, puoi visitare il sito [Forum di Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

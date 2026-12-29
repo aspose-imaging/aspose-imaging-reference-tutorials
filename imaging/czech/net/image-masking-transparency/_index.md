@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro maskování a průhlednost obrázků v .NET pro Aspose.Imaging
 
 Naše tutoriály o maskování a průhlednosti obrázků vám ukážou, jak implementovat pokročilé techniky výběru a maskování pomocí Aspose.Imaging v .NET. Tyto praktické průvodce demonstrují, jak vytvářet automatické a manuální masky, implementovat nástroje pro výběr Magická hůlka, pracovat s alfa kanály a aplikovat efekty průhlednosti. Každý tutoriál obsahuje podrobné příklady kódu C# pro běžné scénáře maskování, které vám pomohou vytvářet sofistikované aplikace pro úpravu obrázků s profesionálními možnostmi výběru.
@@ -45,11 +40,3 @@ Naučte se, jak nastavit průhlednost v rastrových obrázcích pomocí Aspose.I
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /hi/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose Imaging लाइसेंस का उपयोग करके एनिमेटेड PNG बनाएं
 
 ## परिचय
@@ -245,12 +241,3 @@ Aspose.Imaging को Swing, JavaFX, या Spring Boot जैसी लाइ�
 - [Aspose.Imaging Java के साथ एनिमेटेड GIF बनाना: फ्रेम और लूप कंट्रोल](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Aspose.Imaging for Java के साथ मल्टी‑पेज TIFF बनाना – एक पूर्ण गाइड](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [जावा में Aspose.Imaging का उपयोग करके मल्टी‑फ़्रेम TIFF प्रोसेस करना](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

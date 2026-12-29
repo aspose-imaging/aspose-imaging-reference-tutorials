@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para conversão DICOM com opções de compactação usando Aspose.Imaging .NET
 
 ## Introdução
@@ -208,11 +203,3 @@ Os próximos passos podem incluir explorar recursos avançados do Aspose.Imaging
 ## Seção de perguntas frequentes
 1. **Posso usar o Aspose.Imaging gratuitamente?**
    - Sim, você pode começar com um [teste gratuito](https://purchase.aspose.com/temporary-license/), que permite avaliar os recursos antes de comprar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

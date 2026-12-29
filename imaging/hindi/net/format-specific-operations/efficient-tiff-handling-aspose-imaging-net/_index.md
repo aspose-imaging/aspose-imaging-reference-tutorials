@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging के साथ TIFF इमेज हैंडलिंग में महारत हासिल करना
 
 ## परिचय
@@ -196,11 +191,3 @@ image.Save(outputPath, new TiffOptions(TiffExpectedFormat.Default));
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 आज ही .NET में Aspose.Imaging के साथ TIFF हैंडलिंग को अनुकूलित करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

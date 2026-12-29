@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 画像強調のマスター: Aspose.Imaging Java を使用して画像のヒストグラムを読み込み、正規化する
 
 ## 導入
@@ -187,11 +182,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **サポート**： [フォーラムに参加する](https://forum.aspose.com/c/imaging/14)
 
 これらのガイドラインに従うことで、Aspose.Imaging Javaのヒストグラム正規化機能を使って画像を適切に加工できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

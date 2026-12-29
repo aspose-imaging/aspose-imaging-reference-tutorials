@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM-afbeeldingen naar grijstinten transformeren met Aspose.Imaging Java
 
 ## Invoering
@@ -157,11 +152,3 @@ Voor meer informatie en ondersteuning:
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/imaging/14)
 
 Ga op reis met Aspose.Imaging Java en ontdek de enorme mogelijkheden van beeldverwerking in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

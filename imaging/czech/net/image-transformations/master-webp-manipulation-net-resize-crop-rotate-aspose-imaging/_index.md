@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky WebP v .NET: Změna velikosti, oříznutí a otáčení pomocí Aspose.Imaging
 
 ## Zavedení
@@ -219,11 +214,3 @@ Implementujte tato řešení ve svých projektech ještě dnes!
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se s jistotou na cestu manipulace s obrázky s Aspose.Imaging pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

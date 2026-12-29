@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Descubra la magia de la transformación de imágenes con Aspose.Imaging .NET
-
 
 ¿Listo para adentrarse en el mundo de la transformación de imágenes? Aspose.Imaging para .NET facilita la manipulación fluida y eficiente de imágenes DICOM, ideal para aplicaciones médicas y más. En este completo tutorial, le guiaremos a través de dos técnicas esenciales de transformación de imágenes: voltear y rotar imágenes DICOM. 
 
@@ -45,11 +38,3 @@ Explora la rotación de imágenes DICOM con Aspose.Imaging para .NET. Guía paso
 ## Conclusión
 
 Aspose.Imaging para .NET te permite dominar el arte de la transformación de imágenes, convirtiéndolo en una herramienta invaluable tanto para profesionales médicos como para desarrolladores. Ya sea que necesites voltear o rotar imágenes DICOM, este tutorial te ofrece una introducción fluida al mundo de la manipulación de imágenes. Optimiza tus aplicaciones médicas y el procesamiento de imágenes con Aspose.Imaging para .NET hoy mismo. ¡Descubre la magia de la transformación de imágenes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

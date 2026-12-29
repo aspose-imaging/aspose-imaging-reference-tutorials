@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Kütüphanesi ile Java'da Görüntü İşlemede Ustalaşma
 
 ## giriiş
@@ -267,11 +262,3 @@ Daha fazla kaynak ve destek seçeneğini şu adreste keşfedin:
 - **Destek:** https://forum.aspose.com/c/görüntüleme/10
 
 Aspose.Imaging'in güçlü özelliklerini kullanarak Java görüntü işleme becerilerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /es/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una imagen TIFF multipágina usando Aspose.Imaging para Java
 
 ## Introducción
@@ -309,13 +305,6 @@ Al aprovechar estos recursos, puede profundizar su comprensión de Aspose.Imagin
 **Probado con:** Aspose.Imaging for Java 25.5  
 **Autor:** Aspose
 
-
-
-
-
-
-
-
 ```java
 // Example: load and save a TIFF
 Image img = Image.load("input.png");
@@ -327,11 +316,3 @@ img.save("output.tiff");
 - [Cargar imágenes TIFF en Java con Aspose.Imaging: Guía completa](/imaging/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/)
 - [procesar TIFF de varios fotogramas en Java usando Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [Convertir TIFF de varios fotogramas a JPEG con Aspose.Imaging para Java - Guía completa](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung meistern mit Aspose.Imaging Java: WMF laden und in PNG konvertieren
 
 ## Einführung
@@ -192,11 +187,3 @@ A5: Nutzen Sie die verschiedenen von Aspose.Imaging bereitgestellten Methoden, u
 - **Unterstützung**: Bei Fragen oder für Hilfe besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/imaging/14).
 
 Begeben Sie sich noch heute auf Ihre Reise in die Bildverarbeitung und schöpfen Sie das volle Potenzial von Aspose.Imaging in Java aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

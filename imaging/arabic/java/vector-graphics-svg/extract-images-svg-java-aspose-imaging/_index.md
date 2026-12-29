@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخراج الصور من ملفات SVG في Java باستخدام Aspose.Imaging
 
 هل تبحث عن إدارة واستخراج الصور المضمنة بكفاءة داخل ملفات SVG باستخدام جافا؟ سيرشدك هذا الدليل إلى كيفية الاستفادة من قوة Aspose.Imaging for Java، وهي مكتبة قوية مصممة خصيصًا لمهام معالجة الصور. باتباع هذا البرنامج التعليمي الشامل، ستتعلم كيفية تحميل ملف SVG بسلاسة، واستخراج صوره النقطية المضمنة، وحفظها بشكل فردي، وتنظيف الملفات المؤقتة لاحقًا.
@@ -253,11 +248,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 نفّذ هذه الميزات في مشاريع جافا الخاصة بك لاكتشاف إمكانيات جديدة وتبسيط سير عمل معالجة الصور باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

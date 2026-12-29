@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy paměti JPEG2000 s Aspose.Imaging v Javě
 
 ## Zavedení
@@ -206,11 +201,3 @@ A5: Navštivte [Dokumentace Aspose](https://reference.aspose.com/imaging/java/) 
 - **Podpora**https://forum.aspose.com/c/imaging/14
 
 Prozkoumejte tyto zdroje a prohloubete své znalosti a aplikaci Aspose.Imaging v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

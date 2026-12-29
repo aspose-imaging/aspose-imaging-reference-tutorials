@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java elsajátítása: WMF képek betöltése és konvertálása
 
 Grafikák vagy régebbi dokumentumok kezelésekor a Windows Metafile (WMF) formátumok kezelése kihívást jelenthet. Ez az oktatóanyag végigvezeti Önt a WMF képek PNG formátumba való betöltésének és konvertálásának folyamatán az Aspose.Imaging for Java használatával, leegyszerűsítve a munkafolyamatot és javítva a dokumentumok kompatibilitását.
@@ -211,11 +206,3 @@ Készen állsz a megoldások bevezetésére? Merülj el magabiztosan a fejlett k
 - **Vásárlás és próbaverzió:** Fedezze fel a licencelési lehetőségeket a weboldalukon [Vásárlási oldal](https://purchase.aspose.com/buy) vagy kezdje el egy ingyenes próbaverzióval a következő címen: [Ingyenes próbaoldal](https://releases.aspose.com/imaging/java/)Ideiglenes engedélyekért látogassa meg a következőt: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 
 Most, hogy minden szükséges információval és eszközzel rendelkezel, próbáld meg WMF-fájljaidat PNG-vé konvertálni az Aspose.Imaging for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

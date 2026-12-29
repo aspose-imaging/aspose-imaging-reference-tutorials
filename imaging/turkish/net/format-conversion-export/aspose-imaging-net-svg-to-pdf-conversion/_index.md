@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak Verimli SVG'den PDF'ye Dönüştürme
 
 ## giriiş
@@ -235,11 +230,3 @@ public class SvgCallbackFontTest : SvgResourceKeeperCallback
 ### Performansı Optimize Etmeye Yönelik İpuçları
 - Akışları kullandıktan hemen sonra atmak gibi etkili dosya işleme uygulamalarını kullanın.
 - İşlem tamamlandıktan sonra kullanılmayan nesneleri ve dizinleri temizleyerek bellek kullanımını en aza indirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

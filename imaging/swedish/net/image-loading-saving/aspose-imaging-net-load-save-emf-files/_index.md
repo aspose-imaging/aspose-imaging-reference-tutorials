@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Hur man enkelt laddar och sparar EMF-filer
 
 ## Introduktion
@@ -155,11 +150,3 @@ Redo att börja implementera den här lösningen i dina projekt? Dyk ner i Aspos
 - **Supportforum:** [Aspose-gemenskapen](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din resa med Aspose.Imaging för .NET idag och höj din applikations bildbehandlingskapacitet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Images DICOM en niveaux de gris avec Aspose.Imaging pour .NET
 
 Si vous travaillez avec des données d'imagerie médicale au format DICOM et devez effectuer des transformations en niveaux de gris, Aspose.Imaging pour .NET offre une solution performante. Dans ce tutoriel, nous vous guiderons pas à pas dans la mise en niveaux de gris d'une image DICOM avec Aspose.Imaging. Cette bibliothèque est un outil polyvalent qui vous permet de travailler avec différents formats d'image, dont DICOM, dans un environnement .NET. C'est parti !
@@ -93,11 +87,3 @@ A4 : Oui, vous pouvez accéder à un [essai gratuit d'Aspose.Imaging](https://re
 ### Q5 : Comment puis-je obtenir de l'aide pour Aspose.Imaging ?
 
 A5 : Si vous avez des questions ou avez besoin d'aide, vous pouvez visiter le [Forum Aspose.Imaging](https://forum.aspose.com/) pour demander de l'aide à la communauté ou contacter leur équipe d'assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

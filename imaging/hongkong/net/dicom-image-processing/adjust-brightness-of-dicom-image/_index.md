@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 調整 DICOM 影像亮度
 
 在醫學影像領域，處理 DICOM（醫學數位成像和通訊）文件至關重要。這些文件包含重要的醫療數據，有時需要對其中的影像進行調整，例如更改其亮度。在本逐步指南中，我們將向您展示如何使用 Aspose.Imaging for .NET 調整 DICOM 影像的亮度。
@@ -103,11 +97,3 @@ A4：您可以獲得支持並與 Aspose.Imaging 社群聯繫 [Aspose 論壇](htt
 ### 問題5：Aspose.Imaging 還提供哪些其他影像處理功能？
 
 A5：Aspose.Imaging 提供了廣泛的影像處理功能，包括調整大小、裁剪、旋轉和各種過濾選項，使其成為處理醫學影像的綜合解決方案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

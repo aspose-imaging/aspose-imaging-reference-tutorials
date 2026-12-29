@@ -13,11 +13,6 @@ url: /th/java/color-brightness-adjustments/master-image-processing-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการประมวลผลภาพ: การโหลดและตั้งค่า ICC Profiles ด้วย Aspose.Imaging Java
 
 ## Introduction
@@ -211,14 +206,6 @@ A: ไม่ได้—ภาพควรมีโปรไฟล์เดี�
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 สำรวจแหล่งข้อมูลเหล่านี้เพื่อเพิ่มพูนความเข้าใจและขยายชุดเครื่องมือการประมวลผลภาพของคุณด้วย Aspose.Imaging for Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

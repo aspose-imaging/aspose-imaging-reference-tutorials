@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menggambar Gambar Raster ke Kanvas SVG menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Dalam tutorial ini, kami mengeksplorasi cara memuat dan menggambar gambar raster
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda sekarang akan diperlengkapi dengan baik untuk mengintegrasikan gambar raster ke kanvas SVG menggunakan Aspose.Imaging untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

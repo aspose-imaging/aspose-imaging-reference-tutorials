@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar di .NET: Menggunakan Aspose.Imaging untuk File BMP
 
 ## Perkenalan
@@ -230,11 +225,3 @@ Jelajahi fitur tambahan Aspose.Imaging atau integrasikan dengan pustaka lain unt
    - Aspose.Imaging mendukung banyak format; lihat [Dokumentasi Aspose](https://reference.aspose.com/imaging/net/) untuk metode tertentu.
 4. **Apakah kompresi RLE4 cocok untuk gambar beresolusi tinggi?**  
    - Paling cocok untuk gambar dengan palet warna terbatas, seperti ikon atau diagram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

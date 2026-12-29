@@ -8,11 +8,6 @@ url: /hi/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के लिए .NET इमेज कंप्रेशन और ऑप्टिमाइज़ेशन ट्यूटोरियल्स
 
 इमेजों को ऑप्टिमाइज़ करना तेज़‑लोडिंग वेब पेजों, कम स्टोरेज लागत और सुगम उपयोगकर्ता अनुभव के लिए आवश्यक है। इस हब में आप **कस्टम GIF पैलेट बनाएँगे**, लॉसलेस और लॉसी कंप्रेशन विधियों का अन्वेषण करेंगे, और विभिन्न फॉर्मैट्स के लिए प्रदर्शन‑बढ़ाने वाले ट्रिक्स खोजेंगे—सब कुछ शक्तिशाली Aspose.Imaging लाइब्रेरी for .NET का उपयोग करके।
@@ -72,11 +67,3 @@ Aspose.Imaging लाइब्रेरी in .NET की शक्ति का
 - [Aspose.Imaging फ़ोरम](https://forum.aspose.com/c/imaging)
 - [नि:शुल्क समर्थन](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

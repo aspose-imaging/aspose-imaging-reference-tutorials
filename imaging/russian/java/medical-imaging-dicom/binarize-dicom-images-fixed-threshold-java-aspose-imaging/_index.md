@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как выполнить бинаризацию с фиксированным порогом на изображениях DICOM с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -174,11 +169,3 @@ image.save(outputFile, new BmpOptions());
 - **Бесплатная пробная версия и временная лицензия**: Попробуйте, прежде чем купить в [Релизы](https://releases.aspose.com/imaging/java/) или получите временную лицензию от [Временные лицензии](https://purchase.aspose.com/temporary-license/).
 
 Следуя этому руководству, вы теперь должны быть готовы эффективно реализовать фиксированную пороговую бинаризацию на изображениях DICOM с помощью Aspose.Imaging для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

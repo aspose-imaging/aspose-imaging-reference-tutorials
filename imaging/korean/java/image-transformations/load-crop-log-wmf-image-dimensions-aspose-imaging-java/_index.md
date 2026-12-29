@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 WMF 이미지의 크기를 로드, 자르기 및 기록하는 방법
 
 ## 소개
@@ -171,11 +166,3 @@ WMF 이미지의 크기를 로드, 자르기, 기록하는 기능은 여러 가�
 - 지원 포럼: [Aspose.Imaging 커뮤니티 지원](https://forum.aspose.com/c/imaging/14)
 
 이제 도구와 지식이 갖춰졌으니, 다음 프로젝트에서 이 솔루션을 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ tags:
 title: Průvodce zpracováním obrazu Aspose.Imaging pro .NET a Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Průvodce zpracováním obrazu Aspose.Imaging pro .NET a Java
 
 Aspose.Imaging image processing vám umožňuje pracovat s **více než 120 formáty obrázků**, aplikovat sofistikované filtry a spouštět vysoce výkonné dávkové úlohy na platformách .NET i Java. Ať už vytváříte prohlížeč lékařských snímků, službu miniatur pro e‑commerce nebo systém správy dokumentů, který extrahuje grafiku, tento průvodce vám ukáže, jak z knihovny vytěžit maximum.
@@ -92,9 +88,8 @@ Přidejte Maven závislost nebo stáhněte JAR, umístěte licenční soubor na 
 
 ## Tutoriály Aspose.Imaging pro .NET
 
-{{% alert color="primary" %}}
-Objevte, jak Aspose.Imaging pro .NET může transformovat vaše možnosti zpracování obrazu. Naše tutoriály pokrývají vše od základní manipulace s obrázky po pokročilé programování grafiky, lékařské zobrazování (DICOM) a vysoce výkonné dávkové zpracování. Naučte se implementovat sofistikované filtry, pracovat s vektorovou grafikou, optimalizovat využití paměti a vytvářet profesionální aplikace pro úpravu obrázků.
-{{% /alert %}}
+> [!NOTE]
+> Objevte, jak Aspose.Imaging pro .NET může transformovat vaše možnosti zpracování obrazu. Naše tutoriály pokrývají vše od základní manipulace s obrázky po pokročilé programování grafiky, lékařské zobrazování (DICOM) a vysoce výkonné dávkové zpracování. Naučte se implementovat sofistikované filtry, pracovat s vektorovou grafikou, optimalizovat využití paměti a vytvářet profesionální aplikace pro úpravu obrázků.
 
 ### Základní tutoriály zpracování obrazu v .NET
 - [Začínáme](https://example.com/imaging/english/net/getting-started/) - Instalace, licencování a první operace s obrázkem  
@@ -128,9 +123,8 @@ Objevte, jak Aspose.Imaging pro .NET může transformovat vaše možnosti zpraco
 
 ## Tutoriály Aspose.Imaging pro Javu
 
-{{% alert color="primary" %}}
-Aspose.Imaging pro Javu umožňuje vývojářům implementovat robustní řešení zpracování obrazu napříč podnikovými aplikacemi. Naše komplexní Java tutoriály ukazují, jak zvládnout složité úlohy manipulace s obrázky, od základní konverze formátů po pokročilé pracovní postupy lékařského zobrazování. Ovládněte profesionální techniky pro vylepšení obrazu, filtrování, kompresi a dávkové zpracování při zachování optimálního výkonu ve vícevláknových prostředích.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Imaging pro Javu umožňuje vývojářům implementovat robustní řešení zpracování obrazu napříč podnikovými aplikacemi. Naše komplexní Java tutoriály ukazují, jak zvládnout složité úlohy manipulace s obrázky, od základní konverze formátů po pokročilé pracovní postupy lékařského zobrazování. Ovládněte profesionální techniky pro vylepšení obrazu, filtrování, kompresi a dávkové zpracování při zachování optimálního výkonu ve vícevláknových prostředích.
 
 ### Základní tutoriály zpracování obrazu v Javě
 - [Začínáme](https://example.com/imaging/english/java/getting-started/) - Rychlé nastavení a konfigurace pro vývojáře Java  
@@ -210,9 +204,3 @@ A: Každý tutoriál v sekci „Dávkové zpracování a vícevláknové“ obsa
 **Poslední aktualizace:** 2026-10-24  
 **Testováno s:** Aspose.Imaging 24.12 for .NET & Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

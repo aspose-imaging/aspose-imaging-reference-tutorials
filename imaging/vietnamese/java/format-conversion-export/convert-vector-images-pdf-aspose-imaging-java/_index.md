@@ -61,11 +61,6 @@ url: /vi/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Chuyển Đổi Hình Vector Sang PDF Sử Dụng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -308,12 +303,3 @@ A: Xử lý từng trang riêng lẻ, giải phóng nhanh các đối tượng `
 - [Chuyển Đổi Hình Vector Sang PDF với Aspose.Imaging cho Java: Hướng Dẫn Toàn Diện](/imaging/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-java/)
 - [Tối Ưu Hóa Raster Hoá Trang với Aspose.Imaging trong Java: Hướng Dẫn Đồ Họa Vector](/imaging/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/)
 - [Chuyển Đổi Hình Raster Sang PDF với Aspose.Imaging cho Java](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

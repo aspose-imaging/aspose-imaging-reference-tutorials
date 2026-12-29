@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: CAD'yi PSD'ye Dönüştürme Kılavuzu
 
 ## giriiş
@@ -176,11 +171,3 @@ Bu kılavuzla, Aspose.Imaging for .NET kullanarak CAD dosyalarını yükleme ve 
 - **Satın Al ve Ücretsiz Deneme**Deneme sürümlerine erişin veya bir lisans satın alın [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Ücretsiz Denemeler](https://releases.aspose.com/imaging/net/).
 - **Geçici Lisans**: Geçici bir lisans talep edin [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Konuyla ilgili yardım alın [Aspose Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

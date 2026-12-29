@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Imaging v Javě: Načítání metasouborů a přístup k datům fontů
 
 ## Zavedení
@@ -240,11 +235,3 @@ A5: I když operace Aspose.Imaging nejsou ze své podstaty bezpečné pro vlákn
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Začněte svou cestu s Aspose.Imaging pro Javu ještě dnes a odemkněte plný potenciál zpracování obrazu ve vašich aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

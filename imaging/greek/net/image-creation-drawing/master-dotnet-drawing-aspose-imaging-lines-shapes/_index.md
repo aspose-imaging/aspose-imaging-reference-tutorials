@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε το σχέδιο σε .NET με το Aspose.Imaging: Γραμμές & Σχήματα
 
 ## Εισαγωγή
@@ -258,11 +253,3 @@ using (EmfImage image = graphics.EndRecording())
 - Εξερευνήστε το πλήρες φάσμα των δυνατοτήτων που προσφέρει το Aspose.Imaging.
 - Σκεφτείτε το ενδεχόμενο να ενσωματώσετε αυτές τις δυνατότητες σχεδίασης στα υπάρχοντα έργα σας.
 - Μοιραστείτε τις δημιουργίες σας ή ζητήστε σχόλια από κοινότητες προγραμματιστών για να βελτιώσετε τις δεξιότητές σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

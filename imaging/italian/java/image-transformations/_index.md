@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulla trasformazione delle immagini Java per Aspose.Imaging
 
 nostri tutorial sulla trasformazione delle immagini forniscono una guida dettagliata per manipolare la geometria e le dimensioni delle immagini con Java. Segui queste guide pratiche per imparare a ridimensionare le immagini in modo proporzionale, ritagliare aree specifiche, ruotare le immagini con angolazioni precise e implementare trasformazioni geometriche complesse. Questi tutorial includono esempi completi di codice Java per le operazioni di trasformazione più comuni, aiutandoti a creare applicazioni in grado di controllare con precisione l'aspetto e le dimensioni delle immagini.
@@ -81,11 +76,3 @@ Scopri come ridimensionare le immagini in Java utilizzando Aspose.Imaging e il m
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

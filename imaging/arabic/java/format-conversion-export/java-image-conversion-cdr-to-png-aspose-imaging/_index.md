@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل الصور بصيغة Java: تحميل CDR وحفظه بصيغة PNG باستخدام Aspose.Imaging
 
 هل تبحث عن تحويل ملفات CDR بسلاسة إلى صيغة PNG باستخدام جافا؟ إذا كان الأمر كذلك، فأنت في المكان المناسب! سيرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Imaging لجافا لإنجاز هذه المهمة بكفاءة. سواء كنت مطورًا تسعى لتحسين مهاراتك في معالجة الصور أو تبحث عن مكتبة موثوقة لتحويل الملفات، فهذا البرنامج التعليمي مصمم خصيصًا لك.
@@ -246,11 +241,3 @@ public class SetRasterizationOptions {
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للتعامل مع مهام تحويل الصور بسهولة باستخدام Aspose.Imaging لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

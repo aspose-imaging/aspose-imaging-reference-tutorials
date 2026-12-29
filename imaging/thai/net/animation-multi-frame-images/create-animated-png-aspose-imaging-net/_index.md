@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง PNG แบบเคลื่อนไหว (APNG) จากรูปภาพเดี่ยวโดยใช้ Aspose.Imaging สำหรับ .NET
 
 การสร้างภาพเคลื่อนไหวจากภาพนิ่งสามารถเพิ่มประสิทธิภาพให้กับโครงการของคุณได้ โดยเฉพาะอย่างยิ่งเมื่อคุณต้องการแอนิเมชั่นโดยไม่ต้องมีไฟล์วิดีโอ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการสร้าง PNG แบบเคลื่อนไหว (APNG) จากภาพเดียวโดยใช้ Aspose.Imaging สำหรับ .NET
@@ -175,11 +170,3 @@ apngImage.Save();
 - **สนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
 
 เริ่มต้นการเดินทางของคุณในการสร้างแอนิเมชั่นที่น่าดึงดูดใจด้วย Aspose.Imaging สำหรับ .NET เพื่อเพิ่มพูนทั้งทักษะด้านเทคนิคและผลลัพธ์ของโครงการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

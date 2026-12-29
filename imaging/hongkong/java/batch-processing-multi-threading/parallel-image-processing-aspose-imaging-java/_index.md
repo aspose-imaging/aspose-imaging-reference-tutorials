@@ -76,10 +76,6 @@ url: /zh-hant/java/batch-processing-multi-threading/parallel-image-processing-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Imaging Java：平行影像處理與高效檔案處理
 
 ## 介紹
@@ -303,11 +299,3 @@ A: 開發與測試可使用免費試用版，但正式上線必須購買完整�
 - [Java 影像處理教學 - 使用 Aspose.Imaging for Java 的多執行緒影像匯出](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [使用 Aspose.Imaging 在 Java 中將 DJVU 轉換為 PNG](/imaging/java/image-loading-saving/convert-djvu-to-png-aspose-imaging-java/)
 - [將 DJVU 轉換為 PNG 並使用 Aspose.Imaging for Java 進行影像最佳化](/imaging/java/image-conversion-and-optimization/improve-djvu-image-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

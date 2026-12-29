@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WebP kép létrehozása és mentése Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -189,11 +184,3 @@ A4: A WebP képek általában kisebbek, mint a JPEG vagy PNG képek, ami gyorsab
 - **Támogatás**: [Aspose Képalkotó Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezekkel az anyagokkal és ezzel az útmutatóval minden készen állsz arra, hogy elkezdj WebP képeket integrálni Java projektjeidbe az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

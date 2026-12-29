@@ -76,10 +76,6 @@ url: /zh-hant/java/format-specific-operations/master-png-resolution-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Imaging 設定 PNG 解析度
 
 ## 介紹
@@ -305,11 +301,3 @@ A: 程式庫具備執行緒安全性，理論上可同時處理數十個檔案�
 - [Master PNG Opacity in Java with Aspose.Imaging Library](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [java image resolution – Master Image Resolution Alignment with Aspose.Imaging for Java](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [Master Image Loading in Java with Aspose.Imaging: Step‑By‑Step Guide](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

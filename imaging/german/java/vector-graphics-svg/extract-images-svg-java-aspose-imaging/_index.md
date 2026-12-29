@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildextraktion aus SVG-Dateien in Java mit Aspose.Imaging meistern
 
 Möchten Sie eingebettete Bilder in SVG-Dateien mit Java effizient verwalten und extrahieren? Diese Anleitung zeigt Ihnen, wie Sie die Leistungsfähigkeit von Aspose.Imaging für Java nutzen, einer robusten Bibliothek speziell für Bildverarbeitungsaufgaben. In diesem umfassenden Tutorial lernen Sie, wie Sie eine SVG-Datei nahtlos laden, die eingebetteten Rasterbilder extrahieren, einzeln speichern und anschließend temporäre Dateien bereinigen.
@@ -253,11 +248,3 @@ A: Erwägen Sie die Verwendung von Stapelverarbeitungstechniken und die Optimier
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Implementieren Sie diese Funktionen in Ihre Java-Projekte, um neue Möglichkeiten freizuschalten und Bildverarbeitungs-Workflows mit Aspose.Imaging zu optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

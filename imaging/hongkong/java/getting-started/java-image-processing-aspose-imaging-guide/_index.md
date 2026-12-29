@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 影像處理：逐步指南
 
 ## 介紹
@@ -216,11 +211,3 @@ A5：訪問 [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14) 尋求�
 - **支援**：https://forum.aspose.com/c/imaging/14
 
 透過利用這些資源，您可以加深對 Java 中 Aspose.Imaging 的理解，並提升其使用能力。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

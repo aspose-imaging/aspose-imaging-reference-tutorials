@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini con Aspose.Imaging Java: caricamento e salvataggio di frame TIFF come PNG
 
 ## Introduzione
@@ -168,11 +163,3 @@ A questo punto, dovresti avere una solida conoscenza di come caricare immagini T
 - **Supporto**: Partecipa alle discussioni e chiedi aiuto a [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare Aspose.Imaging in Java e trasforma il modo in cui gestisci le attività di elaborazione delle immagini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

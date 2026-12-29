@@ -13,12 +13,6 @@ url: /pl/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja dokumentów i przetwarzanie
 
 ## Wprowadzenie
@@ -174,11 +168,3 @@ O: Tak, API może skopiować metadane ze źródłowego obrazu do powstałego dok
 **Ostatnia aktualizacja:** 2026-05-03  
 **Testowano z:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

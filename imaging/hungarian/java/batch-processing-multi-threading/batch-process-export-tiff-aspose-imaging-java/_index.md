@@ -67,10 +67,6 @@ url: /hu/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan forgassuk el a TIFF oldalakat Java-ban és exportáljuk az Aspose segítségével
 
 ### Bevezetés
@@ -242,11 +238,3 @@ A: Látogasd meg a [support forum](https://forum.aspose.com/c/imaging/14) közö
 - [Többoldalas TIFF feldolgozása Java-val az Aspose.Imaging segítségével](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [Többoldalas TIFF keretek szétválasztása az Aspose.Imaging for Java-val](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Hatékony TIFF keret feldolgozás Java-ban az Aspose.Imaging segítségével](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

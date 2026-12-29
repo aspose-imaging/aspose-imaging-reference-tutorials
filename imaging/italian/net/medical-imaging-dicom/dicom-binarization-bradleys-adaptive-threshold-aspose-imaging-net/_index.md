@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binarizzazione delle immagini DICOM utilizzando la soglia adattiva di Bradley con Aspose.Imaging .NET
 
 ## Introduzione
@@ -170,11 +165,3 @@ R5: Sebbene efficace, è più adatto per immagini in cui le variazioni di contra
 - **Supporto**: Per qualsiasi domanda, visita il [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Intraprendi il tuo viaggio con Aspose.Imaging per .NET e scopri nuove funzionalità nell'imaging medico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

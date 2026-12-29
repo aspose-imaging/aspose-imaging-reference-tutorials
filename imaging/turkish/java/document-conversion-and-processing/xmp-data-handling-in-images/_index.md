@@ -88,12 +88,6 @@ url: /tr/java/document-conversion-and-processing/xmp-data-handling-in-images/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Imaging ile Görsellerde XMP Veri İşleme
 
 Aspose.Imaging bir **java image processing library**'dir ve onlarca raster ve vektör formatı ile çalışmanıza olanak tanır. Bu öğreticide, Aspose.Imaging for Java kullanarak görsellere XMP (Extensible Metadata Platform) verisini nasıl gömeceğinizi ve geri alacağınızı öğreneceksiniz. Sonunda, yazar, açıklama ve özel meta verileri doğrudan görüntü dosyalarınıza depolayabilecek, böylece dosyalar aranabilir ve kendini tanımlayan hâle gelecektir.
@@ -284,20 +278,11 @@ Bu öğreticide, önde gelen **java image processing library** Aspose.Imaging fo
 **Test Edilen Versiyon:** Aspose.Imaging for Java 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java Görüntü İşlemede Ustalaşın: Aspose.Imaging ile EXIF Verisini Değiştirin](/imaging/java/metadata-exif-operations/java-image-processing-copy-modify-exif-aspose-imaging/)
 - [Aspose.Imaging ile Java Görüntü İşleme: Görselleri Yükleme, İyileştirme ve Kaydetme](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Aspose.Imaging Kütüphanesi ile İleri Düzey Java Görüntü İşleme](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
         

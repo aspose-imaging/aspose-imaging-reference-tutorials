@@ -10,12 +10,6 @@ url: /hi/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ मल्टी पेज TIFF फ्रेम्स को विभाजित करें
 
 ## परिचय
@@ -126,11 +120,3 @@ Aspose.Imaging for Java के साथ **मल्टी पेज TIFF** फ�
 **अंतिम अपडेट:** 2026-01-04  
 **परीक्षित संस्करण:** Aspose.Imaging for Java 24.12 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

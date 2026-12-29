@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai tải và thay đổi kích thước hình ảnh bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ A5: Hoàn toàn được. Nó được thiết kế để dễ dàng tích hợp
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/imaging/14)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể thành thạo việc tải và thay đổi kích thước hình ảnh trong Java bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

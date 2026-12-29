@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 在 .NET 中高效处理图像
 
 ## 介绍
@@ -164,11 +159,3 @@ Aspose.Imaging 开箱即用地支持多种常见格式，您还可以通过自�
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/imaging/14)
 
 遵循这份全面的指南，您将能够自信高效地处理 .NET 应用程序中的图像处理任务。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

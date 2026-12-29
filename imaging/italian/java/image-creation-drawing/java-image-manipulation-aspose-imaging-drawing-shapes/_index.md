@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione delle immagini con Aspose.Imaging Java: una guida completa al disegno di forme
 
 ## Introduzione
@@ -240,11 +235,3 @@ Pronti a fare il passo successivo? Provate a implementare queste competenze nei 
 ---
 
 Grazie a questa guida completa, sarai pronto a iniziare a disegnare e manipolare immagini come un professionista utilizzando Aspose.Imaging per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

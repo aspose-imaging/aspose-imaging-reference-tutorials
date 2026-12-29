@@ -77,11 +77,6 @@ url: /tr/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java ile JPEG Nasıl Oluşturulur
 
 ## Giriş
@@ -246,17 +241,8 @@ C: Kesinlikle. `ExifData` sınıfı, kamera modeli, GPS koordinatları ve çekim
 **Test Edilen Versiyon:** Aspose.Imaging 24.10 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Java'da Aspose.Imaging ile Verimli JPEG İşleme: Yükleme, Kaydetme ve Optimizasyon](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Aspose.Imaging for Java ile Tam Java Görüntü İşleme Kılavuzu](/imaging/java/)
 - [Aspose.Imaging ile Java'da Görüntü Manipülasyonunda Uzmanlaşın: Ayrıntılı Kılavuz](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

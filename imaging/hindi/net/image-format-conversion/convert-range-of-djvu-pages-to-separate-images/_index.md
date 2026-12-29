@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging में DJVU पृष्ठों की श्रेणी को अलग-अलग छवियों में बदलें
 
 यदि आप छवि रूपांतरण और हेरफेर कार्यों को संभालने के लिए एक शक्तिशाली .NET लाइब्रेरी की तलाश कर रहे हैं, तो Aspose.Imaging for .NET एकदम सही विकल्प है। इस ट्यूटोरियल में, हम आपको Aspose.Imaging का उपयोग करके DJVU पृष्ठों की एक श्रृंखला को अलग-अलग छवियों में बदलने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे। आपको इस कार्य को पूरा करने में मदद करने के लिए चरण-दर-चरण निर्देश और कोड स्निपेट मिलेंगे।
@@ -116,11 +110,3 @@ A4: Aspose.Imaging for .NET कई प्रकार के छवि प्र
 ### प्रश्न 5: यदि मुझे कोई समस्या आती है तो क्या मुझे समर्थन एवं सहायता मिल सकती है?
 
 A5: हां, आप सहायता मांग सकते हैं और समुदाय से जुड़ सकते हैं [Aspose.Imaging फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

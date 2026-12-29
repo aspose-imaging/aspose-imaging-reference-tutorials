@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل صور TIFF متعددة الإطارات إلى JPEG باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -259,11 +254,3 @@ license.setLicense("path_to_your_license.lic");
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 بفضل هذه الموارد ومعرفتك الجديدة، ستكون مجهزًا بشكل جيد لبدء تحويل صور TIFF إلى JPEG باستخدام Aspose.Imaging for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

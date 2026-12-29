@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wykonać binaryzację ze stałym progiem na obrazach DICOM przy użyciu Aspose.Imaging dla Java
 
 ## Wstęp
@@ -174,11 +169,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim projekcie już dzi�
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Wypróbuj przed zakupem [Wydania](https://releases.aspose.com/imaging/java/) lub uzyskaj tymczasową licencję od [Licencje tymczasowe](https://purchase.aspose.com/temporary-license/).
 
 Po wykonaniu tego samouczka powinieneś być teraz wyposażony w narzędzia do efektywnego wdrażania stałej binaryzacji progowej na obrazach DICOM przy użyciu Aspose.Imaging for Java. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

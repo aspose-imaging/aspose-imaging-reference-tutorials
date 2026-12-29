@@ -13,12 +13,6 @@ url: /ar/java/document-conversion-and-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المستندات والمعالجة
 
 ## مقدمة
@@ -164,11 +158,3 @@ Learn how to recover damaged TIFF image data using Aspose.Imaging for Java. Rest
 **آخر تحديث:** 2026-05-03  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

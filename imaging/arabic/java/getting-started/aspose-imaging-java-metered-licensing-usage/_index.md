@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging Java: الترخيص والاستخدام المقنن
 
 ## مقدمة
@@ -209,11 +204,3 @@ public class CheckConsumptionAfterProcessing {
 - **الشراء والتجربة المجانية**:ابدأ بفترة تجريبية مجانية في [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا لتطبيق تراخيص Aspose.Imaging المُقاسة بكفاءة في تطبيقات Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

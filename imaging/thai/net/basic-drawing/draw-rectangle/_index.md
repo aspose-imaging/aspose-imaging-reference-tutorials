@@ -9,12 +9,6 @@ url: /th/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพเปล่า Aspose – วาดสี่เหลี่ยมใน .NET
 
 การสร้างและจัดการภาพในแอปพลิเคชัน .NET อาจดูยาก, แต่ด้วย Aspose.Imaging คุณสามารถ **create blank image Aspose** ได้ในไม่กี่บรรทัดของโค้ดและจากนั้นวาดรูปทรงบนมัน ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมด — ตั้งแต่การตั้งค่าแคนวาสเปล่าไปจนถึงการวาดสี่เหลี่ยม — เพื่อให้คุณเริ่มเพิ่มกราฟิกในโครงการ .NET ของคุณได้ทันที.
@@ -124,14 +118,6 @@ image.Save();
 
 **ถาม: ฉันจะหาเอกสารรายละเอียดเพิ่มเติมได้จากที่ไหน?**  
 ตอบ: เข้าถึงเอกสารอ้างอิง API เต็มรูปแบบ [here](https://reference.aspose.com/imaging/net/) และเข้าร่วมชุมชนใน [Aspose.Imaging forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

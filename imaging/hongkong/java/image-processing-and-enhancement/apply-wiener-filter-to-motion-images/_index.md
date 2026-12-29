@@ -9,12 +9,6 @@ url: /zh-hant/java/image-processing-and-enhancement/apply-wiener-filter-to-motio
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 圖像處理教學：Wiener 濾波器
 
 在本 **java image processing tutorial** 中，我們將示範如何使用 Aspose.Imaging for Java 套用 Wiener 濾波器，提升因運動而模糊的照片。您將看到一步一步的程式碼，了解濾波器的原理，並在需要時發現如何 **convert image grayscale java**。最後，您將得到一張乾淨、銳利的圖像，可供後續使用。
@@ -142,11 +136,3 @@ try (Image image = Image.load(dataDir + "your-motion-image.png"))
 **最後更新：** 2026-01-09  
 **測試環境：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

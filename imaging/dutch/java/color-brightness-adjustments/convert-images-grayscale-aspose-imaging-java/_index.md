@@ -14,11 +14,6 @@ url: /nl/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe afbeeldingen cachen en afbeeldingen converteren naar grijswaarden met Aspose.Imaging Java
 
 ## Inleiding
@@ -182,11 +177,3 @@ A: Controleer regelmatig de [Aspose.Imaging releases‑pagina](https://releases.
 **Laatst bijgewerkt:** 2026-03-15  
 **Getest met:** Aspose.Imaging 25.5 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

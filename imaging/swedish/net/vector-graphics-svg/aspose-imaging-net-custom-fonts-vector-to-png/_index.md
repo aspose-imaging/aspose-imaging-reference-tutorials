@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Konvertera vektorgrafik till PNG med hjälp av anpassade teckensnitt
 
 ## Introduktion
@@ -213,11 +208,3 @@ Nästa steg? Försök att integrera dessa funktioner i ett exempelprojekt eller 
 
 **5. Vad ska jag göra om mina exporterade PNG-filer ser suddiga eller pixelerade ut?**
 - Öka upplösningsinställningarna i `PngOptions` för att förbättra bildens skärpa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

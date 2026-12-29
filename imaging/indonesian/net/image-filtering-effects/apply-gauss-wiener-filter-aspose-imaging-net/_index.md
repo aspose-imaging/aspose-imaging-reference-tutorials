@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Filter Gauss Wiener pada Gambar Berwarna Menggunakan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -161,11 +156,3 @@ A: Lisensi uji coba memungkinkan akses penuh untuk pengujian tetapi dapat mengen
 - **Forum Dukungan:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan menyempurnakan proyek pemrosesan gambar Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

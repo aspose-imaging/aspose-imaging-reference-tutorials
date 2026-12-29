@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Vektör Görüntüleri PSD'ye Aktarma
 
 Aspose.Imaging .NET kullanarak vektörel özelliklerini koruyarak vektörel görüntüleri CDR formatından PSD'ye aktarmaya ilişkin kapsamlı kılavuza hoş geldiniz.
@@ -169,11 +164,3 @@ Bir sonraki adım olarak Aspose.Imaging tarafından desteklenen diğer formatlar
 - **Destek**: Topluluğa katılın [Aspose Forumları](https://forum.aspose.com/c/imaging/14) yardım ve tartışmalar için.
 
 Bu kılavuzun vektör görüntü dışa aktarma işlevselliğini projelerinize entegre etmenize yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

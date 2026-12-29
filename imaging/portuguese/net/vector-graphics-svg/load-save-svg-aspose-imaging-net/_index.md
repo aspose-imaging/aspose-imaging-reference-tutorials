@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e salvar uma imagem SVG usando Aspose.Imaging para .NET
 
 ## Introdução
@@ -193,11 +188,3 @@ Pronto para começar? Implemente essas técnicas no seu próximo projeto e veja 
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Embarque em sua jornada com a Aspose.Imaging hoje mesmo e desbloqueie novos potenciais em processamento de imagens para aplicativos .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

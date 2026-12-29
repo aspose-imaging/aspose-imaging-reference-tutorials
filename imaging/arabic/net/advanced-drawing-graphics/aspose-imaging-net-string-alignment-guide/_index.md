@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # محاذاة السلسلة الرئيسية في .NET باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -185,11 +180,3 @@ File.Delete(outputFileName);
    - مكتبة قوية لمعالجة الصور، بما في ذلك رسم النصوص بمحاذيات مختلفة.
 2. **كيف أقوم بإعداد Aspose.Imaging لـ .NET؟**
    - قم بالتثبيت عبر NuGet Package Manager أو CLI كما هو موضح في قسم الإعداد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

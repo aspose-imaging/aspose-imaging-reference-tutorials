@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके .NET में छवियों को घुमाएँ: एक व्यापक गाइड
 
 ## परिचय
@@ -159,11 +154,3 @@ Aspose.Imaging को अन्य प्रणालियों के सा�
 - **सहायता**: दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14) सहायता और सामुदायिक चर्चा के लिए.
 
 इन तकनीकों में महारत हासिल करके, आप आत्मविश्वास के साथ इमेज प्रोसेसिंग के कई तरह के काम करने में सक्षम हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

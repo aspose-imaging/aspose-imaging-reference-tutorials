@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพใน Java ด้วยไลบรารี Aspose.Imaging
 
 ## การแนะนำ
@@ -267,11 +262,3 @@ public class SaveImage {
 - **สนับสนุน:** ภาษาไทย: https://forum.aspose.com/c/imaging/14
 
 ยกระดับการประมวลผลภาพ Java ของคุณสู่ระดับใหม่ด้วยการใช้ประโยชน์จากคุณสมบัติอันทรงพลังของ Aspose.Imaging วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

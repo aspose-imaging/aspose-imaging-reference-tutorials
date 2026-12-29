@@ -14,11 +14,6 @@ url: /fr/java/compression-optimization/optimize-png-aspose-imaging-java-indexed-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # tutoriel de traitement d'image java – PNG couleur indexée
 
 ## Introduction
@@ -229,11 +224,3 @@ Vous disposez maintenant d’un **tutoriel complet de traitement d'image java** 
 **Dernière mise à jour :** 2026-03-20  
 **Testé avec :** Aspose.Imaging 25.5 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

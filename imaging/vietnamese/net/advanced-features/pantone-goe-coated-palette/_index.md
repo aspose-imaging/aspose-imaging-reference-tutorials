@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ bảng màu Pantone Goe Coated với Aspose.Imaging cho .NET
 
 Bạn đã sẵn sàng đắm mình vào thế giới màu sắc rực rỡ với Aspose.Imaging cho .NET chưa? Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách làm việc với Pantone Goe Coated Palette bằng Aspose.Imaging. Thư viện mạnh mẽ này cung cấp cho bạn các công cụ cần thiết để thao tác và tạo hình ảnh dễ dàng. 
@@ -100,11 +94,3 @@ A4: Bạn có thể mua giấy phép cho Aspose.Imaging cho .NET tại [Mua Aspo
 ### Câu hỏi 5: Tôi có thể nhận hỗ trợ hoặc đặt câu hỏi ở đâu?
 
 A5: Bạn có thể truy cập diễn đàn cộng đồng Aspose.Imaging for .NET tại [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

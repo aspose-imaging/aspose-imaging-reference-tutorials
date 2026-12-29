@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní načítání a změna velikosti obrázků pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -199,11 +194,3 @@ Jste připraveni to vyzkoušet? Začněte tato řešení implementovat do svých
    - Ano, výběrem vhodných metod převzorkování, jako je Lanczos nebo Nearest Neighbor, na základě vašich potřeb.
 3. **Jsou s používáním Aspose.Imaging pro .NET spojeny nějaké náklady?**
    - I když nabízí bezplatnou zkušební verzi, dlouhodobé používání vyžaduje zakoupení licence z jejich webových stránek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

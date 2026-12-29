@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके अनुक्रमित PSD फ़ाइलें कैसे बनाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -153,11 +148,3 @@ using (var psd = Image.Create(createOptions, 500, 500))
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/imaging/14)
 
 आज Aspose.Imaging के साथ अपनी इमेजिंग यात्रा शुरू करें, और डिजिटल छवि हेरफेर में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

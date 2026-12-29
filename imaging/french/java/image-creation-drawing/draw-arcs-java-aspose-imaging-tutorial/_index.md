@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titre : Maîtriser le dessin d'arcs avec Aspose.Imaging Java
 
 ## Introduction
@@ -185,11 +180,3 @@ Dans ce tutoriel, nous avons expliqué comment dessiner des arcs sur des images 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14)
 
 N'hésitez pas à consulter ces ressources pour obtenir des informations plus détaillées et de l'aide. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ hình ảnh vector thành hình ảnh raster trong Aspose.Imaging cho .NET
-
 
 Bạn có muốn chuyển đổi hình ảnh vector sang hình ảnh raster một cách dễ dàng trong các ứng dụng .NET của mình không? Aspose.Imaging for .NET cung cấp một giải pháp hiệu quả cho nhiệm vụ này. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình vẽ hình ảnh vector thành hình ảnh raster bằng Aspose.Imaging for .NET. 
 
@@ -119,12 +112,3 @@ Nếu bạn cần giấy phép tạm thời, bạn có thể xin một giấy ph
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Imaging cho .NET ở đâu?
 Để được hỗ trợ hoặc thắc mắc, bạn có thể truy cập [Diễn đàn Aspose.Imaging](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية فك تشفير صور JPEG-LS في .NET باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -154,11 +149,3 @@ A5: ضبط خصائص الضغط باستخدام `JpegOptions` فئة لتخص�
 - **نسخة تجريبية مجانية**: [تنزيلات Aspose Imaging](https://releases.aspose.com/imaging/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتديات الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

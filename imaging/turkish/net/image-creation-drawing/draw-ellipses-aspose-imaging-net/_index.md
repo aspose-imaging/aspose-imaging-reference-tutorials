@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanılarak Görüntülerde Elips Nasıl Çizilir
 
 ## giriiş
@@ -164,11 +159,3 @@ Sonraki adımlar arasında bu özelliğin daha büyük bir uygulamaya entegre ed
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu teknikleri bir sonraki projenizde uygulamayı deneyin ve Aspose.Imaging for .NET'in görüntü işleme yeteneklerinizi nasıl geliştirebileceğini görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

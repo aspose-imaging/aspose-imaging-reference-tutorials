@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 中的影像處理
 ## 介紹
 在當今的數位時代，高效處理影像對於涉及圖形設計、文件管理或媒體處理的應用程式開發人員至關重要。無論您需要載入圖片、確定其類型、執行裁切操作或將其儲存為特定格式，Aspose.Imaging for .NET 都能提供強大的工具來輕鬆完成這些任務。
@@ -174,11 +169,3 @@ File.Delete(outFilePath);
    - 是的，您可以自動循環或使用並行任務載入、處理和儲存多個影像。
 4. **使用 Aspose.Imaging 進行記憶體管理的最佳實踐是什麼？**
    - 使用後及時處理影像物件以釋放資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

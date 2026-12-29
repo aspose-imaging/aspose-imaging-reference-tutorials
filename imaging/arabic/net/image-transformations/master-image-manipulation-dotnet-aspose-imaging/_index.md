@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في .NET: استخدام Aspose.Imaging لملفات BMP
 
 ## مقدمة
@@ -230,11 +225,3 @@ namespace FeatureDeletingBMPImageFile
    - يدعم Aspose.Imaging العديد من التنسيقات؛ راجع [توثيق Aspose](https://reference.aspose.com/imaging/net/) لطرق محددة.
 4. **هل ضغط RLE4 مناسب للصور عالية الدقة؟**  
    - إنه مناسب بشكل أفضل للصور ذات لوحات الألوان المحدودة، مثل الرموز أو المخططات البيانية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

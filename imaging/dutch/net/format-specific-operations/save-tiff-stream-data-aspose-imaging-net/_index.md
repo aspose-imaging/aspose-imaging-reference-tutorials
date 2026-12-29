@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF-streamgegevens opslaan met Aspose.Imaging in .NET
 
 ## Invoering
@@ -151,11 +146,3 @@ Maak gebruik van gebufferde stromen en zorg voor een juiste afvoer van bronnen o
 - **Steun:** [Aspose Forum Ondersteuning](https://forum.aspose.com/c/imaging/14)
 
 Deze handleiding is ontworpen om u te helpen het volledige potentieel van Aspose.Imaging te benutten voor uw .NET-projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

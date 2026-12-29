@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak rysować elipsy na obrazach za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -164,11 +159,3 @@ Kolejne kroki mogą obejmować integrację tej funkcji z większą aplikacją lu
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Spróbuj zastosować te techniki w swoim kolejnym projekcie i zobacz, jak Aspose.Imaging for .NET może usprawnić Twoje możliwości przetwarzania obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

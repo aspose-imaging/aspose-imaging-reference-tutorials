@@ -51,10 +51,6 @@ tags:
 title: Aspose.Imaging 이미지 처리 가이드 (.NET 및 Java)
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging 이미지 처리 가이드 for .NET & Java
 
 Aspose.Imaging 이미지 처리를 사용하면 **120개 이상의 이미지 형식**을 다루고, 정교한 필터를 적용하며, .NET 및 Java 플랫폼 모두에서 고처리량 배치 작업을 실행할 수 있습니다. 의료 이미지 뷰어, 전자상거래 썸네일 서비스, 또는 그래픽을 추출하는 문서 관리 시스템을 구축하든, 이 가이드는 라이브러리를 최대한 활용하는 방법을 보여줍니다.
@@ -94,9 +90,8 @@ Maven 의존성을 추가하거나 JAR 파일을 다운로드하고, 클래스�
 
 ## Aspose.Imaging .NET 튜토리얼
 
-{{% alert color="primary" %}}
-Aspose.Imaging for .NET이 이미지 처리 기능을 어떻게 혁신할 수 있는지 확인하십시오. 기본 이미지 조작부터 고급 그래픽 프로그래밍, 의료 이미지(DICOM), 고성능 배치 처리까지 모든 튜토리얼을 다룹니다. 정교한 필터 구현, 벡터 그래픽 작업, 메모리 사용 최적화, 전문 이미지 편집 애플리케이션 제작 방법을 배울 수 있습니다.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Imaging for .NET이 이미지 처리 기능을 어떻게 혁신할 수 있는지 확인하십시오. 기본 이미지 조작부터 고급 그래픽 프로그래밍, 의료 이미지(DICOM), 고성능 배치 처리까지 모든 튜토리얼을 다룹니다. 정교한 필터 구현, 벡터 그래픽 작업, 메모리 사용 최적화, 전문 이미지 편집 애플리케이션 제작 방법을 배울 수 있습니다.
 
 ### 핵심 .NET 이미지 처리 튜토리얼
 
@@ -131,9 +126,8 @@ Aspose.Imaging for .NET이 이미지 처리 기능을 어떻게 혁신할 수 �
 
 ## Aspose.Imaging Java 튜토리얼
 
-{{% alert color="primary" %}}
-Aspose.Imaging for Java은 기업 애플리케이션 전반에 걸쳐 강력한 이미지 처리 솔루션을 구현하도록 개발자를 지원합니다. 기본 형식 변환부터 고급 의료 이미지 워크플로까지 복잡한 이미지 조작 작업을 다루는 포괄적인 Java 튜토리얼을 제공합니다. 이미지 향상, 필터링, 압축 및 배치 처리와 같은 전문 기술을 마스터하고 멀티스레드 환경에서도 최적 성능을 유지하세요.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Imaging for Java은 기업 애플리케이션 전반에 걸쳐 강력한 이미지 처리 솔루션을 구현하도록 개발자를 지원합니다. 기본 형식 변환부터 고급 의료 이미지 워크플로까지 복잡한 이미지 조작 작업을 다루는 포괄적인 Java 튜토리얼을 제공합니다. 이미지 향상, 필터링, 압축 및 배치 처리와 같은 전문 기술을 마스터하고 멀티스레드 환경에서도 최적 성능을 유지하세요.
 
 ### 핵심 Java 이미지 처리 튜토리얼
 
@@ -219,10 +213,3 @@ A: “배치 처리 및 멀티스레딩” 섹션의 각 튜토리얼에 병렬 
 **Last Updated:** 2026-10-24  
 **Tested With:** Aspose.Imaging 24.12 for .NET & Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

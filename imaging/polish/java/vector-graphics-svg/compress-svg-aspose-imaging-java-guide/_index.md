@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po kompresji plików SVG przy użyciu Aspose.Imaging dla Java
 
 ## Wstęp
@@ -214,11 +209,3 @@ W tym samouczku przyjrzeliśmy się sposobowi ładowania, konfigurowania i zapis
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Wykorzystując te zasoby, możesz jeszcze lepiej poznać możliwości pakietu Aspose.Imaging i wzbogacić swoje aplikacje Java o zaawansowane funkcje przetwarzania obrazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

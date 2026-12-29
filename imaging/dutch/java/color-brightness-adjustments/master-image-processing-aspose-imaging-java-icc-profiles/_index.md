@@ -14,11 +14,6 @@ url: /nl/java/color-brightness-adjustments/master-image-processing-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersen van beeldverwerking: JPEG-afbeeldingen laden en ICC-profielen instellen met Aspose.Imaging Java
 
 ## Inleiding
@@ -210,14 +205,6 @@ A: Nee—een afbeelding mag slechts één profiel bevatten dat overeenkomt met h
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Verken deze bronnen om je kennis te verdiepen en je toolbox voor beeldverwerking uit te breiden met Aspose.Imaging voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -70,11 +70,6 @@ url: /th/java/format-specific-operations/aspose-imaging-java-set-bmp-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงรูปภาพเป็น BMP ด้วย Aspose.Imaging สำหรับ Java
 
 ## บทนำ
@@ -252,17 +247,8 @@ bmpOptions.setBitsPerPixel(24);
 **ทดสอบด้วย:** Aspose.Imaging 25.5 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลง TIFF เป็นเฟรม BMP ด้วย Aspose.Imaging ใน Java](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [ใช้งานการบีบอัด RLE4 ใน Java ด้วย Aspose.Imaging สำหรับภาพ BMP](/imaging/java/compression-optimization/aspose-imaging-java-rle4-compression-bmp-images/)
 - [แปลง DICOM เป็น BMP ใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์](/imaging/java/format-conversion-export/aspose-imaging-java-dicom-to-bmp-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldmanipulatie in Java onder de knie krijgen met Aspose.Imaging: Ellipsen tekenen met BMP-opties
 
 ## Invoering
@@ -194,11 +189,3 @@ Als volgende stap kunt u overwegen om andere tekenfuncties te verkennen die de b
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Door Aspose.Imaging te gebruiken, kunt u uw Java-applicaties verbeteren met robuuste beeldmanipulatiefuncties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

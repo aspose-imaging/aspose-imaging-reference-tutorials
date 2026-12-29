@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące filtrowania i efektów obrazów .NET dla Aspose.Imaging
 
 Dowiedz się, jak stosować profesjonalne efekty graficzne dzięki naszym samouczkom dotyczącym filtrowania Aspose.Imaging .NET. Te szczegółowe przewodniki pokazują, jak implementować różne typy filtrów, stosować efekty rozmycia i wyostrzania, redukować szum za pomocą filtrów Wienera i Gaussa oraz tworzyć niestandardowe algorytmy ulepszania obrazu. Każdy samouczek zawiera działające przykłady kodu C#, które pokazują, jak tworzyć oszałamiające wizualnie obrazy z zaawansowanymi możliwościami filtrowania, które ulepszają aplikacje przetwarzania obrazu .NET.
@@ -45,11 +40,3 @@ Poznaj sposób stosowania binaryzacji progowej Otsu do obrazów DICOM przy użyc
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

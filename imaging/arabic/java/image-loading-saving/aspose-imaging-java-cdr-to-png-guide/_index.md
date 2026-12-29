@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging Java: تحميل ملفات CDR وحفظها بتنسيق PNG
 
 في عالم التصوير الرقمي، يُعدّ التعامل بكفاءة مع الرسومات المتجهة أمرًا بالغ الأهمية. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Imaging لجافا لتحميل ملفات CorelDRAW (CDR) وحفظها كصور PNG عالية الجودة. سواء كنت مطورًا تبحث عن دمج معالجة الرسومات في مشاريعك أو مصممًا يبحث عن حلول أتمتة، فهذا الدليل المفصل مُصمّم خصيصًا لك.
@@ -200,11 +195,3 @@ image.save(outputFile, pngOptions);
 - **منتدى الدعم:** تواصل مع المجتمع للحصول على المساعدة في [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك مع Aspose.Imaging Java اليوم، وأضف الحياة إلى مشاريع التصوير الرقمي الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

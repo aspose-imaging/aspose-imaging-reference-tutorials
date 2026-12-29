@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować obrazy JPEG i uzyskiwać dostęp do ich danych EXIF za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -175,11 +170,3 @@ Aby uzyskać bardziej szczegółowe informacje, sprawdź następujące źródła
 - **Wsparcie:** [Wsparcie forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być dobrze wyposażony do obsługi obrazów JPEG i ich metadanych przy użyciu Aspose.Imaging dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

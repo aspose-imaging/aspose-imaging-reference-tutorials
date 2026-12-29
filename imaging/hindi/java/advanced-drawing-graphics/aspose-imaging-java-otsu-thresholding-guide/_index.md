@@ -66,10 +66,6 @@ url: /hi/java/advanced-drawing-graphics/aspose-imaging-java-otsu-thresholding-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otsu का उपयोग करके Aspose Imaging for Java के साथ छवियों को बाइनराइज़ करें
 
 ## परिचय
@@ -263,10 +259,3 @@ A: लाइसेंसिंग विकल्पों को देखन�
 - [Bradley थ्रेशोल्ड बाइनराइज़ेशन Aspose.Imaging for Java के साथ: चरण‑दर‑चरण गाइड](/imaging/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/)
 - [व्यापक गाइड: इमेज प्रोसेसिंग और एक्सपोर्टिंग के लिए Aspose.Imaging Java](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Java में Aspose.Imaging के साथ इमेज लोड और प्रोसेस करें – उन्नत गाइड](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /java/metafile-and-vector-image-handling/convert-svg-to-enhanced-metafile/
 date: 2026-01-24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert SVG to EMF with Aspose.Imaging for Java
 
 ## Introduction
@@ -139,11 +133,3 @@ By following the steps above, you now have a reliable way to **convert SVG to EM
 **Last Updated:** 2026-01-24  
 **Tested With:** Aspose.Imaging for Java 24.9  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

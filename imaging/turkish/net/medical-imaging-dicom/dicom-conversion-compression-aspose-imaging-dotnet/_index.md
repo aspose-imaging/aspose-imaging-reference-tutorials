@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak Sıkıştırma Seçenekleriyle DICOM Dönüşümüne İlişkin Kapsamlı Kılavuz
 
 ## giriiş
@@ -208,11 +203,3 @@ Sonraki adımlar arasında Aspose.Imaging'in gelişmiş özelliklerini keşfetme
 ## SSS Bölümü
 1. **Aspose.Imaging'i ücretsiz kullanabilir miyim?**
    - Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://purchase.aspose.com/temporary-license/), satın almadan önce özelliklerini değerlendirmenize olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

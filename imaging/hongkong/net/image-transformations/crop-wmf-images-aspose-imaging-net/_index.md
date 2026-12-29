@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 裁切 WMF 影像：綜合指南
 
 ## 介紹
@@ -148,11 +143,3 @@ public static void CropWMFImage()
 - **臨時執照：** 取得臨時許可證以進行評估 [購買 Aspose](https://purchase.aspose.com/temporary-license/)
 
 透過遵循這份全面的指南，您現在應該能夠在 .NET 應用程式中有效處理 WMF 影像了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

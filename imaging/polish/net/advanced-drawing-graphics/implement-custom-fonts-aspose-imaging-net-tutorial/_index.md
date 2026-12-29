@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja niestandardowych czcionek w obrazach za pomocą Aspose.Imaging .NET
 ## Wstęp
 Ulepsz swoje aplikacje .NET, włączając niestandardowe czcionki do przetwarzania obrazu za pomocą Aspose.Imaging dla .NET. Ten samouczek zawiera kompleksowy przewodnik po konfigurowaniu i wykorzystywaniu niestandardowych źródeł czcionek w celu uzyskania bogatego renderowania tekstu i dopracowanych wyników wizualnych.
@@ -151,11 +146,3 @@ Gotowy wdrożyć te rozwiązania w swoich projektach? Spróbuj!
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Skorzystaj z potencjału Aspose.Imaging dla .NET i już dziś zwiększ możliwości przetwarzania obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

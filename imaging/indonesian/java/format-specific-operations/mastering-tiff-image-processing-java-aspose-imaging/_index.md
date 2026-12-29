@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Pengolahan Citra TIFF dengan Aspose.Imaging Java
 
 ## Perkenalan
@@ -248,11 +243,3 @@ Anda telah mempelajari cara memanfaatkan kekuatan Aspose.Imaging untuk Java guna
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda kini siap untuk mengintegrasikan pemrosesan gambar TIFF ke dalam aplikasi Java Anda dengan lancar. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

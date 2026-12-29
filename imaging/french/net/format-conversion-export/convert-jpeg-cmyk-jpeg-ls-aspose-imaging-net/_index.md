@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir un fichier JPEG en JPEG-LS CMJN avec Aspose.Imaging pour .NET : guide complet
 
 ## Introduction
@@ -189,11 +184,3 @@ Nous vous encourageons à mettre en œuvre ces techniques dans vos projets et à
 - **Soutien:** [Forum d'assistance Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Ce guide devrait vous permettre d'implémenter efficacement les conversions JPEG-LS CMJN dans vos applications .NET, améliorant ainsi la qualité et l'efficacité. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

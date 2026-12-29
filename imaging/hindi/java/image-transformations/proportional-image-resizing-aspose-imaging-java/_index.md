@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging के साथ आनुपातिक छवि आकार बदलने में महारत हासिल करें
 
 ## परिचय
@@ -203,11 +198,3 @@ import com.aspose.imaging.examples.Utils;
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** [Aspose.Imaging निःशुल्क आज़माएँ](https://releases.aspose.com/imaging/java/) और [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 आत्मविश्वास के साथ अपनी छवि प्रसंस्करण यात्रा शुरू करें, यह जानते हुए कि आपके पास सही उपकरण हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

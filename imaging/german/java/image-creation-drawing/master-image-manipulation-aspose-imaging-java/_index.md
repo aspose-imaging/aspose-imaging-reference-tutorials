@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildbearbeitung in Java mit Aspose.Imaging meistern
 
 **Einführung**
@@ -210,11 +205,3 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie Bilder mit Aspose.Imaging f�
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 
 Beginnen Sie noch heute mit der Implementierung dieser leistungsstarken Bildbearbeitungstechniken in Ihren Java-Projekten mit Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG képfeldolgozás elsajátítása Java-ban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -205,11 +200,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezeket
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/imaging/14)
 
 Ezzel az átfogó útmutatóval elsajátíthatod a PNG képfeldolgozást Java nyelven az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

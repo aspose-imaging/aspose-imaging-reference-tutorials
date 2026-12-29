@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man mäter strängdimensioner med Aspose.Imaging för .NET
 ## Introduktion
 Att mäta hur mycket utrymme en textbit upptar när den renderas är avgörande för att designa dynamiska användargränssnitt, skapa grafik eller hantera utskriftslayouter. Den här handledningen guidar dig genom att använda Aspose.Imaging för .NET för att mäta strängdimensioner exakt i dina applikationer.
@@ -132,11 +127,3 @@ Genom att följa den här guiden har du lärt dig hur du mäter strängdimension
 - [Gratis provperiod](https://releases.aspose.com/imaging/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

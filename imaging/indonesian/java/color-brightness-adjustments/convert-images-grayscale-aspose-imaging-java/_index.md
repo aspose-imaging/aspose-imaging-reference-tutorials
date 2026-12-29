@@ -14,13 +14,6 @@ url: /id/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Cache Gambar dan Mengonversi Gambar ke Grayscale dengan Aspose.Imaging Java
 
 ## Pendahuluan
@@ -184,11 +177,3 @@ J: Secara rutin periksa [Aspose.Imaging releases page](https://releases.aspose.c
 **Terakhir Diperbarui:** 2026-03-15  
 **Diuji Dengan:** Aspose.Imaging 25.5 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

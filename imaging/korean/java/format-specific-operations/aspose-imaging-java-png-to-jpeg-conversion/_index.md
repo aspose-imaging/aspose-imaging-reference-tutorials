@@ -68,11 +68,6 @@ url: /ko/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-convers
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Imaging을 사용하여 PNG를 JPEG로 압축하는 방법
 
 ## 소개
@@ -274,17 +269,8 @@ A: 물론입니다—Maven 종속성을 추가한 뒤 CI/CD 파이프라인에�
 **테스트 환경:** Aspose.Imaging 25.5 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java용 Aspose.Imaging을 사용한 효율적인 PNG 이미지 처리 - 단계별 가이드](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [Java에서 Aspose.Imaging을 활용한 효율적인 JPEG 처리: 로드, 저장 및 최적화](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Java에서 Aspose.Imaging을 이용한 이미지 변환 완전 가이드](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te WebP Görüntü İşlemede Ustalaşma: Aspose.Imaging ile Yeniden Boyutlandırma, Kırpma ve Döndürme
 
 ## giriiş
@@ -219,11 +214,3 @@ Bu çözümleri bugün projelerinize uygulayın!
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET kullanarak görüntü düzenleme yolculuğunuza güvenle başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

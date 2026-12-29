@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Filter ke Gambar DICOM dengan Aspose.Imaging untuk .NET
 
 Jika Anda ingin meningkatkan keterampilan Anda dalam pemrosesan gambar menggunakan Aspose.Imaging for .NET, Anda telah datang ke tempat yang tepat. Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses penerapan filter pada gambar DICOM. Pustaka canggih ini memungkinkan Anda untuk memanipulasi dan memproses berbagai format gambar, termasuk DICOM, dengan mudah. Kami akan membagi proses menjadi beberapa langkah yang mudah dikelola, memastikan bahwa Anda memahami setiap konsep secara menyeluruh. Mari kita mulai!
@@ -98,11 +92,3 @@ A4: Anda dapat mengakses dokumentasi [Di Sini](https://reference.aspose.com/imag
 ### Q5: Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Imaging?
 
 A5: Anda dapat memperoleh lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

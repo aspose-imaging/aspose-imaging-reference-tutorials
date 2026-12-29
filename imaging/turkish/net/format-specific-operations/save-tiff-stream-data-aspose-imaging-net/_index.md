@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Imaging Kullanarak TIFF Akış Verilerini Kaydedin
 
 ## giriiş
@@ -151,11 +146,3 @@ Optimum performansı korumak için arabellekli akışları kullanın ve kaynakla
 - **Destek:** [Aspose Forum Desteği](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuz, .NET projeleriniz için Aspose.Imaging'in tüm potansiyelinden yararlanmanıza yardımcı olmak için tasarlanmıştır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

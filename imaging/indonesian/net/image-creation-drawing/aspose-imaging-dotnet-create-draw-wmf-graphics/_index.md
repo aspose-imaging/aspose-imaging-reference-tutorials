@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Grafik WMF dengan Aspose.Imaging untuk .NET: Membuat dan Menggambar Gambar Vektor
 
 ## Perkenalan
@@ -208,11 +203,3 @@ Tutorial ini menyediakan panduan lengkap untuk membuat dan memanipulasi grafik W
 - "Grafik WMF"
 - "Aspose.Imaging untuk .NET"
 - "Gambar Berbasis Vektor"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

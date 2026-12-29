@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarisation à seuil fixe sur image DICOM dans Aspose.Imaging pour .NET
 
 Êtes-vous prêt à vous lancer dans le traitement d'images numériques avec Aspose.Imaging pour .NET ? Dans ce tutoriel pas à pas, nous découvrirons comment réaliser une binarisation avec un seuil fixe sur une image DICOM. La binarisation est une technique fondamentale de traitement d'images qui convertit une image en niveaux de gris en image binaire, ce qui en fait un outil essentiel pour diverses applications, de l'imagerie médicale à l'analyse de documents.
@@ -114,12 +108,3 @@ Absolument ! Bien qu'Aspose.Imaging soit couramment utilisée dans le domaine m�
 ### Q5 : Existe-t-il une version d’essai d’Aspose.Imaging pour .NET disponible ?
 
 Oui, vous pouvez essayer Aspose.Imaging pour .NET en téléchargeant la version d'essai depuis [ici](https://releases.aspose.com/)Il vous permet d'explorer ses fonctionnalités et fonctionnalités avant de procéder à un achat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

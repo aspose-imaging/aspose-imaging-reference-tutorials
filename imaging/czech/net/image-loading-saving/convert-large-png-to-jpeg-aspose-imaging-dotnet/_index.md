@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod velkých souborů PNG do formátu JPEG pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -141,11 +136,3 @@ A: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14) pro
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 
 Zkuste implementovat toto řešení ve svých projektech a využít tak sílu Aspose.Imaging pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

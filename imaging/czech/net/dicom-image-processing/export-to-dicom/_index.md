@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export obrázků do formátu DICOM v Aspose.Imaging pro .NET
 
 oblasti lékařského zobrazování je formát DICOM (Digital Imaging and Communications in Medicine) nesporným králem. Soubory DICOM ukládají a spravují lékařské snímky a související informace, což usnadňuje bezproblémovou výměnu a interpretaci lékařských snímků napříč různými systémy zdravotní péče. Pokud chcete pracovat se soubory DICOM ve své aplikaci .NET, jste na správném místě. V tomto tutoriálu se ponoříme do exportu snímků do formátu DICOM pomocí knihovny Aspose.Imaging for .NET, což je výkonná knihovna, která celý proces zjednodušuje. Po přečtení této příručky budete vybaveni znalostmi, které vám pomohou využít potenciál knihovny Aspose.Imaging for .NET a snadno vytvářet soubory DICOM.
@@ -114,11 +108,3 @@ A4: Aspose.Imaging pro .NET umožňuje manipulovat s metadaty DICOM a upravovat 
 ### Q5: Je k dispozici zkušební verze Aspose.Imaging pro .NET?
 
 A5: Ano, můžete si zdarma vyzkoušet zkušební verzi Aspose.Imaging pro .NET a otestovat její funkce. Zkušební verzi si můžete stáhnout. [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

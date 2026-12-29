@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπίεση DICOM στο Aspose.Imaging για .NET
 
 Στον κόσμο της ιατρικής απεικόνισης, το πρότυπο DICOM (Ψηφιακή Απεικόνιση και Επικοινωνίες στην Ιατρική) είναι ύψιστης σημασίας για την αποθήκευση και την κοινή χρήση ιατρικών εικόνων. Το Aspose.Imaging for .NET, μια ισχυρή βιβλιοθήκη .NET, παρέχει ολοκληρωμένη υποστήριξη για την εργασία με εικόνες DICOM. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία συμπίεσης DICOM χρησιμοποιώντας το Aspose.Imaging for .NET. Θα αναλύσουμε κάθε βήμα και θα εξηγήσουμε λεπτομερώς τη διαδικασία.
@@ -159,11 +153,3 @@ A4: Μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Ima
 ### Ε5: Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.Imaging για .NET για δοκιμή;
 
 A5: Ναι, μπορείτε να αποκτήσετε ένα [δωρεάν δοκιμαστική άδεια](https://releases.aspose.com/) για να δοκιμάσετε το Aspose.Imaging για .NET πριν πραγματοποιήσετε μια αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

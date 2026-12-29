@@ -8,11 +8,6 @@ url: /vi/java/image-loading-saving/
 weight: 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tải và lưu ảnh Java cho Aspose.Imaging
 
 Nếu bạn đang làm việc với Java và cần **chuyển đổi CDR sang PNG**, bạn đã đến đúng nơi. Trung tâm này tập hợp tất cả các hướng dẫn quan trọng về Aspose.Imaging cho Java — từ tải và lưu ảnh cơ bản đến chuyển đổi định dạng nâng cao như **chuyển đổi djvu sang pdf**, **tối ưu hóa ảnh webp**, **chuyển đổi emf sang bmp**, **chuyển đổi wmf sang png**, và **chuyển đổi tiff sang jpeg**. Dù bạn đang xây dựng một quy trình xử lý hàng loạt hay một trình chuyển đổi tệp đơn, những hướng dẫn từng bước này cung cấp mã sạch, dễ bảo trì mà bạn có thể đưa thẳng vào dự án của mình.
@@ -80,11 +75,3 @@ Chuyển đổi các tệp CorelDRAW (CDR) sang PNG là một nhiệm vụ phổ
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

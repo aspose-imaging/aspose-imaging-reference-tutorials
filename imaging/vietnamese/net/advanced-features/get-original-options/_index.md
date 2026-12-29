@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ Aspose.Imaging cho .NET Hướng dẫn để có được các tùy chọn hình ảnh gốc
 
 Nếu bạn là nhà phát triển .NET đang tìm cách nâng cao khả năng xử lý hình ảnh của mình, Aspose.Imaging for .NET là giải pháp dành cho bạn. Thư viện mạnh mẽ này cung cấp nhiều tính năng và một trong những bước đầu tiên để khai thác hết tiềm năng của nó là hiểu cách lấy các tùy chọn gốc của hình ảnh. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình lấy các tùy chọn gốc trong Aspose.Imaging for .NET, chia nhỏ thành các bước đơn giản, dễ làm theo.
@@ -121,11 +115,3 @@ A4: Nếu bạn cần giấy phép tạm thời cho mục đích đánh giá ho�
 ### Câu hỏi 5: Aspose.Imaging cho .NET có phù hợp với cả người mới bắt đầu và nhà phát triển có kinh nghiệm không?
 
 A5: Có, Aspose.Imaging for .NET được thiết kế để đáp ứng nhu cầu của cả người mới bắt đầu và nhà phát triển có kinh nghiệm. API thân thiện với người dùng và tài liệu mở rộng giúp các nhà phát triển ở mọi cấp độ kỹ năng đều có thể truy cập.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

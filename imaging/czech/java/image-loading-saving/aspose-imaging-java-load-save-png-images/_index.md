@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat Aspose.Imaging v Javě pro načítání a ukládání obrázků PNG
 
 ## Zavedení
@@ -181,11 +176,3 @@ Jste připraveni implementovat tato řešení? Vyzkoušejte je ve svém dalším
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Implementujte tyto techniky ve svých projektech v Javě, abyste plně využili potenciál Aspose.Imaging pro bezproblémové zpracování a manipulaci s obrázky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

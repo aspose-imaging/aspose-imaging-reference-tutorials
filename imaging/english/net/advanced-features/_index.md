@@ -8,12 +8,6 @@ url: /net/advanced-features/
 date: 2026-02-06
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coreldraw File Support in Aspose.Imaging for .NET
 
 Aspose.Imaging for .NET is a powerful tool that brings **coreldraw file support** and advanced image‑processing capabilities to your .NET applications. In this article we’ll explore a collection of advanced‑feature tutorials that show you how to unlock the full potential of this versatile library, from handling niche formats to optimizing image size.
@@ -83,22 +77,15 @@ A: Use the `Resize`, `Compress`, and `Crop` operations provided by Aspose.Imagin
 **Author:** Aspose  
 
 ## Advanced features tutorials
-### [Get Original Options in Aspose.Imaging for .NET]({{< relref "get-original-options/_index.md" >}})
+### [Get Original Options in Aspose.Imaging for .NET](get-original-options/)
 Unlock the full potential of Aspose.Imaging for .NET with our step-by-step guide to obtaining original options. Learn how to work with images in your .NET applications with ease.
-### [Convert APS to PSD in Aspose.Imaging for .NET]({{< relref "convert-aps-to-psd/_index.md" >}})
+### [Convert APS to PSD in Aspose.Imaging for .NET](convert-aps-to-psd/)
 Convert APS to PSD with Aspose.Imaging for .NET. Preserve vector properties during conversion.
-### [Pantone Goe Coated Palette in Aspose.Imaging for .NET]({{< relref "pantone-goe-coated-palette/_index.md" >}})
+### [Pantone Goe Coated Palette in Aspose.Imaging for .NET](pantone-goe-coated-palette/)
 Learn how to work with the Pantone Goe Coated Palette in Aspose.Imaging for .NET. Create, manipulate, and convert images effortlessly.
-### [Support of CDR Format in Aspose.Imaging for .NET]({{< relref "support-of-cdr-format/_index.md" >}})
+### [Support of CDR Format in Aspose.Imaging for .NET](support-of-cdr-format/)
 Explore CDR format support in Aspose.Imaging for .NET. Step-by-step guide to load and verify CorelDRAW files. Perfect for developers and designers.
-### [BigTiff Load Example in Aspose.Imaging for .NET]({{< relref "bigtiff-load-example/_index.md" >}})
+### [BigTiff Load Example in Aspose.Imaging for .NET](bigtiff-load-example/)
 Learn how to manipulate BigTiff images in .NET applications with Aspose.Imaging for .NET. Follow our step-by-step guide for seamless image handling.
-### [BMP RLE4 in Aspose.Imaging for .NET]({{< relref "bmp-rle4/_index.md" >}})
+### [BMP RLE4 in Aspose.Imaging for .NET](bmp-rle4/)
 Learn how to apply BMP RLE4 compression in Aspose.Imaging for .NET. Reduce BMP image size without quality loss.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

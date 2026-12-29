@@ -49,10 +49,6 @@ url: /it/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare l'estrazione dei fotogrammi TIFF in formato BMP usando Aspose.Imaging Java
 
 ## Introduzione
@@ -232,10 +228,3 @@ R: Assolutamente. Avvolgi lo snippet in un ciclo che scansiona una cartella e pr
 - [Converti TIFF multi‑fotogramma in JPEG con Aspose.Imaging per Java - Guida completa](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Dividi i fotogrammi TIFF multi‑pagina con Aspose.Imaging per Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Elabora TIFF multi‑fotogramma in Java usando Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

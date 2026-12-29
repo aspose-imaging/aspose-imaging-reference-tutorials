@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja i optymalizacja obrazu
-
 
 # Wstęp
 
@@ -94,11 +87,3 @@ Opanuj sztukę zapisywania klatek obrazów rastrowych za pomocą Aspose.Imaging 
 Dowiedz się, jak konwertować obrazy rastrowe do formatu TIFF w Javie przy użyciu Aspose.Imaging for Java. Kompleksowy przewodnik po manipulacji obrazami.
 ### [Podział klatek obrazu TIFF](./tiff-image-frame-splitting/)
 Dowiedz się, jak dzielić klatki obrazów TIFF za pomocą Aspose.Imaging dla Java. Przewodnik krok po kroku z wymaganiami wstępnymi, przykładem kodu i często zadawanymi pytaniami dla programistów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

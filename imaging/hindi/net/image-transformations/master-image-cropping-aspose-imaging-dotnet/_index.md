@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ .NET में इमेज क्रॉपिंग में महारत हासिल करें
 
 ## परिचय
@@ -151,11 +146,3 @@ A5: कार्यों में आकार बदलना, प्रा�
 - **मुफ्त परीक्षण:** एक परीक्षण के माध्यम से शुरू करें [यहाँ](https://releases.aspose.com/imaging/net/).
 - **अस्थायी लाइसेंस:** विस्तारित परीक्षण के लिए अनुरोध करें [इस लिंक](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** समुदाय मंच में शामिल हों [Aspose समर्थन](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

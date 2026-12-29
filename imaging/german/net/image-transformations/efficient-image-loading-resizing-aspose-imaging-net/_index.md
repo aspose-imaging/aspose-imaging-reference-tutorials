@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Laden und Ändern der Bildgröße mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -199,11 +194,3 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser 
    - Ja, indem Sie je nach Bedarf geeignete Resampling-Methoden wie Lanczos oder Nearest Neighbor auswählen.
 3. **Fallen für die Verwendung von Aspose.Imaging für .NET Kosten an?**
    - Es ist zwar eine kostenlose Testversion verfügbar, für die langfristige Nutzung ist jedoch der Erwerb einer Lizenz von der Website erforderlich.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

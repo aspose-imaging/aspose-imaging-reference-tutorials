@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 建立 WMF 圖形
 
 您是否希望透過添加向量圖形功能來增強您的 Java 應用程式？無論是用於產生報表、建立動態影像或設計自訂插圖，掌握 Windows 圖元檔案 (WMF) 圖形的建立方法都能顯著提升您的專案品質。本教學將指導您使用 Aspose.Imaging for Java（一個功能強大的函式庫，可簡化影像處理任務）實作 WMF 圖形。
@@ -298,11 +293,3 @@ try (WmfImage image = graphics.endRecording()) {
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 歡迎隨意探索這些資源，獲得進一步的學習與支持。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

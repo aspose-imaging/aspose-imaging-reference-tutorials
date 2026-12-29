@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 Java 影像處理：載入和擷取像素
 
 在當今的數位世界中，高效處理影像對於從事 Web 開發、多媒體應用程式或資料分析的開發人員至關重要。本教學將指導您使用 Java 中強大的 Aspose.Imaging 庫載入圖像並提取像素值。無論您是經驗豐富的開發人員還是剛入門，您都將學習如何利用 Aspose.Imaging for Java 函式庫來精確處理影像。
@@ -207,11 +202,3 @@ for (int y = desiredArea.getTop(); y < bottom; ++y) {
 - **支援**：加入社區 [Aspose 論壇](https://forum.aspose.com/c/imaging/14) 如有任何疑問或討論。
 
 透過學習本教程，您現在可以使用 Aspose.Imaging 在 Java 中處理複雜的圖像處理任務。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

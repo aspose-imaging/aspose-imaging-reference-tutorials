@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek keverése Aspose.Imaging Java használatával: Teljes körű bemutató
 
 ## Bevezetés
@@ -213,11 +208,3 @@ V: Győződjön meg arról, hogy az átfedés és a háttérképek nagy felbont�
 - **Támogatási fórum**: [Aspose képalkotási támogatás](https://forum.aspose.com/c/imaging/14)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy elkezdj képeket keverni az Aspose.Imaging for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

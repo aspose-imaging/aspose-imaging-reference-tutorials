@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Poznaj efektywne ładowanie i zmianę rozmiaru obrazów w .NET dzięki Aspose.Imaging
 
 ## Wstęp
@@ -169,11 +164,3 @@ Więcej informacji znajdziesz w następujących zasobach:
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Wypróbuj Aspose.Imaging dla platformy .NET i przenieś swoje możliwości przetwarzania obrazów na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

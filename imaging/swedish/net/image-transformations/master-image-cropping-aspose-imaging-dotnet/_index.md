@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbeskärning i .NET med Aspose.Imaging
 
 ## Introduktion
@@ -151,11 +146,3 @@ A5: Uppgifterna inkluderar storleksändring, formatkonvertering och avancerad re
 - **Gratis provperiod:** Börja med en provperiod via [här](https://releases.aspose.com/imaging/net/).
 - **Tillfällig licens:** Begär en för utökad testning via [den här länken](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Gå med i communityforumet på [Aspose-stöd](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

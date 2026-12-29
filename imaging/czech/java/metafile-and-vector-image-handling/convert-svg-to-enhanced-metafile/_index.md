@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod SVG do EMF pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -127,11 +121,3 @@ A4: Ano, můžete získat dočasný řidičský průkaz [zde](https://purchase.a
 ### Q5: Jak mohu získat podporu nebo se zeptat na otázky ohledně Aspose.Imaging pro Javu?
 
 A5: Můžete navštívit fórum podpory Aspose.Imaging pro Javu [zde](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

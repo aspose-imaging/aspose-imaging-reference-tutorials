@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการรูปภาพ TIFF ด้วย Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ using (TiffImage image1 = (TiffImage)Image.Load(dataDir + "/sample.tif"))
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 บทช่วยสอนนี้ช่วยให้คุณมีเครื่องมือในการจัดการรูปภาพ TIFF อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging .NET เริ่มนำเทคนิคเหล่านี้ไปใช้ในโครงการของคุณและสำรวจความเป็นไปได้อื่นๆ ที่นำเสนอโดยไลบรารีอันทรงพลังนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

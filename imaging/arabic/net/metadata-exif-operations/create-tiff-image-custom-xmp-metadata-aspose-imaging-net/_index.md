@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صور TIFF وحفظها باستخدام بيانات تعريف XMP مخصصة باستخدام Aspose.Imaging .NET
 ## مقدمة
 هل ترغب في إدارة بيانات تعريف الصور بفعالية أثناء عملك في تطوير البرمجيات أو إدارة الأصول الرقمية؟ يُعد التعامل مع بيانات تعريف الصور أمرًا أساسيًا لدقة التعامل والتنظيم. سيرشدك هذا البرنامج التعليمي إلى كيفية إنشاء صور TIFF وحفظها باستخدام بيانات تعريف XMP مخصصة باستخدام Aspose.Imaging for .NET، مما يُحسّن سير عملك ويحافظ على سجلات بيانات تعريف شاملة بسهولة.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## خاتمة
 في هذا البرنامج التعليمي، استكشفنا كيفية إنشاء صور TIFF وحفظها باستخدام بيانات تعريف XMP مخصصة باستخدام Aspose.Imaging لـ .NET. باتباع الخطوات الموضحة، يمكنك تحسين إمكانيات إدارة الصور لديك وضمان سجلات بيانات تعريف شاملة. لتعميق فهمك، جرّب أنواعًا مختلفة من حزم البيانات التعريفية واستكشف الميزات الإضافية التي يقدمها Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

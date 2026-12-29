@@ -9,12 +9,6 @@ url: /es/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo combinar imágenes PNG con Aspose.Imaging para Java
 
 Combinar archivos PNG es una tarea común cuando necesitas crear gráficos compuestos, marcas de agua o elementos de UI dinámicos. En este tutorial aprenderás **cómo combinar PNG** imágenes usando Aspose.Imaging para Java, con una imagen superpuesta y control de opacidad. Recorreremos cada paso, desde configurar el entorno hasta guardar la imagen combinada final, para que puedas comenzar a crear visuales de aspecto profesional de inmediato.
@@ -149,11 +143,3 @@ Combinar imágenes PNG con Aspose.Imaging para Java es sencillo y altamente pers
 **Última actualización:** 2026-01-09  
 **Probado con:** Aspose.Imaging for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

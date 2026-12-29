@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memutar Gambar JPEG Menggunakan Aspose.Imaging di Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Untuk informasi lebih lanjut dan untuk menjelajah lebih jauh:
 - **Unduh Aspose.Imaging**: [Halaman Rilis](https://releases.aspose.com/imaging/net/)
 - **Opsi Lisensi Pembelian**: [Beli Sekarang](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis dan Lisensi Sementara**: Lihat opsi uji coba di [Bagian Unduhan](https://releases.aspose.com/imaging/net/) atau memperoleh lisensi sementara melalui [Formulir Permintaan Lisensi](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

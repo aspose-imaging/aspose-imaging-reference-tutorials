@@ -65,10 +65,6 @@ url: /fr/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire pivoter les pages TIFF en Java et les exporter avec Aspose
 
 ### Introduction
@@ -240,12 +236,3 @@ R : Consultez le [forum d'assistance](https://forum.aspose.com/c/imaging/14) p
 - [Traiter le TIFF multi‑pages Java avec Aspose.Imaging](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [Diviser les cadres TIFF multi‑pages avec Aspose.Imaging pour Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Traitement efficace des cadres TIFF en Java avec Aspose.Imaging](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst EXIF tagy z obrázků JPEG pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -148,11 +143,3 @@ A5: Zpracovávejte obrazy paralelně, pokud je to možné, a zajistěte správn�
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na cestu s Aspose.Imaging pro .NET ještě dnes a začněte využívat sílu obrazových metadat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

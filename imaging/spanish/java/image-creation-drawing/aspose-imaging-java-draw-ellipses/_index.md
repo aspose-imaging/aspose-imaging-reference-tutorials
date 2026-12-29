@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Imaging Java: Dibujando elipses con contornos punteados y continuos
 
 ## Introducción
@@ -209,11 +204,3 @@ Siguiendo esta guía, has aprendido a dibujar elipses con contornos punteados y 
 - **Apoyo**: https://forum.aspose.com/c/imaging/14
 
 Esperamos que este tutorial te haya sido útil. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

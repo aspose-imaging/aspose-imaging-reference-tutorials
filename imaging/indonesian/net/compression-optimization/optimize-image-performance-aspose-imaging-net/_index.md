@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengoptimalkan Kinerja Gambar di .NET dengan Aspose.Imaging: Memuat dan Menyesuaikan Kontras
 
 ## Perkenalan
@@ -173,11 +168,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami fitur-fitur Aspose.
 - **Forum Dukungan**: [Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Ambil langkah berikutnya dengan menerapkan pengoptimalan ini dalam proyek .NET Anda dan jelajahi bagaimana Aspose.Imaging dapat meningkatkan tugas pemrosesan gambar Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

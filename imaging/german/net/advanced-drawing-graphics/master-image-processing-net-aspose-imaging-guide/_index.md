@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung in .NET mit Aspose.Imaging meistern: Ein umfassender Leitfaden für Entwickler
 
 ## Einführung
@@ -182,11 +177,3 @@ A5: Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/imaging/1
 - **Herunterladen:** Holen Sie sich die neueste Version von Aspose.Imaging von [Hier](https://releases.aspose.com/imaging/net/).
 - **Kaufen:** Kaufen Sie Lizenzen für die kommerzielle Nutzung über [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion:** Testen Sie die Funktionen mit einer temporären Lizenz, die unter verfügbar ist. [Asposes Testseite](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

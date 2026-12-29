@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการกรองภาพและเอฟเฟ็กต์ใน .NET สำหรับ Aspose.Imaging
 
 เรียนรู้วิธีใช้เอฟเฟ็กต์ภาพระดับมืออาชีพด้วยบทช่วยสอนการกรอง Aspose.Imaging .NET ของเรา คำแนะนำโดยละเอียดเหล่านี้สาธิตวิธีการใช้ฟิลเตอร์ประเภทต่างๆ การใช้เอฟเฟ็กต์เบลอและปรับความคมชัด การลดสัญญาณรบกวนด้วยฟิลเตอร์ Wiener และ Gaussian และสร้างอัลกอริทึมการปรับปรุงภาพแบบกำหนดเอง บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้จริง ซึ่งแสดงวิธีการสร้างภาพที่สวยงามด้วยความสามารถในการกรองขั้นสูงที่ช่วยปรับปรุงแอปพลิเคชันการประมวลผลภาพ .NET ของคุณ
@@ -45,11 +40,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

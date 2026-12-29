@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：高效圖像加載和裁剪
 
 您是否希望簡化 Java 中的影像處理任務？ Aspose.Imaging Java 提供強大的功能，可協助您有效地載入、快取和裁剪圖像。本教學將指導您使用 Aspose.Imaging for Java 實作這些功能，從而提升效能和工作流程。
@@ -195,11 +190,3 @@ Aspose.Imaging 支援多種格式，包括 JPEG、PNG、GIF、BMP、TIFF 等。
 - **臨時執照**：透過以下方式取得臨時許可證進行評估 [購買頁面](https://purchase。aspose.com/temporary-license/).
 
 立即開始實作這些功能，並在您的 Java 應用程式中體驗增強的影像處理能力。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

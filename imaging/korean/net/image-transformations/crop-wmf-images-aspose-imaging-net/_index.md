@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 WMF 이미지를 자르는 방법: 포괄적인 가이드
 
 ## 소개
@@ -148,11 +143,3 @@ Aspose.Imaging을 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - **임시 면허:** 평가 목적으로 임시 라이센스를 얻으십시오. [Aspose 구매](https://purchase.aspose.com/temporary-license/)
 
 이 포괄적인 가이드를 따라 하면 이제 .NET 애플리케이션에서 WMF 이미지를 효율적으로 처리할 수 있게 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

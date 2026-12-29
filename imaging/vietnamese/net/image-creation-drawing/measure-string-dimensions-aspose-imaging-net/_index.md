@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đo kích thước chuỗi bằng Aspose.Imaging cho .NET
 ## Giới thiệu
 Đo không gian mà một đoạn văn bản sẽ chiếm khi được hiển thị là rất quan trọng để thiết kế UI động, tạo đồ họa hoặc quản lý bố cục in. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Imaging cho .NET để đo kích thước chuỗi chính xác trong các ứng dụng của bạn.
@@ -132,11 +127,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách đo kích th�
 - [Dùng thử miễn phí](https://releases.aspose.com/imaging/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

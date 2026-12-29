@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Többszálú DJVU képfeldolgozás elsajátítása Aspose.Imaging .NET segítségével
 
 ## Bevezetés
@@ -192,11 +187,3 @@ Az Aspose.Imaging .NET segítségével többszálú DJVU feldolgozás megvalós�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) 
 
 Lépj be az Aspose.Imaging hatékony képfeldolgozási útjára, és hozd ki a legtöbbet a többszálú DJVU képfeldolgozásból a .NET-ben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

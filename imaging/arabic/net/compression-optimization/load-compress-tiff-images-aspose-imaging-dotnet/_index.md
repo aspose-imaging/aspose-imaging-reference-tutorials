@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صور TIFF وضغطها باستخدام Aspose.Imaging .NET: دليل شامل
 
 ## مقدمة
@@ -166,11 +161,3 @@ A4: يقلل حجم الملف بشكل كبير مع الحفاظ على جود
 - **نسخة تجريبية مجانية**:اختبر الميزات عن طريق التنزيل من [الإصدارات](https://releases.aspose.com/imaging/net/).
 - **رخصة مؤقتة**: اطلب ترخيصًا مؤقتًا في [ترخيص Aspose](https://purchase.aspose.com/temporary-license/).
 - **الدعم والمجتمع**:انضم إلى المناقشات أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhị phân hóa với Ngưỡng Otsu trên Hình ảnh DICOM trong Aspose.Imaging cho .NET
 
 Trong thế giới xử lý và thao tác hình ảnh, các công cụ và thư viện hiệu quả là điều cần thiết. Aspose.Imaging for .NET là một trong những thư viện mạnh mẽ như vậy, giúp các nhà phát triển làm việc với nhiều định dạng hình ảnh khác nhau, bao gồm các tệp DICOM (Digital Imaging and Communications in Medicine). Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá quy trình nhị phân hóa với Otsu Threshold trên hình ảnh DICOM bằng Aspose.Imaging for .NET. Chúng tôi sẽ chia nhỏ quy trình thành các bước dễ thực hiện, đảm bảo rằng bạn có thể triển khai tính năng này một cách liền mạch trong các dự án của mình.
@@ -98,11 +92,3 @@ A4: Để biết tài liệu, hãy truy cập [Aspose.Imaging cho tài liệu .N
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.Imaging cho .NET trước khi mua không?
 
 A5: Có, bạn có thể khám phá các khả năng của Aspose.Imaging cho .NET bằng cách tải xuống bản dùng thử miễn phí từ [liên kết này](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

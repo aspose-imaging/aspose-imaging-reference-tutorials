@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zastosować obrócony znak wodny w .NET przy użyciu Aspose.Imaging
 
 ## Wstęp
@@ -162,11 +157,3 @@ Udało Ci się nauczyć, jak zastosować obrócony tekstowy znak wodny do obrazu
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Spróbuj wykonać poniższe kroki i zobacz, jak Aspose.Imaging może usprawnić zadania związane z przetwarzaniem obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

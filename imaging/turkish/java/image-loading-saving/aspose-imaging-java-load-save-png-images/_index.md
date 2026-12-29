@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PNG Görüntülerini Yüklemek ve Kaydetmek için Aspose.Imaging Java Nasıl Uygulanır
 
 ## giriiş
@@ -181,11 +176,3 @@ Bu çözümleri uygulamaya hazır mısınız? Bir sonraki projenizde deneyin!
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Sorunsuz görüntü işleme ve düzenleme için Aspose.Imaging'in tüm potansiyelinden yararlanmak amacıyla bu teknikleri Java projelerinize uygulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

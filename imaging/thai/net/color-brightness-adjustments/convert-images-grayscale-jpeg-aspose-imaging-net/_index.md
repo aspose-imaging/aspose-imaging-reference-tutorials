@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแปลงรูปภาพเป็น JPEG แบบโทนสีเทาโดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ for (int i = 0; i < colorTypes.Length; ++i)
 - **ทดลองใช้งานฟรี:** ภาษาไทย: https://releases.aspose.com/imaging/net/
 - **ใบอนุญาตชั่วคราว:** https://purchase.aspose.com/ใบอนุญาตชั่วคราว/
 - **สนับสนุน:** ภาษาไทย: https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

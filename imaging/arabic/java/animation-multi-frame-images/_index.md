@@ -79,10 +79,6 @@ url: /ar/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملفات TIFF متعددة الصفحات و GIF متحركة في Java – دروس تحريك Aspose.Imaging
 
 إذا كنت تبحث عن مشاريع **create animated GIF Java** — أو تحتاج إلى ملفات **create multi page tiff** للتقارير أو الأرشفة أو معالجة الصور على دفعات — فإن هذا الدليل يغطي احتياجاتك. سنستعرض المفاهيم الأساسية، ونوضح لماذا تُعد Aspose.Imaging المكتبة المفضلة للرسوم المتحركة في Java ومعالجة الصور متعددة الإطارات، وسنوجهك إلى دروس عملية تُظهر كل شيء من التحكم في إطارات GIF إلى إنشاء ملفات TIFF متعددة الصفحات.
@@ -149,13 +145,13 @@ public class CreateMultiPageTiff {
 5. **حفظ** الرسوم المتحركة إلى القرص أو إلى تدفق إخراج.
 
 ## موارد إضافية
-- [تحرير GIF متقدم في Java باستخدام Aspose.Imaging: التحكم في الإطارات والحلقات]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [تحويل TIFF إلى إطارات BMP باستخدام Aspose.Imaging في Java]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [إنشاء GIF متحركة من الإطارات باستخدام Aspose.Imaging للـ Java (دليل)]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [إنشاء PNG متحركة في Java باستخدام Aspose.Imaging: دليل شامل]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [إنشاء TIFF متعدد الصفحات باستخدام Aspose.Imaging للـ Java: دليل كامل]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [إنشاء PNG متحركة في Java باستخدام Aspose.Imaging: دليل المطور]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [معالجة TIFF متعددة الإطارات بفعالية في Java باستخدام Aspose.Imaging]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [تحرير GIF متقدم في Java باستخدام Aspose.Imaging: التحكم في الإطارات والحلقات](./gif-manipulation-java-aspose-imaging-guide/)
+- [تحويل TIFF إلى إطارات BMP باستخدام Aspose.Imaging في Java](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [إنشاء GIF متحركة من الإطارات باستخدام Aspose.Imaging للـ Java (دليل)](./create-gif-from-frames-aspose-imaging-java/)
+- [إنشاء PNG متحركة في Java باستخدام Aspose.Imaging: دليل شامل](./aspose-imaging-java-animated-png-guide/)
+- [إنشاء TIFF متعدد الصفحات باستخدام Aspose.Imaging للـ Java: دليل كامل](./create-multi-page-tiff-aspose-imaging-java/)
+- [إنشاء PNG متحركة في Java باستخدام Aspose.Imaging: دليل المطور](./create-animated-png-aspose-imaging-java-guide/)
+- [معالجة TIFF متعددة الإطارات بفعالية في Java باستخدام Aspose.Imaging](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [توثيق Aspose.Imaging للـ Java]([Aspose.Imaging for Java Documentation](https://docs.aspose.com/imaging/java/))
 - [مرجع API لـ Aspose.Imaging للـ Java]([Aspose.Imaging for Java API Reference](https://reference.aspose.com/imaging/java/))
 - [تحميل Aspose.Imaging للـ Java]([Download Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/))
@@ -195,11 +191,3 @@ public class CreateMultiPageTiff {
 - [تحويل TIFF متعدد الصفحات إلى BMP باستخدام Aspose.Imaging للـ Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [تقسيم إطارات TIFF متعدد الصفحات باستخدام Aspose.Imaging للـ Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [ضغط Java Multi Page Tiff Ccittfax3 باستخدام Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

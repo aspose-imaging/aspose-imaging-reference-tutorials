@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java'da Ustalaşma: TIFF Çerçevelerini Yükleme, Kopyalama ve Kaydetme
 
 ## giriiş
@@ -212,11 +207,3 @@ Bu eğitimde, Aspose.Imaging for Java kullanarak TIFF karelerini yükleme, kopya
 - **Ücretsiz Deneme**: Özellikleri test etmek için ücretsiz denemeyle başlayın [Aspose'un web sitesi](https://releases.aspose.com/imaging/java/)
 - **Geçici Lisans**: Genişletilmiş değerlendirme için geçici bir lisans edinin [Burada](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

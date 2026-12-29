@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและส่งออกรูปภาพ TIFF ด้วย Aspose.Imaging สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ A: แม้ว่าจะมีรุ่นทดลองใช้งาน�
 ## ทรัพยากร
 - **เอกสารประกอบ:** [เอกสารประกอบ Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **ดาวน์โหลดห้องสมุด:** [Aspose.Imaging เปิดตัว](https://releases.aspose.com/imaging)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

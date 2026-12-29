@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง GIF เคลื่อนไหวโดยใช้ Aspose.Imaging .NET: คู่มือที่ครอบคลุม
 
 การสร้าง GIF เคลื่อนไหวจากเฟรมหลายเฟรมสามารถปรับปรุงแอปพลิเคชันบนเว็บหรือเดสก์ท็อปของคุณได้อย่างมาก ไม่ว่าคุณจะกำลังออกแบบเว็บไซต์แบบโต้ตอบหรือพัฒนาซอฟต์แวร์ที่ต้องใช้ภาพเคลื่อนไหว การฝึกฝนการสร้าง GIF ถือเป็นสิ่งสำคัญ ในคู่มือฉบับสมบูรณ์นี้ เราจะมาสำรวจวิธีการสร้าง GIF เคลื่อนไหวโดยใช้ Aspose.Imaging สำหรับ .NET โดยเน้นที่การใช้งานแบบหลายเฟรม
@@ -156,11 +151,3 @@ GIF เคลื่อนไหวสามารถใช้ได้ในส�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 ใช้ทรัพยากรเหล่านี้และเริ่มสร้าง GIF แบบไดนามิกวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

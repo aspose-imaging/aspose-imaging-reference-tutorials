@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java による画像の読み込みとキャストの習得
 
 ## 導入
@@ -170,11 +165,3 @@ RasterImage rasterImage = (RasterImage) image;
 - **サポート**ヘルプを受ける [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
 
 Aspose.Imaging for Java を活用することで、複雑な画像処理タスクを簡単かつ効率的に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

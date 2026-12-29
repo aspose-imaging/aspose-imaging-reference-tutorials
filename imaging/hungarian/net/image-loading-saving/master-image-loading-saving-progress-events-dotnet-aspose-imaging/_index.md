@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képbetöltés és -mentés elsajátítása .NET-ben, Progress Events használatával az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -214,11 +209,3 @@ Ez az oktatóanyag végigvezetett a képek betöltésének és mentésének megv
    - Ez egy hatékony könyvtár különféle képfeldolgozási feladatokhoz, beleértve a formátumkonverziót, a szerkesztést és a metaadatok kezelését.
 4. **Használhatom az Aspose.Imaging-et egy kereskedelmi projektben?**
    - Igen, a licenc megvásárlása után. Ideiglenes licencet kérhet kiértékelésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

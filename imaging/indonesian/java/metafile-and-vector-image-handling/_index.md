@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Metafile dan Gambar Vektor
 
 ## Perkenalan
@@ -63,11 +57,3 @@ Pelajari cara memanfaatkan kekuatan Aspose.Imaging untuk Java dalam panduan lang
 Pelajari cara mengonversi SVG ke EMF menggunakan Aspose.Imaging untuk Java. Pertahankan kualitas dan skalabilitas gambar dengan mudah.
 ### [Sinkronkan Properti Root dalam Gambar](./synchronize-root-property-in-images/)
 Pelajari cara menyinkronkan properti root dalam gambar menggunakan Aspose.Imaging untuk Java. Pastikan pemrosesan gambar aman dengan panduan langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

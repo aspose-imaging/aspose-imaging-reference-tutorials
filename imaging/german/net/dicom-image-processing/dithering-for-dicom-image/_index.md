@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM-Bilddithering leicht gemacht mit Aspose.Imaging für .NET
 
 Dithering ist eine grundlegende Bildverarbeitungstechnik, die verwendet wird, um die Anzahl der Farben in einem Bild zu reduzieren und gleichzeitig die visuelle Qualität zu erhalten. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie mit Aspose.Imaging für .NET Dithering auf einem DICOM-Bild durchführen. Diese leistungsstarke Bibliothek bietet zahlreiche Funktionen zur Bildbearbeitung und -verarbeitung und ist somit eine hervorragende Wahl für Entwickler, die mit medizinischen Bildern arbeiten. 
@@ -100,11 +94,3 @@ A4: Einige Alternativen zu Aspose.Imaging für .NET sind ImageMagick, OpenCV und
 ### F5: Wie erhalte ich Support für Aspose.Imaging für .NET?
 
 A5: Hilfe und Unterstützung finden Sie auf der [Aspose.Imaging-Foren](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar di Java dengan Aspose.Imaging
 
 **Perkenalan**
@@ -210,11 +205,3 @@ Selamat! Anda telah mempelajari cara memuat, memanipulasi, dan menyimpan gambar 
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Mulailah menerapkan teknik manipulasi gambar yang hebat ini dalam proyek Java Anda hari ini dengan Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

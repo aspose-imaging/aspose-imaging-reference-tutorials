@@ -10,12 +10,6 @@ url: /cs/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Fixed Threshold Binarization s Aspose.Imaging pro Java
 
 ## Úvod
@@ -140,11 +134,3 @@ Pokud narazíte na problémy, neváhejte požádat o pomoc na [Aspose.Imaging su
 **Poslední aktualizace:** 2026-01-14  
 **Testováno s:** Aspose.Imaging pro Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

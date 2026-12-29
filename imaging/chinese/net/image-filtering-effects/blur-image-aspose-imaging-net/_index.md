@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 模糊图像
 
 模糊图像可以增强其美感或有效地遮盖敏感信息——这是图像处理任务中的常见需求。本指南将向您展示如何使用 .NET 的 Aspose.Imaging 库来应用高斯模糊效果。
@@ -154,11 +149,3 @@ rasterImage.Save(outputDir + "/BlurAnImage_out.gif");
 - **免费试用**： [开始免费试用](https://releases.aspose.com/imaging/net/)
 - **临时执照**： [获取临时驾照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

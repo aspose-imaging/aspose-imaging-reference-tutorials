@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te Görüntüleri DICOM'a Aktarma
 
 Tıbbi görüntüleme alanında, Tıpta Dijital Görüntüleme ve İletişim (DICOM) formatı tartışmasız kraldır. DICOM dosyaları tıbbi görüntüleri ve ilgili bilgileri depolar ve yönetir, farklı sağlık sistemleri arasında tıbbi görüntülerin sorunsuz bir şekilde değiştirilmesini ve yorumlanmasını kolaylaştırır. .NET uygulamanızda DICOM dosyalarıyla çalışmak istiyorsanız doğru yerdesiniz. Bu eğitimde, süreci basitleştiren güçlü bir kütüphane olan Aspose.Imaging for .NET kullanarak görüntüleri DICOM'a nasıl aktaracağınızı ele alacağız. Bu kılavuzun sonunda, Aspose.Imaging for .NET'in potansiyelinden yararlanma ve DICOM dosyalarını zahmetsizce oluşturma bilgisine sahip olacaksınız.
@@ -114,11 +108,3 @@ A4: Aspose.Imaging for .NET, dönüştürme işlemi sırasında DICOM meta veril
 ### S5: Aspose.Imaging for .NET'in deneme sürümü mevcut mu?
 
 A5: Evet, Aspose.Imaging for .NET'in yeteneklerini değerlendirmek için ücretsiz deneme sürümüne erişebilirsiniz. Deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการ SVG ใน Java ด้วย Aspose.Imaging: โหลด บันทึก และส่งออก
 
 ## การแนะนำ
@@ -285,11 +280,3 @@ public String onImageResourceReady(byte[] imageData, int imageType, String sugge
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 ร่วมออกเดินทางกับ Aspose.Imaging Java วันนี้เพื่อปลดล็อคความสามารถในการประมวลผลภาพอันทรงพลังในแอพพลิเคชั่นของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

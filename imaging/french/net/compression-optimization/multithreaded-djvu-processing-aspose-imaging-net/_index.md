@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images DJVU multithread avec Aspose.Imaging .NET
 
 ## Introduction
@@ -192,11 +187,3 @@ En implémentant le traitement DJVU multithread avec Aspose.Imaging .NET, vous p
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Lancez-vous dans votre voyage vers un traitement d'image efficace avec Aspose.Imaging et libérez tout le potentiel du traitement d'image DJVU multithread dans .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

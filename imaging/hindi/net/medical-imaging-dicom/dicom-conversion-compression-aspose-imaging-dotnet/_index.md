@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके संपीड़न विकल्पों के साथ DICOM रूपांतरण के लिए व्यापक गाइड
 
 ## परिचय
@@ -208,11 +203,3 @@ Aspose.Imaging .NET के साथ काम करते समय, प्र
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 1. **क्या मैं Aspose.Imaging का निःशुल्क उपयोग कर सकता हूँ?**
    - हां, आप शुरुआत कर सकते हैं [मुफ्त परीक्षण](https://purchase.aspose.com/temporary-license/), जो आपको खरीदने से पहले सुविधाओं का मूल्यांकन करने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

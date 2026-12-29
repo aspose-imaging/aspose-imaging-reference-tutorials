@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung meistern: DICOM-Helligkeit mit Aspose.Imaging für Java anpassen
 
 ## Einführung
@@ -186,11 +181,3 @@ Bereit, diese Lösung zu implementieren? Tauchen Sie jetzt in den Code ein!
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Imaging für Java, um Ihre Bildverarbeitungsaufgaben mit Leichtigkeit und Präzision zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

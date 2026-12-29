@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak Bir WebP Görüntüsü Oluşturma ve Kaydetme
 
 ## giriiş
@@ -189,11 +184,3 @@ C5: Oldukça yetenekli olsa da bazı gelişmiş özellikler ticari lisans gerekt
 - **Destek**: [Aspose Görüntüleme Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kaynaklar ve bu kılavuzla, Aspose.Imaging kullanarak WebP görüntülerini Java projelerinize entegre etmeye başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /vi/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đường cắt trong TIFF bằng Aspose.Imaging cho Java
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **cách tạo đường cắt** trong tệp TIFF và cách trích xuất các đường đã tồn tại bằng Aspose.Imaging cho Java. Khi kết thúc, bạn sẽ có thể chuyển đổi hình ảnh TIFF thành các tệp PSD có thể chỉnh sửa hoàn toàn, sẵn sàng cho Photoshop hoặc bất kỳ trình chỉnh sửa nào hỗ trợ vector.
@@ -280,10 +276,3 @@ A: Các hình dạng phức tạp có thể cần điều chỉnh thủ công sa
 - [Chuyển đổi hình ảnh sang PSD với Aspose.Imaging cho Java – Hướng dẫn từng bước](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Cách chuyển đổi TIFF sang GraphicsPath với Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Tải và lưu ảnh TIFF hiệu quả trong Java với Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

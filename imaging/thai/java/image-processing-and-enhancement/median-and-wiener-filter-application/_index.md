@@ -9,12 +9,6 @@ url: /th/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Median Filter Java – ใช้ Median และ Wiener Filters
 
 ในโลกของการประมวลผลภาพ การกำจัดสัญญาณรบกวนและการปรับปรุงคุณภาพภาพเป็นงานที่สำคัญ ด้วย **median filter java** คุณสามารถทำความสะอาดภาพที่มีสัญญาณรบกวนได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging for Java ในบทแนะนำนี้ เราจะพาคุณผ่านขั้นตอนการใช้ Median และ Wiener filters เพื่อลดสัญญาณรบกวนของภาพ เพื่อให้คุณได้ผลลัพธ์ระดับมืออาชีพโดยไม่ต้องเขียนโค้ดซับซ้อน
@@ -114,11 +108,3 @@ A5: ใช่, คุณสามารถรวม Aspose.Imaging for Java เ�
 **อัปเดตล่าสุด:** 2026-01-17  
 **ทดสอบด้วย:** Aspose.Imaging for Java 24.11  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

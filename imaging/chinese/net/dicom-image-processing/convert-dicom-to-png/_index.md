@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 将 DICOM 转换为 PNG
 
 在医学影像领域，DICOM（医学数字成像与通信）是一种广泛用于存储和共享医学图像的格式。然而，当您需要将 DICOM 文件转换为更常见的图像格式（例如 PNG）时，Aspose.Imaging for .NET 可以帮您解决这一难题。本教程将指导您使用 Aspose.Imaging for .NET 将 DICOM 文件转换为 PNG 格式。
@@ -105,11 +99,3 @@ A3：如果有任何限制，则取决于 DICOM 文件本身和您选择的 PNG 
 ### 问题 5：除了 PNG，我可以将 DICOM 文件转换为其他图像格式吗？
 
 答5：是的，Aspose.Imaging for .NET 支持多种图像格式。您可以根据需要将 DICOM 文件转换为 JPEG、BMP、TIFF 等格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

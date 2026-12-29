@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie imagens BMP impressionantes com Aspose.Imaging Java: desenhando e salvando linhas
 
 ## Introdução
@@ -214,11 +209,3 @@ Os próximos passos incluem explorar recursos mais avançados, como lidar com di
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia, você estará bem equipado para integrar o Aspose.Imaging aos seus projetos Java e obter recursos robustos de manipulação de imagens. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

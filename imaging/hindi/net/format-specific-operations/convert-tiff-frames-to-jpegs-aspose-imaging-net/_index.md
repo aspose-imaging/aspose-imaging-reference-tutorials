@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके TIFF फ़्रेम को JPEG में बदलें: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -227,11 +222,3 @@ Aspose.Imaging को विभिन्न प्रणालियों म�
    - यह एक शक्तिशाली लाइब्रेरी है जो रूपांतरण और संपादन कार्यों सहित छवि हेरफेर को सरल बनाती है।
 2. **क्या मैं Aspose.Imaging का उपयोग करके TIFF छवियों को JPEG के अलावा अन्य प्रारूपों में परिवर्तित कर सकता हूँ?**
    - हां, Aspose.Imaging रूपांतरण के लिए छवि प्रारूपों की एक विस्तृत श्रृंखला का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 加载和调整 DICOM 图像大小
 
 ## 介绍
@@ -202,11 +197,3 @@ image.save(outputFile, new BmpOptions());
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 本教程将帮助您掌握使用 Aspose.Imaging Java 处理 DICOM 图像的知识，确保您的应用程序高效且可扩展。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

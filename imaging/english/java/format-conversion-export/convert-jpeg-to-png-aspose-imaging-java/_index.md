@@ -12,11 +12,6 @@ keywords:
 - convert JPEG to PNG
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Processing with Aspose.Imaging Java: Convert and Save JPEG Images
 
 ## Introduction
@@ -270,11 +265,3 @@ A: Yes, with proper resource management it can handle extensive processing tasks
 **Last Updated:** 2026-04-02  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

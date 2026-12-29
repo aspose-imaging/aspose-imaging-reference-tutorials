@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie den Hintergrund eines PNG-Bildes effizient mit Aspose.Imaging .NET
 
 ## Einführung
@@ -157,11 +152,3 @@ A: Verwenden Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten un
 - **Kostenlose Testversion**: [Kostenlos starten](https://releases.aspose.com/imaging/net/)
 - **Temporäre Lizenz**: [Erwerben Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

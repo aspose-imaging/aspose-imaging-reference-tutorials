@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและบันทึกรูปภาพโดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -198,11 +193,3 @@ Aspose.Imaging สำหรับ Java มีความหลากหลา�
 - **ฟอรั่มการสนับสนุน:** รับความช่วยเหลือและแบ่งปันข้อมูลเชิงลึกเกี่ยวกับ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/imaging/10).
 
 เมื่อทำตามบทช่วยสอนนี้แล้ว คุณก็จะมีทักษะอันมีค่าในการประมวลผลภาพโดยใช้ Aspose.Imaging สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

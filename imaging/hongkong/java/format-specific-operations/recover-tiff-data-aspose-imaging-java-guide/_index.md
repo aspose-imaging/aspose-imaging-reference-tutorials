@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 實現 Java TIFF 資料復原：綜合指南
 
 ## 介紹
@@ -239,11 +234,3 @@ tiffImage.close();
 - **支援**：https://forum.aspose.com/c/imaging/14
 
 立即開始使用 Aspose.Imaging for Java 掌握 TIFF 影像復原的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

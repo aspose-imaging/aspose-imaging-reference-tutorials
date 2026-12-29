@@ -13,11 +13,6 @@ url: /ar/net/animation-multi-frame-images/create-multi-frame-tiff-images-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل JPEG إلى TIFF وإنشاء صور TIFF متعددة الإطارات باستخدام Aspose.Imaging لـ .NET
 
 ## المقدمة
@@ -259,14 +254,6 @@ using (TiffImage tiffImage = (TiffImage)Aspose.Imaging.Image.Create(outputSettin
 - تجربة أنواع ضغط أخرى وعمق ألوان مختلف.  
 - استكشاف ميزات Aspose.Imaging إضافية مثل معالجة البيانات الوصفية أو تحويل PDF.  
 - راجع [الوثائق الرسمية](https://reference.aspose.com/imaging/net/) للحصول على رؤى أعمق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

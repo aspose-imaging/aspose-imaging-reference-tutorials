@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के लिए जावा इमेज मास्किंग और पारदर्शिता ट्यूटोरियल
 
 हमारे इमेज मास्किंग और पारदर्शिता ट्यूटोरियल आपको दिखाते हैं कि जावा में Aspose.Imaging का उपयोग करके उन्नत चयन और मास्किंग तकनीकों को कैसे लागू किया जाए। ये व्यावहारिक गाइड प्रदर्शित करते हैं कि स्वचालित और मैन्युअल मास्क कैसे बनाएं, मैजिक वैंड चयन उपकरण लागू करें, अल्फा चैनलों के साथ काम करें और पारदर्शिता प्रभाव लागू करें। प्रत्येक ट्यूटोरियल में सामान्य मास्किंग परिदृश्यों के लिए विस्तृत जावा कोड उदाहरण शामिल हैं, जो आपको पेशेवर-ग्रेड चयन क्षमताओं के साथ परिष्कृत छवि संपादन एप्लिकेशन बनाने में मदद करते हैं।
@@ -36,11 +31,3 @@ Aspose.Imaging की शक्तिशाली ग्राफ़ कट व�
 - [Aspose.Imaging फ़ोरम](https://forum.aspose.com/c/imaging)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

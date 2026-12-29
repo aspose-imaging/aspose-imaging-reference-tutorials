@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как размыть изображение с помощью Aspose.Imaging для .NET
 
 Размытие изображений может повысить их эстетическую привлекательность или эффективно скрыть конфиденциальную информацию — обычное требование в задачах обработки изображений. Это всеобъемлющее руководство покажет вам, как использовать библиотеку Aspose.Imaging для .NET для применения эффектов размытия по Гауссу.
@@ -154,11 +149,3 @@ rasterImage.Save(outputDir + "/BlurAnImage_out.gif");
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/imaging/net/)
 - **Временная лицензия**: [Получите временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

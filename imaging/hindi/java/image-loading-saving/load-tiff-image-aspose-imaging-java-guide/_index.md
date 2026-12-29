@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके TIFF इमेज कैसे लोड करें: एक चरण-दर-चरण ट्यूटोरियल
 
 ## परिचय
@@ -199,11 +194,3 @@ try-with-resources कथन यह सुनिश्चित करता ह
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 अपनी समझ को गहरा करने और अपने एप्लिकेशन की इमेज प्रोसेसिंग क्षमताओं को और बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

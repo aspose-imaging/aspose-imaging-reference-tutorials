@@ -9,12 +9,6 @@ url: /zh/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for .NET 绘制弧线
 
 在图像处理领域，**如何绘制弧线** 是一个常见任务，可为任何图形增添视觉效果。使用 Aspose.Imaging for .NET，您只需几行 C# 代码即可生成 BMP 图像、设置图像尺寸，并使用画笔绘制弧线。完成本教程后，您将能够轻松绘制弧线、设置图形背景并保存生成的 BMP 文件。
@@ -152,11 +146,3 @@ A5：您可以访问 Aspose.Imaging 论坛获取支持和讨论，链接为 [her
 **最后更新：** 2026-02-09  
 **测试环境：** Aspose.Imaging 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

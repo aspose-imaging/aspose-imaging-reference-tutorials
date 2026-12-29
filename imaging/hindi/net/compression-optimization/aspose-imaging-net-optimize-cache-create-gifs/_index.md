@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging के साथ इमेज प्रोसेसिंग को अनुकूलित करें: कैश सेटिंग्स और कस्टम GIF पैलेट
 
 ## परिचय
@@ -195,11 +190,3 @@ Aspose.Imaging द्वारा दी जाने वाली अधिक 
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 आज ही Aspose.Imaging .NET में महारत हासिल करने की अपनी यात्रा शुरू करें और इमेज प्रोसेसिंग में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

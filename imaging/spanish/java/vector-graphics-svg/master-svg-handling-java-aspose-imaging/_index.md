@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el manejo de SVG en Java con Aspose.Imaging: Cargar, guardar y exportar
 
 ## Introducción
@@ -285,11 +280,3 @@ Al aprovechar Aspose.Imaging Java, podrá gestionar archivos SVG de forma eficaz
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Imaging Java para desbloquear potentes capacidades de procesamiento de imágenes en sus aplicaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /th/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกเฟรม TIFF หลายหน้าโดยใช้ Aspose.Imaging for Java
 
 ## บทนำ
@@ -121,11 +115,3 @@ A5: ใช่, Aspose.Imaging for Java รองรับรูปแบบภ�
 **อัปเดตล่าสุด:** 2026-01-04  
 **ทดสอบด้วย:** Aspose.Imaging for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

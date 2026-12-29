@@ -13,11 +13,6 @@ url: /ar/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل EMF إلى PDF باستخدام Aspose.Imaging Java - دليل خطوة بخطوة
 
 ### مقدمة
@@ -242,11 +237,3 @@ public class SaveEMFAsPDF {
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.Imaging 25.5 للغة Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

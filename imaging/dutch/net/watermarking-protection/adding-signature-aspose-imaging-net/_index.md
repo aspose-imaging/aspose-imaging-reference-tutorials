@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een handtekening toevoegen aan afbeeldingen met Aspose.Imaging .NET
 
 ## Invoering
@@ -164,11 +159,3 @@ Om verder te experimenteren, kunt u overwegen om te experimenteren met andere fu
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Met deze hulpmiddelen bent u goed toegerust om Aspose.Imaging verder te verkennen en het volledige potentieel ervan te benutten voor uw beeldverwerkingsbehoeften. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und zeichnen Sie mit Aspose.Imaging für Java ein Rasterbild auf eine SVG-Leinwand
 
 ## Einführung
@@ -190,11 +185,3 @@ In diesem Tutorial haben wir untersucht, wie man mit Aspose.Imaging für Java ei
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit dieser Anleitung sind Sie nun bestens gerüstet, Rasterbilder mit Aspose.Imaging für Java in SVG-Canvas zu integrieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

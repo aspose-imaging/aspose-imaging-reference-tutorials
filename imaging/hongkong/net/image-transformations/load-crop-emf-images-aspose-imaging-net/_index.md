@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 載入和裁剪 EMF 圖像：綜合指南
 
 ## 介紹
@@ -189,11 +184,3 @@ using (FileStream outputStream = new FileStream(outputDir + "/CroppingEMFImage_o
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 本指南旨在幫助您掌握將 EMF 影像處理功能有效整合到 .NET 應用程式中所需的知識和技能。使用 Aspose.Imaging，擴展您的開發工具包並增強專案功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

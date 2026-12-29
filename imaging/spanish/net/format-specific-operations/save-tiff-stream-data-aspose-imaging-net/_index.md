@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guardar datos de transmisión TIFF con Aspose.Imaging en .NET
 
 ## Introducción
@@ -151,11 +146,3 @@ Utilice transmisiones almacenadas en búfer y garantice la eliminación adecuada
 - **Apoyo:** [Soporte del foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esta guía está diseñada para ayudarte a aprovechar al máximo el potencial de Aspose.Imaging en tus proyectos .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

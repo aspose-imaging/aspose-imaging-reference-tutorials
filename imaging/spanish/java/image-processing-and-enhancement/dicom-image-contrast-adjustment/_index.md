@@ -10,12 +10,6 @@ url: /es/java/image-processing-and-enhancement/dicom-image-contrast-adjustment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo ajustar el contraste en imágenes DICOM con Aspose.Imaging para Java
 
 En la imaginería médica moderna, **cómo ajustar el contraste** puede marcar la diferencia entre un diagnóstico claro y un detalle pasado por alto. Este tutorial le guía a través de los pasos exactos para ajustar el contraste en archivos DICOM usando Aspose.Imaging para Java, y le muestra cómo convertir esas imágenes DICOM a BMP para una visualización fácil o un procesamiento adicional. Al final, tendrá un fragmento de código listo‑para‑usar que podrá insertar en cualquier proyecto Java.
@@ -129,11 +123,3 @@ R: El foro de la comunidad de Aspose.Imaging para Java ofrece documentación ext
 **Última actualización:** 2026-01-12  
 **Probado con:** Aspose.Imaging for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

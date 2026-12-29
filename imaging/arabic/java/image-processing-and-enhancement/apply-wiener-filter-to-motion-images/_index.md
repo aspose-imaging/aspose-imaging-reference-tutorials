@@ -9,12 +9,6 @@ url: /ar/java/image-processing-and-enhancement/apply-wiener-filter-to-motion-ima
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل معالجة الصور بجافا: مرشح واينر
 
 في هذا **دليل معالجة الصور بجافا**، سنوضح لك كيفية تحسين الصور التي تعرضت لطمس الحركة عن طريق تطبيق مرشح واينر باستخدام Aspose.Imaging for Java. ستشاهد كود خطوة بخطوة، وتتعرف على سبب فعالية المرشح، وتكتشف كيفية **تحويل الصورة إلى تدرج الرمادي java** عند الحاجة. في النهاية ستحصل على صورة نظيفة ومحدبة جاهزة للاستخدام اللاحق.
@@ -142,11 +136,3 @@ try (Image image = Image.load(dataDir + "your-motion-image.png"))
 **آخر تحديث:** 2026-01-09  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

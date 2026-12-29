@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 載入 JPEG 映像並存取其 EXIF 數據
 
 ## 介紹
@@ -175,11 +170,3 @@ if (exif != null)
 - **支持：** [Aspose 論壇支持](https://forum.aspose.com/c/imaging/14)
 
 請按照本指南操作，您將能夠使用 Aspose.Imaging for .NET 處理 JPEG 影像及其元資料。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

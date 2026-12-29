@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير صور DICOM باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -102,11 +96,3 @@ image.Save(dataDir + "RotatingDICOMImage_out.bmp", new BmpOptions());
 ### س5: هل هناك خيارات ترخيص لـ Aspose.Imaging لـ .NET؟
 
 ج5: نعم، يمكنك استكشاف خيارات الترخيص، بما في ذلك النسخة التجريبية المجانية والشراء، على [صفحة شراء Aspose.Imaging](https://purchase.aspose.com/buy) و [تراخيص مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

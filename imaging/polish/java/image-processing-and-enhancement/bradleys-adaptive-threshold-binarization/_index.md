@@ -10,12 +10,6 @@ url: /pl/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak binaryzować obraz przy użyciu Aspose.Imaging dla Javy
 
 Obrazy odgrywają kluczową rolę w świecie cyfrowym, zarówno na stronach internetowych, w dokumentach, jak i jako część różnych aplikacji. Jeśli zastanawiasz się **jak binaryzować obraz** efektywnie, szczególnie w formatach medycznych takich jak DICOM, trafiłeś we właściwe miejsce. Binaryzacja obrazu upraszcza go, przekształcając w czarno‑białą reprezentację, co jest idealne do dalszej analizy, OCR lub optymalizacji przechowywania. W tym samouczku przeprowadzimy cały proces przy użyciu Bradley’s Adaptive Threshold Binarization z Aspose.Imaging dla Javy.
@@ -130,11 +124,3 @@ Po głębsze zanurzenie się w manipulację obrazami, zajrzyj do oficjalnej doku
 **Ostatnia aktualizacja:** 2026-01-09  
 **Testowano z:** Aspose.Imaging dla Javy 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

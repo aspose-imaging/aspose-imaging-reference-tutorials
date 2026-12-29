@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging Java: Rysowanie elips z kropkowanymi i ciągłymi konturami
 
 ## Wstęp
@@ -209,11 +204,3 @@ Dzięki temu przewodnikowi nauczyłeś się rysować elipsy zarówno z kropkowan
 - **Wsparcie**: https://forum.aspose.com/c/imaging/14
 
 Mamy nadzieję, że ten samouczek był dla Ciebie pomocny. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

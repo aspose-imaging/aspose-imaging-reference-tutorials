@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini Java con Aspose.Imaging: caricamento, memorizzazione nella cache e ritaglio
 
 ## Introduzione
@@ -193,11 +188,3 @@ Come passaggi successivi, valuta la possibilità di esplorare funzionalità aggi
 - **Supporto:** [Forum di imaging Aspose](https://forum.aspose.com/c/imaging/14)
 
 Intraprendi il tuo viaggio verso l'elaborazione avanzata delle immagini con Aspose.Imaging per Java e scopri nuove potenzialità nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Aspose.Imaging Java-val: PNG betöltése és binarizálása
 
 ## Bevezetés
@@ -165,11 +160,3 @@ A5: Képek szekvenciális feldolgozása és a memória hatékony kezelése az ob
 - **Támogatás:** [Közösségi fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezen források felhasználásával tovább bővítheted az Aspose.Imaging for Java megértését és alkalmazását. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

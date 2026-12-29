@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách pha trộn hình ảnh bằng Aspose.Imaging Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ A: Đảm bảo hình ảnh nền và lớp phủ của bạn có độ phân gi
 - **Diễn đàn hỗ trợ**: [Hỗ trợ hình ảnh Aspose](https://forum.aspose.com/c/imaging/14)
 
 Với hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu pha trộn hình ảnh bằng Aspose.Imaging cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

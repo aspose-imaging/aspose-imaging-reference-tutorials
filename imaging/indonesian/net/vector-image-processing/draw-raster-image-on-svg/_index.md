@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Gambar Raster pada SVG di Aspose.Imaging untuk .NET
-
 
 Dalam dunia pemrograman .NET, Aspose.Imaging merupakan pustaka yang andal dan serbaguna untuk menangani berbagai tugas terkait gambar. Salah satu kemampuan menarik yang ditawarkannya adalah kemampuan untuk menggambar gambar raster pada kanvas SVG. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses menggambar gambar raster pada SVG menggunakan Aspose.Imaging untuk .NET.
 
@@ -106,14 +99,3 @@ Untuk informasi lebih lanjut dan dokumentasi terperinci, kunjungi [Dokumentasi A
 
 ### Bagaimana cara memperoleh lisensi sementara untuk Aspose.Imaging for .NET?
    Anda bisa mendapatkan lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

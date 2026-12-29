@@ -49,10 +49,6 @@ url: /pl/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie wyodrębniania klatek TIFF do formatu BMP przy użyciu Aspose.Imaging Java
 
 ## Wprowadzenie
@@ -226,10 +222,3 @@ A: Zdecydowanie tak. Umieść fragment w pętli, która skanuje folder i przetwa
 - [Konwertuj wieloklatkowy TIFF na JPEG przy użyciu Aspose.Imaging for Java – Kompletny przewodnik](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Podziel wielostronicowe klatki TIFF przy użyciu Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [przetwarzanie wieloklatkowego TIFF w Java przy użyciu Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar dengan Aspose.Imaging Java: Memuat dan Menyimpan File FODG sebagai PNG
 
 ## Perkenalan
@@ -216,11 +211,3 @@ Langkah Berikutnya:
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan menguasai teknik-teknik ini, Anda sudah berada di jalur yang tepat untuk memanfaatkan Aspose.Imaging untuk tugas-tugas pemrosesan gambar yang canggih di Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

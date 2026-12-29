@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 활용한 이미지 조작 마스터링: 도형 그리기 종합 가이드
 
 ## 소개
@@ -240,11 +235,3 @@ Aspose.Imaging을 사용하는 동안 최적의 성능을 보장하려면 다음
 ---
 
 이 포괄적인 가이드를 통해 Aspose.Imaging for Java를 사용하여 전문가처럼 이미지를 그리거나 조작할 준비가 되었습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

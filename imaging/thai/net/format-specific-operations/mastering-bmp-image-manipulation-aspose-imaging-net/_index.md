@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมสำหรับการจัดการรูปภาพ BMP ด้วย Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -211,11 +206,3 @@ graphics.FillPath(hatchBrush, graphicsPath); // เติมเส้นทา�
 
 - [เอกสารประกอบ](https://reference.aspose.com/imaging/net/)
 - [ดาวน์โหลดห้องสมุด](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

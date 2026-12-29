@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε εκπληκτικές εικόνες BMP με το Aspose.Imaging Java: Σχεδίαση και αποθήκευση γραμμών
 
 ## Εισαγωγή
@@ -214,11 +209,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να ενσωματώσετε το Aspose.Imaging στα έργα Java σας για ισχυρές δυνατότητες χειρισμού εικόνας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FODG-afbeeldingondersteuning met Aspose.Imaging voor Java
 
 Als je de kracht van Aspose.Imaging voor Java wilt benutten om afbeeldingen efficiënt te bewerken en te converteren, ben je hier aan het juiste adres. In deze uitgebreide tutorial begeleiden we je door het proces van werken met Aspose.Imaging voor Java, van de vereisten tot het importeren van pakketten en het opsplitsen van elk voorbeeld in meerdere, eenvoudig te volgen stappen.
@@ -121,11 +115,3 @@ Aspose.Imaging voor Java ondersteunt een breed scala aan afbeeldingsformaten, wa
 ### V5: Is Aspose.Imaging voor Java geschikt voor batch-beeldverwerking?
 
 Ja, Aspose.Imaging voor Java is zeer geschikt voor batchverwerking van afbeeldingen. U kunt het gebruiken om de bewerking en conversie van meerdere afbeeldingen efficiënt te automatiseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

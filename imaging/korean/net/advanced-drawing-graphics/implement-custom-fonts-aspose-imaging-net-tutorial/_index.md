@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 이미지에 사용자 정의 글꼴 구현
 ## 소개
 Aspose.Imaging for .NET을 사용하여 이미지 처리에 사용자 지정 글꼴을 통합하여 .NET 애플리케이션을 개선하세요. 이 튜토리얼은 사용자 지정 글꼴 소스를 구성하고 활용하여 풍부한 텍스트 렌더링과 세련된 시각적 출력을 구현하는 방법을 포괄적으로 설명합니다.
@@ -151,11 +146,3 @@ Aspose.Imaging을 사용할 때 다음 팁을 고려하세요.
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET의 힘을 활용하고 오늘부터 이미지 처리 역량을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

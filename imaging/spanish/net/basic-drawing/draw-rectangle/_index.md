@@ -10,17 +10,6 @@ url: /es/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Imagen en Blanco Aspose – Dibujar Rectángulos en .NET
 
 Crear y manipular imágenes en aplicaciones .NET puede parecer intimidante, pero con Aspose.Imaging puedes **crear una imagen en blanco Aspose** en solo unas pocas líneas de código y luego dibujar formas en ella. En este tutorial recorreremos todo el proceso — desde configurar un lienzo en blanco hasta dibujar rectángulos—para que puedas comenzar a agregar gráficos a tus proyectos .NET de inmediato.
@@ -131,14 +120,6 @@ A: Reemplaza `BmpOptions` con `PngOptions` y ajusta la extensión del archivo en
 
 **Q: ¿Dónde puedo encontrar documentación más detallada?**  
 A: Accede a la referencia completa de la API [aquí](https://reference.aspose.com/imaging/net/) y únete a la comunidad en el [foro de Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

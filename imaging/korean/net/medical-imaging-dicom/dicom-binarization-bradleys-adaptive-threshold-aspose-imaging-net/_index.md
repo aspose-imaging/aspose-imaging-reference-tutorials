@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET에서 Bradley의 적응 임계값을 사용하여 DICOM 이미지 이진화
 
 ## 소개
@@ -170,11 +165,3 @@ A5: 효과적이기는 하지만, 국소적 대비 변화가 두드러지는 이
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET으로 여정을 시작하고 의료 영상 분야의 새로운 역량을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

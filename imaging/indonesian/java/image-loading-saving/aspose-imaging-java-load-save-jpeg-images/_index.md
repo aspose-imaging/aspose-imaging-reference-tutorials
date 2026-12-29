@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Gambar Menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -179,11 +174,3 @@ A: Pantau penggunaan sumber daya, optimalkan logika pemrosesan gambar, dan gunak
 - **Mendukung:** [Forum Aspose untuk Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk menguasai pemrosesan gambar dengan Aspose.Imaging di Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

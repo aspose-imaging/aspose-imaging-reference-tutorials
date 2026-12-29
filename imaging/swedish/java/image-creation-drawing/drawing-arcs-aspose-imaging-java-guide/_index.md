@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa fantastiska bitmappsbilder med Aspose.Imaging Java: Rita bågar på ett enkelt sätt
 
 ## Introduktion
@@ -195,11 +190,3 @@ Utforska klassen Graphics i API-dokumentationen, som erbjuder metoder för att r
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Utforska dessa resurser för att fördjupa din förståelse och utöka funktionerna i Aspose.Imaging Java i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قياس النص في الصور باستخدام Aspose.Imaging لـ .NET
 
 إذا كنت مطور .NET وترغب في معالجة الصور وقياس النصوص بدقة، فإن Aspose.Imaging for .NET يُعد حلاً فعالاً. في هذا الدليل التفصيلي، سنستكشف كيفية قياس النصوص باستخدام Aspose.Imaging، بدءًا من المتطلبات الأساسية ووصولًا إلى مثال عملي. لنبدأ!
@@ -103,11 +97,3 @@ using (Image backgroundImage = Image.Load("Your Image Path"))
 ### س5: كيف يمكنني تنزيل Aspose.Imaging لـ .NET؟
 
 A5: يمكنك تنزيل Aspose.Imaging لـ .NET من [صفحة التحميل](https://releases.aspose.com/imaging/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

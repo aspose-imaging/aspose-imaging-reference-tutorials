@@ -10,12 +10,6 @@ url: /cs/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání kreslení čar v Aspose.Imaging pro .NET
 
 Pokud chcete **create image aspose.imaging** a přidat úchvatné, přesné čáry ve své .NET aplikaci, Aspose.Imaging pro .NET je výkonný nástroj, který vám pomůže to dosáhnout. V tomto tutoriálu vás provedeme procesem kreslení čar pomocí Aspose.Imaging pro .NET. Tento krok‑za‑krokem průvodce pokryje vše od nastavení potřebných jmenných prostorů až po vytvoření krásných obrázků s čarami.
@@ -148,14 +142,6 @@ A: Ano, můžete vyzkoušet Aspose.Imaging pro .NET stažením bezplatné zkuše
 Kreslení čar s Aspose.Imaging pro .NET je jednoduchý proces, jak bylo ukázáno v tomto krok‑za‑krokem průvodci. Dodržením těchto kroků můžete **create image aspose.imaging** objekty, kreslit přesné čáry a přizpůsobit je tak, aby vyhovovaly vašim konkrétním požadavkům.
 
 Pokud máte jakékoli otázky nebo narazíte na problémy, můžete získat pomoc na [Aspose.Imaging fóru](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

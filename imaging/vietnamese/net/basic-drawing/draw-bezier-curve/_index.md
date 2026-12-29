@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ Đường cong Bezier trong Aspose.Imaging cho .NET
 
 Aspose.Imaging for .NET là một thư viện mạnh mẽ cung cấp hỗ trợ toàn diện cho việc xử lý và thao tác hình ảnh. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình vẽ đường cong Bezier bằng Aspose.Imaging for .NET. Đường cong Bezier rất cần thiết để tạo đồ họa mượt mà và hấp dẫn về mặt thị giác trong các ứng dụng .NET của bạn.
@@ -134,11 +128,3 @@ A4: Có, Aspose.Imaging for .NET hỗ trợ nhiều định dạng hình ảnh, 
 ### Câu hỏi 5: Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Imaging cho .NET ở đâu?
 
 A5: Bạn có thể khám phá [tài liệu](https://reference.aspose.com/imaging/net/) cho Aspose.Imaging cho .NET và tìm kiếm sự trợ giúp trong [Diễn đàn Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

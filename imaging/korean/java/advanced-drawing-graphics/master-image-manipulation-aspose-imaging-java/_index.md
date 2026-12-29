@@ -75,10 +75,6 @@ url: /ko/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Imaging을 사용한 이미지 Java 크기 조정 및 크기 읽기
 
 ## 소개
@@ -328,12 +324,3 @@ A: Maven 또는 Gradle 설정에 올바른 **aspose imaging maven dependency** �
 - [Java Image Processing Tutorial: JPEG to PNG using Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Master Image Loading in Java with Aspose.Imaging: Step‑By‑Step Guide](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [Master Image Manipulation in Java with Aspose.Imaging: A Complete Guide](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

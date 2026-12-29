@@ -14,11 +14,6 @@ url: /de/java/image-transformations/mastering-aspose-imaging-java-image-processi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man Bild‑Java mit der Aspose.Imaging‑Bibliothek lädt
 
 **Entfesseln Sie die Leistungsfähigkeit von Aspose.Imaging zum Laden und Erkennen verschiedener Bildformate mit Java**  
@@ -183,11 +178,3 @@ A: Absolut – setzen Sie die Eigenschaften `ResolutionX` und `ResolutionY` in d
 
 **Q: mit:** Aspose.Imaging 25.5 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

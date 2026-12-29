@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Làm chủ Aspose.Imaging Java: Tải và vẽ hình ảnh Raster trên WMF
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và v�
 - **Diễn đàn hỗ trợ:** https://forum.aspose.com/c/imaging/14
 
 Bằng cách tận dụng Aspose.Imaging for Java, bạn có thể nâng cao ứng dụng của mình bằng khả năng xử lý hình ảnh tiên tiến. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

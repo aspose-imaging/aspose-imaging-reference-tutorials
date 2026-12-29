@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير حجم الصور في جافا باستخدام Aspose.Imaging وطريقة Lanczos
 
 ## مقدمة
@@ -190,11 +185,3 @@ image.save(outDir);
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلة معالجة الصور الخاصة بك بثقة من خلال الاستفادة من Aspose.Imaging لـ Java وطريقة إعادة أخذ العينات القوية Lanczos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

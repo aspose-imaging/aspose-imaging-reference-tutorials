@@ -74,10 +74,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการประมวลผลภาพ Java ฉบับสมบูรณ์กับ Aspose.Imaging
 
 ## เปลี่ยนแปลงแอปพลิเคชัน Java ของคุณด้วยการประมวลผลภาพระดับมืออาชีพ
@@ -157,42 +153,42 @@ Aspose.Imaging มีฟิลเตอร์สำเร็จรูปเช�
 เส้นทางการเรียนรู้ที่เราจัดทำอย่างละเอียดจะพาคุณจากแนวคิดพื้นฐานสู่การใช้งานระดับองค์กรขั้นสูง:
 
 ### พื้นฐานและการตั้งค่า
-- [Getting Started]({{< relref "getting-started/_index.md" >}}) - การติดตั้งอย่างรวดเร็ว, การตั้งค่าลิขสิทธิ์, และแอปพลิเคชันการประมวลผลภาพแรกของคุณ  
-- [Image Loading & Saving]({{< relref "image-loading-saving/_index.md" >}}) - เชี่ยวชาญการจัดการไฟล์อย่างมีประสิทธิภาพ, การประมวลผลสตรีม, และเทคนิคการเพิ่มประสิทธิภาพหน่วยความจำ  
+- [Getting Started](getting-started/) - การติดตั้งอย่างรวดเร็ว, การตั้งค่าลิขสิทธิ์, และแอปพลิเคชันการประมวลผลภาพแรกของคุณ
+- [Image Loading & Saving](image-loading-saving/) - เชี่ยวชาญการจัดการไฟล์อย่างมีประสิทธิภาพ, การประมวลผลสตรีม, และเทคนิคการเพิ่มประสิทธิภาพหน่วยความจำ
 
 ### การดำเนินการภาพหลัก
-- [Image Creation & Drawing]({{< relref "image-creation-drawing/_index.md" >}}) - สร้างภาพโดยโปรแกรมด้วยการดำเนินการกราฟิกขั้นสูงและเครื่องมือวาดแบบกำหนดเอง  
-- [Image Transformations]({{< relref "image-transformations/_index.md" >}}) - ดำเนินการสเกล, หมุน, ครอป, และแก้ไขมุมมองอย่างแม่นยำ  
-- [Color & Brightness Adjustments]({{< relref "color-brightness-adjustments/_index.md" >}}) - การจัดการสีระดับมืออาชีพ, การทำเทียบเท่า histogram, และการปรับปรุงอัตโนมัติ  
+- [Image Creation & Drawing](image-creation-drawing/) - สร้างภาพโดยโปรแกรมด้วยการดำเนินการกราฟิกขั้นสูงและเครื่องมือวาดแบบกำหนดเอง
+- [Image Transformations](image-transformations/) - ดำเนินการสเกล, หมุน, ครอป, และแก้ไขมุมมองอย่างแม่นยำ
+- [Color & Brightness Adjustments](color-brightness-adjustments/) - การจัดการสีระดับมืออาชีพ, การทำเทียบเท่า histogram, และการปรับปรุงอัตโนมัติ
 
 ### เทคนิคการประมวลผลขั้นสูง
-- [Image Filtering & Effects]({{< relref "image-filtering-effects/_index.md" >}}) - ใช้ฟิลเตอร์ซับซ้อนรวมถึง Gaussian blur, Wiener filtering, edge detection, และ kernel การคอนโวลูชันแบบกำหนดเอง  
-- [Image Masking & Transparency]({{< relref "image-masking-transparency/_index.md" >}}) - เครื่องมือเลือกขั้นสูง, การจัดการช่องอัลฟา, และการประมวลผลคอมโพสิตซับซ้อน  
-- [Compression & Optimization]({{< relref "compression-optimization/_index.md" >}}) - อัลกอริทึมการบีบอัดอัจฉริยะที่สมดุลขนาดไฟล์และคุณภาพเพื่อประสิทธิภาพสูงสุด  
+- [Image Filtering & Effects](image-filtering-effects/) - ใช้ฟิลเตอร์ซับซ้อนรวมถึง Gaussian blur, Wiener filtering, edge detection, และ kernel การคอนโวลูชันแบบกำหนดเอง
+- [Image Masking & Transparency](image-masking-transparency/) - เครื่องมือเลือกขั้นสูง, การจัดการช่องอัลฟา, และการประมวลผลคอมโพสิตซับซ้อน
+- [Compression & Optimization](compression-optimization/) - อัลกอริทึมการบีบอัดอัจฉริยะที่สมดุลขนาดไฟล์และคุณภาพเพื่อประสิทธิภาพสูงสุด
 
 ### แอปพลิเคชันเฉพาะด้าน
-- [Medical Imaging (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - การประมวลผล DICOM ที่สอดคล้องกับมาตรฐานสุขภาพ พร้อมการจัดการแท็กและการปฏิบัติตามมาตรฐาน  
-- [Vector Graphics & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - การประมวลผลเวกเตอร์ที่ปรับขนาดได้, การเพิ่มประสิทธิภาพ SVG, และการแปลงจากเวกเตอร์เป็นแรสเตอร์  
-- [Animation & Multi-frame Images]({{< relref "animation-multi-frame-images/_index.md" >}}) - การสร้างแอนิเมชัน GIF, การจัดการเฟรม TIFF, และการสร้างเนื้อหาแบบไดนามิก  
+- [Medical Imaging (DICOM)](medical-imaging-dicom/) - การประมวลผล DICOM ที่สอดคล้องกับมาตรฐานสุขภาพ พร้อมการจัดการแท็กและการปฏิบัติตามมาตรฐาน
+- [Vector Graphics & SVG](vector-graphics-svg/) - การประมวลผลเวกเตอร์ที่ปรับขนาดได้, การเพิ่มประสิทธิภาพ SVG, และการแปลงจากเวกเตอร์เป็นแรสเตอร์
+- [Animation & Multi-frame Images](animation-multi-frame-images/) - การสร้างแอนิเมชัน GIF, การจัดการเฟรม TIFF, และการสร้างเนื้อหาแบบไดนามิก
 
 ### ความเชี่ยวชาญเฉพาะรูปแบบ
-- [Format‑Specific Operations]({{< relref "format-specific-operations/_index.md" >}}) - การจัดการที่ปรับแต่งสำหรับ JPEG, PNG, TIFF, และรูปแบบอื่น ๆ ด้วยการใช้คุณลักษณะเฉพาะของรูปแบบ  
-- [Format Conversion & Export]({{< relref "format-conversion-export/_index.md" >}}) - การแปลงรูปแบบข้ามอย่างราบรื่นพร้อมการรักษาเมตาดาต้าและการเพิ่มประสิทธิภาพคุณภาพ  
-- [Metadata & EXIF Operations]({{< relref "metadata-exif-operations/_index.md" >}}) - การจัดการเมตาดาต้าอย่างครบถ้วนสำหรับกระบวนการทำงานสินทรัพย์ดิจิทัล  
+- [Format‑Specific Operations](format-specific-operations/) - การจัดการที่ปรับแต่งสำหรับ JPEG, PNG, TIFF, และรูปแบบอื่น ๆ ด้วยการใช้คุณลักษณะเฉพาะของรูปแบบ
+- [Format Conversion & Export](format-conversion-export/) - การแปลงรูปแบบข้ามอย่างราบรื่นพร้อมการรักษาเมตาดาต้าและการเพิ่มประสิทธิภาพคุณภาพ
+- [Metadata & EXIF Operations](metadata-exif-operations/) - การจัดการเมตาดาต้าอย่างครบถ้วนสำหรับกระบวนการทำงานสินทรัพย์ดิจิทัล
 
 ### โซลูชันระดับองค์กร
-- [Batch Processing & Multi‑threading]({{< relref "batch-processing-multi-threading/_index.md" >}}) - กระบวนการประมวลผลปริมาณมากด้วยการทำงานแบบขนานและการตรวจสอบความคืบหน้า  
-- [Memory Management & Performance]({{< relref "memory-management-performance/_index.md" >}}) - กลยุทธ์การปรับแต่ง JVM สำหรับแอปพลิเคชันการประมวลผลภาพขนาดใหญ่  
-- [Watermarking & Protection]({{< relref "watermarking-protection/_index.md" >}}) - การจัดการสิทธิ์ดิจิทัล, การปกป้องลิขสิทธิ์, และการดำเนินการรักษาความปลอดภัยของแบรนด์  
+- [Batch Processing & Multi‑threading](batch-processing-multi-threading/) - กระบวนการประมวลผลปริมาณมากด้วยการทำงานแบบขนานและการตรวจสอบความคืบหน้า
+- [Memory Management & Performance](memory-management-performance/) - กลยุทธ์การปรับแต่ง JVM สำหรับแอปพลิเคชันการประมวลผลภาพขนาดใหญ่
+- [Watermarking & Protection](watermarking-protection/) - การจัดการสิทธิ์ดิจิทัล, การปกป้องลิขสิทธิ์, และการดำเนินการรักษาความปลอดภัยของแบรนด์
 
 ### การพัฒนาขั้นสูง
-- [Advanced Drawing & Graphics]({{< relref "advanced-drawing-graphics/_index.md" >}}) - การเขียนโปรแกรมกราฟิกซับซ้อน, รูปทรงกำหนดเอง, และเทคนิคการเรนเดอร์ขั้นสูง  
-- [Image Conversion and Optimization]({{< relref "image-conversion-and-optimization/_index.md" >}}) - การแปลงรูปแบบอัจฉริยะด้วยกลยุทธ์การเพิ่มประสิทธิภาพอัตโนมัติ  
-- [Image Processing and Enhancement]({{< relref "image-processing-and-enhancement/_index.md" >}}) - อัลกอริทึมการปรับปรุงคุณภาพ, การลดสัญญาณรบกวน, และเทคนิคการฟื้นฟู  
+- [Advanced Drawing & Graphics](advanced-drawing-graphics/) - การเขียนโปรแกรมกราฟิกซับซ้อน, รูปทรงกำหนดเอง, และเทคนิคการเรนเดอร์ขั้นสูง
+- [Image Conversion and Optimization](image-conversion-and-optimization/) - การแปลงรูปแบบอัจฉริยะด้วยกลยุทธ์การเพิ่มประสิทธิภาพอัตโนมัติ
+- [Image Processing and Enhancement](image-processing-and-enhancement/) - อัลกอริทึมการปรับปรุงคุณภาพ, การลดสัญญาณรบกวน, และเทคนิคการฟื้นฟู
 
 ### การบูรณาการและกระบวนการทำงาน
-- [Document Conversion and Processing]({{< relref "document-conversion-and-processing/_index.md" >}}) - กระบวนการสแกนเอกสารสำหรับการจัดการเนื้อหาองค์กร  
-- [Metafile and Vector Image Handling]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - การสนับสนุนรูปแบบเวกเตอร์ขั้นสูงรวมถึง WMF, EMF, และการประมวลผลเมตาไฟล์แบบกำหนดเอง  
+- [Document Conversion and Processing](document-conversion-and-processing/) - กระบวนการสแกนเอกสารสำหรับการจัดการเนื้อหาองค์กร
+- [Metafile and Vector Image Handling](metafile-and-vector-image-handling/) - การสนับสนุนรูปแบบเวกเตอร์ขั้นสูงรวมถึง WMF, EMF, และการประมวลผลเมตาไฟล์แบบกำหนดเอง
 
 ## การใช้งานจริงและกรณีศึกษา
 
@@ -241,10 +237,3 @@ A: ลิขสิทธิ์ประเมินผลฟรีเพีย�
 - [ปรับขนาด JPG & สร้าง TIFF ด้วย Aspose.Imaging Java: คู่มือฉบับสมบูรณ์](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [การจัดการภาพอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [บทแนะนำการประมวลผลภาพ Java: จาก JPEG ไป PNG ด้วย Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

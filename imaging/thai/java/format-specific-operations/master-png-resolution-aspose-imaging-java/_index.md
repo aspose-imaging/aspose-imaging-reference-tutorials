@@ -78,10 +78,6 @@ url: /th/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งความละเอียด PNG ใน Java ด้วย Aspose.Imaging
 
 ## บทนำ
@@ -300,10 +296,3 @@ Aspose.Imaging รองรับ **รูปแบบภาพกว่า 70**
 - [เรียนรู้การทำให้ PNG มีความโปร่งใสใน Java ด้วยไลบรารี Aspose.Imaging](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [การตั้งค่าความละเอียดภาพใน Java – การจัดแนวความละเอียดภาพด้วย Aspose.Imaging สำหรับ Java](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [การโหลดภาพใน Java ด้วย Aspose.Imaging: คู่มือขั้นตอนโดยละเอียด](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

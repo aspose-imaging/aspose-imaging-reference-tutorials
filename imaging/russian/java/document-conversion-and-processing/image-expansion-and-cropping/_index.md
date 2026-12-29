@@ -39,12 +39,6 @@ url: /ru/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Библиотека манипуляции изображениями Java – Расширение и обрезка изображений с помощью Aspose.Imaging
 
 Манипулирование изображениями — ежедневная необходимость для веб‑разработчиков, дизайнеров и всех, кто работает с цифровыми медиа. В этом руководстве вы узнаете, **как расширять изображения** и затем эффективно обрезать их с помощью Aspose.Imaging for Java, ведущей **image manipulation library java**. Мы пройдем весь процесс — от загрузки исходного изображения до кэширования данных, определения прямоугольника обрезки и, наконец, сохранения обрезанного результата.
@@ -161,17 +155,8 @@ A: Обратитесь к официальной документации **[do
 **Тестировано с:** Aspose.Imaging for Java 24.11  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Обработка изображений Java с Aspose.Imaging: загрузка, кэширование и обрезка](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Мастер обработки изображений с Aspose.Imaging for Java: загрузка, сохранение и удаление фона](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Параллельная обработка изображений в Java с Aspose.Imaging: многопоточность и пакетная обработка](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

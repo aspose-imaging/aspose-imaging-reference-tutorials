@@ -57,11 +57,6 @@ url: /ko/java/format-conversion-export/convert-wmf-svg-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Imaging을 사용하여 WMF를 SVG로 변환하는 방법
 
 ## 소개
@@ -266,16 +261,7 @@ Aspose.Imaging을 사용할 때 성능을 최적화하려면:
 **테스트 환경:** Aspose.Imaging 24.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.Imaging을 사용하여 WMF를 WebP로 변환하는 단계별 가이드](/imaging/java/format-conversion-export/convert-wmf-webp-aspose-imaging-java-guide/)
 - [Java용 Aspose.Imaging으로 EMF를 SVG로 변환하는 완전 가이드](/imaging/java/format-conversion-export/convert-emf-to-svg-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

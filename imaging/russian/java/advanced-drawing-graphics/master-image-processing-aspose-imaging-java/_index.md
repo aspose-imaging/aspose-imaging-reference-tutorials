@@ -65,10 +65,6 @@ url: /ru/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение обработки изображений с Aspose.Imaging Java: мониторинг загрузки и сохранения
 
 ## Введение
@@ -277,11 +273,3 @@ A: Absolutely – it runs on any platform that supports Java, including Windows,
 - [Monitor Image Conversion Progress with Aspose.Imaging for Java](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Java Image Optimization with Aspose.Imaging: Load, Resize, Cache, Save](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging for Java: Advanced Image Processing Techniques](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

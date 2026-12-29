@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Gamma dalam Gambar DICOM Menggunakan Aspose.Imaging .NET
 
 ## Perkenalan
@@ -141,11 +136,3 @@ Untuk lebih meningkatkan pengetahuan Anda, jelajahi fitur lain yang ditawarkan o
 - **Mendukung**: [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Selamat membuat kode, dan nikmati peningkatan gambar DICOM Anda dengan Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

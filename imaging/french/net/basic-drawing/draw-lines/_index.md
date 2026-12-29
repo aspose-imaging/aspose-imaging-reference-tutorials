@@ -22,12 +22,6 @@ Make sure to preserve markdown formatting.
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser le dessin de lignes avec Aspose.Imaging pour .NET
 
 Si vous souhaitez **créer une image aspose.imaging** et ajouter des lignes époustouflantes et précises dans votre application .NET, Aspose.Imaging pour .NET est un outil puissant qui peut vous aider à y parvenir. Dans ce tutoriel, nous vous guiderons à travers le processus de dessin de lignes avec Aspose.Imaging pour .NET. Ce guide pas‑à‑pas couvrira tout, de la configuration des espaces de noms nécessaires à la création de belles images avec des lignes.
@@ -160,14 +154,6 @@ R : Oui, vous pouvez essayer Aspose.Imaging pour .NET en téléchargeant la ve
 Dessiner des lignes avec Aspose.Imaging pour .NET est un processus simple, comme le montre ce guide pas‑à‑pas. En suivant ces étapes, vous pouvez **créer une image aspose.imaging**, tracer des lignes précises et les personnaliser selon vos besoins spécifiques.
 
 Si vous avez des questions ou rencontrez des difficultés, vous pouvez demander de l’aide sur le [forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

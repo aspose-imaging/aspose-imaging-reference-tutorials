@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter imagens TIFF multiquadro para JPEG usando Aspose.Imaging para Java
 
 ## Introdução
@@ -259,11 +254,3 @@ Pronto para implementar esta solução? Experimente e veja como ela aprimora sua
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Com esses recursos e seu novo conhecimento, você está bem equipado para começar a converter imagens TIFF para JPEG usando o Aspose.Imaging para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

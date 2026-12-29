@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 中的影像處理：載入和應用平滑
 
 在當今的數位時代，高效管理各種影像格式對於平面設計、出版和軟體開發等行業的開發人員至關重要。本教學課程示範如何使用 Aspose.Imaging for .NET 載入各種類型的圖像並套用平滑技術。
@@ -172,11 +167,3 @@ foreach (string fileName in files)
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 遵循本指南，您將能夠在影像處理任務中充分發揮 Aspose.Imaging for .NET 的強大功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

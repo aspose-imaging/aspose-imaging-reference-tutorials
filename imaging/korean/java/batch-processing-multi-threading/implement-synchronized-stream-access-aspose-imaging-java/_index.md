@@ -68,10 +68,6 @@ url: /ko/java/batch-processing-multi-threading/implement-synchronized-stream-acc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용한 동기화 스트림 생성 방법
 
 ## 소개
@@ -205,14 +201,6 @@ A: 자세한 시나리오와 코드 샘플은 공식 [Aspose.Imaging documentati
 **테스트 환경:** Aspose.Imaging 25.5 for Java  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.imaging.StreamContainer;
 
@@ -242,11 +230,3 @@ public class SyncRootPropertyExample {
 - [Java 이미지 처리 튜토리얼 - Aspose.Imaging for Java를 이용한 다중 스레드 이미지 내보내기](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [포괄적인 가이드: Aspose.Imaging Java를 활용한 이미지 처리 및 내보내기](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Java에서 BMP 이미지 생성하기: 단계별 가이드](/imaging/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

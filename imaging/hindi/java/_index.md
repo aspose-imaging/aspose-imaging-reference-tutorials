@@ -75,10 +75,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा इमेज प्रोसेसिंग गाइड Aspose.Imaging के साथ
 
 ## अपने जावा एप्लिकेशन को प्रोफेशनल इमेज प्रोसेसिंग के साथ ट्रांसफ़ॉर्म करें
@@ -157,42 +153,42 @@ Aspose.Imaging में Gaussian blur, Wiener फ़िल्टरिंग, �
 हमारा सावधानीपूर्वक संरचित लर्निंग पाथ आपको बुनियादी अवधारणाओं से लेकर उन्नत एंटरप्राइज़ इम्प्लीमेंटेशन्स तक ले जाता है:
 
 ### बुनियादी & सेटअप
-- [Getting Started]({{< relref "getting-started/_index.md" >}}) - तेज़ इंस्टॉलेशन, लाइसेंस सेटअप, और आपका पहला इमेज प्रोसेसिंग एप्लिकेशन
-- [Image Loading & Saving]({{< relref "image-loading-saving/_index.md" >}}) - कुशल फ़ाइल हैंडलिंग, स्ट्रीम प्रोसेसिंग, और मेमोरी ऑप्टिमाइज़ेशन तकनीकों में महारत हासिल करें
+- [Getting Started](getting-started/) - तेज़ इंस्टॉलेशन, लाइसेंस सेटअप, और आपका पहला इमेज प्रोसेसिंग एप्लिकेशन
+- [Image Loading & Saving](image-loading-saving/) - कुशल फ़ाइल हैंडलिंग, स्ट्रीम प्रोसेसिंग, और मेमोरी ऑप्टिमाइज़ेशन तकनीकों में महारत हासिल करें
 
 ### कोर इमेज ऑपरेशन्स
-- [Image Creation & Drawing]({{< relref "image-creation-drawing/_index.md" >}}) - उन्नत ग्राफ़िक्स ऑपरेशन्स और कस्टम ड्रॉइंग टूल्स के साथ प्रोग्रामेटिकली इमेज जेनरेट करें
-- [Image Transformations]({{< relref "image-transformations/_index.md" >}}) - सटीक स्केलिंग, रोटेशन, क्रॉपिंग, और पर्सपेक्टिव करेक्शन लागू करें
-- [Color & Brightness Adjustments]({{< relref "color-brightness-adjustments/_index.md" >}}) - प्रोफ़ेशनल कलर मैनेजमेंट, हिस्टोग्राम इकोलाइज़ेशन, और ऑटोमैटिक एन्हांसमेंट
+- [Image Creation & Drawing](image-creation-drawing/) - उन्नत ग्राफ़िक्स ऑपरेशन्स और कस्टम ड्रॉइंग टूल्स के साथ प्रोग्रामेटिकली इमेज जेनरेट करें
+- [Image Transformations](image-transformations/) - सटीक स्केलिंग, रोटेशन, क्रॉपिंग, और पर्सपेक्टिव करेक्शन लागू करें
+- [Color & Brightness Adjustments](color-brightness-adjustments/) - प्रोफ़ेशनल कलर मैनेजमेंट, हिस्टोग्राम इकोलाइज़ेशन, और ऑटोमैटिक एन्हांसमेंट
 
 ### उन्नत प्रोसेसिंग तकनीकें
-- [Image Filtering & Effects]({{< relref "image-filtering-effects/_index.md" >}}) - उन्नत फ़िल्टर लागू करें जिसमें Gaussian blur, Wiener फ़िल्टरिंग, edge detection, और कस्टम कॉन्वॉल्यूशन कर्नेल शामिल हैं
-- [Image Masking & Transparency]({{< relref "image-masking-transparency/_index.md" >}}) - उन्नत सिलेक्शन टूल्स, अल्फा चैनल मैनीपुलेशन, और जटिल कॉम्पोज़िटिंग ऑपरेशन्स
-- [Compression & Optimization]({{< relref "compression-optimization/_index.md" >}}) - इंटेलिजेंट कम्प्रेशन एल्गोरिदम जो फ़ाइल साइज और क्वालिटी को संतुलित करके ऑप्टिमल परफ़ॉर्मेंस देते हैं
+- [Image Filtering & Effects](image-filtering-effects/) - उन्नत फ़िल्टर लागू करें जिसमें Gaussian blur, Wiener फ़िल्टरिंग, edge detection, और कस्टम कॉन्वॉल्यूशन कर्नेल शामिल हैं
+- [Image Masking & Transparency](image-masking-transparency/) - उन्नत सिलेक्शन टूल्स, अल्फा चैनल मैनीपुलेशन, और जटिल कॉम्पोज़िटिंग ऑपरेशन्स
+- [Compression & Optimization](compression-optimization/) - इंटेलिजेंट कम्प्रेशन एल्गोरिदम जो फ़ाइल साइज और क्वालिटी को संतुलित करके ऑप्टिमल परफ़ॉर्मेंस देते हैं
 
 ### विशेषीकृत एप्लिकेशन्स
-- [Medical Imaging (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - हेल्थकेयर‑अनुपालन DICOM प्रोसेसिंग टैग मैनीपुलेशन और मानकों के पालन के साथ
-- [Vector Graphics & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - स्केलेबल वेक्टर प्रोसेसिंग, SVG ऑप्टिमाइज़ेशन, और वेक्टर‑से‑रास्टर रूपांतरण
-- [Animation & Multi-frame Images]({{< relref "animation-multi-frame-images/_index.md" >}}) - GIF एनीमेशन निर्माण, TIFF फ्रेम मैनीपुलेशन, और डायनामिक कंटेंट जेनरेशन
+- [Medical Imaging (DICOM)](medical-imaging-dicom/) - हेल्थकेयर‑अनुपालन DICOM प्रोसेसिंग टैग मैनीपुलेशन और मानकों के पालन के साथ
+- [Vector Graphics & SVG](vector-graphics-svg/) - स्केलेबल वेक्टर प्रोसेसिंग, SVG ऑप्टिमाइज़ेशन, और वेक्टर‑से‑रास्टर रूपांतरण
+- [Animation & Multi-frame Images](animation-multi-frame-images/) - GIF एनीमेशन निर्माण, TIFF फ्रेम मैनीपुलेशन, और डायनामिक कंटेंट जेनरेशन
 
 ### फ़ॉर्मेट‑विशिष्ट विशेषज्ञता
-- [Format‑Specific Operations]({{< relref "format-specific-operations/_index.md" >}}) - JPEG, PNG, TIFF, और अन्य फ़ॉर्मेट्स के लिए ऑप्टिमाइज़्ड हैंडलिंग, फ़ॉर्मेट‑विशिष्ट फीचर उपयोग के साथ
-- [Format Conversion & Export]({{< relref "format-conversion-export/_index.md" >}}) - मेटाडेटा संरक्षण और क्वालिटी ऑप्टिमाइज़ेशन के साथ सहज क्रॉस‑फ़ॉर्मेट रूपांतरण
-- [Metadata & EXIF Operations]({{< relref "metadata-exif-operations/_index.md" >}}) - डिजिटल एसेट वर्कफ़्लोज़ के लिए पूर्ण मेटाडेटा मैनेजमेंट
+- [Format‑Specific Operations](format-specific-operations/) - JPEG, PNG, TIFF, और अन्य फ़ॉर्मेट्स के लिए ऑप्टिमाइज़्ड हैंडलिंग, फ़ॉर्मेट‑विशिष्ट फीचर उपयोग के साथ
+- [Format Conversion & Export](format-conversion-export/) - मेटाडेटा संरक्षण और क्वालिटी ऑप्टिमाइज़ेशन के साथ सहज क्रॉस‑फ़ॉर्मेट रूपांतरण
+- [Metadata & EXIF Operations](metadata-exif-operations/) - डिजिटल एसेट वर्कफ़्लोज़ के लिए पूर्ण मेटाडेटा मैनेजमेंट
 
 ### एंटरप्राइज़ समाधान
-- [Batch Processing & Multi‑threading]({{< relref "batch-processing-multi-threading/_index.md" >}}) - पैरलल एक्सीक्यूशन और प्रोग्रेस मॉनिटरिंग के साथ हाई‑वॉल्यूम प्रोसेसिंग वर्कफ़्लो
-- [Memory Management & Performance]({{< relref "memory-management-performance/_index.md" >}}) - बड़े‑पैमाने पर इमेज प्रोसेसिंग एप्लिकेशन्स के लिए JVM ऑप्टिमाइज़ेशन स्ट्रेटेजी
-- [Watermarking & Protection]({{< relref "watermarking-protection/_index.md" >}}) - डिजिटल राइट्स मैनेजमेंट, कॉपीराइट प्रोटेक्शन, और ब्रांड सुरक्षा इम्प्लीमेंटेशन
+- [Batch Processing & Multi‑threading](batch-processing-multi-threading/) - पैरलल एक्सीक्यूशन और प्रोग्रेस मॉनिटरिंग के साथ हाई‑वॉल्यूम प्रोसेसिंग वर्कफ़्लो
+- [Memory Management & Performance](memory-management-performance/) - बड़े‑पैमाने पर इमेज प्रोसेसिंग एप्लिकेशन्स के लिए JVM ऑप्टिमाइज़ेशन स्ट्रेटेजी
+- [Watermarking & Protection](watermarking-protection/) - डिजिटल राइट्स मैनेजमेंट, कॉपीराइट प्रोटेक्शन, और ब्रांड सुरक्षा इम्प्लीमेंटेशन
 
 ### उन्नत विकास
-- [Advanced Drawing & Graphics]({{< relref "advanced-drawing-graphics/_index.md" >}}) - जटिल ग्राफ़िक्स प्रोग्रामिंग, कस्टम शेप्स, और परिष्कृत रेंडरिंग तकनीकें
-- [Image Conversion and Optimization]({{< relref "image-conversion-and-optimization/_index.md" >}}) - ऑटोमैटेड ऑप्टिमाइज़ेशन स्ट्रेटेजी के साथ इंटेलिजेंट फ़ॉर्मेट कन्वर्ज़न
-- [Image Processing and Enhancement]({{< relref "image-processing-and-enhancement/_index.md" >}}) - क्वालिटी सुधार एल्गोरिदम, नॉइज़ रिडक्शन, और रिस्टोरेशन तकनीकें
+- [Advanced Drawing & Graphics](advanced-drawing-graphics/) - जटिल ग्राफ़िक्स प्रोग्रामिंग, कस्टम शेप्स, और परिष्कृत रेंडरिंग तकनीकें
+- [Image Conversion and Optimization](image-conversion-and-optimization/) - ऑटोमैटेड ऑप्टिमाइज़ेशन स्ट्रेटेजी के साथ इंटेलिजेंट फ़ॉर्मेट कन्वर्ज़न
+- [Image Processing and Enhancement](image-processing-and-enhancement/) - क्वालिटी सुधार एल्गोरिदम, नॉइज़ रिडक्शन, और रिस्टोरेशन तकनीकें
 
 ### इंटीग्रेशन & वर्कफ़्लोज़
-- [Document Conversion and Processing]({{< relref "document-conversion-and-processing/_index.md" >}}) - एंटरप्राइज़ कंटेंट मैनेजमेंट के लिए डॉक्यूमेंट इमेजिंग वर्कफ़्लोज़
-- [Metafile and Vector Image Handling]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - WMF, EMF, और कस्टम मेटाफाइल प्रोसेसिंग सहित उन्नत वेक्टर फ़ॉर्मेट सपोर्ट
+- [Document Conversion and Processing](document-conversion-and-processing/) - एंटरप्राइज़ कंटेंट मैनेजमेंट के लिए डॉक्यूमेंट इमेजिंग वर्कफ़्लोज़
+- [Metafile and Vector Image Handling](metafile-and-vector-image-handling/) - WMF, EMF, और कस्टम मेटाफाइल प्रोसेसिंग सहित उन्नत वेक्टर फ़ॉर्मेट सपोर्ट
 
 ## वास्तविक‑दुनिया के अनुप्रयोग & उपयोग केस
 
@@ -241,10 +237,3 @@ A: विकास के लिए फ्री इवैल्यूएशन 
 - [JPG रीसेज़ करें और Aspose.Imaging Java के साथ TIFF बनाएं: पूर्ण गाइड](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [जावा में Aspose.Imaging के साथ कुशल इमेज मैनिपुलेशन: एक पूर्ण गाइड](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [जावा इमेज प्रोसेसिंग ट्यूटोरियल: Aspose.Imaging का उपयोग करके JPEG से PNG](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

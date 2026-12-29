@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravte jas obrazu DICOM pomocí Aspose.Imaging pro .NET
 
 Ve světě lékařského zobrazování je manipulace se soubory DICOM (Digital Imaging and Communications in Medicine) nanejvýš důležitá. Tyto soubory obsahují důležitá lékařská data a někdy je nutné upravit obrázky v nich, například změnit jejich jas. V tomto podrobném návodu vám ukážeme, jak upravit jas obrázku DICOM pomocí Aspose.Imaging pro .NET.
@@ -103,11 +97,3 @@ A4: Podporu a spojení s komunitou Aspose.Imaging můžete získat na [Fóra Asp
 ### Q5: Jaké další funkce pro manipulaci s obrázky nabízí Aspose.Imaging?
 
 A5: Aspose.Imaging nabízí širokou škálu funkcí pro manipulaci s obrázky, včetně změny velikosti, ořezu, rotace a různých možností filtrování, což z něj činí komplexní řešení pro práci s lékařskými snímky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

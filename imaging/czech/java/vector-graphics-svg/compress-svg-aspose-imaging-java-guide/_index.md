@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce kompresí souborů SVG pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -214,11 +209,3 @@ V tomto tutoriálu jsme se seznámili s tím, jak načítat, konfigurovat a ukl�
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Využitím těchto zdrojů můžete dále prozkoumat možnosti Aspose.Imaging a vylepšit své Java aplikace o výkonné funkce pro zpracování obrazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

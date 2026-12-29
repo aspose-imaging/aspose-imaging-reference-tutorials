@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết hợp hình ảnh bằng Aspose.Imaging Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Sẵn sàng bắt đầu triển khai? Hãy tự tin dấn thân vào thế gi�
 - **Ủng hộ:** https://forum.aspose.com/c/imaging/14
 
 Hãy bắt đầu thử nghiệm với Aspose.Imaging for Java ngay hôm nay và mở khóa những khả năng mới trong xử lý hình ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

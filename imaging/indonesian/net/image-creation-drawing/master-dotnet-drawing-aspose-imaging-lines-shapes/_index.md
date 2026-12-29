@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Menggambar di .NET dengan Aspose.Imaging: Garis & Bentuk
 
 ## Perkenalan
@@ -258,11 +253,3 @@ Panduan ini memandu Anda melalui proses menggambar garis, bentuk, dan menyimpann
 - Jelajahi seluruh fitur yang ditawarkan oleh Aspose.Imaging.
 - Pertimbangkan untuk mengintegrasikan kemampuan menggambar ini ke dalam proyek Anda yang sudah ada.
 - Bagikan kreasi Anda atau dapatkan masukan dari komunitas pengembang untuk meningkatkan keterampilan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

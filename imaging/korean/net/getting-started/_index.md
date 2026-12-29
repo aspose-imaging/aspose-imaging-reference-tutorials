@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 개발자를 위한 Aspose.Imaging 입문 튜토리얼
 
 Aspose.Imaging의 필수 튜토리얼을 통해 .NET에서 설치, 라이선스 구성, 첫 번째 이미지 처리 애플리케이션 제작 과정을 안내해 드립니다. 초보자를 위한 가이드는 개발 환경 설정, Aspose.Imaging 라이브러리 초기화, 기본적인 이미지 작업 수행 방법을 보여줍니다. 이 튜토리얼을 따라 .NET 애플리케이션에서 기본 사항을 빠르게 익히고 고급 이미지 처리 작업을 준비하세요.
@@ -39,11 +34,3 @@ Aspose.Imaging for .NET에서 Otsu 임계값을 사용하여 이미지를 효율
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

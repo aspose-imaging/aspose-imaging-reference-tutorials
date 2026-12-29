@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξάγετε συγκεκριμένες σελίδες DjVu σε PDF χρησιμοποιώντας το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ A: Ενώ το Aspose.Imaging προσφέρει ισχυρές δυνατότη
 Α: Επίσκεψη [Τεκμηρίωση Aspose](https://reference.aspose.com/imaging/net/) και [Λήψη σελίδας](https://releases.aspose.com/imaging/net/) για αναλυτικούς οδηγούς και παραδείγματα.
 
 Ξεκινήστε το επόμενο έργο σας με σιγουριά, αξιοποιώντας τις δυνατότητες του Aspose.Imaging για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

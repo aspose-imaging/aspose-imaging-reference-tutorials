@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging के साथ WMF ग्राफ़िक्स में महारत हासिल करना: वेक्टर इमेज बनाना और बनाना
 
 ## परिचय
@@ -208,11 +203,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 - "डब्लूएमएफ ग्राफिक्स"
 - "Aspose.Imaging for .NET"
 - "वेक्टर-आधारित छवियाँ"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

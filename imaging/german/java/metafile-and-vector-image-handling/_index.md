@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handhabung von Metadateien und Vektorbildern
 
 ## Einführung
@@ -63,11 +57,3 @@ Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie die Leistungsfäh
 Erfahren Sie, wie Sie SVG mit Aspose.Imaging für Java in EMF konvertieren. Bewahren Sie mühelos Bildqualität und Skalierbarkeit.
 ### [Stammeigenschaften in Bildern synchronisieren](./synchronize-root-property-in-images/)
 Erfahren Sie, wie Sie die Root-Eigenschaft in Bildern mit Aspose.Imaging für Java synchronisieren. Diese Schritt-für-Schritt-Anleitung gewährleistet threadsichere Bildverarbeitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

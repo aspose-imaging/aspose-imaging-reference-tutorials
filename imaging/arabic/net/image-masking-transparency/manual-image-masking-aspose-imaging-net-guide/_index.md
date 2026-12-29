@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لإخفاء الصور يدويًا باستخدام Aspose.Imaging .NET للتحكم السلس في الشفافية
 
 ## مقدمة
@@ -175,11 +170,3 @@ using (RasterImage image = (RasterImage)Image.Load(sourceFileName))
 - **التوثيق**: [توثيق Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **تحميل**: [إصدارات Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **شراء**: [شراء ترخيص](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kreslit rastrové obrázky do souborů WMF pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -190,11 +185,3 @@ Ano, můžete vyhledat pomoc na [Asposeovy fóra](https://forum.aspose.com/c/ima
 - **Zakoupit licenci**Kupte si licenci pro další používání na [tento odkaz](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce stažením zkušební verze [zde](https://releases.aspose.com/imaging/net/)
 - **Dočasná licence**Požádejte o dočasnou licenci pro přístup k plným funkcím [zde](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

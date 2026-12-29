@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging の .NET イメージ マスクと透過処理のチュートリアル
 
 画像のマスクと透明化に関するチュートリアルでは、.NETでAspose.Imagingを用いた高度な選択およびマスク技術の実装方法をご紹介します。これらの実践的なガイドでは、自動および手動マスクの作成方法、マジックワンド選択ツールの実装方法、アルファチャンネルの操作方法、透明効果の適用方法などをご紹介します。各チュートリアルには、一般的なマスク処理シナリオに対応した詳細なC#コード例が含まれており、プロ仕様の選択機能を備えた洗練された画像編集アプリケーションの構築に役立ちます。
@@ -45,11 +40,3 @@ Aspose.Imaging for .NET を使ってラスター画像の透明度を設定す�
 - [Aspose.Imagingフォーラム](https://forum.aspose.com/c/imaging)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

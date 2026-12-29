@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε εικόνες TIFF πολλαπλών καρέ σε JPEG χρησιμοποιώντας το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -259,11 +254,3 @@ license.setLicense("path_to_your_license.lic");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Με αυτούς τους πόρους και τις νέες σας γνώσεις, είστε άρτια εξοπλισμένοι για να ξεκινήσετε τη μετατροπή εικόνων TIFF σε JPEG χρησιμοποιώντας το Aspose.Imaging για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

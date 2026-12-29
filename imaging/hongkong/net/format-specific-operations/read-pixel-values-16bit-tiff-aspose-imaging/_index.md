@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 從 16 位元 TIFF 影像讀取像素值
 ## 介紹
 您是否想使用 .NET 從 16 位元 TIFF 影像中提取像素值？處理像 TIFF 這樣的高位元深度影像可能很複雜。使用 **Aspose.Imaging for .NET**，您可以簡化此過程，無需進行手動位元操作即可對影像資料進行精確控制。
@@ -136,11 +131,3 @@ using (RasterImage image = (RasterImage)Image.Load(dataDir + fileName, loadOptio
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 立即開始使用 Aspose.Imaging for .NET 掌握影像處理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

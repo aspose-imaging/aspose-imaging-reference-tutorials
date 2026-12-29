@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il disegno in .NET con Aspose.Imaging: linee e forme
 
 ## Introduzione
@@ -258,11 +253,3 @@ Questa guida ti ha illustrato come disegnare linee e forme e salvarle in formato
 - Esplora la gamma completa di funzionalità offerte da Aspose.Imaging.
 - Valuta la possibilità di integrare queste funzionalità di disegno nei tuoi progetti esistenti.
 - Condividi le tue creazioni o chiedi feedback alle community di sviluppatori per migliorare le tue competenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

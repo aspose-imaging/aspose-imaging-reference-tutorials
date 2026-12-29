@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके JPEG छवियों से EXIF टैग कैसे पढ़ें
 
 ## परिचय
@@ -148,11 +143,3 @@ A5: जहां संभव हो, छवियों को समाना�
 - **सहयता मंच**: [प्रश्न पूछें](https://forum.aspose.com/c/imaging/14)
 
 आज ही .NET के लिए Aspose.Imaging के साथ अपनी यात्रा शुरू करें और छवि मेटाडेटा की शक्ति का उपयोग करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

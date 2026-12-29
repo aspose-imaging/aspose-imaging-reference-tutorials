@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst, oříznout a zaznamenat rozměry obrázku WMF pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -171,11 +166,3 @@ Dalšími kroky by mohlo být prozkoumání dalších obrazových formátů podp
 - Fórum podpory: [Podpora komunity Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Nyní, když máte nástroje a znalosti, zkuste toto řešení implementovat ve svém dalším projektu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

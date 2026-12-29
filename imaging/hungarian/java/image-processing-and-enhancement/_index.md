@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képfeldolgozás és -javítás
 
 ## Bevezetés 
@@ -124,11 +118,3 @@ Tanuld meg, hogyan állíthatod be a kép fényerejét az Aspose.Imaging for Jav
 Tanulja meg, hogyan alkalmazhat szűrőket DICOM képekre az Aspose.Imaging for Java segítségével. Javítsa orvosi képalkotását könnyedén.
 ### [Kép binarizálása](./bradleys-adaptive-threshold-binarization/)
 Tanuld meg a képek binarizálását az Aspose.Imaging segítségével Java-ban. DICOM képek egyszerű átalakítása. Fedezz fel egy lépésről lépésre szóló útmutatót kódpéldákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

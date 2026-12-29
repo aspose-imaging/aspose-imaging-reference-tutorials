@@ -66,10 +66,6 @@ url: /id/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Manipulasi Bingkai Gambar TIFF dengan Aspose.Imaging Java
 
 ## Pendahuluan
@@ -270,11 +266,3 @@ Dengan sumber daya ini, Anda kini siap untuk mengekstrak bingkai TIFF secara efi
 - [Mengonversi TIFF Multi‑Bingkai ke JPEG dengan Aspose.Imaging untuk Java - Panduan Lengkap](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Membagi Bingkai TIFF Multi‑Halaman dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [memproses TIFF multi‑bingkai di Java menggunakan Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

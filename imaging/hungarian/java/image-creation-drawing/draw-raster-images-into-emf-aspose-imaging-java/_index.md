@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres képek EMF formátumba rajzolása Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -217,11 +212,3 @@ Készen állsz alkalmazni a tanultakat? Próbáld ki ezeket a technikákat a kö
 - **Támogatási fórum**: [Aspose.Imaging támogatás](https://forum.aspose.com/c/imaging/14) 
 
 Indulj el az utazásodra még ma az Aspose.Imaging for Java segítségével, és tárd fel a képfeldolgozás új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

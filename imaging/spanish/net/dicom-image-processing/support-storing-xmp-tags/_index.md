@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Admite el almacenamiento de etiquetas XMP en Aspose.Imaging para .NET
 
 Aspose.Imaging para .NET es una potente biblioteca que permite trabajar con diversos formatos de imagen en el entorno .NET. En este tutorial, exploraremos cómo admitir el almacenamiento de etiquetas XMP (Extensible Metadata Platform) en Aspose.Imaging para .NET. Las etiquetas XMP son esenciales para añadir metadatos a las imágenes, lo que facilita la organización y la gestión de sus recursos digitales. Desglosaremos el proceso en varios pasos para ayudarle a comprender cómo lograrlo.
@@ -122,12 +116,3 @@ A4: Puedes visitar el [Foro de Aspose.Imaging para .NET](https://forum.aspose.co
 ### Q5: ¿Cómo puedo obtener una licencia temporal para Aspose.Imaging para .NET?
 
 A5: Puede obtener una licencia temporal para Aspose.Imaging para .NET visitando [este enlace](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

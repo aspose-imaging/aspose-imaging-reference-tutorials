@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การโหลดและการแปลงภาพด้วย Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ RasterImage rasterImage = (RasterImage) image;
 - **สนับสนุน**:รับความช่วยเหลือผ่านทาง [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
 
 การใช้ประโยชน์จาก Aspose.Imaging สำหรับ Java ช่วยให้คุณสามารถจัดการงานประมวลผลภาพที่ซับซ้อนได้อย่างง่ายดายและมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

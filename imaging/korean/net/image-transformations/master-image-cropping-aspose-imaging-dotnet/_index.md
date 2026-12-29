@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 이미지 자르기 마스터하기
 
 ## 소개
@@ -151,11 +146,3 @@ A5: 작업에는 크기 조정, 형식 변환, 필터 및 효과와 같은 고�
 - **무료 체험:** 체험판을 통해 시작하세요 [여기](https://releases.aspose.com/imaging/net/).
 - **임시 면허:** 확장 테스트를 위해 하나를 요청하세요. [이 링크](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 커뮤니티 포럼에 참여하세요 [Aspose 지원](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

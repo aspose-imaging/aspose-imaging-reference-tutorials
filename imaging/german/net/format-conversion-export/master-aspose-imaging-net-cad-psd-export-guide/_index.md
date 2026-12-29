@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: CAD in PSD konvertieren – Anleitung
 
 ## Einführung
@@ -176,11 +171,3 @@ Mit dieser Anleitung beherrschen Sie das Laden und Exportieren von CAD-Dateien m
 - **Kauf & kostenlose Testversion**Greifen Sie auf Testversionen zu oder erwerben Sie eine Lizenz über [Aspose Kauf](https://purchase.aspose.com/buy) Und [Kostenlose Testversionen](https://releases.aspose.com/imaging/net/).
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz an von [Aspose Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Hilfe erhalten Sie auf der [Aspose Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

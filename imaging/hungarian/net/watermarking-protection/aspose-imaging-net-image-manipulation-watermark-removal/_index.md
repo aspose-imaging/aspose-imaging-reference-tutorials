@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Imaging .NET elsajátítása: Átfogó útmutató a képmanipulációhoz és a vízjel eltávolításához
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Következő lépésként érdemes lehet kipróbálni az Aspose.Imaging egyéb fe
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/imaging/14)
 
 Ezen források felfedezésével szilárd alapot szerezhetsz az Aspose.Imaging és képességeinek elsajátításához. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

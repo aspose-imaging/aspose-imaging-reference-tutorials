@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo fusionar imágenes con Aspose.Imaging Java: un tutorial completo
 
 ## Introducción
@@ -213,11 +208,3 @@ A: Asegúrate de que las imágenes de superposición y de fondo sean de alta res
 - **Foro de soporte**: [Soporte de imágenes de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Con esta guía, estarás bien preparado para empezar a combinar imágenes con Aspose.Imaging para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

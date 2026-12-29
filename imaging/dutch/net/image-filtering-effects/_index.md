@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET-afbeeldingsfiltering en -effectenhandleidingen voor Aspose.Imaging
 
 Leer hoe u professionele beeldeffecten toepast met onze Aspose.Imaging .NET-filtertutorials. Deze gedetailleerde handleidingen laten zien hoe u verschillende filtertypen implementeert, vervagings- en verscherpingseffecten toepast, ruis vermindert met Wiener- en Gaussiaanse filters en aangepaste algoritmen voor beeldverbetering maakt. Elke tutorial bevat werkende C#-codevoorbeelden die laten zien hoe u visueel verbluffende afbeeldingen kunt maken met geavanceerde filtermogelijkheden die uw .NET-beeldverwerkingsapplicaties verbeteren.
@@ -45,11 +40,3 @@ Leer hoe u Otsu-drempelwaardebinarisatie kunt toepassen op DICOM-afbeeldingen me
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ weight: 22
 
 Let's construct final output.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวาดพื้นฐานด้วย Aspose.Imaging สำหรับ .NET
 
 หากคุณเคยประทับใจกับความสวยงามของกราฟิกดิจิทัลและสงสัยว่าจะสร้างมันอย่างไร คุณมาถูกที่แล้ว **ในคู่มือนี้คุณจะได้เรียนรู้วิธีสร้างวงรีด้วย Aspose.Imaging สำหรับ .NET** พร้อมกับการเชี่ยวชาญ primitive การวาดพื้นฐานอื่น ๆ Aspose.Imaging สำหรับ .NET เปิดโลกของความเป็นไปได้ ให้คุณปลดปล่อยความคิดสร้างสรรค์ผ่านการวาด ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้นในโลกของกราฟิก .NET คู่มือแบบขั้นตอนนี้จะทำให้กระบวนการง่ายและสนุกสนาน
@@ -89,11 +83,3 @@ A: ตรวจสอบ sub‑tutorials รายละเอียดที่
 **อัปเดตล่าสุด:** 2026-02-09  
 **ทดสอบด้วย:** Aspose.Imaging สำหรับ .NET (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

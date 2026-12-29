@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarisasi dengan Bradley's Adaptive Threshold pada Gambar DICOM di Aspose.Imaging untuk .NET
 
 Apakah Anda ingin menerapkan Bradley's Adaptive Threshold ke citra DICOM menggunakan Aspose.Imaging untuk .NET? Dalam tutorial komprehensif ini, kami akan memandu Anda melalui proses tersebut langkah demi langkah. Di akhir panduan ini, Anda akan dapat melakukan binerisasi pada citra DICOM secara efisien. Kami akan membahas semuanya mulai dari prasyarat hingga mengimpor namespace dan membagi setiap contoh menjadi beberapa langkah.
@@ -32,7 +26,6 @@ Siapkan citra DICOM yang ingin Anda binerisasi. Anda harus memiliki jalur berkas
 ## Mengimpor Ruang Nama
 
 Di bagian ini, kita akan mengimpor namespace yang diperlukan untuk bekerja dengan Aspose.Imaging for .NET. Langkah ini penting untuk menyediakan semua fungsi pada kode Anda.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Ya, Anda dapat mengakses versi uji coba gratis [Di Sini](https://releases.as
 ### Q5: Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Imaging untuk .NET?
 
 A5: Anda dapat bergabung dengan komunitas Aspose dan mendapatkan dukungan dari sesama pengembang di [Forum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

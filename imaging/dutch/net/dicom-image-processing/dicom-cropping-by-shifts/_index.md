@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM-afbeeldingen bijsnijden met Aspose.Imaging voor .NET
 
 Het bijsnijden van medische beelden, met name DICOM-beelden, is een cruciale taak in de gezondheidszorg. Het stelt zorgprofessionals in staat zich te concentreren op specifieke aandachtsgebieden, ongewenste elementen te verwijderen en de visuele weergave van diagnostische gegevens te verbeteren. In deze tutorial onderzoeken we hoe u DICOM-beelden kunt bijsnijden met Aspose.Imaging voor .NET, een krachtige bibliotheek die beeldverwerking in .NET-applicaties vereenvoudigt.
@@ -108,11 +102,3 @@ A4: U kunt ondersteuning zoeken en deelnemen aan discussies op Aspose.Imaging vo
 ### V5: Kan ik Aspose.Imaging voor .NET gebruiken in niet-medische beeldverwerkingstoepassingen?
 
 A5: Absoluut! Hoewel het geweldig is voor medische beeldvorming, kan Aspose.Imaging voor .NET worden gebruikt voor een breed scala aan beeldverwerkingstaken in diverse domeinen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

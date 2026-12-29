@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanılarak WMF Görüntüleri Nasıl Kırpılır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -148,11 +143,3 @@ Bir sonraki adım olarak, Aspose.Imaging'in yeniden boyutlandırma veya formatla
 - **Geçici Lisans:** Değerlendirme amaçlı geçici bir lisans edinin [Aspose'u satın al](https://purchase.aspose.com/temporary-license/)
 
 Bu kapsamlı kılavuzu takip ederek, artık .NET uygulamalarınızda WMF görüntülerini verimli bir şekilde işlemek için donanımlı olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

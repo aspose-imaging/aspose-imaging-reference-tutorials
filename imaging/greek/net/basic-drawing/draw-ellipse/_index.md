@@ -9,12 +9,6 @@ url: /el/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Σχεδιάσετε Έλλειψη με το Aspose.Imaging για .NET
 
 Σε αυτό το tutorial, θα σας δείξουμε **πώς να σχεδιάσετε μια έλλειψη** χρησιμοποιώντας το Aspose.Imaging για .NET. Το Aspose.Imaging είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να επεξεργάζεστε και να δημιουργείτε εικόνες σε διάφορες μορφές μέσα στις .NET εφαρμογές σας. Θα ξεκινήσουμε με την εισαγωγή της έννοιας και των προαπαιτούμενων, έπειτα θα αναλύσουμε κάθε παράδειγμα σε πολλαπλά βήματα για να εξασφαλίσουμε σαφή κατανόηση.
@@ -163,14 +157,6 @@ image.Save();
 ### Ε5: Πώς μπορώ να λάβω υποστήριξη για το Aspose.Imaging για .NET αν αντιμετωπίσω προβλήματα;
 
 Μπορείτε να ζητήσετε υποστήριξη και να συμμετέχετε στην κοινότητα του Aspose μέσω του [φόρουμ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

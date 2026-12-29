@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képkonverzió és optimalizálás
-
 
 # Bevezetés
 
@@ -94,11 +87,3 @@ Sajátítsd el a raszteres képkockák mentésének művészetét az Aspose.Imag
 Tanuld meg, hogyan konvertálhatsz raszteres képeket TIFF formátumba Java-ban az Aspose.Imaging for Java segítségével. Átfogó útmutató a képmanipulációhoz.
 ### [TIFF képkockák felosztása](./tiff-image-frame-splitting/)
 Tanuld meg, hogyan oszthatsz fel TIFF képkockákat az Aspose.Imaging for Java használatával. Lépésről lépésre útmutató előfeltételekkel, kódpéldával és fejlesztőknek szóló GYIK-kel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

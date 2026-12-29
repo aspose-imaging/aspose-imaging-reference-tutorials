@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak DICOM Görüntülerini Döndürme: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -148,11 +143,3 @@ Ziyaret etmek [Aspose Satın Alma](https://purchase.aspose.com/buy) İhtiyaçlar
 - **İndirmek:** Aspose.Imaging'in en son sürümünü şu adresten edinin: [Bültenler Sayfası](https://releases.aspose.com/imaging/net/).
 - **Satın Alma ve Lisanslama:** Satın alma seçenekleri hakkında daha fazla ayrıntıya şu adresten ulaşabilirsiniz: [Satın almak](https://purchase.aspose.com/buy) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Sorularınız veya sorunlarınız için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

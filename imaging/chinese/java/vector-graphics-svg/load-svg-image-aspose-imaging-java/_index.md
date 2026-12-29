@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 加载 SVG 图像：综合教程
 
 ## 介绍
@@ -181,11 +176,3 @@ public class LoadSVG {
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 现在您已经掌握了使用 Aspose.Imaging for Java 加载 SVG 图像的知识，可以充满信心和创造力地开始您的项目！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

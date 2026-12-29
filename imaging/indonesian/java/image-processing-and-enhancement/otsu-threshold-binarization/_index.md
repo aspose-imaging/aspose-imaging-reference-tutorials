@@ -10,12 +10,6 @@ url: /id/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan Binarisasi Ambang Otsu dengan Aspose.Imaging untuk Java
 
 Jika Anda perlu **menerapkan ambang Otsu** pada gambar dalam proyek Java, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan menjelaskan seluruh alur kerja—memuat gambar, menyimpannya dalam cache untuk akses cepat, secara otomatis menentukan ambang optimal, dan akhirnya menyimpan output yang telah dibinarisasi. Pada akhir tutorial, Anda akan memiliki potongan kode siap pakai yang dapat langsung digunakan dalam pipeline pemrosesan gambar berbasis Java apa pun.
@@ -116,11 +110,3 @@ A: Tentu saja. Terapkan filter (mis., `filterGaussianBlur`) sebelum memanggil `b
 **Terakhir Diperbarui:** 2026-01-17  
 **Diuji Dengan:** Aspose.Imaging for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

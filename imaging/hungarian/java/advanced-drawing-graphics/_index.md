@@ -50,10 +50,6 @@ url: /hu/java/advanced-drawing-graphics/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java képfeldolgozási útmutató – fejlett rajzolás és grafika az Aspose.Imaging segítségével
 
 Aspose.Imaging for Java egy átfogó képfeldolgozó könyvtár, amely **50+** raszter és vektor formátumot támogat, és egy nagy teljesítményű natív renderelő motorral rendelkezik. Ebben a **java image processing tutorial**‑ban megtanulod, hogyan hozz létre kifinomult vektorrajzokat, manipuláld a grafikai útvonalakat, és szabályozd a vászon méretét pixel‑pontos kimenethez. Akár jelentéskészítő motor, egyedi grafikai szerkesztő, vagy futás közbeni PNG-eszközök generálása a cél, az alábbi technikák teljes irányítást adnak minden pixel felett.
@@ -78,28 +74,28 @@ Az Aspose.Imaging egy **high‑performance, cross‑format drawing engine**‑et
 
 ## Elérhető tutorialok
 
-### [Fejlett képmódosítás Java-ban az Aspose.Imaging segítségével: méretek és átlátszóság]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Fejlett képmódosítás Java-ban az Aspose.Imaging segítségével: méretek és átlátszóság](master-image-manipulation-aspose-imaging-java/)
 Tanuld meg a képmódosítás mesterségét Java-ban az Aspose.Imaging használatával. Ez a tutorial a kép betöltését, méretezését, pixeladatok kezelését és átlátszó PNG‑k létrehozását tárgyalja.
 
-### [Fejlett java képmódosítás az Aspose.Imaging‑el: technikák és tutorialok]({{< relref "advanced-image-manipulation-aspose-imaging-java" >}})
+### [Fejlett java képmódosítás az Aspose.Imaging‑el: technikák és tutorialok](advanced-image-manipulation-aspose-imaging-java/)
 Mesterségesítsd a fejlett képmódosítást Java-ban az Aspose.Imaging‑el. Tanuld meg a háttérszínek beállítását, az átlátszóság kezelését és a képek hatékony mentését.
 
-### [Fejlett java képfeldolgozás az Aspose.Imaging könyvtárral]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Fejlett java képfeldolgozás az Aspose.Imaging könyvtárral](mastering-image-processing-java-aspose-imaging/)
 Mesteri szintű képfeldolgozás Java-ban a hatékony Aspose.Imaging könyvtár segítségével. Tanuld meg a képek betöltését, manipulálását és formátumok közti mentését könnyedén.
 
-### [Fejlett szövegrenderelés Java-ban az Aspose.Imaging‑el: teljes útmutató]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Fejlett szövegrenderelés Java-ban az Aspose.Imaging‑el: teljes útmutató](mastering-text-rendering-aspose-imaging-java/)
 Ismerd meg a fejlett szövegrenderelési technikákat Java-ban az Aspose.Imaging használatával. Ez az útmutató a beállítást, a betűstílusok kezelését és a gyakorlati alkalmazásokat mutatja be a grafika fejlesztéséhez.
 
-### [Aspose.Imaging java: TIFF‑útvonalak konvertálása graphicsPath‑re – lépésről‑lépésre útmutató]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging java: TIFF‑útvonalak konvertálása graphicsPath‑re – lépésről‑lépésre útmutató](aspose-imaging-java-tiff-graphicspath-conversion/)
 Tanuld meg, hogyan konvertáld a TIFF‑útvonal erőforrásokat `GraphicsPath`‑re az Aspose.Imaging for Java segítségével. Ideális vektoros grafikák kezeléséhez TIFF képekben egyszerűen.
 
-### [Bézier‑görbék rajzolása java-ban az Aspose.Imaging‑el – átfogó útmutató]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Bézier‑görbék rajzolása java-ban az Aspose.Imaging‑el – átfogó útmutató](master-bezier-curves-java-aspose-imaging/)
 Tanuld meg, hogyan hozz létre lenyűgöző Bézier‑görbéket Java-ban az Aspose.Imaging használatával. Ez az útmutató a beállítást, a konfigurációt és a gyakorlati alkalmazásokat mutatja be a sima grafikákhoz.
 
-### [Hatékony kép binarizálás java-ban az Aspose.Imaging‑el: otsu küszöbölés útmutató]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Hatékony kép binarizálás java-ban az Aspose.Imaging‑el: otsu küszöbölés útmutató](aspose-imaging-java-otsu-thresholding-guide/)
 Fedezd fel, hogyan binarizáld a képeket az Aspose.Imaging for Java segítségével. Tanuld meg a kép betöltését, gyorsítótárazását és az Otsu‑küszöbölési technikákat. Fejleszd Java projektjeidet még ma!
 
-### [Mesteri képfeldolgozás java-ban az Aspose.Imaging‑el: betöltés és mentés folyamatának nyomon követése]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Mesteri képfeldolgozás java-ban az Aspose.Imaging‑el: betöltés és mentés folyamatának nyomon követése](master-image-processing-aspose-imaging-java/)
 Tanuld meg, hogyan kövesd nyomon hatékonyan a kép betöltésének és mentésének folyamatát az Aspose.Imaging for Java használatával. Optimalizáld Java alkalmazásaidat fejlett grafikai kezeléssel.
 
 ## Kiegészítő források
@@ -140,8 +136,6 @@ A: Igen. A `ImageCreateOptions` formátumát `Png`‑re állítva és a `Transpa
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose  
 
-
-
 ```java
 // Set image dimensions using Aspose.Imaging
 ImageCreateOptions options = new PngOptions();
@@ -166,11 +160,3 @@ try (Image image = Image.create(options)) {
 - [Tanulj meg fejlett rajzokat létrehozni az Aspose.Imaging for Java‑val](/imaging/java/advanced-drawing-graphics/)
 - [Java Image Processing Tutorial: Advanced Image Manipulation Techniques](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java Image Processing Tutorial - Multi-Threaded Image Export with Aspose.Imaging for Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

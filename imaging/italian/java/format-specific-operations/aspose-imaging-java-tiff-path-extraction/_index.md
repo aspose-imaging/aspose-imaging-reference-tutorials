@@ -76,10 +76,6 @@ url: /it/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea percorso di ritaglio in TIFF con Aspose.Imaging per Java
 
 In questa guida completa imparerai **come creare un percorso di ritaglio** in un file TIFF e come estrarre percorsi esistenti usando Aspose.Imaging per Java. Alla fine, sarai in grado di convertire immagini TIFF in file PSD completamente modificabili, pronti per Photoshop o qualsiasi editor vettoriale.
@@ -281,11 +277,3 @@ R: Forme complesse potrebbero richiedere aggiustamenti manuali dopo la creazione
 - [Converti immagine in PSD con Aspose.Imaging per Java – Guida passo‑passo](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Come convertire TIFF in GraphicsPath con Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Caricamento e salvataggio efficienti di immagini TIFF in Java con Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

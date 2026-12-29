@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi hình ảnh sang JPEG thang độ xám bằng Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Bạn đã sẵn sàng để tìm hiểu sâu hơn chưa? Hãy thử áp dụng 
 - **Dùng thử miễn phí:** https://releases.aspose.com/imaging/net/
 - **Giấy phép tạm thời:** https://purchase.aspose.com/giấy-phép-tạm-thời/
 - **Ủng hộ:** https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

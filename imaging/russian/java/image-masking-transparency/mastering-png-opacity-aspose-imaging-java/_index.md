@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение прозрачности изображений: реализация Aspose.Imaging Java для отображения непрозрачности PNG
 
 ## Введение
@@ -180,11 +175,3 @@ if (opacity == 0) {
 - **Поддерживать**: Присоединяйтесь к обсуждениям и задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/imaging/14).
 
 С этим подробным руководством вы теперь готовы освоить прозрачность изображений в Java с помощью Aspose.Imaging. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

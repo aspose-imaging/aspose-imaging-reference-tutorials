@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用した .NET による TIFF パスの抽出と作成の習得
 
 ## 導入
@@ -214,11 +209,3 @@ Aspose.Imaging .NETを使用して、TIFF画像からクリッピングパスを
 - **ダウンロード：** [Aspose.Imaging リリース](https://releases.aspose.com/imaging/net/)
 - **購入：** [Aspose.Total を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [Aspose.Imaging for .NET をお試しください](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين أداء الصور في .NET باستخدام Aspose.Imaging: تحميل وتعديل التباين
 
 ## مقدمة
@@ -173,11 +168,3 @@ using (Image image = Image.Load(dataDir + "/aspose-logo.jpg"))
 - **منتدى الدعم**: [دعم Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 اتخذ الخطوة التالية من خلال تنفيذ هذه التحسينات في مشاريع .NET الخاصة بك واستكشف كيف يمكن لـ Aspose.Imaging رفع مستوى مهام معالجة الصور الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

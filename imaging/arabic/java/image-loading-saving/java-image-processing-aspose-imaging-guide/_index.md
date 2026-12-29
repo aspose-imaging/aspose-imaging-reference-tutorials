@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا: دليل شامل لاستخدام Aspose.Imaging
 
 ## مقدمة
@@ -184,11 +179,3 @@ rasterImage.save(outputDir + "filtered_image.jpg");
 - **يدعم**: [منتدى Aspose للتصوير](https://forum.aspose.com/c/imaging/14)
 
 انطلق في رحلة معالجة الصور بثقة، مع العلم أن لديك الأدوات والمعرفة اللازمة للنجاح. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

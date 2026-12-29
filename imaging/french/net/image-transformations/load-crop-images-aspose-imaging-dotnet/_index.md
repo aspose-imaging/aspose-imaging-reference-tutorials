@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chargement et recadrage efficaces d'images avec Aspose.Imaging pour .NET : guide étape par étape
 
 ## Introduction
@@ -183,11 +178,3 @@ Pour développer vos compétences, explorez les fonctionnalités supplémentaire
 - **Forum d'assistance :** https://forum.aspose.com/c/imaging/14
 
 Commencez dès aujourd’hui à intégrer ces techniques de traitement d’images dans vos projets et constatez la différence en termes de performances et d’efficacité !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

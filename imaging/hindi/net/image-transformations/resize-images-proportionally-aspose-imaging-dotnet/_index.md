@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके छवियों का आनुपातिक आकार कैसे बदलें
 ## परिचय
 छवियों का मूल अनुपात बनाए रखते हुए उनका आकार बदलना विभिन्न अनुप्रयोगों में महत्वपूर्ण है, जैसे कि वेब ऑप्टिमाइज़ेशन, थंबनेल निर्माण या प्रिंट तैयारी। Aspose.Imaging for .NET के साथ, आप आसानी से आनुपातिक छवि आकार बदल सकते हैं, यह सुनिश्चित करते हुए कि आपके दृश्य तीखे और पेशेवर बने रहें।
@@ -129,11 +124,3 @@ Aspose.Imaging को अपने वर्कफ़्लो में एक�
 - [मुफ्त परीक्षण](https://releases.aspose.com/imaging/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

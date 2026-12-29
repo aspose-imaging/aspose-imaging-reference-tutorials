@@ -5,11 +5,6 @@ weight: 12
 url: "/net/medical-imaging-dicom/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Medical Imaging and DICOM Processing Tutorials for Aspose.Imaging
 
 Our medical imaging tutorials show you how to process DICOM files using Aspose.Imaging in .NET. These specialized guides walk through medical image adjustments, DICOM tag manipulation, compression techniques, and format conversions specific to medical imaging workflows. Each tutorial includes detailed C# code examples for medical imaging scenarios, helping you build healthcare applications that can effectively process and manage medical image data while maintaining diagnostic quality.
@@ -81,11 +76,3 @@ Master the art of rotating DICOM images with Aspose.Imaging .NET. This guide pro
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

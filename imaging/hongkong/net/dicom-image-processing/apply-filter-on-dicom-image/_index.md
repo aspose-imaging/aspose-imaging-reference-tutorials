@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 將篩選器套用至 DICOM 映像
 
 如果您想使用 Aspose.Imaging for .NET 提升影像處理技能，那麼您來對地方了。在本逐步教學中，我們將引導您完成將濾鏡套用到 DICOM 影像的過程。這個強大的程式庫可以讓您輕鬆操作和處理各種影像格式，包括 DICOM。我們將把整個過程分解成易於操作的步驟，確保您徹底掌握每個概念。讓我們開始吧！
@@ -98,11 +92,3 @@ A4：您可以存取文檔 [這裡](https://reference。aspose.com/imaging/net/)
 ### 問題5：如何取得 Aspose.Imaging 的臨時許可證？
 
 A5：您可以從 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

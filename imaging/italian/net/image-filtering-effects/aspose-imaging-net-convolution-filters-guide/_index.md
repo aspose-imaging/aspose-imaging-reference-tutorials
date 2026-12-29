@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementazione di filtri di convoluzione con Aspose.Imaging .NET: una guida completa
 
 ## Introduzione
@@ -224,11 +219,3 @@ Seguendo questa guida, è possibile implementare efficacemente i filtri di convo
 - Sperimenta diversi kernel e combinazioni di filtri per vederne gli effetti sulle immagini.
 - Integrare queste tecniche di filtraggio in progetti o applicazioni più ampi in cui è richiesta la manipolazione delle immagini.
 - Esplora le altre funzionalità di Aspose.Imaging, come la conversione delle immagini e la modifica dei metadati, per arricchire ulteriormente il tuo kit di strumenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

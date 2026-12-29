@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh bằng Stream trong Aspose.Imaging cho .NET
 
 Bạn có muốn khai thác sức mạnh của Aspose.Imaging for .NET để tạo ra những hình ảnh tuyệt đẹp một cách dễ dàng không? Bạn đã đến đúng nơi rồi! Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình tạo hình ảnh bằng Aspose.Imaging for .NET. Chúng tôi sẽ bắt đầu với các điều kiện tiên quyết và sau đó đi sâu vào quy trình từng bước, phân tích từng ví dụ để đảm bảo bạn nắm vững các khái niệm.
@@ -116,12 +110,3 @@ A4: Bạn có thể khám phá tài liệu chi tiết tại [liên kết này](h
 ### Câu hỏi 5: Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Imaging cho .NET?
 
 A5: Bạn có thể nhận được giấy phép tạm thời từ trang web Aspose tại [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

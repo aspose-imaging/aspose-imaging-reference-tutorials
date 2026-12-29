@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java を使用して WMF イメージを読み込み、切り取り、寸法を記録する方法
 
 ## 導入
@@ -171,11 +166,3 @@ Aspose.Imaging for Java を使用して、WMF 画像を効果的に読み込み�
 - サポートフォーラム: [Aspose.Imaging コミュニティ サポート](https://forum.aspose.com/c/imaging/14)
 
 ツールと知識が手に入ったので、次のプロジェクトでこのソリューションを実装してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

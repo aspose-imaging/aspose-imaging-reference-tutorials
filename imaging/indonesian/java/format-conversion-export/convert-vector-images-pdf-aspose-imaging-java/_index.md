@@ -61,11 +61,6 @@ url: /id/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi Gambar Vektor ke PDF Menggunakan Aspose.Imaging untuk Java
 
 ## Pendahuluan
@@ -310,11 +305,3 @@ A: Proses halaman secara individual, buang objek `Image` dengan cepat, dan perti
 - [Mengonversi Gambar Vektor ke PDF dengan Aspose.Imaging untuk Java: Panduan Lengkap](/imaging/java/format-conversion-export/convert-vector-images-pdf-aspose-imaging-java/)
 - [Menguasai Rasterisasi Halaman dengan Aspose.Imaging di Java: Panduan Grafik Vektor](/imaging/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/)
 - [Mengonversi Gambar Raster ke PDF dengan Aspose.Imaging untuk Java](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

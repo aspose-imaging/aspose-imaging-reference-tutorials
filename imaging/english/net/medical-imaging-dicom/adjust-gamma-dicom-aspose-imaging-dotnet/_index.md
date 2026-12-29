@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Adjust Gamma in DICOM Images Using Aspose.Imaging .NET
 
 ## Introduction
@@ -146,11 +141,3 @@ To further enhance your knowledge, explore other features offered by Aspose.Imag
 - **Support**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
 
 Happy coding, and enjoy enhancing your DICOM images with Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

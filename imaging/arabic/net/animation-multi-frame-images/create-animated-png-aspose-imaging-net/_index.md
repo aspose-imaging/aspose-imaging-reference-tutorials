@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صور PNG متحركة (APNG) من صور فردية باستخدام Aspose.Imaging لـ .NET
 
 إنشاء صور ديناميكية من صور ثابتة يُحسّن مشاريعك، خاصةً عندما تحتاج إلى رسوم متحركة دون الحاجة إلى ملفات فيديو. سيرشدك هذا الدليل الشامل إلى كيفية إنشاء ملف PNG متحرك (APNG) من صورة واحدة باستخدام Aspose.Imaging لـ .NET.
@@ -175,11 +170,3 @@ apngImage.Save();
 - **يدعم**:انضم إلى المناقشات أو اطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14).
 
 ابدأ رحلتك لإنشاء رسوم متحركة جذابة باستخدام Aspose.Imaging لـ .NET، مما يعزز مهاراتك الفنية ونتائج مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

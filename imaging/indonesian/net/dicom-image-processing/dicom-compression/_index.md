@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompresi DICOM di Aspose.Imaging untuk .NET
 
 Dalam dunia pencitraan medis, standar DICOM (Digital Imaging and Communications in Medicine) sangat penting untuk menyimpan dan berbagi citra medis. Aspose.Imaging for .NET, pustaka .NET yang canggih, menyediakan dukungan komprehensif untuk bekerja dengan citra DICOM. Tutorial ini akan memandu Anda melalui proses kompresi DICOM menggunakan Aspose.Imaging for .NET. Kami akan menguraikan setiap langkah dan menjelaskan prosesnya secara terperinci.
@@ -159,11 +153,3 @@ A4: Anda dapat mengunjungi [Forum Aspose.Imaging](https://forum.aspose.com/) unt
 ### Q5: Apakah ada versi uji coba Aspose.Imaging untuk .NET yang tersedia untuk pengujian?
 
 A5: Ya, Anda bisa mendapatkannya [lisensi uji coba gratis](https://releases.aspose.com/) untuk menguji Aspose.Imaging untuk .NET sebelum melakukan pembelian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

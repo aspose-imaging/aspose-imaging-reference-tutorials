@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile Görüntü Parlaklığını Ayarlama
 
 **giriiş**
@@ -175,11 +170,3 @@ A: Teknik olarak mümkün olsa da, aşırı ayarlamalar görüntü kalitesini d�
 - **Destek Forumu**: [Aspose.Görüntüleme Topluluğu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuz, Aspose.Imaging for .NET ile parlaklık ayarlamalarında ustalaşmak için kapsamlı bir kaynak görevi görmelidir. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

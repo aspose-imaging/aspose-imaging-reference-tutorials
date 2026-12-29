@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren von DICOM-Bildern in Graustufen mit Aspose.Imaging Java
 
 ## Einführung
@@ -157,11 +152,3 @@ Weitere Informationen und Unterstützung:
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich mit Aspose.Imaging Java auf Ihre Reise und entdecken Sie das enorme Potenzial der Bildverarbeitung in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

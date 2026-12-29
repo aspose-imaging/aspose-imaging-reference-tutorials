@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تغيير حجم وتحويل WMF إلى PNG باستخدام Aspose.Imaging .NET: دليل كامل
 
 ## مقدمة
@@ -165,11 +160,3 @@ image.Save("@YOUR_OUTPUT_DIRECTORY/CreateEMFMetaFileImage_out.png", imageOptions
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك في معالجة الصور باستخدام Aspose.Imaging لـ .NET واستكشف إمكانيات لا حصر لها في التعامل مع الرسومات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

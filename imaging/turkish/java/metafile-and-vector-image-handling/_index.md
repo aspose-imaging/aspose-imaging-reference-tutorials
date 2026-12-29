@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meta Dosyası ve Vektör Görüntü İşleme
 
 ## giriiş
@@ -63,11 +57,3 @@ Bu adım adım kılavuzda Aspose.Imaging for Java'nın gücünden nasıl yararla
 Aspose.Imaging for Java kullanarak SVG'yi EMF'ye nasıl dönüştüreceğinizi öğrenin. Görüntü kalitesini ve ölçeklenebilirliği zahmetsizce koruyun.
 ### [Görüntülerde Kök Özelliğini Senkronize Et](./synchronize-root-property-in-images/)
 Java için Aspose.Imaging'i kullanarak görüntülerdeki kök özelliğinin nasıl senkronize edileceğini öğrenin. Bu adım adım kılavuzla iş parçacığı güvenli görüntü işlemeyi sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

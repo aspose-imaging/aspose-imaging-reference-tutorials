@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat & Mengedit Gambar PNG Menggunakan Aspose.Imaging .NET: Panduan Lengkap
 
 Selamat datang di tutorial terperinci tentang memanfaatkan **Aspose.Imaging untuk .NET** untuk memuat dan mengedit gambar PNG secara efisien. Apakah Anda seorang pengembang berpengalaman atau baru memulai perjalanan Anda dalam pengembangan perangkat lunak, menguasai teknik manipulasi gambar dapat meningkatkan proyek Anda secara signifikan. Panduan ini akan memandu Anda mengakses data piksel dari gambar PNG yang ada dan membuat yang baru dengan pengaturan resolusi tertentu.
@@ -151,11 +146,3 @@ Anda kini telah mempelajari cara memuat, mengakses, dan memanipulasi data piksel
 - [Uji Coba Gratis](https://releases.aspose.com/imaging/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

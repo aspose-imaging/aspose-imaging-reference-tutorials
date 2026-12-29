@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile JPEG Temel Sıkıştırmayı Ustalaştırın
 
 ## giriiş
@@ -150,11 +145,3 @@ Görüntü işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kapsamlı kılavuz, Aspose.Imaging for .NET ile JPEG temel sıkıştırmayı ustalıkla kullanmanız için doğru yola girmenizi sağlayacaktır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في .NET باستخدام Aspose.Imaging: دليل شامل للمطورين
 
 ## مقدمة
@@ -182,11 +177,3 @@ File.Delete(outputFilePath2);
 - **تحميل:** احصل على أحدث إصدار من Aspose.Imaging من [هنا](https://releases.aspose.com/imaging/net/).
 - **شراء:** شراء التراخيص للاستخدام التجاري عبر [بوابة الشراء الخاصة بـ Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** جرب الميزات المتوفرة من خلال الترخيص المؤقت [صفحة تجربة Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

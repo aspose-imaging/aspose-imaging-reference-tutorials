@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 위한 Java 이미지 마스킹 및 투명도 튜토리얼
 
 이미지 마스킹 및 투명도 튜토리얼은 Aspose.Imaging을 사용하여 Java에서 고급 선택 및 마스킹 기법을 구현하는 방법을 보여줍니다. 이 실용적인 가이드는 자동 및 수동 마스크 생성, 마법봉 선택 도구 구현, 알파 채널 작업, 투명도 효과 적용 방법을 보여줍니다. 각 튜토리얼에는 일반적인 마스킹 시나리오에 대한 자세한 Java 코드 예제가 포함되어 있어 전문가급 선택 기능을 갖춘 정교한 이미지 편집 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -36,11 +31,3 @@ Aspose.Imaging의 강력한 Graph Cut 메서드를 사용하여 Java에서 이�
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

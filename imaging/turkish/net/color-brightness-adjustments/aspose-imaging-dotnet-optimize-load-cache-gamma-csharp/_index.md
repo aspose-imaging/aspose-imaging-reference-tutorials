@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile Görüntü Yükleme/Önbelleğe Alma İşlemini Optimize Edin ve Gamma'yı Ayarlayın
 
 ## C# Tekniklerine Hakim Olmak: .NET Uygulamalarınızı Geliştirin
@@ -220,11 +215,3 @@ Aspose.Imaging for .NET'i kullanarak, görüntüleri verimli bir şekilde yükle
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, artık Aspose.Imaging kullanarak .NET uygulamalarınızda gelişmiş görüntü işleme özelliklerini uygulamak için donanımlısınız. Daha fazla keşfetmenin ve projelerinizi geliştirmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ritar rasterbilder på WMF-filer med hjälp av Aspose.Imaging för .NET
 
 ## Introduktion
@@ -190,11 +185,3 @@ Ja, du kan söka hjälp på [Asposes forum](https://forum.aspose.com/c/imaging/1
 - **Köplicens**Köp en licens för fortsatt användning på [den här länken](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Testa funktionerna genom att ladda ner en testversion [här](https://releases.aspose.com/imaging/net/)
 - **Tillfällig licens**Begär en tillfällig licens för åtkomst till alla funktioner [här](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

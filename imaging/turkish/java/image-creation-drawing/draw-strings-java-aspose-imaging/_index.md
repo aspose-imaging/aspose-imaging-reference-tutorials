@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Başlık: Aspose.Imaging Java Kullanarak Farklı Hizalamalarla Ana Çizim Dizelerini Oluşturun
 
 ## giriiş
@@ -207,11 +202,3 @@ Artık Aspose.Imaging for Java kullanarak görüntülerde farklı hizalamalarla 
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14) 
 
 Aspose.Imaging for Java ile ilgili anlayışınızı ve yeteneklerinizi geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

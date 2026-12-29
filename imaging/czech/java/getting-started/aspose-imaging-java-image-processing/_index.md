@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu s Aspose.Imaging v Javě: Načítání a dithering rastrových obrázků
 
 ## Zavedení
@@ -195,11 +190,3 @@ Jste připraveni posunout své dovednosti v oblasti zpracování obrazu na dalš
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a prozkoumejte funkce na [Soubory ke stažení Aspose](https://releases.aspose.com/imaging/java/).
 - **Dočasná licence**Požádejte o dočasnou licenci pro prodloužené testování na adrese [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se ke komunitě a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

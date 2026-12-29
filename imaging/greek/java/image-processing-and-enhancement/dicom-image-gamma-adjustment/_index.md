@@ -10,12 +10,6 @@ url: /el/java/image-processing-and-enhancement/dicom-image-gamma-adjustment/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή DICOM σε BMP – Ρύθμιση Gamma με Aspose.Imaging για Java
 
 Αν χρειάζεστε **μετατροπή DICOM σε BMP** ενώ ρυθμίζετε την αντίθεση της εικόνας, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για να φορτώσουμε ένα αρχείο DICOM, να εφαρμόσουμε διόρθωση gamma και να αποθηκεύσουμε το αποτέλεσμα ως εικόνα BMP χρησιμοποιώντας το Aspose.Imaging για Java. Στο τέλος θα κατανοήσετε **πώς να επεξεργαστείτε DICOM** αρχεία προγραμματιστικά και να παράγετε εξαγωγή bitmap υψηλής ποιότητας για επόμενες ροές εργασίας ιατρικής απεικόνισης.
@@ -134,11 +128,3 @@ A: Εξερευνήστε την [Aspose.Imaging documentation](https://referenc
 **Τελευταία Ενημέρωση:** 2026-01-14  
 **Δοκιμή Με:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

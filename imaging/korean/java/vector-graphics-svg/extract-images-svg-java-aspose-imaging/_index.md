@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 Java에서 SVG 파일에서 이미지 추출 마스터하기
 
 Java를 사용하여 SVG 파일에 포함된 이미지를 효율적으로 관리하고 추출하고 싶으신가요? 이 가이드에서는 이미지 처리 작업을 위해 특별히 설계된 강력한 라이브러리인 Aspose.Imaging for Java의 기능을 활용하는 방법을 안내합니다. 이 포괄적인 튜토리얼을 따라 하면 SVG 파일을 원활하게 로드하고, 포함된 래스터 이미지를 추출하고, 개별적으로 저장하고, 나중에 임시 파일을 정리하는 방법을 배우게 됩니다.
@@ -253,11 +248,3 @@ A: 다양한 플랫폼과 기기에서 그래픽을 관리하고 표시하는 �
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging을 사용하여 Java 프로젝트에 이러한 기능을 구현하여 새로운 기능을 활용하고 이미지 처리 워크플로를 간소화해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

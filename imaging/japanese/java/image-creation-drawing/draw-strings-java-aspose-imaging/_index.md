@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # タイトル: Aspose.Imaging Java を使用してさまざまな配置で文字列を描画するマスター
 
 ## 導入
@@ -207,11 +202,3 @@ Aspose.Imaging for Java を使用して、画像上にさまざまな配置の�
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14) 
 
 これらのリソースを活用して、Aspose.Imaging for Java の理解と活用方法をさらに深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

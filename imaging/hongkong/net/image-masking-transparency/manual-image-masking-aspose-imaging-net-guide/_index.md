@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 進行手動影像遮罩以實現無縫透明度控制的綜合指南
 
 ## 介紹
@@ -175,11 +170,3 @@ using (RasterImage image = (RasterImage)Image.Load(sourceFileName))
 - **文件**： [Aspose.Imaging .NET文檔](https://reference.aspose.com/imaging/net/)
 - **下載**： [Aspose.Imaging 發布](https://releases.aspose.com/imaging/net/)
 - **購買**： [購買許可證](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie mit Aspose.Imaging ein gedrehtes Textwasserzeichen in .NET an
 
 ## Einführung
@@ -162,11 +157,3 @@ Sie haben erfolgreich gelernt, wie Sie mit Aspose.Imaging für .NET ein gedrehte
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Versuchen Sie, diese Schritte umzusetzen, und sehen Sie, wie Aspose.Imaging Ihre Bildverarbeitungsaufgaben optimieren kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG konvertálása EMF-be az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -127,11 +121,3 @@ A4: Igen, szerezhet ideiglenes jogosítványt [itt](https://purchase.aspose.com/
 ### 5. kérdés: Hogyan kaphatok támogatást vagy tehetek fel kérdéseket az Aspose.Imaging for Java programmal kapcsolatban?
 
 V5: Meglátogathatod az Aspose.Imaging for Java támogatási fórumot [itt](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

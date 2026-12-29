@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace konvolučních filtrů s Aspose.Imaging .NET: Komplexní průvodce
 
 ## Zavedení
@@ -224,11 +219,3 @@ Dodržováním tohoto návodu můžete efektivně implementovat konvoluční fil
 - Experimentujte s různými jádry a kombinacemi filtrů, abyste viděli jejich vliv na obrázky.
 - Integrujte tyto filtrovací techniky do větších projektů nebo aplikací, kde je vyžadována manipulace s obrázky.
 - Prozkoumejte další funkce Aspose.Imaging, jako je konverze obrázků a úprava metadat, a dále vylepšete svou sadu nástrojů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

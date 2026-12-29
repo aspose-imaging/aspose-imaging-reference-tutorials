@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo reducir el desenfoque de movimiento en imágenes con Aspose.Imaging Java
 
 ## Introducción
@@ -240,11 +235,3 @@ Para mayor exploración y soporte, consulte los siguientes recursos:
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esta guía completa te brindará los conocimientos necesarios para reducir eficazmente el desenfoque de movimiento en tus imágenes con Aspose.Imaging para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

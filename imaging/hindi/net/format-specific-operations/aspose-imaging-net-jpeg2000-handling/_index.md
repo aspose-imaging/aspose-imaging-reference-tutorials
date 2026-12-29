@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके .NET में JPEG2000 इमेज हैंडलिंग में महारत हासिल करें
 
 ## परिचय
@@ -185,12 +180,3 @@ Aspose.Imaging for .NET का उपयोग करते समय इष्�
 - **दस्तावेज़ीकरण:** विस्तृत मार्गदर्शिका यहां देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/imaging/net/)
 - **डाउनलोड लाइब्रेरी:** नवीनतम संस्करण तक पहुंचें [एस्पोज रिलीज](https://releases.aspose.com/imaging/net/)
 - **क्रय लाइसेंस:** व्यावसायिक उपयोग के लिए, यहां जाएं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/product/aspose-imaging-for-net) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

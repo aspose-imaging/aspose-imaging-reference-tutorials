@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cím: TIFF képfeldolgozás elsajátítása Aspose.Imaging Java segítségével
 
 ## Bevezetés
@@ -248,11 +243,3 @@ Megtanultad, hogyan használd ki az Aspose.Imaging for Java erejét a TIFF képe
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével most már felkészült arra, hogy zökkenőmentesen integrálja a TIFF képfeldolgozást Java alkalmazásaiba. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

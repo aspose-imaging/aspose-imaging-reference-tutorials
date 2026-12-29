@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo medir las dimensiones de cadenas con Aspose.Imaging para .NET
 ## Introducción
 Medir el espacio que ocupará un texto al renderizarse es crucial para diseñar interfaces de usuario dinámicas, crear gráficos o gestionar diseños de impresión. Este tutorial le guiará en el uso de Aspose.Imaging para .NET para medir las dimensiones de las cadenas con precisión en sus aplicaciones.
@@ -132,11 +127,3 @@ Siguiendo esta guía, aprendió a medir las dimensiones de cadenas con Aspose.Im
 - [Prueba gratuita](https://releases.aspose.com/imaging/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

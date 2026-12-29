@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صورة باستخدام Aspose.Imaging Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -178,11 +173,3 @@ try (Image image = Image.load(dataDir + "aspose-logo.jpg")) {
 - **تحميل**:احصل على أحدث مكتبة Aspose.Imaging من [إصدارات Aspose](https://releases.aspose.com/imaging/java/).
 - **الشراء والتجربة المجانية**:تعرف على المزيد حول الحصول على ترخيص على [صفحة الشراء](https://purchase.aspose.com/buy) أو ابدأ بفترة تجريبية مجانية.
 - **يدعم**:للاستفسارات، توجه إلى [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

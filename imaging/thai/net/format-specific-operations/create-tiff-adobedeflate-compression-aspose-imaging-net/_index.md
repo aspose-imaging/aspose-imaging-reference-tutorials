@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างภาพ TIFF ด้วยการบีบอัด AdobeDeflate โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ using (TiffImage tiffImage = new TiffImage(new TiffFrame(options, 100, 100)))
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถสร้างและจัดการรูปภาพ TIFF ด้วยการบีบอัด AdobeDeflate โดยใช้ Aspose.Imaging สำหรับ .NET ได้อย่างครบครัน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

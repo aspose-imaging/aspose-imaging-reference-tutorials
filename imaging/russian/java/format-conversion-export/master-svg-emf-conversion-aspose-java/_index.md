@@ -67,11 +67,6 @@ url: /ru/java/format-conversion-export/master-svg-emf-conversion-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение преобразования SVG в EMF с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -281,9 +276,3 @@ if (!dir.exists()) {
 - [Загрузка SVG‑изображения в Java с Aspose.Imaging: пошаговое руководство](/imaging/java/vector-graphics-svg/load-svg-image-aspose-imaging-java/)
 - [Конвертация EMF в SVG в Java с Aspose.Imaging: полное руководство](/imaging/java/vector-graphics-svg/emf-to-svg-conversion-java-aspose-imaging/)
 - [Конвертация EMF в несколько форматов с Aspose.Imaging Java: полное руководство](/imaging/java/format-conversion-export/convert-emf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по фильтрации и эффектам изображений .NET для Aspose.Imaging
 
 Узнайте, как применять профессиональные эффекты изображений с помощью наших учебных пособий по фильтрации Aspose.Imaging .NET. Эти подробные руководства демонстрируют, как применять различные типы фильтров, применять эффекты размытия и резкости, уменьшать шум с помощью фильтров Винера и Гаусса и создавать собственные алгоритмы улучшения изображений. Каждое руководство включает рабочие примеры кода C#, которые показывают, как создавать визуально ошеломляющие изображения с расширенными возможностями фильтрации, которые улучшают ваши приложения обработки изображений .NET.
@@ -45,11 +40,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

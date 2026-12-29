@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Làm chủ Aspose.Imaging Java: Tải và cắt ảnh dễ dàng
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ Sẵn sàng triển khai giải pháp này? Hãy bắt đầu thử nghiệm v�
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Bắt đầu bằng bản dùng thử hoặc yêu cầu giấy phép tạm thời tại [Thử nghiệm Aspose](https://releases.aspose.com/imaging/java/) Và [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã có thể giải quyết các thách thức xử lý hình ảnh một cách dễ dàng bằng Aspose.Imaging cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

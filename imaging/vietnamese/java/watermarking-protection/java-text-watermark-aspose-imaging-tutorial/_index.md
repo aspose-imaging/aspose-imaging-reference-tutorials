@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình mờ văn bản hiệu quả trong Java bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -246,11 +241,3 @@ Trong suốt hướng dẫn này, chúng tôi đã đề cập đến cách tả
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để kiểm tra các tính năng mà không có giới hạn.
 - **Giấy phép tạm thời**:Xin giấy phép tạm thời để có quyền truy cập đầy đủ trong thời gian đánh giá của bạn.
 - **Ủng hộ**:Tham gia cộng đồng và tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

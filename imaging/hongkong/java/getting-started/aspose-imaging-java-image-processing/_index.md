@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握影像處理：載入和抖動光柵影像
 
 ## 介紹
@@ -195,11 +190,3 @@ Aspose.Imaging 的功能遠不止於基本任務。以下是一些實際應用�
 - **免費試用**：開始免費試用，探索功能 [Aspose 下載](https://releases。aspose.com/imaging/java/).
 - **臨時執照**：申請延長測試的臨時許可證 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群並尋求協助 [Aspose 論壇](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

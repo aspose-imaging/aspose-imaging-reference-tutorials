@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging - Εκπαιδευτικά βίντεο για προγραμματιστές .NET
 
 Ξεκινήστε το ταξίδι σας με αυτά τα βασικά εκπαιδευτικά βίντεο για το Aspose.Imaging που σας καθοδηγούν στην εγκατάσταση, τη διαμόρφωση αδειών χρήσης και τη δημιουργία των πρώτων εφαρμογών επεξεργασίας εικόνας στο .NET. Οι οδηγοί μας, κατάλληλοι για αρχάριους, δείχνουν πώς να ρυθμίσετε το περιβάλλον ανάπτυξής σας, να αρχικοποιήσετε τη βιβλιοθήκη Aspose.Imaging και να εκτελέσετε βασικές λειτουργίες εικόνας. Ακολουθήστε αυτά τα εκπαιδευτικά βίντεο για να κατανοήσετε γρήγορα τα βασικά και να προετοιμαστείτε για πιο προηγμένες εργασίες επεξεργασίας εικόνας στις εφαρμογές .NET.
@@ -39,11 +34,3 @@
 - [Φόρουμ Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

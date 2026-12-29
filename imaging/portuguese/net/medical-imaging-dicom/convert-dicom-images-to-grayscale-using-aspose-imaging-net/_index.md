@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia para converter imagens DICOM em escala de cinza usando Aspose.Imaging .NET para imagens médicas
 
 Bem-vindo ao nosso tutorial detalhado sobre como converter imagens DICOM para escala de cinza usando a poderosa biblioteca Aspose.Imaging em .NET. Este guia ajudará você a lidar com os desafios comuns associados a dados de imagens médicas, seja lidando com grandes conjuntos de dados ou integrando o processamento de imagens a um aplicativo de saúde.
@@ -151,11 +146,3 @@ Explore recursos adicionais do Aspose.Imaging ou integre outras técnicas de pro
 - [Teste grátis](https://releases.aspose.com/imaging/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

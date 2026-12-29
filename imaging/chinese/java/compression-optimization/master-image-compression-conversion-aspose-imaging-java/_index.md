@@ -13,11 +13,6 @@ url: /zh/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 进行图像压缩和格式转换
 
 在数字成像领域，高效的文件管理至关重要，尤其是在处理大量高分辨率图像时。无论您是开发者还是摄影师，**如何使用 Aspose** 能够节省时间和存储空间。在本教程中，您将学习如何压缩 PNG、使用 Deflate 压缩将其转换为 TIFF、验证 Alpha 通道，然后将图像再转换回具有真彩透明度的 PNG——全部使用 Aspose.Imaging for Java 完成。
@@ -192,11 +187,3 @@ A: 提供免费试用；但生产环境的全部功能访问需要购买许可�
 - **免费试用：** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **临时许可证：** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **支持：** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

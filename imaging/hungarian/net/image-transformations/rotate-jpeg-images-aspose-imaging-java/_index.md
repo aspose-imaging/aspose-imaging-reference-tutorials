@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG képek forgatása az Aspose.Imaging használatával Java-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -177,11 +172,3 @@ További információkért és további tájékozódásért:
 - **Aspose.Imaging letöltése**: [Kiadások oldala](https://releases.aspose.com/imaging/net/)
 - **Licencelési lehetőségek vásárlása**: [Vásároljon most](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**: Tekintse meg a próbaverzió lehetőségeit a következő címen: [Letöltések részleg](https://releases.aspose.com/imaging/net/) vagy szerezzen ideiglenes jogosítványt a [Licencigénylőlap](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

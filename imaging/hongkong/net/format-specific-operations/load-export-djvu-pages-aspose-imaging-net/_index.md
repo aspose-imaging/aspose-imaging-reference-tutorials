@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging .NET 將 DjVu 頁面載入並匯出為 BMP - 完整指南
 
 ### 介紹
@@ -171,11 +166,3 @@ foreach (var pageIndex in pagesToExport)
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 探索這些資源，增強您對 Aspose.Imaging .NET 處理 DjVu 檔案的理解和應用。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

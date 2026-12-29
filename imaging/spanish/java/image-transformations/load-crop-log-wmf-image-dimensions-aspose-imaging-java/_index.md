@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar, recortar y registrar las dimensiones de una imagen WMF con Aspose.Imaging Java
 
 ## Introducción
@@ -171,11 +166,3 @@ Los próximos pasos podrían incluir explorar otros formatos de imagen compatibl
 - Foro de soporte: [Soporte de la comunidad de Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 ¡Ahora que tienes las herramientas y el conocimiento, intenta implementar esta solución en tu próximo proyecto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

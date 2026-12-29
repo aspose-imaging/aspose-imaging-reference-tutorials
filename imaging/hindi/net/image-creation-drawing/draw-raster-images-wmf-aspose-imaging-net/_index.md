@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके WMF फ़ाइलों पर रास्टर छवियाँ कैसे बनाएँ
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Imaging .NET Core और .NET 5/6+ के साथ पूरी तर�
 - **खरीद लाइसेंस**: निरंतर उपयोग के लिए लाइसेंस खरीदें [इस लिंक](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: परीक्षण संस्करण डाउनलोड करके सुविधाओं का परीक्षण करें [यहाँ](https://releases.aspose.com/imaging/net/)
 - **अस्थायी लाइसेंस**: पूर्ण-सुविधा पहुँच के लिए अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

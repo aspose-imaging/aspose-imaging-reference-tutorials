@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất hình ảnh vector sang PSD bằng Aspose.Imaging .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách xuất hình ảnh vector từ định dạng CDR sang PSD trong khi vẫn duy trì các thuộc tính vector của chúng bằng Aspose.Imaging .NET.
@@ -169,11 +164,3 @@ Bước tiếp theo, hãy cân nhắc thử nghiệm các định dạng khác �
 - **Ủng hộ**:Tham gia cộng đồng trong [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14) để được trợ giúp và thảo luận.
 
 Chúng tôi hy vọng hướng dẫn này sẽ giúp bạn tích hợp chức năng xuất hình ảnh vector vào dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

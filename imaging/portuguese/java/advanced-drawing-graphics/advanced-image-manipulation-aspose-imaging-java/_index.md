@@ -51,10 +51,6 @@ url: /pt/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir a cor de fundo java com Aspose.Imaging
 
 ## Introdução
@@ -308,10 +304,3 @@ A: Defina `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` antes 
 - [Manipulação de Imagens Java: Desenhando Formas com Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [Carregar e Salvar Imagens como PDF com Aspose.Imaging em Java: Um Guia Abrangente](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [Domine o Processamento de Imagens com Aspose.Imaging para Java: Carregar, Salvar e Remover Fundos](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

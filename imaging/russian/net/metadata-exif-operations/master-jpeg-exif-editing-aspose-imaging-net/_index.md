@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение редактирования JPEG EXIF с помощью Aspose.Imaging .NET: подробное руководство
 
 ## Введение
@@ -158,11 +153,3 @@ public class WriteAndModifyEXIFDataFeature
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Начните свой путь к мастерству модификации JPEG EXIF с Aspose.Imaging уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

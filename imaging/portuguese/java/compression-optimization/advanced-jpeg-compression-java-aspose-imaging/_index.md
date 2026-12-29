@@ -18,11 +18,6 @@ Now produce final output.
 
 Let's construct.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a Compressão JPEG Avançada em Java com Aspose.Imaging
 
 ## Introdução
@@ -224,11 +219,3 @@ A: Utilize tamanhos de buffer personalizados via `LoadOptions.setBufferSizeHint`
 **Última atualização:** 2026-03-15  
 **Testado com:** Aspose.Imaging 25.5 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

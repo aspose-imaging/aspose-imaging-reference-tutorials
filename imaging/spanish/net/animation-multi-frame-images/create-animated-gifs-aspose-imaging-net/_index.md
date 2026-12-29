@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree GIF animados con Aspose.Imaging .NET: una guía completa
 
 Crear GIF animados a partir de múltiples fotogramas puede mejorar significativamente tus aplicaciones web o de escritorio. Tanto si diseñas un sitio web interactivo como si desarrollas software que requiere animaciones de imágenes, dominar la creación de GIF es crucial. En esta guía completa, exploramos cómo generar GIF animados con Aspose.Imaging para .NET, centrándonos en la implementación de múltiples fotogramas.
@@ -156,11 +151,3 @@ Los próximos pasos incluyen experimentar con diferentes secuencias de cuadros y
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Toma estos recursos y comienza a crear GIF dinámicos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /zh-hant/java/animation-multi-frame-images/create-gif-from-frames-aspose-im
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 從影格建立 GIF
 
 ## 簡介
@@ -264,11 +260,3 @@ A: 當然可以——只要妥善管理記憶體，並及時釋放中間物件�
 - [如何使用 Aspose.Imaging Java 建立動畫 GIF：影格與迴圈控制](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [在 Java 中載入 PNG，使用 Aspose.Imaging 建立動畫 PNG](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [如何使用 Aspose.Imaging for Java 建立多頁 TIFF – 完整指南](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

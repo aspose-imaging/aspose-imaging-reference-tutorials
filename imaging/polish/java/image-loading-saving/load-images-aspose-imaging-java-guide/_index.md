@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować obraz za pomocą Aspose.Imaging dla Java: kompleksowy samouczek
 
 ## Wstęp
@@ -180,11 +175,3 @@ Spróbuj zastosować te techniki w swoim kolejnym projekcie i zobacz, jak mogą 
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Dzięki temu przewodnikowi jesteś dobrze wyposażony, aby zacząć używać Aspose.Imaging dla Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

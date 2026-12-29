@@ -14,11 +14,6 @@ url: /ru/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертация EMF в PDF с помощью Aspose.Imaging Java — пошаговое руководство
 
 ### Введение
@@ -246,11 +241,3 @@ A: Да, Aspose.Imaging может конвертировать EMF во мно�
 **Последнее обновление:** 2026-03-28  
 **Тестировано с:** Aspose.Imaging 25.5 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

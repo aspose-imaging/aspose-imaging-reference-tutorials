@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Mengompresi File SVG Menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -214,11 +209,3 @@ Dalam tutorial ini, kami membahas cara memuat, mengonfigurasi, dan menyimpan fil
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat lebih mengeksplorasi kemampuan Aspose.Imaging dan meningkatkan aplikasi Java Anda dengan fungsionalitas pemrosesan gambar yang hebat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

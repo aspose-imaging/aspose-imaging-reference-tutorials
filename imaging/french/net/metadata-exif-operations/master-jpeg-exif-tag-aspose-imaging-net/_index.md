@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lire les balises EXIF JPEG avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -157,11 +152,3 @@ A5 : Visitez le [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14) po
 - **Télécharger**: Obtenez la dernière version à partir de [cette page](https://releases.aspose.com/imaging/net/).
 - **Achat**:Pour acquérir une licence, visitez [Site d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**: Disponible chez [ces liens](https://releases.aspose.com/imaging/net/) et [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

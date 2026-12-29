@@ -8,11 +8,6 @@ url: /cs/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Image Compression and Optimization Tutorials for Aspose.Imaging
 
 Optimalizace obrázků je nezbytná pro rychle načítané webové stránky, nižší náklady na úložiště a plynulejší uživatelský zážitek. V tomto hubu **vytvoříte vlastní GIF palety**, prozkoumáte bezztrátové i ztrátové metody komprese a objevíte triky zvyšující výkon pro širokou škálu formátů – vše pomocí výkonné knihovny Aspose.Imaging pro .NET.
@@ -72,11 +67,3 @@ Optimalizace PNG obrázků pomocí Paeth filtru s Aspose.Imaging .NET pro lepš�
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

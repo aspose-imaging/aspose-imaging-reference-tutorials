@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET에서 XMP 태그 저장 지원
 
 Aspose.Imaging for .NET은 .NET 환경에서 다양한 이미지 형식을 사용할 수 있는 강력한 라이브러리입니다. 이 튜토리얼에서는 Aspose.Imaging for .NET에서 XMP(Extensible Metadata Platform) 태그 저장을 지원하는 방법을 살펴보겠습니다. XMP 태그는 이미지에 메타데이터 정보를 추가하는 데 필수적이며, 디지털 자산을 보다 쉽게 구성하고 관리할 수 있도록 해줍니다. 이 과정을 여러 단계로 나누어 자세히 살펴보겠습니다.
@@ -122,12 +116,3 @@ A4: 방문하실 수 있습니다 [Aspose.Imaging for .NET 포럼](https://forum
 ### 질문 5: Aspose.Imaging for .NET에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 
 A5: Aspose.Imaging for .NET에 대한 임시 라이선스는 다음 사이트를 방문하여 얻을 수 있습니다. [이 링크](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

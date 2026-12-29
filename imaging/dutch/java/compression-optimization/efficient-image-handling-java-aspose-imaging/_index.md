@@ -15,11 +15,6 @@ url: /nl/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe afbeeldingen efficiënt laden, schalen, cachen en opslaan met Aspose.Imaging voor Java
 
 ## Inleiding
@@ -270,14 +265,6 @@ We hebben behandeld hoe je afbeeldingen efficiënt kunt beheren in Java‑applic
 - **Ondersteuning**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) 
 
 Met deze uitgebreide gids ben je goed uitgerust om Aspose.Imaging in je Java‑projecten te integreren voor efficiënt afbeeldingsbeheer. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

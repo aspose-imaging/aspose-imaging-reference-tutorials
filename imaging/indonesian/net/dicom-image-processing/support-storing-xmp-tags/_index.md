@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendukung Penyimpanan Tag XMP di Aspose.Imaging untuk .NET
 
 Aspose.Imaging untuk .NET adalah pustaka canggih yang memungkinkan Anda bekerja dengan berbagai format gambar di lingkungan .NET. Dalam tutorial ini, kami akan membahas cara mendukung penyimpanan tag XMP (Extensible Metadata Platform) di Aspose.Imaging untuk .NET. Tag XMP sangat penting untuk menambahkan informasi metadata ke gambar, sehingga memudahkan Anda mengatur dan mengelola aset digital. Kami akan membagi proses ini menjadi beberapa langkah untuk membantu Anda memahami cara melakukannya.
@@ -122,12 +116,3 @@ A4: Anda dapat mengunjungi [Aspose.Imaging untuk forum .NET](https://forum.aspos
 ### Q5: Bagaimana cara memperoleh lisensi sementara untuk Aspose.Imaging for .NET?
 
 A5: Anda bisa mendapatkan lisensi sementara untuk Aspose.Imaging untuk .NET dengan mengunjungi [tautan ini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

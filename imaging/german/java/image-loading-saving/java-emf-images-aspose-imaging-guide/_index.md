@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassende Anleitung zum Laden, Zuschneiden und Speichern von EMF-Bildern in Java mit Aspose.Imaging
 
 ## Einführung
@@ -182,11 +177,3 @@ A5: Befolgen Sie die unter „Lizenzerwerb“ beschriebenen Schritte, um Ihre Li
 - **Unterstützung**: [Community-Forum](https://forum.aspose.com/c/imaging/14)
 
 Mithilfe dieser Ressourcen können Sie die Funktionen von Aspose.Imaging weiter erkunden und alle Herausforderungen bewältigen, die bei der Implementierung auftreten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren Sie Bilder nach DICOM in Aspose.Imaging für .NET
 
 Im Bereich der medizinischen Bildgebung ist das Digital Imaging and Communications in Medicine (DICOM)-Format unangefochtener Marktführer. DICOM-Dateien speichern und verwalten medizinische Bilder und zugehörige Informationen und ermöglichen so den nahtlosen Austausch und die Interpretation medizinischer Bilder zwischen verschiedenen Gesundheitssystemen. Wenn Sie mit DICOM-Dateien in Ihrer .NET-Anwendung arbeiten möchten, sind Sie hier richtig. In diesem Tutorial erfahren Sie, wie Sie Bilder mit Aspose.Imaging für .NET, einer leistungsstarken Bibliothek, die den Prozess vereinfacht, in DICOM exportieren. Am Ende dieses Leitfadens verfügen Sie über das Wissen, das Potenzial von Aspose.Imaging für .NET zu nutzen und mühelos DICOM-Dateien zu erstellen.
@@ -114,11 +108,3 @@ A4: Mit Aspose.Imaging für .NET können Sie DICOM-Metadaten während des Konver
 ### F5: Gibt es eine Testversion von Aspose.Imaging für .NET?
 
 A5: Ja, Sie können auf eine kostenlose Testversion von Aspose.Imaging für .NET zugreifen, um dessen Funktionen zu testen. Sie können die Testversion herunterladen [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

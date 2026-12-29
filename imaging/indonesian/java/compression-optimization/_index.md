@@ -39,11 +39,6 @@ url: /id/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengompres Gambar JPEG dengan Aspose.Imaging untuk Java
 
 Dalam panduan ini Anda akan menemukan **cara mengompres JPEG** secara efisien sambil mempertahankan kualitas visual, dan Anda juga akan melihat cara **mengoptimalkan gambar JPEG**, **mengurangi ukuran file gambar**, serta melakukan konversi terkait seperti **cara mengonversi PNG** ke format lain atau **cara membuat gambar WebP**. Aspose.Imaging untuk Java menyediakan API yang kaya yang menangani pemrosesan batch, enkoding progresif, dan opsi lossless—semua tanpa memerlukan pustaka native eksternal.
@@ -134,17 +129,8 @@ A: Lisensi sementara gratis menghapus batas evaluasi untuk pengujian; lisensi pe
 **Diuji Dengan:** Aspose.Imaging 24.12 for Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Konversi JPEG ke PNG Menggunakan Aspose.Imaging Java: Panduan Pengembang](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Kompres Gambar TIFF di Java dengan Aspose.Imaging: Panduan Kompresi LZW](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Optimasi Gambar JPEG2000 dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

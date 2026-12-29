@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 将 APS 转换为 PSD
 
 您是否希望轻松将 APS 文件转换为 PSD 格式，同时保留矢量属性？Aspose.Imaging for .NET 可以帮助您简化转换过程。在本分步指南中，我们将向您展示如何实现此转换。 
@@ -110,12 +104,3 @@ A4：目前，Aspose.Imaging 支持导出不太复杂的形状（不带纹理画
 ### 问题5：在哪里可以获得支持或询问与 Aspose.Imaging for .NET 相关的问题？
 
 A5：如果您有任何疑问或需要支持，您可以访问 [Aspose.Imaging 论坛](https://forum.aspose.com/) 寻求帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

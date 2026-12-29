@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar en rasterbild på SVG i Aspose.Imaging för .NET
-
 
 I .NET-programmeringens värld står Aspose.Imaging som ett pålitligt och mångsidigt bibliotek för att hantera olika bildrelaterade uppgifter. En fascinerande funktion som det erbjuder är möjligheten att rita en rasterbild på en SVG-duk. I den här steg-för-steg-guiden guidar vi dig genom processen att rita en rasterbild på en SVG med Aspose.Imaging för .NET.
 
@@ -106,14 +99,3 @@ För mer information och detaljerad dokumentation, besök [Aspose.Imaging för .
 
 ### Hur kan jag få en tillfällig licens för Aspose.Imaging för .NET?
    Du kan få en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

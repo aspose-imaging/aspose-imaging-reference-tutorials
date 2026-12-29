@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e salve imagens TIFF com metadados XMP personalizados usando Aspose.Imaging .NET
 ## Introdução
 Você busca gerenciar metadados de imagens com eficiência enquanto trabalha no desenvolvimento de software ou na gestão de ativos digitais? Lidar com metadados de imagens é essencial para uma manipulação e organização precisas. Este tutorial o guiará na criação e no salvamento de imagens TIFF com metadados XMP personalizados usando o Aspose.Imaging for .NET, aprimorando seu fluxo de trabalho e mantendo registros abrangentes de metadados sem esforço.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## Conclusão
 Neste tutorial, exploramos como criar e salvar imagens TIFF com metadados XMP personalizados usando o Aspose.Imaging para .NET. Seguindo os passos descritos, você pode aprimorar seus recursos de gerenciamento de imagens e garantir registros de metadados abrangentes. Para aprofundar seu conhecimento, experimente diferentes tipos de pacotes de metadados e explore os recursos adicionais oferecidos pelo Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

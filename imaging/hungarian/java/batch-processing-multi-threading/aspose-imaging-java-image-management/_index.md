@@ -51,10 +51,6 @@ url: /hu/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan valósítsuk meg az Aspose.Imaging Java-t: képek betöltése, mentése és törlése
 
 ## Bevezetés
@@ -220,12 +216,3 @@ Ezzel az útmutatóval szilárd alapot kaptál a **load images aspose.imaging**,
 - [Hatékony képfeldolgozás Java-ban az Aspose.Imaging‑gel: betöltés, szűrés, mentés](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Java képfeldolgozási oktatóanyag: JPEG‑ról PNG‑ra konvertálás Aspose.Imaging‑gel](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Java képfeldolgozási oktatóanyag – Többszálú képexportálás Aspose.Imaging for Java‑val](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

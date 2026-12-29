@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة صور DICOM في Java: إضافة بيانات تعريف XMP وإدارتها باستخدام Aspose.Imaging
 
 في بيئة الرعاية الصحية الرقمية الحالية، تُعدّ إدارة الصور الطبية بكفاءة أمرًا بالغ الأهمية. وتزداد عملية التعامل مع ملفات التصوير الرقمي والاتصالات في الطب (DICOM) تعقيدًا عند الحاجة إلى إضافة بيانات وصفية مخصصة لتحسين إدارة البيانات. يستكشف هذا البرنامج التعليمي كيفية تحميل صور DICOM وتعديلها وحفظها باستخدام Aspose.Imaging لـ Java. ستتعلم كيفية دمج بيانات XMP الوصفية بسلاسة في سير عمل DICOM.
@@ -231,11 +226,3 @@ new File(outDir + "/output.dcm").delete();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ بدمج إمكانيات معالجة الصور القوية هذه في تطبيقات Java الخاصة بك اليوم، وحسّن طريقة تعاملك مع صور DICOM!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

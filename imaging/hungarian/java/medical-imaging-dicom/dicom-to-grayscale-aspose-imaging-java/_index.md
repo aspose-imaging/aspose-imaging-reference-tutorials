@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM képek szürkeárnyalatossá alakítása Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ További olvasmányért és támogatásért:
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/imaging/14)
 
 Indulj el az utazásodra az Aspose.Imaging Java segítségével, és fedezd fel a képfeldolgozás hatalmas lehetőségeit Java nyelven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ko/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 이미지 해상도 – Aspose.Imaging for Java를 사용한 마스터 이미지 해상도 정렬
 
 끊임없이 진화하는 디지털 이미지 분야에서 **java image resolution** 정렬은 선명한 인쇄와 완벽한 화면 표시를 달성하기 위한 중요한 단계입니다. 사진, 스캔한 문서, 벡터 아트워크를 다루든, 가로와 세로 DPI 값이 일치하도록 보장하면 왜곡을 방지하고 일관된 품질을 보장합니다. Aspose.Imaging for Java는 이미지 DPI를 정렬, 확인 및 수정할 수 있는 간단한 API를 제공합니다. 이 튜토리얼에서는 전제 조건부터 완전하고 실행 가능한 코드 예제까지 모든 것을 단계별로 안내하므로 몇 분 안에 java image resolution 처리를 마스터할 수 있습니다.
@@ -140,11 +134,3 @@ A5: Aspose.Imaging for Java는 다양한 이미지 형식과 크기를 지원합
 **마지막 업데이트:** 2026-01-14  
 **테스트 환경:** Aspose.Imaging for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

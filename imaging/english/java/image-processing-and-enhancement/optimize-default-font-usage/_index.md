@@ -8,12 +8,6 @@ url: /java/image-processing-and-enhancement/optimize-default-font-usage/
 date: 2026-01-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Document to PNG and Optimize Default Font Usage with Aspose.Imaging for Java
 
 In modern document processing pipelines, **converting a document to PNG** is often the first step toward creating web‑ready previews, thumbnails, or printable assets. Aspose.Imaging for Java makes this conversion straightforward while also giving you fine‑grained control over font handling. In this tutorial we’ll walk through how to **convert document to PNG**, improve default font usage, and see practical examples that you can drop into your own projects.
@@ -146,11 +140,3 @@ A: If you need assistance or have questions, you can visit the Aspose.Imaging fo
 **Last Updated:** 2026-01-19  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF-bestanden naar PNG converteren en de grootte ervan wijzigen met Aspose.Imaging .NET: een complete handleiding
 
 ## Invoering
@@ -165,11 +160,3 @@ Ja, u kunt deze stappen in een script vastleggen en uitvoeren op meerdere bestan
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/imaging/14)
 
 Begin uw beeldverwerkingsreis met Aspose.Imaging voor .NET en ontdek de eindeloze mogelijkheden voor het verwerken van graphics.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

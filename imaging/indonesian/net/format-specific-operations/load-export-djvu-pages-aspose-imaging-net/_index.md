@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Mengekspor Halaman DjVu sebagai BMP Menggunakan Aspose.Imaging .NET - Panduan Lengkap
 
 ### Perkenalan
@@ -171,11 +166,3 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda hari ini
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Jelajahi sumber daya ini untuk meningkatkan pemahaman dan penerapan Aspose.Imaging .NET untuk menangani file DjVu. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บันทึกข้อมูลสตรีม TIFF โดยใช้ Aspose.Imaging ใน .NET
 
 ## การแนะนำ
@@ -151,11 +146,3 @@ Aspose.Imaging สำหรับ .NET เป็นไลบรารีที�
 - **สนับสนุน:** [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 คู่มือนี้ได้รับการออกแบบมาเพื่อช่วยให้คุณใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Imaging สำหรับโปรเจ็กต์ .NET ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

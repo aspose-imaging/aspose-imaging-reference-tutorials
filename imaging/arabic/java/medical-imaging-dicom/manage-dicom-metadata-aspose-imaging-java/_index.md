@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة بيانات تعريف DICOM في Java باستخدام Aspose.Imaging
 
 في ظلّ بيئة الرعاية الصحية الرقمية الحالية، تُعدّ إدارة الصور الطبية بكفاءة أمرًا بالغ الأهمية. ومع تزايد استخدام ملفات DICOM (التصوير الرقمي والاتصالات في الطب)، يحتاج المطورون إلى حلول فعّالة للتعامل مع هذه الصور بكفاءة، خاصةً فيما يتعلق بحفظ البيانات الوصفية أو معالجتها. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Imaging لجافا لإدارة بيانات DICOM الوصفية بسهولة.
@@ -184,11 +179,3 @@ image.save(outputPath, exportOptions);
 - **رخصة مؤقتة**:احصل على واحدة للاختبار عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 
 ابدأ في إدارة بيانات DICOM بكفاءة باستخدام Aspose.Imaging لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

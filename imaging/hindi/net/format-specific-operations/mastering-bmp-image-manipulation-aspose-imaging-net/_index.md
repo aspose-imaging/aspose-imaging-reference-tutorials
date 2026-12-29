@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ BMP छवि हेरफेर के लिए व्यापक गाइड
 
 ## परिचय
@@ -211,11 +206,3 @@ graphics.FillPath(hatchBrush, graphicsPath); // ब्रश का उपयो
 
 - [प्रलेखन](https://reference.aspose.com/imaging/net/)
 - [लाइब्रेरी डाउनलोड करें](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

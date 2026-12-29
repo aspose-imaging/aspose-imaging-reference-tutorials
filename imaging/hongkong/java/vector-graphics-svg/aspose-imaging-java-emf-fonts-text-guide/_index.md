@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 建立 EMF 字體和文字的綜合指南
 
 ## 介紹
@@ -247,11 +242,3 @@ Aspose.Imaging 的 EMF 文字渲染功能可用於各種場景：
 - **支援**： [Aspose.Imaging 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 透過利用 Aspose.Imaging for Java，您可以將高品質的 EMF 字體和文字渲染無縫整合到您的應用程式中，從而增強功能和視覺吸引力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

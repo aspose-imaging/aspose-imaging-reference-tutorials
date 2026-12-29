@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemuatan Gambar DICOM dengan Aspose.Imaging Java: Tutorial Lengkap
 
 ## Perkenalan
@@ -171,11 +166,3 @@ A5: Anda dapat mencari bantuan dari [Forum Pencitraan Aspose](https://forum.aspo
 - **Permintaan Lisensi Sementara:** Ajukan lisensi sementara untuk mengevaluasi semua fitur di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda akan siap menangani gambar DICOM dalam aplikasi Java Anda menggunakan Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

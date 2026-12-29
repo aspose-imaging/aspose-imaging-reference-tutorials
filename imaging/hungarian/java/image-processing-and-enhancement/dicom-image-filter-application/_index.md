@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képszűrés Aspose.Imaging segítségével Java-ban
 
 Az orvosi képalkotás területének fejlődésével a DICOM (Digital Imaging and Communications in Medicine) képek feldolgozásának képessége egyre fontosabbá válik. A DICOM képek gazdagok orvosi információkban, de néha fejlesztésekre és szűrőkre van szükségük a minőségük javítása vagy bizonyos jellemzők kinyerése érdekében. Ebben az átfogó útmutatóban végigvezetjük Önt a szűrők DICOM képekre való alkalmazásának folyamatán az Aspose.Imaging for Java segítségével. Ez a hatékony könyvtár széleskörű funkciókat kínál a képfeldolgozáshoz és -manipulációhoz, így felbecsülhetetlen értékű eszköz az egészségügyi szakemberek, kutatók és fejlesztők számára.
@@ -117,11 +111,3 @@ V4: Igen, az Aspose.Imaging for Java számos szűrőt és képfeldolgozási lehe
 ### 5. kérdés: Hol kaphatok támogatást az Aspose.Imaging for Java-hoz?
 
 A5: Meglátogathatod az Aspose.Imaging közösségi fórumot [itt](https://forum.aspose.com/) kérdéseket feltenni, segítséget kérni és kapcsolatba lépni a közösséggel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

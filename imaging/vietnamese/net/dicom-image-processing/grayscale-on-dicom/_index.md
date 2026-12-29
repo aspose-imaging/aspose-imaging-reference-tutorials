@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh DICOM thang độ xám với Aspose.Imaging cho .NET
 
 Nếu bạn đang làm việc với dữ liệu hình ảnh y tế ở định dạng DICOM và cần thực hiện chuyển đổi thang độ xám, Aspose.Imaging cho .NET cung cấp một giải pháp mạnh mẽ. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình chuyển đổi thang độ xám hình ảnh DICOM bằng Aspose.Imaging. Thư viện này là một công cụ đa năng cho phép bạn làm việc với nhiều định dạng hình ảnh khác nhau, bao gồm DICOM, trong môi trường .NET. Hãy bắt đầu nào!
@@ -93,11 +87,3 @@ A4: Có, bạn có thể truy cập [dùng thử miễn phí Aspose.Imaging](htt
 ### Câu hỏi 5: Tôi có thể nhận được hỗ trợ cho Aspose.Imaging như thế nào?
 
 A5: Nếu bạn có bất kỳ câu hỏi hoặc cần hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose.Imaging](https://forum.aspose.com/) để tìm kiếm sự giúp đỡ từ cộng đồng hoặc liên hệ với nhóm hỗ trợ của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

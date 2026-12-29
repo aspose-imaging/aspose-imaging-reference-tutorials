@@ -9,12 +9,6 @@ url: /sv/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar ellips med Aspose.Imaging för .NET
 
 I den här handledningen visar vi dig **hur du ritar en ellips** med Aspose.Imaging för .NET. Aspose.Imaging är ett kraftfullt bibliotek som låter dig manipulera och skapa bilder i olika format i dina .NET‑applikationer. Vi börjar med att introducera konceptet och förutsättningarna, och delar sedan upp varje exempel i flera steg för att säkerställa en klar förståelse.
@@ -168,14 +162,6 @@ Du kan komma åt detaljerad dokumentation för Aspose.Imaging för .NET på [doc
 
 **Hur kan jag få support för Aspose.Imaging för .NET om jag stöter på problem?**  
 Du kan söka support och engagera dig i Aspose‑communityn på [forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

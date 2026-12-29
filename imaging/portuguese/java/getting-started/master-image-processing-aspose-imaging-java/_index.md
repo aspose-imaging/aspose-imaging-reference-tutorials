@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como dominar o processamento de imagens com Aspose.Imaging Java: redimensione JPGs e crie quadros TIFF
 
 ## Introdução
@@ -210,11 +205,3 @@ Agora você domina como redimensionar imagens JPG e criar arquivos TIFF multiqua
    Consolidando várias imagens em um único arquivo, fica mais fácil manipular e distribuir grandes coleções de imagens relacionadas.
 
 Para mais recursos, consulte o Aspose.Imaging [documentação](https://reference.aspose.com/imaging/java/) e explorar seus [página de download](https://releases.aspose.com/imaging/java/) para obter as atualizações mais recentes. Para qualquer dúvida de suporte, visite o [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

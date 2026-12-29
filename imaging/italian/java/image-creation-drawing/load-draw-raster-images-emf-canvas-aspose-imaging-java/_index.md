@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare e disegnare un'immagine raster su una tela EMF utilizzando Aspose.Imaging per Java
 
 ## Introduzione
@@ -194,11 +189,3 @@ Tra i problemi più comuni rientrano la gestione impropria dell'eliminazione del
 - **Supporto**: https://forum.aspose.com/c/imaging/14
 
 Speriamo che questa guida ti sia utile per i tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

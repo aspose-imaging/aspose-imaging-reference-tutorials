@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 将 DICOM 图像转换为灰度
 
 ## 介绍
@@ -157,11 +152,3 @@ image.save(outputFile, new BmpOptions());
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/imaging/14)
 
 踏上 Aspose.Imaging Java 之旅，探索 Java 图像处理的巨大潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

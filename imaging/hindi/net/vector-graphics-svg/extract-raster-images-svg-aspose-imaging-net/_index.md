@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging का उपयोग करके SVG से रास्टर छवियाँ कैसे निकालें
 
 ## परिचय
@@ -144,11 +139,3 @@ foreach (var resource in imageResources)
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/imaging/14)
 
 यह ट्यूटोरियल आपको Aspose.Imaging for .NET का प्रभावी ढंग से उपयोग करने में मार्गदर्शन करने के लिए डिज़ाइन किया गया है, जिससे यह सुनिश्चित होता है कि आप इस शक्तिशाली लाइब्रेरी का अधिकतम लाभ उठा सकें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

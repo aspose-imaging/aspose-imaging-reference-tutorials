@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile Verimli Görüntü Yükleme ve Kırpma: Adım Adım Kılavuz
 
 ## giriiş
@@ -183,11 +178,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Imaging'de bulunan yeniden boyu
 - **Destek Forumu:** https://forum.aspose.com/c/görüntüleme/10
 
 Bu görüntü işleme tekniklerini bugün projelerinize entegre etmeye başlayın ve performans ve verimlilikteki farkı görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

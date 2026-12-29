@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvolúciós szűrők implementálása Aspose.Imaging .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -224,11 +219,3 @@ Ezt az útmutatót követve hatékonyan implementálhatsz konvolúciós szűrők
 - Kísérletezz különböző kernelekkel és szűrőkombinációkkal, hogy lásd a képekre gyakorolt hatásukat.
 - Integrálja ezeket a szűrési technikákat nagyobb projektekbe vagy alkalmazásokba, ahol képmanipulációra van szükség.
 - Fedezd fel az Aspose.Imaging egyéb funkcióit, például a képkonvertálást és a metaadatok szerkesztését, hogy tovább bővítsd eszköztáradat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

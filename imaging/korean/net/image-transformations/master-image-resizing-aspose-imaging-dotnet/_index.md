@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용한 .NET에서의 이미지 크기 조정 마스터하기: 종합 가이드
 
 ## 소개
@@ -151,11 +146,3 @@ image.Save(outputDir);
 - **지원하다**: https://forum.aspose.com/c/imaging/14
 
 지금 Aspose.Imaging과 함께 이미지 처리를 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

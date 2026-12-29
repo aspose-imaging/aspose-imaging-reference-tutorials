@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF képek vágása az Aspose.Imaging for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Következő lépésként érdemes lehet az Aspose.Imaging egyéb funkcióit is f
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt értékelési célokra a következő címen: [Vásároljon Aspose-t](https://purchase.aspose.com/temporary-license/)
 
 Ezt az átfogó útmutatót követve most már képes leszel hatékonyan kezelni a WMF-képeket a .NET-alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

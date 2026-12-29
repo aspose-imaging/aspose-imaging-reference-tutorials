@@ -13,11 +13,6 @@ url: /th/java/format-conversion-export/convert-emf-to-image-formats-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีแปลง EMF เป็นหลายรูปแบบภาพโดยใช้ Aspose.Imaging สำหรับ Java
 
 ## บทนำ
@@ -288,11 +283,3 @@ A6: ใช้ `JpegOptions` ตั้งค่าคุณสมบัติ `qu
 - **ทดลองใช้ฟรี**: [Get a Free Trial of Aspose.Imaging](https://releases.aspose.com/imaging/java/)  
 - **ลิขสิทธิ์ชั่วคราว**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **สนับสนุน**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

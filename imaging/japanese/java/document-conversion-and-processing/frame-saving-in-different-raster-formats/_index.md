@@ -12,12 +12,6 @@ url: /ja/java/document-conversion-and-processing/frame-saving-in-different-raste
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tiff to png java – TIFF を PNG に変換し、異なるラスタ形式でフレームを保存
 
 マルチページTIFFファイルの取り扱いは、文書中心のアプリケーションで一般的なシナリオです。**convert tiff to png** が必要な場合や、個々のフレームを抽出して他のラスタ形式で保存したい場合、Aspose.Imaging for Java がプロセスをシンプルかつ高性能にします。このチュートリアルでは、TIFF をロードし、フレームを反復処理し、各フレームを PNG として保存する手順を詳しく解説します（後で BMP や GIF に簡単に切り替え可能です）。最後には、数行のコードでサポートされている任意のラスタ形式に **how to convert tiff** できる方法も示します。
@@ -115,11 +109,3 @@ A: 質問や問題がある場合は、[Aspose Imaging forum](https://forum.aspo
 **最終更新日:** 2026-04-28  
 **テスト済み:** Aspose.Imaging for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

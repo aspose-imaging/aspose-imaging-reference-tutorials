@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Bemästra DICOM-bildstorleksändring med Aspose.Imaging Java
 
 ## Introduktion
@@ -183,11 +178,3 @@ Redo att utveckla dina färdigheter ytterligare? Testa dessa tekniker och se hur
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Genom att följa den här omfattande guiden bör du nu vara rustad för att effektivt hantera DICOM-bildbehandlingsuppgifter med Aspose.Imaging för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-Bildmaskierungs- und Transparenz-Tutorials für Aspose.Imaging
 
 Unsere Tutorials zu Bildmaskierung und Transparenz zeigen Ihnen, wie Sie erweiterte Auswahl- und Maskierungstechniken mit Aspose.Imaging in Java implementieren. Diese praktischen Anleitungen zeigen Ihnen, wie Sie automatische und manuelle Masken erstellen, Zauberstab-Auswahlwerkzeuge implementieren, mit Alphakanälen arbeiten und Transparenzeffekte anwenden. Jedes Tutorial enthält detaillierte Java-Codebeispiele für gängige Maskierungsszenarien und unterstützt Sie bei der Erstellung anspruchsvoller Bildbearbeitungsanwendungen mit professionellen Auswahlfunktionen.
@@ -36,11 +31,3 @@ Erfahren Sie, wie Sie Bildhintergründe in Java mit der leistungsstarken Graph C
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

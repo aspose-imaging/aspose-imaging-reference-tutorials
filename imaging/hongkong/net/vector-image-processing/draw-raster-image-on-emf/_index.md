@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 在 EMF 上繪製光柵影像
-
 
 ## 介紹
 
@@ -129,12 +122,3 @@ using (EmfImage resultImage = graphics.EndRecording())
 ### 5. 在哪裡可以獲得 Aspose.Imaging 的支援？
 
 如需支援和協助，您可以造訪 Aspose.Imaging 論壇 [這裡](https://forum。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

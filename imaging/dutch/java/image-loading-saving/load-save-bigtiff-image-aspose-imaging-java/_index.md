@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een BigTIFF-afbeelding laden en opslaan met Aspose.Imaging voor Java
 
 ## Invoering
@@ -193,11 +188,3 @@ Om uw mogelijkheden verder te vergroten, kunt u de extra functies van Aspose.Ima
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Verken deze bronnen om uw kennis van Aspose.Imaging voor Java te vergroten, zodat u klaar bent voor al uw BigTIFF-beeldverwerkingsbehoeften.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

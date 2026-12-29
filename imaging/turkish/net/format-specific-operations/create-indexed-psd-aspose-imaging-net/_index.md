@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanılarak Dizinlenmiş PSD Dosyaları Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -153,11 +148,3 @@ Daha fazlasını keşfetmeye hazır mısınız? Çözümü gerçek dünya senary
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/imaging/14)
 
 Görüntüleme yolculuğunuza bugün Aspose.Imaging ile başlayın ve dijital görüntü manipülasyonunda yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

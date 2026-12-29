@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converter imagens BMP em PDFs usando Aspose.Imaging .NET
 
 No mundo digital de hoje, converter arquivos BMP para PDF é uma tarefa crucial para garantir consistência e compatibilidade entre plataformas. Seja para arquivar, compartilhar ou distribuir mídia em um formato universalmente acessível, este tutorial o guiará pelo uso da poderosa biblioteca Aspose.Imaging em .NET.
@@ -145,11 +140,3 @@ R5: Outras bibliotecas incluem ImageMagick e Ghostscript, embora possam exigir c
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que este guia tenha sido útil. Agora, por que não arriscar e tentar converter seus arquivos BMP para PDF usando o Aspose.Imaging para .NET?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

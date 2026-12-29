@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter des images JPEG avec Aspose.Imaging en Java : guide étape par étape
 
 ## Introduction
@@ -177,11 +172,3 @@ Pour plus d'informations et pour explorer davantage :
 - **Télécharger Aspose.Imaging**: [Page des communiqués](https://releases.aspose.com/imaging/net/)
 - **Options de licence d'achat**: [Acheter maintenant](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire**:Consultez les options d'essai sur le [Section Téléchargements](https://releases.aspose.com/imaging/net/) ou acquérir une licence temporaire via le [Formulaire de demande de licence](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

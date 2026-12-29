@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка и сохранение изображений DICOM в формате BMP с помощью Aspose.Imaging для .NET: подробное руководство
 
 ## Введение
@@ -182,11 +177,3 @@ license.SetLicense("PathToYourLicenseFile.lic");
 - **Документация**: [Документация Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **Скачать библиотеку**: [Релизы](https://releases.aspose.com/imaging/net/)
 - **Лицензия на покупку**: [Портал закупок Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

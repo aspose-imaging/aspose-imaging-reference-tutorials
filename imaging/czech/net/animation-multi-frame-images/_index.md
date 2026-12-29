@@ -8,11 +8,6 @@ url: /cs/net/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Animace a tutoriály pro více‑rámcové obrázky pro Aspose.Imaging
 
 Vytváření dynamického vizuálního obsahu je běžnou požadavkem moderních .NET aplikací — ať už potřebujete poutavé animované PNG (APNG), opakující se GIFy nebo více‑rámcové TIFFy. V tomto průvodci se naučíte **jak vytvořit APNG** soubory pomocí Aspose.Imaging a také objevíte související techniky, jako je **nastavení počtu opakování GIFu**, **převod TIFF na APNG** a **vytváření animovaných GIFů v .NET**. Každý tutoriál níže vás provede reálným scénářem s připraveným C# kódem, takže můžete okamžitě začít vytvářet poutavou grafiku.
@@ -85,11 +80,3 @@ A: Plná komerční licence odstraňuje omezení hodnocení a poskytuje prioritn
 **Poslední aktualizace:** 2026-02-06  
 **Testováno s:** Aspose.Imaging 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

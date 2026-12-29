@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vylepšení barevných obrázků pomocí Wienerova filtru s Aspose.Imaging pro Javu
 
 Pokud chcete zlepšit kvalitu barevných obrázků a snížit šum, Aspose.Imaging pro Javu vám s tím pomůže. V tomto podrobném tutoriálu vás provedeme procesem aplikace Wienerova filtru na barevné obrázky. Wienerovo filtrování je účinná technika, která může výrazně zlepšit kvalitu obrazu. Pojďme na to!
@@ -111,11 +105,3 @@ A4: Pokud máte jakékoli dotazy nebo se při používání Aspose.Imaging pro J
 ### Q5: Mohu Aspose.Imaging používat pro komerční účely?
 
 A5: Ano, Aspose.Imaging pro Javu můžete použít pro komerční projekty. Chcete-li získat licenci, můžete navštívit [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

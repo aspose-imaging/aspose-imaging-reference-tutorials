@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM-Bildverarbeitung mit Aspose.Imaging für .NET
-
 
 Möchten Sie die Kunst der DICOM-Bildverarbeitung mit Aspose.Imaging für .NET meistern? Dann sind Sie hier richtig! In dieser Tutorial-Reihe führen wir Sie durch verschiedene Techniken zur einfachen Optimierung und Bearbeitung medizinischer Bilder. Egal, ob Sie Mediziner, Entwickler oder einfach nur neugierig sind – diese Tutorials vermitteln Ihnen das Wissen und die Fähigkeiten, um Aspose.Imaging für .NET optimal zu nutzen.
 
@@ -116,11 +109,3 @@ Erfahren Sie, wie Sie mit Aspose.Imaging Bilder in das DICOM-Format in .NET expo
 Erfahren Sie, wie Sie mit Aspose.Imaging für .NET, einer leistungsstarken Bildverarbeitungsbibliothek, Graustufen auf DICOM-Bildern durchführen.
 ### [Unterstützt das Speichern von XMP-Tags in Aspose.Imaging für .NET](./support-storing-xmp-tags/)
 Erfahren Sie, wie Sie mit Aspose.Imaging für .NET XMP-Metadaten zu DICOM-Bildern hinzufügen. Optimieren Sie die Bildverwaltung und -organisation mit dieser Schritt-für-Schritt-Anleitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

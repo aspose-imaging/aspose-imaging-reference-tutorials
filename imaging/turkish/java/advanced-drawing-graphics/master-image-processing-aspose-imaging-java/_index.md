@@ -65,10 +65,6 @@ url: /tr/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java ile Görüntü İşleme Uzmanlığı: Yükleme ve Kaydetme İlerlemesini İzleme
 
 ## Giriş
@@ -277,11 +273,3 @@ A: Kesinlikle – Windows, Linux ve macOS dahil, Java destekleyen herhangi bir p
 - [Aspose.Imaging for Java ile Görüntü Dönüştürme İlerlemesini İzleme](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Aspose.Imaging ile Java Görüntü Optimizasyonu: Yükleme, Yeniden Boyutlandırma, Önbellekleme, Kaydetme](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging for Java: İleri Düzey Görüntü İşleme Teknikleri](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

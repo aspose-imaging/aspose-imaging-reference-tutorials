@@ -12,11 +12,6 @@ keywords:
 - format conversion & export
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Resave DICOM Images as BMP Using Aspose.Imaging Java
 
 ## Introduction
@@ -218,11 +213,3 @@ You now have a solid, end‑to‑end solution for loading DICOM images, converti
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

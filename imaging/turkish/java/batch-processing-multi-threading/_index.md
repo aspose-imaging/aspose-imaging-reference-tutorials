@@ -72,10 +72,6 @@ url: /tr/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parallel görüntü işleme java ile Aspose.Imaging
 
 Binlerce görüntüyü birbiri ardına işlemek, modern Java uygulamalarında hızla bir darboğaza dönüşür. **Parallel image processing java** iş yükünü tüm mevcut CPU çekirdeklerine dağıtarak yürütme süresini büyük ölçüde kısar ve bellek kullanımını öngörülebilir tutar. Bu öğreticide, Aspose.Imaging for Java'ın toplu işleme, ölçeklendirme ve performans ayarlamayı nasıl basitleştirdiğini görecek ve eksiksiz, üretim‑hazır bir iş akışını adım adım inceleyeceksiniz.
@@ -113,16 +109,16 @@ Bir görüntü iş akışını ölçeklendirmek, yalnızca çoklu iş parçacı�
 
 ## Mevcut öğreticiler
 
-### [Java için Aspose.Imaging ile TIFF Dosyalarını Toplu İşleme - Öğretici]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [Java için Aspose.Imaging ile TIFF Dosyalarını Toplu İşleme - Öğretici](./batch-process-export-tiff-aspose-imaging-java/)
 Aspose.Imaging'i Java'da kullanarak TIFF görüntülerini verimli bir şekilde toplu işleyip dışa aktarmayı öğrenin. Görüntü işleme iş akışınızı sadeleştirin.
 
-### [Java'da Aspose.Imaging ile Görüntü Yönetimini Ustalıkla: Toplu & Çoklu İş Parçacığı]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [Java'da Aspose.Imaging ile Görüntü Yönetimini Ustalıkla: Toplu & Çoklu İş Parçacığı](./aspose-imaging-java-image-management/)
 Aspose.Imaging for Java kullanarak görüntüleri verimli bir şekilde yüklemeyi, kaydetmeyi ve silmeyi öğrenin. Java uygulamalarınızı güçlü görüntü yönetim teknikleriyle geliştirin.
 
-### [Java'da Aspose.Imaging ile Paralel Görüntü İşleme: Çoklu İş Parçacığı & Toplu İşleme]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [Java'da Aspose.Imaging ile Paralel Görüntü İşleme: Çoklu İş Parçacığı & Toplu İşleme](./parallel-image-processing-aspose-imaging-java/)
 Aspose.Imaging ve ExecutorService'i Java'da paralel görevler için kullanarak görüntü işleme verimliliğini nasıl artıracağınızı öğrenin. Çoklu iş parçacığı teknikleriyle üretkenliği artırın.
 
-### [Java'da Aspose.Imaging ile Senkronize Akış Erişimi: Tam Kılavuz]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [Java'da Aspose.Imaging ile Senkronize Akış Erişimi: Tam Kılavuz](./implement-synchronized-stream-access-aspose-imaging-java/)
 Aspose.Imaging for Java kullanarak senkronize akış erişimini nasıl uygulayacağınızı öğrenin. Çoklu iş parçacıklı uygulamalarınızda thread-safe işlemleri sağlayın ve performansı artırın.
 
 ## Ek kaynaklar
@@ -157,14 +153,6 @@ A: Yukarıda bağlantısı verilen “Java'da Aspose.Imaging ile Paralel Görün
 **Test Edilen Versiyon:** Aspose.Imaging 24.12 for Java  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -188,11 +176,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Java Görüntü İşleme Öğreticisi - Aspose.Imaging for Java ile Çoklu İş Parçacıklı Görüntü Dışa Aktarma](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Aspose.Imaging ile Java Görüntü İşleme: Görüntüleri Verimli Yükleme ve Piksel Çıkarma](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Aspose.Imaging for Java'da Ustalık: Görüntü İşleme Teknikleri & Optimizasyon](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 DICOM을 PNG로 변환: 단계별 가이드
 
 ## 소개
@@ -156,11 +151,3 @@ Aspose.Imaging의 이미지 변환이나 기타 형식 변환과 같은 추가 �
 - **지원 포럼:** [Aspose.Imaging 지원](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 통해 DICOM을 PNG로 변환하여 .NET 프로젝트에 통합하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

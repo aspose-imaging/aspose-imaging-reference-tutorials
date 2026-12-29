@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して WMF 画像をトリミングする方法: 包括的なガイド
 
 ## 導入
@@ -148,11 +143,3 @@ Aspose.Imaging を使用する場合は、次のパフォーマンスのヒン�
 - **一時ライセンス:** 評価目的で一時ライセンスを取得するには、 [Asposeを購入する](https://purchase.aspose.com/temporary-license/)
 
 この包括的なガイドに従うことで、.NETアプリケーションでWMF画像を効率的に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /th/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดกราฟิกด้วย Aspose.Imaging สำหรับ .NET
 
 ในโลกของการประมวลผลและการจัดการภาพ, **วิธีวาดกราฟิก** ด้วย Aspose.Imaging สำหรับ .NET เป็นคำถามที่พบบ่อยในหมู่นักพัฒนา .NET. บทแนะนำนี้จะพาคุณผ่านการสร้าง bitmap, ตั้งค่าตัวเลือกของภาพ, ล้างพื้นผิวภาพ, ใช้ linear gradient, และวาดรูปทรงใน C#. เมื่อเสร็จสิ้นคุณจะได้ตัวอย่างที่ครบถ้วนและสามารถนำไปปรับใช้ในโครงการของคุณได้.
@@ -147,14 +141,6 @@ A: Aspose.Imaging สำหรับ .NET มีคุณลักษณะเ�
 คุณมีตัวอย่างที่ครบถ้วนและพร้อมใช้งานในระดับการผลิตที่แสดง **วิธีวาดกราฟิก** ด้วย Aspose.Imaging สำหรับ .NET. ด้วยการตั้งค่าตัวเลือกของภาพ, ล้างพื้นผิว, ใช้ linear gradient, และวาดรูปทรง, คุณสามารถสร้างอะไรก็ได้ตั้งแต่แผนภาพง่าย ๆ ไปจนถึงงานศิลปะที่สร้างโดยโปรแกรม. หากพบอุปสรรคใด ๆ ชุมชน Aspose เป็นแหล่งที่ดีสำหรับขอความช่วยเหลือ.
 
 หากคุณเจอปัญหาหรือมีคำถาม, อย่าลังเลที่จะเยี่ยมชม [Aspose.Imaging support forum](https://forum.aspose.com/) เพื่อรับการช่วยเหลือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

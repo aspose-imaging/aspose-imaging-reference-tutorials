@@ -7,11 +7,6 @@ url: /ko/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 이미지 압축 및 최적화 튜토리얼 - Aspose.Imaging
 
 이미지를 최적화하는 것은 빠르게 로드되는 웹 페이지, 감소된 저장 비용, 그리고 원활한 사용자 경험을 위해 필수적입니다. 이 허브에서는 **맞춤 GIF 팔레트 만들기**, 무손실 및 손실 압축 방법 탐색, 다양한 포맷에 대한 성능 향상 팁을 발견하게 됩니다—모두 강력한 Aspose.Imaging .NET 라이브러리를 사용합니다.
@@ -71,11 +66,3 @@ Aspose.Imaging을 이용해 .NET에서 PNG 이미지를 효율적으로 압축�
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 라이선스](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Gambar SVG Menggunakan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -193,11 +188,3 @@ Siap untuk memulai? Terapkan teknik-teknik ini dalam proyek Anda berikutnya dan 
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Mulailah perjalanan Anda dengan Aspose.Imaging hari ini, dan buka potensi baru dalam pemrosesan gambar untuk aplikasi .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 標題：使用 Aspose.Imaging Java 掌握 DICOM 影像大小調整
 
 ## 介紹
@@ -183,11 +178,3 @@ Aspose.Imaging 可以與其他基於 Java 的應用程式集成，例如使用 S
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 透過遵循本綜合指南，您現在應該能夠使用 Aspose.Imaging for Java 有效地管理 DICOM 影像處理任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

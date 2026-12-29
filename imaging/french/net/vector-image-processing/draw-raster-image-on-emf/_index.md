@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dessiner des images raster sur EMF avec Aspose.Imaging pour .NET
-
 
 ## Introduction
 
@@ -129,12 +122,3 @@ Oui, vous pouvez dessiner des graphiques vectoriels et des formes en plus des im
 ### 5. Où puis-je obtenir de l'aide pour Aspose.Imaging ?
 
 Pour obtenir de l'aide et du soutien, vous pouvez visiter le forum Aspose.Imaging [ici](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

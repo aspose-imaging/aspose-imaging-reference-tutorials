@@ -39,12 +39,6 @@ url: /el/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βιβλιοθήκη Επεξεργασίας Εικόνας Java – Επέκταση και Κοπή Εικόνων με τη χρήση Aspose.Imaging
 
 Η επεξεργασία εικόνων είναι καθημερινή ανάγκη για προγραμματιστές web, σχεδιαστές και όποιον εργάζεται με ψηφιακά μέσα. Σε αυτό το tutorial θα μάθετε **πώς να επεκτείνετε αρχεία εικόνας** και στη συνέχεια να τα κόψετε αποδοτικά με το Aspose.Imaging for Java, μια κορυφαία **image manipulation library java**. Θα περάσουμε από όλη τη ροή εργασίας — από τη φόρτωση της πηγαίας εικόνας μέχρι την προσωρινή αποθήκευση των δεδομένων, τον ορισμό του πλαισίου κοπής και, τέλος, την αποθήκευση του αποτελέσματος.
@@ -161,17 +155,8 @@ rasterImage.save("Your Document Directory" + "ExpandandCropImages_out.jpg", new 
 **Δοκιμή Με:** Aspose.Imaging for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Java Image Processing with Aspose.Imaging: Load, Cache, and Crop](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Master Image Processing with Aspose.Imaging for Java: Load, Save & Remove Backgrounds](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Parallel Image Processing in Java with Aspose.Imaging: Multithreading & Batch Handling](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

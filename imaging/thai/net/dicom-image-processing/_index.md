@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET
-
 
 คุณกระตือรือร้นที่จะเชี่ยวชาญศิลปะการประมวลผลภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET หรือไม่? ไม่ต้องมองหาที่อื่นอีกแล้ว! ในชุดบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับเทคนิคต่างๆ เพื่อปรับปรุงและปรับแต่งภาพทางการแพทย์ได้อย่างง่ายดาย ไม่ว่าคุณจะเป็นผู้เชี่ยวชาญทางการแพทย์ นักพัฒนา หรือเพียงแค่ผู้เรียนที่อยากรู้อยากเห็น บทช่วยสอนเหล่านี้จะช่วยให้คุณมีความรู้และทักษะในการใช้ Aspose.Imaging สำหรับ .NET ให้เกิดประโยชน์สูงสุด
 
@@ -116,11 +109,3 @@ Otsu Thresholding เป็นเทคนิคที่มีประสิ�
 เรียนรู้วิธีดำเนินการปรับภาพแบบสีเทาบนภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET ซึ่งเป็นไลบรารีประมวลผลภาพอันทรงพลัง
 ### [รองรับการจัดเก็บแท็ก XMP ใน Aspose.Imaging สำหรับ .NET](./support-storing-xmp-tags/)
 เรียนรู้วิธีเพิ่มข้อมูลเมตา XMP ลงในภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET เพิ่มประสิทธิภาพการจัดการและการจัดระเบียบภาพด้วยคู่มือทีละขั้นตอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

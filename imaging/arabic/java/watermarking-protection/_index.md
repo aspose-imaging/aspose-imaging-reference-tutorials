@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس جافا حول إضافة العلامات المائية وحماية الصور باستخدام Aspose.Imaging
 
 أتقن تقنيات حماية الصور مع دروسنا التعليمية حول العلامات المائية Aspose.Imaging لمطوري جافا. توضح هذه الأدلة خطوة بخطوة كيفية إضافة علامات مائية للنصوص والصور، وتطبيق العلامات المائية القطرية، وإنشاء تواقيع حماية، وتطبيق استراتيجيات متنوعة للعلامات المائية. يوفر كل درس أمثلة عملية على أكواد جافا لحالات الحماية الشائعة، مما يساعدك على بناء تطبيقات قادرة على حماية محتوى الصور ووضع علامات تجارية عليها بفعالية مع الحفاظ على جودة الصورة.
@@ -30,11 +25,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

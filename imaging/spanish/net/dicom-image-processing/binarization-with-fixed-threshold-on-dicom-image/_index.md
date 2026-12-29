@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarización con umbral fijo en imagen DICOM en Aspose.Imaging para .NET
 
 ¿Listo para adentrarte en el mundo del procesamiento digital de imágenes con Aspose.Imaging para .NET? En este tutorial paso a paso, exploraremos cómo realizar la binarización con un umbral fijo en una imagen DICOM. La binarización es una técnica fundamental de procesamiento de imágenes que convierte una imagen en escala de grises en una imagen binaria, lo que la convierte en una herramienta esencial para diversas aplicaciones, desde imágenes médicas hasta análisis de documentos.
@@ -114,12 +108,3 @@ Sí, Aspose.Imaging ofrece una amplia gama de técnicas de procesamiento de imá
 ### P5: ¿Hay una versión de prueba de Aspose.Imaging para .NET disponible?
 
 Sí, puedes probar Aspose.Imaging para .NET descargando la versión de prueba desde [aquí](https://releases.aspose.com/)Te permite explorar sus características y funcionalidades antes de realizar una compra.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

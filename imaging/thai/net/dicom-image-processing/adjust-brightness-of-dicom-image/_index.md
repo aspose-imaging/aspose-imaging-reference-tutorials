@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับความสว่างของภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET
 
 ในโลกของการถ่ายภาพทางการแพทย์ การจัดการไฟล์ DICOM (การถ่ายภาพดิจิทัลและการสื่อสารในทางการแพทย์) ถือเป็นเรื่องสำคัญอย่างยิ่ง ไฟล์เหล่านี้มีข้อมูลทางการแพทย์ที่สำคัญ และบางครั้งอาจจำเป็นต้องปรับภาพภายในไฟล์ เช่น ปรับความสว่างของภาพ ในคู่มือทีละขั้นตอนนี้ เราจะแสดงวิธีปรับความสว่างของภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET
@@ -103,11 +97,3 @@ A4: คุณสามารถรับการสนับสนุนแล�
 ### คำถามที่ 5: Aspose.Imaging นำเสนอฟีเจอร์จัดการรูปภาพอื่น ๆ อะไรอีกบ้าง
 
 A5: Aspose.Imaging มีคุณสมบัติมากมายสำหรับการจัดการรูปภาพ รวมถึงการปรับขนาด การครอบตัด การหมุน และตัวเลือกการกรองต่างๆ ทำให้กลายเป็นโซลูชันที่ครอบคลุมสำหรับการทำงานกับภาพทางการแพทย์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

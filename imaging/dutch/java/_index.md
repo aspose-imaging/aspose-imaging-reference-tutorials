@@ -76,10 +76,6 @@ url: /nl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Complete Java-afbeeldingsverwerking gids met Aspose.Imaging
 
 ## Transformeer uw Java-toepassingen met professionele afbeeldingsverwerking
@@ -158,42 +154,42 @@ Aspose.Imaging bevat kant‑klaar filters zoals Gaussian blur, Wiener‑filterin
 Ons zorgvuldig gestructureerde leerpad leidt u van fundamentele concepten tot geavanceerde enterprise‑implementaties:
 
 ### Fundamenten & installatie
-- [Aan de slag]({{< relref "getting-started/_index.md" >}}) - Snelle installatie, licentie‑instelling en uw eerste afbeeldingsverwerkingstoepassing
-- [Afbeeldingen laden & opslaan]({{< relref "image-loading-saving/_index.md" >}}) - Beheers efficiënt bestandsbeheer, streamverwerking en geheugenoptimalisatietechnieken
+- [Aan de slag](getting-started/) - Snelle installatie, licentie‑instelling en uw eerste afbeeldingsverwerkingstoepassing
+- [Afbeeldingen laden & opslaan](image-loading-saving/) - Beheers efficiënt bestandsbeheer, streamverwerking en geheugenoptimalisatietechnieken
 
 ### Kern‑afbeeldingsbewerkingen
-- [Afbeeldingen maken & tekenen]({{< relref "image-creation-drawing/_index.md" >}}) - Genereer afbeeldingen programmatisch met geavanceerde grafische bewerkingen en aangepaste tekengereedschappen
-- [Afbeeldings‑transformaties]({{< relref "image-transformations/_index.md" >}}) - Implementeer nauwkeurige schaling, rotatie, bijsnijden en perspectiecorrecties
-- [Kleur‑ & helderheidsaanpassingen]({{< relref "color-brightness-adjustments/_index.md" >}}) - Professioneel kleurbeheer, histogram‑equalisatie en automatische verbetering
+- [Afbeeldingen maken & tekenen](image-creation-drawing/) - Genereer afbeeldingen programmatisch met geavanceerde grafische bewerkingen en aangepaste tekengereedschappen
+- [Afbeeldings‑transformaties](image-transformations/) - Implementeer nauwkeurige schaling, rotatie, bijsnijden en perspectiecorrecties
+- [Kleur‑ & helderheidsaanpassingen](color-brightness-adjustments/) - Professioneel kleurbeheer, histogram‑equalisatie en automatische verbetering
 
 ### Geavanceerde verwerkings‑technieken
-- [Afbeeldingsfiltering & effecten]({{< relref "image-filtering-effects/_index.md" >}}) - Pas geavanceerde filters toe, waaronder Gaussian blur, Wiener‑filtering, edge detection en aangepaste convolutiekernels
-- [Afbeeldingsmaskering & transparantie]({{< relref "image-masking-transparency/_index.md" >}}) - Geavanceerde selectietools, alfa‑kanaalmanipulatie en complexe compositie‑operaties
-- [Compressie & optimalisatie]({{< relref "compression-optimization/_index.md" >}}) - Intelligente compressie‑algoritmen die bestandsgrootte en kwaliteit in balans brengen voor optimale prestaties
+- [Afbeeldingsfiltering & effecten](image-filtering-effects/) - Pas geavanceerde filters toe, waaronder Gaussian blur, Wiener‑filtering, edge detection en aangepaste convolutiekernels
+- [Afbeeldingsmaskering & transparantie](image-masking-transparency/) - Geavanceerde selectietools, alfa‑kanaalmanipulatie en complexe compositie‑operaties
+- [Compressie & optimalisatie](compression-optimization/) - Intelligente compressie‑algoritmen die bestandsgrootte en kwaliteit in balans brengen voor optimale prestaties
 
 ### Gespecialiseerde toepassingen
-- [Medische beeldvorming (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - Zorg‑conforme DICOM‑verwerking met tag‑manipulatie en naleving van standaarden
-- [Vector‑graphics & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - Schaalbare vectorverwerking, SVG‑optimalisatie en vector‑naar‑raster conversie
-- [Animatie & multi‑frame afbeeldingen]({{< relref "animation-multi-frame-images/_index.md" >}}) - GIF‑animatiecreatie, TIFF‑frame‑manipulatie en dynamische content‑generatie
+- [Medische beeldvorming (DICOM)](medical-imaging-dicom/) - Zorg‑conforme DICOM‑verwerking met tag‑manipulatie en naleving van standaarden
+- [Vector‑graphics & SVG](vector-graphics-svg/) - Schaalbare vectorverwerking, SVG‑optimalisatie en vector‑naar‑raster conversie
+- [Animatie & multi‑frame afbeeldingen](animation-multi-frame-images/) - GIF‑animatiecreatie, TIFF‑frame‑manipulatie en dynamische content‑generatie
 
 ### Formaat‑specifieke expertise
-- [Formaat‑specifieke operaties]({{< relref "format-specific-operations/_index.md" >}}) - Geoptimaliseerde verwerking voor JPEG, PNG, TIFF en andere formaten met gebruik van formaat‑specifieke functies
-- [Formaatconversie & export]({{< relref "format-conversion-export/_index.md" >}}) - Naadloze cross‑formaat conversie met behoud van metadata en kwaliteitsoptimalisatie
-- [Metadata & EXIF‑operaties]({{< relref "metadata-exif-operations/_index.md" >}}) - Volledig metadata‑beheer voor digitale asset‑workflows
+- [Formaat‑specifieke operaties](format-specific-operations/) - Geoptimaliseerde verwerking voor JPEG, PNG, TIFF en andere formaten met gebruik van formaat‑specifieke functies
+- [Formaatconversie & export](format-conversion-export/) - Naadloze cross‑formaat conversie met behoud van metadata en kwaliteitsoptimalisatie
+- [Metadata & EXIF‑operaties](metadata-exif-operations/) - Volledig metadata‑beheer voor digitale asset‑workflows
 
 ### Enterprise‑oplossingen
-- [Batch‑verwerking & multi‑threading]({{< relref "batch-processing-multi-threading/_index.md" >}}) - High‑volume verwerkings‑workflows met parallelle uitvoering en voortgangsmonitoring
-- [Geheugenbeheer & prestaties]({{< relref "memory-management-performance/_index.md" >}}) - JVM‑optimalisatiestrategieën voor grootschalige afbeeldingsverwerkingsapplicaties
-- [Watermarking & bescherming]({{< relref "watermarking-protection/_index.md" >}}) - Digital rights management, auteursrechtbescherming en merkbeveiligingsimplementatie
+- [Batch‑verwerking & multi‑threading](batch-processing-multi-threading/) - High‑volume verwerkings‑workflows met parallelle uitvoering en voortgangsmonitoring
+- [Geheugenbeheer & prestaties](memory-management-performance/) - JVM‑optimalisatiestrategieën voor grootschalige afbeeldingsverwerkingsapplicaties
+- [Watermarking & bescherming](watermarking-protection/) - Digital rights management, auteursrechtbescherming en merkbeveiligingsimplementatie
 
 ### Geavanceerde ontwikkeling
-- [Geavanceerd tekenen & graphics]({{< relref "advanced-drawing-graphics/_index.md" >}}) - Complexe grafische programmering, aangepaste vormen en geavanceerde rendertechnieken
-- [Afbeeldingsconversie en optimalisatie]({{< relref "image-conversion-and-optimization/_index.md" >}}) - Intelligente formaatconversie met geautomatiseerde optimalisatiestrategieën
-- [Afbeeldingsverwerking en verbetering]({{< relref "image-processing-and-enhancement/_index.md" >}}) - Algoritmen voor kwaliteitsverbetering, ruisreductie en restauratietechnieken
+- [Geavanceerd tekenen & graphics](advanced-drawing-graphics/) - Complexe grafische programmering, aangepaste vormen en geavanceerde rendertechnieken
+- [Afbeeldingsconversie en optimalisatie](image-conversion-and-optimization/) - Intelligente formaatconversie met geautomatiseerde optimalisatiestrategieën
+- [Afbeeldingsverwerking en verbetering](image-processing-and-enhancement/) - Algoritmen voor kwaliteitsverbetering, ruisreductie en restauratietechnieken
 
 ### Integratie & workflows
-- [Documentconversie en -verwerking]({{< relref "document-conversion-and-processing/_index.md" >}}) - Document‑imaging workflows voor enterprise‑contentmanagement
-- [Metabestand- en vectorafbeeldingsverwerking]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - Geavanceerde ondersteuning voor vectorformaten, inclusief WMF, EMF en aangepaste metabestandverwerking
+- [Documentconversie en -verwerking](document-conversion-and-processing/) - Document‑imaging workflows voor enterprise‑contentmanagement
+- [Metabestand- en vectorafbeeldingsverwerking](metafile-and-vector-image-handling/) - Geavanceerde ondersteuning voor vectorformaten, inclusief WMF, EMF en aangepaste metabestandverwerking
 
 ## Praktische toepassingen & use‑cases
 
@@ -242,10 +238,3 @@ A: Een gratis evaluatielicentie is voldoende voor ontwikkeling; een commerciële
 - [JPG verkleinen & TIFF maken met Aspose.Imaging Java: Complete gids](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [Efficiënte beeldmanipulatie in Java met Aspose.Imaging: Een complete gids](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [Java‑afbeeldingsverwerkingstutorial: JPEG naar PNG met Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

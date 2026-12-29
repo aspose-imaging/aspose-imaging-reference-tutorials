@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo GIF động bằng Aspose.Imaging .NET: Hướng dẫn toàn diện
 
 Tạo GIF động từ nhiều khung hình có thể cải thiện đáng kể các ứng dụng web hoặc máy tính để bàn của bạn. Cho dù bạn đang thiết kế một trang web tương tác hay phát triển phần mềm yêu cầu hoạt ảnh hình ảnh, việc thành thạo việc tạo GIF là rất quan trọng. Trong hướng dẫn toàn diện này, chúng tôi sẽ khám phá cách tạo GIF động bằng Aspose.Imaging cho .NET với trọng tâm là triển khai nhiều khung hình.
@@ -156,11 +151,3 @@ Các bước tiếp theo bao gồm thử nghiệm với các chuỗi khung hình
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy sử dụng những tài nguyên này và bắt đầu tạo ảnh GIF động ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение размера изображений SVG с помощью Aspose.Imaging для Java
 
 Хотите эффективно и действенно изменять размер изображений SVG с помощью Java? Aspose.Imaging для Java предлагает мощное решение, которое поможет вам добиться этого. В этом подробном руководстве мы проведем вас через весь процесс шаг за шагом, начиная с предпосылок, импорта пакетов и разбивки каждого примера на подробные шаги.
@@ -43,7 +37,6 @@ import com.aspose.imaging.imageoptions.SvgRasterizationOptions;
 ```
 
 Теперь, когда вы импортировали необходимые пакеты, давайте разберем пример на несколько шагов и шаг за шагом изменим размер изображения SVG.
-
 
 ## Шаг 1: Определите пути к каталогам
 
@@ -121,11 +114,3 @@ A3: Вы можете реализовать обработку ошибок с 
 ### В5: Могу ли я использовать Aspose.Imaging в коммерческих проектах?
 
 A5: Да, Aspose.Imaging можно использовать в коммерческих проектах. Информацию о лицензировании можно найти на сайте Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

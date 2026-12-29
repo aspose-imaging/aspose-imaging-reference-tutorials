@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้กราฟิก WMF ด้วย Aspose.Imaging สำหรับ .NET: สร้างและวาดภาพเวกเตอร์
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 - "กราฟิก WMF"
 - "Aspose.Imaging สำหรับ .NET"
 - "รูปภาพแบบเวกเตอร์"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

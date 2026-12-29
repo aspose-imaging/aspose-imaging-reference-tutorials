@@ -38,12 +38,6 @@ url: /de/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildbearbeitungsbibliothek Java – Bilder erweitern und zuschneiden mit Aspose.Imaging
 
 Das Bearbeiten von Bildern ist ein täglicher Bedarf für Webentwickler, Designer und alle, die mit digitalen Medien arbeiten. In diesem Tutorial lernen Sie **wie man Bilddateien erweitert** und sie anschließend effizient mit Aspose.Imaging für Java zuschneidet, einer führenden **Bildbearbeitungsbibliothek Java**. Wir gehen den gesamten Arbeitsablauf durch – vom Laden des Quellbildes über das Zwischenspeichern der Daten, das Definieren eines Zuschnittrechtecks bis hin zum Speichern des zugeschnittenen Ergebnisses.
@@ -160,17 +154,8 @@ Erforschen Sie weitere Möglichkeiten, indem Sie mit anderen Transformationen wi
 **Getestet mit:** Aspose.Imaging für Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Java-Bildverarbeitung mit Aspose.Imaging: Laden, Zwischenspeichern und Zuschneiden](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Meisterhafte Bildverarbeitung mit Aspose.Imaging für Java: Laden, Speichern & Hintergründe entfernen](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Parallele Bildverarbeitung in Java mit Aspose.Imaging: Multithreading & Batch‑Verarbeitung](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -73,10 +73,6 @@ url: /zh/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for Java 创建多页 TIFF 图像
 
 ## 介绍
@@ -305,13 +301,6 @@ A: 将页面分批处理，并定期调用 `System.gc()` 或使用 Java 的 `try
 **测试环境：** Aspose.Imaging for Java 25.5  
 **作者：** Aspose
 
-
-
-
-
-
-
-
 ```java
 // Example: load and save a TIFF
 Image img = Image.load("input.png");
@@ -323,11 +312,3 @@ img.save("output.tiff");
 - [在 Java 中使用 Aspose.Imaging 加载 TIFF 图像：完整指南](/imaging/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/)
 - [在 Java 中使用 Aspose.Imaging 处理多帧 TIFF](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [使用 Aspose.Imaging for Java 将多帧 TIFF 转换为 JPEG - 完整指南](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

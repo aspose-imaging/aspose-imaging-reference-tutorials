@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM képek binarizálása Bradley adaptív küszöbértékével az Aspose.Imaging .NET segítségével
 
 ## Bevezetés
@@ -170,11 +165,3 @@ V5: Bár hatékony, leginkább olyan képekhez alkalmas, ahol a lokális kontras
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Induljon el az útjára az Aspose.Imaging for .NET segítségével, és fedezze fel az orvosi képalkotás új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

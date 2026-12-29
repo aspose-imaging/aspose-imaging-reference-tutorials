@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggambar Persegi Panjang dalam File BMP Menggunakan Aspose.Imaging untuk Java
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Ima
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Sekarang setelah Anda memiliki semua alat dan pengetahuan, mulailah bereksperimen dengan Aspose.Imaging untuk Java untuk melepaskan kreativitas Anda dalam pemrosesan gambar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

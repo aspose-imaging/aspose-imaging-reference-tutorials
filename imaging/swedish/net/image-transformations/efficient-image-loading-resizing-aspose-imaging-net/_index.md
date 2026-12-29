@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv bildinläsning och storleksändring med Aspose.Imaging för .NET
 
 ## Introduktion
@@ -199,11 +194,3 @@ Redo att testa det? Börja implementera dessa lösningar i dina projekt idag!
    - Ja, genom att välja lämpliga omsamplingsmetoder som Lanczos eller Nearest Neighbor baserat på dina behov.
 3. **Kostar det något att använda Aspose.Imaging för .NET?**
    - Även om det erbjuder en gratis provperiod kräver långvarig användning att man köper en licens från deras webbplats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

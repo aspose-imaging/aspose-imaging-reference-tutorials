@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การโหลดและครอบตัดภาพอย่างมีประสิทธิภาพด้วย Aspose.Imaging สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ rasterImage.Save(outputDir + "CroppingByRectangle_out.jpg");
 - **ฟอรั่มการสนับสนุน:** ภาษาไทย: https://forum.aspose.com/c/imaging/14
 
 เริ่มบูรณาการเทคนิคการจัดการภาพเหล่านี้เข้ากับโปรเจ็กต์ของคุณวันนี้และดูความแตกต่างในประสิทธิภาพและประสิทธิผล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

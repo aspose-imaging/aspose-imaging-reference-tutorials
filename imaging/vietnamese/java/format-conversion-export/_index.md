@@ -35,11 +35,6 @@ url: /vi/java/format-conversion-export/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn chuyển đổi và xuất định dạng ảnh Java cho Aspose.Imaging
 
 Nếu bạn cần **thực hiện chuyển đổi JPEG CMYK Java**‑style bằng Aspose.Imaging, bạn đã đến đúng nơi. Trung tâm này tập hợp mọi hướng dẫn thực tế bạn cần để chuyển đổi ảnh giữa các định dạng—cho dù bạn đang chuyển từ JPEG sang CMYK/YCCK, chuyển đổi SVG sang PDF, hoặc xuất các tệp DICOM y tế. Mỗi hướng dẫn sẽ dẫn bạn qua mã, giải thích lý do đằng sau mỗi bước, và nêu bật các mẹo hiệu năng để bạn có thể xây dựng các ứng dụng Java mạnh mẽ xử lý bất kỳ định dạng ảnh nào một cách tự tin.
@@ -150,11 +145,3 @@ Aspose.Imaging hỗ trợ hơn 70 định dạng raster, vector và chuyên bi�
 - [Aspose.Imaging Java: Chuyển JPEG sang CMYK/YCCK và Lưu dưới dạng PNG](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Chuyển JPEG sang CMYK JPEG-LS với Aspose.Imaging Java](/imaging/java/format-conversion-export/aspose-imaging-java-cmyk-jpeg-ls-conversion/)
 - [Xử lý ảnh JPEG trong Java: Thành thạo các kỹ thuật Aspose.Imaging](/imaging/java/format-specific-operations/master-jpeg-processing-java-aspose-imaging/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

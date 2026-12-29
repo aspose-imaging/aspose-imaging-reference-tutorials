@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dibujar rectángulos en archivos BMP con Aspose.Imaging para Java
 
 ## Introducción
@@ -185,11 +180,3 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Imaging para Java eficazmente p
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ahora que tienes todas las herramientas y el conocimiento, ¡comienza a experimentar con Aspose.Imaging para Java para dar rienda suelta a tu creatividad en el procesamiento de imágenes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

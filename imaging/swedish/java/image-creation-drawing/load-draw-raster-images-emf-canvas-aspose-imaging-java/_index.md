@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och ritar en rasterbild på en EMF-duk med hjälp av Aspose.Imaging för Java
 
 ## Introduktion
@@ -194,11 +189,3 @@ Vanliga problem inkluderar felaktig hantering av avbildningskassering som leder 
 - **Stöd**: https://forum.aspose.com/c/imaging/14
 
 Vi hoppas att du finner den här guiden användbar i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

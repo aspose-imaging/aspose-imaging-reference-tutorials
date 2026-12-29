@@ -10,12 +10,6 @@ url: /cs/java/image-processing-and-enhancement/median-and-wiener-filter-applicat
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Median Filter Java – Aplikace mediánového a Wienerova filtru
 
 Ve světě zpracování obrazu je odstraňování šumu a zlepšování kvality obrazu klíčovým úkolem. S **median filter java** můžete efektivně vyčistit šumové obrázky pomocí Aspose.Imaging for Java. V tomto tutoriálu vás provedeme procesem aplikace mediánového a Wienerova filtru pro odstranění šumu z obrázku, abyste dosáhli profesionálních výsledků bez psaní složitého kódu.
@@ -121,11 +115,3 @@ A5: Ano, můžete integrovat Aspose.Imaging for Java do svých webových aplikac
 **Poslední aktualizace:** 2026-01-17  
 **Testováno s:** Aspose.Imaging for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

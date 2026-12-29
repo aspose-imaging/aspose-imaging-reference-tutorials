@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat dan Memotong Gambar EMF Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -189,11 +184,3 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Pelajari lebih dalam deng
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Panduan komprehensif ini dirancang untuk membekali Anda dengan pengetahuan dan keterampilan yang dibutuhkan untuk mengintegrasikan kemampuan pemrosesan gambar EMF ke dalam aplikasi .NET Anda secara efektif. Dengan Aspose.Imaging, perluas perangkat pengembangan Anda dan tingkatkan fungsionalitas proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

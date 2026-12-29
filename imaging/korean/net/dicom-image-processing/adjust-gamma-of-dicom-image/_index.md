@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging을 사용하여 .NET용 DICOM 이미지 감마 조정
 
 의료 영상 작업 시 화질과 선명도를 향상시키기 위해 정밀한 조정이 필요한 경우가 많습니다. Aspose.Imaging for .NET은 DICOM(Digital Imaging and Communications in Medicine)을 포함한 다양한 영상 형식을 조작할 수 있는 강력한 라이브러리입니다. 이 단계별 가이드에서는 Aspose.Imaging for .NET을 사용하여 DICOM 영상의 감마를 조정하는 과정을 안내합니다.
@@ -106,11 +100,3 @@ A4: Aspose.Imaging for .NET은 이미지 자르기, 크기 조정, 회전, 형�
 ### 질문 5: Aspose.Imaging for .NET에 대한 기술 지원을 받으려면 어떻게 해야 하나요?
 
 A5: 기술 지원 및 커뮤니티 지원을 받으려면 다음을 방문하세요. [Aspose.Imaging 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

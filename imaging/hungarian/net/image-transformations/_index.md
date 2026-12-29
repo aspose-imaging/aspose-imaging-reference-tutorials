@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET képtranszformációs oktatóanyagok az Aspose.Imaginghez
 
 Képtranszformációs oktatóanyagaink részletes útmutatást nyújtanak a képek geometriájának és méreteinek .NET segítségével történő manipulálásához. Kövesse ezeket a gyakorlati útmutatókat, hogy megtudja, hogyan méretezheti át a képeket arányosan, hogyan vághatja ki bizonyos területeket, hogyan forgathatja el a képeket pontos szögben, és hogyan valósíthat meg összetett geometriai transzformációkat. Ezek az oktatóanyagok teljes C# kódpéldákat tartalmaznak a gyakori transzformációs műveletekhez, segítve olyan alkalmazások létrehozását, amelyek pontosan szabályozhatják a képek megjelenését és méreteit.
@@ -66,11 +61,3 @@ Tanuld meg, hogyan forgathatod el a JPEG képeket 270 fokkal az Aspose.Imaging f
 - [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

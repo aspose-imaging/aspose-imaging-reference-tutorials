@@ -69,10 +69,6 @@ url: /id/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat gambar java dengan Aspose.Imaging – panduan lanjutan
 
 ## Pendahuluan
@@ -250,12 +246,3 @@ A: Lupa menutup stream gambar, mengabaikan keunikan format (misalnya profil warn
 - [Pemrosesan Gambar Efisien di Java dengan Aspose.Imaging: Muat, Filter, Simpan](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Optimasi Gambar Java dengan Aspose.Imaging: Muat, Ubah Ukuran, Cache, Simpan](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Manipulasi Gambar Lanjutan Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

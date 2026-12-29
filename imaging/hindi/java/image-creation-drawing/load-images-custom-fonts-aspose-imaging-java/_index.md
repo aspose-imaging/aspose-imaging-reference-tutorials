@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग करके कस्टम फ़ॉन्ट स्रोतों के साथ छवियों को कैसे लोड करें
 
 ## परिचय
@@ -196,11 +191,3 @@ Aspose.Imaging के साथ काम करते समय, इन प्�
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/imaging/java/)
 
 हमें उम्मीद है कि यह गाइड जानकारीपूर्ण और मददगार रही होगी। यदि आपके पास और प्रश्न हैं, तो बेझिझक हमसे संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14). हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

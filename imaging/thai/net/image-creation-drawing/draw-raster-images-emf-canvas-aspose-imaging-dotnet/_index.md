@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีวาดภาพแรสเตอร์บนผ้าใบ EMF โดยใช้ Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -159,11 +154,3 @@ Enhanced Metafile (EMF) มีกราฟิกแบบเวกเตอร�
 
 **5. Aspose.Imaging รองรับรูปแบบไฟล์อะไรสำหรับภาพแรสเตอร์?**
 Aspose.Imaging รองรับรูปแบบแรสเตอร์หลากหลาย รวมถึง PNG, JPEG, BMP และ TIFF เป็นต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Rentang Halaman DJVU menjadi Gambar Terpisah di Aspose.Imaging untuk .NET
 
 Jika Anda mencari pustaka .NET yang canggih untuk menangani tugas konversi dan manipulasi gambar, Aspose.Imaging for .NET adalah pilihan yang tepat. Dalam tutorial ini, kami akan memandu Anda melalui proses mengonversi sejumlah halaman DJVU menjadi gambar terpisah menggunakan Aspose.Imaging. Anda akan menemukan petunjuk langkah demi langkah dan cuplikan kode untuk membantu Anda menyelesaikan tugas ini.
@@ -116,11 +110,3 @@ A4: Aspose.Imaging untuk .NET mendukung berbagai format gambar, termasuk BMP, JP
 ### Q5: Dapatkah saya memperoleh dukungan dan bantuan jika saya mengalami masalah?
 
 A5: Ya, Anda dapat mencari bantuan dan terhubung dengan komunitas di [Forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

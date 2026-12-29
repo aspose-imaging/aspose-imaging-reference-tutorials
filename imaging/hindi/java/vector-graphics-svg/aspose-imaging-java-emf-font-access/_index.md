@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java में महारत हासिल करना: मेटाफ़ाइल्स लोड करना और फ़ॉन्ट डेटा तक पहुँचना
 
 ## परिचय
@@ -240,11 +235,3 @@ A5: जबकि Aspose.Imaging संचालन स्वाभाविक �
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 आज ही Aspose.Imaging for Java के साथ अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में इमेज प्रोसेसिंग की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

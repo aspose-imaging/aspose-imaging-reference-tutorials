@@ -7,11 +7,6 @@ url: /ar/java/image-creation-drawing/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس إنشاء الصور والرسم باستخدام Aspose.Imaging للغة Java
 
 إذا كنت تبحث عن **دمج الصور بأسلوب Java** أو رسم الرسومات برمجياً، فقد وجدت المكان المناسب. يجمع هذا المركز جميع دروس Aspose.Imaging للغة Java الأساسية التي تحتاجها لإتقان إنشاء الصور، ورسم الأشكال، والتلاعب المتقدم. سواء كنت تريد **رسم الأشكال في Java**، **إنشاء صور BMP في Java**، أو ببساطة دمج ومزج الصور، فإن كل دليل يشرح الكود خطوة بخطوة.
@@ -136,11 +131,3 @@ weight: 2
 **آخر تحديث:** 2026-01-04  
 **تم الاختبار مع:** Aspose.Imaging 24.11 للغة Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

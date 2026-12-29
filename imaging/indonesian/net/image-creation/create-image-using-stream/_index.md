@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Gambar menggunakan Stream di Aspose.Imaging untuk .NET
 
 Apakah Anda ingin memanfaatkan kekuatan Aspose.Imaging for .NET untuk membuat gambar yang menakjubkan dengan mudah? Anda berada di tempat yang tepat! Dalam panduan lengkap ini, kami akan memandu Anda melalui proses pembuatan gambar menggunakan Aspose.Imaging for .NET. Kami akan mulai dengan prasyarat dan kemudian mempelajari proses langkah demi langkah, menguraikan setiap contoh untuk memastikan Anda memahami konsepnya dengan baik.
@@ -116,12 +110,3 @@ A4: Anda dapat menjelajahi dokumentasi terperinci di [tautan ini](https://refere
 ### Q5: Bagaimana cara memperoleh lisensi sementara untuk Aspose.Imaging for .NET?
 
 A5: Anda bisa mendapatkan lisensi sementara dari situs web Aspose di [tautan ini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

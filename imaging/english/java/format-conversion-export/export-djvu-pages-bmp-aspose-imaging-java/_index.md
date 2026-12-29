@@ -60,10 +60,6 @@ schemas:
     answer: Visit the [Aspose.Imaging Java API documentation](https://reference.aspose.com/imaging/java/) or the [Aspose.Imaging Java Documentation](https://reference.aspose.com/imaging/java/) for comprehensive guides, API references, and sample projects. For community help, see [Aspose.Imaging Support](https://forum.aspose.com/c/imaging/14).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprehensive Guide: Using Aspose.Imaging Java to Export DJVU Pages as BMP Files
 
 ## Introduction
@@ -265,12 +261,3 @@ A: Visit the [Aspose.Imaging Java API documentation](https://reference.aspose.co
 - [Convert DjVu to Grayscale PNG with Aspose.Imaging for Java | Format Conversion Tutorial](/imaging/java/format-conversion-export/export-djvu-grayscale-png-aspose-java/)
 - [Convert DjVu to TIFF in Java with Aspose.Imaging: Step-by-Step Guide](/imaging/java/format-conversion-export/load-export-djvu-tiff-aspose-imaging-java/)
 - [Convert DjVu to PDF using Aspose.Imaging for Java - Step-by-Step Guide](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

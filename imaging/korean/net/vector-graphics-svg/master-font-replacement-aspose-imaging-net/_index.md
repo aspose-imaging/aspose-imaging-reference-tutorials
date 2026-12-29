@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 메타파일에서 마스터 글꼴 교체: 포괄적인 가이드
 
 ## 소개
@@ -200,11 +195,3 @@ A1: try-catch 블록을 사용하세요. `Image.Load` 발생하는 모든 오류
 
 **질문 2: 누락된 글꼴을 대체하기 위해 "Comic Sans MS" 이외의 글꼴을 사용할 수 있나요?**
 A2: 예, 설치된 글꼴을 기본 대체 글꼴로 설정하려면 다음을 수정하세요. `FontSettings.DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /tr/java/image-processing-and-enhancement/otsu-threshold-binarization/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java ile Otsu Eşik Binarizasyonu Nasıl Uygulanır
 
 Eğer bir Java projesinde bir resme **Otsu eşiği** uygulamanız gerekiyorsa, doğru yere geldiniz. Bu öğreticide tüm iş akışını adım adım inceleyeceğiz—görseli yükleme, hızlı erişim için önbelleğe alma, optimal eşiği otomatik olarak belirleme ve sonunda ikilileştirilmiş çıktıyı kaydetme. Sonunda, herhangi bir Java tabanlı görüntü işleme hattına sorunsuzca entegre edilebilecek hazır bir kod parçacığına sahip olacaksınız.
@@ -117,11 +111,3 @@ C: Kesinlikle. Gürültülü görüntülerde sonuçları iyileştirmek için `bi
 **Son Güncelleme:** 2026-01-17  
 **Test Edilen:** Aspose.Imaging for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

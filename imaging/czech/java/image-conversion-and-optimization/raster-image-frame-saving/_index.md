@@ -9,12 +9,6 @@ url: /cs/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání rámců rastrových obrázků pomocí Aspose.Imaging pro Java
 
 V oblasti zpracování a manipulace s obrázky tento tutoriál ukazuje, jak **process multi-page tiff java** pomocí Aspose.Imaging pro Java. Ať už jste zkušený vývojář nebo teprve začínáte, provedeme vás kompletním pracovním postupem – od načtení více‑stránkového TIFFu po provedení **tiff to png conversion** a nakonec uložení každého rámce jako samostatného PNG souboru. Na konci budete připraveni integrovat tento postup do jakéhokoli řešení založeného na Javě. Pojďme na to!
@@ -135,11 +129,3 @@ V tomto tutoriálu jsme prozkoumali, jak **process multi-page tiff java** pomoc�
 **Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

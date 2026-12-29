@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och manipulerar GIF-bilder i .NET med hjälp av Aspose.Imaging: En komplett guide
 
 ## Introduktion
@@ -156,11 +151,3 @@ A5: Ja, den erbjuder olika optimeringstekniker för att hantera minnesanvändnin
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Ta dina .NET-applikationer till nästa nivå genom att bemästra bildbehandling med Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

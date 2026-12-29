@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Image Processing in .NET with Aspose.Imaging: Loading and Applying Smoothing
 
 In today's digital age, efficient management of diverse image formats is essential for developers across industries like graphic design, publishing, and software development. This tutorial demonstrates how to load various types of images and apply smoothing techniques using Aspose.Imaging for .NET.
@@ -177,11 +172,3 @@ By mastering these techniques, you can significantly streamline your image proce
 - [Support Forum](https://forum.aspose.com/c/imaging/14)
 
 By following this guide, you're well-equipped to leverage the power of Aspose.Imaging for .NET in your image processing tasks. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

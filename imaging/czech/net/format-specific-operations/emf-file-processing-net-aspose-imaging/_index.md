@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní zpracování souborů EMF pomocí Aspose.Imaging v .NET
 
 ## Zavedení
@@ -145,11 +140,3 @@ A: Rozhodně. Použijte `Save` metoda s různými příponami souborů, aby toho
 - **Fórum podpory:** [Komunita podpory Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a vylepšili své implementace pomocí Aspose.Imaging pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 標題：掌握 Aspose.Imaging Java：輕鬆載入和裁剪圖像
 
 ## 介紹
@@ -158,11 +153,3 @@ image.crop(new Rectangle(92, 179, 260, 197));
 - **免費試用和臨時許可證：** 開始試用或申請臨時許可證 [Aspose 試驗](https://releases.aspose.com/imaging/java/) 和 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 
 透過遵循這份全面的指南，您現在可以使用 Aspose.Imaging for Java 輕鬆應對影像處理挑戰。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

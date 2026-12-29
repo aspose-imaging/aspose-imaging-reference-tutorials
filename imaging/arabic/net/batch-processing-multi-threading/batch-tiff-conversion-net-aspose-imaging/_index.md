@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل الدفعات بتنسيق TIFF في .NET باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -150,11 +145,3 @@ tiffImage.Save(outputFileNameTif);
 - تجربة مجانية: [جرب Aspose.Imaging لـ .NET](https://releases.aspose.com/imaging/net/)
 - رخصة مؤقتة: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتديات أسبوزي](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh với Aspose.Imaging Java: Cấu hình tùy chọn BMP và hình dạng bản vẽ
 
 ## Giới thiệu
@@ -217,11 +212,3 @@ A: Hoàn toàn đúng. Nó xử lý hiệu quả nhiều định dạng hình �
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bây giờ bạn đã có kiến thức này, hãy thử triển khai các tính năng này vào ứng dụng Java của bạn nhé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

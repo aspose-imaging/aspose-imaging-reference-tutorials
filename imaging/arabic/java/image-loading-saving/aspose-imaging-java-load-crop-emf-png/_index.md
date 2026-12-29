@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور باستخدام Aspose.Imaging Java: تحميل، قص EMF، وتحويل إلى PNG
 
 ## مقدمة
@@ -212,11 +207,3 @@ rasterizationOptions.setPageSize(metaImage.getSize());
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 استمتع بقوة Aspose.Imaging Java لتعزيز قدرات معالجة الصور لديك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

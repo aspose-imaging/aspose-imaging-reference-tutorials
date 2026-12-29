@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Java nyelven az Aspose.Imaging segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -230,11 +225,3 @@ Most már elsajátítottad az Aspose.Imaging for Java alapvető technikáit, az 
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ez az útmutató átfogó alapot nyújt az Aspose.Imaging Java nyelven történő használatához. Ezen technikák megértésével hatékony képfeldolgozási képességekkel fejlesztheti alkalmazásait. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

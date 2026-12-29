@@ -9,12 +9,6 @@ url: /ko/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용한 래스터 이미지 프레임 저장
 
 이미지 처리 및 조작 분야에서 이 튜토리얼은 Aspose.Imaging for Java를 사용하여 **process multi-page tiff java** 하는 방법을 보여줍니다. 숙련된 개발자이든 이제 시작하는 개발자이든, 멀티 페이지 TIFF를 로드하고 **tiff to png conversion**을 수행한 뒤 각 프레임을 개별 PNG 파일로 저장하는 전체 워크플로우를 단계별로 안내합니다. 끝까지 따라오시면 이 루틴을 모든 Java 기반 이미지 솔루션에 통합할 준비가 됩니다. 바로 시작해 봅시다!
@@ -128,11 +122,3 @@ A5: Java 내장 라이브러리, OpenCV, Java Advanced Imaging(JAI) 등 대안�
 **Last Updated:** 2026-01-01  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

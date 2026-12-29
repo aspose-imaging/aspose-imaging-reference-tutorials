@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java 마스터링: JPEG 이미지 로드, 자동 회전 및 저장
 
 ## 소개
@@ -187,11 +182,3 @@ try (JpegImage image = (JpegImage) Image.load(dataDir + "aspose-logo.jpg")) {
 - **지원하다**: 도움이 필요하면 커뮤니티 포럼에 가입하세요. [Aspose 포럼](https://forum.aspose.com/c/imaging/14). 
 
 이 포괄적인 가이드를 통해 Aspose.Imaging for Java를 사용하여 JPEG 이미지 처리를 완벽하게 수행할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

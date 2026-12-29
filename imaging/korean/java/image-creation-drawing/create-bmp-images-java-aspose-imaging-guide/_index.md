@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Imaging을 사용하여 BMP 이미지를 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -242,11 +237,3 @@ Aspose.Imaging을 사용하여 성능을 최적화하는 데는 다음이 포함
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따르면 이제 Java 프로젝트에서 Aspose.Imaging을 사용하여 BMP 이미지를 효율적으로 만들고 관리할 수 있는 튼튼한 기반을 갖추게 되었을 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

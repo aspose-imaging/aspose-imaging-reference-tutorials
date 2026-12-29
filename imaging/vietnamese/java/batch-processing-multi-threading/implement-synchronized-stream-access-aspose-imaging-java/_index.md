@@ -69,10 +69,6 @@ url: /vi/java/batch-processing-multi-threading/implement-synchronized-stream-acc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo luồng đồng bộ với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -204,14 +200,6 @@ A: Kiểm tra tài liệu chính thức của [Aspose.Imaging documentation](htt
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.imaging.StreamContainer;
 
@@ -241,11 +229,3 @@ public class SyncRootPropertyExample {
 - [Hướng dẫn xử lý ảnh Java - Xuất ảnh đa luồng với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Hướng dẫn toàn diện: Aspose.Imaging Java cho Xử lý & Xuất ảnh](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Tạo ảnh BMP trong Java với Aspose.Imaging: Hướng dẫn từng bước](/imaging/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

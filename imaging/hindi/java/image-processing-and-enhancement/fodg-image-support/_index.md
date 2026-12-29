@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Imaging के साथ FODG छवि समर्थन
 
 यदि आप छवियों को कुशलतापूर्वक हेरफेर करने और परिवर्तित करने के लिए Aspose.Imaging for Java की शक्ति का लाभ उठाना चाहते हैं, तो आप सही जगह पर आए हैं। इस व्यापक ट्यूटोरियल में, हम आपको Aspose.Imaging for Java के साथ काम करने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे, जिसमें पूर्वापेक्षाओं से लेकर पैकेज आयात करना और प्रत्येक उदाहरण को कई आसान-से-पालन चरणों में विभाजित करना शामिल है।
@@ -121,11 +115,3 @@ Aspose.Imaging for Java कई तरह के इमेज फ़ॉर्म�
 ### प्रश्न 5: क्या Aspose.Imaging for Java बैच इमेज प्रोसेसिंग के लिए उपयुक्त है?
 
 हां, जावा के लिए Aspose.Imaging बैच इमेज प्रोसेसिंग के लिए उपयुक्त है। आप इसका उपयोग कई छवियों के हेरफेर और रूपांतरण को कुशलतापूर्वक स्वचालित करने के लिए कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

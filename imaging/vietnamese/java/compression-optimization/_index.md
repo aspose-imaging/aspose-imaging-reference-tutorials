@@ -39,11 +39,6 @@ url: /vi/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Nén Hình Ảnh JPEG với Aspose.Imaging cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách nén JPEG** một cách hiệu quả trong khi giữ nguyên chất lượng hình ảnh, và bạn cũng sẽ thấy cách **tối ưu hóa hình ảnh JPEG**, **giảm kích thước tệp hình ảnh**, và thực hiện các chuyển đổi liên quan như **cách chuyển đổi PNG** sang các định dạng khác hoặc **cách tạo ảnh WebP**. Aspose.Imaging cho Java cung cấp một API phong phú xử lý xử lý hàng loạt, mã hoá progressive và các tùy chọn lossless—tất cả mà không cần thư viện gốc bên ngoài.
@@ -134,17 +129,8 @@ A: Giấy phép tạm thời miễn phí loại bỏ giới hạn đánh giá ch
 **Kiểm tra với:** Aspose.Imaging 24.12 cho Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển Đổi JPEG sang PNG Sử Dụng Aspose.Imaging Java: Hướng Dẫn Dành Cho Nhà Phát Triển](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Nén Hình Ảnh TIFF trong Java với Aspose.Imaging: Hướng Dẫn Nén LZW](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Tối Ưu Hình Ảnh JPEG2000 với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

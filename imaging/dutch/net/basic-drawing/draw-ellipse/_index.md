@@ -9,12 +9,6 @@ url: /nl/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een ellips te tekenen met Aspose.Imaging for .NET
 
 In deze tutorial laten we je **zien hoe je een ellips tekent** met Aspose.Imaging voor .NET. Aspose.Imaging is een krachtige bibliotheek die je in staat stelt afbeeldingen te manipuleren en te maken in verschillende formaten binnen je .NET-toepassingen. We beginnen met het introduceren van het concept en de vereisten, vervolgens splitsen we elk voorbeeld op in meerdere stappen om een duidelijk begrip te garanderen.
@@ -163,14 +157,6 @@ Je kunt gedetailleerde documentatie over Aspose.Imaging voor .NET vinden op de [
 ### Q5: Hoe kan ik ondersteuning krijgen voor Aspose.Imaging voor .NET als ik problemen ondervind?
 
 Je kunt ondersteuning zoeken en deelnemen aan de Aspose‑community op het [forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -56,11 +56,6 @@ url: /th/java/format-conversion-export/load-export-bmp-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลดและส่งออกภาพ BMP เป็น PDF ด้วย Aspose.Imaging สำหรับ Java
 
 ## บทนำ
@@ -240,16 +235,8 @@ BmpImage คือการแสดงภาพ BMP ของ Aspose.Imaging �
 **ทดสอบด้วย:** Aspose.Imaging for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Aspose.Imaging Java: กำหนดค่า BMP Options เพื่อการประมวลผลภาพที่ดีที่สุด](/imaging/java/format-specific-operations/aspose-imaging-java-set-bmp-options/)
 - [การแปลงภาพอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
 - [คู่มือการประมวลผลภาพ Java อย่างครบถ้วนด้วย Aspose.Imaging for Java](/imaging/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,12 +10,6 @@ url: /ru/net/advanced-features/bigtiff-load-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример Aspose Imaging BigTiff – Загрузка и редактирование TIFF в .NET
 
 Готовы погрузиться в захватывающий мир **aspose imaging bigtiff example**, работы с изображениями BigTiff в ваших .NET‑приложениях с использованием Aspose.Imaging? В этом пошаговом руководстве мы покажем, как загружать, изменять и даже **convert bigtiff to tiff**, чтобы вы могли без труда интегрировать изображения большого формата. Приступим!
@@ -146,11 +140,3 @@ File.Delete(outputFilePath);
 **Последнее обновление:** 2026-02-06  
 **Тестировано с:** Aspose.Imaging for .NET (latest release)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

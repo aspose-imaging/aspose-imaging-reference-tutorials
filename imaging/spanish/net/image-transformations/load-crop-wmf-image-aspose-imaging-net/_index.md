@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cargar y recortar imágenes WMF con Aspose.Imaging para .NET: una guía completa
 
 ## Introducción
@@ -189,11 +184,3 @@ Los próximos pasos podrían incluir experimentar con diferentes formatos de ima
 - **Foro de soporte**: [Soporte de imágenes de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese hoy en su viaje con Aspose.Imaging y descubra todo el potencial del procesamiento de imágenes en .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

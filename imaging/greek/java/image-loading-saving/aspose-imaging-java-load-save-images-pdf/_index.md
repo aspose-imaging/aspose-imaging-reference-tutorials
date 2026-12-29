@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την επεξεργασία εικόνας σε Java: Φόρτωση και αποθήκευση εικόνων ως PDF με το Aspose.Imaging
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ A5: Απαιτείται έγκυρη άδεια χρήσης για αδιάλ�
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Αγκαλιάστε τη δύναμη του Aspose.Imaging Java για να βελτιώσετε τις δυνατότητες επεξεργασίας εικόνας σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

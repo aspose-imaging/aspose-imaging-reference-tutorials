@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 Java에서 이미지 조작 마스터하기: BMP 옵션을 사용하여 타원 그리기
 
 ## 소개
@@ -194,11 +189,3 @@ Aspose.Imaging의 기능은 단순한 작업을 넘어 다양한 실제 적용 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging을 활용하면 강력한 이미지 조작 기능으로 Java 애플리케이션을 더욱 발전시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

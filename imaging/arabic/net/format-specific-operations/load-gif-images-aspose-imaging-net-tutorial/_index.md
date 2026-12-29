@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صور GIF ومعالجتها في .NET باستخدام Aspose.Imaging: دليل شامل
 
 ## مقدمة
@@ -156,11 +151,3 @@ A4: التحقق من مسارات الملفات، والتأكد من إصدا
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 قم بأخذ تطبيقات .NET الخاصة بك إلى المستوى التالي من خلال إتقان معالجة الصور باستخدام Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

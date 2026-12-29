@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire i fotogrammi TIFF in JPEG utilizzando Aspose.Imaging .NET: un tutorial completo
 
 ## Introduzione
@@ -227,11 +222,3 @@ Ora hai imparato come convertire efficacemente i fotogrammi TIFF in JPEG utilizz
    - È una potente libreria che semplifica la manipolazione delle immagini, comprese le attività di conversione e modifica.
 2. **Posso convertire le immagini TIFF in formati diversi da JPEG utilizzando Aspose.Imaging?**
    - Sì, Aspose.Imaging supporta un'ampia gamma di formati di immagine per la conversione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

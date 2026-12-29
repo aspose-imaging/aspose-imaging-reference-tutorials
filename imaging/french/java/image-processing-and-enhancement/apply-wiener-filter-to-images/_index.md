@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer le filtre Wiener aux images avec Aspose.Imaging pour Java
-
 
 Dans le domaine du traitement d'images numériques, le filtre de Wiener est un outil puissant pour améliorer la qualité des images en réduisant le bruit et en améliorant leur clarté. Aspose.Imaging pour Java, une bibliothèque d'imagerie Java de premier plan, permet aux développeurs d'appliquer facilement le filtre de Wiener aux images. Dans ce tutoriel, nous vous guiderons pas à pas dans l'application du filtre de Wiener aux images avec Aspose.Imaging pour Java.
 
@@ -113,11 +106,3 @@ A4 : Aspose.Imaging pour Java est conçu pour être convivial pour les débutan
 ### Q5 : Comment puis-je obtenir de l’aide pour Aspose.Imaging pour Java ?
 
 A5 : Vous pouvez trouver du soutien et de l'aide dans le [Forums Aspose.Imaging pour Java](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

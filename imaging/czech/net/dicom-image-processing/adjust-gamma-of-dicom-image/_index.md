@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava gama hodnoty obrazu DICOM pomocí Aspose.Imaging pro .NET
 
 Při práci s lékařskými snímky jsou často nutné přesné úpravy pro zlepšení jejich kvality a jasnosti. Aspose.Imaging for .NET je výkonná knihovna, která umožňuje manipulovat s různými obrazovými formáty, včetně DICOM (Digital Imaging and Communications in Medicine). V tomto podrobném návodu vás provedeme procesem úpravy gama snímku DICOM pomocí Aspose.Imaging for .NET.
@@ -106,11 +100,3 @@ A4: Aspose.Imaging pro .NET nabízí širokou škálu funkcí, včetně ořezáv
 ### Q5: Jak mohu získat technickou podporu pro Aspose.Imaging pro .NET?
 
 A5: Technickou pomoc a podporu komunity můžete získat na [Fórum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

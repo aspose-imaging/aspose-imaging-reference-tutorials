@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unterstützt das Speichern von XMP-Tags in Aspose.Imaging für .NET
 
 Aspose.Imaging für .NET ist eine leistungsstarke Bibliothek, die Ihnen die Arbeit mit verschiedenen Bildformaten in der .NET-Umgebung ermöglicht. In diesem Tutorial erfahren Sie, wie Sie XMP-Tags (Extensible Metadata Platform) in Aspose.Imaging für .NET speichern. XMP-Tags sind unerlässlich, um Bildern Metadaten hinzuzufügen und so die Organisation und Verwaltung Ihrer digitalen Assets zu vereinfachen. Wir unterteilen den Prozess in mehrere Schritte, um Ihnen die Umsetzung zu erleichtern.
@@ -122,12 +116,3 @@ A4: Sie können die [Aspose.Imaging für .NET-Forum](https://forum.aspose.com/) 
 ### F5: Wie kann ich eine temporäre Lizenz für Aspose.Imaging für .NET erhalten?
 
 A5: Sie können eine temporäre Lizenz für Aspose.Imaging für .NET erhalten, indem Sie [dieser Link](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

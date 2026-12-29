@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 進行 DICOM 影像過濾
 
 隨著醫學影像領域的發展，處理 DICOM（醫學數位成像與通訊）影像的能力變得越來越重要。 DICOM 影像包含豐富的醫學訊息，但有時需要增強功能和濾鏡來提升品質或提取特定特徵。在本指南中，我們將引導您使用 Aspose.Imaging for Java 將濾鏡套用至 DICOM 影像。這個強大的庫提供了豐富的影像處理和操作功能，使其成為醫療專業人員、研究人員和開發人員的寶貴工具。
@@ -117,11 +111,3 @@ A4：是的，Aspose.Imaging for Java 提供了多種用於影像處理的濾鏡
 ### 問題5：在哪裡可以獲得 Aspose.Imaging for Java 的支援？
 
 A5：您可以造訪 Aspose.Imaging 社群論壇 [這裡](https://forum.aspose.com/) 提出問題、尋求協助並與社區互動。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

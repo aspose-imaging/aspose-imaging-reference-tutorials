@@ -9,12 +9,6 @@ url: /ar/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم قوس باستخدام Aspose.Imaging لـ .NET
 
 في عالم معالجة الصور، **كيفية رسم قوس** هي مهمة شائعة يمكنها إضافة لمسة بصرية لأي رسم. باستخدام Aspose.Imaging لـ .NET يمكنك إنشاء صور BMP، ضبط حجم الصورة، ورسم قوس بالقلم في بضع أسطر فقط من C#. في نهاية هذا الدرس ستعرف بالضبط كيفية رسم قوس، ضبط خلفية الرسومات، وحفظ ملف BMP الناتج بسهولة.
@@ -152,11 +146,3 @@ using (FileStream stream = new FileStream(dataDir + "DrawingArc_out.bmp", FileMo
 **آخر تحديث:** 2026-02-09  
 **تم الاختبار مع:** Aspose.Imaging 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 加载 AVIF 图像：完整的开发人员指南
 
 ## 介绍
@@ -201,11 +196,3 @@ public class LoadAvifFeature {
 - **支持：** 与社区互动并寻求支持 [Aspose 的论坛](https://forum.aspose.com/c/imaging/14)
 
 有了这些资源，您就能充分发挥 Aspose.Imaging for Java 的强大功能，让您的项目更加顺畅。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

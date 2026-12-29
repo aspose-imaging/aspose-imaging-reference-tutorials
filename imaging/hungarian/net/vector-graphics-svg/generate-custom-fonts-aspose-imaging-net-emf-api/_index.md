@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni betűtípusok generálása .NET-ben az Aspose.Imaging és az EMF API használatával
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezeket a 
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Induljon el utazására még ma az Aspose.Imaging segítségével, és emelje .NET alkalmazásait új magasságokba!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

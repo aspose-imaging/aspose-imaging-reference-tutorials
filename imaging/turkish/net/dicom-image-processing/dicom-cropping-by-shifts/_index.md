@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM Görüntülerini Aspose.Imaging for .NET ile Kırpma
 
 Tıbbi görüntüleri, özellikle DICOM görüntülerini kırpmak, sağlık sektöründe önemli bir görevdir. Sağlık profesyonellerinin belirli ilgi alanlarına odaklanmasını, istenmeyen öğeleri kaldırmasını ve tanı verilerinin görsel temsilini geliştirmesini sağlar. Bu eğitimde, .NET uygulamalarında görüntü işleme görevlerini basitleştiren güçlü bir kitaplık olan Aspose.Imaging for .NET kullanarak DICOM görüntülerinin nasıl kırpılacağını inceleyeceğiz.
@@ -108,11 +102,3 @@ A4: Aspose.Imaging for .NET hakkında destek arayabilir ve tartışmalara katıl
 ### S5: Aspose.Imaging for .NET'i tıbbi olmayan görüntü işleme uygulamalarında kullanabilir miyim?
 
 C5: Kesinlikle! Tıbbi görüntüleme için harika olsa da, Aspose.Imaging for .NET çeşitli alanlarda çok çeşitli görüntü işleme görevleri için kullanılabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

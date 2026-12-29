@@ -10,12 +10,6 @@ url: /pl/java/image-processing-and-enhancement/image-correction-filter-applicati
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplikacja filtru korekcji obrazu z Aspose.Imaging dla Javy
 
 W świecie cyfrowej grafiki potrzeba korekcji i ulepszania obrazów jest nieustanna. Niezależnie od tego, czy jesteś profesjonalnym fotografem, grafikiem, czy kimś, kto lubi poprawiać swoje zdjęcia, znajomość **how to enhance photos** jest niezbędna. Aspose.Imaging for Java to potężna biblioteka, która może pomóc Ci to osiągnąć. W tym przewodniku krok po kroku przeprowadzimy Cię przez stosowanie filtrów korekcji, regulację kontrastu oraz nawet kod **sharpen image Java**, aby uzyskać najlepszy możliwy rezultat.
@@ -158,11 +152,3 @@ A: Konstruktor `SharpenFilterOptions` przyjmuje parametry promienia i natężeni
 **Ostatnia aktualizacja:** 2026-01-14  
 **Testowano z:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

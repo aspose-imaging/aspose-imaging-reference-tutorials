@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF képek betöltése és tömörítése az Aspose.Imaging .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -166,11 +161,3 @@ V5: Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, PNG
 - **Ingyenes próbaverzió**: A funkciók kipróbálásához töltse le a következőt: [Kiadások](https://releases.aspose.com/imaging/net/).
 - **Ideiglenes engedély**Ideiglenes engedély igénylése itt: [Aspose licencelés](https://purchase.aspose.com/temporary-license/).
 - **Támogatás és közösség**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

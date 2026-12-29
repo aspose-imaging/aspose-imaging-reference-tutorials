@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер выравнивания строк в .NET с использованием Aspose.Imaging
 
 ## Введение
@@ -185,11 +180,3 @@ File.Delete(outputFileName);
    - Мощная библиотека для обработки изображений, включая отрисовку текста с различным выравниванием.
 2. **Как настроить Aspose.Imaging для .NET?**
    - Установите через диспетчер пакетов NuGet или CLI, как описано в разделе «Настройка».
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

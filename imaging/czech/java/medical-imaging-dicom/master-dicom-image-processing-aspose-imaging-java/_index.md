@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu DICOM s Aspose.Imaging v Javě
 
 ## Zavedení
@@ -281,11 +276,3 @@ A5: Ověřte správnost cesty k souboru, ujistěte se, že máte příslušná o
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/imaging/14)
 
 S touto komplexní příručkou jste dobře vybaveni pro zpracování obrázků DICOM pomocí Aspose.Imaging v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

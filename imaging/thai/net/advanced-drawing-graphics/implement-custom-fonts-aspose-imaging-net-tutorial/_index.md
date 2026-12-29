@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การใช้งานแบบอักษรที่กำหนดเองในรูปภาพด้วย Aspose.Imaging .NET
 ## การแนะนำ
 ปรับปรุงแอปพลิเคชัน .NET ของคุณด้วยการรวมแบบอักษรที่กำหนดเองเข้ากับการประมวลผลภาพด้วย Aspose.Imaging สำหรับ .NET บทช่วยสอนนี้ให้คำแนะนำที่ครอบคลุมเกี่ยวกับการกำหนดค่าและการใช้แหล่งที่มาของแบบอักษรที่กำหนดเองเพื่อให้ได้การแสดงผลข้อความที่หลากหลายและผลลัพธ์ภาพที่ดูสวยงาม
@@ -151,11 +146,3 @@ public static CustomFontData[] GetFontSource(params object[] args)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ใช้พลังของ Aspose.Imaging สำหรับ .NET และปรับปรุงความสามารถในการประมวลผลภาพของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

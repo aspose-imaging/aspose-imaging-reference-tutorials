@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh: Áp dụng bộ lọc Gauss Wiener với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ A: Mua đăng ký từ [Trang mua hàng của Aspose](https://purchase.aspose.co
 - **Giấy phép mua hàng:** Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để có các lựa chọn cấp phép.
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Bắt đầu với bản dùng thử miễn phí hoặc lấy giấy phép tạm thời tại [Bản dùng thử và cấp phép miễn phí Aspose](https://releases.aspose.com/imaging/java/).
 - **Diễn đàn hỗ trợ:** Tham gia cộng đồng trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

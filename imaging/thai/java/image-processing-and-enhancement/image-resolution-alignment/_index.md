@@ -10,12 +10,6 @@ url: /th/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java image resolution – การจัดแนวความละเอียดภาพหลักด้วย Aspose.Imaging for Java
 
 ในโลกของภาพดิจิทัลที่เปลี่ยนแปลงอย่างต่อเนื่อง **java image resolution** การจัดแนวเป็นขั้นตอนสำคัญเพื่อให้ได้การพิมพ์ที่คมชัดและการแสดงผลบนหน้าจอที่ไม่มีข้อบกพร่อง ไม่ว่าคุณจะจัดการกับภาพถ่าย เอกสารสแกน หรืองานศิลปะเวกเตอร์ การทำให้ค่า DPI แนวนอนและแนวตั้งตรงกันจะช่วยป้องกันการบิดเบือนและรับประกันคุณภาพที่สม่ำเสมอ Aspose.Imaging for Java มี API ที่ง่ายต่อการจัดแนว ตรวจสอบ และแก้ไข DPI ของภาพ ในบทแนะนำนี้เราจะพาคุณผ่านทุกขั้นตอนตั้งแต่ข้อกำหนดเบื้องต้นจนถึงตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบ เพื่อให้คุณเชี่ยวชาญการจัดการ java image resolution ได้ในไม่กี่นาที
@@ -141,11 +135,3 @@ A5: Aspose.Imaging for Java รองรับรูปแบบและขน�
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ tags:
 title: Guía de procesamiento de imágenes Aspose.Imaging para .NET y Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guía de procesamiento de imágenes Aspose.Imaging para .NET y Java
 
 Aspose.Imaging image processing le permite trabajar con **más de 120 formatos de imagen**, aplicar filtros sofisticados y ejecutar trabajos por lotes de alto rendimiento en plataformas .NET y Java. Ya sea que esté construyendo un visor de imágenes médicas, un servicio de miniaturas para comercio electrónico o un sistema de gestión de documentos que extrae gráficos, esta guía le muestra cómo aprovechar al máximo la biblioteca.
@@ -92,9 +88,8 @@ Agregue la dependencia Maven o descargue el JAR, coloque el archivo de licencia 
 
 ## Tutoriales de Aspose.Imaging para .NET
 
-{{% alert color="primary" %}}
-Descubra cómo Aspose.Imaging para .NET puede transformar sus capacidades de procesamiento de imágenes. Nuestros tutoriales cubren todo, desde la manipulación básica de imágenes hasta la programación avanzada de gráficos, imágenes médicas (DICOM) y procesamiento por lotes de alto rendimiento. Aprenda a implementar filtros sofisticados, trabajar con gráficos vectoriales, optimizar el uso de memoria y crear aplicaciones profesionales de edición de imágenes.
-{{% /alert %}}
+> [!NOTE]
+> Descubra cómo Aspose.Imaging para .NET puede transformar sus capacidades de procesamiento de imágenes. Nuestros tutoriales cubren todo, desde la manipulación básica de imágenes hasta la programación avanzada de gráficos, imágenes médicas (DICOM) y procesamiento por lotes de alto rendimiento. Aprenda a implementar filtros sofisticados, trabajar con gráficos vectoriales, optimizar el uso de memoria y crear aplicaciones profesionales de edición de imágenes.
 
 ### Tutoriales esenciales de procesamiento de imágenes .NET
 
@@ -129,9 +124,8 @@ Descubra cómo Aspose.Imaging para .NET puede transformar sus capacidades de pro
 
 ## Tutoriales de Aspose.Imaging para Java
 
-{{% alert color="primary" %}}
-Aspose.Imaging para Java permite a los desarrolladores implementar soluciones robustas de procesamiento de imágenes en aplicaciones empresariales. Nuestros tutoriales completos de Java demuestran cómo manejar tareas complejas de manipulación de imágenes, desde la conversión básica de formatos hasta flujos de trabajo avanzados de imágenes médicas. Domine técnicas profesionales para mejora de imágenes, filtrado, compresión y procesamiento por lotes manteniendo un rendimiento óptimo en entornos multihilo.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Imaging para Java permite a los desarrolladores implementar soluciones robustas de procesamiento de imágenes en aplicaciones empresariales. Nuestros tutoriales completos de Java demuestran cómo manejar tareas complejas de manipulación de imágenes, desde la conversión básica de formatos hasta flujos de trabajo avanzados de imágenes médicas. Domine técnicas profesionales para mejora de imágenes, filtrado, compresión y procesamiento por lotes manteniendo un rendimiento óptimo en entornos multihilo.
 
 ### Tutoriales esenciales de procesamiento de imágenes Java
 
@@ -217,10 +211,3 @@ R: Cada tutorial bajo “Procesamiento por lotes y multihilo” incluye un ejemp
 **Última actualización:** 2026-10-24  
 **Probado con:** Aspose.Imaging 24.12 para .NET y Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

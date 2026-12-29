@@ -39,11 +39,6 @@ url: /tr/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java ile JPEG Görüntüleri Nasıl Sıkıştırılır
 
 Bu rehberde, görsel kalitesini korurken **JPEG'i nasıl sıkıştıracağınızı** keşfedecek ve ayrıca **JPEG görüntülerini nasıl optimize edeceğinizi**, **görüntü dosya boyutunu nasıl azaltacağınızı** ve **PNG'yi diğer formatlara nasıl dönüştüreceğinizi** ya da **WebP görüntüleri nasıl oluşturacağınızı** göreceksiniz. Aspose.Imaging for Java, toplu işleme, ilerlemeli kodlama ve kayıpsız seçenekleri yöneten zengin bir API sağlar—tüm bunlar harici yerel kütüphanelere ihtiyaç duymadan.
@@ -134,17 +129,8 @@ A: Ücretsiz geçici lisans, test için değerlendirme sınırlamalarını kald�
 **Test Edilen Versiyon:** Aspose.Imaging 24.12 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.Imaging Java Kullanarak JPEG'i PNG'ye Dönüştür: Geliştirici Kılavuzu](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Aspose.Imaging ile Java'da TIFF Görüntüleri Sıkıştır: LZW Sıkıştırma Kılavuzu](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Aspose.Imaging for Java ile JPEG2000 Görüntüleri Optimize Et](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

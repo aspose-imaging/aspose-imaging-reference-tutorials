@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงช่วงของหน้า DJVU ใน Aspose.Imaging สำหรับ .NET
-
 
 หากคุณต้องการแปลงเพจ DJVU เป็นรูปแบบอื่น Aspose.Imaging สำหรับ .NET เป็นเครื่องมือที่สมบูรณ์แบบสำหรับงานนี้ ในคู่มือทีละขั้นตอนนี้ เราจะแสดงให้คุณเห็นถึงวิธีการดำเนินการงานนี้อย่างมีประสิทธิภาพ ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเป็นมือใหม่ในโลกของ Aspose.Imaging เราก็จะแบ่งกระบวนการนี้ออกเป็นส่วนๆ ให้คุณ 
 
@@ -113,11 +106,3 @@ Aspose.Imaging สำหรับ .NET รองรับรูปแบบภ�
 ### คำถามที่ 5: ฉันสามารถใช้ Aspose.Imaging ในการประมวลผลภาพแบบแบตช์ได้หรือไม่
 
 ใช่ Aspose.Imaging สำหรับ .NET มีคุณสมบัติอันทรงพลังในการประมวลผลรูปภาพแบบแบตช์ ทำให้เหมาะกับงานอัตโนมัติและการจัดการรูปภาพต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

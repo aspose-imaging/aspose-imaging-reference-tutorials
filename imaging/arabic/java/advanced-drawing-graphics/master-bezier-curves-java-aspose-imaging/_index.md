@@ -76,10 +76,6 @@ url: /ar/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير لون منحنى بيزيير في جافا باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -274,10 +270,3 @@ image.save();
 - [Learn to Create Advanced Drawings with Aspose.Imaging for Java](/imaging/java/advanced-drawing-graphics/)
 - [Master Drawing Lines in Java with Aspose.Imaging&#58; A Step‑By‑Step Guide](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Create WMF Graphics in Java with Aspose.Imaging&#58; A Comprehensive Guide](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

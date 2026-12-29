@@ -14,12 +14,6 @@ weight: 13
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Penggambaran Garis di Aspose.Imaging untuk .NET
 
 Jika Anda ingin **membuat gambar aspose.imaging** dan menambahkan garis yang menakjubkan serta presisi dalam aplikasi .NET Anda, Aspose.Imaging untuk .NET adalah alat yang kuat yang dapat membantu Anda mencapainya. Dalam tutorial ini, kami akan memandu Anda melalui proses menggambar garis menggunakan Aspose.Imaging untuk .NET. Panduan langkah‑demi‑langkah ini akan mencakup semua hal mulai dari menyiapkan namespace yang diperlukan hingga membuat gambar indah dengan garis.
@@ -152,14 +146,6 @@ J: Ya, Anda dapat mencoba Aspose.Imaging untuk .NET dengan mengunduh percobaan g
 Menggambar garis dengan Aspose.Imaging untuk .NET adalah proses yang sederhana, seperti yang ditunjukkan dalam panduan langkah‑demi‑langkah ini. Dengan mengikuti langkah‑langkah tersebut, Anda dapat **membuat image aspose.imaging** objek, menggambar garis yang presisi, dan menyesuaikannya sesuai kebutuhan spesifik Anda.
 
 Jika Anda memiliki pertanyaan atau menghadapi tantangan, Anda dapat mencari bantuan di [forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

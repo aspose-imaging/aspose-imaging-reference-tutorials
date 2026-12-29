@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile Java Görüntü İşlemede Ustalaşma: Yükleme, Önbelleğe Alma ve Kırpma
 
 ## giriiş
@@ -193,11 +188,3 @@ Sonraki adımlar olarak, Aspose.Imaging'de bulunan yeniden boyutlandırma, renk 
 - **Destek:** [Aspose Görüntüleme Forumu](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java ile gelişmiş görüntü işleme yolculuğunuza çıkın ve uygulamalarınızda yeni potansiyellerin kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

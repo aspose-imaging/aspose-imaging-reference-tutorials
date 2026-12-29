@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek betöltésének és elforgatásának megvalósítása Aspose.Imaging segítségével Java-ban: Fejlesztői útmutató
 
 ## Bevezetés
@@ -196,11 +191,3 @@ Próbáld ki ezeket a technikákat a projektjeidben még ma, és tapasztald meg 
 - **Támogatás:** Csatlakozz a közösséghez, és kérj segítséget a témában [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezt az útmutatót követve hatékonyan beépítheted az Aspose.Imaging-et Java projektjeidbe, hogy könnyedén kezelhesd a képek betöltését és forgatását. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

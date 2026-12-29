@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách làm mờ hình ảnh bằng Aspose.Imaging cho .NET
 
 Làm mờ hình ảnh có thể tăng tính thẩm mỹ hoặc làm mờ thông tin nhạy cảm một cách hiệu quả—một yêu cầu chung trong các tác vụ xử lý hình ảnh. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng thư viện Aspose.Imaging cho .NET để áp dụng hiệu ứng làm mờ Gaussian.
@@ -154,11 +149,3 @@ Bạn đã học cách làm mờ hình ảnh bằng Aspose.Imaging cho .NET, ho�
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/imaging/net/)
 - **Giấy phép tạm thời**: [Nhận Giấy phép tạm thời của bạn](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

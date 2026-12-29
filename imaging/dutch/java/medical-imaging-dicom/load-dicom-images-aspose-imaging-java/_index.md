@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een DICOM-afbeelding laden met Aspose.Imaging Java: een complete handleiding
 
 ## Invoering
@@ -172,11 +167,3 @@ Bezoek de [Aspose-forums](https://forum.aspose.com/c/imaging/14) voor ondersteun
 - **Steun:** Voor hulp kunt u terecht op het ondersteuningsforum van de Aspose-community.
 
 Door deze handleiding te volgen, bent u goed toegerust om de mogelijkheden van Aspose.Imaging in uw Java-applicaties te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

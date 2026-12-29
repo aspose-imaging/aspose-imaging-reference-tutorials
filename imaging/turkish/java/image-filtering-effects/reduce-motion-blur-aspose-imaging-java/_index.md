@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak Görüntülerdeki Hareket Bulanıklığı Nasıl Azaltılır
 
 ## giriiş
@@ -240,11 +235,3 @@ Daha fazla araştırma ve destek için aşağıdaki kaynaklara bakın:
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/imaging/14)
 
 Bu kapsamlı kılavuz, Aspose.Imaging for Java kullanarak görüntülerinizdeki hareket bulanıklığını etkili bir şekilde azaltmanız için gereken bilgiyle sizi donatmalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

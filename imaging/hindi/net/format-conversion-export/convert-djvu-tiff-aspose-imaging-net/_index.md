@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके DjVu को TIFF में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -216,11 +211,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 इस गाइड का उद्देश्य आपको .NET के लिए Aspose.Imaging का उपयोग करके DjVu छवियों को प्रभावी ढंग से परिवर्तित करने के लिए आवश्यक ज्ञान और उपकरण प्रदान करना है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

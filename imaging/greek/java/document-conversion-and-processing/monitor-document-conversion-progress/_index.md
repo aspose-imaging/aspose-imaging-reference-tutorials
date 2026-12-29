@@ -10,12 +10,6 @@ url: /el/java/document-conversion-and-processing/monitor-document-conversion-pro
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παρακολούθηση Μετατροπής Εικόνας σε Java
 
 Σε αυτό το tutorial θα ανακαλύψετε **πώς να παρακολουθείτε τη μετατροπή εικόνας σε Java** με το Aspose.Imaging. Είτε χρειάζεστε **μετατροπή JPG σε PNG**, αλλαγή μορφής εικόνας, είτε απλώς θέλετε να παρακολουθείτε την πρόοδο φόρτωσης, θα σας καθοδηγήσουμε βήμα‑βήμα, θα εξηγήσουμε γιατί κάθε μέρος είναι σημαντικό και θα σας δείξουμε πώς να λαμβάνετε ανατροφοδότηση σε πραγματικό χρόνο ενώ η μετατροπή εκτελείται.
@@ -167,11 +161,3 @@ static void exportProgressCallback(ProgressEventHandlerInfo info) {
 **Συγγραφέας:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

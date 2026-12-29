@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo đồ họa WMF bằng Aspose.Imaging cho Java
 
 Bạn có muốn cải thiện các ứng dụng Java của mình bằng cách thêm khả năng đồ họa vector không? Cho dù là để tạo báo cáo, tạo hình ảnh động hay thiết kế hình minh họa tùy chỉnh, việc thành thạo việc tạo đồ họa Windows Metafile (WMF) có thể nâng cao đáng kể dự án của bạn. Hướng dẫn này sẽ hướng dẫn bạn triển khai đồ họa WMF bằng Aspose.Imaging for Java—một thư viện mạnh mẽ giúp đơn giản hóa các tác vụ xử lý hình ảnh.
@@ -298,11 +293,3 @@ Hãy thoải mái thử nghiệm và áp dụng những phương pháp này vào
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hãy thoải mái khám phá các tài nguyên này để học hỏi và hỗ trợ thêm. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

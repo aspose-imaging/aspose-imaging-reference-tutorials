@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的 DICOM 图像处理：使用 Aspose.Imaging 添加和管理 XMP 元数据
 
 在当今的数字医疗环境中，高效管理医学图像至关重要。当您需要添加自定义元数据以更好地管理数据时，处理医学数字成像和通信 (DICOM) 文件变得更加复杂。本教程将探讨如何使用 Aspose.Imaging for Java 加载、修改和保存 DICOM 图像。您将学习如何将 XMP 元数据无缝集成到您的 DICOM 工作流程中。
@@ -231,11 +226,3 @@ new File(outDir + "/output.dcm").delete();
 - [Aspose 支持论坛](https://forum.aspose.com/c/imaging/14)
 
 立即开始将这些强大的图像处理功能集成到您的 Java 应用程序中，并增强您处理 DICOM 图像的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

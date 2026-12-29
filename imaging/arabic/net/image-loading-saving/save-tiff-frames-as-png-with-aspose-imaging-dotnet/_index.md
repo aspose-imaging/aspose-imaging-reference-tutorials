@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حفظ إطارات TIFF بتنسيق PNG باستخدام Aspose.Imaging في .NET
 
 ## إتقان معالجة الصور في .NET: دليل خطوة بخطوة لحفظ إطارات TIFF كملفات PNG باستخدام Aspose.Imaging
@@ -183,11 +178,3 @@ foreach (var tiffFrame in multiImage.Frames)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/imaging/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

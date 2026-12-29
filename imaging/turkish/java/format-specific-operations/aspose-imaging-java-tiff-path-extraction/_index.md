@@ -76,10 +76,6 @@ url: /tr/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java ile TIFF'te Kesme Yolu Oluşturma
 
 Bu kapsamlı rehberde, TIFF dosyasında **kesme yolu nasıl oluşturulur** ve Aspose.Imaging for Java kullanarak mevcut yolların nasıl çıkarılacağını öğreneceksiniz. Sonunda, TIFF görüntülerini tamamen düzenlenebilir PSD dosyalarına dönüştürebilecek ve Photoshop ya da herhangi bir vektör‑bilgili editöre hazır hale getirebileceksiniz.
@@ -281,10 +277,3 @@ A: Karmaşık şekiller oluşturulduktan sonra manuel ayarlama gerektirebilir; A
 - [Aspose.Imaging for Java ile Görüntüyü PSD'ye Dönüştür – Adım‑Adım Kılavuz](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Aspose.Imaging Java ile TIFF'i GraphicsPath'e Dönüştürme](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Aspose.Imaging ile Java'da TIFF Görüntülerini Verimli Şekilde Yükleme ve Kaydetme](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

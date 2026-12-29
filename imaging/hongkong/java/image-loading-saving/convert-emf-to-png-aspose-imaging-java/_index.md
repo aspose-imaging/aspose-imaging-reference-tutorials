@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的影像轉換：使用 Aspose.Imaging 將 EMF 轉換為 PNG
 
 ## 介紹
@@ -189,11 +184,3 @@ byte[] outputBytes = outputStream.toByteArray();
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 立即使用 Aspose.Imaging 踏上掌握 Java 影像轉換的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

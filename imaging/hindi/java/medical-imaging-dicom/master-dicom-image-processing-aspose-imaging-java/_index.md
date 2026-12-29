@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ DICOM इमेज प्रोसेसिंग में महारत हासिल करना
 
 ## परिचय
@@ -281,11 +276,3 @@ A5: सत्यापित करें कि फ़ाइल पथ सह�
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/imaging/14)
 
 इस व्यापक गाइड के साथ, आप Aspose.Imaging Java का उपयोग करके DICOM इमेज प्रोसेसिंग कार्यों को संभालने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

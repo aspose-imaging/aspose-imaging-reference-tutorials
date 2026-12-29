@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java Kullanarak Görüntüleri Birleştirme: Adım Adım Eğitim
 
 ## giriiş
@@ -180,11 +175,3 @@ Uygulamaya başlamaya hazır mısınız? Görüntü işleme dünyasına güvenle
 - **Destek:** https://forum.aspose.com/c/görüntüleme/10
 
 Bugün Aspose.Imaging for Java'yı denemeye başlayın ve görüntü işlemede yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # शीर्षक: Aspose.Imaging Java का उपयोग करके विभिन्न संरेखण के साथ मास्टर ड्रॉइंग स्ट्रिंग्स
 
 ## परिचय
@@ -207,11 +202,3 @@ image.save();
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14) 
 
 Aspose.Imaging for Java के साथ अपनी समझ और क्षमताओं को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

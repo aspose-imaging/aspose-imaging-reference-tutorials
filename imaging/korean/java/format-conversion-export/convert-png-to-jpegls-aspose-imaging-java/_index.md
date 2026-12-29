@@ -13,11 +13,6 @@ url: /ko/java/format-conversion-export/convert-png-to-jpegls-aspose-imaging-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 제목: Aspose Imaging Java로 이미지 변환 마스터하기: PNG를 JPEG‑LS로 변환
 
 ## 소개
@@ -243,11 +238,3 @@ A: 예, IntelliJ IDEA, Eclipse, NetBeans 등 인기 있는 IDE에서 모두 작�
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

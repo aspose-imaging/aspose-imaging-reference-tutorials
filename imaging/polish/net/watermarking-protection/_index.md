@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące znakowania wodnego i ochrony obrazów .NET dla Aspose.Imaging
 
 Opanuj techniki ochrony obrazu dzięki naszym samouczkom dotyczącym znakowania wodnego Aspose.Imaging dla programistów .NET. Te przewodniki krok po kroku pokazują, jak dodawać znaki wodne tekstu i obrazu, wdrażać ukośne znaki wodne, tworzyć podpisy ochronne i stosować różne strategie znakowania wodnego. Każdy samouczek zawiera działające przykłady kodu C# dla typowych scenariuszy ochrony, pomagając w tworzeniu aplikacji, które mogą skutecznie zabezpieczać i markować zawartość obrazu, zachowując jednocześnie jakość wizualną.
@@ -36,11 +31,3 @@ Dowiedz się, jak chronić swoje obrazy za pomocą obróconych znaków wodnych z
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

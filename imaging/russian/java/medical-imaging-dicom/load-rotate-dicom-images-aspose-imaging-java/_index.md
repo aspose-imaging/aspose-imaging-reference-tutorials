@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить и повернуть изображение DICOM с помощью Aspose.Imaging для Java
 
 Добро пожаловать в это подробное руководство по использованию **Aspose.Imaging для Java** для эффективной загрузки, поворота и сохранения изображений DICOM. Независимо от того, являетесь ли вы новичком в медицинской визуализации или хотите улучшить свои существующие проекты, это руководство даст вам необходимые навыки для легкой манипуляции файлами DICOM.
@@ -187,11 +182,3 @@ A5: Еще раз проверьте свой код на наличие син�
 - **Поддерживать**: Обратитесь за помощью по [Форум Aspose](https://forum.aspose.com/c/imaging/14).
 
 Следуя этому руководству, вы теперь будете готовы уверенно обрабатывать повороты изображений DICOM в Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

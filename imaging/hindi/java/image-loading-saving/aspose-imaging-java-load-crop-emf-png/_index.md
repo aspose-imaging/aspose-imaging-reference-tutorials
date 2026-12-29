@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ इमेज मैनिपुलेशन में महारत हासिल करना: EMF लोड करना, क्रॉप करना और PNG में बदलना
 
 ## परिचय
@@ -212,11 +207,3 @@ Aspose.Imaging के साथ काम करते समय, इन सु�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/imaging/14)
 
 आज ही अपनी छवि प्रसंस्करण क्षमताओं को उन्नत करने के लिए Aspose.Imaging Java की शक्ति को अपनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

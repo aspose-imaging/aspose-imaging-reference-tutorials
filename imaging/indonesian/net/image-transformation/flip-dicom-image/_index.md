@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membalik Gambar DICOM dengan Aspose.Imaging untuk .NET
 
 ## Perkenalan
@@ -107,11 +101,3 @@ A4: Ya, Anda bisa mendapatkan versi uji coba gratis Aspose.Imaging untuk .NET da
 
 ### Q5: Fitur manipulasi gambar apa lagi yang ditawarkan Aspose.Imaging untuk .NET?
 A5: Aspose.Imaging untuk .NET menyediakan berbagai fitur, termasuk mengubah ukuran, memotong, memfilter, dan banyak lagi. Anda dapat menjelajahi kemampuan lengkap pustaka dalam dokumentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

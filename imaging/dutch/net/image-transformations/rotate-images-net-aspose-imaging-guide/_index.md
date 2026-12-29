@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen roteren in .NET met Aspose.Imaging: een uitgebreide handleiding
 
 ## Invoering
@@ -159,11 +154,3 @@ Voor meer informatie en hulp:
 - **Steun**: Bezoek de [Aspose Forum](https://forum.aspose.com/c/imaging/14) voor hulp en discussies in de community.
 
 Door deze technieken onder de knie te krijgen, bent u goed toegerust om een breed scala aan beeldverwerkingstaken vol vertrouwen uit te voeren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

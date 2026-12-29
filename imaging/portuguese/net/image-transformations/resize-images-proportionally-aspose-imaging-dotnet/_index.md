@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como redimensionar imagens proporcionalmente usando Aspose.Imaging para .NET
 ## Introdução
 Redimensionar imagens mantendo suas proporções originais é crucial em diversas aplicações, como otimização para web, criação de miniaturas ou preparação para impressão. Com o Aspose.Imaging para .NET, você pode obter redimensionamento proporcional de imagens sem esforço, garantindo que seus visuais permaneçam nítidos e profissionais.
@@ -129,11 +124,3 @@ Pronto para experimentar? Implemente esta solução no seu próximo projeto!
 - [Teste grátis](https://releases.aspose.com/imaging/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

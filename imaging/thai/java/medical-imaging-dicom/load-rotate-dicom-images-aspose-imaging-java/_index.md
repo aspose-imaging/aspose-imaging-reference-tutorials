@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและหมุนภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ Java
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการใช้งาน **Aspose.Imaging สำหรับ Java** เพื่อโหลด หมุน และบันทึกภาพ DICOM อย่างมีประสิทธิภาพ ไม่ว่าคุณจะเพิ่งเริ่มใช้งานระบบถ่ายภาพทางการแพทย์หรือกำลังมองหาวิธีปรับปรุงโครงการที่มีอยู่ บทช่วยสอนนี้จะช่วยให้คุณมีทักษะที่จำเป็นในการจัดการไฟล์ DICOM ได้อย่างง่ายดาย
@@ -187,11 +182,3 @@ A5: ตรวจสอบโค้ดของคุณอีกครั้ง�
 - **สนับสนุน**:ขอความช่วยเหลือเรื่อง [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมรับมือกับการหมุนภาพ DICOM ใน Java ได้อย่างมั่นใจ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

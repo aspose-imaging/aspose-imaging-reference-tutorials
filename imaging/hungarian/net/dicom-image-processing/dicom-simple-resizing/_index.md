@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képek átméretezése az Aspose.Imaging for .NET segítségével
 
 Az orvosi képalkotás folyamatosan fejlődő területén kiemelkedő fontosságú a DICOM (Digital Imaging and Communications in Medicine) fájlok kezelésének rugalmassága és pontossága. Az Aspose.Imaging for .NET egy hatékony megoldás, amely átfogó eszközkészletet kínál az orvosi képekkel való munkához. Ebben az oktatóanyagban a DICOM képek átméretezésének egyszerű folyamatát fogjuk megvizsgálni az Aspose.Imaging for .NET segítségével. 
@@ -122,11 +116,3 @@ V3: Nem, miután átméretezett egy DICOM képet az Aspose.Imaging segítségév
 ### 5. kérdés: Hol találok további Aspose.Imaging for .NET oktatóanyagokat?
 
 A5: Felfedezheted a   [Aspose.Imaging .NET dokumentációhoz](https://reference.aspose.com/imaging/net/) széleskörű oktatóanyagokért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come regolare la gamma nelle immagini DICOM utilizzando Aspose.Imaging .NET
 
 ## Introduzione
@@ -141,11 +136,3 @@ Per ampliare ulteriormente le tue conoscenze, esplora altre funzionalità offert
 - **Supporto**: [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Buona programmazione e buon divertimento nel migliorare le vostre immagini DICOM con Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

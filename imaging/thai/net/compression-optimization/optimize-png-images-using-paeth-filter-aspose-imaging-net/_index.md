@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพรูปภาพ PNG โดยใช้ตัวกรอง Paeth กับ Aspose.Imaging
 ## วิธีเพิ่มประสิทธิภาพรูปภาพ PNG โดยใช้ตัวกรอง Paeth กับ Aspose.Imaging .NET
 ### การแนะนำ
@@ -135,11 +130,3 @@ png.Save("YOUR_OUTPUT_DIRECTORY/ApplyFilterMethod_out.png", options);
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/imaging/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

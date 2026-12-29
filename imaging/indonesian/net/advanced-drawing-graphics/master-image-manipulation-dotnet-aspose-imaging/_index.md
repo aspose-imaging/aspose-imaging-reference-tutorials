@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar di .NET dengan Aspose.Imaging untuk Grafik Tingkat Lanjut
 
 ## Perkenalan
@@ -152,11 +147,3 @@ Siap untuk mulai menerapkan? Pelajari Aspose.Imaging dan maksimalkan potensinya!
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Selamat membuat kode dengan Aspose.Imaging untuk .NET! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

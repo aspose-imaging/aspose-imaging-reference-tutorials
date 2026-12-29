@@ -20,11 +20,6 @@ Be careful to keep markdown syntax.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 缓存图像并将图像转换为灰度
 
 ## Introduction
@@ -188,11 +183,3 @@ A: 定期访问 [Aspose.Imaging releases page](https://releases.aspose.com/imagi
 **Last Updated:** 2026-03-15  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

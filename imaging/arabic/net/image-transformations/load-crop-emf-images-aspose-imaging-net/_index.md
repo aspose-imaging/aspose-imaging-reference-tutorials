@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل صور EMF وقصها باستخدام Aspose.Imaging لـ .NET: دليل شامل
 
 ## مقدمة
@@ -189,11 +184,3 @@ using (FileStream outputStream = new FileStream(outputDir + "/CroppingEMFImage_o
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 صُمم هذا الدليل الشامل لتزويدك بالمعرفة والمهارات اللازمة لدمج قدرات معالجة صور EMF في تطبيقات .NET بفعالية. مع Aspose.Imaging، وسّع مجموعة أدوات التطوير لديك وحسّن أداء مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

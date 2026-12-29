@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Imaging'de XMP Etiketlerinin Depolanması Desteği
 
 Aspose.Imaging for .NET, .NET ortamında çeşitli görüntü biçimleriyle çalışmanıza olanak tanıyan güçlü bir kütüphanedir. Bu eğitimde, Aspose.Imaging for .NET'te XMP (Genişletilebilir Meta Veri Platformu) etiketlerinin depolanmasını nasıl destekleyeceğinizi inceleyeceğiz. XMP etiketleri, dijital varlıklarınızı düzenlemenizi ve yönetmenizi kolaylaştırarak görüntülere meta veri bilgisi eklemek için olmazsa olmazdır. Bunu nasıl başaracağınızı anlamanıza yardımcı olmak için süreci birden fazla adıma ayıracağız.
@@ -122,12 +116,3 @@ A4: Ziyaret edebilirsiniz [Aspose.Imaging for .NET forumu](https://forum.aspose.
 ### S5: Aspose.Imaging for .NET için geçici lisansı nasıl alabilirim?
 
 A5: Aspose.Imaging for .NET için geçici bir lisans almak için şu adresi ziyaret edebilirsiniz: [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,11 +77,6 @@ url: /ko/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용하여 JPEG 만들기
 
 ## 소개
@@ -246,17 +241,8 @@ A: 물론입니다. `ExifData` 클래스를 통해 카메라 모델, GPS 좌표,
 **테스트 환경:** Aspose.Imaging 24.10 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Efficient JPEG Processing in Java with Aspose.Imaging: Load, Save, and Optimize](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Complete Java Image Processing Guide with Aspose.Imaging for Java](/imaging/java/)
 - [Master Image Manipulation in Java with Aspose.Imaging: A Detailed Guide](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

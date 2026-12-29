@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para exportar imagens usando Aspose.Imaging .NET
 
 ## Introdução
@@ -208,11 +203,3 @@ R4: Com certeza! Você pode processar vários arquivos com eficiência usando t�
 
 **P5: Como posso solucionar problemas comuns com o Aspose.Imaging?**
 A5: Verifique o [fórum de suporte](https://forum.aspose.com/c/imaging/14) para soluções de problemas comuns e consultar a extensa [documentação](https://reference.aspose.com/imaging/net/) para orientação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

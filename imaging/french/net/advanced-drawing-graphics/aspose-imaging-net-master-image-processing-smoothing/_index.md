@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images dans .NET avec Aspose.Imaging : chargement et application du lissage
 
 À l'ère du numérique, la gestion efficace de divers formats d'images est essentielle pour les développeurs de secteurs tels que le graphisme, l'édition et le développement logiciel. Ce tutoriel montre comment charger différents types d'images et appliquer des techniques de lissage avec Aspose.Imaging pour .NET.
@@ -172,11 +167,3 @@ En maîtrisant ces techniques, vous pouvez considérablement optimiser vos flux 
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide, vous serez bien équipé pour exploiter la puissance d'Aspose.Imaging pour .NET dans vos tâches de traitement d'images. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

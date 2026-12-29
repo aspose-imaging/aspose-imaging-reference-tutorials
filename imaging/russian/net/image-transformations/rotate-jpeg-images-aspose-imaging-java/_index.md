@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Поворот изображений JPEG с помощью Aspose.Imaging в Java: пошаговое руководство
 
 ## Введение
@@ -177,11 +172,3 @@ public class ImageRotator {
 - **Загрузить Aspose.Imaging**: [Страница релизов](https://releases.aspose.com/imaging/net/)
 - **Варианты приобретения лицензий**: [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: Ознакомьтесь с вариантами пробной версии на сайте [Раздел загрузок](https://releases.aspose.com/imaging/net/) или получить временную лицензию через [Форма запроса лицензии](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

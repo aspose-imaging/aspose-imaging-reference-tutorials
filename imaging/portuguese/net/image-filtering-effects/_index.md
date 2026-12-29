@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de efeitos e filtragem de imagens .NET para Aspose.Imaging
 
 Aprenda a aplicar efeitos de imagem profissionais com nossos tutoriais de filtragem .NET do Aspose.Imaging. Estes guias detalhados demonstram como implementar vários tipos de filtros, aplicar efeitos de desfoque e nitidez, reduzir ruído com filtros Wiener e Gaussiano e criar algoritmos personalizados de aprimoramento de imagem. Cada tutorial inclui exemplos práticos de código C# que mostram como criar imagens visualmente impressionantes com recursos avançados de filtragem que aprimoram seus aplicativos de processamento de imagens .NET.
@@ -45,11 +40,3 @@ Aprenda a aplicar a binarização de limiar Otsu a imagens DICOM usando o Aspose
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

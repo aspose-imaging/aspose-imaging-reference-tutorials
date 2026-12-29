@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การครอบตัดรูปภาพใน .NET ด้วย Aspose.Imaging
 
 ## การแนะนำ
@@ -151,11 +146,3 @@ A5: งานต่างๆ ได้แก่ การปรับขนา�
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้งานผ่าน [ที่นี่](https://releases-aspose.com/imaging/net/).
 - **ใบอนุญาตชั่วคราว:** ขอการทดสอบขยายเวลาด้วย [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมฟอรั่มชุมชนได้ที่ [การสนับสนุน Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

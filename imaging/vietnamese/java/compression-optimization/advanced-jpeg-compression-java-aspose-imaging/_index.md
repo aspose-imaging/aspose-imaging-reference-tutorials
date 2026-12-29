@@ -14,11 +14,6 @@ url: /vi/java/compression-optimization/advanced-jpeg-compression-java-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ nén JPEG nâng cao trong Java với Aspose.Imaging
 
 ## Giới thiệu
@@ -220,11 +215,3 @@ Các kỹ thuật nén JPEG nâng cao có thể được áp dụng trong nhiề
 **Cập nhật lần cuối:** 2026-03-15  
 **Kiểm tra với:** Aspose.Imaging 25.5 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /ar/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم إطارات TIFF متعددة الصفحات باستخدام Aspose.Imaging للـ Java
 
 ## مقدمة
@@ -124,11 +118,3 @@ Aspose.Imaging للـ Java يجعل من السهل **تقسيم ملفات TIFF
 **آخر تحديث:** 2026-01-04  
 **تم الاختبار باستخدام:** Aspose.Imaging للـ Java 24.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

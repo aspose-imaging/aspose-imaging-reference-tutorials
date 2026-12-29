@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握影像處理：使用 Aspose.Imaging Java 旋轉和添加浮水印
 
 ## 介紹
@@ -261,11 +256,3 @@ A5：考慮以較小的區塊處理大影像，利用 Aspose.Imaging 的選項�
 - **支援論壇：** [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14)
 
 我們希望本教學能幫助您掌握使用 Aspose.Imaging for Java 增強影像處理任務的技能。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

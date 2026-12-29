@@ -8,12 +8,6 @@ url: /ja/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET でのライン描画マスター
 
 .NET アプリケーションで **create image aspose.imaging** を作成し、鮮やかで正確なラインを追加したい場合、Aspose.Imaging for .NET は強力なツールです。このチュートリアルでは、Aspose.Imaging for .NET を使用したライン描画の手順をご紹介します。必要な名前空間の設定から、ライン付きの美しい画像の作成まで、ステップバイステップで解説します。
@@ -146,14 +140,6 @@ A: はい、[こちら](https://releases.aspose.com/) から無料トライア�
 Aspose.Imaging for .NET を使用したライン描画は、このステップバイステップ ガイドに示した通りシンプルです。手順に従うことで **create image aspose.imaging** オブジェクトを作成し、正確なラインを描画し、要件に合わせてカスタマイズできます。
 
 質問や課題がある場合は、[Aspose.Imaging フォーラム](https://forum.aspose.com/) でサポートを受けられます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

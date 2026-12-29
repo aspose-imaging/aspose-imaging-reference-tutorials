@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τη συμπίεση αρχείων SVG χρησιμοποιώντας το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -214,11 +209,3 @@ image.save("YOUR_OUTPUT_DIRECTORY" + "/Sample.svgz", svgOptions);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Χρησιμοποιώντας αυτούς τους πόρους, μπορείτε να εξερευνήσετε περαιτέρω τις δυνατότητες του Aspose.Imaging και να βελτιώσετε τις εφαρμογές Java σας με ισχυρές λειτουργίες επεξεργασίας εικόνας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

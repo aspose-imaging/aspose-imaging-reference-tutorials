@@ -10,12 +10,6 @@ url: /de/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Bogen mit Aspose.Imaging für .NET zeichnet
 
 In der Welt der Bildverarbeitung ist **wie man einen Bogen zeichnet** eine gängige Aufgabe, die jeder Grafik visuelle Akzente verleihen kann. Mit Aspose.Imaging für .NET können Sie BMP‑Bilder erzeugen, die Bildgröße festlegen und in nur wenigen Zeilen C# einen Bogen mit einem Stift zeichnen. Am Ende dieses Tutorials wissen Sie genau, wie man einen Bogen zeichnet, den Grafik‑Hintergrund setzt und die resultierende BMP‑Datei mühelos speichert.
@@ -153,11 +147,3 @@ A5: Sie können das Aspose.Imaging‑Forum für Unterstützung und Diskussionen 
 **Zuletzt aktualisiert:** 2026-02-09  
 **Getestet mit:** Aspose.Imaging 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

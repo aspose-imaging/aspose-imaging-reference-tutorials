@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Rita ellipser med prickade och kontinuerliga konturer
 
 ## Introduktion
@@ -209,11 +204,3 @@ Genom att följa den här guiden har du lärt dig hur du ritar ellipser med båd
 - **Stöd**: https://forum.aspose.com/c/imaging/14
 
 Vi hoppas att du tyckte att den här handledningen var hjälpsam. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ مرشح Motion Wiener باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -180,11 +175,3 @@ System.out.println("Output Directory: " + outputDir);
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 يجب أن يمكّنك هذا الدليل الشامل من تطبيق Motion Wiener Filter بشكل فعال، مما يعزز مشروعات معالجة الصور المستندة إلى Java باستخدام Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

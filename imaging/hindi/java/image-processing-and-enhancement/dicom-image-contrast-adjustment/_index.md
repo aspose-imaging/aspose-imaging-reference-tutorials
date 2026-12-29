@@ -10,12 +10,6 @@ url: /hi/java/image-processing-and-enhancement/dicom-image-contrast-adjustment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावासाठी Aspose.Imaging सह DICOM इमेजेस में कंट्रास्ट कैसे समायोजित करें
 
 आधुनिक मेडिकल इमेजिंग में, **कंट्रास्ट कैसे समायोजित करें** यह स्पष्ट निदान और छूटे हुए विवरण के बीच अंतर बना सकता है। यह ट्यूटोरियल आपको Aspose.Imaging for Java का उपयोग करके DICOM फ़ाइलों में कंट्रास्ट समायोजित करने के सटीक चरण दिखाता है, और यह भी बताता है कि इन DICOM इमेजेस को आसान व्यूइंग या आगे की प्रोसेसिंग के लिए BMP में कैसे बदलें। अंत तक, आपके पास एक तैयार‑कोड स्निपेट होगा जिसे आप किसी भी Java प्रोजेक्ट में डाल सकते हैं।
@@ -132,11 +126,3 @@ Aspose.Imaging for Java लो‑लेवल DICOM हैंडलिंग क
 **अंतिम अपडेट:** 2026-01-12  
 **परीक्षित संस्करण:** Aspose.Imaging for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

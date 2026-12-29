@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la transparencia de las imágenes: Implementando Aspose.Imaging Java para mostrar la opacidad de los archivos PNG
 
 ## Introducción
@@ -180,11 +175,3 @@ Has aprendido a usar Aspose.Imaging para Java para cargar y mostrar eficazmente 
 - **Apoyo**:Únase a las discusiones y haga preguntas en el [Foro de Aspose](https://forum.aspose.com/c/imaging/14).
 
 Con esta guía completa, ya estás listo para dominar la transparencia de imágenes en Java con Aspose.Imaging. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

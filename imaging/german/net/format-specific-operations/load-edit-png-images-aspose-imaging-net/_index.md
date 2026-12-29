@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Laden und Bearbeiten von PNG-Bildern mit Aspose.Imaging .NET: Eine umfassende Anleitung
 
 Willkommen zu diesem ausführlichen Tutorial zur Nutzung **Aspose.Imaging für .NET** PNG-Bilder effizient laden und bearbeiten. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst in die Softwareentwicklung einsteigen – die Beherrschung von Bildbearbeitungstechniken kann Ihre Projekte deutlich verbessern. Diese Anleitung führt Sie durch den Zugriff auf Pixeldaten bestehender PNG-Bilder und die Erstellung neuer Bilder mit spezifischen Auflösungseinstellungen.
@@ -151,11 +146,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Imaging für .NET Pixeldaten in PNG-Da
 - [Kostenlose Testversion](https://releases.aspose.com/imaging/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Community-Support-Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

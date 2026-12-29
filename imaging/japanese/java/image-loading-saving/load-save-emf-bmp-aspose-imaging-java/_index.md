@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # チュートリアル: Aspose.Imaging Java を使用して EMF ファイルを BMP として読み込み、保存する方法
 
 ## 導入
@@ -175,11 +170,3 @@ A: 常にさまざまなファイル サイズでテストし、例外を適切�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このチュートリアルに従うことで、EMFファイルを効率的に処理し、JavaプロジェクトでAspose.Imagingの強力な機能を活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lijn- en vormtekenen implementeren in Java met Aspose.Imaging
 
 ## Invoering
@@ -244,11 +239,3 @@ Je hebt geleerd hoe je de Aspose.Imaging-bibliotheek kunt gebruiken om lijnen, v
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Nu je een uitgebreide handleiding hebt voor het implementeren van tekenfuncties met Aspose.Imaging voor Java, kun je beginnen met experimenteren en deze technieken integreren in je projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

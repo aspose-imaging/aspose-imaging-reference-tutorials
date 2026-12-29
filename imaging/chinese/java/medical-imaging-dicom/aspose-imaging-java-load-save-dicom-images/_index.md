@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：加载和保存 DICOM 图像
 
 ## 介绍
@@ -184,11 +179,3 @@ Aspose.Imaging for Java 提供多种解决方案。以下是一些实际使用�
 - **支持论坛：** [Aspose 社区](https://forum.aspose.com/c/imaging/14)
 
 本指南内容全面，助您掌握使用 Aspose.Imaging 在 Java 应用程序中高效管理 DICOM 图像所需的技能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

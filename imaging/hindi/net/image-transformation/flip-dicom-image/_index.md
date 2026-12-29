@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM छवियों को फ़्लिप करें
 
 ## परिचय
@@ -107,11 +101,3 @@ A4: हाँ, आप .NET के लिए Aspose.Imaging का निःश�
 
 ### प्रश्न 5: Aspose.Imaging for .NET में अन्य कौन सी छवि हेरफेर सुविधाएँ उपलब्ध हैं?
 A5: Aspose.Imaging for .NET कई तरह की सुविधाएँ प्रदान करता है, जिसमें आकार बदलना, क्रॉप करना, फ़िल्टर करना और बहुत कुछ शामिल है। आप दस्तावेज़ में लाइब्रेरी की पूरी क्षमताएँ देख सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

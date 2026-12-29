@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF RGB képek konvertálása CMYK-vé az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -143,11 +138,3 @@ Megtanultad, hogyan konvertálhatsz TIFF RGB képeket CMYK formátumba az Aspose
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével elsajátíthatod a kép színtér-konverzióját az Aspose.Imaging for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

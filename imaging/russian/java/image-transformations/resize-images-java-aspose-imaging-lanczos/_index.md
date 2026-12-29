@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить размер изображений в Java с помощью Aspose.Imaging и метода Ланцоша
 
 ## Введение
@@ -190,11 +185,3 @@ image.save(outDir);
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Начните уверенно свой путь в обработке изображений, используя Aspose.Imaging для Java и мощный метод повторной выборки Ланцоша!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

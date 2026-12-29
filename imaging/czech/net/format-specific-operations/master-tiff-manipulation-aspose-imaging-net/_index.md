@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky TIFF pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -171,11 +166,3 @@ Prozkoumejte další funkce Aspose.Imaging nebo integrujte tyto možnosti do sv�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Tento tutoriál vás vybavil nástroji pro efektivní manipulaci s obrázky TIFF pomocí knihovny Aspose.Imaging .NET. Začněte tyto techniky implementovat ve svých projektech a prozkoumejte další možnosti, které tato výkonná knihovna nabízí!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

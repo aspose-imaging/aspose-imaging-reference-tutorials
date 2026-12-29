@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra hantering av bildmetadata med Aspose.Imaging .NET för DICOM-filer
 
 ## Introduktion
@@ -198,11 +193,3 @@ Nästa steg inkluderar att integrera dessa lösningar i större projekt eller ut
 - **Stöd:** [Gemenskapsforum](https://forum.aspose.com/c/imaging/14)
 
 Vi hoppas att den här guiden ger dig möjlighet att hantera bildmetadata med tillförsikt med Aspose.Imaging för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,12 +43,6 @@ schemas:
     answer: Yes – the library is cross‑platform.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Image Processing Tutorial: Understanding RGB Color System
 
 In today’s fast‑evolving software landscape, **Java image processing tutorial** guides are essential for developers who need to manipulate visuals programmatically. Whether you’re building a web service that resizes user uploads, a mobile app that applies filters, or a desktop utility that converts legacy formats, mastering image handling with Aspose.Imaging for Java gives you a reliable, high‑performance foundation. In this guide we’ll walk through the prerequisites, import the required packages, and walk you through a real‑world example that converts a TIFF image to a CMYK version.
@@ -155,12 +149,3 @@ A5: Temporary licenses are meant for evaluation purposes and may have some restr
 - [Master Image Processing in Java with Aspose.Imaging: Loading and Dithering Techniques](/imaging/java/getting-started/aspose-imaging-java-image-processing/)
 - [Java Image Color Management: Master ICC Profiles with Aspose.Imaging](/imaging/java/color-brightness-adjustments/aspose-imaging-java-image-color-management/)
 - [Grayscale Image Conversion in Java with Aspose.Imaging: A Comprehensive Guide](/imaging/java/color-brightness-adjustments/convert-images-grayscale-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,12 +8,6 @@ url: /pt/net/compression-optimization/
 weight: 13
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Image Compression and Optimization Tutorials for Aspose.Imaging
 
 Otimizar imagens é essencial para páginas da web de carregamento rápido, redução de custos de armazenamento e experiências de usuário mais fluidas. Neste hub você **criará paletas GIF personalizadas**, explorará métodos de compressão sem perdas e com perdas, e descobrirá truques para melhorar o desempenho em uma ampla variedade de formatos — tudo usando a poderosa biblioteca Aspose.Imaging para .NET.
@@ -62,11 +56,3 @@ Uma paleta GIF é o conjunto limitado de cores (máx 256) que uma imagem GIF p
 - [Fórum do Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Suporte Gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji obrazami w Javie z Aspose.Imaging: ładowanie i zapisywanie ramek TIFF jako JPEG
 
 ### Wstęp
@@ -255,11 +250,3 @@ Odkryj więcej funkcji Aspose.Imaging, zagłębiając się w jego [dokumentacja]
 - **Pobierać:** Pobierz najnowszą wersję z [Aspose.Imaging publikuje](https://releases.aspose.com/imaging/java/).
 - **Zakup i wersja próbna:** Uzyskaj dostęp do opcji zakupu lub rozpocznij bezpłatny okres próbny na stronie [Strona zakupu Aspose](https://purchase.aspose.com/buy) I [Bezpłatna wersja próbna](https://releases.aspose.com/imaging/java/).
 - **Wsparcie:** W przypadku pytań odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

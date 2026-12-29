@@ -68,11 +68,6 @@ url: /zh/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-convers
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Imaging 将 PNG 压缩为 JPEG
 
 ## 介绍
@@ -272,17 +267,8 @@ Aspose.Imaging 以流式方式处理图像，因此可以在不将整个文件�
 **测试环境：** Aspose.Imaging 25.5 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Imaging for Java 高效处理 PNG 图像 - 步骤指南](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
 - [在 Java 中使用 Aspose.Imaging 高效处理 JPEG：加载、保存和优化](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [使用 Aspose.Imaging 在 Java 中高效图像转换：完整指南](/imaging/java/format-conversion-export/mastering-image-conversion-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

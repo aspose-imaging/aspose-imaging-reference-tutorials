@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging Java: Jak otworzyć obraz za pomocą strumienia
 
 ## Wstęp
@@ -161,11 +156,3 @@ W tym samouczku przyjrzeliśmy się, jak otwierać i przetwarzać obrazy za pomo
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ten kompleksowy przewodnik pomoże Ci skutecznie wdrożyć i wykorzystać pakiet Aspose.Imaging Java do przetwarzania obrazów w oparciu o strumień, zwiększając wydajność i możliwości Twoich aplikacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

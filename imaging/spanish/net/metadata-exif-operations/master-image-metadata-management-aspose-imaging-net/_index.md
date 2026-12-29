@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de metadatos de imágenes con Aspose.Imaging .NET para archivos DICOM
 
 ## Introducción
@@ -198,11 +193,3 @@ Los próximos pasos incluyen integrar estas soluciones en proyectos más grandes
 - **Apoyo:** [Foro de la comunidad](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que esta guía te ayude a gestionar metadatos de imágenes con confianza usando Aspose.Imaging para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพการประมวลผลภาพด้วย Aspose.Imaging สำหรับ .NET: การตั้งค่าแคชและจานสี GIF แบบกำหนดเอง
 
 ## การแนะนำ
@@ -195,11 +190,3 @@ using (RasterImage gifImage = (RasterImage)Image.Create(gifOptions, 100, 100))
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญ Aspose.Imaging .NET วันนี้ และปลดล็อคความเป็นไปได้ใหม่ๆ ในการประมวลผลภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

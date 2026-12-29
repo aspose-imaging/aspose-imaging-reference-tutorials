@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và vẽ hình ảnh Raster lên SVG Canvas bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tải và vẽ hìn
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có đủ khả năng để tích hợp hình ảnh raster vào canvas SVG bằng Aspose.Imaging for Java. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

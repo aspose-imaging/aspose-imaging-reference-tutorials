@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET onder de knie krijgen voor effectieve beeldverwerking: laden, filteren en opslaan
 
 ## Invoering
@@ -167,11 +162,3 @@ Je hebt nu geleerd hoe je afbeeldingen kunt laden, filteren en opslaan met Aspos
 - **Aankooplicentie**: Directe aankooplink beschikbaar op [Aspose's aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: Beschikbaar bij de [Releases-pagina](https://releases.aspose.com/imaging/net/) En [Sectie Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: Voor vragen kunt u terecht op [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

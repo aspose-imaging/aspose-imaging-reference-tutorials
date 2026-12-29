@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG kép betöltése és konvertálása az Aspose.Imaging .NET használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Készen állsz kipróbálni? Töltsd le és teszteld a megoldást a projektjeidb
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Böngészd át ezeket az anyagokat részletesebb információkért és támogatásért. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

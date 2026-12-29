@@ -7,11 +7,6 @@ url: /hu/java/medical-imaging-dicom/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java orvosi képalkotás és DICOM feldolgozási oktatóanyagok az Aspose.Imaging számára
 
 Ha Java-ban egészségügyi alkalmazást építesz, és szükséged van a **adjust dicom brightness java** funkcióra, jó helyen jársz. Ebben a központban összegyűjtöttük az összes lépésről‑lépésre útmutatót, amelyek pontosan megmutatják, hogyan manipulálhatod a DICOM képeket az Aspose.Imaging segítségével, az egyszerű fényerő finomhangolástól a fejlett tömörítésig és metaadat‑kezelésig. Akár diagnosztikai képeket javítasz, adatokat készítesz AI modellekhez, vagy csak a PACS munkafolyamatodat tartod zökkenőmentesen, ezek az oktatóanyagok megadják a szükséges kódot, és elmagyarázzák az egyes műveletek mögötti okokat.
@@ -93,11 +88,3 @@ A: Igen. Az Aspose.Imaging automatikusan kitömöríti, alkalmazza a fényerő v
 **Utolsó frissítés:** 2026-01-24  
 **Tesztelt verzió:** Aspose.Imaging for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java를 사용하여 이미지의 루트 속성 동기화
 
 이미지 처리 및 조작 분야에서 Aspose.Imaging for Java는 개발자에게 다양한 이미지 형식을 손쉽게 다룰 수 있는 강력한 툴킷입니다. 이 툴킷의 핵심 기능 중 하나는 이미지의 루트 속성을 동기화하는 것입니다. 이 포괄적인 가이드에서는 Aspose.Imaging for Java를 사용하여 루트 속성을 동기화하는 복잡한 과정을 살펴보겠습니다.
@@ -98,11 +92,3 @@ A4: 문서에 접근할 수 있습니다 [여기](https://reference.aspose.com/i
 ### 질문 5: Java용 Aspose.Imaging에 대한 지원은 어떻게 받을 수 있나요?
 
 A5: 도움이나 질문이 있으시면 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ar/java/image-conversion-and-optimization/convert-raster-images-to-scalabl
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الرسوم النقطية إلى SVG باستخدام Aspose.Imaging للـ Java
 
 إذا كنت بحاجة إلى **convert raster to svg** بسرعة وبشكل موثوق في بيئة Java، فقد وصلت إلى المكان الصحيح. في هذا الدرس سنستعرض العملية بالكامل—بدءًا من إعداد مشروعك، تحميل ملفات الرسوم النقطية، وأخيرًا حفظ كل صورة كمتجه SVG. في النهاية ستتمكن من **save image as svg** مع الحفاظ على الجودة الأصلية، مما يجعل رسوماتك قابلة للتوسع لأي حجم شاشة أو دقة طباعة.
@@ -143,11 +137,3 @@ for (String path : paths)
 **آخر تحديث:** 2025-12-30  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

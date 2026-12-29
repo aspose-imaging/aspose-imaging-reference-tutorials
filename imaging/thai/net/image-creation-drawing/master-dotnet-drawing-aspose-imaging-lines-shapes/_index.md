@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การวาดภาพใน .NET ด้วย Aspose.Imaging: เส้นและรูปทรง
 
 ## การแนะนำ
@@ -258,11 +253,3 @@ using (EmfImage image = graphics.EndRecording())
 - สำรวจคุณลักษณะทั้งหมดที่นำเสนอโดย Aspose.Imaging
 - พิจารณาการรวมความสามารถในการวาดภาพเหล่านี้เข้ากับโครงการที่มีอยู่ของคุณ
 - แบ่งปันสิ่งที่คุณสร้างสรรค์หรือขอคำติชมจากชุมชนนักพัฒนาเพื่อพัฒนาทักษะของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

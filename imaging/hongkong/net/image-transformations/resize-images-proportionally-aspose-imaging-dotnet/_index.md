@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 按比例調整圖片大小
 ## 介紹
 在各種應用中，例如網頁最佳化、縮圖建立或列印準備，在調整影像大小的同時保持其原始比例至關重要。使用 Aspose.Imaging for .NET，您可以輕鬆實現按比例調整圖像大小，確保您的視覺效果保持清晰和專業。
@@ -129,11 +124,3 @@ image.Save("YOUR_OUTPUT_DIRECTORY/SimpleResizeImageProportionally_out.png");
 - [免費試用](https://releases.aspose.com/imaging/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

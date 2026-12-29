@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 旋轉 DICOM 映像：開發人員指南
 
 ## 介紹
@@ -148,11 +143,3 @@ Aspose.Imaging 與 .NET Standard 相容，使其可在各種 .NET 版本中使�
 - **下載：** 從以下位置取得 Aspose.Imaging 的最新版本 [發布頁面](https://releases。aspose.com/imaging/net/).
 - **購買和授權：** 有關購買選項的更多詳細信息，請訪問 [購買](https://purchase.aspose.com/buy) 和 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支持：** 如有任何疑問或問題，請訪問 [Aspose 論壇](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

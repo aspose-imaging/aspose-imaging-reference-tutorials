@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java kullanarak bir ICO Görüntüsü Nasıl Yüklenir ve TIFF Olarak Kaydedilir
 
 ## giriiş
@@ -184,11 +179,3 @@ Denemeye hazır mısınız? Bugün öğrendiklerinizi uygulayın ve sonuçları 
 - [Destek ve Topluluk Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek artık Aspose.Imaging Java'yı kullanarak görüntü formatı dönüşümlerini verimli bir şekilde yönetebilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

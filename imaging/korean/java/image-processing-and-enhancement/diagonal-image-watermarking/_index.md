@@ -9,12 +9,6 @@ url: /ko/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워터마크 추가 방법 – 대각선 이미지 워터마크 (Java)
 
 스타일리시한 대각선 방향으로 사진에 **how to add watermark**을 찾고 있다면, Aspose.Imaging for Java가 손쉽게 도와줍니다. 이 단계별 튜토리얼에서는 JPG(또는 지원되는 모든) 이미지에 45도 회전된 텍스트 워터마크를 추가하는 과정을 안내합니다. Java 전문가일 필요는 없습니다 – 각 블록이 쉬운 언어로 설명되어 몇 분 안에 결과를 재현할 수 있습니다.
@@ -175,11 +169,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **마지막 업데이트:** 2026-01-09  
 **테스트 환경:** Aspose.Imaging for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

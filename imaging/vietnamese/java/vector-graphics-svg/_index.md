@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xử lý đồ họa vector Java và SVG cho Aspose.Imaging
 
 Học cách làm việc với đồ họa vector hiệu quả bằng cách sử dụng hướng dẫn SVG Aspose.Imaging của chúng tôi dành cho Java. Những hướng dẫn toàn diện này sẽ chỉ cho bạn cách tải và xử lý các tệp SVG, chuyển đổi giữa các định dạng vector và raster, thao tác các phần tử vector và duy trì khả năng mở rộng trên các độ phân giải khác nhau. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động để chứng minh cách triển khai các khả năng xử lý đồ họa vector chuyên nghiệp trong các ứng dụng Java của bạn.
@@ -69,11 +64,3 @@ Học cách nén tệp SVG bằng Aspose.Imaging cho Java, tăng hiệu suất w
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

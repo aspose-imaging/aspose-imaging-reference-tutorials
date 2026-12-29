@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompletny przewodnik po przetwarzaniu obrazów .NET z Aspose.Imaging
 
 ## Wzbogać swoje aplikacje .NET o profesjonalne przetwarzanie obrazów
@@ -196,11 +190,3 @@ Bezproblemowo przekształcaj obrazy między różnymi formatami dzięki Aspose.I
 
 ### [Zarządzanie pamięcią i wydajność](./memory-management-performance/)
 Twórz wydajne aplikacje przetwarzania obrazu z Aspose.Imaging dla .NET. Poznaj wydajne zarządzanie pamięcią, optymalizację pamięci podręcznej i techniki monitorowania wydajności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

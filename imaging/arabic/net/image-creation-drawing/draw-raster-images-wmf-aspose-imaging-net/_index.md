@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية رسم الصور النقطية على ملفات WMF باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -190,11 +185,3 @@ using (WmfImage resultImage = graphics.EndRecording())
 - **شراء الترخيص**:شراء ترخيص للاستخدام المستمر في [هذا الرابط](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:اختبر الميزات عن طريق تنزيل نسخة تجريبية [هنا](https://releases.aspose.com/imaging/net/)
 - **رخصة مؤقتة**:اطلب ترخيصًا مؤقتًا للوصول إلى الميزات الكاملة [هنا](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása Java nyelven: Képek betöltése és mentése PDF formátumban az Aspose.Imaging segítségével
 
 ## Bevezetés
@@ -163,11 +158,3 @@ V4: Igen, kötegelt feldolgozáshoz ciklusonként végigmehet a könyvtárakon, 
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/imaging/14)
 
 Használd ki az Aspose.Imaging Java erejét, hogy még magasabb szintre emeld képfeldolgozási képességeidet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

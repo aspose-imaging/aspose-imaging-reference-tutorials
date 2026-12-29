@@ -39,11 +39,6 @@ url: /ar/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضغط صور JPEG باستخدام Aspose.Imaging للـ Java
 
 في هذا الدليل ستكتشف **كيفية ضغط ملفات JPEG** بكفاءة مع الحفاظ على الجودة البصرية، وسترى أيضًا كيفية **تحسين صور JPEG**، **تقليل حجم ملف الصورة**، وإجراء التحويلات ذات الصلة مثل **كيفية تحويل PNG** إلى صيغ أخرى أو **كيفية إنشاء صور WebP**. توفر Aspose.Imaging للـ Java واجهة برمجة تطبيقات غنية تتعامل مع المعالجة الدفعية، الترميز المتدرج، وخيارات عدم الفقدان — كل ذلك دون الحاجة إلى مكتبات أصلية خارجية.
@@ -134,17 +129,8 @@ Aspose.Imaging للـ Java هو مكتبة مستقلة تمكّن المطور�
 **تم الاختبار مع:** Aspose.Imaging 24.12 للـ Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل JPEG إلى PNG باستخدام Aspose.Imaging Java: دليل المطور](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [ضغط صور TIFF في Java باستخدام Aspose.Imaging: دليل ضغط LZW](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [تحسين صور JPEG2000 باستخدام Aspose.Imaging للـ Java](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

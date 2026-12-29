@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek betöltése és mentése PSD formátumban az Aspose.Imaging for Java használatával
 
 ## Bevezetés
@@ -196,11 +191,3 @@ Készen állsz ennek a hatékony megoldásnak a megvalósítására? Merülj el 
 - **Támogatási fórum:** [Kérjen segítséget a közösségtől](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével felkészült leszel arra, hogy az Aspose.Imaging segítségével hatékony képfeldolgozási képességeket integrálj Java-alkalmazásaidba. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

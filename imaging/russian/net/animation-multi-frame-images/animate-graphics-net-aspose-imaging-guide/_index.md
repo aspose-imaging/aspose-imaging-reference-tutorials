@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Анимация графики в .NET с помощью Aspose.Imaging: полное руководство
 
 ## Введение
@@ -195,11 +190,3 @@ public class LinearAnimation : IAnimation {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Следуя этому руководству, вы теперь готовы создавать динамическую анимированную графику в своих приложениях .NET с помощью Aspose.Imaging. Исследуйте и внедряйте инновации, интегрируя эти методы в свои проекты!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

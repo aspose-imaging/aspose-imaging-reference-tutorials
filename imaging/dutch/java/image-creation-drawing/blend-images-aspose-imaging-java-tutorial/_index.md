@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen mengen met Aspose.Imaging Java: een complete tutorial
 
 ## Invoering
@@ -213,11 +208,3 @@ A: Zorg ervoor dat je overlay- en achtergrondafbeeldingen een hoge resolutie heb
 - **Ondersteuningsforum**: [Aspose Imaging-ondersteuning](https://forum.aspose.com/c/imaging/14)
 
 Met deze handleiding bent u goed voorbereid om te beginnen met het blenden van afbeeldingen met Aspose.Imaging voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

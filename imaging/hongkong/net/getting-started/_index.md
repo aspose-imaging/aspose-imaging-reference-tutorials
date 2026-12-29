@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET開發人員入門教學
 
 從這些 Aspose.Imaging 基礎教學開始您的學習之旅，這些教學將引導您完成安裝、許可配置以及如何在 .NET 中建立您的首個圖像處理應用程式。我們針對初學者的指南示範如何設定開發環境、初始化 Aspose.Imaging 函式庫以及執行基本的影像操作。遵循這些教程，您可以快速掌握基礎知識，並為在 .NET 應用程式中執行更高級的影像處理任務做好準備。
@@ -39,11 +34,3 @@
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

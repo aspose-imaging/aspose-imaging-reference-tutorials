@@ -10,12 +10,6 @@ url: /pl/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować łuk przy użyciu Aspose.Imaging dla .NET
 
 W świecie przetwarzania obrazów, **how to draw arc** jest powszechnym zadaniem, które może dodać wizualny akcent każdej grafice. Dzięki Aspose.Imaging dla .NET możesz generować obrazy BMP, ustawiać rozmiar obrazu i rysować łuk przy użyciu pióra w kilku linijkach C#. Po zakończeniu tego samouczka dokładnie wiesz, jak narysować łuk, ustawić tło grafiki i bez wysiłku zapisać powstały plik BMP.
@@ -151,11 +145,3 @@ A5: Możesz odwiedzić forum Aspose.Imaging w celu uzyskania wsparcia i dyskusji
 **Ostatnia aktualizacja:** 2026-02-09  
 **Testowano z:** Aspose.Imaging 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

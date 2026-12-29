@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ชื่อเรื่อง: ฝึกวาดเส้นโค้งอย่างเชี่ยวชาญด้วย Aspose.Imaging Java
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 อย่าลังเลที่จะดูข้อมูลโดยละเอียดเพิ่มเติมและการสนับสนุนจากแหล่งข้อมูลเหล่านี้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

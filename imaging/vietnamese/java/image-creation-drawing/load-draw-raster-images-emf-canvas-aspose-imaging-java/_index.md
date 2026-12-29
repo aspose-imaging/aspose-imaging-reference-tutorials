@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và vẽ hình ảnh Raster trên Canvas EMF bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Các vấn đề thường gặp bao gồm việc xử lý hình ảnh không đ
 - **Ủng hộ**: https://forum.aspose.com/c/imaging/14
 
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích trong các dự án của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

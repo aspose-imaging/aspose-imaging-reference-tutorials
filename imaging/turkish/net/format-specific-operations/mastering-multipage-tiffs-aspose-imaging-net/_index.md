@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Görüntü İşlemede Ustalaşma: Çok Sayfalı TIFF Dosyaları Oluşturma
 
 ## giriiş
@@ -161,11 +156,3 @@ Verimlilik artışını ilk elden görmek için bu çözümü bir sonraki projen
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kapsamlı rehber, projelerinizde Aspose.Imaging for .NET'i etkili bir şekilde kullanmanız için gereken bilgiyle sizi donatmalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

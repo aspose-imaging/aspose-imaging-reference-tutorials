@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató a BMP képmanipulációhoz az Aspose.Imaging .NET segítségével
 
 ## Bevezetés
@@ -211,11 +206,3 @@ Következő lépésként fedezze fel a további fejlett funkciókat a [hivatalos
 
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)
 - [Letöltési könyvtár](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

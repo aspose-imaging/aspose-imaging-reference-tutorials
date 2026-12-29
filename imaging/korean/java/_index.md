@@ -73,10 +73,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging과 함께하는 완전한 Java 이미지 처리 가이드
 
 ## 전문 이미지 처리를 통해 Java 애플리케이션을 변환하세요
@@ -148,42 +144,42 @@ Aspose.Imaging includes ready‑made filters such as Gaussian blur, Wiener filte
 Our carefully structured learning path takes you from fundamental concepts to advanced enterprise implementations:
 
 ### 기본 및 설정
-- [시작하기]({{< relref "getting-started/_index.md" >}}) - 빠른 설치, 라이선스 설정 및 첫 이미지 처리 애플리케이션
-- [이미지 로드 및 저장]({{< relref "image-loading-saving/_index.md" >}}) - 효율적인 파일 처리, 스트림 처리 및 메모리 최적화 기술 마스터
+- [시작하기](getting-started/) - 빠른 설치, 라이선스 설정 및 첫 이미지 처리 애플리케이션
+- [이미지 로드 및 저장](image-loading-saving/) - 효율적인 파일 처리, 스트림 처리 및 메모리 최적화 기술 마스터
 
 ### 핵심 이미지 작업
-- [이미지 생성 및 그리기]({{< relref "image-creation-drawing/_index.md" >}}) - 고급 그래픽 작업 및 맞춤형 그리기 도구로 프로그래밍 방식 이미지 생성
-- [이미지 변환]({{< relref "image-transformations/_index.md" >}}) - 정밀한 스케일링, 회전, 자르기 및 원근 보정 구현
-- [색상 및 밝기 조정]({{< relref "color-brightness-adjustments/_index.md" >}}) - 전문 색상 관리, 히스토그램 균등화 및 자동 향상
+- [이미지 생성 및 그리기](image-creation-drawing/) - 고급 그래픽 작업 및 맞춤형 그리기 도구로 프로그래밍 방식 이미지 생성
+- [이미지 변환](image-transformations/) - 정밀한 스케일링, 회전, 자르기 및 원근 보정 구현
+- [색상 및 밝기 조정](color-brightness-adjustments/) - 전문 색상 관리, 히스토그램 균등화 및 자동 향상
 
 ### 고급 처리 기술
-- [이미지 필터링 및 효과]({{< relref "image-filtering-effects/_index.md" >}}) - 가우시안 블러, Wiener 필터링, 에지 감지 및 사용자 정의 컨볼루션 커널을 포함한 정교한 필터 적용
-- [이미지 마스킹 및 투명도]({{< relref "image-masking-transparency/_index.md" >}}) - 고급 선택 도구, 알파 채널 조작 및 복잡한 합성 작업
-- [압축 및 최적화]({{< relref "compression-optimization/_index.md" >}}) - 파일 크기와 품질을 균형 있게 조정하는 지능형 압축 알고리즘
+- [이미지 필터링 및 효과](image-filtering-effects/) - 가우시안 블러, Wiener 필터링, 에지 감지 및 사용자 정의 컨볼루션 커널을 포함한 정교한 필터 적용
+- [이미지 마스킹 및 투명도](image-masking-transparency/) - 고급 선택 도구, 알파 채널 조작 및 복잡한 합성 작업
+- [압축 및 최적화](compression-optimization/) - 파일 크기와 품질을 균형 있게 조정하는 지능형 압축 알고리즘
 
 ### 특수 응용 프로그램
-- [의료 이미지 (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - 태그 조작 및 표준 준수를 포함한 의료 규격 DICOM 처리
-- [벡터 그래픽 및 SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - 확장 가능한 벡터 처리, SVG 최적화 및 벡터‑래스터 변환
-- [애니메이션 및 다중 프레임 이미지]({{< relref "animation-multi-frame-images/_index.md" >}}) - GIF 애니메이션 생성, TIFF 프레임 조작 및 동적 콘텐츠 생성
+- [의료 이미지 (DICOM)](medical-imaging-dicom/) - 태그 조작 및 표준 준수를 포함한 의료 규격 DICOM 처리
+- [벡터 그래픽 및 SVG](vector-graphics-svg/) - 확장 가능한 벡터 처리, SVG 최적화 및 벡터‑래스터 변환
+- [애니메이션 및 다중 프레임 이미지](animation-multi-frame-images/) - GIF 애니메이션 생성, TIFF 프레임 조작 및 동적 콘텐츠 생성
 
 ### 포맷별 전문 지식
-- [포맷별 작업]({{< relref "format-specific-operations/_index.md" >}}) - JPEG, PNG, TIFF 등 포맷별 기능 활용을 통한 최적화된 처리
-- [포맷 변환 및 내보내기]({{< relref "format-conversion-export/_index.md" >}}) - 메타데이터 보존 및 품질 최적화를 포함한 원활한 크로스 포맷 변환
-- [메타데이터 및 EXIF 작업]({{< relref "metadata-exif-operations/_index.md" >}}) - 디지털 자산 워크플로우를 위한 완전한 메타데이터 관리
+- [포맷별 작업](format-specific-operations/) - JPEG, PNG, TIFF 등 포맷별 기능 활용을 통한 최적화된 처리
+- [포맷 변환 및 내보내기](format-conversion-export/) - 메타데이터 보존 및 품질 최적화를 포함한 원활한 크로스 포맷 변환
+- [메타데이터 및 EXIF 작업](metadata-exif-operations/) - 디지털 자산 워크플로우를 위한 완전한 메타데이터 관리
 
 ### 엔터프라이즈 솔루션
-- [배치 처리 및 멀티스레딩]({{< relref "batch-processing-multi-threading/_index.md" >}}) - 병렬 실행 및 진행 상황 모니터링을 포함한 대량 처리 워크플로우
-- [메모리 관리 및 성능]({{< relref "memory-management-performance/_index.md" >}}) - 대규모 이미지 처리 애플리케이션을 위한 JVM 최적화 전략
-- [워터마크 및 보호]({{< relref "watermarking-protection/_index.md" >}}) - 디지털 권리 관리, 저작권 보호 및 브랜드 보안 구현
+- [배치 처리 및 멀티스레딩](batch-processing-multi-threading/) - 병렬 실행 및 진행 상황 모니터링을 포함한 대량 처리 워크플로우
+- [메모리 관리 및 성능](memory-management-performance/) - 대규모 이미지 처리 애플리케이션을 위한 JVM 최적화 전략
+- [워터마크 및 보호](watermarking-protection/) - 디지털 권리 관리, 저작권 보호 및 브랜드 보안 구현
 
 ### 고급 개발
-- [고급 그리기 및 그래픽]({{< relref "advanced-drawing-graphics/_index.md" >}}) - 복잡한 그래픽 프로그래밍, 맞춤형 도형 및 정교한 렌더링 기술
-- [이미지 변환 및 최적화]({{< relref "image-conversion-and-optimization/_index.md" >}}) - 자동 최적화 전략을 포함한 지능형 포맷 변환
-- [이미지 처리 및 향상]({{< relref "image-processing-and-enhancement/_index.md" >}}) - 품질 향상 알고리즘, 노이즈 감소 및 복원 기술
+- [고급 그리기 및 그래픽](advanced-drawing-graphics/) - 복잡한 그래픽 프로그래밍, 맞춤형 도형 및 정교한 렌더링 기술
+- [이미지 변환 및 최적화](image-conversion-and-optimization/) - 자동 최적화 전략을 포함한 지능형 포맷 변환
+- [이미지 처리 및 향상](image-processing-and-enhancement/) - 품질 향상 알고리즘, 노이즈 감소 및 복원 기술
 
 ### 통합 및 워크플로우
-- [문서 변환 및 처리]({{< relref "document-conversion-and-processing/_index.md" >}}) - 엔터프라이즈 콘텐츠 관리를 위한 문서 이미지 워크플로우
-- [메타파일 및 벡터 이미지 처리]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - WMF, EMF 및 맞춤형 메타파일 처리를 포함한 고급 벡터 포맷 지원
+- [문서 변환 및 처리](document-conversion-and-processing/) - 엔터프라이즈 콘텐츠 관리를 위한 문서 이미지 워크플로우
+- [메타파일 및 벡터 이미지 처리](metafile-and-vector-image-handling/) - WMF, EMF 및 맞춤형 메타파일 처리를 포함한 고급 벡터 포맷 지원
 
 ## 실제 적용 사례 및 사용 사례
 
@@ -232,11 +228,3 @@ A: 무료 평가 라이선스로 개발에 충분하며, 프로덕션 배포에�
 - [Aspose.Imaging Java로 JPG 크기 조정 및 TIFF 생성: 완전 가이드](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [Aspose.Imaging을 사용한 Java 효율적인 이미지 조작: 완전 가이드](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [Java 이미지 처리 튜토리얼: Aspose.Imaging을 사용한 JPEG에서 PNG로 변환](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

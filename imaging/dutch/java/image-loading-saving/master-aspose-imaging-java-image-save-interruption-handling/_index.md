@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van beeldopslagbewerkingen met onderbrekingsafhandeling met Aspose.Imaging Java
 
 ## Invoering
@@ -240,11 +235,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je Aspose.Imaging Java implemen
 - **Aankoop en licenties:** Voor het kopen of verkrijgen van proeflicenties, bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke licentie aan [hier](https://purchase.aspose.com/temporary-license/).
 
 Deze uitgebreide handleiding geeft je de kennis om interruptieverwerking in beeldverwerkingstaken effectief te implementeren met Aspose.Imaging Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

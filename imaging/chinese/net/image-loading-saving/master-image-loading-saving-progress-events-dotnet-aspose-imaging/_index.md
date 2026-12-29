@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 掌握 .NET 中带有进度事件的图像加载和保存
 
 ## 介绍
@@ -214,11 +209,3 @@ public class ImageSavingProgressFeature
    - 它是一个强大的库，可用于执行各种图像处理任务，包括格式转换、编辑和元数据操作。
 4. **我可以在商业项目中使用 Aspose.Imaging 吗？**
    - 是的，购买许可证后即可。您可以申请临时许可证进行评估。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

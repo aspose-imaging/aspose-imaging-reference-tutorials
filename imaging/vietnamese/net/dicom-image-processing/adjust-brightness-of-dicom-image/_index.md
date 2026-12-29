@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh độ sáng hình ảnh DICOM bằng Aspose.Imaging cho .NET
 
 Trong thế giới hình ảnh y khoa, việc xử lý các tệp DICOM (Hình ảnh kỹ thuật số và Truyền thông trong Y khoa) là vô cùng quan trọng. Các tệp này chứa dữ liệu y khoa quan trọng và đôi khi, cần phải điều chỉnh hình ảnh trong đó, chẳng hạn như thay đổi độ sáng của chúng. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách điều chỉnh độ sáng của hình ảnh DICOM bằng Aspose.Imaging cho .NET.
@@ -103,11 +97,3 @@ A4: Bạn có thể nhận được sự hỗ trợ và kết nối với cộng
 ### Câu hỏi 5: Aspose.Imaging còn cung cấp những tính năng chỉnh sửa hình ảnh nào khác?
 
 A5: Aspose.Imaging cung cấp nhiều tính năng chỉnh sửa hình ảnh, bao gồm thay đổi kích thước, cắt, xoay và nhiều tùy chọn lọc khác nhau, giúp nó trở thành giải pháp toàn diện để làm việc với hình ảnh y tế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

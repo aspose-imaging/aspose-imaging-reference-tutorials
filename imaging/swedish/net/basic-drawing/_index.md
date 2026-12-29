@@ -9,12 +9,6 @@ url: /sv/net/basic-drawing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grundläggande ritning med Aspose.Imaging för .NET
 
 Om du någonsin har beundrat skönheten i digital grafik och undrat hur man skapar den, är du på rätt plats. **I den här guiden kommer du att lära dig hur du skapar ellips med Aspose.Imaging för .NET** samtidigt som du behärskar andra grundläggande ritningsprimitiver. Aspose.Imaging för .NET öppnar en värld av möjligheter och låter dig släppa loss din kreativitet genom ritning. Oavsett om du är en erfaren utvecklare eller bara provar på .NET-grafik, kommer dessa steg‑för‑steg‑guider att göra processen enkel och rolig.
@@ -85,11 +79,3 @@ A: Kontrollera de detaljerade under‑tutorialerna ovan eller besök den officie
 **Senast uppdaterad:** 2026-02-09  
 **Testad med:** Aspose.Imaging för .NET (senaste version)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

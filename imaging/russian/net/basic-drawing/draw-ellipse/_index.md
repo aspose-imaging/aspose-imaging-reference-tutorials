@@ -9,12 +9,6 @@ url: /ru/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать эллипс с помощью Aspose.Imaging для .NET
 
 В этом руководстве мы покажем, **как нарисовать эллипс** с использованием Aspose.Imaging для .NET. Aspose.Imaging — мощная библиотека, позволяющая манипулировать и создавать изображения в различных форматах в ваших .NET‑приложениях. Сначала мы представим концепцию и необходимые условия, затем разберём каждый пример на несколько шагов для полного понимания.
@@ -163,14 +157,6 @@ Aspose.Imaging для .NET предлагает широкий набор фун
 ### Q5: Как получить поддержку по Aspose.Imaging для .NET в случае проблем?
 
 Поддержку и общение с сообществом Aspose можно получить на [форуме](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

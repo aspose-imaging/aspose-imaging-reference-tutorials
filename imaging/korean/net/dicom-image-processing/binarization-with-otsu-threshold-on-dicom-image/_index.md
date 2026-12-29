@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET에서 DICOM 이미지에 대한 Otsu 임계값을 사용한 이진화
 
 이미지 처리 및 조작 분야에서는 효율적인 도구와 라이브러리가 필수적입니다. Aspose.Imaging for .NET은 개발자가 DICOM(Digital Imaging and Communications in Medicine) 파일을 포함한 다양한 이미지 형식을 처리할 수 있도록 지원하는 강력한 라이브러리입니다. 이 포괄적인 가이드에서는 Aspose.Imaging for .NET을 사용하여 DICOM 이미지에 Otsu Threshold를 적용하여 이진화하는 과정을 살펴보겠습니다. 이 과정을 따라 하기 쉬운 단계로 나누어 프로젝트에서 이 기능을 원활하게 구현할 수 있도록 도와드리겠습니다.
@@ -98,11 +92,3 @@ A4: 문서는 다음을 방문하세요. [.NET용 Aspose.Imaging 설명서](http
 ### 질문 5: 구매하기 전에 Aspose.Imaging for .NET을 사용해 볼 수 있나요?
 
 A5: 예, 무료 평가판을 다운로드하여 Aspose.Imaging for .NET의 기능을 탐색할 수 있습니다. [이 링크](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

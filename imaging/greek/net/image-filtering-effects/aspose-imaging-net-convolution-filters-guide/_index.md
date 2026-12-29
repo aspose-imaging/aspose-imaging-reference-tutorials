@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση φίλτρων συνέλιξης με το Aspose.Imaging .NET: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -224,11 +219,3 @@ namespace ImageProcessing.Filters
 - Πειραματιστείτε με διαφορετικούς πυρήνες και συνδυασμούς φίλτρων για να δείτε τα αποτελέσματά τους στις εικόνες.
 - Ενσωματώστε αυτές τις τεχνικές φιλτραρίσματος σε μεγαλύτερα έργα ή εφαρμογές όπου απαιτείται χειρισμός εικόνας.
 - Εξερευνήστε τις υπόλοιπες λειτουργίες του Aspose.Imaging, όπως η μετατροπή εικόνων και η επεξεργασία μεταδεδομένων, για να βελτιώσετε περαιτέρω το κιτ εργαλείων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по загрузке, обрезке и сохранению изображений EMF в Java с использованием Aspose.Imaging
 
 ## Введение
@@ -182,11 +177,3 @@ A5: Следуйте инструкциям, описанным в раздел�
 - **Поддерживать**: [Форум сообщества](https://forum.aspose.com/c/imaging/14)
 
 Используя эти ресурсы, вы сможете глубже изучить возможности Aspose.Imaging и решить любые проблемы, с которыми вы столкнетесь во время внедрения. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

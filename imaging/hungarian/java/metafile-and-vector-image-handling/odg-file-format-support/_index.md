@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODG konvertálása PNG és PDF formátumba az Aspose.Imaging for Java segítségével
 
 dokumentumkonvertálás világában az Aspose.Imaging for Java kiemelkedik, mint egy hatékony eszköz, amely lehetővé teszi az ODG (OpenDocument Graphics) fájlok egyszerű konvertálását PNG és PDF formátumba. Ez az oktatóanyag lépésről lépésre végigvezeti Önt a folyamaton az Aspose.Imaging for Java használatával. Akár fejlesztő vagy, akár csak valaki, aki ODG fájlokat szeretne konvertálni, ez a cikk segít elérni a célját.
@@ -123,11 +117,3 @@ A4: Az Aspose.Imaging for Java számos kép- és dokumentumformátumot támogat,
 ### 5. kérdés: Használhatom az Aspose.Imaging for Java-t a kereskedelmi projektjeimben?
 
 V5: Igen, a megfelelő licenc megvásárlása után használhatja az Aspose.Imaging for Java programot kereskedelmi projektekben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

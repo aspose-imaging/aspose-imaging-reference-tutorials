@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κατακτήσετε την επεξεργασία εικόνας με το Aspose.Imaging Java: Αλλαγή μεγέθους JPG και δημιουργία πλαισίων TIFF
 
 ## Εισαγωγή
@@ -210,11 +205,3 @@ try (TiffImage tiffImage = new TiffImage(outputSettings, newWidth, newHeight)) {
    Ενοποιώντας πολλές εικόνες σε ένα μόνο αρχείο, διευκολύνοντας τον χειρισμό και τη διανομή μεγάλων συλλογών σχετικών εικόνων.
 
 Για περισσότερους πόρους, ανατρέξτε στο Aspose.Imaging's [απόδειξη με έγγραφα](https://reference.aspose.com/imaging/java/) και να εξερευνήσουν τους [σελίδα λήψης](https://releases.aspose.com/imaging/java/) για τις πιο πρόσφατες ενημερώσεις. Για τυχόν ερωτήσεις υποστήριξης, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

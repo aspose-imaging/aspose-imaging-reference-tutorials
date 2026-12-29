@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tytuł: Opanuj rysowanie łuków za pomocą Aspose.Imaging Java
 
 ## Wstęp
@@ -185,11 +180,3 @@ tym samouczku omówiliśmy, jak rysować łuki na obrazach za pomocą Aspose.Ima
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Możesz swobodnie zagłębić się w te zasoby, aby uzyskać bardziej szczegółowe informacje i wsparcie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

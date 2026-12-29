@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 將 DJVU 轉換為 PDF
 
 在當今的數位時代，文件格式轉換已成為許多專業人士和個人的普遍需求。 Aspose.Imaging for .NET 提供了強大的工具集，可協助您處理各種影像格式。在本教學中，我們將指導您使用 Aspose.Imaging for .NET 將 DJVU 檔案轉換為 PDF。學習完本指南後，您將掌握輕鬆完成此轉換所需的知識和步驟。
@@ -109,11 +103,3 @@ A4：是的，您可以探索 Aspose.Imaging for .NET 的免費試用版 [這裡
 ### 問題5：在哪裡可以獲得 Aspose.Imaging for .NET 的支援？
 
 A5：如需任何支援或疑問，您可以訪問 [Aspose.Imaging 論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

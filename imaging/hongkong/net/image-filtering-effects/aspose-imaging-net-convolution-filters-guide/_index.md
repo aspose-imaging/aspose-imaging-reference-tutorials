@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 實現卷積濾波器：綜合指南
 
 ## 介紹
@@ -224,11 +219,3 @@ namespace ImageProcessing.Filters
 - 嘗試不同的核心和濾鏡組合來查看它們對影像的影響。
 - 將這些過濾技術整合到需要影像處理的大型專案或應用程式中。
 - 探索 Aspose.Imaging 的其他功能，例如影像轉換和元資料編輯，以進一步增強您的工具包。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

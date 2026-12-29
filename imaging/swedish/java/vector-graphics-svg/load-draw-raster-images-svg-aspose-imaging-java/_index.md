@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och ritar en rasterbild på en SVG-duk med Aspose.Imaging för Java
 
 ## Introduktion
@@ -190,11 +185,3 @@ I den här handledningen utforskade vi hur man laddar och ritar en rasterbild p�
 - [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Genom att följa den här guiden borde du nu vara väl rustad för att integrera rasterbilder i SVG-canvaser med hjälp av Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

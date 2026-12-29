@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 自動圖像遮罩：逐步指南
 ## 介紹
 在當今的數位時代，高效的影像處理對於內容創作和呈現至關重要。影像蒙版等自動化任務可以節省時間並提高品質。 **Aspose.Imaging for .NET** 簡化了進階影像處理功能，例如使用 Graph Cut 方法的自動影像遮罩。
@@ -159,11 +154,3 @@ license.SetLicense("path_to_license.lic");
    自動影像遮罩有助於將前景與背景分離，非常適合電子商務產品影像。
 2. **使用 Aspose.Imaging for .NET 時如何最佳化效能？**
    有效管理資源並考慮並行處理以同時處理多個任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

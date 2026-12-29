@@ -13,11 +13,6 @@ url: /vi/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Sử Dụng Aspose.Imaging Java để Nén Ảnh và Chuyển Định Dạng
 
 Trong lĩnh vực xử lý ảnh kỹ thuật số, việc quản lý tệp hiệu quả là rất quan trọng, đặc biệt khi xử lý một lượng lớn ảnh độ phân giải cao. Dù bạn là nhà phát triển hay nhiếp ảnh gia, **cách sử dụng Aspose** một cách hiệu quả có thể tiết kiệm thời gian và không gian lưu trữ. Trong hướng dẫn này, bạn sẽ học cách nén một tệp PNG, chuyển đổi nó sang TIFF bằng nén Deflate, xác minh kênh alpha, và sau đó chuyển lại ảnh thành PNG với độ trong suốt true‑color — tất cả đều sử dụng Aspose.Imaging cho Java.
@@ -191,11 +186,3 @@ A: Có bản dùng thử miễn phí; tuy nhiên, để truy cập đầy đủ 
 - **Free Trial:** [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/imaging/java/)  
 - **Temporary License:** [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)  
 - **Support:** [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

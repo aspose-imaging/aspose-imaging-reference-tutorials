@@ -74,10 +74,6 @@ url: /zh-hant/java/format-specific-operations/aspose-imaging-java-tiff-path-extr
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 TIFF 中使用 Aspose.Imaging for Java 建立裁切路徑
 
 在本完整指南中，您將學習如何在 TIFF 檔案中 **建立裁切路徑**，以及如何使用 Aspose.Imaging for Java 提取現有路徑。完成後，您將能將 TIFF 圖像轉換為可完全編輯的 PSD 檔案，讓其可在 Photoshop 或任何支援向量的編輯器中使用。
@@ -279,11 +275,3 @@ A: 複雜形狀可能在建立後需要手動調整；API 能可靠處理標準�
 - [使用 Aspose.Imaging for Java 將影像轉換為 PSD – 步驟指南](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [如何使用 Aspose.Imaging Java 將 TIFF 轉換為 GraphicsPath](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [使用 Aspose.Imaging 在 Java 中高效載入與儲存 TIFF 影像](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

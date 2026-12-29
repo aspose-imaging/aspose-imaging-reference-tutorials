@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET ile WMF Grafiklerinde Ustalaşma: Vektör Görüntüleri Oluşturma ve Çizme
 
 ## giriiş
@@ -208,11 +203,3 @@ Bu eğitim, .NET için Aspose.Imaging kullanarak WMF grafikleri oluşturma ve d�
 - "WMF Grafikleri"
 - ".NET için Aspose.Görüntüleme"
 - "Vektör Tabanlı Görüntüler"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

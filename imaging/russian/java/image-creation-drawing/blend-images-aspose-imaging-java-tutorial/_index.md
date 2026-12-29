@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как смешивать изображения с помощью Aspose.Imaging Java: полное руководство
 
 ## Введение
@@ -213,11 +208,3 @@ A: Убедитесь, что ваши наложения и фоновые из
 - **Форум поддержки**: [Поддержка визуализации Aspose](https://forum.aspose.com/c/imaging/14)
 
 С этим руководством вы хорошо подготовлены к началу смешивания изображений с помощью Aspose.Imaging для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

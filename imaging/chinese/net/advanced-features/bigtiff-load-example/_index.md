@@ -8,12 +8,6 @@ url: /zh/net/advanced-features/bigtiff-load-example/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Imaging BigTiff 示例 – 在 .NET 中加载与编辑 TIFF
 
 准备好深入 **aspose imaging bigtiff example** 的精彩世界了吗？在您的 .NET 应用中使用 Aspose.Imaging 处理 BigTiff 图像。本分步指南将带您完成加载、操作，甚至 **convert bigtiff to tiff**，让您轻松集成大尺寸图像。让我们开始吧！
@@ -146,11 +140,3 @@ A: 请访问 [Aspose.Imaging documentation](https://reference.aspose.com/imaging
 **最后更新：** 2026-02-06  
 **测试环境：** Aspose.Imaging for .NET（最新发布）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

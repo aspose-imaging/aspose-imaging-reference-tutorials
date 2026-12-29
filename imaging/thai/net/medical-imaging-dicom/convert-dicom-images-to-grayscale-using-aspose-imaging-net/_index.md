@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือการแปลงภาพ DICOM เป็นภาพสีเทาโดยใช้ Aspose.Imaging .NET สำหรับการถ่ายภาพทางการแพทย์
 
 ยินดีต้อนรับสู่บทช่วยสอนโดยละเอียดของเราเกี่ยวกับการแปลงภาพ DICOM เป็นภาพระดับสีเทาโดยใช้ไลบรารี Aspose.Imaging ที่ทรงพลังใน .NET คู่มือนี้จะช่วยคุณจัดการกับความท้าทายทั่วไปที่เกี่ยวข้องกับข้อมูลภาพทางการแพทย์ ไม่ว่าคุณจะกำลังจัดการกับชุดข้อมูลขนาดใหญ่หรือบูรณาการการประมวลผลภาพเข้ากับแอปพลิเคชันด้านการดูแลสุขภาพ
@@ -151,11 +146,3 @@ dicomImage.Save(@"YOUR_OUTPUT_DIRECTORY/GrayscalingOnDICOM_out.bmp", new BmpOpti
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/imaging/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

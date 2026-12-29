@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exporte arquivos EMF para formatos raster com Aspose.Imaging para .NET: um guia completo
 
 ## Introdução
@@ -178,11 +173,3 @@ Agora você tem um conhecimento abrangente sobre como exportar arquivos EMF para
 - **Comprar**: Para obter uma licença completa, visite [Aspose Compra](https://purchase.aspose.com/buy).
 - **Teste grátis**: Comece com um teste gratuito para avaliar o Aspose.Imaging em [Testes gratuitos do Aspose](https://releases.aspose.com/imaging/net/).
 - **Licença Temporária**: Obtenha uma licença temporária para acesso abrangente via [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

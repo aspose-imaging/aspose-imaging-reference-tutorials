@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Kullanarak .NET'te PNG Dosya Boyutunu Optimize Etme
 
 ## giriiş
@@ -157,11 +152,3 @@ A5: Çok yönlü olmasına rağmen, her zaman şu adımları izleyin: [belgeleme
 - **Ücretsiz Deneme**: Aspose.Imaging'i hiçbir sınırlama olmadan indirerek deneyin [Ücretsiz Deneme](https://releases.aspose.com/imaging/net/).
 - **Geçici Lisans**: Genişletilmiş değerlendirme için geçici bir lisans edinin [Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa ulaşın veya yardım isteyin [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

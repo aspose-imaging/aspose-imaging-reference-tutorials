@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zapisywanie klatek TIFF jako PNG za pomocą Aspose.Imaging w .NET
 
 ## Opanowanie przetwarzania obrazu w .NET: przewodnik krok po kroku po zapisywaniu klatek TIFF jako plików PNG przy użyciu Aspose.Imaging
@@ -183,11 +178,3 @@ Zrób kolejny krok i zacznij wdrażać to rozwiązanie w swoich projektach już 
 - [Bezpłatna wersja próbna](https://releases.aspose.com/imaging/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

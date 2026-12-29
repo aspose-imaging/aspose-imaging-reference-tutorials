@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le recadrage d'images dans .NET avec Aspose.Imaging
 
 ## Introduction
@@ -151,11 +146,3 @@ A5 : Les tâches incluent le redimensionnement, la conversion de format et l’
 - **Essai gratuit :** Commencez par un essai via [ici](https://releases.aspose.com/imaging/net/).
 - **Licence temporaire :** Demandez-en un pour des tests prolongés via [ce lien](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Rejoignez le forum communautaire à [Assistance Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

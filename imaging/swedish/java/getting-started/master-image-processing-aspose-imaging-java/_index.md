@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bemästrar bildbehandling med Aspose.Imaging Java: Ändra storlek på JPG-filer och skapa TIFF-ramar
 
 ## Introduktion
@@ -210,11 +205,3 @@ Du har nu bemästrat hur man ändrar storlek på JPG-bilder och skapar TIFF-file
    Genom att konsolidera flera bilder till en enda fil blir det enklare att hantera och distribuera stora samlingar av relaterade bilder.
 
 För fler resurser, se Aspose.Imagings [dokumentation](https://reference.aspose.com/imaging/java/) och utforska deras [nedladdningssida](https://releases.aspose.com/imaging/java/) för de senaste uppdateringarna. För supportfrågor, besök [Aspose-forumet](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

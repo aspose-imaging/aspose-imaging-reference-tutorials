@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή φίλτρων σε εικόνες DICOM με το Aspose.Imaging για .NET
 
 Αν θέλετε να βελτιώσετε τις δεξιότητές σας στην επεξεργασία εικόνας χρησιμοποιώντας το Aspose.Imaging για .NET, έχετε έρθει στο σωστό μέρος. Σε αυτό το βήμα προς βήμα σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία εφαρμογής φίλτρων σε εικόνες DICOM. Αυτή η ισχυρή βιβλιοθήκη σάς επιτρέπει να χειρίζεστε και να επεξεργάζεστε διάφορες μορφές εικόνας, συμπεριλαμβανομένου του DICOM, με ευκολία. Θα αναλύσουμε τη διαδικασία σε διαχειρίσιμα βήματα, διασφαλίζοντας ότι κατανοείτε πλήρως κάθε έννοια. Ας εμβαθύνουμε!
@@ -98,11 +92,3 @@ A4: Μπορείτε να αποκτήσετε πρόσβαση στην τεκ�
 ### Ε5: Πώς μπορώ να λάβω προσωρινή άδεια χρήσης για το Aspose.Imaging;
 
 A5: Μπορείτε να αποκτήσετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

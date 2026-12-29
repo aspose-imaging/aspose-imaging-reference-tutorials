@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować obrazy DjVu do plików PDF za pomocą Aspose.Imaging dla Java
 
 ## Wstęp
@@ -209,11 +204,3 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Zanurz się głębiej w [Dokume
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Zachęcamy do zapoznania się z tymi zasobami, aby uzyskać dodatkowe wskazówki i pomoc podczas wdrażania Aspose.Imaging w projektach Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

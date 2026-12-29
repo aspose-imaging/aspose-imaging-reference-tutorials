@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsuk meg a képek betöltését és átméretezését az Aspose.Imaging segítségével Java-ban?
 
 ## Bevezetés
@@ -179,11 +174,3 @@ V5: Teljesen egyetértek. Úgy tervezték, hogy könnyen integrálható és más
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezzel az átfogó útmutatóval elsajátíthatod a képek betöltését és átméretezését Java nyelven az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

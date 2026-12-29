@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM képek forgatása az Aspose.Imaging .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) az Ön igénye
 - **Letöltés:** Szerezd meg az Aspose.Imaging legújabb verzióját innen: [Kiadások oldala](https://releases.aspose.com/imaging/net/).
 - **Vásárlás és licencelés:** A vásárlási lehetőségekről bővebb információ a következő címen található: [Vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Kérdések vagy problémák esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

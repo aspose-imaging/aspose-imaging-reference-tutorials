@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：載入元檔案和存取字體數據
 
 ## 介紹
@@ -240,11 +235,3 @@ A5：雖然 Aspose.Imaging 操作本質上不是執行緒安全的，但您可�
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 立即開始使用 Aspose.Imaging for Java 的旅程並釋放應用程式中圖像處理的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

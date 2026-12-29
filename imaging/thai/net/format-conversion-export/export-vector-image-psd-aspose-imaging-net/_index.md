@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งออกรูปภาพเวกเตอร์ไปยัง PSD ด้วย Aspose.Imaging .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการส่งออกรูปภาพเวกเตอร์จากรูปแบบ CDR ไปยัง PSD พร้อมทั้งรักษาคุณสมบัติเวกเตอร์ไว้โดยใช้ Aspose.Imaging .NET
@@ -169,11 +164,3 @@ File.Delete(outputDir + "result.psd");
 - **สนับสนุน**: เข้าร่วมชุมชนใน [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14) เพื่อขอความช่วยเหลือและการหารือ
 
 เราหวังว่าคู่มือนี้จะช่วยคุณผสานฟังก์ชันการส่งออกภาพเวกเตอร์เข้ากับโปรเจ็กต์ของคุณได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

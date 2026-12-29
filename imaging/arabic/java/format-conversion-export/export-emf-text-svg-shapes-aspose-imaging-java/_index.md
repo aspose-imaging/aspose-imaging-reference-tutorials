@@ -59,11 +59,6 @@ url: /ar/java/format-conversion-export/export-emf-text-svg-shapes-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصدير نص EMF كأشكال SVG أو نص عادي باستخدام Aspose.Imaging للـ Java  
 
 إذا كنت بحاجة إلى **aspose imaging convert emf** ملفات إلى رسومات SVG نظيفة أو نص قابل للتحرير، فقد وجدت المكان المناسب. في هذا الدرس ستتعرف بالضبط على كيفية تحميل ملف EMF، واختيار الإخراج كأشكال متجهة أو نص عادي، وحفظ النتيجة ببضع استدعاءات مختصرة للـ API. سواء كنت تبني خدمة تحويل دفعة أو أداة ملف واحد، فإن الخطوات أدناه ستجعلك تبدأ بسرعة.
@@ -232,19 +227,10 @@ image.save("YOUR_OUTPUT_DIRECTORY/ExportTextasShape_out.svg", new SvgOptions() {
 **تم الاختبار مع:** Aspose.Imaging for Java 25.5  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 - [تحويل EMF إلى PDF باستخدام Aspose.Imaging Java - دليل خطوة بخطوة](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
 - [تحويل EMF إلى SVG باستخدام Aspose.Imaging للـ Java: دليل كامل](/imaging/java/format-conversion-export/convert-emf-to-svg-aspose-imaging-java/)
 - [تحويل EMF إلى صيغ متعددة باستخدام Aspose.Imaging Java: دليل كامل](/imaging/java/format-conversion-export/convert-emf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Save the SVG with text as plain text

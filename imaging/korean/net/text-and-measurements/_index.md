@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging .NET을 사용한 텍스트 및 측정 튜토리얼
-
 
 이미지 속 텍스트를 정확하게 측정하는 아이디어에 흥미를 느끼셨나요? 바로 여기가 정답입니다! 이 글에서는 Aspose.Imaging for .NET을 활용한 텍스트 측정의 세계를 자세히 살펴보겠습니다. 정확하고 효율적인 텍스트 측정 기능을 제공하는 이 강력한 .NET 라이브러리를 살펴보겠습니다. 이 글을 다 읽고 나면 텍스트 측정 전문가가 되어 있을 것입니다.
 
@@ -36,11 +29,3 @@
 ## 텍스트 및 측정 튜토리얼
 ### [Aspose.Imaging에서 .NET용 텍스트 측정](./measure-text/)
 Aspose.Imaging for .NET을 사용하여 이미지의 텍스트를 측정하세요. 강력한 .NET 라이브러리로, 정확하고 효율적인 텍스트 측정을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

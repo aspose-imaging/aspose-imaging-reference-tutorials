@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ฟิลเตอร์กับภาพ DICOM ด้วย Aspose.Imaging สำหรับ .NET
 
 หากคุณต้องการพัฒนาทักษะการประมวลผลภาพโดยใช้ Aspose.Imaging สำหรับ .NET คุณมาถูกที่แล้ว ในบทช่วยสอนทีละขั้นตอนนี้ เราจะแนะนำคุณตลอดกระบวนการใช้ฟิลเตอร์กับภาพ DICOM ไลบรารีอันทรงพลังนี้ช่วยให้คุณจัดการและประมวลผลรูปแบบภาพต่างๆ รวมถึง DICOM ได้อย่างง่ายดาย เราจะแบ่งกระบวนการออกเป็นขั้นตอนที่จัดการได้ เพื่อให้แน่ใจว่าคุณจะเข้าใจแนวคิดแต่ละแนวคิดอย่างถ่องแท้ มาเริ่มกันเลย!
@@ -98,11 +92,3 @@ A4: คุณสามารถเข้าถึงเอกสารได้ 
 ### คำถามที่ 5: ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.Imaging ได้อย่างไร
 
 A5: คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

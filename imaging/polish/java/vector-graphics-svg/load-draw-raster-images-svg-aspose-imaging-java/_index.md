@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować i narysować obraz rastrowy na płótnie SVG przy użyciu Aspose.Imaging dla Java
 
 ## Wstęp
@@ -190,11 +185,3 @@ W tym samouczku przyjrzeliśmy się sposobowi ładowania i rysowania obrazu rast
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz dobrze wyposażony do integrowania obrazów rastrowych z płótnami SVG przy użyciu Aspose.Imaging dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

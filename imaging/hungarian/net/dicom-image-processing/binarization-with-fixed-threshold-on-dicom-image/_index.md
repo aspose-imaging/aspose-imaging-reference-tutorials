@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarizálás fix küszöbértékkel DICOM képen az Aspose.Imaging for .NET programban
 
 Készen állsz belemerülni a digitális képfeldolgozás világába az Aspose.Imaging for .NET segítségével? Ebben a lépésről lépésre bemutató oktatóanyagban megvizsgáljuk, hogyan végezhetünk binarizálást egy DICOM képen egy rögzített küszöbértékkel. A binarizálás egy alapvető képfeldolgozási technika, amely egy szürkeárnyalatos képet bináris képpé alakít, így nélkülözhetetlen eszközzé válik számos alkalmazásban, az orvosi képalkotástól a dokumentumelemzésig.
@@ -114,12 +108,3 @@ Abszolút! Bár az Aspose.Imaging-et gyakran használják az orvosi területen, 
 ### 5. kérdés: Van elérhető próbaverzió az Aspose.Imaging for .NET-ből?
 
 Igen, kipróbálhatja az Aspose.Imaging for .NET próbaverzióját a következő címről: [itt](https://releases.aspose.com/)Lehetővé teszi a funkciók és funkciók felfedezését a vásárlás előtt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

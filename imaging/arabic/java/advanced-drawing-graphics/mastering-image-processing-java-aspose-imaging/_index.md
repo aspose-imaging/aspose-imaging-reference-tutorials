@@ -67,10 +67,6 @@ url: /ar/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صورة جافا باستخدام Aspose.Imaging – دليل متقدم
 
 ## مقدمة
@@ -250,12 +246,3 @@ try (Image image = Image.load(dataDir)) {
 - [معالجة صور فعّالة في جافا باستخدام Aspose.Imaging: التحميل، الفلترة، الحفظ](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [تحسين صور جافا باستخدام Aspose.Imaging: التحميل، تغيير الحجم، التخزين المؤقت، الحفظ](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [معالجة صور متقدمة Aspose Imaging جافا](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

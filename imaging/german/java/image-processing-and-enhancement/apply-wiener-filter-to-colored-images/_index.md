@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbessern Sie farbige Bilder mit dem Wiener-Filter mit Aspose.Imaging für Java
 
 Wenn Sie die Qualität Ihrer Farbbilder verbessern und Rauschen reduzieren möchten, ist Aspose.Imaging für Java genau das Richtige für Sie. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die Anwendung des Wiener-Filters auf Farbbilder. Der Wiener-Filter ist eine leistungsstarke Technik, die die Bildqualität deutlich verbessern kann. Los geht‘s!
@@ -111,11 +105,3 @@ A4: Wenn Sie Fragen haben oder Probleme bei der Verwendung von Aspose.Imaging f�
 ### F5: Kann ich Aspose.Imaging für kommerzielle Zwecke verwenden?
 
 A5: Ja, Sie können Aspose.Imaging für Java für kommerzielle Projekte verwenden. Um eine Lizenz zu erhalten, besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

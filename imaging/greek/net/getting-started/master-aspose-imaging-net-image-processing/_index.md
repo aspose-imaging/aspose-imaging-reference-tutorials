@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Imaging .NET για αποτελεσματική επεξεργασία εικόνας: Φόρτωση, φιλτράρισμα και αποθήκευση
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ image.Save(outputDir + "/ApplyGaussWienerFilter_out.gif");
 - **Αγορά Άδειας Χρήσης**: Σύνδεσμος άμεσης αγοράς διαθέσιμος στο [Σελίδα Αγοράς της Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: Διαθέσιμο στο [Σελίδα κυκλοφοριών](https://releases.aspose.com/imaging/net/) και [Τμήμα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: Για οποιεσδήποτε ερωτήσεις, επισκεφθείτε [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

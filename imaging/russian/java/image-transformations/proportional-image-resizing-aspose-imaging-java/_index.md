@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение пропорционального изменения размера изображения с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -203,11 +198,3 @@ import com.aspose.imaging.examples.Utils;
 - **Бесплатная пробная версия и временная лицензия:** [Попробуйте Aspose.Imaging бесплатно](https://releases.aspose.com/imaging/java/) и [Страница временной лицензии](https://purchase.aspose.com/temporary-license/)
 
 Начните свой путь в обработке изображений с уверенностью, зная, что в вашем распоряжении есть нужные инструменты!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

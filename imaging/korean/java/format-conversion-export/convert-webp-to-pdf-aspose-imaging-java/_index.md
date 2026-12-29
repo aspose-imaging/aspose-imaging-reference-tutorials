@@ -61,11 +61,6 @@ url: /ko/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 제목: Aspose.Imaging Java 마스터하기 - WebP를 PDF로 변환
 
 ## 소개
@@ -275,11 +270,3 @@ A: 물론입니다. `PdfDocumentInfo`를 사용하면 주제, 키워드, 생성 
 
 - [Java에서 Aspose.Imaging으로 WebP를 GIF로 변환: 단계별 가이드](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [Java에서 Aspose.Imaging으로 PNG를 PDF로 변환: 완전 가이드](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

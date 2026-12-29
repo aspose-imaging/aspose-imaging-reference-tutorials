@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie rysowania w .NET z Aspose.Imaging: linie i kształty
 
 ## Wstęp
@@ -258,11 +253,3 @@ Ten przewodnik przeprowadzi Cię przez proces rysowania linii, kształtów i zap
 - Poznaj pełną gamę funkcji oferowanych przez Aspose.Imaging.
 - Warto rozważyć zintegrowanie tych możliwości rysowania z istniejącymi projektami.
 - Podziel się swoimi dziełami lub poproś o opinię społeczność programistów, aby udoskonalić swoje umiejętności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

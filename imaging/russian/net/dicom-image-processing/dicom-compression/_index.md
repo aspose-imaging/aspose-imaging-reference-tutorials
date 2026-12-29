@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сжатие DICOM в Aspose.Imaging для .NET
 
 В мире медицинской визуализации стандарт DICOM (Digital Imaging and Communications in Medicine) имеет первостепенное значение для хранения и обмена медицинскими изображениями. Aspose.Imaging for .NET, мощная библиотека .NET, обеспечивает комплексную поддержку работы с изображениями DICOM. Это руководство проведет вас через процесс сжатия DICOM с использованием Aspose.Imaging for .NET. Мы разберем каждый шаг и подробно объясним процесс.
@@ -159,11 +153,3 @@ A4: Вы можете посетить [Форумы Aspose.Imaging](https://for
 ### В5: Существует ли пробная версия Aspose.Imaging для .NET, доступная для тестирования?
 
 A5: Да, вы можете получить [бесплатная пробная лицензия](https://releases.aspose.com/) для тестирования Aspose.Imaging для .NET перед покупкой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

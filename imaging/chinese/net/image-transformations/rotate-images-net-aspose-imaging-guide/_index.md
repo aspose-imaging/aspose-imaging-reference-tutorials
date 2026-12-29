@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 在 .NET 中旋转图像：综合指南
 
 ## 介绍
@@ -159,11 +154,3 @@ image.Save(outputDir + "RotatingImageOnSpecificAngle_out.jpg");
 - **支持**：访问 [Aspose 论坛](https://forum.aspose.com/c/imaging/14) 寻求帮助和社区讨论。
 
 掌握这些技巧后，你将能够自信地处理各种图像处理任务。祝你编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

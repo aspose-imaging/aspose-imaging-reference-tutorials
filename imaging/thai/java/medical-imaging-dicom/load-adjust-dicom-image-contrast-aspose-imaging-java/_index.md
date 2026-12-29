@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและปรับคอนทราสต์ของภาพ DICOM โดยใช้ Aspose.Imaging Java
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ try (FileInputStream fis = new FileInputStream(inputFile)) {
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะจัดการงานประมวลผลภาพ DICOM ในแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Imaging แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Ladda, kopiera och spara TIFF-ramar
 
 ## Introduktion
@@ -212,11 +207,3 @@ den här handledningen har vi gått igenom det viktigaste för att ladda, kopier
 - **Gratis provperiod**Börja med en gratis provperiod för att testa funktioner på [Asposes webbplats](https://releases.aspose.com/imaging/java/)
 - **Tillfällig licens**Erhåll en tillfällig licens för utökad utvärdering från [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussioner eller sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

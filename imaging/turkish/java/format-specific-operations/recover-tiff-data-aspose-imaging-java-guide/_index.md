@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile Java TIFF Veri Kurtarmayı Uygulama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -239,11 +234,3 @@ Sonra, Aspose.Imaging'in daha gelişmiş özelliklerini keşfetmeyi veya görün
 - **Destek**: https://forum.aspose.com/c/görüntüleme/10
 
 Aspose.Imaging for Java ile TIFF görüntü kurtarmada ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

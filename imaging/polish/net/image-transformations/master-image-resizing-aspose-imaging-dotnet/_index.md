@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zmiany rozmiaru obrazu w .NET z Aspose.Imaging: kompleksowy przewodnik
 
 ## Wstęp
@@ -151,11 +146,3 @@ Jako kolejne kroki rozważ eksplorację innych funkcji Aspose.Imaging lub zagł�
 - **Wsparcie**: https://forum.aspose.com/c/imaging/14
 
 Rozpocznij przygodę ze sztuką przetwarzania obrazu dzięki Aspose.Imaging już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

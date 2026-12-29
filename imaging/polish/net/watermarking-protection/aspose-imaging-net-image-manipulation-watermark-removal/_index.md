@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Imaging .NET: kompleksowy przewodnik po manipulacji obrazami i usuwaniu znaków wodnych
 
 ## Wstęp
@@ -170,11 +165,3 @@ W kolejnym kroku rozważ eksperymentowanie z innymi zaawansowanymi funkcjami Asp
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/imaging/14)
 
 Dzięki eksploracji tych zasobów będziesz mieć solidne podstawy do opanowania Aspose.Imaging i jego możliwości. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

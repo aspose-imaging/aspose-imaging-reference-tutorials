@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать пользовательские каталоги шрифтов и обработку изображений с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -163,11 +158,3 @@ image.Save(outputFileName);
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Мы надеемся, что этот урок дал вам ценную информацию об эффективном использовании Aspose.Imaging для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

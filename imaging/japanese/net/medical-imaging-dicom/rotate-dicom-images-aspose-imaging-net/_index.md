@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET を使用した DICOM 画像の回転: 開発者ガイド
 
 ## 導入
@@ -148,11 +143,3 @@ Aspose.Imaging は .NET Standard と互換性があり、.NET Core 以降のリ�
 - **ダウンロード：** Aspose.Imagingの最新バージョンを入手するには、 [リリースページ](https://releases。aspose.com/imaging/net/).
 - **購入とライセンス:** 購入オプションの詳細については、 [購入](https://purchase.aspose.com/buy) そして [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート：** ご質問や問題がある場合は、 [Asposeフォーラム](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

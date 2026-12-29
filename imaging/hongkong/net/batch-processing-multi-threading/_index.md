@@ -6,18 +6,6 @@ url: /zh-hant/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 .NET 中對 Aspose.Imaging 進行多執行緒處理：批次處理與多執行緒教學
 
 在本指南中，您將了解 **如何在 .NET 中對 Aspose.Imaging 進行多執行緒處理**，以加快批次影像工作流程、減少記憶體壓力，並充分利用現代多核心處理器。我們將說明核心概念、解釋為何多執行緒影像處理重要，並為您指向可直接使用的教學範例，示範在實際專案中的應用。
@@ -76,11 +64,3 @@ A: 臨時授權對多執行緒沒有功能限制；它僅限制評估期間。
 **最後更新：** 2026-02-12  
 **測試環境：** Aspose.Imaging 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

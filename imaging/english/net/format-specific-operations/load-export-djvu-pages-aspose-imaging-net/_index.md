@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Export DjVu Pages as BMP Using Aspose.Imaging .NET - A Complete Guide
 
 ### Introduction
@@ -176,11 +171,3 @@ Ready to dive deeper? Implement these solutions in your projects today!
 - [Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Explore these resources to enhance your understanding and application of Aspose.Imaging .NET for handling DjVu files. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

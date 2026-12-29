@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG EXIF-bewerking onder de knie krijgen met Aspose.Imaging .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -158,11 +153,3 @@ In deze handleiding heb je geleerd hoe je JPEG EXIF-gegevens kunt aanpassen met 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog met het beheersen van JPEG EXIF-modificatie met Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

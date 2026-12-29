@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generování vlastních písem v .NET pomocí Aspose.Imaging a EMF API
 
 ## Zavedení
@@ -184,11 +179,3 @@ Jste připraveni posunout své dovednosti dále? Implementujte tyto techniky a u
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na svou cestu s Aspose.Imaging ještě dnes a pozvedněte své .NET aplikace na novou úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

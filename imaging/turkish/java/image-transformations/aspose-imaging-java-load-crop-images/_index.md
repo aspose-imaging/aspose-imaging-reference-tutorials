@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Başlık: Aspose.Imaging Java'da Ustalaşma: Görüntüleri Zahmetsizce Yükleme ve Kırpma
 
 ## giriiş
@@ -158,11 +153,3 @@ Bu çözümü uygulamaya hazır mısınız? Farklı görüntü türleri ve yapı
 - **Ücretsiz Deneme & Geçici Lisans:** Denemeyle başlayın veya geçici bir lisans talep edin [Aspose Denemeleri](https://releases.aspose.com/imaging/java/) Ve [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Bu kapsamlı kılavuzu takip ederek, artık Aspose.Imaging for Java'yı kullanarak görüntü işleme zorluklarının üstesinden kolaylıkla gelebileceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

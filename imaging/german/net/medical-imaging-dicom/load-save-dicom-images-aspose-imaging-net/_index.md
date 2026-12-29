@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Laden und Speichern von DICOM-Bildern mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -127,11 +122,3 @@ A5: Ja, Aspose.Imaging unterstützt Cloud-Umgebungen und ermöglicht die Integra
 - [Kostenlose Testversion](https://releases.aspose.com/imaging/net/)
 - [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

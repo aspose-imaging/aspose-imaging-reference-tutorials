@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conversion efficace de fichiers WMF en PNG avec Aspose.Imaging dans .NET
 
 ## Introduction
@@ -132,11 +127,3 @@ Vous avez appris à convertir un fichier WMF en PNG avec Aspose.Imaging .NET. Ce
 - **Licence d'achat :** Achetez une licence pour un accès complet via [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit :** Commencez par l'essai gratuit d'Aspose pour tester les fonctionnalités.
 - **Licence temporaire :** Demandez une licence temporaire si vous évaluez le produit en vue de son achat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

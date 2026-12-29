@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obróć obrazy DICOM za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -102,11 +96,3 @@ A4: Oczywiście! Aspose.Imaging for .NET jest przeznaczony dla programistów o k
 ### P5: Czy istnieją opcje licencjonowania dla Aspose.Imaging dla platformy .NET?
 
 A5: Tak, możesz rozważyć opcje licencjonowania, w tym bezpłatny okres próbny i zakup, na stronie [Strona zakupu Aspose.Imaging](https://purchase.aspose.com/buy) I [licencje tymczasowe](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

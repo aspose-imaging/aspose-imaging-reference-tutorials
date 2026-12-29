@@ -76,10 +76,6 @@ url: /ja/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Imagingを使用してベジエ曲線の色を変更する方法
 
 ## はじめに
@@ -270,10 +266,3 @@ A: `pom.xml` が正しいバージョンを参照しているか確認し、Mave
 - [Aspose.Imaging for Java で高度な描画を作成する方法を学ぶ](/imaging/java/advanced-drawing-graphics/)
 - [Aspose.Imaging を使用した Java の線描画マスター：ステップバイステップガイド](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Aspose.Imaging で Java の WMF グラフィックを作成する：包括的ガイド](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Gambar Garis dan Bentuk di Java dengan Aspose.Imaging
 
 ## Perkenalan
@@ -244,11 +239,3 @@ Anda telah mempelajari cara memanfaatkan pustaka Aspose.Imaging untuk menggambar
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Sekarang Anda memiliki panduan lengkap untuk mengimplementasikan fitur menggambar dengan Aspose.Imaging untuk Java, mulailah bereksperimen dan integrasikan teknik ini ke dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

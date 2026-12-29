@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemrosesan Gambar di Java dengan Aspose.Imaging: Panduan Lengkap
 
 ## Perkenalan
@@ -230,11 +225,3 @@ Anda kini telah menguasai teknik-teknik penting menggunakan Aspose.Imaging untuk
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Panduan ini menyediakan dasar yang komprehensif untuk memanfaatkan Aspose.Imaging di Java. Dengan memahami teknik-teknik ini, Anda dapat menyempurnakan aplikasi Anda dengan kemampuan pemrosesan gambar yang canggih. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

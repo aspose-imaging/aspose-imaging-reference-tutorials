@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengoptimalkan Pemrosesan Gambar dengan Aspose.Imaging untuk .NET: Pengaturan Cache dan Palet GIF Kustom
 
 ## Perkenalan
@@ -195,11 +190,3 @@ Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Imaging di [dokumentasi 
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.Imaging .NET hari ini dan buka kemungkinan baru dalam pemrosesan gambar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

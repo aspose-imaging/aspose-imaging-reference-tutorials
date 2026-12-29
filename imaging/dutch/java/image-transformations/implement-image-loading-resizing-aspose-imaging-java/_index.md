@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u het laden en formaat wijzigen van afbeeldingen implementeert met Aspose.Imaging voor Java
 
 ## Invoering
@@ -179,11 +174,3 @@ A5: Absoluut. Het is ontworpen om eenvoudig te integreren en te gebruiken naast 
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/imaging/14)
 
 Met deze uitgebreide handleiding bent u nu klaar om het laden en vergroten/verkleinen van afbeeldingen in Java onder de knie te krijgen met Aspose.Imaging. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /nl/java/image-conversion-and-optimization/raster-image-frame-saving/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rasterafbeeldingsframe opslaan met Aspose.Imaging voor Java
 
 ## Snelle antwoorden
@@ -128,11 +122,3 @@ In deze tutorial hebben we onderzocht hoe **process multi-page tiff java** te ge
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

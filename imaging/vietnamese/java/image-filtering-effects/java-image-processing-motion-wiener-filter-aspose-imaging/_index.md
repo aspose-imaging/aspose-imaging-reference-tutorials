@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Bộ lọc Wiener chuyển động với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A: Kiểm tra [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn toàn diện này sẽ giúp bạn áp dụng Bộ lọc Wiener chuyển động hiệu quả, nâng cao các dự án xử lý hình ảnh dựa trên Java của bạn với Aspose.Imaging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

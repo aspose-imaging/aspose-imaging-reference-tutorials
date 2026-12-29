@@ -8,11 +8,6 @@ url: /ru/java/image-creation-drawing/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание изображений и уроки рисования с Aspose.Imaging для Java
 
 Если вы хотите **combine images Java**‑style или программно рисовать графику, вы попали в нужное место. Этот центр собирает все необходимые руководства Aspose.Imaging для Java, которые помогут вам освоить создание изображений, рисование фигур и продвинутую обработку. Хотите **draw shapes Java**, **create BMP images Java** или просто смешать и объединить изображения — каждый гид проведёт вас через код шаг за шагом.
@@ -137,11 +132,3 @@ A: Абсолютно. Библиотека чисто Java и может выз
 **Last Updated:** 2026-01-04  
 **Tested With:** Aspose.Imaging 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

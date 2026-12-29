@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 创建并保存带有自定义 XMP 元数据的 TIFF 图像
 ## 介绍
 您是否希望在软件开发或数字资产管理工作中有效地管理图像元数据？处理图像元数据对于精确的操作和组织至关重要。本教程将指导您使用 Aspose.Imaging for .NET 创建和保存带有自定义 XMP 元数据的 TIFF 图像，从而增强您的工作流程并轻松维护全面的元数据记录。
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## 结论
 在本教程中，我们探索了如何使用 Aspose.Imaging for .NET 创建和保存带有自定义 XMP 元数据的 TIFF 图像。按照概述的步骤，您可以增强图像管理功能并确保元数据记录的全面性。为了加深您的理解，您可以进一步尝试不同类型的元数据包，并探索 Aspose.Imaging 提供的其他功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

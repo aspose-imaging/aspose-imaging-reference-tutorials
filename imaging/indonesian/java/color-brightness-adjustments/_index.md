@@ -12,11 +12,6 @@ url: /id/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Warna Latar Belakang PNG dan Menyesuaikan Kecerahan dengan Aspose.Imaging Java
 
 Temukan cara meningkatkan kualitas gambar melalui penyesuaian warna dan kecerahan menggunakan tutorial Aspose.Imaging Java kami yang komprehensif. Dalam panduan ini Anda akan **mengubah warna latar belakang PNG** sekaligus belajar menyesuaikan nilai kecerahan, kontras, dan gamma secara programatis. Setiap tutorial menyediakan contoh kode Java praktis untuk skenario peningkatan umum, membantu Anda membangun aplikasi yang lebih efektif yang dapat meningkatkan kualitas gambar dan daya tarik visual.
@@ -85,11 +80,3 @@ A: Perpustakaan mendukung Java 8 dan versi selanjutnya.
 **Terakhir Diperbarui:** 2026-04-22  
 **Diuji Dengan:** Aspose.Imaging for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 將 CMX 轉換為 PDF：逐步指南
 
 ## 介紹
@@ -178,11 +173,3 @@ File.Delete(Path.Combine(dataDir, "MultiPage.pdf"));
 - **支援**： [Aspose 成像論壇](https://forum.aspose.com/c/imaging/14) 
 
 遵循本指南，您可以輕鬆處理 CMX 到 PDF 的轉換。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

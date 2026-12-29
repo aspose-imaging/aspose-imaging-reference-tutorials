@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí proporcionální změny velikosti obrázků pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -203,11 +198,3 @@ Připraveni to vyzkoušet? Přejděte na [Dokumentace k Aspose.Imaging](https://
 - **Bezplatná zkušební verze a dočasná licence:** [Vyzkoušejte Aspose.Imaging zdarma](https://releases.aspose.com/imaging/java/) a [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu zpracování obrazu s důvěrou a vězte, že máte k dispozici ty správné nástroje!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

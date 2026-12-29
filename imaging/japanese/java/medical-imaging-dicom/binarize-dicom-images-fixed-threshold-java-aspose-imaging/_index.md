@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して DICOM 画像に固定しきい値で二値化を実行する方法
 
 ## 導入
@@ -174,11 +169,3 @@ DICOM 画像の 2 値化には、いくつかの実用的な用途がありま�
 - **無料トライアルと一時ライセンス**購入前に試す [リリース](https://releases.aspose.com/imaging/java/) または一時ライセンスを取得する [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 
 このチュートリアルに従うことで、Aspose.Imaging for Java を使用してDICOM画像に固定しきい値の2値化を効果的に実装できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพใน .NET ด้วย Aspose.Imaging: คู่มือสำหรับนักพัฒนาที่ครอบคลุม
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ A5: เยี่ยมชม [ฟอรั่มสนับสนุน Aspose]
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดของ Aspose.Imaging จาก [ที่นี่](https://releases-aspose.com/imaging/net/).
 - **ซื้อ:** ซื้อใบอนุญาตสำหรับการใช้งานเชิงพาณิชย์ผ่านทาง [พอร์ทัลการจัดซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** ทดลองใช้คุณสมบัติต่างๆ พร้อมใบอนุญาตชั่วคราวได้ที่ [หน้าทดลองของ Aspose](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

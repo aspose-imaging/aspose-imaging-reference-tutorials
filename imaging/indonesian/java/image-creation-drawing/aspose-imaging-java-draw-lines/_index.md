@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Gambar Menakjubkan dengan Aspose.Imaging Java: Panduan Lengkap untuk Menggambar Garis
 
 ## Perkenalan
@@ -237,11 +232,3 @@ Sepanjang tutorial ini, kami mengeksplorasi cara mengonfigurasi opsi bitmap dan 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat meningkatkan pemahaman dan penggunaan Aspose.Imaging for Java dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,11 +15,6 @@ url: /ru/java/compression-optimization/efficient-image-handling-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как эффективно загружать, изменять размер, кэшировать и сохранять изображения с помощью Aspose.Imaging для Java
 
 ## Introduction
@@ -272,14 +267,6 @@ A: Бесплатная пробная версия не ограничена д
 - **Поддержка**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) 
 
 С этим всесторонним руководством вы полностью готовы начать интеграцию Aspose.Imaging в свои Java‑проекты для эффективного управления изображениями. Приятного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

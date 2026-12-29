@@ -15,11 +15,6 @@ url: /pt/java/compression-optimization/optimize-gif-compression-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Realizar Compressão GIF com Perda em Java Usando Aspose.Imaging
 
 ## Introdução
@@ -198,14 +193,6 @@ A5: Sim, você pode participar da discussão em [Aspose Imaging Forum](https://f
 - **Suporte:** Participe da discussão no [Aspose Imaging Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia, você pode **compactar gif animado** de forma eficiente usando Aspose.Imaging para Java, obtendo tamanhos menores enquanto preserva a qualidade visual que seus usuários esperam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

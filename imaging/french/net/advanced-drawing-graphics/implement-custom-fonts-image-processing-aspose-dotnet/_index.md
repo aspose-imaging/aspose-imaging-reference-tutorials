@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter des répertoires de polices personnalisées et le traitement d'images avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -163,11 +158,3 @@ Vous avez maintenant découvert comment exploiter Aspose.Imaging pour .NET pour 
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Nous espérons que ce tutoriel vous aura apporté de précieuses informations sur l'utilisation efficace d'Aspose.Imaging pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java onder de knie krijgen: ellipsen tekenen met gestippelde en doorlopende contouren
 
 ## Invoering
@@ -209,11 +204,3 @@ Door deze handleiding te volgen, heb je geleerd hoe je ellipsen tekent met zowel
 - **Steun**: https://forum.aspose.com/c/imaging/14
 
 We hopen dat je deze tutorial nuttig vond. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

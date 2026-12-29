@@ -10,12 +10,6 @@ url: /tr/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Su İşareti Ekleme – Çapraz Görüntü Su İşareti (Java)
 
 Eğer resimlerinize şık bir çapraz yönlendirme ile **how to add watermark** eklemek istiyorsanız, Aspose.Imaging for Java bunu zahmetsiz hale getirir. Bu adım‑adım öğreticide, bir JPG (veya desteklenen herhangi bir) görüntüye 45‑derece döndürülmüş metin su işareti eklemeyi göstereceğiz. Java sihirbazı olmanıza gerek yok – her blok sade bir dille açıklanmıştır, böylece sonucu dakikalar içinde yeniden oluşturabilirsiniz.
@@ -176,11 +170,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **Son Güncelleme:** 2026-01-09  
 **Test Edilen:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

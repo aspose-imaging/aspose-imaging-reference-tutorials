@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να χειριστείτε εικόνες JPEG με το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -201,11 +196,3 @@ try (JpegImage image = new JpegImage(1000, 1000)) {
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον πλήρως προετοιμασμένοι να τελειοποιήσετε τον χειρισμό εικόνων χρησιμοποιώντας το Aspose.Imaging σε Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

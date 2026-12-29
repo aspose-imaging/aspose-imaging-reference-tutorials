@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET'te Bezier Eğrilerinin Çizilmesi
 
 Aspose.Imaging for .NET, görüntü düzenleme ve işleme için kapsamlı destek sağlayan güçlü bir kütüphanedir. Bu eğitimde, Aspose.Imaging for .NET kullanarak Bezier eğrileri çizme sürecinde size rehberlik edeceğiz. Bezier eğrileri, .NET uygulamalarınızda pürüzsüz ve görsel olarak çekici grafikler oluşturmak için olmazsa olmazdır.
@@ -134,11 +128,3 @@ C4: Evet, Aspose.Imaging for .NET, BMP, PNG, JPEG ve daha fazlası dahil olmak �
 ### S5: Aspose.Imaging for .NET için ek kaynakları ve desteği nerede bulabilirim?
 
 A5: Keşfedebilirsiniz [belgeleme](https://reference.aspose.com/imaging/net/) Aspose.Imaging for .NET için yardım isteyin ve [Aspose.Görüntüleme forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

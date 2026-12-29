@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile DICOM Görüntü Yeniden Boyutlandırmada Ustalaşma
 
 Java uygulamalarınızda DICOM görüntülerini orantılı olarak yeniden boyutlandırmakta zorluk mu çekiyorsunuz? Yalnız değilsiniz. Birçok geliştirici, özel biçimleri ve hassasiyete olan ihtiyaçlarından dolayı DICOM gibi tıbbi görüntüleme dosyalarını işlerken zorluklarla karşılaşıyor. Bu kapsamlı kılavuzda, görüntü bütünlüğünü korurken orantılı yükseklik ayarlamalarına odaklanarak Aspose.Imaging for Java kullanarak DICOM görüntülerini verimli bir şekilde yeniden boyutlandırmayı inceleyeceğiz.
@@ -207,11 +202,3 @@ Bu kılavuzda, Aspose.Imaging for Java kullanarak DICOM görüntülerini orantı
 - **Destek**: https://forum.aspose.com/c/görüntüleme/10
 
 Bu kaynaklardan yararlanarak, anlayışınızı derinleştirebilir ve Aspose.Imaging'i Java uygulamalarınızda etkili bir şekilde uygulayabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

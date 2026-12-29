@@ -10,14 +10,6 @@ url: /id/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gambar Kosong Aspose – Gambar Persegi Panjang di .NET
 
 Membuat dan memanipulasi gambar dalam aplikasi .NET dapat terasa menakutkan, tetapi dengan Aspose.Imaging Anda dapat **membuat gambar kosong Aspose** hanya dengan beberapa baris kode dan kemudian menggambar bentuk di atasnya. Pada tutorial ini kami akan membahas seluruh proses — dari menyiapkan kanvas kosong hingga menggambar persegi panjang—sehingga Anda dapat langsung menambahkan grafik ke proyek .NET Anda.
@@ -128,14 +120,6 @@ J: Ganti `BmpOptions` dengan `PngOptions` dan sesuaikan ekstensi file yang bersa
 
 **T: Di mana saya dapat menemukan dokumentasi lebih detail?**  
 J: Akses referensi API lengkap [di sini](https://reference.aspose.com/imaging/net/) dan bergabung dengan komunitas di [forum Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

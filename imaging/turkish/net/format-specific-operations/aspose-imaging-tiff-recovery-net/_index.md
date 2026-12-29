@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te TIFF Kurtarma için Aspose.Imaging'in Uygulanması: Bir Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -199,11 +194,3 @@ Aspose.Imaging ile becerilerinizi daha da geliştirmek için görüntü dönüş
    - Aspose.Imaging güçlü bir araç olsa da, etkinliği bozulmanın kapsamına ve niteliğine bağlı olarak değişebilir.
 3. **Aspose.Imaging'i kullanmak için lisansa ihtiyaç var mı?**
    - Değerlendirme dışı özellikler için deneme lisansı veya tam satın alma gereklidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

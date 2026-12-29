@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la binarización de imágenes con umbral fijo usando Aspose.Imaging Java
 
 **Introducción**
@@ -194,11 +189,3 @@ A5: Sí, Aspose.Imaging admite una amplia gama de formatos de imagen, incluidos 
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Al seguir este tutorial, adquirirás las habilidades necesarias para abordar eficazmente las tareas de binarización de imágenes con Aspose.Imaging para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

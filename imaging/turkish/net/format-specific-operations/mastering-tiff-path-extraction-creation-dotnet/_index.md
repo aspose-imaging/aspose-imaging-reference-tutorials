@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Kullanarak .NET ile TIFF Yolu Çıkarma ve Oluşturmada Ustalaşma
 
 ## giriiş
@@ -214,11 +209,3 @@ Artık Aspose.Imaging .NET kullanarak TIFF görüntüleri içinde kırpma yollar
 - **İndirmek:** [Aspose.Görüntüleme Sürümleri](https://releases.aspose.com/imaging/net/)
 - **Satın almak:** [Aspose.Total'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [.NET için Aspose.Imaging'i deneyin](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

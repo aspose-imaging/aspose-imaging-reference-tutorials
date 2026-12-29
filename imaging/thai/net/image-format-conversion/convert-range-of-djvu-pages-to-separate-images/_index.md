@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงช่วงของหน้า DJVU ให้เป็นรูปภาพแยกใน Aspose.Imaging สำหรับ .NET
 
 หากคุณกำลังมองหาไลบรารี .NET ที่ทรงพลังสำหรับจัดการงานการแปลงและจัดการรูปภาพ Aspose.Imaging สำหรับ .NET ถือเป็นตัวเลือกที่สมบูรณ์แบบ ในบทช่วยสอนนี้ เราจะแนะนำคุณตลอดกระบวนการแปลงเพจ DJVU ต่างๆ ให้เป็นรูปภาพแยกกันโดยใช้ Aspose.Imaging คุณจะพบคำแนะนำทีละขั้นตอนและตัวอย่างโค้ดเพื่อช่วยให้คุณบรรลุภารกิจนี้ได้
@@ -116,11 +110,3 @@ A4: Aspose.Imaging สำหรับ .NET รองรับรูปแบบ�
 ### คำถามที่ 5: ฉันจะได้รับการสนับสนุนและความช่วยเหลือหากประสบปัญหาได้หรือไม่
 
 A5: ใช่ คุณสามารถขอความช่วยเหลือและเชื่อมต่อกับชุมชนได้ที่ [ฟอรั่ม Aspose.Imaging](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

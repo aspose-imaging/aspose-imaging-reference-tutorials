@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعريفية لبيانات الصور الوصفية وEXIF في .NET باستخدام Aspose.Imaging
 
 توفر دروسنا التعليمية حول البيانات الوصفية وEXIF إرشادات شاملة لإدارة معلومات الصور باستخدام Aspose.Imaging في .NET. توضح هذه الأدلة المفصلة كيفية قراءة بيانات EXIF وكتابتها، وإدارة بيانات XMP الوصفية، ومعالجة معلومات الصور المصغرة، وحفظ البيانات الوصفية أثناء معالجة الصور. يتضمن كل درس أمثلة برمجية كاملة بلغة C# لحالات البيانات الوصفية الشائعة، مما يساعدك على بناء تطبيقات قوية تحافظ على معلومات الصور المهمة طوال سير عمل المعالجة.
@@ -48,11 +43,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

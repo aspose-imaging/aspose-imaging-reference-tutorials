@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile Görüntü Dithering'inde Ustalaşın: JPEG'i BMP'ye Dönüştürün
 
 ## giriiş
@@ -153,11 +148,3 @@ A5: Ayrıntılı dokümanlar şu adreste bulunabilir: [Aspose.Imaging .NET Belge
 - **Destek Forumu**: [Aspose.Görüntüleme Desteği](https://forum.aspose.com/c/imaging/14)
 
 Keyifli kodlamalar ve Aspose.Imaging ile görüntü işleme ihtiyaçlarınızı gerçeğe dönüştürmek için denemeler yapmanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /vi/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-i
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải ảnh java với Aspose.Imaging – hướng dẫn nâng cao
 
 ## Giới thiệu
@@ -248,12 +244,3 @@ A: Quên đóng stream ảnh, bỏ qua các quirks đặc thù của định d�
 - [Xử lý ảnh hiệu quả trong Java với Aspose.Imaging: Tải, Lọc, Lưu](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Tối ưu hoá ảnh Java với Aspose.Imaging: Tải, Thay đổi kích thước, Cache, Lưu](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Manipulation ảnh nâng cao Aspose Imaging Java](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

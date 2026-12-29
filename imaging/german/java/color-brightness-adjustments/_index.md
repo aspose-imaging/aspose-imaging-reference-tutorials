@@ -12,11 +12,6 @@ url: /de/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man die PNG-Hintergrundfarbe ändert und die Helligkeit mit Aspose.Imaging Java
 
 Entdecken Sie, wie Sie die Bildqualität durch Farb‑ und Helligkeitsanpassungen mit unseren umfassenden Aspose.Imaging Java‑Tutorials verbessern können. In diesem Leitfaden **PNG-Hintergrundfarbe ändern**, während Sie gleichzeitig lernen, Helligkeit, Kontrast und Gamma‑Werte programmgesteuert anzupassen. Jedes Tutorial liefert praktische Java‑Code‑Beispiele für gängige Verbesserungs‑Szenarien und hilft Ihnen, effektivere Anwendungen zu erstellen, die die Bildqualität und visuelle Attraktivität steigern.
@@ -85,11 +80,3 @@ Erfahren Sie, wie Sie die Bildhelligkeit mit Aspose.Imaging für Java effizient 
 **Zuletzt aktualisiert:** 2026-04-22  
 **Getestet mit:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,11 +53,6 @@ url: /ru/java/format-specific-operations/aspose-imaging-java-check-jpeg-quality/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging Java: Проверка качества JPEG‑изображений
 
 ## Введение
@@ -247,12 +242,3 @@ public class LoadAndCheckJpegQuality {
 - [Автоматическое вращение JPEG‑изображений с Aspose.Imaging в Java | Пошаговое руководство](/imaging/java/image-transformations/auto-rotate-jpeg-images-aspose-imaging-java/)
 - [Извлечение миниатюр JPEG с Aspose.Imaging для Java: Пошаговое руководство](/imaging/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/)
 - [Конвертация JPEG в PNG с помощью Aspose.Imaging Java: Руководство разработчика](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

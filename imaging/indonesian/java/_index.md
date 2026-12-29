@@ -75,10 +75,6 @@ url: /id/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan lengkap pemrosesan gambar Java dengan Aspose.Imaging
 
 ## Transformasikan aplikasi Java Anda dengan pemrosesan gambar profesional
@@ -150,42 +146,42 @@ Aspose.Imaging menyertakan filter siap pakai seperti Gaussian blur, Wiener filte
 Jalur pembelajaran yang disusun dengan cermat membawa Anda dari konsep dasar hingga implementasi perusahaan tingkat lanjutan:
 
 ### Dasar & penyiapan
-- [Memulai]({{< relref "getting-started/_index.md" >}}) - Instalasi cepat, penyiapan lisensi, dan aplikasi pemrosesan gambar pertama Anda
-- [Memuat & Menyimpan Gambar]({{< relref "image-loading-saving/_index.md" >}}) - Kuasai penanganan file efisien, pemrosesan aliran, dan teknik optimasi memori
+- [Memulai](getting-started/) - Instalasi cepat, penyiapan lisensi, dan aplikasi pemrosesan gambar pertama Anda
+- [Memuat & Menyimpan Gambar](image-loading-saving/) - Kuasai penanganan file efisien, pemrosesan aliran, dan teknik optimasi memori
 
 ### Operasi gambar inti
-- [Pembuatan & Penggambaran Gambar]({{< relref "image-creation-drawing/_index.md" >}}) - Hasilkan gambar secara programatik dengan operasi grafis lanjutan dan alat menggambar khusus
-- [Transformasi Gambar]({{< relref "image-transformations/_index.md" >}}) - Terapkan skala presisi, rotasi, pemotongan, dan koreksi perspektif
-- [Penyesuaian Warna & Kecerahan]({{< relref "color-brightness-adjustments/_index.md" >}}) - Manajemen warna profesional, ekualisasi histogram, dan peningkatan otomatis
+- [Pembuatan & Penggambaran Gambar](image-creation-drawing/) - Hasilkan gambar secara programatik dengan operasi grafis lanjutan dan alat menggambar khusus
+- [Transformasi Gambar](image-transformations/) - Terapkan skala presisi, rotasi, pemotongan, dan koreksi perspektif
+- [Penyesuaian Warna & Kecerahan](color-brightness-adjustments/) - Manajemen warna profesional, ekualisasi histogram, dan peningkatan otomatis
 
 ### Teknik pemrosesan lanjutan
-- [Penyaringan & Efek Gambar]({{< relref "image-filtering-effects/_index.md" >}}) - Terapkan filter canggih termasuk Gaussian blur, Wiener filtering, deteksi tepi, dan kernel konvolusi khusus
-- [Masking & Transparansi Gambar]({{< relref "image-masking-transparency/_index.md" >}}) - Alat seleksi lanjutan, manipulasi kanal alfa, dan operasi komposit kompleks
-- [Kompresi & Optimasi]({{< relref "compression-optimization/_index.md" >}}) - Algoritma kompresi cerdas yang menyeimbangkan ukuran file dan kualitas untuk kinerja optimal
+- [Penyaringan & Efek Gambar](image-filtering-effects/) - Terapkan filter canggih termasuk Gaussian blur, Wiener filtering, deteksi tepi, dan kernel konvolusi khusus
+- [Masking & Transparansi Gambar](image-masking-transparency/) - Alat seleksi lanjutan, manipulasi kanal alfa, dan operasi komposit kompleks
+- [Kompresi & Optimasi](compression-optimization/) - Algoritma kompresi cerdas yang menyeimbangkan ukuran file dan kualitas untuk kinerja optimal
 
 ### Aplikasi khusus
-- [Imaging Medis (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - Pemrosesan DICOM yang sesuai dengan standar kesehatan dengan manipulasi tag dan kepatuhan standar
-- [Grafik Vektor & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - Pemrosesan vektor skalabel, optimasi SVG, dan konversi vektor‑ke‑raster
-- [Animasi & Gambar Multi‑frame]({{< relref "animation-multi-frame-images/_index.md" >}}) - Pembuatan animasi GIF, manipulasi frame TIFF, dan generasi konten dinamis
+- [Imaging Medis (DICOM)](medical-imaging-dicom/) - Pemrosesan DICOM yang sesuai dengan standar kesehatan dengan manipulasi tag dan kepatuhan standar
+- [Grafik Vektor & SVG](vector-graphics-svg/) - Pemrosesan vektor skalabel, optimasi SVG, dan konversi vektor‑ke‑raster
+- [Animasi & Gambar Multi‑frame](animation-multi-frame-images/) - Pembuatan animasi GIF, manipulasi frame TIFF, dan generasi konten dinamis
 
 ### Keahlian spesifik format
-- [Operasi Spesifik Format]({{< relref "format-specific-operations/_index.md" >}}) - Penanganan optimal untuk JPEG, PNG, TIFF, dan format lain dengan pemanfaatan fitur spesifik format
-- [Konversi & Ekspor Format]({{< relref "format-conversion-export/_index.md" >}}) - Konversi lintas format mulus dengan preservasi metadata dan optimasi kualitas
-- [Operasi Metadata & EXIF]({{< relref "metadata-exif-operations/_index.md" >}}) - Manajemen metadata lengkap untuk alur kerja aset digital
+- [Operasi Spesifik Format](format-specific-operations/) - Penanganan optimal untuk JPEG, PNG, TIFF, dan format lain dengan pemanfaatan fitur spesifik format
+- [Konversi & Ekspor Format](format-conversion-export/) - Konversi lintas format mulus dengan preservasi metadata dan optimasi kualitas
+- [Operasi Metadata & EXIF](metadata-exif-operations/) - Manajemen metadata lengkap untuk alur kerja aset digital
 
 ### Solusi perusahaan
-- [Pemrosesan Batch & Multi‑threading]({{< relref "batch-processing-multi-threading/_index.md" >}}) - Alur kerja pemrosesan volume tinggi dengan eksekusi paralel dan pemantauan kemajuan
-- [Manajemen Memori & Kinerja]({{< relref "memory-management-performance/_index.md" >}}) - Strategi optimasi JVM untuk aplikasi pemrosesan gambar skala besar
-- [Watermarking & Perlindungan]({{< relref "watermarking-protection/_index.md" >}}) - Manajemen hak digital, perlindungan hak cipta, dan implementasi keamanan merek
+- [Pemrosesan Batch & Multi‑threading](batch-processing-multi-threading/) - Alur kerja pemrosesan volume tinggi dengan eksekusi paralel dan pemantauan kemajuan
+- [Manajemen Memori & Kinerja](memory-management-performance/) - Strategi optimasi JVM untuk aplikasi pemrosesan gambar skala besar
+- [Watermarking & Perlindungan](watermarking-protection/) - Manajemen hak digital, perlindungan hak cipta, dan implementasi keamanan merek
 
 ### Pengembangan lanjutan
-- [Penggambaran & Grafik Lanjutan]({{< relref "advanced-drawing-graphics/_index.md" >}}) - Pemrograman grafik kompleks, bentuk khusus, dan teknik rendering canggih
-- [Konversi & Optimasi Gambar]({{< relref "image-conversion-and-optimization/_index.md" >}}) - Konversi format cerdas dengan strategi optimasi otomatis
-- [Pemrosesan & Peningkatan Gambar]({{< relref "image-processing-and-enhancement/_index.md" >}}) - Algoritma peningkatan kualitas, pengurangan noise, dan teknik restorasi
+- [Penggambaran & Grafik Lanjutan](advanced-drawing-graphics/) - Pemrograman grafik kompleks, bentuk khusus, dan teknik rendering canggih
+- [Konversi & Optimasi Gambar](image-conversion-and-optimization/) - Konversi format cerdas dengan strategi optimasi otomatis
+- [Pemrosesan & Peningkatan Gambar](image-processing-and-enhancement/) - Algoritma peningkatan kualitas, pengurangan noise, dan teknik restorasi
 
 ### Integrasi & alur kerja
-- [Konversi & Pemrosesan Dokumen]({{< relref "document-conversion-and-processing/_index.md" >}}) - Alur kerja imaging dokumen untuk manajemen konten perusahaan
-- [Penanganan Metafile & Gambar Vektor]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - Dukungan format vektor lanjutan termasuk WMF, EMF, dan pemrosesan metafile khusus
+- [Konversi & Pemrosesan Dokumen](document-conversion-and-processing/) - Alur kerja imaging dokumen untuk manajemen konten perusahaan
+- [Penanganan Metafile & Gambar Vektor](metafile-and-vector-image-handling/) - Dukungan format vektor lanjutan termasuk WMF, EMF, dan pemrosesan metafile khusus
 
 ## Aplikasi dunia nyata & kasus penggunaan
 
@@ -234,11 +230,3 @@ A: Lisensi evaluasi gratis sudah cukup untuk pengembangan; lisensi komersial dip
 - [Ubah Ukuran JPG & Buat TIFF dengan Aspose.Imaging Java: Panduan Lengkap](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [Manipulasi Gambar Efisien di Java dengan Aspose.Imaging: Panduan Lengkap](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [Tutorial Pemrosesan Gambar Java: JPEG ke PNG menggunakan Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

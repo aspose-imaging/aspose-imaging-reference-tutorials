@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití Wienerova filtru na obrázky pomocí Aspose.Imaging pro Javu
-
 
 Ve světě digitálního zpracování obrazu je Wienerův filtr mocným nástrojem pro zlepšení kvality obrázků snížením šumu a zlepšením jejich jasnosti. Aspose.Imaging for Java, přední knihovna pro práci s obrázky v Javě, poskytuje vývojářům možnost snadno aplikovat Wienerův filtr na obrázky. V tomto podrobném tutoriálu vás provedeme procesem aplikace Wienerova filtru na obrázky pomocí Aspose.Imaging for Java.
 
@@ -113,11 +106,3 @@ A4: Aspose.Imaging pro Javu je navržen tak, aby byl uživatelsky přívětivý 
 ### Q5: Jak mohu získat podporu pro Aspose.Imaging pro Javu?
 
 A5: Podporu a pomoc můžete najít v [Fóra Aspose.Imaging pro Javu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

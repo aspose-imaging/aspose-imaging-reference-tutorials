@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان رسم الصور باستخدام Aspose.Imaging لـ .NET
 
 في هذا البرنامج التعليمي، سنستكشف كيفية إنشاء رسومات بيانية مذهلة باستخدام Aspose.Imaging لـ .NET. Aspose.Imaging هي مكتبة قوية توفر مجموعة واسعة من الميزات للعمل مع الصور والرسومات في تطبيقات .NET. سنركز على الرسم باستخدام فئة GraphicsPath، مع شرح كل خطوة لمساعدتك على إنشاء رسومات جذابة بصريًا بسهولة.
@@ -129,11 +123,3 @@ A4: نعم، يمكنك تجربة Aspose.Imaging لـ .NET عن طريق تنز
 ### س5: كيف يمكنني شراء ترخيص لـ Aspose.Imaging لـ .NET؟
 
 A5: يمكنك شراء ترخيص لـ Aspose.Imaging لـ .NET من موقع الويب على [هذا الرابط](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

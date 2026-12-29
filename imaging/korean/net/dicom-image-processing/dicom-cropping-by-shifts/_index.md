@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET을 사용하여 DICOM 이미지 자르기
 
 의료 영상, 특히 DICOM 영상을 자르는 것은 의료 산업에서 매우 중요한 작업입니다. 이를 통해 의료 전문가는 특정 관심 영역에 집중하고, 원치 않는 요소를 제거하며, 진단 데이터의 시각적 표현을 향상시킬 수 있습니다. 이 튜토리얼에서는 .NET 애플리케이션에서 영상 처리 작업을 간소화하는 강력한 라이브러리인 Aspose.Imaging for .NET을 사용하여 DICOM 영상을 자르는 방법을 살펴보겠습니다.
@@ -108,11 +102,3 @@ A4: Aspose.Imaging for .NET에 대한 지원을 요청하고 토론에 참여할
 ### Q5: 비의료용 이미지 처리 애플리케이션에서 Aspose.Imaging for .NET을 사용할 수 있나요?
 
 A5: 물론입니다! Aspose.Imaging for .NET은 의료 영상 처리에 유용하지만, 다양한 분야의 광범위한 이미지 처리 작업에도 사용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

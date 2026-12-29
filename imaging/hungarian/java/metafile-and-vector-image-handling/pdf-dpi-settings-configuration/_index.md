@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek konvertálása PDF-be az Aspose.Imaging for Java segítségével
 
 A mai digitális korban a képek manipulálásának és konvertálásának képessége értékes készség. Akár grafikai tervezési projekten dolgozik, akár dokumentumokat archivál, vagy egyszerűen csak a képeket kell egy könnyebben hozzáférhető formátumba konvertálni, az Aspose.Imaging for Java hatékony megoldást kínál. Ebben a lépésről lépésre bemutatjuk, hogyan konvertálhat képeket PDF formátumba az Aspose.Imaging for Java segítségével.
@@ -102,11 +96,3 @@ A4: Az Aspose.Imaging for Java számos képformátumot támogat, beleértve a BM
 ### 5. kérdés: Testreszabhatom a PDF beállításait a képek konvertálásakor?
 
 V5: Természetesen! A PDF beállításait igényei szerint módosíthatja, például a tömörítés beállítását, a metaadatok megadását és egyebeket. A részletes beállításokért lásd a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

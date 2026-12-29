@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Imaging ile DICOM Görüntü İşleme
-
 
 Aspose.Imaging for .NET ile DICOM görüntü işleme sanatında ustalaşmak için can atıyor musunuz? Başka yere bakmayın! Bu eğitim serisinde, tıbbi görüntüleri kolaylıkla geliştirmeniz ve düzenlemeniz için çeşitli teknikler konusunda size rehberlik edeceğiz. İster bir tıp uzmanı, ister bir geliştirici veya sadece meraklı bir öğrenci olun, bu eğitimler size Aspose.Imaging for .NET'ten en iyi şekilde yararlanmanız için gereken bilgi ve becerileri kazandıracaktır.
 
@@ -116,11 +109,3 @@ Aspose.Imaging kullanarak .NET'te görüntüleri DICOM formatına nasıl aktarac
 Güçlü bir görüntü işleme kütüphanesi olan Aspose.Imaging for .NET ile DICOM görüntülerinde gri tonlamanın nasıl gerçekleştirileceğini öğrenin.
 ### [.NET için Aspose.Imaging'de XMP Etiketlerinin Depolanması Desteği](./support-storing-xmp-tags/)
 .NET için Aspose.Imaging kullanarak DICOM görüntülerine XMP meta verilerinin nasıl ekleneceğini öğrenin. Bu adım adım kılavuzla görüntü yönetimini ve organizasyonunu optimize edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

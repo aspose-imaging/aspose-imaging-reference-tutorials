@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und zeigen Sie ein Bild mit Aspose.Imaging für Java an
 
 ## Einführung
@@ -176,11 +171,3 @@ A5: Verwendung `image.resize(width, height)` um die Abmessungen nach Bedarf anzu
 - **Unterstützung**: https://forum.aspose.com/c/imaging/14
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, Bilder in Ihren Java-Anwendungen mit Aspose.Imaging effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

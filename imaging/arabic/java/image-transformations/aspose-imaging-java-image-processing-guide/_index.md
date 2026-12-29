@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا باستخدام مكتبة Aspose.Imaging
 
 ## مقدمة
@@ -267,11 +262,3 @@ public class SaveImage {
 - **يدعم:** https://forum.aspose.com/c/imaging/14
 
 قم برفع معالجة الصور الخاصة بك باستخدام Java إلى المستوى التالي من خلال الاستفادة من ميزات Aspose.Imaging القوية اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

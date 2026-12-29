@@ -8,17 +8,6 @@ url: /zh/net/basic-drawing/
 weight: 22
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 进行基础绘图
 
 如果你曾惊叹于数字图形的美丽并想知道如何创建它们，你来对地方了。**在本指南中，你将学习如何使用 Aspose.Imaging for .NET 创建椭圆**，同时掌握其他基本绘图原语。Aspose.Imaging for .NET 打开了无限可能，让你通过绘图释放创意。无论你是经验丰富的开发者，还是刚刚涉足 .NET 图形世界，这些一步一步的指南都能让过程变得轻松愉快。
@@ -89,11 +78,3 @@ A: 请查看上面列出的详细子教程或访问官方 Aspose.Imaging 文档�
 **最后更新：** 2026-02-09  
 **测试环境：** Aspose.Imaging for .NET（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

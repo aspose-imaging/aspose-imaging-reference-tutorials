@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images en Java avec la bibliothèque Aspose.Imaging
 
 ## Introduction
@@ -267,11 +262,3 @@ Explorez plus de ressources et d'options de soutien sur :
 - **Soutien:** https://forum.aspose.com/c/imaging/14
 
 Faites passer votre traitement d'images Java au niveau supérieur en exploitant dès aujourd'hui les puissantes fonctionnalités d'Aspose.Imaging !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

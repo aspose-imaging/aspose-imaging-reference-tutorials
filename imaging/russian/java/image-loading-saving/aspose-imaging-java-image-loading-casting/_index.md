@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение загрузки и трансляции изображений с помощью Aspose.Imaging для Java
 
 ## Введение
@@ -170,11 +165,3 @@ RasterImage rasterImage = (RasterImage) image;
 - **Поддерживать**: Получите помощь через [Форум Aspose](https://forum.aspose.com/c/imaging/14).
 
 Используя Aspose.Imaging для Java, вы готовы легко и эффективно решать сложные задачи обработки изображений. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET教程中的BMP RLE4压缩
 
 Aspose.Imaging for .NET 是一个功能强大的库，使开发人员能够处理各种图像格式，包括 BMP。在本教程中，我们将探索 BMP RLE4 压缩技术以及如何在 Aspose.Imaging for .NET 中使用它。本分步指南将引导您完成使用 BMP RLE4 压缩的整个过程，从设置环境到创建和保存压缩的 BMP 图像。
@@ -120,11 +114,3 @@ A4：如果您遇到任何问题或对 Aspose.Imaging for .NET 有任何疑问�
 ### 问题5：如何获得 Aspose.Imaging for .NET 的临时许可证？
 
 A5：您可以通过访问获取 Aspose.Imaging for .NET 的临时许可证 [临时执照页面](https://purchase.aspose.com/temporary-license/) 在 Aspose 网站上。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

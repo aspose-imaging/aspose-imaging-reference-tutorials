@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการรูปภาพใน Java ด้วย Aspose.Imaging: โหลดและบันทึกเฟรม TIFF เป็น JPEG
 
 ### การแนะนำ
@@ -255,11 +250,3 @@ Aspose.Imaging นำเสนอการทดลองใช้ฟรีแ�
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดได้จาก [Aspose.Imaging เปิดตัว](https://releases-aspose.com/imaging/java/).
 - **การซื้อและการทดลองใช้:** เข้าถึงตัวเลือกการซื้อหรือเริ่มด้วยการทดลองใช้ฟรีได้ที่ [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases-aspose.com/imaging/java/).
 - **สนับสนุน:** หากมีคำถาม โปรดเยี่ยมชม [ฟอรั่ม Aspose](https://forum-aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

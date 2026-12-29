@@ -67,10 +67,6 @@ url: /zh-hant/java/format-specific-operations/aspose-imaging-java-tiff-adobedefl
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Imaging Java 圖像轉換：使用 AdobeDeflate 壓縮將圖像轉為 TIFF
 
 在現代數位工作流程中，**如何套用 deflate** 壓縮在將圖像轉換為 TIFF 時是一項常見需求。無論您是要歸檔醫療掃描、準備列印就緒的圖形，或是透過網路傳送大量照片，TIFF 結合 AdobeDeflate 能以較小的容量提供無損品質。本教學將帶您完整了解從設定 Aspose.Imaging for Java、載入點陣圖、配置 TIFF 選項，到最終儲存壓縮檔案的全過程。
@@ -226,11 +222,3 @@ A: Aspose.Imaging for Java 支援 JDK 8 及以上版本；我們建議使用 J
 - [Learn to Create Multi Page TIFF and Animated GIF Java – Aspose.Imaging Animation Tutorials](/imaging/java/animation-multi-frame-images/)
 - [aspose imaging java – Convert TIFF to BMP Frames](/imaging/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-imaging-java/)
 - [How to Convert TIFF to GraphicsPath with Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

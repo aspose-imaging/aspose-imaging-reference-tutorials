@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drehen Sie DICOM-Bilder mit Aspose.Imaging für .NET
 
 ## Einführung
@@ -102,11 +96,3 @@ A4: Absolut! Aspose.Imaging für .NET richtet sich an Entwickler aller Erfahrung
 ### F5: Gibt es Lizenzierungsoptionen für Aspose.Imaging für .NET?
 
 A5: Ja, Sie können Lizenzierungsoptionen, einschließlich einer kostenlosen Testversion und eines Kaufs, auf der [Aspose.Imaging-Kaufseite](https://purchase.aspose.com/buy) Und [temporäre Lizenzen](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

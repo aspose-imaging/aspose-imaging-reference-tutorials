@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Převod vektorové grafiky do PNG pomocí vlastních písem
 
 ## Zavedení
@@ -213,11 +208,3 @@ Další kroky? Zkuste tyto funkce integrovat do ukázkového projektu nebo prozk
 
 **5. Co mám dělat, když exportované soubory PNG vypadají rozmazaně nebo pixelovaně?**
 - Zvyšte nastavení rozlišení v `PngOptions` pro zvýšení jasnosti obrazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

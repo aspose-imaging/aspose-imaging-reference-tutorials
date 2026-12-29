@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod WMF na WebP pomocí Aspose.Imaging pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -194,11 +189,3 @@ Jste připraveni uvést své nově nabyté dovednosti do praxe? Zkuste implement
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Využijte tyto zdroje k prohloubení svých znalostí a vylepšení implementace Aspose.Imaging pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по преобразованию изображений Java для Aspose.Imaging
 
 Наши руководства по преобразованию изображений предоставляют подробные инструкции по управлению геометрией и размерами изображений с помощью Java. Следуйте этим практическим руководствам, чтобы узнать, как пропорционально изменять размер изображений, обрезать определенные области, поворачивать изображения под точным углом и выполнять сложные геометрические преобразования. Эти руководства включают полные примеры кода Java для распространенных операций преобразования, помогая вам создавать приложения, которые могут точно управлять внешним видом и размерами изображений.
@@ -81,11 +76,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida al caricamento e al salvataggio di immagini TIFF utilizzando Aspose.Imaging per .NET
 
 ## Introduzione
@@ -158,11 +153,3 @@ A5: Visita il [Documentazione di Aspose](https://reference.aspose.com/imaging/ne
 - **Prova gratuita:** [Download di prova](https://releases.aspose.com/imaging/net/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /nl/java/metafile-and-vector-image-handling/odg-file-format-support/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODG converteren naar PNG & PDF met Aspose.Imaging voor Java
 
 ## Snelle antwoorden
@@ -133,11 +127,3 @@ Door de bovenstaande stappen te volgen, heb je nu een betrouwbare manier om **od
 **Last Updated:** 2026-01-24  
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

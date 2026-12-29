@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el procesamiento de imágenes en Java con Aspose.Imaging: Cargar, almacenar en caché y recortar
 
 ## Introducción
@@ -193,11 +188,3 @@ Como próximos pasos, considere explorar funciones adicionales como el cambio de
 - **Apoyo:** [Foro de imágenes de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese en su viaje hacia el procesamiento avanzado de imágenes con Aspose.Imaging para Java y desbloquee un nuevo potencial en sus aplicaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /ko/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Imaging을 사용하여 베지어 곡선 색상 변경 방법
 
 ## 소개
@@ -274,10 +270,3 @@ A: `pom.xml`이 올바른 버전을 참조하고 있는지 확인하고, Maven �
 - [Aspose.Imaging for Java를 사용한 고급 드로잉 만들기 배우기](/imaging/java/advanced-drawing-graphics/)
 - [Aspose.Imaging으로 Java에서 선 그리기 마스터: 단계별 가이드](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Aspose.Imaging으로 Java에서 WMF 그래픽 만들기: 종합 가이드](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

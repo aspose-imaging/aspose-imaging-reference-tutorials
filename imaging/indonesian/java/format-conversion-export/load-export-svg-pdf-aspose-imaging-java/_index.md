@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Mengekspor SVG ke PDF Secara Efisien Menggunakan Aspose.Imaging Java
 
 Di dunia digital saat ini, mengonversi grafik vektor seperti Scalable Vector Graphics (SVG) ke Portable Document Format (PDF) merupakan persyaratan umum di berbagai industri seperti penerbitan, desain, dan pengembangan web. Tutorial ini akan memandu Anda melalui proses penggunaan Aspose.Imaging for Java untuk memuat file SVG dan mengekspornya sebagai PDF sekaligus menangani font secara efektif.
@@ -201,11 +196,3 @@ Anda telah mempelajari cara memuat dan mengekspor file SVG ke PDF menggunakan As
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Mulailah menerapkan fitur-fitur ini dalam proyek Anda hari ini dan lihat bagaimana Aspose.Imaging untuk Java dapat meningkatkan alur kerja Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

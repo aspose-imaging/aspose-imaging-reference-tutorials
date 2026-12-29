@@ -10,12 +10,6 @@ url: /el/java/image-processing-and-enhancement/image-brightness-adjustment/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ρυθμίσετε τη Φωτεινότητα των Εικόνων με το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -142,11 +136,3 @@ A5: Μπορείτε να βρείτε βοήθεια και να συμμετά
 **Τελευταία Ενημέρωση:** 2026-01-17  
 **Δοκιμάστηκε Με:** Aspose.Imaging για Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

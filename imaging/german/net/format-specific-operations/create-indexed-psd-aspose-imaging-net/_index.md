@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie indizierte PSD-Dateien mit Aspose.Imaging für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -153,11 +148,3 @@ Bereit, mehr zu erfahren? Versuchen Sie, die Lösung in einem realen Szenario zu
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich noch heute mit Aspose.Imaging auf Ihre Bildreise und erschließen Sie sich neue Möglichkeiten der digitalen Bildbearbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

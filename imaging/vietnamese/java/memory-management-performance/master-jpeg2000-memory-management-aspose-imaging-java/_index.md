@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý bộ nhớ JPEG2000 với Aspose.Imaging Java
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ A5: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/java/) 
 - **Ủng hộ**: https://forum.aspose.com/c/imaging/14
 
 Khám phá các tài nguyên này để nâng cao hơn nữa sự hiểu biết và ứng dụng của bạn về Aspose.Imaging trong Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

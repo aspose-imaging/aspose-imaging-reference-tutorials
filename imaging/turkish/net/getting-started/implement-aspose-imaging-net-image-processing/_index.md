@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Imaging'de Ustalaşma: Görüntü Yükleme ve İkilileştirme Teknikleri
 ## giriiş
 Dijital çağda, web geliştirme ve veri analizi gibi çeşitli uygulamalar için verimli görüntü işleme olmazsa olmazdır. Bu eğitim, kullanımınızda size rehberlik eder **.NET için Aspose.Görüntüleme** Görüntüleri Otsu eşikleme yöntemiyle yüklemek, önbelleğe almak ve ikili hale getirmek; görüntü işleme görevlerinde netliği artıran güçlü bir yöntemdir.
@@ -128,11 +123,3 @@ Evet, ancak öncelikle Aspose.Imaging'in dönüştürme işlevleri kullanılarak
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose.Görüntüleme Destek Forumu](https://forum.aspose.com/c/imaging/14)
 Bu kılavuzu takip ederek, Aspose.Imaging kullanarak .NET uygulamalarınızda verimli görüntü işlemeyi uygulamaya doğru iyi bir yoldasınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

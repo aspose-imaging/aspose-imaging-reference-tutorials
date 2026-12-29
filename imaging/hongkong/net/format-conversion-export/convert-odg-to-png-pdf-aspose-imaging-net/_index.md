@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 將 ODG 檔案轉換為 PNG 和 PDF
 
 ## 介紹
@@ -213,12 +208,3 @@ foreach (string file in files)
    - 考慮批量處理文件並透過及時處理物件來優化記憶體使用。
 3. **我可以一次轉換多個 ODG 檔案嗎？**
    - 是的，您可以遍歷 ODG 檔案集合來批量處理轉換。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

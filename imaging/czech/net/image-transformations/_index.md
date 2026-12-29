@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro transformaci obrázků v .NET pro Aspose.Imaging
 
 Naše tutoriály pro transformaci obrázků poskytují podrobný návod pro manipulaci s geometrií a rozměry obrázků pomocí .NET. Postupujte podle těchto praktických návodů a naučte se, jak proporcionálně měnit velikost obrázků, ořezávat určité oblasti, otáčet obrázky v přesných úhlech a implementovat složité geometrické transformace. Tyto tutoriály obsahují kompletní příklady kódu C# pro běžné transformační operace, které vám pomohou vytvářet aplikace, které dokáží přesně ovládat vzhled a rozměry obrázků.
@@ -66,11 +61,3 @@ Naučte se, jak otáčet obrázky JPEG o 270 stupňů pomocí Aspose.Imaging pro
 - [Fórum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

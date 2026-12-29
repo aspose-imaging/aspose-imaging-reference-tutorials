@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sla TIFF-frames op als PNG met Aspose.Imaging in .NET
 
 ## Beeldverwerking in .NET onder de knie krijgen: een stapsgewijze handleiding voor het opslaan van TIFF-frames als PNG-bestanden met Aspose.Imaging
@@ -183,11 +178,3 @@ Zet de volgende stap en implementeer deze oplossing vandaag nog in uw projecten!
 - [Gratis proefversie](https://releases.aspose.com/imaging/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

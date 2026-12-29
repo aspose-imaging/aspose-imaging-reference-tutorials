@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra WebP-bildmanipulation i .NET: Ändra storlek, beskär och rotera med Aspose.Imaging
 
 ## Introduktion
@@ -219,11 +214,3 @@ Implementera dessa lösningar i dina projekt idag!
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din bildmanipulationsresa med självförtroende med Aspose.Imaging för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

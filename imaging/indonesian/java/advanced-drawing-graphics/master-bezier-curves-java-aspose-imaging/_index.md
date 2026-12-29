@@ -78,10 +78,6 @@ url: /id/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah warna kurva bezier di Java dengan Aspose.Imaging
 
 ## Pendahuluan
@@ -274,10 +270,3 @@ Mulailah menggambar kurva tersebut hari ini dan tingkatkan proyek Java Anda deng
 - [Pelajari Cara Membuat Gambar Lanjutan dengan Aspose.Imaging untuk Java](/imaging/java/advanced-drawing-graphics/)
 - [Menguasai Menggambar Garis di Java dengan Aspose.Imaging&#58; Panduan Langkah‑ demi‑Langkah](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Buat Grafik WMF di Java dengan Aspose.Imaging&#58; Panduan Komprehensif](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

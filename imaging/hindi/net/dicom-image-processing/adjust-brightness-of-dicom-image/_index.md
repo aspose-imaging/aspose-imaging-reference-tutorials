@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM छवि चमक समायोजित करें
 
 मेडिकल इमेजिंग की दुनिया में, DICOM (डिजिटल इमेजिंग और मेडिसिन में संचार) फ़ाइलों को संभालना अत्यंत महत्वपूर्ण है। इन फ़ाइलों में महत्वपूर्ण चिकित्सा डेटा होता है, और कभी-कभी, उनके भीतर की छवियों में समायोजन करना आवश्यक होता है, जैसे कि उनकी चमक बदलना। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको दिखाएंगे कि Aspose.Imaging for .NET का उपयोग करके DICOM छवि की चमक को कैसे समायोजित किया जाए।
@@ -103,11 +97,3 @@ A4: आप सहायता प्राप्त कर सकते है�
 ### प्रश्न 5: Aspose.Imaging क्या अन्य छवि हेरफेर सुविधाएँ प्रदान करता है?
 
 A5: Aspose.Imaging छवि हेरफेर के लिए सुविधाओं की एक विस्तृत श्रृंखला प्रदान करता है, जिसमें आकार बदलना, क्रॉपिंग, रोटेशन और विभिन्न फ़िल्टरिंग विकल्प शामिल हैं, जो इसे चिकित्सा छवियों के साथ काम करने के लिए एक व्यापक समाधान बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

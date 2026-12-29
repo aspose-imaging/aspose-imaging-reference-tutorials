@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Imaging을 사용하여 이미지를 로드하고 저장하는 방법
 
 ## 소개
@@ -179,11 +174,3 @@ A: 물론입니다. 디렉토리를 순환하여 각 이미지에 동일한 처�
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따르면 Java에서 Aspose.Imaging을 사용하여 이미지 처리를 완벽하게 익힐 수 있습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

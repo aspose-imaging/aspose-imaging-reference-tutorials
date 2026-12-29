@@ -13,11 +13,6 @@ url: /vi/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thu Nhỏ Hình Ảnh TIFF Hiệu Quả trong Java với Aspose.Imaging
 
 ## Giới thiệu
@@ -216,14 +211,6 @@ A: Truy cập [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) đ�
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)  
 
 Với hướng dẫn này, bạn đã sẵn sàng để tải, thu nhỏ và lưu các tệp TIFF một cách hiệu quả trong Java đồng thời giữ mức sử dụng bộ nhớ dưới kiểm soát. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

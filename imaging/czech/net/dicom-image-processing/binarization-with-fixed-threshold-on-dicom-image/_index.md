@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarizace s pevným prahem na DICOM obrazu v Aspose.Imaging pro .NET
 
 Jste připraveni ponořit se do světa digitálního zpracování obrazu pomocí Aspose.Imaging pro .NET? V tomto podrobném tutoriálu se podíváme na to, jak provést binarizaci s pevnou prahovou hodnotou na obrazu DICOM. Binarizace je základní technika zpracování obrazu, která převádí obraz ve stupních šedi na binární obraz, což z ní činí nezbytný nástroj pro různé aplikace, od lékařského zobrazování až po analýzu dokumentů.
@@ -114,12 +108,3 @@ Rozhodně! Ačkoli se Aspose.Imaging běžně používá v lékařství, je to v
 ### Q5: Je k dispozici zkušební verze Aspose.Imaging pro .NET?
 
 Ano, můžete si vyzkoušet Aspose.Imaging pro .NET stažením zkušební verze z [zde](https://releases.aspose.com/)Umožňuje vám prozkoumat jeho vlastnosti a funkce před provedením nákupu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

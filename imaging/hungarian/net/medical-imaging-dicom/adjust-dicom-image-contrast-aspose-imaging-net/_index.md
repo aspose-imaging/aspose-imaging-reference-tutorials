@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A DICOM képkontraszt beállítása az Aspose.Imaging for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -163,11 +158,3 @@ V5: Teljesen egyetértek. Robusztus funkciókészlete és teljesítményoptimali
 - **Támogatás**: [Aspose.Imaging támogatói fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezekkel az anyagokkal és ezzel az útmutatóval minden szükséges eszközzel elkezdhetsz dolgozni DICOM képekkel az Aspose.Imaging segítségével .NET-ben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертация EMF в PNG с использованием пользовательских шрифтов в Aspose.Imaging для .NET: пошаговое руководство
 
 ## Введение
@@ -193,11 +188,3 @@ A: Изучите другие функции или рассмотрите во
 
 ## Ресурсы
 - **Документация**: [Справочник Aspose.Imaging .NET](https://reference.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment traiter et créer des images PNG transparentes avec Aspose.Imaging pour .NET
 
 ## Introduction
@@ -166,11 +161,3 @@ Essayez d'implémenter ces fonctionnalités dans votre prochain projet pour déc
 - [Accès d'essai gratuit](https://releases.aspose.com/imaging/net/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance et de communauté](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

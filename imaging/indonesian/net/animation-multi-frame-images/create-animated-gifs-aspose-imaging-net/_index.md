@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat GIF Animasi Menggunakan Aspose.Imaging .NET: Panduan Lengkap
 
 Membuat GIF animasi dari beberapa bingkai dapat meningkatkan aplikasi web atau desktop Anda secara signifikan. Baik Anda mendesain situs web interaktif atau mengembangkan perangkat lunak yang memerlukan animasi gambar, menguasai pembuatan GIF sangatlah penting. Dalam panduan lengkap ini, kami akan membahas cara membuat GIF animasi menggunakan Aspose.Imaging untuk .NET dengan fokus pada implementasi multi-bingkai.
@@ -156,11 +151,3 @@ Langkah selanjutnya termasuk bereksperimen dengan rangkaian bingkai yang berbeda
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ambil sumber daya ini dan mulailah membuat GIF dinamis hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

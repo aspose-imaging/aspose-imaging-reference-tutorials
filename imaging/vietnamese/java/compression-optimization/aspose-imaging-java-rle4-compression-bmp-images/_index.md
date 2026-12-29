@@ -14,11 +14,6 @@ url: /vi/java/compression-optimization/aspose-imaging-java-rle4-compression-bmp-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thành thạo Aspose.Imaging Java: Triển khai nén RLE4 cho ảnh BMP
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A: Tham khảo [Tham khảo Aspose.Imaging Java](https://reference.aspose.com/im
 **Last Updated:** 2026-03-18  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

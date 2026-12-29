@@ -70,10 +70,6 @@ url: /ru/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параллельная обработка изображений java с Aspose.Imaging
 
 Обработка тысяч изображений одно за другим быстро становится узким местом в современных Java‑приложениях. **Parallel image processing java** распределяет нагрузку по всем доступным ядрам процессора, резко сокращая время выполнения при предсказуемом потреблении памяти. В этом руководстве вы увидите, как Aspose.Imaging for Java упрощает пакетную обработку, масштабирование и настройку производительности, и пройдете через полностью готовый к производству рабочий процесс.
@@ -112,16 +108,16 @@ ExecutorService — это интерфейс параллелизма Java, к�
 
 ## Доступные руководства
 
-### [Пакетная обработка TIFF‑файлов с Aspose.Imaging для Java — руководство]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [Пакетная обработка TIFF‑файлов с Aspose.Imaging для Java — руководство](./batch-process-export-tiff-aspose-imaging-java/)
 Узнайте, как эффективно пакетно обрабатывать и экспортировать TIFF‑изображения с помощью Aspose.Imaging в Java. Оптимизируйте ваш рабочий процесс обработки изображений.
 
-### [Мастер управления изображениями в java с Aspose.Imaging: пакетная обработка и многопоточность]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [Мастер управления изображениями в java с Aspose.Imaging: пакетная обработка и многопоточность](./aspose-imaging-java-image-management/)
 Узнайте, как эффективно загружать, сохранять и удалять изображения с помощью Aspose.Imaging для Java. Улучшите свои Java‑приложения мощными техниками управления изображениями.
 
-### [Параллельная обработка изображений в java с Aspose.Imaging: многопоточность и пакетная обработка]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [Параллельная обработка изображений в java с Aspose.Imaging: многопоточность и пакетная обработка](./parallel-image-processing-aspose-imaging-java/)
 Узнайте, как повысить эффективность обработки изображений, используя Aspose.Imaging и ExecutorService для параллельных задач в Java. Увеличьте производительность с помощью техник многопоточности.
 
-### [Синхронизированный доступ к потокам в java с Aspose.Imaging: полное руководство]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [Синхронизированный доступ к потокам в java с Aspose.Imaging: полное руководство](./implement-synchronized-stream-access-aspose-imaging-java/)
 Узнайте, как реализовать синхронизированный доступ к потокам с помощью Aspose.Imaging для Java. Обеспечьте потокобезопасные операции и повысите производительность в ваших многопоточных приложениях.
 
 ## Дополнительные ресурсы
@@ -156,14 +152,6 @@ A: Руководство «Parallel image processing in java with Aspose.Imagin
 **Тестировано с:** Aspose.Imaging 24.12 for Java  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -187,11 +175,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Руководство по обработке изображений в Java — многопоточный экспорт изображений с Aspose.Imaging для Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Обработка изображений в Java с Aspose.Imaging: эффективная загрузка и извлечение пикселей](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Мастер Aspose.Imaging для Java: техники обработки изображений и оптимизация](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

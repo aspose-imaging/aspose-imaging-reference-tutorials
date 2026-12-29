@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية دمج الصور باستخدام Aspose.Imaging Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -180,11 +175,3 @@ image.save();
 - **يدعم:** https://forum.aspose.com/c/imaging/14
 
 ابدأ بتجربة Aspose.Imaging for Java اليوم واكتشف إمكانيات جديدة في معالجة الصور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ EMF पर रास्टर छवियाँ बनाएँ
-
 
 ## परिचय
 
@@ -129,12 +122,3 @@ Aspose.Imaging के साथ आश्चर्यजनक चित्र �
 ### 5. मुझे Aspose.Imaging के लिए समर्थन कहां मिल सकता है?
 
 समर्थन और सहायता के लिए, आप Aspose.Imaging फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

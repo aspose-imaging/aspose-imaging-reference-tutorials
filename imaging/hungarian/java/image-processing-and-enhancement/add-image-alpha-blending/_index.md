@@ -9,12 +9,6 @@ url: /hu/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan keverjünk PNG képeket az Aspose.Imaging for Java segítségével
 
 A PNG fájlok keverése gyakori feladat, amikor összetett grafikákat, vízjeleket vagy dinamikus UI elemeket kell létrehozni. Ebben az útmutatóban megtanulja, **hogyan keverjen PNG** képeket az Aspose.Imaging for Java használatával, átlátszóság‑szabályozással ellátott átfedő képpel. Lépésről‑lépésre végigvezetjük a környezet beállításától a végső kevert kép mentéséig, így azonnal professzionális megjelenésű vizuálokat hozhat létre.
@@ -149,11 +143,3 @@ A PNG képek keverése az Aspose.Imaging for Java‑val egyszerű és rendkívü
 **Legutóbb frissítve:** 2026-01-09  
 **Tesztelve ezzel:** Aspose.Imaging for Java 24.11 (latest)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

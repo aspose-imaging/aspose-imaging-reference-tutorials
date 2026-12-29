@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging ile Java'da Görüntü İşlemede Ustalaşma: BMP Seçeneklerini Kullanarak Elips Çizme
 
 ## giriiş
@@ -194,11 +189,3 @@ Sonraki adımlarda, kütüphanenin sağladığı diğer çizim işlevlerini keş
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging'i kullanarak Java uygulamalarınızı sağlam görüntü işleme özellikleriyle yükseltebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

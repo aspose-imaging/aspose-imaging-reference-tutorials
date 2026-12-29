@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET ile BMP Görüntü İşlemeye Yönelik Kapsamlı Kılavuz
 
 ## giriiş
@@ -211,11 +206,3 @@ Bir sonraki adım olarak, daha gelişmiş özellikleri keşfedin [resmi belgeler
 
 - [Belgeleme](https://reference.aspose.com/imaging/net/)
 - [Kütüphaneyi İndir](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

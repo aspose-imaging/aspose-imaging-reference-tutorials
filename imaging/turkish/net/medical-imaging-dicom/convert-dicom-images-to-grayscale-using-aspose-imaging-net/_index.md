@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tıbbi Görüntüleme için Aspose.Imaging .NET Kullanarak DICOM Görüntülerini Gri Tonlamalıya Dönüştürme Kılavuzu
 
 .NET'teki güçlü Aspose.Imaging kütüphanesini kullanarak DICOM görüntülerini gri tonlamaya dönüştürmeye ilişkin ayrıntılı eğitimimize hoş geldiniz. Bu kılavuz, ister büyük veri kümelerini işliyor olun ister görüntü işlemeyi bir sağlık uygulamasına entegre ediyor olun, tıbbi görüntüleme verileriyle ilişkili yaygın zorlukların üstesinden gelmenize yardımcı olacaktır.
@@ -151,11 +146,3 @@ Aspose.Imaging'in ek özelliklerini keşfedin veya uygulamanızın yeteneklerini
 - [Ücretsiz Deneme](https://releases.aspose.com/imaging/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

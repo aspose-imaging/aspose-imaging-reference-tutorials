@@ -7,12 +7,6 @@ weight: 10
 url: /net/image-transformation/flip-dicom-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flip DICOM Images with Aspose.Imaging for .NET
 
 ## Introduction
@@ -107,11 +101,3 @@ A4: Yes, you can get a free trial version of Aspose.Imaging for .NET from [here]
 
 ### Q5: What other image manipulation features does Aspose.Imaging for .NET offer?
 A5: Aspose.Imaging for .NET provides a wide range of features, including resizing, cropping, filtering, and much more. You can explore the full capabilities of the library in the documentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

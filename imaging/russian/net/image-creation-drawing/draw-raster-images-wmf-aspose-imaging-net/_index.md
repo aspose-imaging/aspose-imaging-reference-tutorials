@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как рисовать растровые изображения в файлах WMF с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -190,11 +185,3 @@ Aspose.Imaging полностью совместим с .NET Core и .NET 5/6+, 
 - **Лицензия на покупку**: Купить лицензию для дальнейшего использования можно на [эта ссылка](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Протестируйте функции, загрузив пробную версию [здесь](https://releases.aspose.com/imaging/net/)
 - **Временная лицензия**: Запросить временную лицензию для доступа к полному функционалу [здесь](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

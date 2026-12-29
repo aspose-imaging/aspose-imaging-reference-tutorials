@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het creëren van afbeeldingsmaskers onder de knie krijgen met Aspose.Imaging .NET
 
 ## Invoering
@@ -198,11 +193,3 @@ Je zou nu een goed begrip moeten hebben van hoe je afbeeldingsmaskers kunt maken
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Door deze handleiding te volgen, bent u goed toegerust om het volledige potentieel van Aspose.Imaging voor .NET in uw projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

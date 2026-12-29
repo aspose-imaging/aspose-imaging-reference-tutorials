@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG-verwerking in Java onder de knie krijgen met Aspose.Imaging: laden, opslaan en exporteren
 
 ## Invoering
@@ -285,11 +280,3 @@ Door gebruik te maken van Aspose.Imaging Java kunt u SVG's eenvoudig en effectie
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog met Aspose.Imaging Java en ontgrendel krachtige beeldverwerkingsmogelijkheden in uw applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

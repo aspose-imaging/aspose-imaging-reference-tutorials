@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y redimensionar una imagen DICOM usando Aspose.Imaging Java
 
 ## Introducción
@@ -202,11 +197,3 @@ En este tutorial, hemos explorado cómo cargar y redimensionar imágenes DICOM c
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
 
 Este tutorial te proporciona los conocimientos necesarios para manipular imágenes DICOM con Aspose.Imaging Java, garantizando así la eficiencia y la escalabilidad de tus aplicaciones. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

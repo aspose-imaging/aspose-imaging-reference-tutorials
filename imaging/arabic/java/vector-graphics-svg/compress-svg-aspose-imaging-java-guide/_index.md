@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لضغط ملفات SVG باستخدام Aspose.Imaging لـ Java
 
 ## مقدمة
@@ -214,11 +209,3 @@ image.save("YOUR_OUTPUT_DIRECTORY" + "/Sample.svgz", svgOptions);
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 من خلال الاستفادة من هذه الموارد، يمكنك استكشاف قدرات Aspose.Imaging بشكل أكبر وتعزيز تطبيقات Java الخاصة بك باستخدام وظائف معالجة الصور القوية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

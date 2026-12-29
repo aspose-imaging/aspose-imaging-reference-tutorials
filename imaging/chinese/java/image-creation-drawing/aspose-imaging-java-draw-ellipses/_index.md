@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging Java：绘制带虚线和连续轮廓的椭圆
 
 ## 介绍
@@ -209,11 +204,3 @@ try (BmpOptions bmpCreateOptions = new BmpOptions()) {
 - **支持**：https://forum.aspose.com/c/imaging/14
 
 希望本教程对您有所帮助。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

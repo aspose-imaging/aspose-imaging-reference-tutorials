@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ladda och beskär WMF-bilder med Aspose.Imaging för .NET: En omfattande guide
 
 ## Introduktion
@@ -189,11 +184,3 @@ Nästa steg kan inkludera att experimentera med olika bildformat som stöds av A
 - **Supportforum**: [Aspose Imaging Support](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din resa med Aspose.Imaging idag och lås upp den fulla potentialen av bildbehandling i .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

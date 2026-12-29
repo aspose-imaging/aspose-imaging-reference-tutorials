@@ -9,12 +9,6 @@ url: /id/java/image-conversion-and-optimization/improve-djvu-image-optimization/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi DJVU ke PNG dengan Aspose.Imaging untuk Java
 
 Di lingkungan web yang bergerak cepat saat ini, **convert DJVU to PNG** adalah langkah umum untuk meningkatkan kecepatan pemuatan gambar dan memastikan kompatibilitas luas pada browser. Dalam tutorial ini Anda akan belajar cara menggunakan **Aspose.Imaging for Java** untuk mengubah file DJVU menjadi halaman PNG yang ringan, sambil mempertahankan kualitas visual. Kami akan membahas prasyarat, mengimpor paket yang tepat, dan memecah setiap contoh menjadi langkah‑langkah yang jelas dan dapat ditindaklanjuti sehingga Anda dapat mulai mengoptimalkan file DJVU segera.
@@ -132,11 +126,3 @@ A5: Optimasi gambar DJVU mengurangi ukuran file, sehingga gambar dimuat lebih ce
 **Last Updated:** 2026-01-01  
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie binaryzacji obrazu ze stałym progiem przy użyciu Aspose.Imaging Java
 
 **Wstęp**
@@ -194,11 +189,3 @@ A5: Tak, Aspose.Imaging obsługuje szeroką gamę formatów obrazów, w tym JPEG
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dzięki temu samouczkowi zyskasz umiejętności, aby skutecznie radzić sobie z zadaniami binaryzacji obrazu przy użyciu Aspose.Imaging dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

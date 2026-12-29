@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαβάσετε ετικέτες JPEG EXIF χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ A5: Επισκεφθείτε το [Φόρουμ Aspose.Imaging](https://forum.as
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [αυτή η σελίδα](https://releases.aspose.com/imaging/net/).
 - **Αγορά**Για την απόκτηση άδειας χρήσης, επισκεφθείτε τη διεύθυνση [Ιστότοπος αγοράς της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Διαθέσιμο στο [αυτοί οι σύνδεσμοι](https://releases.aspose.com/imaging/net/) και [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

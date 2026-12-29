@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java による BMP ヘッダーのサポート
 
 ## 導入
@@ -107,11 +101,3 @@ A4: Aspose.Imagingは、JPEG、TIFF、GIFなど、様々な画像形式をサポ
 ### Q5: Aspose.Imaging の一時ライセンスを取得するにはどうすればよいですか?
 
 A5: テストや開発目的の一時ライセンスは、 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

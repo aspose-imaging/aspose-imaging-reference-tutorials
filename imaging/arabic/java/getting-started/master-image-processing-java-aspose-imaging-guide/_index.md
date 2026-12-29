@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا باستخدام Aspose.Imaging: دليل شامل
 
 ## مقدمة
@@ -230,11 +225,3 @@ try (RasterImage image = (RasterImage) Image.load("YOUR_DOCUMENT_DIRECTORY/src.p
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 يقدم هذا الدليل أساسيات شاملة للاستفادة من Aspose.Imaging في جافا. بفهم هذه التقنيات، يمكنك تحسين تطبيقاتك بقدرات معالجة صور فعّالة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

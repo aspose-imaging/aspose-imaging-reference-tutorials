@@ -63,10 +63,6 @@ url: /zh-hant/java/advanced-drawing-graphics/master-image-processing-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Imaging Java 圖像處理：監控載入與儲存進度
 
 ## 介紹
@@ -275,11 +271,3 @@ A: 絕對是——它可在任何支援 Java 的平台上執行，包括 Windows
 - [使用 Aspose.Imaging for Java 監控圖像轉換進度](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [使用 Aspose.Imaging 的 Java 圖像最佳化：載入、調整大小、快取、儲存](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging for Java：進階圖像處理技術](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,11 +68,6 @@ url: /ru/java/format-conversion-export/convert-wmf-webp-aspose-imaging-java-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертация WMF в WebP с помощью Aspose.Imaging Java: Полное руководство
 
 ## Введение
@@ -289,17 +284,8 @@ A: Доступна бесплатная пробная версия с полн
 **Тестировано с:** Aspose.Imaging for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Оптимизация веб‑производительности: Конвертация GIF в WebP с Aspose.Imaging Java](/imaging/java/format-conversion-export/convert-gif-to-webp-aspose-imaging-java/)
 - [Конвертация изображений в WebP с Aspose.Imaging Java: Пошаговое руководство](/imaging/java/format-conversion-export/image-processing-aspose-imaging-java-webp-conversion/)
 - [Aspose.Imaging Java: Загрузка и сохранение кадров WebP изображения — учебник](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

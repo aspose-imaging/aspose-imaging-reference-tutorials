@@ -11,11 +11,6 @@ url: /pt/java/color-brightness-adjustments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Alterar a Cor de Fundo PNG e Ajustar o Brilho com Aspose.Imaging Java
 
 Descubra como melhorar a qualidade das imagens por meio de ajustes de cor e brilho usando nossos tutoriais abrangentes de Aspose.Imaging Java. Neste guia você **alterará a cor de fundo PNG** enquanto aprende a ajustar brilho, contraste e valores de gama programaticamente. Cada tutorial fornece exemplos práticos de código Java para cenários comuns de aprimoramento, ajudando você a criar aplicações mais eficazes que podem melhorar a qualidade visual e o apelo das imagens.
@@ -84,11 +79,3 @@ A: A biblioteca suporta Java 8 e versões posteriores.
 **Última atualização:** 2026-04-22  
 **Testado com:** Aspose.Imaging for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

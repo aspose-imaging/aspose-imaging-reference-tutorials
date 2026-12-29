@@ -77,10 +77,6 @@ url: /el/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το μέγεθος εικόνας java χρησιμοποιώντας το Aspose Imaging και να διαβάσετε το μέγεθος
 
 ## Εισαγωγή
@@ -324,12 +320,3 @@ A: Verify that your Maven or Gradle configuration includes the correct **aspose 
 - [Μάθημα επεξεργασίας εικόνας Java: JPEG σε PNG χρησιμοποιώντας Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Κατακτήστε τη φόρτωση εικόνας σε Java με Aspose.Imaging: Οδηγός βήμα‑βήμα](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [Κατακτήστε τη διαχείριση εικόνας σε Java με Aspose.Imaging: Πλήρης οδηγός](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 載入圖片：綜合教學課程
 
 ## 介紹
@@ -180,11 +175,3 @@ Aspose.Imaging for Java可以整合到各種實際應用程式中：
 - [支援論壇](https://forum.aspose.com/c/imaging/14)
 
 有了本指南，您就能在專案中使用 Aspose.Imaging for Java 了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

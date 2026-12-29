@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم صورة متجهة إلى صورة نقطية في Aspose.Imaging لـ .NET
-
 
 هل ترغب في تحويل الصور المتجهة إلى صور نقطية بسهولة في تطبيقات .NET؟ يوفر Aspose.Imaging for .NET حلاً فعالاً لهذه المهمة. في هذا الدليل المفصل، سنشرح لك عملية تحويل الصور المتجهة إلى صور نقطية باستخدام Aspose.Imaging for .NET. 
 
@@ -119,12 +112,3 @@ Aspose.Imaging for .NET هي مكتبة .NET توفر ميزات معالجة ا
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Imaging لـ .NET؟
 لأي دعم أو استفسارات يمكنك زيارة [منتدى Aspose.Imaging](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

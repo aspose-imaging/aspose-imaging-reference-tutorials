@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Imaging के साथ छवि की चमक समायोजित करना
 
 **परिचय**
@@ -175,11 +170,3 @@ Aspose.Imaging के साथ काम करते समय, प्रद�
 - **सहयता मंच**: [Aspose.Imaging समुदाय](https://forum.aspose.com/c/imaging/14)
 
 यह गाइड Aspose.Imaging for .NET के साथ ब्राइटनेस एडजस्टमेंट में महारत हासिल करने के लिए एक व्यापक संसाधन के रूप में काम करेगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

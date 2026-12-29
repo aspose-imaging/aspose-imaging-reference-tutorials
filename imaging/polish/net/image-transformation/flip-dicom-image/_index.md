@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odwróć obrazy DICOM za pomocą Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -107,11 +101,3 @@ A4: Tak, możesz uzyskać bezpłatną wersję próbną Aspose.Imaging dla .NET [
 
 ### P5: Jakie inne funkcje obróbki obrazów oferuje Aspose.Imaging dla platformy .NET?
 A5: Aspose.Imaging for .NET oferuje szeroki zakres funkcji, w tym zmianę rozmiaru, przycinanie, filtrowanie i wiele innych. Pełne możliwości biblioteki można poznać w dokumentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

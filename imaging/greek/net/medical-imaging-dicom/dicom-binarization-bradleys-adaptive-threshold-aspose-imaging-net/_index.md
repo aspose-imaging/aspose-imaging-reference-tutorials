@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δυαδοποίηση εικόνων DICOM χρησιμοποιώντας το προσαρμοστικό κατώφλι του Bradley με το Aspose.Imaging .NET
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ A5: Ενώ είναι αποτελεσματικό, είναι ιδανικό γ
 - **Υποστήριξη**: Για οποιεσδήποτε ερωτήσεις, επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Imaging για .NET και ξεκλειδώστε νέες δυνατότητες στην ιατρική απεικόνιση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

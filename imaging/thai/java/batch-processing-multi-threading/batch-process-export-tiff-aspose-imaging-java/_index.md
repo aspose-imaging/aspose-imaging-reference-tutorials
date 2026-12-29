@@ -65,10 +65,6 @@ url: /th/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีหมุนหน้า TIFF ใน Java และส่งออกด้วย Aspose
 
 ### บทนำ
@@ -238,11 +234,3 @@ license.setLicense("path_to_your_license_file.lic");
 - [ประมวลผล multi-page tiff java ด้วย Aspose.Imaging](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [แยกเฟรม Multi Page TIFF ด้วย Aspose.Imaging สำหรับ Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [การประมวลผลเฟรม TIFF อย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

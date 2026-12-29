@@ -65,10 +65,6 @@ url: /zh/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Imaging 许可证在 Java 中创建动画 PNG
 
 ## 介绍
@@ -249,11 +245,3 @@ A: 完全兼容——您可以将其与 Spring、Apache Commons 或任何 UI 框
 - [如何使用 Aspose.Imaging Java 创建动画 GIF：帧和循环控制](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [如何使用 Aspose.Imaging for Java 创建多页 TIFF – 完整指南](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [在 Java 中使用 Aspose.Imaging 处理多帧 TIFF](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

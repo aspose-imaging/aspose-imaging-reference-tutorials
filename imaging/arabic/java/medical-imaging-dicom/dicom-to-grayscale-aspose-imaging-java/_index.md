@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل صور DICOM إلى تدرج الرمادي باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -157,11 +152,3 @@ image.save(outputFile, new BmpOptions());
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك مع Aspose.Imaging Java واستكشف الإمكانات الهائلة لمعالجة الصور في Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

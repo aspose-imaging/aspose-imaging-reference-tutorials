@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kombinovat obrázky pomocí Aspose.Imaging v Javě: Podrobný návod
 
 ## Zavedení
@@ -180,11 +175,3 @@ Jste připraveni začít s implementací? Ponořte se s důvěrou do světa zpra
 - **Podpora:** https://forum.aspose.com/c/imaging/14
 
 Začněte experimentovat s Aspose.Imaging pro Javu ještě dnes a odemkněte nové možnosti ve zpracování obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

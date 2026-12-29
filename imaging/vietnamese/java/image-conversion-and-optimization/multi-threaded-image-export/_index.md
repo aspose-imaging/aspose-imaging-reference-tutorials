@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất hình ảnh đa luồng với Aspose.Imaging cho Java
 
 Trong thế giới phát triển phần mềm, xử lý hình ảnh là một nhiệm vụ phổ biến. Cho dù bạn đang tạo các ứng dụng xử lý hình ảnh hay chỉ cần thao tác hình ảnh, việc có các công cụ phù hợp là rất quan trọng. Aspose.Imaging for Java là một thư viện mạnh mẽ giúp các nhà phát triển làm việc với hình ảnh một cách hiệu quả. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình xuất hình ảnh đa luồng bằng Aspose.Imaging for Java.
@@ -126,11 +120,3 @@ A4: Bạn có thể truy cập tài liệu và tìm kiếm sự hỗ trợ trên
 ### 5. Tôi có thể dùng thử Aspose.Imaging cho Java miễn phí không?
 
 A5: Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Imaging cho Java từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách áp dụng Ngưỡng dithering cho Hình ảnh DICOM bằng Aspose.Imaging cho .NET
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng xử lý hình ảnh DICOM chưa? H�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn toàn diện này cung cấp cho bạn mọi thứ cần thiết để áp dụng ngưỡng dithering cho hình ảnh DICOM bằng Aspose.Imaging cho .NET, nâng cao khả năng xử lý hình ảnh của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

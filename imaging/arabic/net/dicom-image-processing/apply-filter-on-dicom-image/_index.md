@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق المرشحات على صور DICOM باستخدام Aspose.Imaging لـ .NET
 
 إذا كنت ترغب في تحسين مهاراتك في معالجة الصور باستخدام Aspose.Imaging لـ .NET، فأنت في المكان المناسب. في هذا البرنامج التعليمي المفصل، سنرشدك خطوة بخطوة خلال عملية تطبيق المرشحات على صور DICOM. تتيح لك هذه المكتبة القوية التعامل مع مختلف تنسيقات الصور ومعالجتها، بما في ذلك DICOM، بسهولة. سنقسم العملية إلى خطوات سهلة، لضمان استيعابك التام لكل مفهوم. هيا بنا!
@@ -98,11 +92,3 @@ A1: DICOM (التصوير الرقمي والاتصالات في الطب) هو 
 ### س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Imaging؟
 
 أ5: يمكنك الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

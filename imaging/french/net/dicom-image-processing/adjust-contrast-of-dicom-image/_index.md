@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Réglage du contraste des images DICOM avec Aspose.Imaging pour .NET
 
 Dans le monde de l'imagerie médicale, un contrôle précis de la qualité des images est primordial. Aspose.Imaging pour .NET offre une solution puissante pour manipuler facilement les images DICOM. Dans ce tutoriel pas à pas, nous vous expliquerons comment ajuster le contraste d'une image DICOM avec Aspose.Imaging pour .NET. Ce tutoriel est destiné à ceux qui souhaitent améliorer la visibilité des images médicales à des fins de diagnostic ou de recherche. 
@@ -120,11 +114,3 @@ A4 : Oui, Aspose.Imaging pour .NET fournit une large gamme de fonctionnalités 
 ### Q5 : Puis-je utiliser Aspose.Imaging pour .NET pour le traitement d’images non médicales ?
 
 A5 : Absolument ! Bien qu'Aspose.Imaging soit polyvalent pour le traitement d'images médicales, il peut également être utilisé pour des tâches générales de manipulation d'images.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

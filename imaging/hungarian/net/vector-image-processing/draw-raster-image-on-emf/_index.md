@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Raszteres képek rajzolása EMF-en az Aspose.Imaging for .NET segítségével
-
 
 ## Bevezetés
 
@@ -129,12 +122,3 @@ Igen, a raszteres képek mellett vektorgrafikákat és alakzatokat is rajzolhats
 ### 5. Hol kaphatok támogatást az Aspose.Imaginghez?
 
 Támogatásért és segítségért látogassa meg az Aspose.Imaging fórumot. [itt](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

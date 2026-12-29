@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용하여 이미지를 로드하는 방법: 단계별 가이드
 
 ## 소개
@@ -164,11 +159,3 @@ Java 개발을 한 단계 더 발전시킬 준비가 되셨나요? 다음 프로
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/imaging/java/)
 
 추가 질문이 있으시면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

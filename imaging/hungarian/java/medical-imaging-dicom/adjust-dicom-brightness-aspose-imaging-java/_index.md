@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képfeldolgozás elsajátítása: DICOM fényerő beállítása Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Készen állsz a megoldás megvalósítására? Merülj el a kódban most!
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Használja ki az Aspose.Imaging for Java erejét, hogy könnyedén és precízen emelhesse képfeldolgozási feladatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /vi/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ xử lý ảnh với Aspose.Imaging Java: tải và lưu JPEG
 
 ## Giới thiệu
@@ -290,10 +286,3 @@ Bạn hiện đã có quy trình hoàn chỉnh, sẵn sàng cho sản xuất đ�
 - [Xử lý ảnh chính trong Java với Aspose.Imaging: Tải, Thay đổi kích thước, Bộ nhớ đệm và Lưu](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Xử lý ảnh hiệu quả trong Java với Aspose.Imaging: Tải, Lọc, Lưu](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Aspose.Imaging Java: Hướng dẫn tải và lưu khung ảnh WebP](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

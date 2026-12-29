@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับการถ่ายภาพทางการแพทย์และการประมวลผล DICOM ของ .NET สำหรับ Aspose.Imaging
 
 บทช่วยสอนเกี่ยวกับการถ่ายภาพทางการแพทย์ของเราจะแสดงวิธีการประมวลผลไฟล์ DICOM โดยใช้ Aspose.Imaging ใน .NET คำแนะนำเฉพาะเหล่านี้จะแนะนำการปรับแต่งภาพทางการแพทย์ การจัดการแท็ก DICOM เทคนิคการบีบอัด และการแปลงรูปแบบเฉพาะสำหรับเวิร์กโฟลว์การถ่ายภาพทางการแพทย์ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# โดยละเอียดสำหรับสถานการณ์การถ่ายภาพทางการแพทย์ ช่วยให้คุณสร้างแอปพลิเคชันด้านการดูแลสุขภาพที่สามารถประมวลผลและจัดการข้อมูลภาพทางการแพทย์ได้อย่างมีประสิทธิภาพในขณะที่ยังคงรักษาคุณภาพการวินิจฉัยไว้ได้
@@ -81,11 +76,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

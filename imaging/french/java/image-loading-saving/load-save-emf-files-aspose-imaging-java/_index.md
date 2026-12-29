@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et enregistrer un métafichier amélioré (EMF) avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -199,11 +194,3 @@ Utilisez toujours des blocs try-catch pour gérer les exceptions IOExceptions po
 - **Soutien**:Rejoignez la discussion sur [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Grâce à ces ressources, vous serez parfaitement équipé pour approfondir le traitement d'images avec Aspose.Imaging pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

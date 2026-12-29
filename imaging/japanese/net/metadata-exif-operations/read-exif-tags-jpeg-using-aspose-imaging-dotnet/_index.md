@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して JPEG 画像から EXIF タグを読み取る方法
 
 ## 導入
@@ -148,11 +143,3 @@ A5: 可能な場合は画像を並列処理し、画像オブジェクトを適�
 - **サポートフォーラム**： [質問する](https://forum.aspose.com/c/imaging/14)
 
 今すぐ Aspose.Imaging for .NET を使い始め、画像メタデータのパワーを活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como medir dimensões de strings com Aspose.Imaging para .NET
 ## Introdução
 Medir o espaço que um trecho de texto ocupará ao ser renderizado é crucial para projetar interfaces de usuário dinâmicas, criar gráficos ou gerenciar layouts de impressão. Este tutorial orienta você no uso do Aspose.Imaging para .NET para medir dimensões de strings com precisão em seus aplicativos.
@@ -132,11 +127,3 @@ Seguindo este guia, você aprendeu a medir dimensões de strings usando o Aspose
 - [Teste grátis](https://releases.aspose.com/imaging/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

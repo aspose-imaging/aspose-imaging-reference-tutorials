@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用して DICOM 画像を調整し、BMP として保存する: 包括的なガイド
 
 ## 導入
@@ -182,11 +177,3 @@ Aspose.Imaging for .NET を使用して、DICOM 画像の明るさを調整し�
 - **ドキュメント**： [Aspose.Imaging ドキュメント](https://reference.aspose.com/imaging/net/)
 - **ライブラリをダウンロード**： [リリース](https://releases.aspose.com/imaging/net/)
 - **ライセンスを購入**： [Aspose 購買ポータル](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

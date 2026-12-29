@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Imaging Java: Carregar e salvar imagens DICOM
 
 ## Introdução
@@ -184,11 +179,3 @@ Neste tutorial, você aprendeu a carregar e salvar imagens DICOM usando o Aspose
 - **Fórum de suporte:** [Comunidade Aspose](https://forum.aspose.com/c/imaging/14)
 
 Este guia abrangente equipou você com as habilidades necessárias para gerenciar com eficiência imagens DICOM em aplicativos Java usando Aspose.Imaging. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

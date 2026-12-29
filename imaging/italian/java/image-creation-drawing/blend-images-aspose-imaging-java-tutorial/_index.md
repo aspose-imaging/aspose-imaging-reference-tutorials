@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come fondere le immagini usando Aspose.Imaging Java: un tutorial completo
 
 ## Introduzione
@@ -213,11 +208,3 @@ R: Assicurati che le immagini di sovrapposizione e di sfondo siano ad alta risol
 - **Forum di supporto**: [Supporto per l'imaging Aspose](https://forum.aspose.com/c/imaging/14)
 
 Con questa guida, sarai pronto per iniziare a combinare immagini usando Aspose.Imaging per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

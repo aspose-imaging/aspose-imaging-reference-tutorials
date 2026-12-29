@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений в Java с помощью Aspose.Imaging: рисование эллипсов с использованием параметров BMP
 
 ## Введение
@@ -194,11 +189,3 @@ try (Image image = Image.create(bmpCreateOptions, 100, 100)) {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Используя Aspose.Imaging, вы можете улучшить свои приложения Java с помощью надежных функций обработки изображений. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

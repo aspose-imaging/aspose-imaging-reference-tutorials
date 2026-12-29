@@ -49,10 +49,6 @@ url: /vi/java/format-specific-operations/master-jpeg-processing-java-aspose-imag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Java thao tác ảnh với Aspose.Imaging
 
 Trong thời đại kỹ thuật số ngày nay, việc xử lý các tệp ảnh một cách hiệu quả là rất quan trọng đối với các nhà phát triển làm việc trong nhiều ngành công nghiệp. Dù bạn đang xây dựng một ứng dụng web cần xử lý ảnh động hay một công cụ desktop mà chất lượng và hiệu năng ảnh là yếu tố then chốt, việc thành thạo **image manipulation Java** có thể tạo nên sự khác biệt cho dự án của bạn. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng Aspose.Imaging cho Java để tải, giải mã, đọc tùy chọn từ ảnh JPEG và chuyển đổi chúng sang định dạng PNG. Khi kết thúc tutorial, bạn sẽ nắm vững cách triển khai các chức năng này một cách hiệu quả.
@@ -241,10 +237,3 @@ jpegImage.save(outputPngRectFileName, new PngOptions(), quarter);
 - [Hướng dẫn tải ảnh với Aspose.Imaging cho Java: Hướng dẫn toàn diện](/imaging/java/image-loading-saving/load-images-aspose-imaging-java-guide/)
 - [Thao tác ảnh trong Java với Aspose.Imaging: Hướng dẫn chi tiết](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
 - [Thư viện chuyển đổi ảnh java – Chuyển JPEG sang CMYK/YCCK và lưu dưới dạng PNG với Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

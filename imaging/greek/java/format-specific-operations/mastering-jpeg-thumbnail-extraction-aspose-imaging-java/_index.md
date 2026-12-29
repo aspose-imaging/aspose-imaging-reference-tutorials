@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Τίτλος: Mastering Aspose.Imaging Java: Φόρτωση και αποθήκευση μικρογραφιών JPEG
 
 ## Εισαγωγή
@@ -205,11 +200,3 @@ try (JpegImage image = (JpegImage) Image.load("YOUR_DOCUMENT_DIRECTORY/aspose-lo
 - Υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Με αυτούς τους πόρους, είστε εξοπλισμένοι για να αξιοποιήσετε στο έπακρο το Aspose.Imaging στα έργα σας στην Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

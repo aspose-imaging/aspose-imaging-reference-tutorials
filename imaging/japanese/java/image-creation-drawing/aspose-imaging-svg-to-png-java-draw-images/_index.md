@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 画像操作をマスターする: Aspose.Imaging for Java を使用して SVG を PNG に変換し、画像に描画する
 
 ## 導入
@@ -239,11 +234,3 @@ Aspose.Imaging のさらなる機能を活用して、アプリケーション�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 この包括的なガイドは、Aspose.Imaging for Javaをプロジェクトにシームレスに統合し、効率的で多用途な画像操作機能を実現するお手伝いをします。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

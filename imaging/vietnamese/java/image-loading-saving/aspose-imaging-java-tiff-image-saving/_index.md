@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và lưu hình ảnh TIFF với các tùy chọn gốc trong Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Khám phá các tính năng khác của Aspose.Imaging hoặc tích hợp vào c
 - **Ủng hộ**: [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn này nhằm mục đích cung cấp cho bạn mọi thứ cần thiết để bắt đầu làm việc hiệu quả với hình ảnh TIFF trong Java bằng Aspose.Imaging. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

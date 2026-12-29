@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrázků PNG v .NET s Aspose.Imaging
 
 ## Zavedení
@@ -204,11 +199,3 @@ Zvládnutím těchto technik můžete využít Aspose.Imaging pro .NET k efektiv
 - [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Neváhejte si prohlédnout tyto zdroje a v případě jakýchkoli dotazů se obraťte na podporu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

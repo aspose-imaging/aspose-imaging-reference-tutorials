@@ -9,12 +9,6 @@ url: /th/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ภาพเป็นแบบไบนารีด้วย Aspose.Imaging สำหรับ Java
 
 ภาพมีบทบาทสำคัญในโลกดิจิทัล ไม่ว่าจะบนเว็บไซต์ เอกสาร หรือเป็นส่วนหนึ่งของแอปพลิเคชันต่าง ๆ หากคุณกำลังสงสัย **วิธีทำให้ภาพเป็นไบนารี** อย่างมีประสิทธิภาพ โดยเฉพาะสำหรับรูปแบบทางการแพทย์เช่น DICOM คุณมาถูกที่แล้ว การทำไบนารีของภาพจะทำให้ภาพง่ายขึ้นโดยแปลงเป็นสีขาว‑ดำ ซึ่งเหมาะสำหรับการวิเคราะห์ต่อไป OCR หรือการเพิ่มประสิทธิภาพการจัดเก็บ ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมดโดยใช้ Bradley’s Adaptive Threshold Binarization ของ Aspose.Imaging สำหรับ Java
@@ -129,11 +123,3 @@ image.save(outputFile, new com.aspose.imaging.imageoptions.BmpOptions());
 **อัปเดตล่าสุด:** 2026-01-09  
 **ทดสอบด้วย:** Aspose.Imaging สำหรับ Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

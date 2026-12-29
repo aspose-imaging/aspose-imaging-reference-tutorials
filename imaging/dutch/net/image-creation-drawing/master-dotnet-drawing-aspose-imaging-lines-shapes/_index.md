@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekenen in .NET onder de knie krijgen met Aspose.Imaging: lijnen en vormen
 
 ## Invoering
@@ -258,11 +253,3 @@ Deze handleiding heeft je door het proces geleid van het tekenen van lijnen en v
 - Ontdek het volledige scala aan functies dat Aspose.Imaging biedt.
 - Overweeg om deze tekenmogelijkheden te integreren in uw bestaande projecten.
 - Deel uw creaties of vraag feedback van de ontwikkelaarscommunity om uw vaardigheden te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

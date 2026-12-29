@@ -10,12 +10,6 @@ url: /ar/java/image-conversion-and-optimization/raster-image-tiff-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة TIFF من ملفات الراستر في Java باستخدام Aspose.Imaging
 
 إذا كنت بحاجة إلى **إنشاء ملفات صورة TIFF** من مصادر الراستر داخل تطبيق Java، فإن Aspose.Imaging for Java يجعل المهمة مباشرة. في هذا البرنامج التعليمي سنستعرض العملية بالكامل—بدءًا من إعداد بيئتك، تحميل صورة الراستر، تكوين خيارات TIFF، وأخيرًا حفظ النتيجة كملف TIFF. في النهاية ستفهم ليس فقط كيفية **تحويل الراستر إلى TIFF**، بل أيضًا كيفية ضبط الضغط، الدقة، وإعدادات TIFF الأخرى بدقة.
@@ -151,11 +145,3 @@ try (RasterImage image = (RasterImage) Image.load(dataDir + "SampleTiff1.tiff"))
 **آخر تحديث:** 2026-01-04  
 **تم الاختبار مع:** Aspose.Imaging for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

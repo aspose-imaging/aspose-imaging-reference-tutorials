@@ -76,10 +76,6 @@ url: /it/java/format-specific-operations/java-eps-preview-safe-file-deletion-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anteprima delle immagini EPS e cancellazione dei file con aspose imaging java
 
 ## Introduzione
@@ -301,11 +297,3 @@ A: Abilita `LoadOptions.setUseEmbeddedColorManagement(true)` per rispettare il p
 - [Come caricare e visualizzare immagini con Aspose.Imaging per Java | Guida passo‑passo](/imaging/java/image-loading-saving/load-display-images-aspose-imaging-java/)
 - [Converti EMF in PDF con Aspose.Imaging Java - Guida passo‑passo](/imaging/java/format-conversion-export/convert-emf-to-pdf-aspose-imaging-java/)
 - [Estrai miniature JPEG con Aspose.Imaging per Java: Guida passo‑passo](/imaging/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

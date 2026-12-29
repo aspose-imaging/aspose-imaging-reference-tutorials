@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak mierzyć wymiary ciągu za pomocą Aspose.Imaging dla .NET
 ## Wstęp
 Pomiar przestrzeni, jaką zajmie fragment tekstu po wyrenderowaniu, jest kluczowy dla projektowania dynamicznych interfejsów użytkownika, tworzenia grafiki lub zarządzania układami wydruku. Ten samouczek przeprowadzi Cię przez używanie Aspose.Imaging dla .NET do dokładnego pomiaru wymiarów ciągu w Twoich aplikacjach.
@@ -132,11 +127,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak mierzyć wymiary
 - [Bezpłatna wersja próbna](https://releases.aspose.com/imaging/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

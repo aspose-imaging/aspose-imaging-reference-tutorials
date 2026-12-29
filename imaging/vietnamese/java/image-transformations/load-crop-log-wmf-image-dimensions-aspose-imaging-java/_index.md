@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải, cắt và ghi kích thước của hình ảnh WMF bằng Aspose.Imaging Java
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Các bước tiếp theo có thể bao gồm khám phá các định dạng hìn
 - Diễn đàn hỗ trợ: [Hỗ trợ cộng đồng Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Bây giờ bạn đã có đủ công cụ và kiến thức, hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images : ajuster la luminosité DICOM avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -186,11 +181,3 @@ Prêt à mettre en œuvre cette solution ? Plongez dans le code dès maintenant
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Bénéficiez de la puissance d'Aspose.Imaging pour Java pour élever vos tâches de traitement d'images avec facilité et précision !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

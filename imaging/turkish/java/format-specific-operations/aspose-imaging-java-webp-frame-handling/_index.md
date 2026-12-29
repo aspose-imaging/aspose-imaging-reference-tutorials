@@ -71,10 +71,6 @@ url: /tr/java/format-specific-operations/aspose-imaging-java-webp-frame-handling
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java'da Ustalık: WebP görüntü çerçevelerini yükleme ve kaydetme
 
 Aspose.Imaging for Java'ı kullanarak **webp çerçevelerini** çıkarmak ve BMP dosyaları olarak depolamak için kapsamlı bir rehbere hoş geldiniz. Web‑optimizasyon hattı ya da masaüstü dönüşüm aracı oluşturuyor olun, bu öğretici ortam kurulumundan son kod çalıştırmaya kadar her adımı size gösterir.
@@ -251,11 +247,3 @@ Artık **webp çerçevelerini çıkarmayı**, **webp'yi bmp'ye dönüştürmeyi*
 - [Aspose Imaging Maven Bağımlılığı: Java'da WebP'yi GIF'e Dönüştür – Adım‑Adım Kılavuz](/imaging/java/format-conversion-export/aspose-imaging-java-webp-to-gif-conversion/)
 - [WebP'yi PDF'ye Dönüştürme: Aspose.Imaging ile Java – Adım‑Adım Kılavuz](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
 - [Aspose.Imaging Java&#58; TIFF Çerçevelerini Verimli Yükleme ve Kaydetme](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

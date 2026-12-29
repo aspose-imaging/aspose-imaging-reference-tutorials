@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصور وتحسينها
 
 ## مقدمة 
@@ -124,11 +118,3 @@
 تعلّم كيفية تطبيق الفلاتر على صور DICOM باستخدام Aspose.Imaging لجافا. حسّن جودة التصوير الطبي بسهولة.
 ### [ثنائيات الصور](./bradleys-adaptive-threshold-binarization/)
 تعلم تحويل الصور إلى صور ثنائية باستخدام Aspose.Imaging لجافا. حوّل صور DICOM بسهولة. استكشف دليلاً خطوة بخطوة مع أمثلة برمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

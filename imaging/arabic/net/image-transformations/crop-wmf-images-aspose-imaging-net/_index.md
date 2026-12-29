@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية اقتصاص صور WMF باستخدام Aspose.Imaging لـ .NET: دليل شامل
 
 ## مقدمة
@@ -148,11 +143,3 @@ public static void CropWMFImage()
 - **رخصة مؤقتة:** الحصول على ترخيص مؤقت لأغراض التقييم في [شراء Aspose](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل الشامل، ستكون الآن قادرًا على التعامل مع صور WMF بكفاءة في تطبيقات .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So überprüfen Sie die JPEG-Qualität in .NET mit Aspose.Imaging: Ein umfassender Leitfaden
 
 ## Einführung
@@ -180,11 +175,3 @@ Um die Angebote von Aspose.Imaging genauer zu erkunden, können Sie in die umfan
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Beginnen Sie Ihr nächstes Bildverarbeitungsprojekt mit der Gewissheit, dass Sie über die richtigen Werkzeuge und Kenntnisse verfügen, um optimale JPEG-Qualitätseinstellungen sicherzustellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

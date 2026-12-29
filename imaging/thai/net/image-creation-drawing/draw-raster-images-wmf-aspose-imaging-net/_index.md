@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีวาดภาพแรสเตอร์ลงในไฟล์ WMF โดยใช้ Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ Aspose.Imaging เข้ากันได้อย่างสมบูรณ�
 - **ซื้อใบอนุญาต**:ซื้อใบอนุญาตใช้งานต่อได้ที่ [ลิงค์นี้](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติต่างๆ ด้วยการดาวน์โหลดเวอร์ชันทดลองใช้ [ที่นี่](https://releases.aspose.com/imaging/net/)
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อเข้าถึงฟีเจอร์เต็มรูปแบบ [ที่นี่](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Gambar TIFF Menggunakan Aspose.Imaging Java: Tutorial Langkah demi Langkah
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Sebagai langkah berikutnya, coba integrasikan kemampuan ini ke dalam proyek yang
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan lebih meningkatkan kemampuan pemrosesan gambar aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

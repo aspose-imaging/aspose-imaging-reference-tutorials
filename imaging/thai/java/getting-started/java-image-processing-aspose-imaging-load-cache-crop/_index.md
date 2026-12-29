@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การประมวลผลภาพ Java ด้วย Aspose.Imaging: โหลด แคช และครอบตัด
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ public class FeatureCreateRectangleAndSave {
 - **สนับสนุน:** [ฟอรั่มการถ่ายภาพ Aspose](https://forum.aspose.com/c/imaging/14)
 
 เข้าร่วมการเดินทางของคุณสู่การประมวลผลภาพขั้นสูงด้วย Aspose.Imaging สำหรับ Java และปลดล็อกศักยภาพใหม่ในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

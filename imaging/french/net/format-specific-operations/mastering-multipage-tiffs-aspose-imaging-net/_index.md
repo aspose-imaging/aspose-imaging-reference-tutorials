@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images avec Aspose.Imaging .NET : création de fichiers TIFF multipages
 
 ## Introduction
@@ -161,11 +156,3 @@ Voici quelques questions courantes que vous pourriez vous poser :
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Ce guide complet devrait vous donner les connaissances nécessaires pour utiliser efficacement Aspose.Imaging pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

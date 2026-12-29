@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging 向け Java 医療画像および DICOM 処理チュートリアル
 
 医用画像処理チュートリアルでは、JavaでAspose.Imagingを用いてDICOMファイルを処理する方法を解説します。これらの専門ガイドでは、医用画像の調整、DICOMタグの操作、圧縮技術、そして医用画像処理ワークフローに特有のフォーマット変換について解説します。各チュートリアルには、医用画像処理のシナリオに対応した詳細なJavaコードサンプルが含まれており、診断品質を維持しながら医用画像データを効果的に処理・管理できるヘルスケアアプリケーションの構築に役立ちます。
@@ -90,11 +85,3 @@ Aspose.Imaging for Javaを使用して、DICOM画像を効率的に読み込み�
 - [Aspose.Imagingフォーラム](https://forum.aspose.com/c/imaging)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

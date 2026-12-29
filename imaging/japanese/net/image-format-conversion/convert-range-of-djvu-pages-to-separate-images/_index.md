@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DJVU ページの範囲を個別の画像に変換する
 
 画像の変換や操作タスクを処理するための強力な.NETライブラリをお探しなら、Aspose.Imaging for .NETが最適です。このチュートリアルでは、Aspose.Imagingを使用して、複数のDJVUページを個別の画像に変換する手順を解説します。このタスクを実行するためのステップバイステップの手順とコードスニペットもご用意しています。
@@ -116,11 +110,3 @@ A4: Aspose.Imaging for .NET は、BMP、JPEG、PNG、TIFF など、幅広い画�
 ### Q5: 問題が発生した場合、サポートや援助を受けることはできますか?
 
 A5: はい、助けを求めたり、コミュニティとつながったりすることができます。 [Aspose.Imagingフォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,11 +13,6 @@ url: /zh-hant/java/color-brightness-adjustments/change-png-background-color-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中使用 Aspose.Imaging 更改 PNG 背景顏色
 
 ## 簡介
@@ -222,11 +217,3 @@ A: 可至 [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) 向社�
 **最後更新：** 2026-03-04  
 **測試環境：** Aspose.Imaging 25.5 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulace s obrázky: Použití Aspose.Imaging v Javě k otáčení a přidávání vodoznaků
 
 ## Zavedení
@@ -261,11 +256,3 @@ A5: Zvažte zpracování velkých obrázků v menších blocích s využitím mo
 - **Fórum podpory:** [Podpora Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Doufáme, že vám tento tutoriál pomohl získat dovednosti potřebné k vylepšení vašich úloh zpracování obrazu pomocí Aspose.Imaging pro Javu. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

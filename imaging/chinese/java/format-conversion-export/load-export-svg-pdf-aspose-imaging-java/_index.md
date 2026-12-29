@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging Java 高效地将 SVG 加载和导出为 PDF
 
 在当今的数字世界中，将可缩放矢量图形 (SVG) 等矢量图形转换为可移植文档格式 (PDF) 是出版、设计和 Web 开发等各个行业的常见需求。本教程将指导您使用 Aspose.Imaging for Java 加载 SVG 文件并将其导出为 PDF，同时还能有效地处理字体。
@@ -201,11 +196,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 立即开始在您的项目中实现这些功能，看看 Aspose.Imaging for Java 如何增强您的工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

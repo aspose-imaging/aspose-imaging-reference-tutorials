@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generieren Sie benutzerdefinierte Schriftarten in .NET mit Aspose.Imaging und der EMF-API
 
 ## Einführung
@@ -184,11 +179,3 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Implementieren Sie diese Techni
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Imaging und heben Sie Ihre .NET-Anwendungen auf ein neues Niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

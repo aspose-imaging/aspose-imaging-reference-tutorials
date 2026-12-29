@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging を使用して Java で効果的なテキスト透かしを作成する
 
 ## 導入
@@ -246,11 +241,3 @@ try (Image image = Image.load("YOUR_DOCUMENT_DIRECTORY/sample.bmp")) {
 - **無料トライアル**無料トライアルから始めて、制限なしで機能をテストしてください。
 - **一時ライセンス**評価期間中にフルアクセスするには、一時ライセンスを取得します。
 - **サポート**コミュニティに参加して助けを求める [Aspose フォーラム](https://forum。aspose.com/c/imaging/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

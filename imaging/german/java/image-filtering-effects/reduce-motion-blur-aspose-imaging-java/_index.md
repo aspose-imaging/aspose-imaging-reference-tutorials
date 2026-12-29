@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So reduzieren Sie Bewegungsunschärfe in Bildern mit Aspose.Imaging Java
 
 ## Einführung
@@ -240,11 +235,3 @@ Weitere Informationen und Unterstützung finden Sie in den folgenden Ressourcen:
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/imaging/14)
 
 Dieser umfassende Leitfaden vermittelt Ihnen das Wissen, wie Sie Bewegungsunschärfe in Ihren Bildern mit Aspose.Imaging für Java effektiv reduzieren können. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

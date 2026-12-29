@@ -58,10 +58,6 @@ schemas:
       are required.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting WMF to WebP in Java using Aspose.Imaging
 
 ## Introduction
@@ -243,27 +239,11 @@ A: No, Aspose.Imaging includes a native WebP encoder, so no external dependencie
 **Tested With:** Aspose.Imaging 24.12 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Aspose.Imaging Java: Load and Save WebP Image Frames Tutorial](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-
-
-
-
-
-
 
 ```java
 String outFileName = "YOUR_OUTPUT_DIRECTORY/ConvertingWMFtoWebp_out.webp";
 image.save(outFileName, options);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

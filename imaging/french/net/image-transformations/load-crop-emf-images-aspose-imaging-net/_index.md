@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Charger et recadrer des images EMF avec Aspose.Imaging pour .NET : guide complet
 
 ## Introduction
@@ -189,11 +184,3 @@ Prêt à mettre en pratique ce que vous avez appris ? Approfondissez vos connai
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Ce guide complet est conçu pour vous fournir les connaissances et les compétences nécessaires pour intégrer efficacement les fonctionnalités de traitement d'images EMF à vos applications .NET. Avec Aspose.Imaging, enrichissez votre boîte à outils de développement et optimisez les fonctionnalités de votre projet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

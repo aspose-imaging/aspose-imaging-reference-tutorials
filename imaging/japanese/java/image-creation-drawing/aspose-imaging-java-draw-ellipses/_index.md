@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java をマスターする: 点線と実線で楕円を描く
 
 ## 導入
@@ -209,11 +204,3 @@ Aspose.Imaging を使用する場合は、次の点を考慮してください�
 - **サポート**https://forum.aspose.com/c/imaging/14
 
 このチュートリアルがお役に立てば幸いです。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

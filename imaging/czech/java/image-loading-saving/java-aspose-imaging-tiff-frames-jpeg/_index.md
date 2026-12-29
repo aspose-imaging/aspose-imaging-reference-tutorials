@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky v Javě s Aspose.Imaging: Načtení a uložení snímků TIFF jako JPEG
 
 ### Zavedení
@@ -255,11 +250,3 @@ Prozkoumejte další funkce Aspose.Imaging ponořením se do jeho [dokumentace](
 - **Stáhnout:** Získejte nejnovější verzi z [Aspose.Imaging Releases](https://releases.aspose.com/imaging/java/).
 - **Nákup a zkušební verze:** Získejte přístup k možnostem nákupu nebo začněte s bezplatnou zkušební verzí na [Nákupní stránka Aspose](https://purchase.aspose.com/buy) a [Bezplatná zkušební verze](https://releases.aspose.com/imaging/java/).
 - **Podpora:** V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

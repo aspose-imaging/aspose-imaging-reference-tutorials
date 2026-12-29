@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل الصور إلى صور ثنائية مع عتبة ثابتة باستخدام Aspose.Imaging Java
 
 **مقدمة**
@@ -194,11 +189,3 @@ A3: يقوم التخزين المؤقت بتحميل بيانات الصورة 
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا البرنامج التعليمي، ستكتسب المهارات اللازمة لمعالجة مهام تحويل الصور إلى صور ثنائية بفعالية باستخدام Aspose.Imaging لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

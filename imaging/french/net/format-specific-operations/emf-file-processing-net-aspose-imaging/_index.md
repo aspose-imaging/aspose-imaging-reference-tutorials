@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Traitement efficace des fichiers EMF avec Aspose.Imaging dans .NET
 
 ## Introduction
@@ -145,11 +140,3 @@ R : Absolument. Utilisez le `Save` méthode avec différentes extensions de fich
 - **Forum d'assistance :** [Communauté de soutien Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer vos implémentations avec Aspose.Imaging pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java के साथ DICOM इमेज का आकार बदलने में महारत हासिल करें
 
 क्या आप अपने जावा अनुप्रयोगों में DICOM छवियों का आनुपातिक रूप से आकार बदलने के लिए संघर्ष कर रहे हैं? आप अकेले नहीं हैं। कई डेवलपर्स को DICOM जैसी मेडिकल इमेजिंग फ़ाइलों को उनके विशेष प्रारूप और सटीकता की आवश्यकता के कारण संभालने में चुनौतियों का सामना करना पड़ता है। इस व्यापक गाइड में, हम Aspose.Imaging for Java का उपयोग करके DICOM छवियों का कुशलतापूर्वक आकार बदलने का तरीका जानेंगे, छवि अखंडता को बनाए रखते हुए आनुपातिक ऊंचाई समायोजन पर ध्यान केंद्रित करेंगे।
@@ -207,11 +202,3 @@ public class FeatureResizeHeightProportional {
 - **सहायता**: https://forum.aspose.com/c/imaging/14
 
 इन संसाधनों का लाभ उठाकर, आप अपनी समझ को गहरा कर सकते हैं और अपने जावा अनुप्रयोगों में Aspose.Imaging को प्रभावी ढंग से लागू कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak przycinać obrazy WMF za pomocą Aspose.Imaging dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -148,11 +143,3 @@ W kolejnym kroku rozważ zbadanie innych funkcji Aspose.Imaging, takich jak zmia
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję do celów oceny na stronie [Kup Aspose](https://purchase.aspose.com/temporary-license/)
 
 Postępując zgodnie z tym kompleksowym przewodnikiem, powinieneś być teraz wyposażony do wydajnego obsługiwania obrazów WMF w swoich aplikacjach .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

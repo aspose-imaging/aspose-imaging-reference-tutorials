@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس النصوص والقياسات باستخدام Aspose.Imaging .NET
-
 
 هل أنت مهتم بفكرة قياس النصوص بدقة داخل الصور؟ حسنًا، أنت في المكان المناسب! في هذه المقالة، سنتعمق في عالم قياس النصوص باستخدام Aspose.Imaging لـ .NET. سنستكشف مكتبة .NET القوية هذه، التي توفر إمكانيات قياس نصوص دقيقة وفعالة. عند الانتهاء من القراءة، ستكون على الطريق الصحيح لتصبح خبيرًا في قياس النصوص.
 
@@ -36,11 +29,3 @@
 ## دروس النصوص والقياسات
 ### [قياس النص في Aspose.Imaging لـ .NET](./measure-text/)
 قياس النص في الصور باستخدام Aspose.Imaging لـ .NET. مكتبة .NET فعّالة. قياس دقيق وفعال للنص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

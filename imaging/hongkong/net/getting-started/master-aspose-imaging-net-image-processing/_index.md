@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Imaging .NET 進行有效影像處理：載入、過濾和儲存
 
 ## 介紹
@@ -167,11 +162,3 @@ Aspose.Imaging 可用於各種實際場景，例如：
 - **購買許可證**：可直接在以下網址購買 [Aspose 的購買頁面](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證**：可在 [發布頁面](https://releases.aspose.com/imaging/net/) 和 [臨時許可證部分](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**如有任何疑問，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

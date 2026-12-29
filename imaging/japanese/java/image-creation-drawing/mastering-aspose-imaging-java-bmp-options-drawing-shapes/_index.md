@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java による画像処理の習得: BMP オプションの設定と図形の描画
 
 ## 導入
@@ -217,11 +212,3 @@ A: もちろんです。高解像度のBMPファイルを含む、さまざま�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/imaging/14)
 
 これで知識が身についたので、ぜひこれらの機能を Java アプリケーションに実装してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

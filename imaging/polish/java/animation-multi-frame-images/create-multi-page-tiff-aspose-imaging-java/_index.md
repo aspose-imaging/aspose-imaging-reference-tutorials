@@ -77,10 +77,6 @@ url: /pl/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wielostronicowy obraz TIFF przy użyciu Aspose.Imaging dla Javy
 
 ## Wprowadzenie
@@ -319,10 +315,3 @@ img.save("output.tiff");
 - [Ładowanie obrazów TIFF w Javie z Aspose.Imaging: Kompletny przewodnik](/imaging/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/)
 - [przetwarzanie wieloklatkowego TIFF w Javie przy użyciu Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
 - [Konwersja wieloklatkowego TIFF do JPEG przy użyciu Aspose.Imaging dla Javy – Kompletny przewodnik](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

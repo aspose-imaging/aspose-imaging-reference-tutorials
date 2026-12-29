@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Drehen Sie JPEG-Bilder mit Aspose.Imaging in Java: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -177,11 +172,3 @@ Für weitere Informationen und weitere Erkundungen:
 - **Laden Sie Aspose.Imaging herunter**: [Seite „Veröffentlichungen“](https://releases.aspose.com/imaging/net/)
 - **Lizenzierungsoptionen kaufen**: [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz**: Testoptionen ansehen bei der [Downloadbereich](https://releases.aspose.com/imaging/net/) oder erwerben Sie eine temporäre Lizenz über die [Lizenzanforderungsformular](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

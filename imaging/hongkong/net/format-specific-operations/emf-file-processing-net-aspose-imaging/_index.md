@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 .NET 中的 Aspose.Imaging 高效處理 EMF 文件
 
 ## 介紹
@@ -145,11 +140,3 @@ using Aspose.Imaging.FileFormats.Emf;
 - **支援論壇：** [Aspose.Imaging 支持社區](https://forum.aspose.com/c/imaging/14)
 
 探索這些資源，加深您的理解，並增強使用 Aspose.Imaging for .NET 的實作。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

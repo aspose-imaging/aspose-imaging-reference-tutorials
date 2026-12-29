@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용한 Java 이미지 처리 마스터하기: 로드, 캐시 및 자르기
 
 ## 소개
@@ -193,11 +188,3 @@ Aspose.Imaging for Java를 사용하여 이미지를 로드, 캐싱, 자르는 �
 - **지원하다:** [Aspose 이미징 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java로 고급 이미지 처리 여정을 시작하고 애플리케이션의 새로운 잠재력을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

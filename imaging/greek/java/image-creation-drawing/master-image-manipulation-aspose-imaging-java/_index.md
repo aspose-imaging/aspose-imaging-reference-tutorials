@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό εικόνων σε Java με το Aspose.Imaging
 
 **Εισαγωγή**
@@ -210,11 +205,3 @@ try (Image image = Image.load(dataDir + "sampleTiff1.tiff")) {
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις ισχυρές τεχνικές χειρισμού εικόνας στα έργα Java σας σήμερα με το Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

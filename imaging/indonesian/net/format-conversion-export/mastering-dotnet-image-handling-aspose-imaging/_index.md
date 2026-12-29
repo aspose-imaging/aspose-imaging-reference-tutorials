@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penanganan Gambar di .NET dengan Aspose.Imaging: Panduan Memuat dan Menyimpan
 
 ## Perkenalan
@@ -173,11 +168,3 @@ Melalui tutorial ini, Anda telah mempelajari dasar-dasar memuat dan menyimpan ga
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda kini siap menangani pemrosesan gambar .NET dengan percaya diri menggunakan Aspose.Imaging for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

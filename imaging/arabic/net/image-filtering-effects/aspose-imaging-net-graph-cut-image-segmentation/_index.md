@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تقسيم الصور باستخدام Aspose.Imaging .NET: دليل شامل لإخفاء القطع البياني تلقائيًا
 
 ## مقدمة
@@ -179,11 +174,3 @@ File.Delete(Path.Combine("YOUR_OUTPUT_DIRECTORY", "output.png"));
 - **تحميل**:الوصول إلى أحدث الإصدارات عبر [إصدارات Aspose](https://releases.aspose.com/imaging/net/).
 - **شراء وتجربة مجانية**:فكر في تجربة المنتج أو الشراء من خلال المتجر الرسمي [صفحة شراء Aspose](https://purchase.aspose.com/buy) و [التجارب المجانية](https://releases.aspose.com/imaging/net/).
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

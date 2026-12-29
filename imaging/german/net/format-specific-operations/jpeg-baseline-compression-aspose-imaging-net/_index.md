@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die JPEG-Baseline-Komprimierung mit Aspose.Imaging .NET
 
 ## Einführung
@@ -150,11 +145,3 @@ Sind Sie bereit, Ihre Bildverarbeitungsfähigkeiten auf die nächste Stufe zu he
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Dieser umfassende Leitfaden führt Sie auf den richtigen Weg zur Beherrschung der JPEG-Basislinienkomprimierung mit Aspose.Imaging für .NET. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

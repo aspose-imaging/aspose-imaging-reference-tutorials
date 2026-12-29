@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM Dosyaları için Aspose.Imaging .NET ile Görüntü Meta Verisi Yönetiminde Ustalaşma
 
 ## giriiş
@@ -198,11 +193,3 @@ Sonraki adımlar arasında bu çözümlerin daha büyük projelere entegre edilm
 - **Destek:** [Topluluk Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzun, Aspose.Imaging for .NET kullanarak görüntü meta verilerini güvenle yönetmenizi sağlayacağını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

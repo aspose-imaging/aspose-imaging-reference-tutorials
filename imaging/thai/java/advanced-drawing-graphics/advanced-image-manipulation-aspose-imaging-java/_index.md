@@ -49,10 +49,6 @@ url: /th/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าสีพื้นหลัง java ด้วย Aspose.Imaging
 
 ## บทนำ
@@ -306,10 +302,3 @@ A: ตั้งค่า `image.getGraphics().setSmoothingMode(SmoothingMode.Ant
 - [การจัดการภาพ Java: วาดรูปทรงด้วย Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [โหลดและบันทึกภาพเป็น PDF ด้วย Aspose.Imaging ใน Java: คู่มือฉบับสมบูรณ์](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [เชี่ยวชาญการประมวลผลภาพด้วย Aspose.Imaging สำหรับ Java: โหลด, บันทึก & ลบพื้นหลัง](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

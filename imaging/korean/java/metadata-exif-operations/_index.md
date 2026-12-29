@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용한 Java 이미지 메타데이터 및 EXIF 튜토리얼
 
 저희 메타데이터 및 EXIF 튜토리얼은 Java에서 Aspose.Imaging을 사용하여 이미지 정보를 관리하는 방법에 대한 포괄적인 지침을 제공합니다. 이 상세한 가이드는 EXIF 데이터를 읽고 쓰고, XMP 메타데이터를 관리하고, 썸네일 정보를 처리하고, 이미지 처리 중 메타데이터 보존을 구현하는 방법을 보여줍니다. 각 튜토리얼에는 일반적인 메타데이터 시나리오에 대한 완전한 Java 코드 예제가 포함되어 있어, 처리 워크플로우 전반에 걸쳐 중요한 이미지 정보를 유지하는 강력한 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -42,11 +37,3 @@ Aspose.Imaging for Java를 사용하여 JPEG 이미지 메타데이터를 효율
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

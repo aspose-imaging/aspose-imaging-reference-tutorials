@@ -65,10 +65,6 @@ url: /vi/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc thao tác khung hình ảnh TIFF với Aspose.Imaging Java
 
 ## Giới thiệu
@@ -269,10 +265,3 @@ Với những tài nguyên này, bạn đã sẵn sàng để trích xuất các
 - [Chuyển đổi TIFF đa khung sang JPEG với Aspose.Imaging cho Java - Hướng dẫn đầy đủ](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Tách các khung TIFF đa trang với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [xử lý TIFF đa khung trong Java bằng Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

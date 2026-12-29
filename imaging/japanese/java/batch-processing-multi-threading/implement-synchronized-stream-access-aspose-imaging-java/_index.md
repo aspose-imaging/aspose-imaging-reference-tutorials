@@ -68,10 +68,6 @@ url: /ja/java/batch-processing-multi-threading/implement-synchronized-stream-acc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java を使用した同期ストリームの作成方法
 
 ## はじめに
@@ -233,11 +229,3 @@ public class SyncRootPropertyExample {
 - [Java 画像処理チュートリアル - Aspose.Imaging for Java を使用したマルチスレッド画像エクスポート](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [包括的ガイド：Aspose.Imaging Java による画像処理とエクスポート](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Aspose.Imaging を使用した Java での BMP 画像作成：ステップバイステップガイド](/imaging/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

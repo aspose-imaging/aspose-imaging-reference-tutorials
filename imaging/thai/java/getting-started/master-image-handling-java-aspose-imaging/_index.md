@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การจัดการภาพใน Java เบื้องต้น: บทช่วยสอน Java ของ Aspose.Imaging
 
 ## การแนะนำ
@@ -181,11 +176,3 @@ A5: แม้ว่า Aspose จะไม่มีข้อจำกัดต�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณก็พร้อมที่จะนำการจัดการรูปภาพที่มีประสิทธิภาพไปใช้ในแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Imaging แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

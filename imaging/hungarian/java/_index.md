@@ -75,10 +75,6 @@ url: /hu/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teljes Java képfeldolgozási útmutató az Aspose.Imaging segítségével
 
 ## Alakítsa át Java alkalmazásait professzionális képfeldolgozással
@@ -157,42 +153,42 @@ Az Aspose.Imaging kész szűrőket tartalmaz, mint a Gaussian blur, Wiener szűr
 Gondosan felépített tanulási útvonalunk a alapvető koncepcióktól a fejlett vállalati megvalósításokig vezet.
 
 ### Alapok és beállítás
-- [Első lépések]({{< relref "getting-started/_index.md" >}}) - Gyors telepítés, licencbeállítás és az első képfeldolgozó alkalmazás
-- [Kép betöltése és mentése]({{< relref "image-loading-saving/_index.md" >}}) - Mesteri hatékony fájlkezelés, adatfolyam-feldolgozás és memóriaoptimalizálási technikák
+- [Első lépések](getting-started/) - Gyors telepítés, licencbeállítás és az első képfeldolgozó alkalmazás
+- [Kép betöltése és mentése](image-loading-saving/) - Mesteri hatékony fájlkezelés, adatfolyam-feldolgozás és memóriaoptimalizálási technikák
 
 ### Alapvető kép műveletek
-- [Kép létrehozása és rajzolása]({{< relref "image-creation-drawing/_index.md" >}}) - Képek programozott létrehozása fejlett grafikai műveletekkel és egyedi rajzeszközökkel
-- [Kép transzformációk]({{< relref "image-transformations/_index.md" >}}) - Precíz méretezés, forgatás, vágás és perspektíva korrekciók megvalósítása
-- [Szín- és fényerő beállítások]({{< relref "color-brightness-adjustments/_index.md" >}}) - Professzionális színkezelés, hisztogram kiegyenlítés és automatikus javítás
+- [Kép létrehozása és rajzolása](image-creation-drawing/) - Képek programozott létrehozása fejlett grafikai műveletekkel és egyedi rajzeszközökkel
+- [Kép transzformációk](image-transformations/) - Precíz méretezés, forgatás, vágás és perspektíva korrekciók megvalósítása
+- [Szín- és fényerő beállítások](color-brightness-adjustments/) - Professzionális színkezelés, hisztogram kiegyenlítés és automatikus javítás
 
 ### Haladó feldolgozási technikák
-- [Kép szűrés és effektusok]({{< relref "image-filtering-effects/_index.md" >}}) - Fejlett szűrők alkalmazása, beleértve a Gaussian blur, Wiener szűrés, élkiemelés és egyedi konvolúciós magok
-- [Kép maszkolás és átlátszóság]({{< relref "image-masking-transparency/_index.md" >}}) - Haladó kijelölő eszközök, alfa csatorna manipuláció és összetett kompozíciós műveletek
-- [Tömörítés és optimalizálás]({{< relref "compression-optimization/_index.md" >}}) - Intelligens tömörítési algoritmusok, amelyek egyensúlyba hozzák a fájlméretet és a minőséget az optimális teljesítmény érdekében
+- [Kép szűrés és effektusok](image-filtering-effects/) - Fejlett szűrők alkalmazása, beleértve a Gaussian blur, Wiener szűrés, élkiemelés és egyedi konvolúciós magok
+- [Kép maszkolás és átlátszóság](image-masking-transparency/) - Haladó kijelölő eszközök, alfa csatorna manipuláció és összetett kompozíciós műveletek
+- [Tömörítés és optimalizálás](compression-optimization/) - Intelligens tömörítési algoritmusok, amelyek egyensúlyba hozzák a fájlméretet és a minőséget az optimális teljesítmény érdekében
 
 ### Specializált alkalmazások
-- [Orvosi képalkotás (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - Egészségügyi szabványoknak megfelelő DICOM feldolgozás címke manipulációval és szabványok betartásával
-- [Vektor grafika és SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - Skálázható vektor feldolgozás, SVG optimalizálás és vektor‑raster konverzió
-- [Animáció és több képkockás képek]({{< relref "animation-multi-frame-images/_index.md" >}}) - GIF animáció létrehozása, TIFF képkocka manipuláció és dinamikus tartalom generálás
+- [Orvosi képalkotás (DICOM)](medical-imaging-dicom/) - Egészségügyi szabványoknak megfelelő DICOM feldolgozás címke manipulációval és szabványok betartásával
+- [Vektor grafika és SVG](vector-graphics-svg/) - Skálázható vektor feldolgozás, SVG optimalizálás és vektor‑raster konverzió
+- [Animáció és több képkockás képek](animation-multi-frame-images/) - GIF animáció létrehozása, TIFF képkocka manipuláció és dinamikus tartalom generálás
 
 ### Formátum‑specifikus szakértelem
-- [Formátum‑specifikus műveletek]({{< relref "format-specific-operations/_index.md" >}}) - Optimalizált kezelés JPEG, PNG, TIFF és más formátumokhoz, formátum‑specifikus funkciók kihasználásával
-- [Formátum konverzió és export]({{< relref "format-conversion-export/_index.md" >}}) - Zökkenőmentes kereszt‑formátum konverzió metaadatmegőrzéssel és minőségoptimalizálással
-- [Metaadatok és EXIF műveletek]({{< relref "metadata-exif-operations/_index.md" >}}) - Teljes metaadatkezelés digitális eszközök munkafolyamataihoz
+- [Formátum‑specifikus műveletek](format-specific-operations/) - Optimalizált kezelés JPEG, PNG, TIFF és más formátumokhoz, formátum‑specifikus funkciók kihasználásával
+- [Formátum konverzió és export](format-conversion-export/) - Zökkenőmentes kereszt‑formátum konverzió metaadatmegőrzéssel és minőségoptimalizálással
+- [Metaadatok és EXIF műveletek](metadata-exif-operations/) - Teljes metaadatkezelés digitális eszközök munkafolyamataihoz
 
 ### Vállalati megoldások
-- [Kötegelt feldolgozás és több szálú feldolgozás]({{< relref "batch-processing-multi-threading/_index.md" >}}) - Nagy mennyiségű feldolgozási munkafolyamatok párhuzamos végrehajtással és állapotkövetéssel
-- [Memóriakezelés és teljesítmény]({{< relref "memory-management-performance/_index.md" >}}) - JVM optimalizációs stratégiák nagyméretű képfeldolgozó alkalmazásokhoz
-- [Vízjel és védelem]({{< relref "watermarking-protection/_index.md" >}}) - Digitális jogkezelés, szerzői jogvédelem és márka biztonságának megvalósítása
+- [Kötegelt feldolgozás és több szálú feldolgozás](batch-processing-multi-threading/) - Nagy mennyiségű feldolgozási munkafolyamatok párhuzamos végrehajtással és állapotkövetéssel
+- [Memóriakezelés és teljesítmény](memory-management-performance/) - JVM optimalizációs stratégiák nagyméretű képfeldolgozó alkalmazásokhoz
+- [Vízjel és védelem](watermarking-protection/) - Digitális jogkezelés, szerzői jogvédelem és márka biztonságának megvalósítása
 
 ### Haladó fejlesztés
-- [Haladó rajzolás és grafika]({{< relref "advanced-drawing-graphics/_index.md" >}}) - Komplex grafikus programozás, egyedi alakzatok és kifinomult renderelési technikák
-- [Kép konverzió és optimalizálás]({{< relref "image-conversion-and-optimization/_index.md" >}}) - Intelligens formátum konverzió automatizált optimalizálási stratégiákkal
-- [Képfeldolgozás és javítás]({{< relref "image-processing-and-enhancement/_index.md" >}}) - Minőségjavító algoritmusok, zajcsökkentés és helyreállítási technikák
+- [Haladó rajzolás és grafika](advanced-drawing-graphics/) - Komplex grafikus programozás, egyedi alakzatok és kifinomult renderelési technikák
+- [Kép konverzió és optimalizálás](image-conversion-and-optimization/) - Intelligens formátum konverzió automatizált optimalizálási stratégiákkal
+- [Képfeldolgozás és javítás](image-processing-and-enhancement/) - Minőségjavító algoritmusok, zajcsökkentés és helyreállítási technikák
 
 ### Integráció és munkafolyamatok
-- [Dokumentum konverzió és feldolgozás]({{< relref "document-conversion-and-processing/_index.md" >}}) - Dokumentum képezési munkafolyamatok vállalati tartalomkezeléshez
-- [Metafájl és vektor kép kezelése]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - Haladó vektor formátum támogatás, beleértve a WMF, EMF és egyedi metafájl feldolgozást
+- [Dokumentum konverzió és feldolgozás](document-conversion-and-processing/) - Dokumentum képezési munkafolyamatok vállalati tartalomkezeléshez
+- [Metafájl és vektor kép kezelése](metafile-and-vector-image-handling/) - Haladó vektor formátum támogatás, beleértve a WMF, EMF és egyedi metafájl feldolgozást
 
 ## Valós‑világú alkalmazások és felhasználási esetek
 
@@ -241,10 +237,3 @@ A: Egy ingyenes értékelő licenc elegendő fejlesztéshez; egy kereskedelmi li
 - [JPG átméretezése és TIFF létrehozása az Aspose.Imaging Java-val: Teljes útmutató](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [Hatékony képmódosítás Java-ban az Aspose.Imaging segítségével: Teljes útmutató](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [Java képfeldolgozási útmutató: JPEG → PNG az Aspose.Imaging használatával](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

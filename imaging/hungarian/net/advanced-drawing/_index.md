@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Haladó rajzolás
-
 
 Ha valaha is el akartál merülni a haladó rajzolás és képszerkesztés magával ragadó világában az Aspose.Imaging for .NET segítségével, jó helyen jársz. Ez a cikk kalauzol végig az Aspose.Imaging erejének kihasználásán, hogy lenyűgöző grafikákat készíthess, akár tapasztalt fejlesztő vagy, akár csak most kezded.
 
@@ -46,11 +39,3 @@ Szóval, miért várnál? Merülj el az Aspose.Imaging for .NET világában, és
 Fedezd fel a képalkotás és -szerkesztés művészetét az Aspose.Imaging for .NET segítségével. Tanulj meg könnyedén képeket rajzolni és szerkeszteni C#-ban.
 ### [Rajzolás a GraphicsPath használatával az Aspose.Imaging for .NET programban](./draw-using-graphicspath/)
 Készítsen lenyűgöző grafikákat .NET-ben az Aspose.Imaging segítségével. Fedezzen fel lépésről lépésre bemutató oktatóanyagokat, és fedezze fel a képfeldolgozás erejét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

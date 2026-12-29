@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير الصور المتجهة إلى PSD باستخدام Aspose.Imaging .NET
 
 مرحبًا بكم في هذا الدليل الشامل حول تصدير الصور المتجهة من تنسيق CDR إلى PSD مع الحفاظ على خصائصها المتجهة باستخدام Aspose.Imaging .NET.
@@ -169,11 +164,3 @@ File.Delete(outputDir + "result.psd");
 - **يدعم**:انضم إلى المجتمع في [منتديات أسبوزي](https://forum.aspose.com/c/imaging/14) للحصول على المساعدة والمناقشات.
 
 نأمل أن يساعدك هذا الدليل على دمج خاصية تصدير الصور المتجهة في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

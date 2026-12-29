@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM फ़ाइलों के लिए Aspose.Imaging .NET के साथ छवि मेटाडेटा प्रबंधन में महारत हासिल करना
 
 ## परिचय
@@ -198,11 +193,3 @@ Aspose.Imaging की सुविधाओं का जिम्मेदा�
 - **सहायता:** [सामुदायिक मंच](https://forum.aspose.com/c/imaging/14)
 
 हमें उम्मीद है कि यह गाइड आपको Aspose.Imaging for .NET का उपयोग करके आत्मविश्वास के साथ छवि मेटाडेटा प्रबंधित करने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Gambar dengan Aspose.Imaging Java: Memuat, Memotong EMF, dan Mengonversi ke PNG
 
 ## Perkenalan
@@ -212,11 +207,3 @@ Anda kini telah menguasai cara memuat, memotong berkas EMF, dan mengonversinya k
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Manfaatkan kekuatan Aspose.Imaging Java untuk meningkatkan kemampuan pemrosesan gambar Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

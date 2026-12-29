@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi phạm vi các trang DJVU thành các hình ảnh riêng biệt trong Aspose.Imaging cho .NET
 
 Nếu bạn đang tìm kiếm một thư viện .NET mạnh mẽ để xử lý các tác vụ chuyển đổi và thao tác hình ảnh, Aspose.Imaging cho .NET là lựa chọn hoàn hảo. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình chuyển đổi một loạt các trang DJVU thành các hình ảnh riêng biệt bằng Aspose.Imaging. Bạn sẽ tìm thấy hướng dẫn từng bước và đoạn mã để giúp bạn thực hiện nhiệm vụ này.
@@ -116,11 +110,3 @@ A4: Aspose.Imaging for .NET hỗ trợ nhiều định dạng hình ảnh, bao g
 ### Câu hỏi 5: Tôi có thể nhận được hỗ trợ và trợ giúp nếu gặp vấn đề không?
 
 A5: Có, bạn có thể tìm kiếm sự trợ giúp và kết nối với cộng đồng trên [Diễn đàn Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

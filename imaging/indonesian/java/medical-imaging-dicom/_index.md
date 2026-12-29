@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pemrosesan DICOM dan Pencitraan Medis Java untuk Aspose.Imaging
 
 Tutorial pencitraan medis kami menunjukkan kepada Anda cara memproses berkas DICOM menggunakan Aspose.Imaging di Java. Panduan khusus ini membahas penyesuaian citra medis, manipulasi tag DICOM, teknik kompresi, dan konversi format khusus untuk alur kerja pencitraan medis. Setiap tutorial mencakup contoh kode Java terperinci untuk skenario pencitraan medis, membantu Anda membangun aplikasi perawatan kesehatan yang dapat memproses dan mengelola data citra medis secara efektif sambil mempertahankan kualitas diagnostik.
@@ -90,11 +85,3 @@ Pelajari cara memuat, memutar, dan menyimpan gambar DICOM secara efisien menggun
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

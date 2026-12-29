@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rasterafbeeldingen tekenen op een SVG-canvas met Aspose.Imaging .NET
 
 ## Invoering
@@ -190,11 +185,3 @@ Klaar om het uit te proberen? Implementeer de oplossing vandaag nog in uw projec
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Begin vandaag nog met Aspose.Imaging voor .NET en transformeer de manier waarop u afbeeldingen in uw applicaties verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Pagina-rasterisatie onder de knie krijgen met Aspose.Imaging Java: een complete gids voor vectorafbeeldingen met meerdere pagina's
 
 ## Invoering
@@ -213,11 +208,3 @@ Klaar om uw beeldvormingsprojecten naar een hoger niveau te tillen? Probeer deze
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Met deze gids bent u goed toegerust om Aspose.Imaging Java effectief in uw projecten te gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

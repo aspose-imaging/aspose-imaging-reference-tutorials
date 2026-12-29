@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการข้อมูลเมตาของ DICOM ใน Java ด้วย Aspose.Imaging
 
 ในภูมิทัศน์การดูแลสุขภาพแบบดิจิทัลในปัจจุบัน การจัดการภาพทางการแพทย์อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ ด้วยการใช้ไฟล์ DICOM (การสร้างภาพดิจิทัลและการสื่อสารในทางการแพทย์) เพิ่มมากขึ้น นักพัฒนาจึงต้องการโซลูชันที่แข็งแกร่งเพื่อจัดการภาพเหล่านี้อย่างมีประสิทธิภาพ โดยเฉพาะอย่างยิ่งเมื่อต้องเก็บรักษาหรือจัดการข้อมูลเมตา บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Imaging สำหรับ Java เพื่อจัดการข้อมูลเมตาของ DICOM ได้อย่างง่ายดาย
@@ -184,11 +179,3 @@ image.save(outputPath, exportOptions);
 - **ใบอนุญาตชั่วคราว**:รับอันหนึ่งไปทดสอบได้เลยผ่านทาง [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ลงมือจัดการข้อมูลเมตาของ DICOM อย่างมีประสิทธิภาพด้วย Aspose.Imaging สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

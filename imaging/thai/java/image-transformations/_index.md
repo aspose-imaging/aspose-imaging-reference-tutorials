@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการแปลงภาพ Java สำหรับ Aspose.Imaging
 
 บทช่วยสอนการแปลงรูปภาพของเรามีคำแนะนำโดยละเอียดสำหรับการจัดการรูปทรงและขนาดของรูปภาพด้วย Java ปฏิบัติตามคำแนะนำที่เป็นประโยชน์เหล่านี้เพื่อเรียนรู้วิธีการปรับขนาดรูปภาพตามสัดส่วน ครอบตัดพื้นที่เฉพาะ หมุนรูปภาพในมุมที่แม่นยำ และนำการแปลงทางเรขาคณิตที่ซับซ้อนไปใช้ บทช่วยสอนเหล่านี้ประกอบด้วยตัวอย่างโค้ด Java ที่สมบูรณ์สำหรับการดำเนินการแปลงทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถควบคุมลักษณะและขนาดของรูปภาพได้อย่างแม่นยำ
@@ -81,11 +76,3 @@
 - [ฟอรั่ม Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

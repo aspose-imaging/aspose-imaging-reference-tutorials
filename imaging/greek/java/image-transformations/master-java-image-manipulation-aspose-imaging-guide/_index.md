@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό εικόνων Java με το Aspose.Imaging: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -216,11 +211,3 @@ A5: Το Aspose.Imaging είναι συμβατό με τα περισσότερ
 - **Υποστήριξη**: Συμμετέχετε στη συζήτηση στο [Φόρουμ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Ξεκινήστε να πειραματίζεστε και να ξεκλειδώνετε νέες δημιουργικές δυνατότητες με το Aspose.Imaging για Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

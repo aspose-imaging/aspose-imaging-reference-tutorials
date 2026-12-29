@@ -6,11 +6,6 @@ url: /zh/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 .NET 中对 Aspose.Imaging 进行多线程处理：批处理和多线程教程
 
 在本指南中，您将了解 **如何在 .NET 中对 Aspose.Imaging 进行多线程处理**，从而加快批量图像工作流、降低内存压力，并充分利用现代多核处理器。我们将逐步讲解核心概念，说明多线程图像处理的重要性，并为您提供可直接使用的教程，展示在实际项目中如何实现该技术。
@@ -71,11 +66,3 @@ A: 临时许可证对多线程没有功能限制，仅限制评估期限。
 **最后更新:** 2026-02-12  
 **测试环境:** Aspose.Imaging 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

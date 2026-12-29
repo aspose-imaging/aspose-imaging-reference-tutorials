@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Özel Yazı Tiplerini Kullanarak Vektör Grafiklerini PNG'ye Dönüştürme
 
 ## giriiş
@@ -213,11 +208,3 @@ Sonraki adımlar? Bu özellikleri bir örnek projeye entegre etmeyi deneyin veya
 
 **5. Dışa aktardığım PNG dosyaları bulanık veya pikselli görünüyorsa ne yapmalıyım?**
 - Çözünürlük ayarlarını artırın `PngOptions` görüntü netliğini artırmak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

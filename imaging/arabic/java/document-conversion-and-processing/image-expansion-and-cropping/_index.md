@@ -37,12 +37,6 @@ url: /ar/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مكتبة معالجة الصور Java – توسيع وقص الصور باستخدام Aspose.Imaging
 
 معالجة الصور هي حاجة يومية لمطوري الويب والمصممين وأي شخص يعمل مع الوسائط الرقمية. في هذا الدرس ستتعلم **كيفية توسيع الصورة** ثم قصها بكفاءة باستخدام Aspose.Imaging for Java، وهي **مكتبة معالجة الصور java** رائدة. سنستعرض سير العمل الكامل — من تحميل الصورة المصدر إلى تخزين البيانات مؤقتًا، وتعريف مستطيل القص، وأخيرًا حفظ النتيجة المقصوصة.
@@ -159,17 +153,8 @@ rasterImage.save("Your Document Directory" + "ExpandandCropImages_out.jpg", new 
 **تم الاختبار مع:** Aspose.Imaging for Java 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [معالجة الصور Java باستخدام Aspose.Imaging: التحميل، التخزين المؤقت، والقص](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [إتقان معالجة الصور باستخدام Aspose.Imaging for Java: التحميل، الحفظ وإزالة الخلفيات](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [معالجة الصور المتوازية في Java باستخدام Aspose.Imaging: تعدد الخيوط والمعالجة الدفعية](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

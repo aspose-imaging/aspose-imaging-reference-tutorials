@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM-Bilder mit Aspose.Imaging für .NET zuschneiden
 
 Das Zuschneiden medizinischer Bilder, insbesondere von DICOM-Bildern, ist eine wichtige Aufgabe im Gesundheitswesen. Es ermöglicht medizinischem Fachpersonal, sich auf bestimmte Bereiche zu konzentrieren, unerwünschte Elemente zu entfernen und die visuelle Darstellung diagnostischer Daten zu verbessern. In diesem Tutorial erfahren Sie, wie Sie DICOM-Bilder mit Aspose.Imaging für .NET zuschneiden, einer leistungsstarken Bibliothek, die die Bildverarbeitung in .NET-Anwendungen vereinfacht.
@@ -108,11 +102,3 @@ A4: Sie können Unterstützung suchen und an Diskussionen zu Aspose.Imaging für
 ### F5: Kann ich Aspose.Imaging für .NET in nicht-medizinischen Bildverarbeitungsanwendungen verwenden?
 
 A5: Absolut! Aspose.Imaging für .NET eignet sich hervorragend für die medizinische Bildgebung und kann für eine Vielzahl von Bildverarbeitungsaufgaben in verschiedenen Bereichen eingesetzt werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

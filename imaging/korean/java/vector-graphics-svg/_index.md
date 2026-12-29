@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 위한 Java 벡터 그래픽 및 SVG 처리 튜토리얼
 
 Aspose.Imaging의 Java용 SVG 튜토리얼을 활용하여 벡터 그래픽을 효과적으로 다루는 방법을 배워보세요. 이 포괄적인 가이드는 SVG 파일을 로드하고 처리하는 방법, 벡터와 래스터 형식 간 변환, 벡터 요소 조작, 다양한 해상도에서 확장성 유지 방법을 보여줍니다. 각 튜토리얼에는 Java 애플리케이션에서 전문적인 벡터 그래픽 처리 기능을 구현하는 방법을 보여주는 Java 코드 예제가 포함되어 있습니다.
@@ -69,11 +64,3 @@ Aspose.Imaging for Java를 사용하여 SVG 파일을 압축하는 방법을 배
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

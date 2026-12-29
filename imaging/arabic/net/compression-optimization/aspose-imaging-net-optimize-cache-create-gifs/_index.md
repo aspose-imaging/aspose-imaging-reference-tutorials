@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين معالجة الصور باستخدام Aspose.Imaging لـ .NET: إعدادات ذاكرة التخزين المؤقت ولوحات GIF المخصصة
 
 ## مقدمة
@@ -195,11 +190,3 @@ using (RasterImage gifImage = (RasterImage)Image.Create(gifOptions, 100, 100))
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك لإتقان Aspose.Imaging .NET اليوم واكتشف إمكانيات جديدة في معالجة الصور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

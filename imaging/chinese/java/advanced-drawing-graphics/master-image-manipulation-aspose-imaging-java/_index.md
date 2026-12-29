@@ -74,10 +74,6 @@ url: /zh/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose Imaging 在 Java 中调整图像大小并读取尺寸
 
 ## 介绍
@@ -327,11 +323,3 @@ A: 确认您的 Maven 或 Gradle 配置包含正确的 **aspose imaging maven de
 - [Java 图像处理教程：使用 Aspose.Imaging 将 JPEG 转换为 PNG](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [掌握 Java 中的图像加载：Aspose.Imaging 步骤指南](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [掌握 Java 中的图像操作：Aspose.Imaging 完整指南](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 載入和儲存圖像
 
 ## 介紹
@@ -198,11 +193,3 @@ Aspose.Imaging for Java 功能多樣，適用於各種用例：
 - **支援論壇：** 獲取協助並分享見解 [Aspose 支援論壇](https://forum。aspose.com/c/imaging/10).
 
 透過學習本教程，您將掌握使用 Aspose.Imaging for Java 進行影像處理的寶貴技能。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

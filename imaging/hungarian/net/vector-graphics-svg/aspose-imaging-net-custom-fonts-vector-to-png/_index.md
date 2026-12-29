@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Vektorgrafikák konvertálása PNG-vé egyéni betűtípusok használatával
 
 ## Bevezetés
@@ -213,11 +208,3 @@ Következő lépések? Próbálja meg integrálni ezeket a funkciókat egy minta
 
 **5. Mit tegyek, ha az exportált PNG fájljaim elmosódottak vagy pixelesek?**
 - Növelje a felbontási beállításokat a `PngOptions` a kép tisztaságának fokozása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

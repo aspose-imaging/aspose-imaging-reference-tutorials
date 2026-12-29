@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή τμημάτων DjVu σε PNG χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -139,11 +134,3 @@ image.Save(Path.Combine(outputDir, "ConvertSpecificPortionOfDjVuPage_out.png"), 
 - **Δωρεάν δοκιμή:** [Ξεκινήστε](https://releases.aspose.com/imaging/net/)
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Κοινότητα Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

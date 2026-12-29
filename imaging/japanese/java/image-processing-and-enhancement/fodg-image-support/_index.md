@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java による FODG 画像のサポート
 
 Aspose.Imaging for Java のパワーを活用して画像を効率的に操作・変換したいとお考えなら、まさにうってつけのチュートリアルです。この包括的なチュートリアルでは、Aspose.Imaging for Java の使い方を、前提条件からパッケージのインポートまで、そして各例を複数のわかりやすい手順に分解して解説します。
@@ -121,11 +115,3 @@ Aspose.Imaging for Javaは、JPEG、PNG、BMPといった一般的な画像形�
 ### Q5: Aspose.Imaging for Java はバッチ画像処理に適していますか?
 
 はい、Aspose.Imaging for Javaはバッチ画像処理に最適です。複数の画像の操作と変換を効率的に自動化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

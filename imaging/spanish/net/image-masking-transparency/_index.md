@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de transparencia y enmascaramiento de imágenes .NET para Aspose.Imaging
 
 Nuestros tutoriales de enmascaramiento y transparencia de imágenes le muestran cómo implementar técnicas avanzadas de selección y enmascaramiento con Aspose.Imaging en .NET. Estas guías prácticas muestran cómo crear máscaras automáticas y manuales, implementar herramientas de selección de varita mágica, trabajar con canales alfa y aplicar efectos de transparencia. Cada tutorial incluye ejemplos detallados de código C# para escenarios comunes de enmascaramiento, lo que le ayudará a crear aplicaciones sofisticadas de edición de imágenes con funciones de selección de nivel profesional.
@@ -45,11 +40,3 @@ Aprenda a configurar la transparencia en imágenes rasterizadas con Aspose.Imagi
 - [Foro de Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

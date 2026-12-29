@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarisasi dengan Ambang Batas Otsu pada Gambar DICOM di Aspose.Imaging untuk .NET
 
 Dalam dunia pemrosesan dan manipulasi gambar, alat dan pustaka yang efisien sangatlah penting. Aspose.Imaging for .NET adalah salah satu pustaka canggih yang memberdayakan pengembang untuk bekerja dengan berbagai format gambar, termasuk berkas DICOM (Digital Imaging and Communications in Medicine). Dalam panduan komprehensif ini, kita akan menjelajahi proses binarisasi dengan Otsu Threshold pada gambar DICOM menggunakan Aspose.Imaging for .NET. Kita akan menguraikan proses tersebut menjadi beberapa langkah yang mudah diikuti, memastikan bahwa Anda dapat menerapkan fitur ini dengan lancar dalam proyek Anda.
@@ -98,11 +92,3 @@ A4: Untuk dokumentasi, kunjungi [Dokumentasi Aspose.Imaging untuk .NET](https://
 ### Q5: Dapatkah saya mencoba Aspose.Imaging untuk .NET sebelum membeli?
 
 A5: Ya, Anda dapat menjelajahi kemampuan Aspose.Imaging untuk .NET dengan mengunduh uji coba gratis dari [tautan ini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

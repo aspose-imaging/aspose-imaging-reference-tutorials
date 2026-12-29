@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-Bildverarbeitung mit Aspose.Imaging meistern: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -216,11 +211,3 @@ A5: Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/imaging/1
 - **Unterstützung**: https://forum.aspose.com/c/imaging/14
 
 Durch die Nutzung dieser Ressourcen können Sie Ihr Verständnis vertiefen und Ihre Nutzung von Aspose.Imaging in Java verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

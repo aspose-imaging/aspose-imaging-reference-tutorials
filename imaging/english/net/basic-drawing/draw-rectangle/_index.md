@@ -8,12 +8,6 @@ url: /net/basic-drawing/draw-rectangle/
 date: 2026-02-12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a Blank Image with Aspose.Imaging – Draw Rectangles in .NET
 
 Creating and manipulating images in .NET applications can feel daunting, but with Aspose.Imaging you can **create blank image Aspose** in just a few lines of code and then draw shapes on it. In this tutorial we’ll walk through the entire process — from setting up a blank canvas to drawing rectangles—so you can start adding graphics to your .NET projects right away.
@@ -125,23 +119,8 @@ A: Replace `BmpOptions` with `PngOptions` and adjust the file extension accordin
 **Q: Where can I find more detailed documentation?**  
 A: Access the full API reference on the [full API reference](https://reference.aspose.com/imaging/net/) and join the community on the [Aspose.Imaging forum](https://forum.aspose.com/).
 
-
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-02-12  
 **Tested With:** Aspose.Imaging 24.12 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

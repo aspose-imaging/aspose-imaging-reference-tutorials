@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres képek rajzolása WMF fájlokra az Aspose.Imaging for .NET használatával
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Igen, kérhetsz segítséget [Aspose fórumai](https://forum.aspose.com/c/imagin
 - **Licenc vásárlása**: Vásároljon licencet a folyamatos használathoz a következő címen: [ez a link](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: A funkciók kipróbálása próbaverzió letöltésével [itt](https://releases.aspose.com/imaging/net/)
 - **Ideiglenes engedély**: Ideiglenes licenc igénylése a teljes funkcionalitás eléréséhez [itt](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

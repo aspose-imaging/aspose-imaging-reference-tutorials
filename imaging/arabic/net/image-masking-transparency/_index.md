@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول إخفاء الصور وشفافيتها في .NET لـ Aspose.Imaging
 
 توضح لك دروسنا التعليمية حول إخفاء الصور وشفافيتها كيفية تطبيق تقنيات التحديد والإخفاء المتقدمة باستخدام Aspose.Imaging في .NET. تشرح هذه الأدلة العملية كيفية إنشاء أقنعة تلقائية ويدوية، واستخدام أدوات التحديد السحرية، والعمل مع قنوات ألفا، وتطبيق تأثيرات الشفافية. يتضمن كل درس أمثلة مفصلة لأكواد C# لحالات إخفاء شائعة، مما يساعدك على بناء تطبيقات تحرير صور متطورة بإمكانيات تحديد احترافية.
@@ -45,11 +40,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

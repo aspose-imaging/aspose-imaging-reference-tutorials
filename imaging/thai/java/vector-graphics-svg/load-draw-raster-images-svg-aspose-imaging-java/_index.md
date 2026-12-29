@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและวาดภาพแรสเตอร์ลงบน SVG Canvas โดยใช้ Aspose.Imaging สำหรับ Java
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ try (SvgImage resultImage = graphics.endRecording()) {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะรวมภาพแรสเตอร์ลงในแคนวาส SVG โดยใช้ Aspose.Imaging สำหรับ Java แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

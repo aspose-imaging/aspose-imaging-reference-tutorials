@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: 사용자 정의 글꼴을 사용하여 벡터 그래픽을 PNG로 변환
 
 ## 소개
@@ -213,11 +208,3 @@ Aspose.Imaging for .NET은 다재다능하여 다양한 워크플로에 적합�
 
 **5. 내보낸 PNG 파일이 흐릿하거나 픽셀화되어 보이는 경우 어떻게 해야 합니까?**
 - 해상도 설정을 높이세요 `PngOptions` 이미지 선명도를 향상시킵니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

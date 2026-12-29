@@ -49,11 +49,6 @@ url: /hu/java/format-conversion-export/djvu-to-gif-aspose-imaging-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk DjVu-t GIF-re az Aspose.Imaging for Java segítségével
 
 ## Bevezetés
@@ -280,12 +275,3 @@ I: Teljesen – minden konvertálás futtatható saját szálon, mivel a könyvt
 - [DjVu konvertálása BMP-re az Aspose.Imaging Java-val: Átfogó útmutató](/imaging/java/format-conversion-export/export-djvu-to-bmp-aspose-imaging-java/)
 - [DjVu konvertálása PDF-re az Aspose.Imaging for Java használatával – Lépésről‑lépésre útmutató](/imaging/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/)
 - [Átfogó útmutató: Aspose.Imaging Java képfeldolgozáshoz és exportáláshoz](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

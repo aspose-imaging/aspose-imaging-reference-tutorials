@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений в .NET с помощью Aspose.Imaging: полное руководство разработчика
 
 ## Введение
@@ -182,11 +177,3 @@ A5: Посетите [Форум поддержки Aspose](https://forum.aspose
 - **Скачать:** Получите последнюю версию Aspose.Imaging с сайта [здесь](https://releases.aspose.com/imaging/net/).
 - **Покупка:** Купить лицензии для коммерческого использования через [Портал закупок Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия:** Попробуйте функции с временной лицензией, доступной по адресу [Пробная страница Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

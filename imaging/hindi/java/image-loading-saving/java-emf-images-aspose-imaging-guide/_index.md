@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके जावा में EMF छवियों को लोड करने, क्रॉप करने और सहेजने के लिए व्यापक गाइड
 
 ## परिचय
@@ -182,11 +177,3 @@ A5: अपना लाइसेंस प्राप्त करने और
 - **सहायता**: [सामुदायिक मंच](https://forum.aspose.com/c/imaging/14)
 
 इन संसाधनों का लाभ उठाकर, आप Aspose.Imaging की क्षमताओं का और अधिक पता लगा सकते हैं और कार्यान्वयन के दौरान आने वाली किसी भी चुनौती का समाधान कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

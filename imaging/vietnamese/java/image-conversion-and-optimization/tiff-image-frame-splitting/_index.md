@@ -10,12 +10,6 @@ url: /vi/java/image-conversion-and-optimization/tiff-image-frame-splitting/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tách Các Khung TIFF Đa Trang bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -124,11 +118,3 @@ A5: Có, Aspose.Imaging cho Java hỗ trợ nhiều định dạng ảnh, bao g�
 **Last Updated:** 2026-01-04  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

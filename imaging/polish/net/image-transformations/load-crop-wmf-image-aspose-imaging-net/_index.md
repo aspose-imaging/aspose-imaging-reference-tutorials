@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ładowanie i przycinanie obrazów WMF za pomocą Aspose.Imaging dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -189,11 +184,3 @@ Kolejne kroki mogą obejmować eksperymentowanie z różnymi formatami obrazów 
 - **Forum wsparcia**: [Wsparcie obrazowania Aspose](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij przygodę z Aspose.Imaging już dziś i odkryj pełen potencjał przetwarzania obrazu w środowisku .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

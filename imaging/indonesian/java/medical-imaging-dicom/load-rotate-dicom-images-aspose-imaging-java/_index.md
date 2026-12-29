@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Memutar Gambar DICOM Menggunakan Aspose.Imaging untuk Java
 
 Selamat datang di panduan lengkap tentang penggunaan **Aspose.Imaging untuk Java** untuk memuat, memutar, dan menyimpan gambar DICOM secara efisien. Baik Anda baru dalam pencitraan medis atau ingin menyempurnakan proyek yang sudah ada, tutorial ini akan membekali Anda dengan keterampilan yang diperlukan untuk memanipulasi file DICOM dengan mudah.
@@ -187,11 +182,3 @@ A5: Periksa kembali kode Anda untuk kesalahan sintaksis dan pastikan semua depen
 - **Mendukung**:Cari bantuan di [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Dengan mengikuti panduan ini, Anda kini siap menangani rotasi gambar DICOM di Java dengan percaya diri. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

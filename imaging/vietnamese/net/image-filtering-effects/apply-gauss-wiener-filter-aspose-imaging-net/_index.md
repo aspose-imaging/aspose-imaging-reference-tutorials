@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách áp dụng bộ lọc Gauss Wiener trên hình ảnh màu bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A: Giấy phép dùng thử cho phép truy cập đầy đủ để thử nghi�
 - **Diễn đàn hỗ trợ:** [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao các dự án xử lý hình ảnh của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

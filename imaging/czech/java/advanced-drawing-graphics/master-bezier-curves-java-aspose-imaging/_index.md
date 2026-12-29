@@ -78,10 +78,6 @@ url: /cs/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit barvu Bézierovy křivky v Javě s Aspose.Imaging
 
 ## Úvod
@@ -270,10 +266,3 @@ Začněte dnes kreslit tyto křivky a pozvedněte své Java projekty pomocí Asp
 - [Naučte se vytvářet pokročilé kresby s Aspose.Imaging pro Java](/imaging/java/advanced-drawing-graphics/)
 - [Mistrovské kreslení čar v Javě s Aspose.Imaging&#58; krok za krokem průvodce](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [Vytvořte WMF grafiku v Javě s Aspose.Imaging&#58; komplexní průvodce](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

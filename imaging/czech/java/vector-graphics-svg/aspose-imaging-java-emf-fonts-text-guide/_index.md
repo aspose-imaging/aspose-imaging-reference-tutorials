@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce vytvářením EMF fontů a textu pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -247,11 +242,3 @@ Tento tutoriál se zabýval nastavením a používáním Aspose.Imaging pro Javu
 - **Podpora**: [Fórum podpory Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Využitím Aspose.Imaging pro Javu můžete bezproblémově integrovat vysoce kvalitní písma a vykreslování textu EMF do svých aplikací, čímž vylepšíte jak funkčnost, tak vizuální atraktivitu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

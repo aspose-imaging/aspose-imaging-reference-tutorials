@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione delle immagini: convertire SVG in PNG e disegnare sulle immagini utilizzando Aspose.Imaging per Java
 
 ## Introduzione
@@ -239,11 +234,3 @@ Valuta l'opportunità di esplorare ulteriori funzionalità di Aspose.Imaging per
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Questa guida completa ti aiuterà a integrare perfettamente Aspose.Imaging per Java nei tuoi progetti, consentendoti di manipolare le immagini in modo efficiente e versatile. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildbearbeitung in Java mit Aspose.Imaging meistern: Ellipsen mit BMP-Optionen zeichnen
 
 ## Einführung
@@ -194,11 +189,3 @@ Erwägen Sie als nächste Schritte, andere von der Bibliothek bereitgestellte Ze
 - [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit Aspose.Imaging können Sie Ihre Java-Anwendungen mit robusten Bildbearbeitungsfunktionen erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

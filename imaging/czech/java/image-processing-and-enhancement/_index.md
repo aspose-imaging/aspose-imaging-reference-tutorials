@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování a vylepšení obrazu
 
 ## Zavedení 
@@ -124,11 +118,3 @@ Naučte se, jak upravit jas obrazu pomocí Aspose.Imaging pro Javu. Vylepšete s
 Naučte se, jak aplikovat filtry na snímky DICOM pomocí Aspose.Imaging pro Javu. Snadno vylepšete lékařské zobrazování.
 ### [Binarizace obrazu](./bradleys-adaptive-threshold-binarization/)
 Naučte se binarizaci obrázků s Aspose.Imaging pro Javu. Snadno transformujte obrázky DICOM. Prozkoumejte podrobného průvodce s příklady kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

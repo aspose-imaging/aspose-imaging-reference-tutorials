@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل الصور إلى تدرج الرمادي باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -160,11 +155,3 @@ rasterCachedImage.Save(outputDir + "Grayscaling_out.jpg");
 - **نسخة تجريبية مجانية:** [جرب النسخة التجريبية المجانية من Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى Aspose للتصوير](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Ukuran Gambar DICOM dengan Aspose.Imaging untuk .NET
 
 Dalam bidang pencitraan medis yang terus berkembang, kebutuhan akan fleksibilitas dan ketepatan dalam menangani berkas DICOM (Digital Imaging and Communications in Medicine) sangatlah penting. Aspose.Imaging for .NET muncul sebagai solusi yang hebat, menawarkan seperangkat alat yang lengkap untuk bekerja dengan citra medis. Dalam tutorial ini, kita akan menjelajahi proses mudah untuk mengubah ukuran citra DICOM menggunakan Aspose.Imaging for .NET. 
@@ -122,11 +116,3 @@ A4: Aspose.Imaging untuk .NET kompatibel dengan berbagai versi .NET Framework, t
 ### Q5: Di mana saya dapat menemukan lebih banyak tutorial Aspose.Imaging untuk .NET?
 
 A5: Anda dapat menjelajahi   [Dokumentasi Aspose.Imaging untuk .NET](https://reference.aspose.com/imaging/net/) untuk berbagai macam tutorial dan contoh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

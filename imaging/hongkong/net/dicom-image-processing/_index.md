@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 進行 DICOM 影像處理
-
 
 您是否渴望掌握使用 Aspose.Imaging for .NET 進行 DICOM 影像處理的技巧？別再猶豫了！在本系列教程中，我們將指導您學習各種技術，輕鬆增強和處理醫學影像。無論您是醫療專業人士、開發人員，還是好奇的學習者，這些教程都將為您提供充分利用 Aspose.Imaging for .NET 的知識和技能。
 
@@ -116,11 +109,3 @@ Otsu 閾值處理是一種強大的影像二值化技術。學習如何使用 As
 了解如何使用強大的影像處理庫 Aspose.Imaging for .NET 對 DICOM 影像執行灰階處理。
 ### [支援在 Aspose.Imaging for .NET 中儲存 XMP 標籤](./support-storing-xmp-tags/)
 了解如何使用 Aspose.Imaging for .NET 將 XMP 元資料新增至 DICOM 映像。透過本逐步指南優化影像管理和組織。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

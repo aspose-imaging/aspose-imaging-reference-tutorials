@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективная загрузка и обрезка изображений с помощью Aspose.Imaging для .NET: пошаговое руководство
 
 ## Введение
@@ -183,11 +178,3 @@ rasterImage.Save(outputDir + "CroppingByRectangle_out.jpg");
 - **Форум поддержки:** https://forum.aspose.com/c/imaging/14
 
 Начните интегрировать эти методы обработки изображений в свои проекты уже сегодня и почувствуйте разницу в производительности и эффективности!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

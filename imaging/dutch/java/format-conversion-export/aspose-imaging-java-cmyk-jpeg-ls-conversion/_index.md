@@ -14,11 +14,6 @@ url: /nl/java/format-conversion-export/aspose-imaging-java-cmyk-jpeg-ls-conversi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titel: Beheersen van Aspose.Imaging Java: JPEG-afbeeldingen converteren en beheren in CMYK JPEG‑LS‑formaat
 
 ## Introductie
@@ -204,11 +199,3 @@ A: Bezoek het community‑forum op [Aspose's Support Forum](https://forum.aspose
 **Laatst bijgewerkt:** 2026-03-26  
 **Getest met:** Aspose.Imaging 25.5 voor Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

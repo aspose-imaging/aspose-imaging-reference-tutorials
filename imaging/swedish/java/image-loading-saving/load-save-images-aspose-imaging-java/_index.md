@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och sparar bilder med Aspose.Imaging för Java
 
 ## Introduktion
@@ -198,11 +193,3 @@ Nästa steg kan innefatta att utforska mer avancerade funktioner i Aspose.Imagin
 - **Supportforum:** Få hjälp och dela insikter om [Aspose Supportforum](https://forum.aspose.com/c/imaging/14).
 
 Genom att följa den här handledningen har du utrustat dig med värdefulla färdigheter inom bildbehandling med Aspose.Imaging för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So zeichnen Sie Rechtecke in BMP-Dateien mit Aspose.Imaging für Java
 
 ## Einführung
@@ -185,11 +180,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Imaging für Java effektiv
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/imaging/14)
 
 Nachdem Sie nun über alle Tools und Kenntnisse verfügen, können Sie mit Aspose.Imaging für Java experimentieren, um Ihrer Kreativität bei der Bildverarbeitung freien Lauf zu lassen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

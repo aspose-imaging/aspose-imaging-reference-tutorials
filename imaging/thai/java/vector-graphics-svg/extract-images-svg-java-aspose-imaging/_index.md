@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแยกภาพจากไฟล์ SVG ใน Java โดยใช้ Aspose.Imaging
 
 คุณกำลังมองหาวิธีจัดการและแยกภาพฝังตัวในไฟล์ SVG อย่างมีประสิทธิภาพโดยใช้ Java หรือไม่ คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ประโยชน์จากพลังของ Aspose.Imaging สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพซึ่งออกแบบมาโดยเฉพาะสำหรับงานประมวลผลภาพ เมื่อทำตามบทช่วยสอนที่ครอบคลุมนี้ คุณจะเรียนรู้วิธีโหลดไฟล์ SVG ได้อย่างราบรื่น แยกภาพแรสเตอร์ฝังตัว บันทึกทีละภาพ และล้างไฟล์ชั่วคราวในภายหลัง
@@ -253,11 +248,3 @@ A: ช่วยให้การจัดการและแสดงกร�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 นำคุณลักษณะเหล่านี้ไปใช้ในโครงการ Java ของคุณเพื่อปลดล็อกความสามารถใหม่และปรับปรุงเวิร์กโฟลว์การประมวลผลภาพโดยใช้ Aspose.Imaging ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

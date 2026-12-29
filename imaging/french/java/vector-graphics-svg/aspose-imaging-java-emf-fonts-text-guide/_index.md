@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour la création de polices et de texte EMF avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -247,11 +242,3 @@ Ce tutoriel explique comment configurer et utiliser Aspose.Imaging pour Java afi
 - **Soutien**: [Forum d'assistance Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 En utilisant Aspose.Imaging pour Java, vous pouvez intégrer de manière transparente un rendu de police et de texte EMF de haute qualité dans vos applications, améliorant ainsi à la fois la fonctionnalité et l'attrait visuel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

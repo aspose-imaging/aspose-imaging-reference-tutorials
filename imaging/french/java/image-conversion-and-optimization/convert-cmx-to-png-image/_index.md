@@ -10,12 +10,6 @@ url: /fr/java/image-conversion-and-optimization/convert-cmx-to-png-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose.Imaging for Java pour convertir des fichiers CMX en PNG
 
 Si vous devez **convertir des fichiers CMX en images PNG** dans une application Java, vous êtes au bon endroit. Dans ce tutoriel, nous vous montrerons **comment utiliser Aspose.Imaging for Java** pour effectuer la conversion rapidement et de manière fiable. À la fin du guide, vous disposerez d’un extrait réutilisable que vous pourrez intégrer à n’importe quel projet.
@@ -136,11 +130,3 @@ Vous savez maintenant **comment utiliser Aspose.Imaging for Java** pour **conver
 **Dernière mise à jour :** 2025-12-30  
 **Testé avec :** Aspose.Imaging for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazu: Dostosuj jasność DICOM za pomocą Aspose.Imaging dla Java
 
 ## Wstęp
@@ -186,11 +181,3 @@ Gotowy do wdrożenia tego rozwiązania? Zanurz się w kodzie już teraz!
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Wykorzystaj potencjał Aspose.Imaging for Java, aby z łatwością i precyzją uprościć przetwarzanie obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

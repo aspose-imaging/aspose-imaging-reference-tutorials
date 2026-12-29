@@ -17,11 +17,6 @@ weight: 1
 
 Now produce final content. Ensure no extra explanation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเชี่ยวชาญการบีบอัด JPEG ขั้นสูงใน Java ด้วย Aspose.Imaging
 
 ## บทนำ
@@ -223,11 +218,3 @@ A: ใช้ขนาดบัฟเฟอร์ที่กำหนดเอ�
 **อัปเดตล่าสุด:** 2026-03-15  
 **ทดสอบกับ:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

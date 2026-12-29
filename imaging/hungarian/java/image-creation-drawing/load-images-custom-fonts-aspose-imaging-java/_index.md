@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan töltsünk be képeket egyéni betűtípus-forrásokkal az Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -196,11 +191,3 @@ A következő lépések magukban foglalhatják az Aspose.Imaging fejlettebb funk
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/imaging/java/)
 
 Reméljük, hogy ez az útmutató informatív és hasznos volt. Ha további kérdései vannak, forduljon bizalommal a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

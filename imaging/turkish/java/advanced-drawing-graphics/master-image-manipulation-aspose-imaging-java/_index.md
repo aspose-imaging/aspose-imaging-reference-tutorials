@@ -78,10 +78,6 @@ url: /tr/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose Imaging kullanarak görüntüyü yeniden boyutlandırma ve boyutunu okuma
 
 ## Giriş
@@ -337,11 +333,3 @@ By utilizing these resources, you can further enhance your understanding and app
 - [Java Görüntü İşleme Eğitimi: Aspose.Imaging ile JPEG'ten PNG'ye](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Java'da Aspose.Imaging ile Görüntü Yüklemeyi Öğrenin: Adım‑Adım Kılavuz](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [Java'da Aspose.Imaging ile Görüntü Manipülasyonu: Tam Kılavuz](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

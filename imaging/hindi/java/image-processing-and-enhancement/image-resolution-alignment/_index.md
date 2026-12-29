@@ -11,12 +11,6 @@ url: /hi/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java image resolution – Aspose.Imaging for Java के साथ इमेज रिज़ॉल्यूशन एलाइनमेंट में महारत
 
 डिजिटल इमेजरी के लगातार विकसित होते क्षेत्र में, **java image resolution** एलाइनमेंट स्पष्ट प्रिंट और त्रुटिरहित स्क्रीन डिस्प्ले प्राप्त करने के लिए एक महत्वपूर्ण कदम है। चाहे आप फ़ोटोग्राफ़, स्कैन किए गए दस्तावेज़ या वेक्टर आर्टवर्क संभाल रहे हों, क्षैतिज और लंबवत DPI मानों को मिलाना विकृति को रोकता है और निरंतर गुणवत्ता की गारंटी देता है। Aspose.Imaging for Java आपको इमेज DPI को एलाइन, वेरिफ़ाई और मॉडिफ़ाई करने के लिए एक सरल API प्रदान करता है। इस ट्यूटोरियल में हम प्री‑रिक्विज़िट्स से लेकर पूर्ण, रन करने योग्य कोड उदाहरण तक सब कुछ कवर करेंगे—ताकि आप मिनटों में java image resolution हैंडलिंग में निपुण हो सकें।
@@ -142,11 +136,3 @@ A5: Aspose.Imaging for Java कई इमेज फॉर्मैट और आ
 **Last Updated:** 2026-01-14  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

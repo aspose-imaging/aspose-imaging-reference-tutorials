@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور بلغة جافا باستخدام Aspose.Imaging: دليل شامل
 
 ## مقدمة
@@ -216,11 +211,3 @@ A4: على الرغم من أن Aspose.Imaging يتعامل مع الملفات 
 - **يدعم**:انضم إلى المناقشة في [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 ابدأ بالتجربة واكتشف إمكانيات إبداعية جديدة مع Aspose.Imaging for Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

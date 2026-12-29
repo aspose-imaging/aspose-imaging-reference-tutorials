@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java Kullanarak Bir CDR Görüntüsü Nasıl Yüklenir ve Çok Sayfalı PSD Olarak Nasıl Kaydedilir
 
 ## giriiş
@@ -209,11 +204,3 @@ Bu eğitimde, CDR dosyalarını yüklemek ve bunları çok sayfalı PSD'ler olar
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kılavuzu takip ederek, Aspose.Imaging kullanarak Java uygulamalarınızda CDR görüntü yükleme ve dönüştürme görevlerini halletmek için iyi bir donanıma sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

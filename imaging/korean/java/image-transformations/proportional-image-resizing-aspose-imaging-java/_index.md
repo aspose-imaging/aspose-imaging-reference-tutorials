@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 활용한 비례적 이미지 크기 조절 마스터하기
 
 ## 소개
@@ -203,11 +198,3 @@ import com.aspose.imaging.examples.Utils;
 - **무료 체험판 및 임시 라이센스:** [Aspose.Imaging 무료 체험하기](https://releases.aspose.com/imaging/java/) 그리고 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/)
 
 올바른 도구를 갖추고 있다는 사실을 알고 자신감을 가지고 이미지 처리 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

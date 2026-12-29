@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование и редактирование основных изображений с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -222,11 +217,3 @@ A5: Да, Aspose.Imaging позволяет выполнять комплекс�
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Начните свое путешествие с Aspose.Imaging для .NET уже сегодня и измените свой подход к работе с изображениями!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

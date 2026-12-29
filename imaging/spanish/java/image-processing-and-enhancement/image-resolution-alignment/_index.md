@@ -11,12 +11,6 @@ url: /es/java/image-processing-and-enhancement/image-resolution-alignment/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resolución de imágenes en Java – Dominando la alineación de resolución de imágenes con Aspose.Imaging para Java
 
 ## Respuestas rápidas
@@ -151,11 +145,3 @@ Siguiendo esta guía, ha aprendido a **alinear la resolución de imágenes Java*
 **Última actualización:** 14/01/2026
 **Probado con:** Aspose.Imaging para Java 24.12
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

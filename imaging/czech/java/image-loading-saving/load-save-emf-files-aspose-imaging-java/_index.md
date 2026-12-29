@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a uložit rozšířený metasoubor (EMF) pomocí Aspose.Imaging pro Javu
 
 ## Zavedení
@@ -199,11 +194,3 @@ Vždy používejte bloky try-catch pro zpracování potenciálních výjimek IOE
 - **Podpora**Zapojte se do diskuse na [Fórum Aspose](https://forum.aspose.com/c/imaging/14).
 
 S těmito zdroji jste dobře vybaveni k hlubšímu ponoření se do zpracování obrazu s Aspose.Imaging pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire le immagini TIFF RGB in CMYK utilizzando Aspose.Imaging per .NET
 
 ## Introduzione
@@ -143,11 +138,3 @@ Hai imparato a convertire le immagini TIFF RGB in CMYK utilizzando Aspose.Imagin
 - [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Seguendo questa guida, sarai pronto a padroneggiare la conversione dello spazio colore delle immagini utilizzando Aspose.Imaging per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضغط DICOM في Aspose.Imaging لـ .NET
 
 في عالم التصوير الطبي، يُعد معيار DICOM (التصوير الرقمي والاتصالات في الطب) بالغ الأهمية لتخزين الصور الطبية ومشاركتها. توفر مكتبة Aspose.Imaging for .NET، وهي مكتبة .NET فعّالة، دعمًا شاملاً للعمل مع صور DICOM. سيرشدك هذا البرنامج التعليمي خلال عملية ضغط DICOM باستخدام Aspose.Imaging for .NET. سنشرح كل خطوة بالتفصيل.
@@ -159,11 +153,3 @@ A2: يوفر Aspose.Imaging for .NET مجموعة قوية من الميزات �
 ### س5: هل هناك نسخة تجريبية من Aspose.Imaging لـ .NET متاحة للاختبار؟
 
 ج5: نعم، يمكنك الحصول على [رخصة تجريبية مجانية](https://releases.aspose.com/) لاختبار Aspose.Imaging لـ .NET قبل إجراء عملية شراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

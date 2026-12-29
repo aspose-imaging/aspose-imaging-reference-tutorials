@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل الثنائي باستخدام عتبة برادلي التكيفية على صورة DICOM في Aspose.Imaging لـ .NET
 
 هل ترغب في تطبيق عتبة برادلي التكيفية على صورة DICOM باستخدام Aspose.Imaging لـ .NET؟ في هذا الدليل الشامل، سنشرح العملية خطوة بخطوة. بنهاية هذا الدليل، ستتمكن من إجراء عملية التحويل الثنائي لصور DICOM بكفاءة. سنغطي كل شيء، من المتطلبات الأساسية إلى استيراد مساحات الأسماء، وتقسيم كل مثال إلى خطوات متعددة.
@@ -32,7 +26,6 @@
 ## استيراد مساحات الأسماء
 
 في هذا القسم، سنستورد مساحات الأسماء اللازمة للعمل مع Aspose.Imaging لـ .NET. هذه الخطوة أساسية لتمكين جميع الوظائف من الوصول إلى الكود الخاص بك.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A1: عتبة برادلي التكيفية هي طريقة تستخدم في م�
 ### س5: كيف يمكنني الحصول على الدعم لـ Aspose.Imaging لـ .NET؟
 
 A5: يمكنك الانضمام إلى مجتمع Aspose والحصول على الدعم من زملائك المطورين على [منتدى أسبوزي](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

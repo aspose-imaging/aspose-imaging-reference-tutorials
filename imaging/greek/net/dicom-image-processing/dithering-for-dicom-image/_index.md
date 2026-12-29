@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύκολη διαστρέβλωση εικόνας DICOM με το Aspose.Imaging για .NET
 
 Η πρόσμειξη είναι μια βασική τεχνική επεξεργασίας εικόνας που χρησιμοποιείται για τη μείωση του αριθμού των χρωμάτων σε μια εικόνα, διατηρώντας παράλληλα την οπτική ποιότητα. Σε αυτόν τον οδηγό βήμα προς βήμα, θα εξερευνήσουμε πώς να εκτελέσετε πρόσμειξη σε μια εικόνα DICOM χρησιμοποιώντας το Aspose.Imaging για .NET. Αυτή η ισχυρή βιβλιοθήκη παρέχει ένα ευρύ φάσμα λειτουργιών για χειρισμό και επεξεργασία εικόνων, καθιστώντας την μια εξαιρετική επιλογή για προγραμματιστές που εργάζονται με ιατρικές εικόνες. 
@@ -100,11 +94,3 @@ A4: Ορισμένες εναλλακτικές λύσεις για το Aspose.
 ### Ε5: Πώς μπορώ να λάβω υποστήριξη για το Aspose.Imaging για .NET;
 
 A5: Μπορείτε να βρείτε βοήθεια και υποστήριξη στο [Φόρουμ Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CDR konvertálása PNG-vé az Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -111,11 +105,3 @@ A4: Az Aspose.Imaging számos képformátumot támogat, beleértve a BMP-t, JPEG
 ### 5. kérdés: Hol kaphatok támogatást vagy tehetek fel kérdéseket az Aspose.Imaging for .NET-tel kapcsolatban?
 
 A5: Meglátogathatja a [Aspose.Imaging fórum](https://forum.aspose.com/) támogatásért, kérdésekért és beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

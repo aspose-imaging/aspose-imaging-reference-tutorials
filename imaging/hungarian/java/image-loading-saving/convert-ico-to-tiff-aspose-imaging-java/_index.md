@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ICO kép betöltése és TIFF formátumban mentése Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Készen állsz kipróbálni? Alkalmazd a ma tanultakat, és nézd meg az eredmé
 - [Támogatási és közösségi fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével most már képes leszel hatékonyan kezelni a képformátum-konverziókat az Aspose.Imaging Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

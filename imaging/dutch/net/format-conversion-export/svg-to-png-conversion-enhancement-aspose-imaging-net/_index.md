@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding: SVG naar PNG converteren en afbeeldingen verbeteren met Aspose.Imaging voor .NET
 
 ## Invoering
@@ -194,11 +189,3 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.Imaging voor .NE
 ## Conclusie
 
 Je beheerst nu het converteren van SVG-bestanden naar hoogwaardige PNG's met Aspose.Imaging voor .NET. Met deze vaardigheden kun je afbeeldingen verbeteren met aangepaste graphics en deze toepassen in diverse praktijksituaties. Blijf de functies van de bibliotheek verkennen om je beeldverwerkingsmogelijkheden verder uit te breiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

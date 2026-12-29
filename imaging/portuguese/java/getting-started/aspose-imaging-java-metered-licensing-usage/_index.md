@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Imaging Java: Licenciamento e Uso Medidos
 
 ## Introdução
@@ -209,11 +204,3 @@ Os próximos passos incluem explorar funcionalidades adicionais da biblioteca As
 - **Compra e teste gratuito**: Comece com um teste gratuito em [Página de compras da Aspose](https://purchase.aspose.com/buy).
 
 Com este guia completo, você agora está preparado para implementar o licenciamento medido do Aspose.Imaging em seus aplicativos Java com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

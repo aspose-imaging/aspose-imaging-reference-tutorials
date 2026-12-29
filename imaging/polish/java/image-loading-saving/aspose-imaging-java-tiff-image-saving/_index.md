@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ładowanie i zapisywanie obrazu TIFF z oryginalnymi opcjami w Aspose.Imaging dla Java
 
 ## Wstęp
@@ -178,11 +173,3 @@ Poznaj inne funkcje pakietu Aspose.Imaging lub zintegruj go ze swoimi istniejąc
 - **Wsparcie**: [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Ten przewodnik ma na celu dostarczenie Ci wszystkiego, co jest potrzebne, aby zacząć efektywnie pracować z obrazami TIFF w Javie przy użyciu Aspose.Imaging. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

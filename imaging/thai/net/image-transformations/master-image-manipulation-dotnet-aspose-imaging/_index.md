@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการรูปภาพระดับมาสเตอร์ใน .NET: การใช้ Aspose.Imaging สำหรับไฟล์ BMP
 
 ## การแนะนำ
@@ -230,11 +225,3 @@ namespace FeatureDeletingBMPImageFile
    - Aspose.Imaging รองรับรูปแบบต่างๆ มากมาย โปรดดูที่ [เอกสารประกอบของ Aspose](https://reference.aspose.com/imaging/net/) สำหรับวิธีการเฉพาะเจาะจง
 4. **การบีบอัด RLE4 เหมาะกับรูปภาพความละเอียดสูงหรือไม่**  
    - เหมาะที่สุดสำหรับรูปภาพที่มีจานสีจำกัด เช่น ไอคอนหรือแผนผัง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

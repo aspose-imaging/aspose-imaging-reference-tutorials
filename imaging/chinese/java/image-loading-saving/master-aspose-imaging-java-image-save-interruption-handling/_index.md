@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 掌握图像保存操作和中断处理
 
 ## 介绍
@@ -240,11 +235,3 @@ try {
 - **购买和许可：** 如需购买或获取试用许可证，请访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 或申请临时执照 [这里](https://purchase。aspose.com/temporary-license/).
 
 本指南内容全面，将帮助您了解如何使用 Aspose.Imaging Java 在图像处理任务中有效地实现中断处理。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

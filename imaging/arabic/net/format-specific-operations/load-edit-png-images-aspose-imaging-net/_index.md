@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل وتحرير صور PNG باستخدام Aspose.Imaging .NET: دليل شامل
 
 مرحبًا بكم في هذا البرنامج التعليمي المفصل حول الاستفادة **Aspose.Imaging لـ .NET** لتحميل وتحرير صور PNG بكفاءة. سواء كنت مطورًا محترفًا أو بدأت مسيرتك في تطوير البرمجيات، فإن إتقان تقنيات معالجة الصور يُحسّن مشاريعك بشكل كبير. سيرشدك هذا الدليل إلى كيفية الوصول إلى بيانات البكسل لصور PNG الحالية وإنشاء صور جديدة بإعدادات دقة محددة.
@@ -151,11 +146,3 @@ png.Save("YOUR_OUTPUT_DIRECTORY/SettingResolution_output.png", options);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/imaging/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

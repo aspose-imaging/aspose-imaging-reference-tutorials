@@ -37,12 +37,6 @@ url: /ko/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 이미지 조작 라이브러리 – Aspose.Imaging을 사용한 이미지 확대 및 자르기
 
 이미지를 조작하는 것은 웹 개발자, 디자이너 및 디지털 미디어 작업자에게 일상적인 필요입니다. 이 튜토리얼에서는 **이미지 확대 방법** 파일을 배우고 Aspose.Imaging for Java를 사용해 효율적으로 자르는 방법을 배웁니다. 소스 이미지를 로드하고 데이터를 캐시한 뒤, 자르기 사각형을 정의하고 최종적으로 잘린 결과를 저장하는 전체 워크플로우를 단계별로 살펴봅니다.
@@ -159,17 +153,8 @@ A: 전체 클래스 및 메서드 목록은 공식 문서 **[documentation](http
 **Tested With:** Aspose.Imaging for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java Image Processing with Aspose.Imaging: Load, Cache, and Crop](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Master Image Processing with Aspose.Imaging for Java: Load, Save & Remove Backgrounds](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Parallel Image Processing in Java with Aspose.Imaging: Multithreading & Batch Handling](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

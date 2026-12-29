@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a manipulação de imagens: usando Aspose.Imaging Java para girar e adicionar marcas d'água
 
 ## Introdução
@@ -261,11 +256,3 @@ R5: Considere processar imagens grandes em pedaços menores, aproveitando as op�
 - **Fórum de suporte:** [Suporte Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que este tutorial tenha lhe fornecido as habilidades necessárias para aprimorar suas tarefas de processamento de imagens usando o Aspose.Imaging para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

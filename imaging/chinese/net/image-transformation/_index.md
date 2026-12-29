@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging .NET 解锁图像转换的魔力
-
 
 您准备好深入探索图像转换的世界了吗？Aspose.Imaging for .NET 为无缝高效地处理 DICOM 图像打开了大门，专为医疗应用及其他领域量身定制。在本教程中，我们将指导您了解两种重要的图像转换技术：翻转和旋转 DICOM 图像。 
 
@@ -45,11 +38,3 @@
 ## 结论
 
 Aspose.Imaging for .NET 助您掌握图像转换的艺术，使其成为医疗专业人员和开发人员的宝贵工具。无论您需要翻转还是旋转 DICOM 图像，本教程都能帮助您无缝进入图像处理的世界。立即使用 Aspose.Imaging for .NET 提升您的医疗应用程序和图像处理能力。立即解锁图像转换的魔力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

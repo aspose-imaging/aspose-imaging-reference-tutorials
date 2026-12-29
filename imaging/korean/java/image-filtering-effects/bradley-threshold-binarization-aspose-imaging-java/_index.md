@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Imaging을 사용하여 Bradley 임계값 알고리즘을 사용한 이미지 이진화 마스터링
 
 ## 소개
@@ -201,11 +196,3 @@ A5: 메모리 관리를 위해 Java 환경을 최적화하고 일괄 처리 옵�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java를 사용하여 이미지 처리 프로젝트에 대한 이해를 높이고 프로젝트를 더욱 발전시켜 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

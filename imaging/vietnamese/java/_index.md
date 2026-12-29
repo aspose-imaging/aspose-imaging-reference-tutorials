@@ -75,10 +75,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn xử lý ảnh Java đầy đủ với Aspose.Imaging
 
 ## Biến đổi các ứng dụng Java của bạn với xử lý ảnh chuyên nghiệp
@@ -150,42 +146,42 @@ Aspose.Imaging bao gồm các bộ lọc có sẵn như Gaussian blur, lọc Wie
 Lộ trình học tập được cấu trúc cẩn thận của chúng tôi đưa bạn từ các khái niệm cơ bản đến các triển khai doanh nghiệp nâng cao:
 
 ### Nền tảng & cài đặt
-- [Getting Started]({{< relref "getting-started/_index.md" >}}) - Cài đặt nhanh, cấu hình giấy phép, và ứng dụng xử lý ảnh đầu tiên của bạn  
-- [Image Loading & Saving]({{< relref "image-loading-saving/_index.md" >}}) - Thành thạo xử lý tệp hiệu quả, xử lý luồng và các kỹ thuật tối ưu bộ nhớ  
+- [Getting Started](getting-started/) - Cài đặt nhanh, cấu hình giấy phép, và ứng dụng xử lý ảnh đầu tiên của bạn
+- [Image Loading & Saving](image-loading-saving/) - Thành thạo xử lý tệp hiệu quả, xử lý luồng và các kỹ thuật tối ưu bộ nhớ
 
 ### Các thao tác ảnh cốt lõi
-- [Image Creation & Drawing]({{< relref "image-creation-drawing/_index.md" >}}) - Tạo ảnh bằng lập trình với các thao tác đồ họa nâng cao và công cụ vẽ tùy chỉnh  
-- [Image Transformations]({{< relref "image-transformations/_index.md" >}}) - Thực hiện phóng to/thu nhỏ, xoay, cắt và chỉnh sửa phối cảnh chính xác  
-- [Color & Brightness Adjustments]({{< relref "color-brightness-adjustments/_index.md" >}}) - Quản lý màu chuyên nghiệp, cân bằng histogram và cải thiện tự động  
+- [Image Creation & Drawing](image-creation-drawing/) - Tạo ảnh bằng lập trình với các thao tác đồ họa nâng cao và công cụ vẽ tùy chỉnh
+- [Image Transformations](image-transformations/) - Thực hiện phóng to/thu nhỏ, xoay, cắt và chỉnh sửa phối cảnh chính xác
+- [Color & Brightness Adjustments](color-brightness-adjustments/) - Quản lý màu chuyên nghiệp, cân bằng histogram và cải thiện tự động
 
 ### Kỹ thuật xử lý nâng cao
-- [Image Filtering & Effects]({{< relref "image-filtering-effects/_index.md" >}}) - Áp dụng các bộ lọc tinh vi bao gồm Gaussian blur, lọc Wiener, phát hiện cạnh và kernel convolution tùy chỉnh  
-- [Image Masking & Transparency]({{< relref "image-masking-transparency/_index.md" >}}) - Công cụ lựa chọn nâng cao, thao tác kênh alpha và các thao tác ghép hình phức tạp  
-- [Compression & Optimization]({{< relref "compression-optimization/_index.md" >}}) - Thuật toán nén thông minh cân bằng kích thước tệp và chất lượng để đạt hiệu suất tối ưu  
+- [Image Filtering & Effects](image-filtering-effects/) - Áp dụng các bộ lọc tinh vi bao gồm Gaussian blur, lọc Wiener, phát hiện cạnh và kernel convolution tùy chỉnh
+- [Image Masking & Transparency](image-masking-transparency/) - Công cụ lựa chọn nâng cao, thao tác kênh alpha và các thao tác ghép hình phức tạp
+- [Compression & Optimization](compression-optimization/) - Thuật toán nén thông minh cân bằng kích thước tệp và chất lượng để đạt hiệu suất tối ưu
 
 ### Ứng dụng chuyên biệt
-- [Medical Imaging (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - Xử lý DICOM tuân thủ y tế với thao tác thẻ và tuân thủ tiêu chuẩn  
-- [Vector Graphics & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - Xử lý vector mở rộng, tối ưu SVG và chuyển đổi vector‑to‑raster  
-- [Animation & Multi-frame Images]({{< relref "animation-multi-frame-images/_index.md" >}}) - Tạo hoạt ảnh GIF, thao tác khung TIFF và tạo nội dung động  
+- [Medical Imaging (DICOM)](medical-imaging-dicom/) - Xử lý DICOM tuân thủ y tế với thao tác thẻ và tuân thủ tiêu chuẩn
+- [Vector Graphics & SVG](vector-graphics-svg/) - Xử lý vector mở rộng, tối ưu SVG và chuyển đổi vector‑to‑raster
+- [Animation & Multi-frame Images](animation-multi-frame-images/) - Tạo hoạt ảnh GIF, thao tác khung TIFF và tạo nội dung động
 
 ### Chuyên môn theo định dạng
-- [Format‑Specific Operations]({{< relref "format-specific-operations/_index.md" >}}) - Xử lý tối ưu cho JPEG, PNG, TIFF và các định dạng khác với việc tận dụng tính năng đặc thù của từng định dạng  
-- [Format Conversion & Export]({{< relref "format-conversion-export/_index.md" >}}) - Chuyển đổi định dạng liền mạch với bảo tồn siêu dữ liệu và tối ưu chất lượng  
-- [Metadata & EXIF Operations]({{< relref "metadata-exif-operations/_index.md" >}}) - Quản lý siêu dữ liệu đầy đủ cho quy trình tài sản kỹ thuật số  
+- [Format‑Specific Operations](format-specific-operations/) - Xử lý tối ưu cho JPEG, PNG, TIFF và các định dạng khác với việc tận dụng tính năng đặc thù của từng định dạng
+- [Format Conversion & Export](format-conversion-export/) - Chuyển đổi định dạng liền mạch với bảo tồn siêu dữ liệu và tối ưu chất lượng
+- [Metadata & EXIF Operations](metadata-exif-operations/) - Quản lý siêu dữ liệu đầy đủ cho quy trình tài sản kỹ thuật số
 
 ### Giải pháp doanh nghiệp
-- [Batch Processing & Multi‑threading]({{< relref "batch-processing-multi-threading/_index.md" >}}) - Quy trình xử lý khối lượng lớn với thực thi song song và giám sát tiến độ  
-- [Memory Management & Performance]({{< relref "memory-management-performance/_index.md" >}}) - Chiến lược tối ưu JVM cho các ứng dụng xử lý ảnh quy mô lớn  
-- [Watermarking & Protection]({{< relref "watermarking-protection/_index.md" >}}) - Quản lý quyền số, bảo vệ bản quyền và triển khai bảo mật thương hiệu  
+- [Batch Processing & Multi‑threading](batch-processing-multi-threading/) - Quy trình xử lý khối lượng lớn với thực thi song song và giám sát tiến độ
+- [Memory Management & Performance](memory-management-performance/) - Chiến lược tối ưu JVM cho các ứng dụng xử lý ảnh quy mô lớn
+- [Watermarking & Protection](watermarking-protection/) - Quản lý quyền số, bảo vệ bản quyền và triển khai bảo mật thương hiệu
 
 ### Phát triển nâng cao
-- [Advanced Drawing & Graphics]({{< relref "advanced-drawing-graphics/_index.md" >}}) - Lập trình đồ họa phức tạp, hình dạng tùy chỉnh và kỹ thuật render tinh vi  
-- [Image Conversion and Optimization]({{< relref "image-conversion-and-optimization/_index.md" >}}) - Chuyển đổi định dạng thông minh với các chiến lược tối ưu tự động  
-- [Image Processing and Enhancement]({{< relref "image-processing-and-enhancement/_index.md" >}}) - Thuật toán cải thiện chất lượng, giảm nhiễu và kỹ thuật phục hồi  
+- [Advanced Drawing & Graphics](advanced-drawing-graphics/) - Lập trình đồ họa phức tạp, hình dạng tùy chỉnh và kỹ thuật render tinh vi
+- [Image Conversion and Optimization](image-conversion-and-optimization/) - Chuyển đổi định dạng thông minh với các chiến lược tối ưu tự động
+- [Image Processing and Enhancement](image-processing-and-enhancement/) - Thuật toán cải thiện chất lượng, giảm nhiễu và kỹ thuật phục hồi
 
 ### Tích hợp & quy trình làm việc
-- [Document Conversion and Processing]({{< relref "document-conversion-and-processing/_index.md" >}}) - Quy trình hình ảnh tài liệu cho quản lý nội dung doanh nghiệp  
-- [Metafile and Vector Image Handling]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - Hỗ trợ định dạng vector nâng cao bao gồm WMF, EMF và xử lý metafile tùy chỉnh  
+- [Document Conversion and Processing](document-conversion-and-processing/) - Quy trình hình ảnh tài liệu cho quản lý nội dung doanh nghiệp
+- [Metafile and Vector Image Handling](metafile-and-vector-image-handling/) - Hỗ trợ định dạng vector nâng cao bao gồm WMF, EMF và xử lý metafile tùy chỉnh
 
 ## Ứng dụng thực tế & trường hợp sử dụng
 
@@ -234,11 +230,3 @@ A: Giấy phép đánh giá miễn phí đủ cho phát triển; giấy phép th
 - [Thay đổi kích thước JPG & Tạo TIFF với Aspose.Imaging Java: Hướng dẫn đầy đủ](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [Thao tác ảnh hiệu quả trong Java với Aspose.Imaging: Hướng dẫn đầy đủ](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [Tutorial xử lý ảnh Java: JPEG sang PNG bằng Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

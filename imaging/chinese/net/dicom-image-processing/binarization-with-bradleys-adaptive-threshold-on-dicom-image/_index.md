@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Imaging for .NET 中使用 Bradley 自适应阈值对 DICOM 图像进行二值化
 
 您是否正在考虑使用 Aspose.Imaging for .NET 将 Bradley 自适应阈值应用于 DICOM 图像？在本教程中，我们将逐步指导您完成整个过程。学完本指南后，您将能够高效地对 DICOM 图像进行二值化。我们将涵盖从先决条件到导入命名空间的所有内容，并将每个示例分解为多个步骤。
@@ -32,7 +26,6 @@
 ## 导入命名空间
 
 在本节中，我们将导入必要的命名空间，以便使用 Aspose.Imaging for .NET。此步骤对于确保代码能够使用所有功能至关重要。
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4：是的，您可以访问免费试用版 [这里](https://releases.aspose.co
 ### 问题5：如何获得 Aspose.Imaging for .NET 的支持？
 
 A5：您可以加入 Aspose 社区并获得来自其他开发人员的支持 [Aspose 论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

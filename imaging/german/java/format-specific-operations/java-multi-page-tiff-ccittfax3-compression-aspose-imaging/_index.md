@@ -50,10 +50,6 @@ url: /de/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compress
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meisterung der Erstellung von mehrseitigen TIFFs mit ccittfax3-Kompression in Java unter Verwendung von Aspose.Imaging
 
 ## Einleitung
@@ -274,12 +270,3 @@ Sie haben nun einen vollständigen, produktionsbereiten Workflow zur Erstellung 
 - [Wie man ein mehrseitiges TIFF mit Aspose.Imaging für Java erstellt – Ein vollständiger Leitfaden](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Wie man die Bilddateigröße mit LZW‑Kompression in Java reduziert](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Mehrseitige TIFF‑Frames mit Aspose.Imaging für Java aufteilen](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 的 .NET 影像元資料和 EXIF 教學課程
 
 我們的元資料和 EXIF 教學提供了在 .NET 中使用 Aspose.Imaging 管理影像資訊的全面指導。這些詳細的指南示範如何讀取和寫入 EXIF 資料、管理 XMP 元資料、處理縮圖資訊以及在影像處理過程中實現元資料保存。每個教程都包含常見元資料場景的完整 C# 程式碼範例，可協助您建立強大的應用程序，在整個處理工作流程中維護關鍵影像資訊。
@@ -48,11 +43,3 @@
 - [Aspose.Imaging 論壇](https://forum.aspose.com/c/imaging)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

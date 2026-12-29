@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Proportionele beeldgrootteaanpassing onder de knie krijgen met Aspose.Imaging voor Java
 
 ## Invoering
@@ -203,11 +198,3 @@ Klaar om het uit te proberen? Ga naar [Aspose.Imaging-documentatie](https://refe
 - **Gratis proefversie en tijdelijke licentie:** [Probeer Aspose.Imaging gratis](https://releases.aspose.com/imaging/java/) En [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
 
 Begin vol vertrouwen aan uw beeldverwerkingsreis, wetende dat u de juiste hulpmiddelen tot uw beschikking hebt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

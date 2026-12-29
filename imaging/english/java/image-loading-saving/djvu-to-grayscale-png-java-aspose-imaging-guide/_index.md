@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering DjVu Image Conversion in Java: A Guide to Using Aspose.Imaging
 
 ## Introduction
@@ -216,11 +211,3 @@ A5: Visit the [Aspose Support Forum](https://forum.aspose.com/c/imaging/14) for 
 - **Purchase:** Buy a license for full access and support [here](https://purchase.aspose.com/buy).
 - **Free Trial:** Start with a free trial to test features [here](https://releases.aspose.com/imaging/java/).
 - **Temporary License:** Obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

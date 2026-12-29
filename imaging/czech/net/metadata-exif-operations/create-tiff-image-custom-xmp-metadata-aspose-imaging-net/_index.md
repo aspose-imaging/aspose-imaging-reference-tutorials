@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a ukládání obrázků TIFF s vlastními metadaty XMP pomocí Aspose.Imaging .NET
 ## Zavedení
 Hledáte způsoby, jak efektivně spravovat metadata obrázků při práci na vývoji softwaru nebo správě digitálních aktiv? Práce s metadaty obrázků je nezbytná pro přesnou manipulaci a organizaci. Tento tutoriál vás provede vytvářením a ukládáním obrázků TIFF s vlastními metadaty XMP pomocí Aspose.Imaging pro .NET, čímž vylepšíte svůj pracovní postup a bez námahy udržíte komplexní záznamy metadat.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## Závěr
 tomto tutoriálu jsme se seznámili s tím, jak vytvářet a ukládat obrázky TIFF s vlastními metadaty XMP pomocí Aspose.Imaging pro .NET. Dodržováním uvedených kroků můžete vylepšit své možnosti správy obrázků a zajistit komplexní záznamy metadat. Chcete-li si prohloubit znalosti, experimentujte s různými typy balíčků metadat a prozkoumejte další funkce, které Aspose.Imaging nabízí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

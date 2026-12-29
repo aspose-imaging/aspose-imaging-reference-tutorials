@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور في جافا باستخدام Aspose.Imaging: إزالة الخلفيات باستخدام Graph Cut
 
 مرحبًا بكم في هذا الدليل الشامل المُصمم لمساعدتكم على إتقان معالجة الصور باستخدام مكتبة Aspose.Imaging القوية في جافا. إذا واجهتم صعوبة في إزالة الخلفية يدويًا أو بحثتم عن طريقة أكثر آلية لمعالجة الصور، فهذا البرنامج التعليمي مُصمم خصيصًا لكم. سنتعمق في الاستفادة من إمكانيات الإخفاء التلقائي في Aspose.Imaging مع خوارزمية Graph Cut لإزالة الخلفيات من صوركم بسلاسة.
@@ -215,11 +210,3 @@ public class RemoveBackgroundGraphCut {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك مع Aspose.Imaging اليوم واكتشف الإمكانات الكاملة لمعالجة الصور في Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

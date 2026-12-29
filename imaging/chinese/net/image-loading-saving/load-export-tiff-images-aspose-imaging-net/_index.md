@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 加载和导出 TIFF 图像：综合指南
 
 ## 介绍
@@ -186,11 +181,3 @@ using (TiffImage image = (TiffImage)Image.Load(fileName))
 ## 资源
 - **文档：** [Aspose.Imaging .NET文档](https://reference.aspose.com/imaging/net/)
 - **下载库：** [Aspose.Imaging 发布](https://releases.aspose.com/imaging)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

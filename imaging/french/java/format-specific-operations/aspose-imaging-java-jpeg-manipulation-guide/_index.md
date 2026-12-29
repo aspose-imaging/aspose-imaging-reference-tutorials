@@ -78,11 +78,6 @@ url: /fr/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un jpeg avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -249,17 +244,8 @@ R : Absolument. La classe `ExifData` vous permet de lire et d’écrire les bali
 **Testé avec :** Aspose.Imaging 24.10 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Traitement JPEG efficace en Java avec Aspose.Imaging : chargement, enregistrement et optimisation](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Guide complet de traitement d’image Java avec Aspose.Imaging pour Java](/imaging/java/)
 - [Maîtriser la manipulation d’images en Java avec Aspose.Imaging : guide détaillé](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

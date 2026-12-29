@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'elaborazione delle immagini in Java con la libreria Aspose.Imaging
 
 ## Introduzione
@@ -267,11 +262,3 @@ Scopri altre risorse e opzioni di supporto su:
 - **Supporto:** https://forum.aspose.com/c/imaging/14
 
 Porta l'elaborazione delle immagini Java a un livello superiore sfruttando subito le potenti funzionalità di Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

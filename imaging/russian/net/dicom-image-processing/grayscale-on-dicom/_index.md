@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изображения DICOM в оттенках серого с Aspose.Imaging для .NET
 
 Если вы работаете с данными медицинских изображений в формате DICOM и вам необходимо выполнить преобразования в градациях серого, Aspose.Imaging для .NET предлагает мощное решение. В этом пошаговом руководстве мы проведем вас через процесс преобразования в градации серого изображения DICOM с помощью Aspose.Imaging. Эта библиотека является универсальным инструментом, который позволяет работать с различными форматами изображений, включая DICOM, в среде .NET. Давайте начнем!
@@ -93,11 +87,3 @@ A4: Да, вы можете получить доступ к [бесплатна
 ### В5: Как я могу получить поддержку по Aspose.Imaging?
 
 A5: Если у вас есть вопросы или вам нужна помощь, вы можете посетить [Форум Aspose.Imaging](https://forum.aspose.com/) обратиться за помощью к сообществу или связаться со службой поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

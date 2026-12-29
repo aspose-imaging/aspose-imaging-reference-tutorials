@@ -79,10 +79,6 @@ url: /it/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare l'elaborazione delle immagini con Aspose.Imaging Java: caricamento e salvataggio di JPEG
 
 ## Introduzione
@@ -290,10 +286,3 @@ Ora disponi di un flusso di lavoro completo e pronto per la produzione su **come
 - [Gestione avanzata delle immagini in Java con Aspose.Imaging: Carica, Ridimensiona, Cache e Salva](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Elaborazione efficiente delle immagini in Java con Aspose.Imaging: Carica, Filtra, Salva](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Aspose.Imaging Java: Tutorial su Caricamento e Salvataggio di Frame WebP](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

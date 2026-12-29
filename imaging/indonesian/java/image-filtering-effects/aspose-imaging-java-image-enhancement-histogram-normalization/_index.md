@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Image Enhancement: Memuat dan Menormalkan Histogram Gambar menggunakan Java Aspose.Imaging
 
 ## Perkenalan
@@ -187,11 +182,3 @@ Ambil tindakan hari ini dengan mencoba teknik ini pada proyek gambar Anda sendir
 - **Mendukung**: [Bergabunglah dengan Forum](https://forum.aspose.com/c/imaging/14)
 
 Dengan mengikuti panduan ini, Anda akan siap untuk menyempurnakan gambar Anda menggunakan fitur normalisasi histogram Java Aspose.Imaging. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

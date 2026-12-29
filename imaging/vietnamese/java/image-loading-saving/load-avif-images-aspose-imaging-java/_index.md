@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải hình ảnh AVIF bằng Aspose.Imaging cho Java: Hướng dẫn dành cho nhà phát triển đầy đủ
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ Sẵn sàng đưa các dự án Java của bạn lên tầm cao mới? Hãy tham
 - **Ủng hộ:** Tham gia cộng đồng và tìm kiếm sự hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để khai thác sức mạnh của Aspose.Imaging for Java trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

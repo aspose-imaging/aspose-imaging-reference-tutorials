@@ -10,12 +10,6 @@ url: /vi/java/image-processing-and-enhancement/dicom-image-contrast-adjustment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Điều Chỉnh Độ Tương Phản Trong Hình Ảnh DICOM Bằng Aspose.Imaging cho Java
 
 Trong lĩnh vực chẩn đoán hình ảnh y tế hiện đại, **cách điều chỉnh độ tương phản** có thể tạo ra sự khác biệt giữa một chẩn đoán rõ ràng và một chi tiết bị bỏ lỡ. Hướng dẫn này sẽ đưa bạn qua các bước chính xác để điều chỉnh độ tương phản trong các tệp DICOM bằng Aspose.Imaging cho Java, và chỉ cho bạn cách chuyển các hình ảnh DICOM sang BMP để dễ xem hoặc xử lý tiếp theo. Khi hoàn thành, bạn sẽ có một đoạn mã sẵn sàng sử dụng mà có thể chèn vào bất kỳ dự án Java nào.
@@ -131,11 +125,3 @@ A: Diễn đàn cộng đồng Aspose.Imaging cho Java cung cấp tài liệu ch
 **Cập nhật lần cuối:** 2026-01-12  
 **Kiểm tra với:** Aspose.Imaging for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

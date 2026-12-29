@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET ile Usta Görüntü Çizimi
 
 Bu eğitimde, .NET için Aspose.Imaging kullanarak çarpıcı grafik çizimlerin nasıl oluşturulacağını keşfedeceğiz. Aspose.Imaging, .NET uygulamalarında görüntü ve grafiklerle çalışmak için çok çeşitli özellikler sağlayan güçlü bir kütüphanedir. GraphicsPath sınıfını kullanarak çizime odaklanacağız ve görsel olarak çekici grafikleri kolaylıkla oluşturmanıza yardımcı olmak için her adımı parçalara ayıracağız.
@@ -129,11 +123,3 @@ C4: Evet, Aspose.Imaging for .NET'i ücretsiz deneme sürümünü indirerek dene
 ### S5: Aspose.Imaging for .NET için lisansı nasıl satın alabilirim?
 
 A5: Aspose.Imaging for .NET için bir lisansı şu web sitesinden satın alabilirsiniz: [bu bağlantı](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

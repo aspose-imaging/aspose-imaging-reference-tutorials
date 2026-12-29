@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 JPEG 이미지를 생성하고 조작하는 방법
 
 ## 소개
@@ -201,11 +196,3 @@ Aspose.Imaging for Java의 기능은 광범위하여 기본적인 이미지 조�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 포괄적인 가이드를 통해 이제 Java에서 Aspose.Imaging을 사용하여 이미지 조작을 완벽하게 익힐 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

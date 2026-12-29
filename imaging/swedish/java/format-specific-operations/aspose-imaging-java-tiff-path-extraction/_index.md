@@ -76,10 +76,6 @@ url: /sv/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa urklippsbana i TIFF med Aspose.Imaging för Java
 
 I den här omfattande guiden kommer du att lära dig **hur man skapar en urklippsbana** i en TIFF‑fil och hur man extraherar befintliga banor med Aspose.Imaging för Java. I slutet kommer du att kunna konvertera TIFF‑bilder till fullt redigerbara PSD‑filer, redo för Photoshop eller någon vektor‑medveten redigerare.
@@ -278,11 +274,3 @@ A: Komplexa former kan behöva manuell justering efter skapandet; API‑et hante
 - [Konvertera bild till PSD med Aspose.Imaging för Java – Steg‑för‑steg‑guide](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Hur man konverterar TIFF till GraphicsPath med Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Effektiv laddning och sparning av TIFF‑bilder i Java med Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

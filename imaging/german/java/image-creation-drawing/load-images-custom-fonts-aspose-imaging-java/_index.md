@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie Bilder mit benutzerdefinierten Schriftartquellen mit Aspose.Imaging Java
 
 ## Einführung
@@ -196,11 +191,3 @@ Die nächsten Schritte könnten das Erkunden erweiterter Funktionen von Aspose.I
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/imaging/java/)
 
 Wir hoffen, dieser Leitfaden war informativ und hilfreich. Bei weiteren Fragen wenden Sie sich bitte an die [Aspose Support Forum](https://forum.aspose.com/c/imaging/14). Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

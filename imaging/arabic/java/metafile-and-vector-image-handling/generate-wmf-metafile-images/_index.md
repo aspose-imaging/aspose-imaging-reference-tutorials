@@ -9,12 +9,6 @@ url: /ar/java/metafile-and-vector-image-handling/generate-wmf-metafile-images/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صور WMF باستخدام Aspose.Imaging للـ Java
 
 هل ترغب في **تعلم كيفية إنشاء صور WMF (Windows Metafile)** باستخدام تطبيقات أداة قوية تتيح لك توليد صور WMF بسرعة وبشكل موثوق. في هذا الدليل خطوة‑بخطوة، سنرشدك إلى كل ما تحتاج معرفته **لإنشاء ملفات WMF**، من إعداد السطحـ Java. WMF (Windows Metafile) قياسي.  
@@ -220,11 +214,3 @@ try (WmfImage image = graphics.endRecording())
 **آخر تحديث:** 2026-01-24  
 **تم الاختبار مع:** Aspose.Imaging للـ Java 24.12 (الأحدث)  
 **المؤلف:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

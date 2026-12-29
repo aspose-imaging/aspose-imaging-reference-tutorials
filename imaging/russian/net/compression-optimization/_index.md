@@ -8,11 +8,6 @@ url: /ru/net/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Руководства по сжатию и оптимизации изображений для Aspose.Imaging
 
 Оптимизация изображений необходима для быстрой загрузки веб‑страниц, снижения расходов на хранение и более плавного пользовательского опыта. В этом центре вы **создадите пользовательские палитры GIF**, изучите методы сжатия без потерь и с потерями, а также откроете приёмы повышения производительности для широкого спектра форматов — всё с использованием мощной библиотеки Aspose.Imaging для .NET.
@@ -63,11 +58,3 @@ Aspose.Imaging предоставляет API высокого уровня, к�
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

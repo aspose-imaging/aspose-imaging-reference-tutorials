@@ -10,12 +10,6 @@ url: /fr/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment tracer un arc avec Aspose.Imaging pour .NET
 
 Dans le domaine du traitement d'images, **how to draw arc** est une tâche courante qui peut ajouter du style visuel à n'importe quel graphique. Avec Aspose.Imaging pour .NET, vous pouvez générer des images BMP, définir la taille de l'image et tracer un arc avec un crayon en quelques lignes de C#. À la fin de ce tutoriel, vous saurez exactement comment tracer un arc, définir le fond graphique et enregistrer le fichier BMP résultant sans effort.
@@ -153,11 +147,3 @@ R5 : Vous pouvez visiter le forum Aspose.Imaging pour le support et les discus
 **Dernière mise à jour :** 2026-02-09  
 **Testé avec :** Aspose.Imaging 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

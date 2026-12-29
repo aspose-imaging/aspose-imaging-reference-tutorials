@@ -53,10 +53,6 @@ tags:
 title: Hướng dẫn xử lý ảnh Aspose.Imaging cho .NET & Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn xử lý ảnh Aspose.Imaging cho .NET & Java
 
 Aspose.Imaging image processing cho phép bạn làm việc với **hơn 120 định dạng ảnh**, áp dụng các bộ lọc tinh vi, và chạy các công việc batch có hiệu suất cao trên cả nền tảng .NET và Java. Dù bạn đang xây dựng một trình xem ảnh y tế, dịch vụ tạo thumbnail cho thương mại điện tử, hoặc hệ thống quản lý tài liệu trích xuất đồ họa, hướng dẫn này sẽ chỉ cho bạn cách tận dụng tối đa thư viện.
@@ -92,9 +88,8 @@ Thêm phụ thuộc Maven hoặc tải xuống JAR, đặt tệp giấy phép tr
 
 ## Hướng dẫn Aspose.Imaging cho .NET
 
-{{% alert color="primary" %}}
-Khám phá cách Aspose.Imaging cho .NET có thể biến đổi khả năng xử lý ảnh của bạn. Các hướng dẫn của chúng tôi bao phủ mọi thứ từ thao tác ảnh cơ bản đến lập trình đồ họa nâng cao, xử lý ảnh y tế (DICOM), và xử lý batch hiệu suất cao. Học cách triển khai các bộ lọc tinh vi, làm việc với đồ họa vector, tối ưu hóa việc sử dụng bộ nhớ, và tạo các ứng dụng chỉnh sửa ảnh chuyên nghiệp.
-{{% /alert %}}
+> [!NOTE]
+> Khám phá cách Aspose.Imaging cho .NET có thể biến đổi khả năng xử lý ảnh của bạn. Các hướng dẫn của chúng tôi bao phủ mọi thứ từ thao tác ảnh cơ bản đến lập trình đồ họa nâng cao, xử lý ảnh y tế (DICOM), và xử lý batch hiệu suất cao. Học cách triển khai các bộ lọc tinh vi, làm việc với đồ họa vector, tối ưu hóa việc sử dụng bộ nhớ, và tạo các ứng dụng chỉnh sửa ảnh chuyên nghiệp.
 
 ### Các hướng dẫn xử lý ảnh .NET thiết yếu
 
@@ -129,9 +124,8 @@ Khám phá cách Aspose.Imaging cho .NET có thể biến đổi khả năng x�
 
 ## Hướng dẫn Aspose.Imaging cho Java
 
-{{% alert color="primary" %}}
-Aspose.Imaging cho Java cho phép các nhà phát triển triển khai các giải pháp xử lý ảnh mạnh mẽ trong các ứng dụng doanh nghiệp. Các hướng dẫn Java toàn diện của chúng tôi trình bày cách xử lý các tác vụ thao tác ảnh phức tạp, từ chuyển đổi định dạng cơ bản đến quy trình làm việc ảnh y tế nâng cao. Thành thạo các kỹ thuật chuyên nghiệp cho việc cải thiện ảnh, lọc, nén và xử lý batch trong khi duy trì hiệu năng tối ưu trong môi trường đa luồng.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Imaging cho Java cho phép các nhà phát triển triển khai các giải pháp xử lý ảnh mạnh mẽ trong các ứng dụng doanh nghiệp. Các hướng dẫn Java toàn diện của chúng tôi trình bày cách xử lý các tác vụ thao tác ảnh phức tạp, từ chuyển đổi định dạng cơ bản đến quy trình làm việc ảnh y tế nâng cao. Thành thạo các kỹ thuật chuyên nghiệp cho việc cải thiện ảnh, lọc, nén và xử lý batch trong khi duy trì hiệu năng tối ưu trong môi trường đa luồng.
 
 ### Các hướng dẫn xử lý ảnh Java thiết yếu
 
@@ -217,10 +211,3 @@ A: Mỗi hướng dẫn trong “Xử lý batch & Đa luồng” đều bao gồ
 **Cập nhật lần cuối:** 2026-10-24  
 **Kiểm tra với:** Aspose.Imaging 24.12 cho .NET & Java  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

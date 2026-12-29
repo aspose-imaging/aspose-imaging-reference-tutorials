@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile JPEG2000 Bellek Yönetiminde Ustalaşma
 
 ## giriiş
@@ -206,11 +201,3 @@ A5: Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/imaging/java/) 
 - **Destek**: https://forum.aspose.com/c/görüntüleme/10
 
 Java'da Aspose.Imaging'i daha iyi anlamak ve uygulamak için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

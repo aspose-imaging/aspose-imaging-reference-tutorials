@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Στοίχιση κύριων συμβολοσειρών σε .NET χρησιμοποιώντας Aspose.Imaging
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ File.Delete(outputFileName);
    - Μια ισχυρή βιβλιοθήκη για την επεξεργασία εικόνων, συμπεριλαμβανομένης της σχεδίασης κειμένου με διάφορες ευθυγραμμίσεις.
 2. **Πώς μπορώ να ρυθμίσω το Aspose.Imaging για .NET;**
    - Εγκαταστήστε μέσω του NuGet Package Manager ή του CLI όπως περιγράφεται στην ενότητα εγκατάστασης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

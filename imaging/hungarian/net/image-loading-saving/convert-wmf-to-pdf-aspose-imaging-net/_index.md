@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF konvertálása PDF-be az Aspose.Imaging for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Készen állsz a mélyebb elmélyülésre? Fedezd fel az alábbi forrásokat, va
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével most már képes leszel WMF fájlokat PDF-be konvertálni az Aspose.Imaging for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

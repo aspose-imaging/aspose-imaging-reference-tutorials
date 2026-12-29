@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # शीर्षक: Aspose.Imaging Java में महारत हासिल करना: WMF पर रैस्टर इमेज लोड करना और बनाना
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.Imaging का उपयोग करते समय प्रदर्�
 - **सहयता मंच:** https://forum.aspose.com/c/imaging/14
 
 जावा के लिए Aspose.Imaging का लाभ उठाकर, आप अपने अनुप्रयोगों को उन्नत छवि प्रसंस्करण क्षमताओं के साथ बढ़ा सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

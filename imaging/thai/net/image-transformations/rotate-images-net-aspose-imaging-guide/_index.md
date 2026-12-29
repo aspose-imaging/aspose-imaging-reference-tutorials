@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # หมุนภาพใน .NET โดยใช้ Aspose.Imaging: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -159,11 +154,3 @@ A: ปัญหาทั่วไป ได้แก่ การระบุม
 - **สนับสนุน**: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14) เพื่อขอความช่วยเหลือและการหารือกับชุมชน
 
 การฝึกฝนเทคนิคเหล่านี้ให้เชี่ยวชาญจะช่วยให้คุณรับมือกับงานประมวลผลภาพที่หลากหลายได้อย่างมั่นใจ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

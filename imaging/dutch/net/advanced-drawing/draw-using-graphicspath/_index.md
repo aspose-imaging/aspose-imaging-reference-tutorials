@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meester in het tekenen van afbeeldingen met Aspose.Imaging voor .NET
 
 In deze tutorial laten we zien hoe je verbluffende grafische tekeningen maakt met Aspose.Imaging voor .NET. Aspose.Imaging is een krachtige bibliotheek met een breed scala aan functies voor het werken met afbeeldingen en grafieken in .NET-applicaties. We concentreren ons op tekenen met de GraphicsPath-klasse, waarbij we elke stap uitleggen om je te helpen eenvoudig visueel aantrekkelijke afbeeldingen te maken.
@@ -129,11 +123,3 @@ A4: Ja, u kunt Aspose.Imaging voor .NET uitproberen door een gratis proefversie 
 ### V5: Hoe kan ik een licentie voor Aspose.Imaging voor .NET aanschaffen?
 
 A5: U kunt een licentie voor Aspose.Imaging voor .NET aanschaffen op de website: [deze link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

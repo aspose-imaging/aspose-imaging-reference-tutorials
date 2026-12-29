@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan untuk Mengonversi Gambar DICOM ke Skala Abu-abu Menggunakan Aspose.Imaging .NET untuk Pencitraan Medis
 
 Selamat datang di tutorial terperinci kami tentang mengonversi gambar DICOM ke skala abu-abu menggunakan pustaka Aspose.Imaging yang canggih di .NET. Panduan ini akan membantu Anda mengatasi tantangan umum yang terkait dengan data pencitraan medis, baik saat Anda menangani kumpulan data besar atau mengintegrasikan pemrosesan gambar ke dalam aplikasi perawatan kesehatan.
@@ -151,11 +146,3 @@ Jelajahi fitur tambahan Aspose.Imaging atau integrasikan teknik pemrosesan gamba
 - [Uji Coba Gratis](https://releases.aspose.com/imaging/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

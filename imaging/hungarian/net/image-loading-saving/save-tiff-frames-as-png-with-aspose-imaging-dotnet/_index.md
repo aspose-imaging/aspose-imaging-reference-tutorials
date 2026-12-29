@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF keretek mentése PNG formátumban az Aspose.Imaging segítségével .NET-ben
 
 ## Képfeldolgozás elsajátítása .NET-ben: Lépésről lépésre útmutató TIFF képkockák PNG fájlként történő mentéséhez az Aspose.Imaging használatával
@@ -183,11 +178,3 @@ Tedd meg a következő lépést, és kezdd el megvalósítani ezt a megoldást a
 - [Ingyenes próbaverzió](https://releases.aspose.com/imaging/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

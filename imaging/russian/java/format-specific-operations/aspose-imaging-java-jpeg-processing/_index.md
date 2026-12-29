@@ -79,10 +79,6 @@ url: /ru/java/format-specific-operations/aspose-imaging-java-jpeg-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение обработки изображений с Aspose.Imaging Java: загрузка и сохранение JPEG
 
 ## Введение
@@ -291,10 +287,3 @@ A: Начиная с версии 25.5, Aspose.Imaging включает экс
 - [Мастер-обработка изображений в Java с Aspose.Imaging: загрузка, изменение размера, кэширование и сохранение](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Эффективная обработка изображений в Java с Aspose.Imaging: загрузка, фильтрация, сохранение](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Aspose.Imaging Java: руководство по загрузке и сохранению кадров WebP](/imaging/java/format-specific-operations/aspose-imaging-java-webp-frame-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

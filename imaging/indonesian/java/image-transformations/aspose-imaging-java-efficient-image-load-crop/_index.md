@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Imaging Java: Pemuatan dan Pemotongan Gambar yang Efisien
 
 Apakah Anda ingin menyederhanakan tugas pemrosesan gambar di Java? Aspose.Imaging Java menawarkan fitur-fitur canggih yang dapat membantu Anda memuat, menyimpan, dan memotong gambar secara efisien. Tutorial ini akan memandu Anda dalam mengimplementasikan fungsi-fungsi ini menggunakan Aspose.Imaging untuk Java, yang akan meningkatkan kinerja dan alur kerja.
@@ -195,11 +190,3 @@ Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14) untuk
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk evaluasi melalui [Halaman Pembelian](https://purchase.aspose.com/temporary-license/).
 
 Mulailah menerapkan fitur-fitur ini hari ini dan rasakan peningkatan kemampuan pemrosesan gambar dalam aplikasi Java Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

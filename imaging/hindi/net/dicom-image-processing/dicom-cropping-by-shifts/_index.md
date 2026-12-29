@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ DICOM छवियाँ क्रॉप करें
 
 चिकित्सा छवियों, विशेष रूप से DICOM छवियों को क्रॉप करना, स्वास्थ्य सेवा उद्योग में एक महत्वपूर्ण कार्य है। यह स्वास्थ्य सेवा पेशेवरों को रुचि के विशिष्ट क्षेत्रों पर ध्यान केंद्रित करने, अवांछित तत्वों को हटाने और नैदानिक डेटा के दृश्य प्रतिनिधित्व को बढ़ाने की अनुमति देता है। इस ट्यूटोरियल में, हम .NET के लिए Aspose.Imaging का उपयोग करके DICOM छवियों को क्रॉप करने का तरीका जानेंगे, जो एक शक्तिशाली लाइब्रेरी है जो .NET अनुप्रयोगों में छवि प्रसंस्करण कार्यों को सरल बनाती है।
@@ -108,11 +102,3 @@ A4: आप Aspose.Imaging for .NET पर समर्थन प्राप्�
 ### प्रश्न 5: क्या मैं गैर-चिकित्सा छवि प्रसंस्करण अनुप्रयोगों में Aspose.Imaging for .NET का उपयोग कर सकता हूँ?
 
 A5: बिल्कुल! जबकि यह मेडिकल इमेजिंग के लिए बहुत बढ़िया है, Aspose.Imaging for .NET का उपयोग विभिन्न डोमेन में इमेज प्रोसेसिंग कार्यों की एक विस्तृत श्रृंखला के लिए किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

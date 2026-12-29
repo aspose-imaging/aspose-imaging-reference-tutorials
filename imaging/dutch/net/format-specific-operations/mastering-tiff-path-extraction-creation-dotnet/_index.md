@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TIFF-padextractie en -creatie onder de knie krijgen met .NET met behulp van Aspose.Imaging
 
 ## Invoering
@@ -214,11 +209,3 @@ Probeer deze oplossing eens uit in uw volgende project en zie hoe het uw workflo
 - **Downloaden:** [Aspose.Imaging-releases](https://releases.aspose.com/imaging/net/)
 - **Aankoop:** [Koop Aspose.Totaal](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Probeer Aspose.Imaging voor .NET](https://products.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

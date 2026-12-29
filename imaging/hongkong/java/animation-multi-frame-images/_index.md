@@ -76,10 +76,6 @@ url: /zh-hant/java/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立多頁 TIFF 與動畫 GIF Java – Aspose.Imaging 動畫教學
 
 ## 快速解答
@@ -142,13 +138,13 @@ public class CreateMultiPageTiff {
 5. **儲存** 動畫至磁碟或輸出串流。
 
 ## 其他資源
-- [在 Java 中使用 Aspose.Imaging 進階 GIF 編輯：影格與迴圈控制]({{< relref "./gif-manipulation-java-aspose-imaging-guide/" >}})
-- [使用 Aspose.Imaging 在 Java 中將 TIFF 轉換為 BMP 影格]({{< relref "./extract-tiff-frames-to-bmp-aspose-imaging-java/" >}})
-- [使用 Aspose.Imaging for Java 從影格建立動畫 GIF（教學）]({{< relref "./create-gif-from-frames-aspose-imaging-java/" >}})
-- [在 Java 中使用 Aspose.Imaging 建立動畫 PNG：完整指南]({{< relref "./aspose-imaging-java-animated-png-guide/" >}})
-- [使用 Aspose.Imaging for Java 建立多頁 TIFF：完整指南]({{< relref "./create-multi-page-tiff-aspose-imaging-java/" >}})
-- [在 Java 中使用 Aspose.Imaging 建立動畫 PNG：開發者指南]({{< relref "./create-animated-png-aspose-imaging-java-guide/" >}})
-- [在 Java 中使用 Aspose.Imaging 高效多影格 TIFF 處理]({{< relref "./java-aspose-imaging-multi-frame-tiff-processing/" >}})
+- [在 Java 中使用 Aspose.Imaging 進階 GIF 編輯：影格與迴圈控制](./gif-manipulation-java-aspose-imaging-guide/)
+- [使用 Aspose.Imaging 在 Java 中將 TIFF 轉換為 BMP 影格](./extract-tiff-frames-to-bmp-aspose-imaging-java/)
+- [使用 Aspose.Imaging for Java 從影格建立動畫 GIF（教學）](./create-gif-from-frames-aspose-imaging-java/)
+- [在 Java 中使用 Aspose.Imaging 建立動畫 PNG：完整指南](./aspose-imaging-java-animated-png-guide/)
+- [使用 Aspose.Imaging for Java 建立多頁 TIFF：完整指南](./create-multi-page-tiff-aspose-imaging-java/)
+- [在 Java 中使用 Aspose.Imaging 建立動畫 PNG：開發者指南](./create-animated-png-aspose-imaging-java-guide/)
+- [在 Java 中使用 Aspose.Imaging 高效多影格 TIFF 處理](./java-aspose-imaging-multi-frame-tiff-processing/)
 - [Aspose.Imaging for Java 文件](https://docs.aspose.com/imaging/java/)
 - [Aspose.Imaging for Java API 參考](https://reference.aspose.com/imaging/java/)
 - [下載 Aspose.Imaging for Java](https://releases.aspose.com/imaging/java/)
@@ -190,12 +186,3 @@ public class CreateMultiPageTiff {
 - [使用 Aspose.Imaging for Java 將多頁 TIFF 轉換為 BMP](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
 - [使用 Aspose.Imaging for Java 分割多頁 TIFF 影格](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Java 多頁 TIFF Ccittfax3 壓縮 Aspose Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redimensionner les images DICOM avec Aspose.Imaging pour .NET
 
 Dans le domaine en constante évolution de l'imagerie médicale, la flexibilité et la précision dans la gestion des fichiers DICOM (Digital Imaging and Communications in Medicine) sont primordiales. Aspose.Imaging pour .NET s'impose comme une solution performante, offrant un ensemble complet d'outils pour travailler avec les images médicales. Dans ce tutoriel, nous explorerons le processus simple de redimensionnement des images DICOM avec Aspose.Imaging pour .NET. 
@@ -122,11 +116,3 @@ A4 : Aspose.Imaging pour .NET est compatible avec différentes versions du .NET
 ### Q5 : Où puis-je trouver plus de tutoriels Aspose.Imaging pour .NET ?
 
 A5 : Vous pouvez explorer le   [Documentation d'Aspose.Imaging pour .NET](https://reference.aspose.com/imaging/net/) pour une large gamme de tutoriels et d'exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

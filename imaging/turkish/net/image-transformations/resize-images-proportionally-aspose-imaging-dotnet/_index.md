@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanılarak Görüntülerin Orantılı Olarak Yeniden Boyutlandırılması
 ## giriiş
 Web optimizasyonu, küçük resim oluşturma veya baskı hazırlama gibi çeşitli uygulamalarda, orijinal oranlarını koruyarak görüntüleri yeniden boyutlandırmak çok önemlidir. Aspose.Imaging for .NET ile orantılı görüntü yeniden boyutlandırmayı zahmetsizce gerçekleştirebilir, görsellerinizin keskin ve profesyonel kalmasını sağlayabilirsiniz.
@@ -129,11 +124,3 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın!
 - [Ücretsiz Deneme](https://releases.aspose.com/imaging/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET 中的 DICOM 其他映像調整大小選項
 
 您是否希望在 .NET 應用程式中處理 DICOM（醫學數位成像和通訊）影像？ Aspose.Imaging for .NET 提供了一套強大的工具，可以有效率地處理 DICOM 映像。在本教學中，我們將使用 Aspose.Imaging for .NET 深入探討「DICOM 的其他圖片大小調整選項」。我們將介紹先決條件、匯入命名空間，並提供逐步指南，協助您瞭解並有效地實現 DICOM 影像大小調整。
@@ -115,11 +109,3 @@ A4：是的，Aspose.Imaging for .NET 通常用於醫療保健應用程式中處
 ### 問題5：我可以取得 Aspose.Imaging for .NET 的臨時授權嗎？
 西
 A5：是的，您可以申請臨時許可證用於測試和評估。請訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 了解更多。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

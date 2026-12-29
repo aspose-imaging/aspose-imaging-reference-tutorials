@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất hình ảnh sang DICOM trong Aspose.Imaging cho .NET
 
 Trong lĩnh vực hình ảnh y khoa, định dạng Digital Imaging and Communications in Medicine (DICOM) là vua không thể tranh cãi. Các tệp DICOM lưu trữ và quản lý hình ảnh y khoa và thông tin liên quan, tạo điều kiện trao đổi và diễn giải liền mạch các hình ảnh y khoa trên nhiều hệ thống chăm sóc sức khỏe khác nhau. Nếu bạn đang muốn làm việc với các tệp DICOM trong ứng dụng .NET của mình, bạn đã đến đúng nơi rồi. Trong hướng dẫn này, chúng ta sẽ đi sâu vào cách xuất hình ảnh sang DICOM bằng Aspose.Imaging for .NET, một thư viện mạnh mẽ giúp đơn giản hóa quy trình. Đến cuối hướng dẫn này, bạn sẽ được trang bị kiến thức để khai thác tiềm năng của Aspose.Imaging for .NET và tạo các tệp DICOM một cách dễ dàng.
@@ -114,11 +108,3 @@ A4: Aspose.Imaging cho .NET cho phép bạn thao tác và tùy chỉnh siêu d�
 ### Câu hỏi 5: Có phiên bản dùng thử của Aspose.Imaging cho .NET không?
 
 A5: Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.Imaging cho .NET để đánh giá khả năng của nó. Bạn có thể tải xuống phiên bản dùng thử [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

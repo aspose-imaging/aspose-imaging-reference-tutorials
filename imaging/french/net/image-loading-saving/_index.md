@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de chargement et d'enregistrement d'images .NET pour Aspose.Imaging
 
 Maîtrisez les opérations sur les fichiers images grâce à nos tutoriels détaillés Aspose.Imaging .NET. Ces guides pas à pas expliquent comment charger des images depuis différentes sources, les enregistrer dans différents formats, gérer les flux d'images et mettre en œuvre des workflows de traitement de fichiers efficaces. Chaque tutoriel comprend des exemples de code C# fonctionnels, des notes d'implémentation et des bonnes pratiques pour vous aider à créer des applications qui gèrent efficacement les fichiers images avec un code propre et maintenable.
@@ -105,11 +100,3 @@ Découvrez comment enregistrer efficacement des images TIFF multi-images au form
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

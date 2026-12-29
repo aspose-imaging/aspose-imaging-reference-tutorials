@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения с использованием потока в Aspose.Imaging для .NET
 
 Хотите ли вы использовать мощь Aspose.Imaging для .NET для создания потрясающих изображений без усилий? Вы в правильном месте! В этом подробном руководстве мы проведем вас через процесс создания изображений с помощью Aspose.Imaging для .NET. Мы начнем с предпосылок, а затем углубимся в пошаговый процесс, разбирая каждый пример, чтобы убедиться, что вы твердо усвоили концепции.
@@ -116,12 +110,3 @@ A4: Подробную документацию вы можете изучить
 ### В5: Как получить временную лицензию на Aspose.Imaging для .NET?
 
 A5: Вы можете получить временную лицензию на сайте Aspose по адресу [эта ссылка](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

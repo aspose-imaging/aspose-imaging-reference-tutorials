@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh PNG trong .NET với Aspose.Imaging
 
 ## Giới thiệu
@@ -204,11 +199,3 @@ Bằng cách thành thạo các kỹ thuật này, bạn có thể tận dụng 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imaging/14)
 
 Hãy thoải mái khám phá các nguồn tài nguyên này và liên hệ để được hỗ trợ nếu bạn có bất kỳ câu hỏi nào. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

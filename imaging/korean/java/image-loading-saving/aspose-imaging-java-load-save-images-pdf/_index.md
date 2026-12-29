@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 이미지 처리 마스터하기: Aspose.Imaging을 사용하여 이미지를 PDF로 로드하고 저장하기
 
 ## 소개
@@ -163,11 +158,3 @@ A5: 프로덕션 환경에서 중단 없이 사용하려면 유효한 라이선�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging Java의 힘을 활용해 이미지 처리 역량을 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

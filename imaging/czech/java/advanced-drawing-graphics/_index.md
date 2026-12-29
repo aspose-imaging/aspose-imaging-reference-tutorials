@@ -50,10 +50,6 @@ url: /cs/java/advanced-drawing-graphics/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java tutorial pro zpracování obrazu – pokročilé kreslení a grafika s Aspose.Imaging
 
 Aspose.Imaging pro Java je komplexní knihovna pro zpracování obrazu, která podporuje **50+** rastrových a vektorových formátů a poskytuje vysoce výkonný nativní renderovací engine. V tomto **java image processing tutorial** se naučíte, jak vytvářet sofistikované vektorové kresby, manipulovat s grafickými cestami a řídit velikost plátna pro pixel‑dokonalý výstup. Ať už budujete reportingový engine, vlastní grafický editor nebo generujete PNG zdroje za běhu, techniky níže vám poskytnou plnou kontrolu nad každým pixelem.
@@ -78,28 +74,28 @@ Aspose.Imaging poskytuje **vysoce výkonný, mezi‑formátový kreslicí engine
 
 ## Dostupné tutoriály
 
-### [Pokročilá manipulace s obrázky v Javě pomocí Aspose.Imaging: rozměry a průhlednost]({{< relref "master-image-manipulation-aspose-imaging-java" >}})
+### [Pokročilá manipulace s obrázky v Javě pomocí Aspose.Imaging: rozměry a průhlednost](master-image-manipulation-aspose-imaging-java/)
 Naučte se ovládat manipulaci s obrázky v Javě pomocí Aspose.Imaging. Tento tutoriál pokrývá načítání, úpravu rozměrů obrázku, pixelová data a vytváření průhledných PNG.
 
-### [Pokročilá manipulace s obrázky v Javě pomocí Aspose.Imaging: techniky a tutoriály]({{< relref "advanced-image-manipulation-aspose-imaging-java" >}})
+### [Pokročilá manipulace s obrázky v Javě pomocí Aspose.Imaging: techniky a tutoriály](advanced-image-manipulation-aspose-imaging-java/)
 Ovládněte pokročilou manipulaci s obrázky v Javě pomocí Aspose.Imaging. Naučte se nastavit barvy pozadí, pracovat s průhledností a efektivně ukládat obrázky.
 
-### [Pokročilé zpracování obrázků v Javě s knihovnou Aspose.Imaging]({{< relref "mastering-image-processing-java-aspose-imaging" >}})
+### [Pokročilé zpracování obrázků v Javě s knihovnou Aspose.Imaging](mastering-image-processing-java-aspose-imaging/)
 Ovládněte efektivní zpracování obrázků v Javě pomocí výkonné knihovny Aspose.Imaging. Naučte se snadno načítat, manipulovat a ukládat obrázky napříč formáty.
 
-### [Pokročilé vykreslování textu v Javě pomocí Aspose.Imaging: kompletní průvodce]({{< relref "mastering-text-rendering-aspose-imaging-java" >}})
+### [Pokročilé vykreslování textu v Javě pomocí Aspose.Imaging: kompletní průvodce](mastering-text-rendering-aspose-imaging-java/)
 Naučte se pokročilé techniky vykreslování textu v Javě pomocí Aspose.Imaging. Tento průvodce zahrnuje nastavení, stylování fontů a praktické aplikace pro vylepšenou grafiku.
 
-### [Aspose.Imaging java: převod TIFF cest na graphicsPath – krok‑za‑krokem průvodce]({{< relref "aspose-imaging-java-tiff-graphicspath-conversion" >}})
+### [Aspose.Imaging java: převod TIFF cest na graphicsPath – krok‑za‑krokem průvodce](aspose-imaging-java-tiff-graphicspath-conversion/)
 Naučte se, jak převést zdroje TIFF cest na `GraphicsPath` pomocí Aspose.Imaging pro Java. Ideální pro snadnou práci s vektorovou grafikou v TIFF obrázcích.
 
-### [Kreslení Bézierových křivek v Javě pomocí Aspose.Imaging – komplexní průvodce]({{< relref "master-bezier-curves-java-aspose-imaging" >}})
+### [Kreslení Bézierových křivek v Javě pomocí Aspose.Imaging – komplexní průvodce](master-bezier-curves-java-aspose-imaging/)
 Naučte se vytvářet úchvatné Bézierovy křivky v Javě pomocí Aspose.Imaging. Tento průvodce zahrnuje nastavení, konfiguraci a praktické aplikace pro plynulou grafiku.
 
-### [Efektivní binarizace obrázků v Javě s Aspose.Imaging: průvodce Otsu prahováním]({{< relref "aspose-imaging-java-otsu-thresholding-guide" >}})
+### [Efektivní binarizace obrázků v Javě s Aspose.Imaging: průvodce Otsu prahováním](aspose-imaging-java-otsu-thresholding-guide/)
 Objevte, jak binarizovat obrázky pomocí Aspose.Imaging pro Java. Naučte se o načítání obrázků, cachování a technikách Otsu prahování. Vylepšete své Java projekty ještě dnes!
 
-### [Ovládněte zpracování obrázků v Javě s Aspose.Imaging: sledování načítání a ukládání]({{< relref "master-image-processing-aspose-imaging-java" >}})
+### [Ovládněte zpracování obrázků v Javě s Aspose.Imaging: sledování načítání a ukládání](master-image-processing-aspose-imaging-java/)
 Naučte se efektivně sledovat průběh načítání a ukládání obrázků pomocí Aspose.Imaging pro Java. Optimalizujte své Java aplikace pomocí pokročilé správy grafiky.
 
 ## Další zdroje
@@ -164,11 +160,3 @@ try (Image image = Image.create(options)) {
 - [Naučte se vytvářet pokročilé kresby s Aspose.Imaging pro Java](/imaging/java/advanced-drawing-graphics/)
 - [Java tutoriál pro zpracování obrazu: Pokročilé techniky manipulace s obrázky](/imaging/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imaging-java/)
 - [Java tutoriál pro zpracování obrazu – vícerozměrový export obrázků s Aspose.Imaging pro Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

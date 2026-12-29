@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images Java avec Aspose.Imaging : chargement, mise en cache et recadrage
 
 ## Introduction
@@ -193,11 +188,3 @@ Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités comm
 - **Soutien:** [Forum d'imagerie Aspose](https://forum.aspose.com/c/imaging/14)
 
 Lancez-vous dans votre voyage vers le traitement d'image avancé avec Aspose.Imaging pour Java et libérez un nouveau potentiel dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

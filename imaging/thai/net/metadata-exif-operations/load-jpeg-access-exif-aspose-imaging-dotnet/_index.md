@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดรูปภาพ JPEG และเข้าถึงข้อมูล EXIF ด้วย Aspose.Imaging สำหรับ .NET
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ if (exif != null)
 - **สนับสนุน:** [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
 
 หากทำตามคำแนะนำนี้ คุณจะพร้อมรับมือกับภาพ JPEG และข้อมูลเมตาของภาพโดยใช้ Aspose.Imaging สำหรับ .NET ได้อย่างดีเยี่ยม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

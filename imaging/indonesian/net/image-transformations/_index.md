@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Transformasi Gambar .NET untuk Aspose.Imaging
 
 Tutorial transformasi gambar kami menyediakan panduan terperinci untuk memanipulasi geometri dan dimensi gambar dengan .NET. Ikuti panduan praktis ini untuk mempelajari cara mengubah ukuran gambar secara proporsional, memotong area tertentu, memutar gambar pada sudut yang tepat, dan menerapkan transformasi geometri yang kompleks. Tutorial ini mencakup contoh kode C# lengkap untuk operasi transformasi umum, membantu Anda membangun aplikasi yang dapat mengontrol tampilan dan dimensi gambar secara tepat.
@@ -66,11 +61,3 @@ Pelajari cara memutar gambar JPEG hingga 270 derajat menggunakan Aspose.Imaging 
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

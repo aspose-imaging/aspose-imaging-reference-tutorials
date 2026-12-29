@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képmentési műveletek elsajátítása megszakításkezeléssel Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -240,11 +235,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan implementálhatod az Aspose.Imaging
 - **Vásárlás és licencek:** Próbalicencek vásárlásához vagy beszerzéséhez látogasson el a következő oldalra: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes engedélyt [itt](https://purchase.aspose.com/temporary-license/).
 
 Ez az átfogó útmutató felvértezi Önt azzal a tudással, amellyel hatékonyan megvalósíthatja a megszakításkezelést képfeldolgozási feladatokban az Aspose.Imaging Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kreslit rastrové obrázky na SVG plátno pomocí Aspose.Imaging .NET
 
 ## Zavedení
@@ -190,11 +185,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém projektu j
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Vydejte se na svou cestu s Aspose.Imaging pro .NET ještě dnes a transformujte způsob, jakým pracujete s obrázky ve svých aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

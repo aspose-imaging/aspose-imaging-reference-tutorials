@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tiêu đề: Làm chủ xử lý hình ảnh DICOM với Aspose.Imaging Java: Áp dụng bộ lọc trung vị
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ A: Sử dụng khác nhau `ImageOptions` các lớp do Aspose.Imaging cung cấp
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu khám phá khả năng xử lý hình ảnh mạnh mẽ của Aspose.Imaging cho Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

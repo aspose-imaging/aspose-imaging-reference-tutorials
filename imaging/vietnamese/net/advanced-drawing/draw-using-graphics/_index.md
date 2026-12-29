@@ -10,12 +10,6 @@ url: /vi/net/advanced-drawing/draw-using-graphics/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Đồ Họa với Aspose.Imaging cho .NET
 
 Trong lĩnh vực xử lý và thao tác ảnh, **cách vẽ đồ họa** bằng Aspose.Imaging cho .NET là một câu hỏi thường gặp của các nhà phát triển .NET. Hướng dẫn này sẽ dẫn bạn qua các bước tạo bitmap, thiết lập tùy chọn ảnh, xóa bề mặt ảnh, áp dụng gradient tuyến tính và vẽ các hình dạng trong C#. Khi hoàn thành, bạn sẽ có một ví dụ thực tế, sẵn sàng để áp dụng vào dự án của mình.
@@ -148,14 +142,6 @@ A: Aspose.Imaging cho .NET cung cấp các tính năng như tạo ảnh, chỉnh
 Bạn đã có một ví dụ hoàn chỉnh, sẵn sàng cho môi trường sản xuất, minh họa **cách vẽ đồ họa** với Aspose.Imaging cho .NET. Bằng cách thiết lập tùy chọn ảnh, xóa bề mặt, áp dụng gradient tuyến tính và vẽ các hình dạng, bạn có thể xây dựng mọi thứ từ sơ đồ đơn giản đến tác phẩm nghệ thuật phức tạp được tạo ra bằng mã. Nếu gặp khó khăn, cộng đồng Aspose là nơi tuyệt vời để tìm kiếm sự hỗ trợ.
 
 Nếu bạn gặp bất kỳ vấn đề nào hoặc có câu hỏi, hãy truy cập [diễn đàn hỗ trợ Aspose.Imaging](https://forum.aspose.com/) để được trợ giúp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

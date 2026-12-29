@@ -58,10 +58,6 @@ url: /zh-hant/java/format-specific-operations/concatenate-tiff-images-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 合併多個 tiff 檔案
 
 ## 簡介
@@ -299,9 +295,3 @@ try {
 - [如何使用 Aspose.Imaging for Java 建立多頁 TIFF – 完整指南](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [在 Java 中使用 Aspose.Imaging 載入 TIFF 影像：完整指南](/imaging/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/)
 - [如何在 Java 中使用 Aspose.Imaging 合併影像：完整指南](/imaging/java/image-creation-drawing/combine-images-aspose-imaging-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

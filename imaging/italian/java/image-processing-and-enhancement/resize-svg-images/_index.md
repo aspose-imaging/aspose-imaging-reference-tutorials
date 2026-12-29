@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ridimensiona le immagini SVG con Aspose.Imaging per Java
 
 Desideri ridimensionare le immagini SVG in modo efficiente ed efficace utilizzando Java? Aspose.Imaging per Java offre una soluzione potente per aiutarti a raggiungere questo obiettivo. In questa guida completa, ti guideremo passo dopo passo attraverso il processo, partendo dai prerequisiti, importando i pacchetti e suddividendo ogni esempio in passaggi dettagliati.
@@ -43,7 +37,6 @@ import com.aspose.imaging.imageoptions.SvgRasterizationOptions;
 ```
 
 Ora che hai importato i pacchetti richiesti, scomponiamo l'esempio in più passaggi e ridimensioniamo un'immagine SVG passo dopo passo.
-
 
 ## Passaggio 1: definire i percorsi delle directory
 
@@ -121,11 +114,3 @@ A4: Sì, Aspose.Imaging offre un'ampia gamma di funzionalità, tra cui il ritagl
 ### D5: Posso utilizzare Aspose.Imaging in progetti commerciali?
 
 R5: Sì, Aspose.Imaging può essere utilizzato in progetti commerciali. Puoi trovare informazioni sulle licenze sul sito web di Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 WMF를 PNG로 크기 조정 및 변환: 완전한 가이드
 
 ## 소개
@@ -165,11 +160,3 @@ Aspose.Imaging을 계속 사용하려면 고급 편집이나 형식 변환과 �
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET으로 이미지 처리 여정을 시작하고 그래픽 처리에서 무한한 가능성을 탐험해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

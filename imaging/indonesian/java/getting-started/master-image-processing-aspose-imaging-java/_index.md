@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menguasai Pemrosesan Gambar dengan Aspose.Imaging Java: Mengubah Ukuran JPG dan Membuat Bingkai TIFF
 
 ## Perkenalan
@@ -210,11 +205,3 @@ Anda kini telah menguasai cara mengubah ukuran gambar JPG dan membuat file TIFF 
    Dengan menggabungkan beberapa gambar menjadi satu berkas, membuatnya lebih mudah untuk menangani dan mendistribusikan koleksi besar gambar terkait.
 
 Untuk sumber daya lebih lanjut, lihat Aspose.Imaging [dokumentasi](https://reference.aspose.com/imaging/java/) dan jelajahi mereka [halaman unduhan](https://releases.aspose.com/imaging/java/) untuk pembaruan terkini. Untuk pertanyaan dukungan apa pun, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

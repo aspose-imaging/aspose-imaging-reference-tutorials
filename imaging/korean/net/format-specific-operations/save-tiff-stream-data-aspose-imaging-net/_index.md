@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 Aspose.Imaging을 사용하여 TIFF 스트림 데이터 저장
 
 ## 소개
@@ -151,11 +146,3 @@ Aspose의 내장 메서드를 활용해 이미지 데이터를 처리하고, 집
 - **지원하다:** [Aspose 포럼 지원](https://forum.aspose.com/c/imaging/14)
 
 이 가이드는 .NET 프로젝트에서 Aspose.Imaging의 잠재력을 최대한 활용하는 데 도움이 되도록 설계되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

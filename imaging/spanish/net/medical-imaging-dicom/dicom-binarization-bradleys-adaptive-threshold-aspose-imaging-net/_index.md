@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binarizar imágenes DICOM utilizando el umbral adaptativo de Bradley con Aspose.Imaging .NET
 
 ## Introducción
@@ -170,11 +165,3 @@ A5: Si bien es eficaz, es más adecuado para imágenes con variaciones de contra
 - **Apoyo**:Para cualquier consulta, visite el [Foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 ¡Embárquese en su viaje con Aspose.Imaging para .NET y desbloquee nuevas capacidades en imágenes médicas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

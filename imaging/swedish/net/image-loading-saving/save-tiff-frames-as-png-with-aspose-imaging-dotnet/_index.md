@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Spara TIFF-ramar som PNG med Aspose.Imaging i .NET
 
 ## Mastering Image Processing in .NET: En steg-för-steg-guide för att spara TIFF-ramar som PNG-filer med Aspose.Imaging
@@ -183,11 +178,3 @@ Ta nästa steg och börja implementera den här lösningen i dina projekt idag!
 - [Gratis provversion](https://releases.aspose.com/imaging/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

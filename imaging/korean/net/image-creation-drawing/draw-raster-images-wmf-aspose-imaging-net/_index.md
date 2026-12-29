@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 WMF 파일에 래스터 이미지를 그리는 방법
 
 ## 소개
@@ -190,11 +185,3 @@ Aspose.Imaging의 구성 옵션을 사용하여 해상도 및 품질 설정을 �
 - **라이센스 구매**: 계속 사용하려면 라이센스를 구매하세요. [이 링크](https://purchase.aspose.com/buy)
 - **무료 체험**: 체험판을 다운로드하여 기능을 테스트해 보세요 [여기](https://releases.aspose.com/imaging/net/)
 - **임시 면허**: 전체 기능 액세스를 위한 임시 라이선스를 요청하세요 [여기](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

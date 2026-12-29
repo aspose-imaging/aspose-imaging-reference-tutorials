@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET で Aspose.Imaging を使用して円弧を描く技術を習得する
 
 ## 導入
@@ -184,11 +179,3 @@ Aspose.Imagingに慣れてきたら、画像変換や高度なフィルタリン
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 このガイドが、Aspose.Imaging for .NET のご利用に役立つことを願っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

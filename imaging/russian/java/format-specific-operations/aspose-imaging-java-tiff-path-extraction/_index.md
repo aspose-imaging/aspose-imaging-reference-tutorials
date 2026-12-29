@@ -76,10 +76,6 @@ url: /ru/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать путь обрезки в TIFF с помощью Aspose.Imaging для Java
 
 В этом полном руководстве вы узнаете **как создать путь обрезки** в файле TIFF и как извлечь существующие пути с помощью Aspose.Imaging для Java. К концу вы сможете конвертировать изображения TIFF в полностью редактируемые файлы PSD, готовые к работе в Photoshop или любом векторном редакторе.
@@ -279,11 +275,3 @@ A: Сложные формы могут потребовать ручной ко
 - [Конвертировать изображение в PSD с Aspose.Imaging for Java – пошаговое руководство](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [Как конвертировать TIFF в GraphicsPath с Aspose.Imaging Java](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [Эффективная загрузка и сохранение TIFF‑изображений в Java с Aspose.Imaging](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Imaging for Java 中使用原始选项加载和保存 TIFF 图像
 
 ## 介绍
@@ -178,11 +173,3 @@ Utils.deleteFile(output1);
 - **支持**： [Aspose.Imaging 论坛](https://forum.aspose.com/c/imaging/14)
 
 本指南旨在为您提供使用 Aspose.Imaging 在 Java 中高效处理 TIFF 图像所需的一切。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

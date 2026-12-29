@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie filtrów do obrazów DICOM za pomocą Aspose.Imaging dla .NET
 
 Jeśli chcesz poprawić swoje umiejętności w zakresie przetwarzania obrazu za pomocą Aspose.Imaging dla .NET, trafiłeś we właściwe miejsce. W tym samouczku krok po kroku przeprowadzimy Cię przez proces stosowania filtrów do obrazów DICOM. Ta potężna biblioteka pozwala Ci z łatwością manipulować i przetwarzać różne formaty obrazów, w tym DICOM. Podzielimy proces na łatwe do opanowania kroki, zapewniając, że dokładnie zrozumiesz każdą koncepcję. Zanurzmy się!
@@ -98,11 +92,3 @@ A4: Możesz uzyskać dostęp do dokumentacji [Tutaj](https://reference.aspose.co
 ### P5: Jak mogę uzyskać tymczasową licencję na Aspose.Imaging?
 
 A5: Możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

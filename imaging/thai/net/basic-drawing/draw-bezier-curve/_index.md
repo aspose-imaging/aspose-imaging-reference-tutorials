@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวาดเส้นโค้งเบซิเยร์ใน Aspose.Imaging สำหรับ .NET
 
 Aspose.Imaging สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพซึ่งให้การสนับสนุนที่ครอบคลุมสำหรับการจัดการและประมวลผลรูปภาพ ในบทช่วยสอนนี้ เราจะแนะนำคุณตลอดกระบวนการวาดเส้นโค้งเบซิเยร์โดยใช้ Aspose.Imaging สำหรับ .NET เส้นโค้งเบซิเยร์มีความจำเป็นสำหรับการสร้างกราฟิกที่ราบรื่นและดึงดูดสายตาในแอปพลิเคชัน .NET ของคุณ
@@ -134,11 +128,3 @@ A4: ใช่ Aspose.Imaging สำหรับ .NET รองรับรูป
 ### คำถามที่ 5: ฉันสามารถค้นหาทรัพยากรเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Imaging สำหรับ .NET ได้จากที่ใด
 
 A5: คุณสามารถสำรวจได้ [เอกสารประกอบ](https://reference.aspose.com/imaging/net/) สำหรับ Aspose.Imaging สำหรับ .NET และขอความช่วยเหลือใน [ฟอรั่ม Aspose.Imaging](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

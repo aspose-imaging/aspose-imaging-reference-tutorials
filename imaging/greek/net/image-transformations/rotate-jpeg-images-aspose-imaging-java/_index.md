@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περιστροφή εικόνων JPEG χρησιμοποιώντας το Aspose.Imaging σε Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ public class ImageRotator {
 - **Λήψη Aspose.Imaging**: [Σελίδα κυκλοφοριών](https://releases.aspose.com/imaging/net/)
 - **Επιλογές αδειοδότησης αγοράς**: [Αγοράστε τώρα](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δείτε τις δοκιμαστικές επιλογές στο [Ενότητα Λήψεων](https://releases.aspose.com/imaging/net/) ή να αποκτήσετε προσωρινή άδεια μέσω του [Φόρμα Αίτησης Άδειας Χρήσης](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

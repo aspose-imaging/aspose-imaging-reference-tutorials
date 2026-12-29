@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по интеграции Aspose.Imaging для приложений Java
 
 Наши руководства по интеграции покажут вам, как объединить Aspose.Imaging с другими системами для создания комплексных решений обработки изображений в Java. Эти пошаговые руководства демонстрируют интеграцию с другими продуктами Aspose, сторонними библиотеками Java, веб-фреймворками и внешними службами обработки изображений. Каждое руководство включает практические примеры кода Java для реализации кросс-форматных рабочих процессов и обмена данными между различными системами обработки изображений, помогая вам создавать связанные приложения, использующие несколько технологий.
@@ -27,11 +22,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

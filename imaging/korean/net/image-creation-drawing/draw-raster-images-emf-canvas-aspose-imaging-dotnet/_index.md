@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 EMF 캔버스에 래스터 이미지를 그리는 방법
 
 ## 소개
@@ -159,11 +154,3 @@ EMF(Enhanced Metafile)에는 벡터 그래픽이 포함되어 있으며 고품�
 
 **5. Aspose.Imaging은 래스터 이미지에 대해 어떤 파일 형식을 지원합니까?**
 Aspose.Imaging은 PNG, JPEG, BMP, TIFF 등 다양한 래스터 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

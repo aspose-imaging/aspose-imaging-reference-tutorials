@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 SVG 캔버스에 래스터 이미지를 그리는 방법
 
 ## 소개
@@ -190,11 +185,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 지금 Aspose.Imaging for .NET을 사용하여 여정을 시작하고 애플리케이션에서 이미지를 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

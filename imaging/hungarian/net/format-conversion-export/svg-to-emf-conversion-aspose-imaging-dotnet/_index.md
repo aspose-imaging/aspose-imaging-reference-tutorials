@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG konvertálása EMF-be az Aspose.Imaging for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -163,11 +158,3 @@ A3: Optimalizálja a kódját a memóriahasználat szempontjából a képek keze
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Nyugodtan böngészd át ezeket az erőforrásokat részletesebb útmutatásért és támogatásért a megoldásod megvalósítása során. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

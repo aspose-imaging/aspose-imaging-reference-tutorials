@@ -16,11 +16,6 @@ url: /el/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποθηκεύετε εικόνες στην κρυφή μνήμη και να μετατρέπετε εικόνες σε αποχρώσεις του γκρι με το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ A: Ελέγχετε τακτικά τη [Aspose.Imaging releases page](https://r
 **Τελευταία Ενημέρωση:** 2026-03-15  
 **Δοκιμάστηκε Με:** Aspose.Imaging 25.5 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

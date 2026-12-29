@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Imaging Java: โหลด คัดลอก และบันทึกเฟรม TIFF
 
 ## การแนะนำ
@@ -212,11 +207,3 @@ public class SaveConcatenatedTIFFImages {
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบคุณสมบัติต่างๆ ที่ [เว็บไซต์ของ Aspose](https://releases.aspose.com/imaging/java/)
 - **ใบอนุญาตชั่วคราว**: ขอใบอนุญาตชั่วคราวเพื่อประเมินผลขยายเวลาจาก [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: เข้าร่วมการสนทนาหรือขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

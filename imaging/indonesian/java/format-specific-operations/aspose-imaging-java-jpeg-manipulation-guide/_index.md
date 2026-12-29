@@ -77,11 +77,6 @@ url: /id/java/format-specific-operations/aspose-imaging-java-jpeg-manipulation-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara membuat jpeg dengan Aspose.Imaging untuk Java
 
 ## Pendahuluan
@@ -246,17 +241,8 @@ A: Tentu saja. Kelas `ExifData` memungkinkan Anda membaca dan menulis tag EXIF s
 **Diuji Dengan:** Aspose.Imaging 24.10 untuk Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Pemrosesan JPEG Efisien di Java dengan Aspose.Imaging: Muat, Simpan, dan Optimalkan](/imaging/java/format-specific-operations/aspose-imaging-java-jpeg-processing/)
 - [Panduan Lengkap Pemrosesan Gambar Java dengan Aspose.Imaging untuk Java](/imaging/java/)
 - [Menguasai Manipulasi Gambar di Java dengan Aspose.Imaging: Panduan Detail](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

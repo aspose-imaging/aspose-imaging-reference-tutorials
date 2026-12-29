@@ -16,12 +16,6 @@ url: /tr/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java ile Görüntüyü Dikdörtgene Kırpma
 
 Bugünün hızlı hareket eden dijital dünyasında, **görseli nasıl kırpacağını** hızlı ve güvenilir bir şekilde bilmek, herhangi bir Java tabanlı görüntü iş akışı için temel bir gereksinimdir. İster bir web hizmeti için kullanıcı yüklediği fotoğrafları kırpıyor, ister bir e‑ticaret kataloğu için tutarlı küçük resimler oluşturuyor, ister bir pazarlama kampanyası için varlıkları hazırlıyor olun, Aspose.Imaging for Java işi halletmek için temiz, yüksek performanslı bir API sunar. Bu öğreticide bir görüntüden dikdörtgen kırpma ve görüntü tuvalini genişletme konularını adım adım inceleyeceğiz—Java görüntü işleme tekniklerinde uzmanlaşmak isteyen herkes için mükemmel.
@@ -137,11 +131,3 @@ Artık güçlü Aspose.Imaging API'sini kullanarak bir görüntüyü dikdörtgen
 **Son Güncelleme:** 2026-05-03  
 **Test Edilen Versiyon:** Aspose.Imaging for Java 24.11 (yazım zamanındaki en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

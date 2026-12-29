@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging और Lanczos विधि का उपयोग करके जावा में छवियों का आकार कैसे बदलें
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Imaging का उपयोग करते समय, इन प्र�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for Java और शक्तिशाली Lanczos रीसैंपलिंग विधि का लाभ उठाकर आत्मविश्वास के साथ अपनी छवि प्रसंस्करण यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

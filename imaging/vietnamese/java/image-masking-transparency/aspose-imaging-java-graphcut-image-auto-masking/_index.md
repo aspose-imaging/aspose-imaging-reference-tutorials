@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tự động che mặt nạ hình ảnh với Aspose.Imaging Java bằng phương pháp GraphCut
 
 Trong thời đại kỹ thuật số ngày nay, xử lý và thao tác hình ảnh là những thành phần thiết yếu của nhiều ứng dụng phần mềm, từ các công cụ chỉnh sửa ảnh đến các hệ thống máy học yêu cầu phát hiện và phân đoạn đối tượng. Một tính năng mạnh mẽ có trong Aspose.Imaging for Java là tự động che hình ảnh bằng phương pháp phân đoạn GraphCut. Hướng dẫn này sẽ hướng dẫn bạn triển khai tính năng này, giúp bạn tích hợp liền mạch vào các dự án của mình.
@@ -234,11 +229,3 @@ A: Bản dùng thử miễn phí cho phép bạn kiểm tra mọi chức năng, 
 - **Ủng hộ**: [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu hành trình làm chủ chức năng tự động che ảnh bằng Aspose.Imaging và Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

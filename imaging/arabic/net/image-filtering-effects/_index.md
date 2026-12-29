@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول تصفية الصور وتأثيراتها باستخدام .NET لـ Aspose.Imaging
 
 تعلّم كيفية تطبيق تأثيرات احترافية على الصور من خلال دروسنا التعليمية حول فلترة Aspose.Imaging .NET. تشرح هذه الأدلة التفصيلية كيفية تطبيق أنواع مختلفة من الفلاتر، وتطبيق تأثيرات التمويه والحدة، وتقليل التشويش باستخدام مرشحات Wiener وGaussian، وإنشاء خوارزميات مخصصة لتحسين الصور. يتضمن كل درس أمثلة عملية على أكواد C# توضح كيفية إنشاء صور مذهلة بصريًا مع إمكانيات فلترة متقدمة تُحسّن تطبيقات معالجة الصور .NET.
@@ -45,11 +40,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

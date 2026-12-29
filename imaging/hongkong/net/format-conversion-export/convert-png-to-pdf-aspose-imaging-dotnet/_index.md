@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging .NET 將 PNG 轉換為 PDF
 
 ## 介紹
@@ -169,11 +164,3 @@ image.Save(outputDir + "test.pdf", exportOptions);
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 立即開始使用 Aspose.Imaging 並將您的影像處理任務轉變為簡化的工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

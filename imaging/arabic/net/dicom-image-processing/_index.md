@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة صور DICOM باستخدام Aspose.Imaging لـ .NET
-
 
 هل أنت متشوق لإتقان فن معالجة صور DICOM باستخدام Aspose.Imaging لـ .NET؟ لا تبحث أكثر! في هذه السلسلة من الدروس التعليمية، سنرشدك عبر تقنيات متنوعة لتحسين الصور الطبية ومعالجتها بسهولة. سواء كنت متخصصًا طبيًا، أو مطورًا، أو مجرد متعلم فضولي، ستزودك هذه الدروس التعليمية بالمعرفة والمهارات اللازمة لتحقيق أقصى استفادة من Aspose.Imaging لـ .NET.
 
@@ -116,11 +109,3 @@
 تعرف على كيفية إجراء التدرج الرمادي على صور DICOM باستخدام Aspose.Imaging لـ .NET، وهي مكتبة معالجة صور قوية.
 ### [دعم تخزين علامات XMP في Aspose.Imaging لـ .NET](./support-storing-xmp-tags/)
 تعرّف على كيفية إضافة بيانات تعريف XMP إلى صور DICOM باستخدام Aspose.Imaging لـ .NET. حسّن إدارة الصور وتنظيمها باتباع هذا الدليل المفصل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

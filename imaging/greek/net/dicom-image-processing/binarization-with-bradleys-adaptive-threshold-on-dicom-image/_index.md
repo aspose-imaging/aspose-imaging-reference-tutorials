@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυαδοποίηση με το Προσαρμοστικό Κατώφλι του Bradley σε Εικόνα DICOM στο Aspose.Imaging για .NET
 
 Θέλετε να εφαρμόσετε το Adaptive Threshold του Bradley σε μια εικόνα DICOM χρησιμοποιώντας το Aspose.Imaging για .NET; Σε αυτό το ολοκληρωμένο σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία βήμα προς βήμα. Μέχρι το τέλος αυτού του οδηγού, θα είστε σε θέση να εκτελέσετε αποτελεσματικά τη δυαδοποίηση σε εικόνες DICOM. Θα καλύψουμε τα πάντα, από τις προϋποθέσεις έως την εισαγωγή χώρων ονομάτων και την ανάλυση κάθε παραδείγματος σε πολλά βήματα.
@@ -32,7 +26,6 @@
 ## Εισαγωγή χώρων ονομάτων
 
 Σε αυτήν την ενότητα, θα εισαγάγουμε τους απαραίτητους χώρους ονομάτων για να λειτουργήσουμε με το Aspose.Imaging για .NET. Αυτό το βήμα είναι απαραίτητο για να διαθέσετε όλες τις λειτουργίες στον κώδικά σας.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Ναι, έχετε πρόσβαση σε μια δωρεάν δοκιμασ�
 ### Ε5: Πώς μπορώ να λάβω υποστήριξη για το Aspose.Imaging για .NET;
 
 A5: Μπορείτε να γίνετε μέλος της κοινότητας Aspose και να λάβετε υποστήριξη από άλλους προγραμματιστές στο [Φόρουμ Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

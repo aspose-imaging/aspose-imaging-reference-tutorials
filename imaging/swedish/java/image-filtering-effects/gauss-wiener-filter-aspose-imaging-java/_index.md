@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbehandling: Använda Gauss Wiener-filtret med Aspose.Imaging för Java
 
 ## Introduktion
@@ -185,11 +180,3 @@ A: Köp en prenumeration från [Asposes köpsida](https://purchase.aspose.com/bu
 - **Köplicens:** Besök [Aspose-köp](https://purchase.aspose.com/buy) för licensalternativ.
 - **Gratis provperiod och tillfällig licens:** Börja med en gratis provperiod eller skaffa en tillfällig licens på [Aspose Gratis provperiod och licensiering](https://releases.aspose.com/imaging/java/).
 - **Supportforum:** Engagera dig med gemenskapen på [Aspose Supportforum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

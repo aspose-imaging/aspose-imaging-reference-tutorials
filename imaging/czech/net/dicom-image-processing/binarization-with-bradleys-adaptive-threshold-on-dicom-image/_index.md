@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarizace s Bradleyho adaptivním prahem na DICOM obrazu v Aspose.Imaging pro .NET
 
 Chcete aplikovat Bradleyho adaptivní práh na DICOM obraz pomocí Aspose.Imaging pro .NET? V tomto komplexním tutoriálu vás krok za krokem provedeme celým procesem. Na konci tohoto průvodce budete schopni efektivně provádět binarizaci DICOM obrazů. Probereme vše od předpokladů až po import jmenných prostorů a rozdělíme každý příklad do několika kroků.
@@ -32,7 +26,6 @@ Připravte si DICOM obrázek, který chcete binarizovat. Měli byste mít připr
 ## Import jmenných prostorů
 
 této části importujeme potřebné jmenné prostory pro práci s Aspose.Imaging pro .NET. Tento krok je nezbytný pro zpřístupnění všech funkcí vašemu kódu.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Ano, máte přístup k bezplatné zkušební verzi [zde](https://releases.as
 ### Q5: Jak mohu získat podporu pro Aspose.Imaging pro .NET?
 
 A5: Můžete se připojit ke komunitě Aspose a získat podporu od ostatních vývojářů na [Fórum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

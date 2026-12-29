@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý hình ảnh dễ dàng với Aspose.Imaging cho Java
 
 Bạn có muốn khai thác sức mạnh của Aspose.Imaging for Java để xử lý các tác vụ liên quan đến hình ảnh một cách dễ dàng không? Không cần tìm đâu xa! Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn các bước cần thiết để bắt đầu sử dụng Aspose.Imaging for Java, từ các điều kiện tiên quyết đến việc nhập các gói và phân tích các ví dụ. Hãy cùng tìm hiểu ngay và khám phá tiềm năng của thư viện Java đa năng này.
@@ -144,11 +138,3 @@ A4: Bạn có thể mua giấy phép tạm thời cho Aspose.Imaging cho Java b�
 ### Câu hỏi 5: Tôi có thể tìm kiếm sự hỗ trợ và trợ giúp cho Aspose.Imaging cho Java ở đâu?
 
 A5: Nếu bạn có bất kỳ câu hỏi hoặc gặp vấn đề nào, bạn có thể truy cập diễn đàn hỗ trợ Aspose.Imaging for Java tại [Diễn đàn Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

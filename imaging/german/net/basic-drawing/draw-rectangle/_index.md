@@ -14,12 +14,6 @@ weight: 14
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blank Image Aspose erstellen – Rechtecke in .NET zeichnen
 
 Das Erstellen und Bearbeiten von Bildern in .NET‑Anwendungen kann einschüchternd wirken, aber mit Aspose.Imaging können Sie **blank image Aspose** in nur wenigen Codezeilen erzeugen und anschließend Formen darauf zeichnen. In diesem Tutorial führen wir Sie durch den gesamten Prozess — vom Einrichten einer leeren Leinwand bis zum Zeichnen von Rechtecken—damit Sie sofort Grafiken zu Ihren .NET‑Projekten hinzufügen können.
@@ -130,14 +124,6 @@ A: Ersetzen Sie `BmpOptions` durch `PngOptions` und passen Sie die Dateierweiter
 
 **F: Wo finde ich ausführlichere Dokumentation?**  
 A: Greifen Sie auf die vollständige API‑Referenz [hier](https://reference.aspose.com/imaging/net/) zu und besuchen Sie die Community im [Aspose.Imaging‑Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET で CDR ファイルを PNG に変換する
 
 CorelDRAW（CDR）ファイルからベクターグラフィックをPNGなどの広くサポートされているラスター形式に変換することは、デジタル時代において不可欠です。このプロセスは、画質を維持しながらプラットフォーム間の互換性を確保するのに役立ちます。この包括的なガイドでは、画像処理タスクを効率化する堅牢なライブラリであるAspose.Imaging for .NETを使用して、CDRファイルをPNG画像に変換する方法を説明します。
@@ -177,11 +172,3 @@ Aspose.Imaging を使用して .NET で画像処理を行う場合は、次の�
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET を使用して画像変換の旅に乗り出し、アプリケーションの新たな可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

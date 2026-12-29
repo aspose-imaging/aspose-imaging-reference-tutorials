@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握.NET图像处理：使用Aspose.Imaging加载和检索修改日期
 
 ## 介绍
@@ -136,11 +131,3 @@ Aspose.Imaging 可用于各种场景：
 - **支持论坛**： [在这里提问](https://forum.aspose.com/c/imaging/14)
 
 立即开始使用 Aspose.Imaging，通过强大的图像处理功能增强您的 .NET 应用程序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

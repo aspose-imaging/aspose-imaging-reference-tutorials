@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에서 일괄 TIFF 변환 마스터하기
 
 ## 소개
@@ -150,11 +145,3 @@ tiffImage.Save(outputFileNameTif);
 - 무료 체험: [.NET용 Aspose.Imaging을 사용해 보세요](https://releases.aspose.com/imaging/net/)
 - 임시 면허: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

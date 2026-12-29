@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握图像处理：使用 Aspose.Imaging for Java 调整 DICOM 亮度
 
 ## 介绍
@@ -186,11 +181,3 @@ image.save(outputFile, new BmpOptions());
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 利用 Aspose.Imaging for Java 的强大功能，轻松、精确地提升您的图像处理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

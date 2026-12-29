@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java elsajátítása: Mért licencelés és használat
 
 ## Bevezetés
@@ -209,11 +204,3 @@ A következő lépések közé tartozik az Aspose.Imaging könyvtár további fu
 - **Vásárlás és ingyenes próbaverzió**: Kezdje el egy ingyenes próbaverzióval a következő címen: [Aspose beszerzési oldal](https://purchase.aspose.com/buy).
 
 Ezzel az átfogó útmutatóval most már felkészült vagy arra, hogy hatékonyan implementáld az Aspose.Imaging mért licencelési funkcióit Java alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

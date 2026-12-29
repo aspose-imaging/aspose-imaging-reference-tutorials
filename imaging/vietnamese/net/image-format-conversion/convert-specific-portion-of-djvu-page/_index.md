@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi một phần cụ thể của trang DJVU trong Aspose.Imaging cho .NET
 
 Nếu bạn muốn thao tác hình ảnh DJVU trong các ứng dụng .NET của mình, Aspose.Imaging for .NET cung cấp một bộ công cụ mạnh mẽ để hoàn thành công việc. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách chuyển đổi một phần cụ thể của trang DJVU sang một định dạng khác bằng Aspose.Imaging for .NET.
@@ -119,11 +113,3 @@ A4: Để có được giấy phép tạm thời, hãy truy cập [liên kết n
 ### Câu hỏi 5: Tôi có thể nhận hỗ trợ hoặc đặt câu hỏi liên quan đến Aspose.Imaging cho .NET ở đâu?
 
 A5: Bạn có thể nhận được hỗ trợ và đặt câu hỏi trong [Diễn đàn Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

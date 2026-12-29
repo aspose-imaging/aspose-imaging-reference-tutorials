@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác hình ảnh trong Java với Aspose.Imaging: Tải và lưu khung TIFF dưới dạng JPEG
 
 ### Giới thiệu
@@ -255,11 +250,3 @@ Khám phá thêm nhiều tính năng của Aspose.Imaging bằng cách khám ph�
 - **Tải xuống:** Nhận phiên bản mới nhất từ [Aspose.Imaging phát hành](https://releases.aspose.com/imaging/java/).
 - **Mua và dùng thử:** Truy cập các tùy chọn mua hàng hoặc bắt đầu dùng thử miễn phí tại [Trang mua hàng Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/imaging/java/).
 - **Ủng hộ:** Đối với các câu hỏi, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

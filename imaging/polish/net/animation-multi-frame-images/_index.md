@@ -8,11 +8,6 @@ url: /pl/net/animation-multi-frame-images/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Animacja i Samouczki dotyczące Obrazów Wieloklatkowych dla Aspose.Imaging
 
 Tworzenie dynamicznej treści wizualnej jest powszechnym wymaganiem współczesnych aplikacji .NET — niezależnie od tego, czy potrzebujesz przyciągających uwagę animowanych PNG (APNG), pętli GIF‑ów lub wieloklatkowych TIFF‑ów. W tym przewodniku nauczysz się **tworzyć pliki APNG** przy użyciu Aspose.Imaging, a także odkryjesz powiązane techniki, takie jak **ustawianie liczby pętli GIF**, **konwertowanie TIFF do APNG** oraz **tworzenie animowanych GIF‑ów w .NET**. Każdy samouczek poniżej prowadzi Cię przez scenariusz z prawdziwego świata z gotowym do uruchomienia kodem C#, abyś mógł od razu zacząć tworzyć angażującą grafikę.
@@ -92,11 +87,3 @@ A: Pełna licencja komercyjna usuwa ograniczenia wersji próbnej i zapewnia prio
 **Ostatnia aktualizacja:** 2026-02-06  
 **Testowano z:** Aspose.Imaging 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تطبيق علامة مائية نصية مُدارة في .NET باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -162,11 +157,3 @@ image.Save(outputDir);
 - [منتدى الدعم](https://forum.aspose.com/c/imaging/14)
 
 حاول تنفيذ هذه الخطوات وشاهد كيف يمكن لبرنامج Aspose.Imaging تبسيط مهام معالجة الصور لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

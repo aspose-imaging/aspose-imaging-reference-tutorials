@@ -65,10 +65,6 @@ url: /vi/java/advanced-drawing-graphics/master-image-processing-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ xử lý ảnh với Aspose.Imaging Java: giám sát tiến trình tải và lưu
 
 ## Giới thiệu
@@ -277,10 +273,3 @@ Bây giờ bạn đã có mọi thứ cần thiết để giám sát tiến trì
 - [Giám sát tiến trình chuyển đổi ảnh với Aspose.Imaging cho Java](/imaging/java/document-conversion-and-processing/monitor-document-conversion-progress/)
 - [Tối ưu hóa ảnh Java với Aspose.Imaging: Tải, Thay đổi kích thước, Bộ nhớ đệm, Lưu](/imaging/java/compression-optimization/efficient-image-handling-java-aspose-imaging/)
 - [Aspose.Imaging cho Java: Các kỹ thuật xử lý ảnh nâng cao](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

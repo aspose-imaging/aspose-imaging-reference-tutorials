@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이미지 향상 마스터하기: Aspose.Imaging Java를 사용하여 이미지 히스토그램 로드 및 정규화
 
 ## 소개
@@ -187,11 +182,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **지원하다**: [포럼에 가입하세요](https://forum.aspose.com/c/imaging/14)
 
 이 가이드라인을 따르면 Aspose.Imaging Java의 히스토그램 정규화 기능을 활용하여 이미지를 더욱 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

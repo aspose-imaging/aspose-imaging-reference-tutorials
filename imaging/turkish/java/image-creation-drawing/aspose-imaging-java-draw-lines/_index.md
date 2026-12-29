@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose ile Çarpıcı Görüntüler Oluşturma.Imaging Java: Çizgi Çizmeye İlişkin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -237,11 +232,3 @@ Bu eğitim boyunca, Aspose.Imaging for Java kullanarak bitmap seçeneklerini nas
 - [Aspose Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kaynaklardan yararlanarak projelerinizde Aspose.Imaging for Java'nın anlaşılmasını ve kullanımını geliştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

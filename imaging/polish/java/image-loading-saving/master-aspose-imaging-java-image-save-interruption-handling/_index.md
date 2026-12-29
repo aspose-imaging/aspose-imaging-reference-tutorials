@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie operacji zapisywania obrazu z obsługą przerwań przy użyciu Aspose.Imaging Java
 
 ## Wstęp
@@ -240,11 +235,3 @@ Dzięki temu samouczkowi nauczyłeś się implementować Aspose.Imaging Java do 
 - **Zakup i licencje:** Aby zakupić lub uzyskać licencje próbne, odwiedź stronę [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 
 Ten kompleksowy przewodnik wyposaża Cię w wiedzę, aby skutecznie wdrożyć obsługę przerwań w zadaniach przetwarzania obrazu przy użyciu Aspose.Imaging Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

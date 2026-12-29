@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách làm lệch hình ảnh bằng Aspose.Imaging trong Java
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ A: Sau khi mua hoặc nhận được giấy phép tạm thời, hãy cấu hìn
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/imaging/14)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn triển khai các tính năng deskewing hiệu quả trong các ứng dụng Java của mình bằng Aspose.Imaging. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

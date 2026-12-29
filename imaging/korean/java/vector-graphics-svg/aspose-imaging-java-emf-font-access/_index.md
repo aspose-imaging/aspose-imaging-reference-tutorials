@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java 마스터링: 메타파일 로드 및 글꼴 데이터 액세스
 
 ## 소개
@@ -240,11 +235,3 @@ A5: Aspose.Imaging 작업은 본질적으로 스레드로부터 안전하지 않
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 지금 당장 Aspose.Imaging for Java로 여정을 시작하고 애플리케이션에서 이미지 처리의 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,12 +16,6 @@ url: /hu/java/document-conversion-and-processing/image-expansion-or-cropping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vágjunk le képet téglalapra az Aspose.Imaging for Java segítségével
 
 A mai gyorsan változó digitális világban a **hogyan vágjunk le képet** gyors és megbízható módjának ismerete alapvető követelmény minden Java‑alapú képfeldolgozási munkafolyamat számára. Akár felhasználók által feltöltött fényképeket vágunk le egy webszolgáltatás számára, konzisztens bélyegképeket generálunk egy e‑kereskedelmi katalógushoz, vagy marketingkampányhoz készítünk anyagokat, az Aspose.Imaging for Java tiszta, nagy teljesítményű API‑t biztosít a feladat elvégzéséhez. Ebben az útmutatóban végigvezetünk egy téglalap kivágásán egy képből és a kép vászonának kibővítésén—tökéletes mindazok számára, akik szeretnék elsajátítani a Java képfeldolgozási technikákat.
@@ -137,11 +131,3 @@ Most már megtanulta, hogyan **vágjunk le képet** egy téglalapra, és akár *
 **Legutóbb frissítve:** 2026-05-03  
 **Tesztelve ezzel:** Aspose.Imaging for Java 24.11 (legújabb a megírás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

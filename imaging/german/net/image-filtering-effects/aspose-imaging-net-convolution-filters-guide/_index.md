@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren von Faltungsfiltern mit Aspose.Imaging .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -224,11 +219,3 @@ Mit dieser Anleitung können Sie Faltungsfilter mit Aspose.Imaging .NET effektiv
 - Experimentieren Sie mit verschiedenen Kerneln und Filterkombinationen, um ihre Auswirkungen auf Bilder zu sehen.
 - Integrieren Sie diese Filtertechniken in größere Projekte oder Anwendungen, bei denen eine Bildbearbeitung erforderlich ist.
 - Entdecken Sie die anderen Funktionen von Aspose.Imaging, wie z. B. Bildkonvertierung und Metadatenbearbeitung, um Ihr Toolkit weiter zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

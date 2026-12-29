@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 標題：掌握 Aspose.Imaging Java：載入並儲存 JPEG 縮圖
 
 ## 介紹
@@ -205,11 +200,3 @@ try (JpegImage image = (JpegImage) Image.load("YOUR_DOCUMENT_DIRECTORY/aspose-lo
 - 支持： [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 有了這些資源，您就可以在 Java 專案中充分利用 Aspose.Imaging。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

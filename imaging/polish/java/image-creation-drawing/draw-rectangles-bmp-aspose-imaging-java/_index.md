@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak rysować prostokąty w plikach BMP za pomocą Aspose.Imaging dla Java
 
 ## Wstęp
@@ -185,11 +180,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie używać Aspose.Imag
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Teraz, gdy dysponujesz już wszystkimi narzędziami i wiedzą, możesz zacząć eksperymentować z Aspose.Imaging for Java, aby uwolnić swoją kreatywność w zakresie przetwarzania obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

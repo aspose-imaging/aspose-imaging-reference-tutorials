@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να σχεδιάσετε ελλείψεις σε εικόνες χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ using (FileStream stream = new FileStream("YOUR_OUTPUT_DIRECTORY\DrawingEllipse_
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/imaging/14)
 
 Δοκιμάστε να εφαρμόσετε αυτές τις τεχνικές στο επόμενο έργο σας και δείτε πώς το Aspose.Imaging για .NET μπορεί να βελτιώσει τις δυνατότητες επεξεργασίας εικόνας σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

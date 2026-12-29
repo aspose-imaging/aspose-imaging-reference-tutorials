@@ -9,12 +9,6 @@ url: /tr/java/image-processing-and-enhancement/bradleys-adaptive-threshold-binar
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java ile Görüntüyü İkili Hale Getirme
 
 Görseller, web sitelerinde, belgelerde ya da çeşitli uygulamaların bir parçası olarak dijital dünyada hayati bir rol oynar. **Görüntüyü nasıl ikili hale getirebileceğinizi** merak ediyorsanız, özellikle DICOM gibi tıbbi formatlar için, doğru yerdesiniz. Görüntü ikilileştirme, bir resmi siyah‑beyaz temsile dönüştürerek basitleştirir; bu, sonraki analiz, OCR veya depolama optimizasyonu için idealdir. Bu öğreticide, Aspose.Imaging for Java’nın Bradley Adaptif Eşik İkilileştirme yöntemini kullanarak tüm süreci adım adım inceleyeceğiz.
@@ -129,11 +123,3 @@ Daha derin görüntü manipülasyonu konuları için resmi dokümantasyona göz 
 **Son Güncelleme:** 2026-01-09  
 **Test Edilen Versiyon:** Aspose.Imaging for Java 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

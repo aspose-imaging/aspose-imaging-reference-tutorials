@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подробное руководство: конвертация SVG в PNG и улучшение изображений с помощью Aspose.Imaging для .NET
 
 ## Введение
@@ -194,11 +189,3 @@ public static void DrawOnRasterizedImageAndSaveAsSvg()
 ## Заключение
 
 Теперь вы освоили преобразование файлов SVG в высококачественные PNG с помощью Aspose.Imaging для .NET. С этими навыками вы можете улучшать изображения с помощью пользовательской графики и применять их в различных реальных сценариях. Продолжайте изучать функции библиотеки, чтобы еще больше расширить свои возможности обработки изображений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

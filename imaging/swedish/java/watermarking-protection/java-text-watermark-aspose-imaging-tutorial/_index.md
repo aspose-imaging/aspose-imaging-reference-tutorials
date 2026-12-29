@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa ett effektivt textvattenmärke i Java med hjälp av Aspose.Imaging
 
 ## Introduktion
@@ -246,11 +241,3 @@ Genom hela den här guiden har vi gått igenom hur man effektivt laddar en bild,
 - **Gratis provperiod**Börja med en gratis provperiod för att testa funktioner utan begränsningar.
 - **Tillfällig licens**Skaffa en tillfällig licens för fullständig åtkomst under utvärderingsperioden.
 - **Stöd**Gå med i gemenskapen och sök hjälp på [Aspose-forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

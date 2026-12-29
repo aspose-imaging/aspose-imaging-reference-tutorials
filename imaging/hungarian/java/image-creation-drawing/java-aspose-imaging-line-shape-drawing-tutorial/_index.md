@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg vonal- és alakzatrajzolást Java-ban az Aspose.Imaging segítségével?
 
 ## Bevezetés
@@ -244,11 +239,3 @@ Megtanultad, hogyan használhatod az Aspose.Imaging könyvtárat vonalak, alakza
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Most, hogy átfogó útmutatót kaptál a rajzolási funkciók Aspose.Imaging for Java segítségével történő megvalósításához, kezdj el kísérletezni és integrálni ezeket a technikákat a projektjeidbe. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

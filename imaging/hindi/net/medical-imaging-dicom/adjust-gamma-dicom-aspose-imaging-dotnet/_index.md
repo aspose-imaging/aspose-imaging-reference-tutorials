@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET का उपयोग करके DICOM छवियों में गामा को कैसे समायोजित करें
 
 ## परिचय
@@ -141,11 +136,3 @@ image.Save(Path.Combine(dataDir, "output_image.bmp"), new BmpOptions());
 - **सहायता**: [Aspose.Imaging फ़ोरम](https://forum.aspose.com/c/imaging/14)
 
 कोडिंग का आनंद लें, और Aspose.Imaging के साथ अपनी DICOM छवियों को बेहतर बनाने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DICOM kép betöltése és elforgatása Aspose.Imaging for Java használatával
 
 Üdvözöljük ebben az átfogó útmutatóban a használatáról **Aspose.Imaging Java-hoz** DICOM képek hatékony betöltéséhez, elforgatásához és mentéséhez. Akár újonc az orvosi képalkotásban, akár meglévő projektjeit szeretné fejleszteni, ez az oktatóanyag felvértezi Önt a DICOM fájlok erőfeszítés nélküli kezeléséhez szükséges készségekkel.
@@ -187,11 +182,3 @@ V5: Ellenőrizd a kódodat szintaktikai hibák szempontjából, és győződj me
 - **Támogatás**Kérjen segítséget a [Aspose fórum](https://forum.aspose.com/c/imaging/14).
 
 Az útmutató követésével most már magabiztosan kezelheted a DICOM képek forgatását Java nyelven. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

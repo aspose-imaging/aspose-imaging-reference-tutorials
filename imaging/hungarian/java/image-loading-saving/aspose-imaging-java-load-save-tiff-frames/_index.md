@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java elsajátítása: TIFF keretek betöltése, másolása és mentése
 
 ## Bevezetés
@@ -212,11 +207,3 @@ Ebben az oktatóanyagban a TIFF képkockák Aspose.Imaging for Java használatá
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval a funkciók tesztelését a következő címen: [Aspose weboldala](https://releases.aspose.com/imaging/java/)
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes engedélyt hosszabbított értékelésre a következőtől: [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

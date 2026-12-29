@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مسارات الرسومات ومعالجتها من صور TIFF باستخدام Aspose.Imaging .NET
 
 ## مقدمة
@@ -179,11 +174,3 @@ image.Save(Path.Combine(outputDir, "BottleWithRectanglePath.tif"));
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 ابدأ رحلتك مع Aspose.Imaging لـ .NET اليوم، واكتشف إمكانيات جديدة في معالجة الصور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

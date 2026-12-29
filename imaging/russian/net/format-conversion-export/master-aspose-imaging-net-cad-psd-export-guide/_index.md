@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET: Руководство по конвертации CAD в PSD
 
 ## Введение
@@ -176,11 +171,3 @@ if (File.Exists(outputFilePath))
 - **Покупка и бесплатная пробная версия**Получите доступ к пробным версиям или приобретите лицензию через [Покупка Aspose](https://purchase.aspose.com/buy) и [Бесплатные пробные версии](https://releases.aspose.com/imaging/net/).
 - **Временная лицензия**: Запросите временную лицензию у [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Получите помощь по [Форум Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

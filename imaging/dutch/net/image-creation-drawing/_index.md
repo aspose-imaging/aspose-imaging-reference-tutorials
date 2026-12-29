@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zelfstudies voor het maken en tekenen van afbeeldingen met Aspose.Imaging voor .NET
 
 Onze tutorials over het maken en tekenen van afbeeldingen bieden uitgebreide begeleiding bij het programmatisch genereren van afbeeldingen en grafieken in .NET. Volg deze stapsgewijze handleidingen om te leren hoe u afbeeldingen vanaf nul kunt maken, basisvormen kunt tekenen, geavanceerde grafische bewerkingen kunt implementeren en met tekenoppervlakken kunt werken. Deze praktische tutorials bevatten complete codevoorbeelden voor het maken van afbeeldingen, waarmee u robuuste mogelijkheden voor het genereren van afbeeldingen in uw .NET-applicaties kunt bouwen.
@@ -63,11 +58,3 @@ Leer hoe u Windows Metafile (WMF)-afbeeldingen kunt maken en bewerken met Aspose
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

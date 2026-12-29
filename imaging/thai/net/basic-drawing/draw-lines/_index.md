@@ -9,12 +9,6 @@ url: /th/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการวาดเส้นใน Aspose.Imaging สำหรับ .NET
 
 หากคุณกำลังมองหา **create image aspose.imaging** และต้องการเพิ่มเส้นที่สวยงามและแม่นยำในแอปพลิเคชัน .NET ของคุณ Aspose.Imaging สำหรับ .NET เป็นเครื่องมือที่ทรงพลังที่ช่วยให้คุณทำเช่นนั้นได้ ในบทแนะนำนี้ เราจะพาคุณผ่านกระบวนการวาดเส้นโดยใช้ Aspose.Imaging สำหรับ .NET คู่มือแบบขั้นตอนนี้จะครอบคลุมทุกอย่างตั้งแต่การตั้งค่า namespace ที่จำเป็นจนถึงการสร้างภาพที่สวยงามด้วยเส้น
@@ -147,14 +141,6 @@ A: มี, คุณสามารถทดลอง Aspose.Imaging สำห�
 การวาดเส้นด้วย Aspose.Imaging สำหรับ .NET เป็นกระบวนการที่ง่ายตามที่แสดงในคู่มือแบบขั้นตอนนี้. ด้วยการทำตามขั้นตอนเหล่านี้, คุณสามารถ **create image aspose.imaging** อ็อบเจ็กต์, วาดเส้นที่แม่นยำ, และปรับแต่งให้ตรงตามความต้องการของคุณ.
 
 หากคุณมีคำถามหรือพบอุปสรรคใด ๆ, คุณสามารถขอความช่วยเหลือได้ที่ [Aspose.Imaging forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

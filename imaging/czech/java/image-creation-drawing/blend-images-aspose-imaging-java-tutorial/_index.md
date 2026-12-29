@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak prolínat obrázky pomocí Aspose.Imaging v Javě: Kompletní tutoriál
 
 ## Zavedení
@@ -213,11 +208,3 @@ A: Ujistěte se, že vaše překryvné obrázky a obrázky na pozadí mají vyso
 - **Fórum podpory**: [Podpora zobrazování Aspose](https://forum.aspose.com/c/imaging/14)
 
 S tímto průvodcem jste dobře vybaveni k zahájení prolínání obrázků pomocí Aspose.Imaging pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

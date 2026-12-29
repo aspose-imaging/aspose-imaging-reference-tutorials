@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regulacja kontrastu obrazu DICOM za pomocą Aspose.Imaging dla .NET
 
 W świecie obrazowania medycznego precyzyjna kontrola jakości obrazu jest najważniejsza. Aspose.Imaging for .NET zapewnia potężne rozwiązanie do łatwej manipulacji obrazami DICOM. W tym samouczku krok po kroku przeprowadzimy Cię przez proces dostosowywania kontrastu obrazu DICOM przy użyciu Aspose.Imaging for .NET. Ten samouczek jest przeznaczony dla osób, które chcą zwiększyć widoczność obrazów medycznych w celach diagnostycznych lub badawczych. 
@@ -120,11 +114,3 @@ A4: Tak, Aspose.Imaging dla platformy .NET oferuje szeroką gamę funkcji do obr
 ### P5: Czy mogę używać Aspose.Imaging dla .NET do przetwarzania obrazów w celach niemedycznych?
 
 A5: Oczywiście! Aspose.Imaging jest wszechstronny w przetwarzaniu obrazów medycznych, ale można go również używać do ogólnych zadań związanych z manipulacją obrazami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

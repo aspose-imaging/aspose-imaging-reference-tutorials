@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحسين الصورة: تحميل وتطبيع الهيستوغرام للصورة باستخدام Aspose.Imaging Java
 
 ## مقدمة
@@ -187,11 +182,3 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 - **يدعم**: [انضم إلى المنتدى](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذه الإرشادات، ستكون جاهزًا لتحسين صورك باستخدام ميزات تطبيع الهيستوغرام في Aspose.Imaging Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

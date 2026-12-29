@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 TIFF 이미지를 로드하고 저장하는 방법
 
 ## 소개
@@ -174,11 +169,3 @@ JPEG RGB 압축을 사용하여 TIFF 이미지를 로드하고 저장하는 것�
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 튜토리얼은 Java 애플리케이션에서 TIFF 이미지 처리를 효율적으로 구현하는 방법을 알려드립니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

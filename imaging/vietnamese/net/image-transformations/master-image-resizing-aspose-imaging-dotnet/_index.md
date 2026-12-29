@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc thay đổi kích thước hình ảnh trong .NET với Aspose.Imaging: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -151,11 +146,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 - **Ủng hộ**: https://forum.aspose.com/c/imaging/14
 
 Hãy bắt đầu hành trình làm chủ xử lý hình ảnh với Aspose.Imaging ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

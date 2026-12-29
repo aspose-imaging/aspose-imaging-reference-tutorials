@@ -76,10 +76,6 @@ url: /pt/java/advanced-drawing-graphics/mastering-text-rendering-aspose-imaging-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar texto com fontes em Java usando Aspose.Imaging
 
 ## Introdução
@@ -305,12 +301,3 @@ Neste **java image processing tutorial** você aprendeu como **criar gráficos v
 - [Dominar fontes e texto EMF em Java com Aspose.Imaging](/imaging/java/vector-graphics-svg/aspose-imaging-java-emf-fonts-text-guide/)
 - [Tutoriais de gráficos vetoriais Java e processamento SVG para Aspose.Imaging](/imaging/java/vector-graphics-svg/)
 - [Tutorial de processamento de imagem Java - Exportação de imagem multithread com Aspose.Imaging para Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

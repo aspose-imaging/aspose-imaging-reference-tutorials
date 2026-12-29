@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa fantastiska BMP-bilder med Aspose.Imaging Java: Rita och spara linjer
 
 ## Introduktion
@@ -214,11 +209,3 @@ Nästa steg inkluderar att utforska mer avancerade funktioner som att hantera ol
 - [Supportforum](https://forum.aspose.com/c/imaging/14)
 
 Genom att följa den här guiden är du väl rustad för att integrera Aspose.Imaging i dina Java-projekt för robusta bildmanipuleringsfunktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

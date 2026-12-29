@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk raszteres képet SVG-re az Aspose.Imaging for .NET programban?
-
 
 A .NET programozás világában az Aspose.Imaging megbízható és sokoldalú könyvtárként működik a képekkel kapcsolatos különféle feladatok kezelésében. Az egyik lenyűgöző képessége, hogy raszteres képet rajzolhat SVG-vászonra. Ebben a lépésről lépésre bemutatjuk, hogyan rajzolhat raszteres képet SVG-re az Aspose.Imaging for .NET használatával.
 
@@ -106,14 +99,3 @@ További információkért és részletes dokumentációért látogassa meg a [A
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Imaging for .NET-hez?
    Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

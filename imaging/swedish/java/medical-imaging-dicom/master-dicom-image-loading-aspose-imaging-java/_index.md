@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra DICOM-bildinläsning med Aspose.Imaging Java: En omfattande handledning
 
 ## Introduktion
@@ -171,11 +166,3 @@ A5: Du kan söka hjälp från [Aspose Bildforum](https://forum.aspose.com/c/imag
 - **Ansökan om tillfällig licens:** Ansök om en tillfällig licens för att utvärdera alla funktioner på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här guiden bör du vara väl rustad för att hantera DICOM-bilder i dina Java-applikationer med Aspose.Imaging. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

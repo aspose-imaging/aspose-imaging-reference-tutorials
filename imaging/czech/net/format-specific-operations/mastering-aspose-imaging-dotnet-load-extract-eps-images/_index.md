@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Imaging pro .NET: Načítání a extrakce obrázků EPS
 
 ## Zavedení
@@ -208,11 +203,3 @@ Jste připraveni posunout se na další úroveň? Vyzkoušejte implementovat tot
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 S touto příručkou jste dobře vybaveni k využití Aspose.Imaging pro efektivní správu souborů EPS ve vašich .NET aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

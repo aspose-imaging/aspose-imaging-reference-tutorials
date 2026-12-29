@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja ładowania i transformacji obrazów przy użyciu Aspose.Imaging .NET w celu wydajnego przetwarzania multimediów
 
 ## Wstęp
@@ -183,11 +178,3 @@ A5: Zainstaluj bibliotekę za pomocą NuGet lub Menedżera pakietów i wykonaj k
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij przygodę ze zdobywaniem mistrzostwa w przetwarzaniu obrazu dzięki Aspose.Imaging for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

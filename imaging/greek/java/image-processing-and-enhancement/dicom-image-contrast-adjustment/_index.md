@@ -10,12 +10,6 @@ url: /el/java/image-processing-and-enhancement/dicom-image-contrast-adjustment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσαρμόσετε την αντίθεση σε εικόνες DICOM με το Aspose.Imaging για Java
 
 Στη σύγχρονη ιατρική απεικόνιση, **πώς να προσαρμόσετε την αντίθεση** μπορεί να κάνει τη διαφορά μεταξύ μιας σαφούς διάγνωσης και μιας χαμένης λεπτομέρειας. Αυτό το tutorial σας οδηγεί βήμα‑βήμα στην προσαρμογή της αντίθεσης σε αρχεία DICOM χρησιμοποιώντας το Aspose.Imaging για Java και δείχνει πώς να μετατρέψετε αυτές τις εικόνες DICOM σε BMP για εύκολη προβολή ή περαιτέρω επεξεργασία. Στο τέλος, θα έχετε ένα έτοιμο κομμάτι κώδικα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο Java.
@@ -132,11 +126,3 @@ image.save(outputFile, new BmpOptions());
 **Τελευταία ενημέρωση:** 2026-01-12  
 **Δοκιμή με:** Aspose.Imaging για Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용하여 이미지 로드 및 회전 구현: 개발자 가이드
 
 ## 소개
@@ -196,11 +191,3 @@ Aspose.Imaging 성능을 최적화하는 것은 특히 대량의 이미지를 �
 - **지원하다:** 커뮤니티에 가입하여 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 가이드를 따르면 Aspose.Imaging을 Java 프로젝트에 효과적으로 통합하여 이미지 로딩 및 회전을 손쉽게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

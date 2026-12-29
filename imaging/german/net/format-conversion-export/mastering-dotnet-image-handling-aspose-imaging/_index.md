@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildverarbeitung in .NET mit Aspose.Imaging meistern: Anleitung zum Laden und Speichern
 
 ## Einführung
@@ -173,11 +168,3 @@ In diesem Tutorial haben Sie die Grundlagen des Ladens und Speicherns von Bilder
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Wenn Sie dieser Anleitung folgen, sind Sie nun in der Lage, die .NET-Bildverarbeitung mit Aspose.Imaging für .NET sicher durchzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

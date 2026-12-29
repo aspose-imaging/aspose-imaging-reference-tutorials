@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET में DICOM इमेज पर निश्चित सीमा के साथ बाइनरीकरण
 
 क्या आप Aspose.Imaging for .NET का उपयोग करके डिजिटल इमेज प्रोसेसिंग की दुनिया में उतरने के लिए तैयार हैं? इस चरण-दर-चरण ट्यूटोरियल में, हम DICOM इमेज पर एक निश्चित सीमा के साथ बाइनरीकरण करने का तरीका जानेंगे। बाइनरीकरण एक मौलिक इमेज प्रोसेसिंग तकनीक है जो ग्रेस्केल इमेज को बाइनरी इमेज में परिवर्तित करती है, जिससे यह मेडिकल इमेजिंग से लेकर दस्तावेज़ विश्लेषण तक विभिन्न अनुप्रयोगों के लिए एक आवश्यक उपकरण बन जाता है।
@@ -114,12 +108,3 @@ DICOM का मतलब है डिजिटल इमेजिंग और
 ### प्रश्न 5: क्या .NET के लिए Aspose.Imaging का परीक्षण संस्करण उपलब्ध है?
 
 हां, आप यहां से परीक्षण संस्करण डाउनलोड करके .NET के लिए Aspose.Imaging आज़मा सकते हैं। [यहाँ](https://releases.aspose.com/)यह आपको खरीदारी करने से पहले इसकी विशेषताओं और कार्यात्मकताओं का पता लगाने की अनुमति देता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

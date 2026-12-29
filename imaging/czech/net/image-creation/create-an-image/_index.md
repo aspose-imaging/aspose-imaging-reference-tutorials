@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření obrázků pomocí Aspose.Imaging pro .NET
 
 V dnešní digitální době je vytváření a manipulace s obrázky běžným požadavkem pro různé aplikace. Aspose.Imaging for .NET je výkonný nástroj, který vám s tímto úkolem pomůže bez problémů. V tomto tutoriálu vás provedeme procesem vytváření obrázku pomocí Aspose.Imaging for .NET. Než se ponoříme do jednotlivých kroků, ujistěte se, že máte splněny všechny předpoklady.
@@ -32,7 +26,6 @@ Nyní, když máte připravené předpoklady, pojďme k krokům pro vytvoření 
 ## Importovat jmenné prostory
 
 Nejprve je potřeba importovat potřebné jmenné prostory pro práci s Aspose.Imaging. Přidejte následující jmenné prostory na začátek souboru C#:
-
 
 ```csharp
 using Aspose.Imaging;
@@ -108,11 +101,3 @@ A4: Ano, můžete si stáhnout bezplatnou zkušební verzi [zde](https://release
 ### Q5: Jaké možnosti podpory jsou k dispozici pro Aspose.Imaging pro .NET?
 
 A5: Podporu a odpovědi na své otázky můžete získat na fóru komunity Aspose. [zde](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

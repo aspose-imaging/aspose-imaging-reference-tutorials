@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET を使用して WMF をリサイズし、PNG に変換する方法: 完全ガイド
 
 ## 導入
@@ -165,11 +160,3 @@ Aspose.Imaging を使いこなすには、高度な編集機能やフォーマ�
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET を使用して画像処理の旅に乗り出し、グラフィックス処理の無限の可能性を探求しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

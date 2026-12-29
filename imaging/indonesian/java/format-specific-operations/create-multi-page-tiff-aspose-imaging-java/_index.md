@@ -78,10 +78,6 @@ url: /id/java/format-specific-operations/create-multi-page-tiff-aspose-imaging-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat TIFF multi‑halaman dengan Aspose.Imaging untuk Java
 
 ## Pendahuluan
@@ -281,10 +277,3 @@ try (Image multipageImage = Image.create(images.toArray(new Image[0]), true)) {
 - [Buat TIFF Multi‑Halaman dengan Kompresi CCITTFAX3 di Java menggunakan Aspose.Imaging](/imaging/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compression-aspose-imaging/)
 - [Pisahkan Frame TIFF Multi‑Halaman dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Konversi TIFF Multi‑Halaman ke BMP Menggunakan Aspose.Imaging untuk Java](/imaging/java/document-conversion-and-processing/extract-tiff-frames-to-bmp-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /sv/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fullständig Java-bildbehandlingsguide med Aspose.Imaging
 
 ## Transformera dina Java-applikationer med professionell bildbehandling
@@ -150,42 +146,42 @@ Aspose.Imaging innehåller färdiga filter som Gaussian blur, Wiener‑filtrerin
 Vår noggrant strukturerade lärandeväg tar dig från grundläggande koncept till avancerade företagsimplementationer:
 
 ### Grundläggande & installation
-- [Komma igång]({{< relref "getting-started/_index.md" >}}) - Snabb installation, licensinställning och ditt första bildbehandlingsprogram  
-- [Bildladdning & sparande]({{< relref "image-loading-saving/_index.md" >}}) - Behärska effektiv filhantering, strömbehandling och minnesoptimeringstekniker  
+- [Komma igång](getting-started/) - Snabb installation, licensinställning och ditt första bildbehandlingsprogram
+- [Bildladdning & sparande](image-loading-saving/) - Behärska effektiv filhantering, strömbehandling och minnesoptimeringstekniker
 
 ### Grundläggande bildoperationer
-- [Bildskapande & ritning]({{< relref "image-creation-drawing/_index.md" >}}) - Generera bilder programatiskt med avancerade grafikoperationer och anpassade ritverktyg  
-- [Bildtransformationer]({{< relref "image-transformations/_index.md" >}}) - Implementera exakt skalning, rotation, beskärning och perspektivkorrektioner  
-- [Färg‑ & ljusstyrkejusteringar]({{< relref "color-brightness-adjustments/_index.md" >}}) - Professionell färghantering, histogramutjämning och automatisk förbättring  
+- [Bildskapande & ritning](image-creation-drawing/) - Generera bilder programatiskt med avancerade grafikoperationer och anpassade ritverktyg
+- [Bildtransformationer](image-transformations/) - Implementera exakt skalning, rotation, beskärning och perspektivkorrektioner
+- [Färg‑ & ljusstyrkejusteringar](color-brightness-adjustments/) - Professionell färghantering, histogramutjämning och automatisk förbättring
 
 ### Avancerade bearbetningstekniker
-- [Bildfiltrering & effekter]({{< relref "image-filtering-effects/_index.md" >}}) - Applicera sofistikerade filter inklusive Gaussian blur, Wiener‑filtrering, kantdetektering och egna konvolutionskärnor  
-- [Bildmaskering & transparens]({{< relref "image-masking-transparency/_index.md" >}}) - Avancerade urvalsverktyg, alfa‑kanalmanipulation och komplexa sammansättningsoperationer  
-- [Komprimering & optimering]({{< relref "compression-optimization/_index.md" >}}) - Intelligenta komprimeringsalgoritmer som balanserar filstorlek och kvalitet för optimal prestanda  
+- [Bildfiltrering & effekter](image-filtering-effects/) - Applicera sofistikerade filter inklusive Gaussian blur, Wiener‑filtrering, kantdetektering och egna konvolutionskärnor
+- [Bildmaskering & transparens](image-masking-transparency/) - Avancerade urvalsverktyg, alfa‑kanalmanipulation och komplexa sammansättningsoperationer
+- [Komprimering & optimering](compression-optimization/) - Intelligenta komprimeringsalgoritmer som balanserar filstorlek och kvalitet för optimal prestanda
 
 ### Specialiserade tillämpningar
-- [Medicinsk bildbehandling (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - Vårdgodkänd DICOM‑behandling med taggmanipulation och standardefterlevnad  
-- [Vektorgrafik & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - Skalbar vektorbehandling, SVG‑optimering och vektor‑till‑raster‑konvertering  
-- [Animation & fler‑ramsbilder]({{< relref "animation-multi-frame-images/_index.md" >}}) - Skapande av GIF‑animation, TIFF‑rammanipulation och dynamisk innehållsgenerering  
+- [Medicinsk bildbehandling (DICOM)](medical-imaging-dicom/) - Vårdgodkänd DICOM‑behandling med taggmanipulation och standardefterlevnad
+- [Vektorgrafik & SVG](vector-graphics-svg/) - Skalbar vektorbehandling, SVG‑optimering och vektor‑till‑raster‑konvertering
+- [Animation & fler‑ramsbilder](animation-multi-frame-images/) - Skapande av GIF‑animation, TIFF‑rammanipulation och dynamisk innehållsgenerering
 
 ### Format‑specifik expertis
-- [Format‑specifika operationer]({{< relref "format-specific-operations/_index.md" >}}) - Optimerad hantering för JPEG, PNG, TIFF och andra format med format‑specifika funktioner  
-- [Formatkonvertering & export]({{< relref "format-conversion-export/_index.md" >}}) - Sömlös kors‑formatkonvertering med bevarande av metadata och kvalitetsoptimering  
-- [Metadata & EXIF‑operationer]({{< relref "metadata-exif-operations/_index.md" >}}) - Fullständig metadatahantering för digitala tillgångsarbetsflöden  
+- [Format‑specifika operationer](format-specific-operations/) - Optimerad hantering för JPEG, PNG, TIFF och andra format med format‑specifika funktioner
+- [Formatkonvertering & export](format-conversion-export/) - Sömlös kors‑formatkonvertering med bevarande av metadata och kvalitetsoptimering
+- [Metadata & EXIF‑operationer](metadata-exif-operations/) - Fullständig metadatahantering för digitala tillgångsarbetsflöden
 
 ### Företagslösningar
-- [Batch‑behandling & flertrådad]({{< relref "batch-processing-multi-threading/_index.md" >}}) - Högvolymbehandlingsarbetsflöden med parallell exekvering och framstegsövervakning  
-- [Minneshantering & prestanda]({{< relref "memory-management-performance/_index.md" >}}) - JVM‑optimeringsstrategier för storskaliga bildbehandlingsapplikationer  
-- [Vattenmärkning & skydd]({{< relref "watermarking-protection/_index.md" >}}) - Digital rättighetshantering, upphovsrättsskydd och varumärkessäkerhetsimplementering  
+- [Batch‑behandling & flertrådad](batch-processing-multi-threading/) - Högvolymbehandlingsarbetsflöden med parallell exekvering och framstegsövervakning
+- [Minneshantering & prestanda](memory-management-performance/) - JVM‑optimeringsstrategier för storskaliga bildbehandlingsapplikationer
+- [Vattenmärkning & skydd](watermarking-protection/) - Digital rättighetshantering, upphovsrättsskydd och varumärkessäkerhetsimplementering
 
 ### Avancerad utveckling
-- [Avancerad ritning & grafik]({{< relref "advanced-drawing-graphics/_index.md" >}}) - Komplext grafikprogrammering, anpassade former och sofistikerade renderingsmetoder  
-- [Bildkonvertering och optimering]({{< relref "image-conversion-and-optimization/_index.md" >}}) - Intelligent formatkonvertering med automatiserade optimeringsstrategier  
-- [Bildbehandling och förbättring]({{< relref "image-processing-and-enhancement/_index.md" >}}) - Algoritmer för kvalitetsförbättring, brusreducering och återställningstekniker  
+- [Avancerad ritning & grafik](advanced-drawing-graphics/) - Komplext grafikprogrammering, anpassade former och sofistikerade renderingsmetoder
+- [Bildkonvertering och optimering](image-conversion-and-optimization/) - Intelligent formatkonvertering med automatiserade optimeringsstrategier
+- [Bildbehandling och förbättring](image-processing-and-enhancement/) - Algoritmer för kvalitetsförbättring, brusreducering och återställningstekniker
 
 ### Integration & arbetsflöden
-- [Dokumentkonvertering och bearbetning]({{< relref "document-conversion-and-processing/_index.md" >}}) - Dokumentavbildningsarbetsflöden för företagsinnehållshantering  
-- [Metafil och vektorbildshantering]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - Avancerat stöd för vektorformat inklusive WMF, EMF och anpassad metafilbehandling  
+- [Dokumentkonvertering och bearbetning](document-conversion-and-processing/) - Dokumentavbildningsarbetsflöden för företagsinnehållshantering
+- [Metafil och vektorbildshantering](metafile-and-vector-image-handling/) - Avancerat stöd för vektorformat inklusive WMF, EMF och anpassad metafilbehandling
 
 ## Verkliga tillämpningar & användningsfall
 
@@ -232,11 +228,3 @@ A: En gratis utvärderingslicens räcker för utveckling; en kommersiell licens 
 - [Ändra storlek på JPG & skapa TIFF med Aspose.Imaging Java: Komplett guide](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [Effektiv bildmanipulation i Java med Aspose.Imaging: En komplett guide](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [Java bildbehandlingshandledning: JPEG till PNG med Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

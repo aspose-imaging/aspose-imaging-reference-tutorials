@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки изображений PNG в .NET с помощью Aspose.Imaging
 
 ## Введение
@@ -204,11 +199,3 @@ namespace CSharp.ModifyingAndConvertingImages.PNG
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Не стесняйтесь изучать эти ресурсы и обращайтесь за поддержкой, если у вас есть какие-либо вопросы. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Motion Wiener szűrő implementálása Aspose.Imaging segítségével Java-ban
 
 ## Bevezetés
@@ -180,11 +175,3 @@ V: Ellenőrizze a [Aspose.Imaging dokumentáció](https://reference.aspose.com/i
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ez az átfogó útmutató segít hatékonyan alkalmazni a Motion Wiener szűrőt, és javítani Java-alapú képfeldolgozási projektjeidet az Aspose.Imaging segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

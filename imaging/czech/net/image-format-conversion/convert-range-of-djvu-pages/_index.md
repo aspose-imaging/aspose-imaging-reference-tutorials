@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod rozsahu stránek DJVU v Aspose.Imaging pro .NET
-
 
 Pokud chcete převést řadu stránek DJVU do jiného formátu, Aspose.Imaging pro .NET je pro tento úkol perfektním nástrojem. V tomto podrobném návodu vám ukážeme, jak tento úkol efektivně provést. Ať už jste zkušený vývojář nebo nováček ve světě Aspose.Imaging, celý proces vám rozebereme. 
 
@@ -113,11 +106,3 @@ Aspose.Imaging pro .NET podporuje širokou škálu obrazových formátů, včetn
 ### Q5: Mohu použít Aspose.Imaging pro dávkové zpracování obrázků?
 
 Ano, Aspose.Imaging pro .NET poskytuje výkonné funkce pro dávkové zpracování obrázků, díky čemuž je vhodný pro různé automatizační úlohy a úlohy manipulace s obrázky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dostosować współczynnik gamma w obrazach DICOM za pomocą Aspose.Imaging .NET
 
 ## Wstęp
@@ -141,11 +136,3 @@ Aby jeszcze bardziej poszerzyć swoją wiedzę, zapoznaj się z innymi funkcjami
 - **Wsparcie**: [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Miłego kodowania i ciesz się ulepszaniem obrazów DICOM dzięki Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

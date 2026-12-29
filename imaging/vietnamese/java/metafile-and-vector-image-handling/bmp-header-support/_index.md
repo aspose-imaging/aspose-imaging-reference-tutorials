@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ tiêu đề BMP với Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -107,11 +101,3 @@ A4: Aspose.Imaging hỗ trợ nhiều định dạng hình ảnh, bao gồm JPEG
 ### Câu hỏi 5: Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Imaging?
 
 A5: Bạn có thể nhận được giấy phép tạm thời cho mục đích thử nghiệm và phát triển từ [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod vektorového obrázku do rastrového v Aspose.Imaging pro .NET
-
 
 Hledáte způsob, jak snadno převést vektorové obrázky na rastrové ve vašich .NET aplikacích? Aspose.Imaging for .NET nabízí efektivní řešení pro tento úkol. V tomto podrobném návodu vás provedeme procesem kreslení vektorových obrázků do rastrových obrázků pomocí Aspose.Imaging for .NET. 
 
@@ -119,12 +112,3 @@ Pokud potřebujete dočasný řidičský průkaz, můžete si ho pořídit [zde]
 
 ### Kde mohu získat podporu pro Aspose.Imaging pro .NET?
 případě jakékoli podpory nebo dotazů můžete navštívit [Fórum Aspose.Imaging](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

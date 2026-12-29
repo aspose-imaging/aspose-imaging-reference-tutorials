@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést soubory ODG do PNG a PDF pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -213,12 +208,3 @@ Jste připraveni to vyzkoušet? Začněte stažením Aspose.Imaging a sledujte t
    - Zvažte dávkové zpracování souborů a optimalizaci využití paměti rychlým odstraněním objektů.
 3. **Mohu převést více souborů ODG najednou?**
    - Ano, můžete iterovat přes kolekci souborů ODG pro dávkové zpracování konverzí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

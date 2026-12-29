@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Görüntü İşlemede Ustalaşma: Aspose.Imaging ile EXIF Verilerini Kopyalama ve Değiştirme
 
 ## giriiş
@@ -208,11 +203,3 @@ Farklı EXIF alanlarını deneyin ve Aspose.Imaging tarafından sunulan daha gel
 - **Ücretsiz Deneme ve Geçici Lisans**: [Aspose ile Başlayın](https://releases.aspose.com/imaging/java/)
 
 Aspose.Imaging ile Java görüntü işleme konusunda ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

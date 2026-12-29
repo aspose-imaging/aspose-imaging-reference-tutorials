@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o aprimoramento de imagens: carregar e normalizar o histograma de uma imagem usando Aspose.Imaging Java
 
 ## Introdução
@@ -187,11 +182,3 @@ Tome uma atitude hoje mesmo e experimente essas técnicas em seus próprios proj
 - **Apoiar**: [Junte-se ao Fórum](https://forum.aspose.com/c/imaging/14)
 
 Seguindo essas diretrizes, você estará bem equipado para aprimorar suas imagens usando os recursos de normalização de histograma do Aspose.Imaging Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Imaging Java để Dithering hình ảnh và Đường dẫn có thể cấu hình
 
 ### Giới thiệu
@@ -206,11 +201,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy bắt đầu th
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Hãy bắt đầu khám phá những khả năng với Aspose.Imaging for Java ngay hôm nay và nâng cao các dự án xử lý hình ảnh của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

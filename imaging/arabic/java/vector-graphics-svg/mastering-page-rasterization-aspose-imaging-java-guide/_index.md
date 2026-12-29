@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # العنوان: إتقان تحويل الصفحات إلى صور نقطية باستخدام Aspose.Imaging Java: دليل شامل لصور المتجهات متعددة الصفحات
 
 ## مقدمة
@@ -213,11 +208,3 @@ class SinglePageRasterizationOptionsCreator {
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 مع هذا الدليل، ستكون جاهزًا تمامًا لاستخدام Aspose.Imaging Java بفعالية في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

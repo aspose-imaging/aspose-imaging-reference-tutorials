@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ छवियों में कस्टम फ़ॉन्ट्स को लागू करना
 ## परिचय
 Aspose.Imaging for .NET के साथ इमेज प्रोसेसिंग में कस्टम फ़ॉन्ट शामिल करके अपने .NET अनुप्रयोगों को बेहतर बनाएँ। यह ट्यूटोरियल रिच टेक्स्ट रेंडरिंग और पॉलिश्ड विज़ुअल आउटपुट प्राप्त करने के लिए कस्टम फ़ॉन्ट स्रोतों को कॉन्फ़िगर करने और उपयोग करने पर एक व्यापक गाइड प्रदान करता है।
@@ -151,11 +146,3 @@ Aspose.Imaging के साथ काम करते समय, इन सु�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET की शक्ति को अपनाएं और आज ही अपनी इमेज प्रोसेसिंग क्षमताओं को उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for .NET 調整 DICOM 映像伽瑪
 
 處理醫學影像時，通常需要精確的調整以提高其品質和清晰度。 Aspose.Imaging for .NET 是一個功能強大的函式庫，可讓您處理各種影像格式，包括 DICOM（醫學數位成像和通訊）。在本逐步指南中，我們將引導您完成使用 Aspose.Imaging for .NET 調整 DICOM 映像伽瑪值的過程。
@@ -106,11 +100,3 @@ A4：Aspose.Imaging for .NET 提供廣泛的功能，包括影像裁切、調整
 ### 問題5：如何獲得 Aspose.Imaging for .NET 的技術支援？
 
 A5：如需技術協助和社區支持，您可以訪問 [Aspose.Imaging 論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

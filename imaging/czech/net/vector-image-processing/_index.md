@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování vektorového obrazu
-
 
 ## Popusťte uzdu své kreativitě s vektorovým zpracováním obrázků
 
@@ -49,11 +42,3 @@ Naučte se, jak převádět vektorové obrázky na rastrové v .NET pomocí Aspo
 ## Závěr
 
 Aspose.Imaging pro .NET vám umožňuje převzít kontrolu nad zpracováním vektorových obrázků, takže je pro vaše projekty přístupné a efektivní. Ať už jste webový vývojář, grafický designér nebo někdo, kdo chce vylepšit své .NET aplikace, tyto tutoriály vám poskytnou cenný zdroj. Začněte svou cestu do světa zpracování vektorových obrázků a pozvedněte své kreativní schopnosti s Aspose.Imaging pro .NET ještě dnes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

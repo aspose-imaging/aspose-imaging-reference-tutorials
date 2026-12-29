@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledningar för medicinsk bildbehandling i Java och DICOM-behandling för Aspose.Imaging
 
 Våra handledningar för medicinsk bildbehandling visar hur du bearbetar DICOM-filer med Aspose.Imaging i Java. Dessa specialiserade guider går igenom justeringar av medicinska bilder, manipulering av DICOM-taggar, komprimeringstekniker och formatkonverteringar specifika för arbetsflöden för medicinsk bildbehandling. Varje handledning innehåller detaljerade Java-kodexempel för medicinska bildbehandlingsscenarier, vilket hjälper dig att bygga hälsovårdsapplikationer som effektivt kan bearbeta och hantera medicinska bilddata samtidigt som diagnostisk kvalitet bibehålls.
@@ -90,11 +85,3 @@ Lär dig hur du effektivt laddar, roterar och sparar DICOM-bilder med Aspose.Ima
 - [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

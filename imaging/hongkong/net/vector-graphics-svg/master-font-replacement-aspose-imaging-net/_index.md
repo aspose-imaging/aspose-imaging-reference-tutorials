@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for .NET 進行元文件中的主字體替換：綜合指南
 
 ## 介紹
@@ -200,11 +195,3 @@ A1：在 `Image.Load` 方法來優雅地管理發生的任何錯誤。
 
 **問題2：我可以使用「Comic Sans MS」以外的字體來替換缺少的字體嗎？**
 A2：是的，您可以透過修改以下方式將任何已安裝的字體設定為預設備用字體： `FontSettings。DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xử lý hình ảnh JPEG2000 trong .NET bằng Aspose.Imaging
 
 ## Giới thiệu
@@ -185,12 +180,3 @@ Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/imaging/net/)
 - **Tải xuống thư viện:** Truy cập phiên bản mới nhất tại [Aspose phát hành](https://releases.aspose.com/imaging/net/)
 - **Mua giấy phép:** Để sử dụng cho mục đích thương mại, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/product/aspose-imaging-for-net) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

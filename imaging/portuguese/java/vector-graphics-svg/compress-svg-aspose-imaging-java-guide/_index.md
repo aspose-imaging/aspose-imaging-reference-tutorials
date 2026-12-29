@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para compactar arquivos SVG usando Aspose.Imaging para Java
 
 ## Introdução
@@ -214,11 +209,3 @@ Neste tutorial, exploramos como carregar, configurar e salvar arquivos SVG compa
 - [Fórum de Suporte](https://forum.aspose.com/c/imaging/14)
 
 Ao utilizar esses recursos, você pode explorar ainda mais os recursos do Aspose.Imaging e aprimorar seus aplicativos Java com poderosas funcionalidades de processamento de imagens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

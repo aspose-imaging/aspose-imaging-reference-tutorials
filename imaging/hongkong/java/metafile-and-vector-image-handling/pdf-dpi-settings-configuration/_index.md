@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 將影像轉換為 PDF
 
 在當今的數位時代，處理和轉換影像的能力是一項寶貴的技能。無論您是在進行圖形設計專案、文件歸檔，還是僅僅需要將圖像轉換為更易於存取的格式，Aspose.Imaging for Java 都是一個強大的解決方案。在本逐步指南中，我們將探索如何使用 Aspose.Imaging for Java 將影像轉換為 PDF。
@@ -102,11 +96,3 @@ A4：Aspose.Imaging for Java 支援多種影像格式，包括 BMP、JPEG、PNG�
 ### Q5：轉換影像時我可以進一步自訂 PDF 設定嗎？
 
 A5：當然！您可以根據自己的需求修改 PDF 選項，例如調整壓縮率、設定元資料等等。有關詳細選項，請參閱文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

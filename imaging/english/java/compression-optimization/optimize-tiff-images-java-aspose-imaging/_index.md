@@ -12,11 +12,6 @@ keywords:
 - image processing optimization
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Resize TIFF Images Efficiently in Java with Aspose.Imaging
 
 ## Introduction
@@ -216,23 +211,8 @@ A: Visit the [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) for c
 
 With this guide, you’re ready to load, resize, and save TIFF images efficiently in Java while keeping memory usage under control. Happy coding!
 
-
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

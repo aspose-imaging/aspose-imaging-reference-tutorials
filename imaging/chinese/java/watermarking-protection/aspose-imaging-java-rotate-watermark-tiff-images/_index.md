@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握图像处理：使用 Aspose.Imaging Java 旋转和添加水印
 
 ## 介绍
@@ -261,11 +256,3 @@ A5：考虑以较小的块处理大图像，利用 Aspose.Imaging 的选项来�
 - **支持论坛：** [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14)
 
 我们希望本教程能帮助您掌握使用 Aspose.Imaging for Java 增强图像处理任务的技能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

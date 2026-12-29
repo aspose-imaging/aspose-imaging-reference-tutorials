@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vyrovnat obrazy pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -185,11 +180,3 @@ A: Po zakoupení nebo získání dočasné licence nakonfigurujte aplikaci tak, 
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Doufáme, že vám tento průvodce pomůže efektivně implementovat funkce pro vyrovnávání korekcí ve vašich aplikacích Java pomocí Aspose.Imaging. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

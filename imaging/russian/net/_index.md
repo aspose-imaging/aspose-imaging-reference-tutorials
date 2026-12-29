@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Полное руководство по обработке изображений .NET с помощью Aspose.Imaging
 
 ## Расширьте возможности своих приложений .NET с помощью профессиональной обработки изображений
@@ -196,11 +190,3 @@ Aspose.Imaging для .NET является лучшим выбором для �
 
 ### [Управление памятью и производительность](./memory-management-performance/)
 Создавайте высокопроизводительные приложения для обработки изображений с помощью Aspose.Imaging для .NET. Изучите эффективные методы управления памятью, оптимизации кэша и мониторинга производительности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

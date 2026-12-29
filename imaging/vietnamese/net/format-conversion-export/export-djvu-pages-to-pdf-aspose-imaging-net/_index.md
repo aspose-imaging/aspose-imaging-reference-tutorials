@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xuất các trang DjVu cụ thể sang PDF bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ A: Mặc dù Aspose.Imaging cung cấp nhiều tính năng mạnh mẽ, nhưng h
 A: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/imaging/net/) Và [Tải xuống trang](https://releases.aspose.com/imaging/net/) để có hướng dẫn và ví dụ toàn diện.
 
 Hãy bắt tay vào dự án tiếp theo của bạn một cách tự tin bằng cách khai thác khả năng của Aspose.Imaging cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

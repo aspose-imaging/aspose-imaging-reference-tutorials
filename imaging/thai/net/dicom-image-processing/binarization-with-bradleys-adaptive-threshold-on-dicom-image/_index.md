@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไบนารีด้วย Bradley's Adaptive Threshold บนภาพ DICOM ใน Aspose.Imaging สำหรับ .NET
 
 คุณกำลังมองหาวิธีนำ Adaptive Threshold ของ Bradley ไปใช้กับภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ .NET หรือไม่ ในบทช่วยสอนที่ครอบคลุมนี้ เราจะพาคุณผ่านขั้นตอนต่างๆ ทีละขั้นตอน เมื่ออ่านคู่มือนี้จบ คุณจะสามารถทำการแปลงเป็นไบนารีบนภาพ DICOM ได้อย่างมีประสิทธิภาพ เราจะครอบคลุมทุกอย่างตั้งแต่ข้อกำหนดเบื้องต้นไปจนถึงการนำเข้าเนมสเปซและการแบ่งตัวอย่างแต่ละตัวอย่างออกเป็นหลายขั้นตอน
@@ -32,7 +26,6 @@
 ## การนำเข้าเนมสเปซ
 
 ในส่วนนี้ เราจะนำเข้าเนมสเปซที่จำเป็นสำหรับการใช้งาน Aspose.Imaging สำหรับ .NET ขั้นตอนนี้มีความจำเป็นในการทำให้ฟังก์ชันทั้งหมดพร้อมใช้งานสำหรับโค้ดของคุณ
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: ใช่ คุณสามารถเข้าถึงเวอร์ช
 ### คำถามที่ 5: ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Imaging สำหรับ .NET ได้อย่างไร
 
 A5: คุณสามารถเข้าร่วมชุมชน Aspose และรับการสนับสนุนจากนักพัฒนาคนอื่นๆ ได้ [ฟอรั่ม Aspose](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

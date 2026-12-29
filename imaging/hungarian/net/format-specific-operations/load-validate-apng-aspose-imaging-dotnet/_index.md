@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # APNG betöltése és validálása Aspose.Imaging segítségével .NET-ben: Fejlesztői útmutató
 
 ## Bevezetés
@@ -205,11 +200,3 @@ Igen, integráld az Aspose.Imaging-et a build szkriptekbe az APNG-k automatikus 
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az útmutató követésével elsajátítottad az APNG-képek hatékony kezelésének képességeit .NET-alkalmazásaidban az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

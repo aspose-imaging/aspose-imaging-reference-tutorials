@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JPEG alapvonal-tömörítés mesterképzése az Aspose.Imaging .NET segítségével
 
 ## Bevezetés
@@ -150,11 +145,3 @@ Készen állsz arra, hogy képfeldolgozási készségeidet a következő szintre
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Ez az átfogó útmutató segít elsajátítani a JPEG alap tömörítést az Aspose.Imaging for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

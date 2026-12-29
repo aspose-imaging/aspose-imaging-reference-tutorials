@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazu za pomocą Aspose.Imaging .NET: ładowanie i eksportowanie obrazów do WebP
 
 ## Wstęp
@@ -157,11 +152,3 @@ Upewnij się, że ścieżki są poprawne i że plik wejściowy istnieje. Sprawd�
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/imaging/14)
 
 Rozpocznij przygodę z przetwarzaniem obrazów pewnie, korzystając z Aspose.Imaging .NET, i odkryj nieograniczone możliwości obrazowania cyfrowego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

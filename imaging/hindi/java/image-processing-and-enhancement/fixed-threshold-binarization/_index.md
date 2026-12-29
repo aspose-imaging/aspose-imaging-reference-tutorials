@@ -10,12 +10,6 @@ url: /hi/java/image-processing-and-enhancement/fixed-threshold-binarization/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मास्टर फिक्स्ड थ्रेशोल्ड बाइनराइज़ेशन विथ Aspose.Imaging फॉर जावा
 
 ## परिचय
@@ -140,11 +134,3 @@ rasterCachedImage.save("Your Document Directory" + "BinarizationWithFixedThresho
 **अंतिम अपडेट:** 2026-01-14  
 **टेस्टेड विथ:** Aspose.Imaging फॉर जावा 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

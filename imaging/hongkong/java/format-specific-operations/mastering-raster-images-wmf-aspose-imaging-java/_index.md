@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 標題：掌握 Aspose.Imaging Java：在 WMF 上載入並繪製光柵圖像
 
 ## 介紹
@@ -162,11 +157,3 @@ try (WmfImage resultImage = graphics.endRecording()) {
 - **支援論壇：** https://forum.aspose.com/c/imaging/14
 
 利用 Aspose.Imaging for Java，您可以利用進階影像處理功能來增強您的應用程式。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

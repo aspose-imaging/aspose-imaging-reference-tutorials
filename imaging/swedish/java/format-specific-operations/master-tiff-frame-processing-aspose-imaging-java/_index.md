@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbehandling med Aspose.Imaging Java: Ladda och spara TIFF-ramar som PNG
 
 ## Introduktion
@@ -168,11 +163,3 @@ Vid det här laget bör du ha en god förståelse för hur man laddar TIFF-bilde
 - **Stöd**Delta i diskussioner och sök hjälp på [Aspose-forumet](https://forum.aspose.com/c/imaging/14)
 
 Ge dig ut på din resa mot att bemästra Aspose.Imaging i Java idag och förändra hur du hanterar bildbehandlingsuppgifter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

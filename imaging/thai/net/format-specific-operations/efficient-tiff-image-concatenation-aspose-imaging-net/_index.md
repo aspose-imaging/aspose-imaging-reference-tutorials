@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเชื่อมโยงภาพ TIFF อย่างมีประสิทธิภาพด้วย Aspose.Imaging .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -239,11 +234,3 @@ Aspose.Imaging สำหรับ .NET เป็นไลบรารีที�
 
 **3.วิธีนี้สามารถนำไปใช้กับรูปแบบภาพอื่นได้หรือไม่?**
 ใช่ Aspose.Imaging รองรับรูปแบบต่างๆ เช่น JPEG, PNG, BMP และอื่นๆ โดยมีฟังก์ชันการทำงานที่คล้ายคลึงกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

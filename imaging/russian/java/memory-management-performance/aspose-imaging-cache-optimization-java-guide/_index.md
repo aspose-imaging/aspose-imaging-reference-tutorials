@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Оптимизация кэша Aspose.Imaging в Java: подробное руководство
 
 ## Введение
@@ -236,11 +231,3 @@ try (RasterImage image = (RasterImage) Image.create(options, 100, 100)) {
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 С этим руководством вы хорошо подготовлены к эффективной оптимизации Aspose.Imaging Cache в Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

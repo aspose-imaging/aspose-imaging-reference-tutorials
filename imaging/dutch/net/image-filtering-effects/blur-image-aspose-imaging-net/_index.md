@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een afbeelding vervagen met Aspose.Imaging voor .NET
 
 Het vervagen van afbeeldingen kan de esthetische aantrekkingskracht ervan vergroten of gevoelige informatie efficiënt verbergen – een veelvoorkomende vereiste bij beeldverwerkingstaken. Deze uitgebreide handleiding laat zien hoe u de Aspose.Imaging-bibliotheek voor .NET kunt gebruiken om Gaussiaanse vervagingseffecten toe te passen.
@@ -154,11 +149,3 @@ Je hebt geleerd hoe je een afbeelding kunt vervagen met Aspose.Imaging voor .NET
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://releases.aspose.com/imaging/net/)
 - **Tijdelijke licentie**: [Haal uw tijdelijke rijbewijs](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

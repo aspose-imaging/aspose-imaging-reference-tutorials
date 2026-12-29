@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java ile Görüntü İşlemede Ustalaşın: TIFF Çerçevelerini PNG Olarak Yükleme ve Kaydetme
 
 ## giriiş
@@ -168,11 +163,3 @@ Artık, Aspose.Imaging for Java kullanarak TIFF görüntülerinin nasıl yüklen
 - **Destek**: Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging'i Java'da ustalaşma yolculuğunuza bugün başlayın ve görüntü işleme görevlerinizi ele alma biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

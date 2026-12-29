@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG konvertálása SVGZ-vé az Aspose.Imaging for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -152,11 +147,3 @@ Megtanultad, hogyan konvertálhatsz egy SVG fájlt tömörített SVGZ formátumb
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14)
 
 Indulj el az utazásodra az Aspose.Imaging for .NET segítségével, és fedezd fel az optimalizált vektorgrafika lehetőségeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

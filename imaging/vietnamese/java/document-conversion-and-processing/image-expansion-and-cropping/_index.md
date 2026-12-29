@@ -37,12 +37,6 @@ url: /vi/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thư viện xử lý ảnh Java – Mở rộng và Cắt ảnh bằng Aspose.Imaging
 
 Việc xử lý ảnh là nhu cầu hàng ngày của các nhà phát triển web, nhà thiết kế và bất kỳ ai làm việc với phương tiện kỹ thuật số. Trong hướng dẫn này, bạn sẽ học **cách mở rộng ảnh** và sau đó cắt chúng một cách hiệu quả với Aspose.Imaging cho Java, một **thư viện xử lý ảnh java** hàng đầu. Chúng tôi sẽ hướng dẫn quy trình hoàn chỉnh — từ tải ảnh nguồn, lưu trữ dữ liệu trong bộ nhớ đệm, xác định hình chữ nhật cắt, và cuối cùng lưu kết quả đã cắt.
@@ -154,17 +148,8 @@ Hãy khám phá thêm bằng cách thử các biến đổi khác như quay, ch�
 **Kiểm tra với:** Aspose.Imaging for Java 24.11  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Xử lý ảnh Java với Aspose.Imaging: Tải, Lưu trong bộ nhớ đệm và Cắt](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Thành thạo xử lý ảnh với Aspose.Imaging cho Java: Tải, Lưu & Xóa nền](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Xử lý ảnh song song trong Java với Aspose.Imaging: Đa luồng & Xử lý hàng loạt](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

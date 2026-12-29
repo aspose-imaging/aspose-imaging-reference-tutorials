@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Raszteres képek mentése TIFF formátumban az Aspose.Imaging .NET használatával AdobeDeflate tömörítéssel
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Készen állsz a megvalósítására? Próbáld ki őket a projektjeidben, és t
 - **Ingyenes próbaverzió:** [Próbálja ki most](https://releases.aspose.com/imaging/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Kérdések feltevése](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

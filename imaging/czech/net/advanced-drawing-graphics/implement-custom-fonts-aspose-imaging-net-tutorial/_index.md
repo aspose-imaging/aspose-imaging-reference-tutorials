@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace vlastních písem v obrázcích pomocí Aspose.Imaging .NET
 ## Zavedení
 Vylepšete své .NET aplikace začleněním vlastních písem do zpracování obrazu pomocí Aspose.Imaging pro .NET. Tento tutoriál poskytuje komplexní návod, jak konfigurovat a používat vlastní zdroje písem pro dosažení bohatého vykreslování textu a propracovaných vizuálních výstupů.
@@ -151,11 +146,3 @@ Jste připraveni implementovat tato řešení ve svých projektech? Vyzkoušejte
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Využijte sílu Aspose.Imaging pro .NET a pozvedněte své schopnosti zpracování obrazu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

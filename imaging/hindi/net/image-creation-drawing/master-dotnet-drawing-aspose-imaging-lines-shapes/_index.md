@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging के साथ .NET में ड्राइंग में महारत हासिल करें: रेखाएँ और आकृतियाँ
 
 ## परिचय
@@ -258,11 +253,3 @@ using (EmfImage image = graphics.EndRecording())
 - Aspose.Imaging द्वारा प्रस्तुत सुविधाओं की पूरी श्रृंखला का अन्वेषण करें।
 - इन ड्राइंग क्षमताओं को अपनी मौजूदा परियोजनाओं में एकीकृत करने पर विचार करें।
 - अपने कौशल को बेहतर बनाने के लिए अपनी रचनाएँ साझा करें या डेवलपर समुदायों से फीडबैक लें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

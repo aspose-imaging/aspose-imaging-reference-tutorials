@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحريك الرسومات في .NET باستخدام Aspose.Imaging: دليل شامل
 
 ## مقدمة
@@ -195,11 +190,3 @@ public class LinearAnimation : IAnimation {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لإنشاء رسومات متحركة ديناميكية في تطبيقات .NET الخاصة بك باستخدام Aspose.Imaging. استكشف وابتكر من خلال دمج هذه التقنيات في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment appliquer un filigrane de texte pivoté dans .NET avec Aspose.Imaging
 
 ## Introduction
@@ -162,11 +157,3 @@ Vous avez appris à appliquer un filigrane textuel pivoté à une image avec Asp
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 Essayez de mettre en œuvre ces étapes et voyez comment Aspose.Imaging peut rationaliser vos tâches de traitement d’image !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

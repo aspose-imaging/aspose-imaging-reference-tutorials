@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การปรับแต่งภาพด้วย Aspose.Imaging Java: โหลด ครอบตัด EMF และแปลงเป็น PNG
 
 ## การแนะนำ
@@ -212,11 +207,3 @@ Aspose.Imaging สำหรับ Java สามารถใช้ได้ใ�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 ใช้พลังของ Aspose.Imaging Java เพื่อยกระดับความสามารถในการประมวลผลภาพของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

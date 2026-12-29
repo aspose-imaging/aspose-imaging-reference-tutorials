@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildinläsning och -sparning i .NET med Progress Events med hjälp av Aspose.Imaging
 
 ## Introduktion
@@ -214,11 +209,3 @@ Den här handledningen har guidat dig genom implementeringen av bildinläsning o
    - Det är ett kraftfullt bibliotek för olika bildbehandlingsuppgifter, inklusive formatkonvertering, redigering och metadatamanipulation.
 4. **Kan jag använda Aspose.Imaging i ett kommersiellt projekt?**
    - Ja, efter att du har köpt en licens kan du begära en tillfällig licens för utvärdering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a arte de desenhar arcos com Aspose.Imaging em .NET
 
 ## Introdução
@@ -184,11 +179,3 @@ Neste tutorial, exploramos como desenhar um arco em uma imagem usando o Aspose.I
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/imaging/14)
 
 Esperamos que este guia ajude você em sua jornada com o Aspose.Imaging para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

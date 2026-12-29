@@ -39,12 +39,6 @@ url: /nl/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingsmanipulatiebibliotheek Java – Uitbreiden en bijsnijden van afbeeldingen met Aspose.Imaging
 
 Het manipuleren van afbeeldingen is een dagelijkse behoefte voor webontwikkelaars, ontwerpers en iedereen die met digitale media werkt. In deze tutorial leer je **hoe je een afbeelding uitbreidt** en vervolgens efficiënt bijsnijdt met Aspose.Imaging voor Java, een toonaangevende **image manipulation library java**. We lopen de volledige workflow door — van het laden van de bronafbeelding tot het cachen van de gegevens, het definiëren van een bijsnijdrechthoek, en uiteindelijk het opslaan van het bijgesneden resultaat.
@@ -161,17 +155,8 @@ Verken verder door te experimenteren met andere transformaties zoals rotatie, wa
 **Getest met:** Aspose.Imaging for Java 24.11  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Java‑afbeeldingsverwerking met Aspose.Imaging: Laden, cachen en bijsnijden](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Meesterlijke afbeeldingverwerking met Aspose.Imaging voor Java: Laden, opslaan & achtergronden verwijderen](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Parallelle afbeeldingverwerking in Java met Aspose.Imaging: Multithreading & batch‑verwerking](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

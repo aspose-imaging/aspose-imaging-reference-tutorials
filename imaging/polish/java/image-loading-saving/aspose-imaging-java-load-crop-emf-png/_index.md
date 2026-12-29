@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji obrazami za pomocą Aspose.Imaging Java: ładowanie, przycinanie EMF i konwersja do PNG
 
 ## Wstęp
@@ -212,11 +207,3 @@ Teraz opanowałeś ładowanie, przycinanie plików EMF i konwertowanie ich do fo
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Skorzystaj z potencjału pakietu Aspose.Imaging Java i już dziś zwiększ możliwości przetwarzania obrazów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

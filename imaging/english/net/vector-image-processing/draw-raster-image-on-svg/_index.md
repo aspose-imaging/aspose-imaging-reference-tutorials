@@ -7,14 +7,7 @@ weight: 11
 url: /net/vector-image-processing/draw-raster-image-on-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Draw a Raster Image on SVG in Aspose.Imaging for .NET
-
 
 In the world of .NET programming, Aspose.Imaging stands as a reliable and versatile library for handling various image-related tasks. One fascinating capability it offers is the ability to draw a raster image on an SVG canvas. In this step-by-step guide, we will walk you through the process of drawing a raster image on an SVG using Aspose.Imaging for .NET.
 
@@ -106,14 +99,3 @@ For more information and detailed documentation, visit the [Aspose.Imaging for .
 
 ### How can I obtain a temporary license for Aspose.Imaging for .NET?
    You can get a temporary license from [here](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

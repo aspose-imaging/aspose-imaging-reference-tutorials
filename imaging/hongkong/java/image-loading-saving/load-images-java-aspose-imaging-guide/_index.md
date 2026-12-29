@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 載入圖片：逐步指南
 
 ## 介紹
@@ -164,11 +159,3 @@ try (Image image = Image.load(inputFileName)) {
 - [免費試用和臨時許可證](https://releases.aspose.com/imaging/java/)
 
 如有任何其他問題，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14).祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra proportionell bildstorleksändring med Aspose.Imaging för Java
 
 ## Introduktion
@@ -203,11 +198,3 @@ Redo att prova det? Gå till [Aspose.Imaging-dokumentation](https://reference.as
 - **Gratis provperiod och tillfällig licens:** [Prova Aspose.Imaging gratis](https://releases.aspose.com/imaging/java/) och [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Ge dig ut på din bildbehandlingsresa med tillförsikt, i vetskapen om att du har rätt verktyg till ditt förfogande!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

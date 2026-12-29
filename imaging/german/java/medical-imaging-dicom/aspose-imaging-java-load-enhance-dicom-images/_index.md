@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java meistern: DICOM-Bilder laden und verbessern
 
 ## Einführung
@@ -206,11 +201,3 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie aus und überz
 - [Support-Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit diesem Tutorial sind Sie nun in der Lage, Ihre Java-Anwendungen mit leistungsstarken Bildverarbeitungsfunktionen mithilfe von Aspose.Imaging zu erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

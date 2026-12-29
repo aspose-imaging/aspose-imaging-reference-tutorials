@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Gambar DICOM dengan Aspose.Imaging untuk .NET
-
 
 Apakah Anda ingin menguasai seni pemrosesan gambar DICOM dengan Aspose.Imaging untuk .NET? Tidak perlu mencari lebih jauh! Dalam rangkaian tutorial ini, kami akan memandu Anda melalui berbagai teknik untuk menyempurnakan dan memanipulasi gambar medis dengan mudah. Apakah Anda seorang profesional medis, pengembang, atau sekadar pelajar yang ingin tahu, tutorial ini akan membekali Anda dengan pengetahuan dan keterampilan untuk memanfaatkan Aspose.Imaging untuk .NET secara maksimal.
 
@@ -116,11 +109,3 @@ Pelajari cara mengekspor gambar ke format DICOM dalam .NET menggunakan Aspose.Im
 Pelajari cara melakukan skala abu-abu pada gambar DICOM dengan Aspose.Imaging untuk .NET, pustaka pemrosesan gambar yang canggih.
 ### [Mendukung Penyimpanan Tag XMP di Aspose.Imaging untuk .NET](./support-storing-xmp-tags/)
 Pelajari cara menambahkan metadata XMP ke gambar DICOM menggunakan Aspose.Imaging untuk .NET. Optimalkan pengelolaan dan pengaturan gambar dengan panduan langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

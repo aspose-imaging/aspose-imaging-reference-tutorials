@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące maskowania obrazów i przezroczystości w języku Java dla Aspose.Imaging
 
 Nasze samouczki dotyczące maskowania i przezroczystości obrazu pokazują, jak wdrażać zaawansowane techniki selekcji i maskowania przy użyciu Aspose.Imaging w Javie. Te praktyczne przewodniki pokazują, jak tworzyć automatyczne i ręczne maski, wdrażać narzędzia selekcji magicznej różdżki, pracować z kanałami alfa i stosować efekty przezroczystości. Każdy samouczek zawiera szczegółowe przykłady kodu Java dla typowych scenariuszy maskowania, pomagając w tworzeniu zaawansowanych aplikacji do edycji obrazów z możliwościami selekcji klasy profesjonalnej.
@@ -36,11 +31,3 @@ Dowiedz się, jak bez wysiłku usuwać tła obrazów w Javie za pomocą potężn
 - [Forum Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

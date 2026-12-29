@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер-манипуляция изображениями в .NET: использование Aspose.Imaging для файлов BMP
 
 ## Введение
@@ -230,11 +225,3 @@ namespace FeatureDeletingBMPImageFile
    - Aspose.Imaging поддерживает множество форматов; см. [Документация Aspose](https://reference.aspose.com/imaging/net/) для конкретных методов.
 4. **Подходит ли сжатие RLE4 для изображений с высоким разрешением?**  
    - Лучше всего подходит для изображений с ограниченной цветовой палитрой, таких как значки или диаграммы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

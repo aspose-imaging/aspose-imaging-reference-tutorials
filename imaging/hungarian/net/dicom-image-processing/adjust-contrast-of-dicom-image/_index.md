@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DICOM képkontraszt beállítása az Aspose.Imaging for .NET segítségével
 
 Az orvosi képalkotás világában a képminőség pontos szabályozása kiemelkedő fontosságú. Az Aspose.Imaging for .NET hatékony megoldást kínál a DICOM képek egyszerű manipulálására. Ebben a lépésről lépésre bemutató útmutatóban végigvezetjük Önt a DICOM képek kontrasztjának beállításán az Aspose.Imaging for .NET segítségével. Ez az útmutató azoknak készült, akik diagnosztikai vagy kutatási célokra szeretnék javítani az orvosi képek láthatóságát. 
@@ -120,11 +114,3 @@ V4: Igen, az Aspose.Imaging for .NET számos képszerkesztési funkciót kínál
 ### 5. kérdés: Használhatom az Aspose.Imaging for .NET-et nem orvosi képfeldolgozáshoz?
 
 V5: Teljesen biztos! Bár az Aspose.Imaging sokoldalúan használható orvosi képfeldolgozásra, általános képmanipulációs feladatokra is használható.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

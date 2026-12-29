@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tăng cường hình ảnh màu bằng bộ lọc Wiener với Aspose.Imaging cho Java
 
 Nếu bạn đang muốn nâng cao chất lượng hình ảnh màu và giảm nhiễu, Aspose.Imaging for Java sẽ giúp bạn. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình áp dụng bộ lọc Wiener cho hình ảnh màu. Bộ lọc Wiener là một kỹ thuật mạnh mẽ có thể cải thiện đáng kể chất lượng hình ảnh. Hãy bắt đầu nào!
@@ -111,11 +105,3 @@ A4: Nếu bạn có bất kỳ câu hỏi hoặc gặp vấn đề nào khi sử
 ### Câu hỏi 5: Tôi có thể sử dụng Aspose.Imaging cho mục đích thương mại không?
 
 A5: Có, bạn có thể sử dụng Aspose.Imaging cho Java cho các dự án thương mại. Để có được giấy phép, bạn có thể truy cập [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

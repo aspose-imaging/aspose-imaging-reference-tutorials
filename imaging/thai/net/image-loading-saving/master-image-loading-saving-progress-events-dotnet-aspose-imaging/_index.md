@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การโหลดและบันทึกภาพใน .NET ด้วย Progress Events โดยใช้ Aspose.Imaging
 
 ## การแนะนำ
@@ -214,11 +209,3 @@ public class ImageSavingProgressFeature
    - เป็นไลบรารีอันทรงพลังสำหรับงานประมวลผลภาพต่างๆ รวมถึงการแปลงรูปแบบ การแก้ไข และการจัดการข้อมูลเมตา
 4. **ฉันสามารถใช้ Aspose.Imaging ในโครงการเชิงพาณิชย์ได้หรือไม่**
    - ใช่ หลังจากซื้อใบอนุญาตแล้ว คุณสามารถขอใบอนุญาตชั่วคราวเพื่อประเมินผลได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

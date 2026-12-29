@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide tutorial: Aspose.Imaging implementeren met Java voor handmatige beeldmaskering en export
 
 ## Invoering
@@ -219,11 +214,3 @@ Controleer eerst de configuratie-instellingen en zorg ervoor dat alle afhankelij
 - [Gratis proeftoegang](https://releases.aspose.com/imaging/java/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

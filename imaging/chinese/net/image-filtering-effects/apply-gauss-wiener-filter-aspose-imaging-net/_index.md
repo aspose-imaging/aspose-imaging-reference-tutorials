@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging .NET 在彩色图像上应用高斯维纳滤波器
 
 ## 介绍
@@ -161,11 +156,3 @@ image.Save(outputDir + "/ApplyGaussWienerFilter_out.gif");
 - **支持论坛：** [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 探索这些资源，加深你的理解，并提升你的图像处理项目。祝你编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

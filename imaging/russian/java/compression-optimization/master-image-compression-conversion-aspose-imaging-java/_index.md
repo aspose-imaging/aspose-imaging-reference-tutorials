@@ -15,11 +15,6 @@ url: /ru/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как использовать Aspose.Imaging Java для сжатия изображений и конвертации форматов
 
 В сфере цифровой обработки изображений эффективное управление файлами имеет решающее значение, особенно при работе с большими объёмами изображений высокого разрешения. Будь вы разработчиком или фотографом, **как использовать Aspose** эффективно может сэкономить как время, так и место на диске. В этом руководстве вы узнаете, как сжать PNG, конвертировать его в TIFF с использованием сжатия Deflate, проверить альфа‑канал и затем вернуть изображение в PNG с истинно‑цветной прозрачностью — всё с помощью Aspose.Imaging для Java.
@@ -194,11 +189,3 @@ A: A free trial is available; however, full feature access for production requir
 - **Free Trial:** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Support:** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DJVU'yu Aspose.Imaging .NET ile PNG'ye dönüştürün
 
 ## giriiş
@@ -152,11 +147,3 @@ Aspose.Imaging for .NET kullanarak DJVU görsellerini yükleme ve sayfalarını 
 - **Aspose.Imaging'i indirin**: En son sürüme şu adresten erişin: [Burada](https://releases.aspose.com/imaging/net/).
 - **Lisans Satın Alın**: Satın alarak tüm özelliklere erişin [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**Deneyin veya talep edin [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

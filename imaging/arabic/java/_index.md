@@ -75,10 +75,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل شامل لمعالجة الصور في Java باستخدام Aspose.Imaging
 
 ## حوّل تطبيقات Java الخاصة بك باستخدام معالجة صور احترافية
@@ -149,42 +145,42 @@ public class CreateAnimatedGif {
 مسار التعلم المنظم بعناية يأخذك من المفاهيم الأساسية إلى التطبيقات المؤسسية المتقدمة:
 
 ### الأساس والإعداد
-- [Getting Started]({{< relref "getting-started/_index.md" >}}) - تثبيت سريع، إعداد الترخيص، وتطبيقك الأول لمعالجة الصور
-- [Image Loading & Saving]({{< relref "image-loading-saving/_index.md" >}}) - إتقان التعامل الفعال مع الملفات، معالجة التدفقات، وتقنيات تحسين الذاكرة
+- [Getting Started](getting-started/) - تثبيت سريع، إعداد الترخيص، وتطبيقك الأول لمعالجة الصور
+- [Image Loading & Saving](image-loading-saving/) - إتقان التعامل الفعال مع الملفات، معالجة التدفقات، وتقنيات تحسين الذاكرة
 
 ### عمليات الصور الأساسية
-- [Image Creation & Drawing]({{< relref "image-creation-drawing/_index.md" >}}) - إنشاء صور برمجياً باستخدام عمليات رسومية متقدمة وأدوات رسم مخصصة
-- [Image Transformations]({{< relref "image-transformations/_index.md" >}}) - تنفيذ تحجيم دقيق، دوران، قص، وتصحيحات منظور
-- [Color & Brightness Adjustments]({{< relref "color-brightness-adjustments/_index.md" >}}) - إدارة ألوان احترافية، موازنة التوزيع التكراري، وتعزيز تلقائي
+- [Image Creation & Drawing](image-creation-drawing/) - إنشاء صور برمجياً باستخدام عمليات رسومية متقدمة وأدوات رسم مخصصة
+- [Image Transformations](image-transformations/) - تنفيذ تحجيم دقيق، دوران، قص، وتصحيحات منظور
+- [Color & Brightness Adjustments](color-brightness-adjustments/) - إدارة ألوان احترافية، موازنة التوزيع التكراري، وتعزيز تلقائي
 
 ### تقنيات معالجة متقدمة
-- [Image Filtering & Effects]({{< relref "image-filtering-effects/_index.md" >}}) - تطبيق فلاتر متطورة بما في ذلك التمويه الغاوسي، وفيلتر وينر، واكتشاف الحواف، ونوى التلافيف المخصصة
-- [Image Masking & Transparency]({{< relref "image-masking-transparency/_index.md" >}}) - أدوات اختيار متقدمة، تعديل قناة ألفا، وعمليات تركيب معقدة
-- [Compression & Optimization]({{< relref "compression-optimization/_index.md" >}}) - خوارزميات ضغط ذكية توازن بين حجم الملف والجودة لتحقيق الأداء الأمثل
+- [Image Filtering & Effects](image-filtering-effects/) - تطبيق فلاتر متطورة بما في ذلك التمويه الغاوسي، وفيلتر وينر، واكتشاف الحواف، ونوى التلافيف المخصصة
+- [Image Masking & Transparency](image-masking-transparency/) - أدوات اختيار متقدمة، تعديل قناة ألفا، وعمليات تركيب معقدة
+- [Compression & Optimization](compression-optimization/) - خوارزميات ضغط ذكية توازن بين حجم الملف والجودة لتحقيق الأداء الأمثل
 
 ### تطبيقات متخصصة
-- [Medical Imaging (DICOM)]({{< relref "medical-imaging-dicom/_index.md" >}}) - معالجة DICOM متوافقة مع الرعاية الصحية مع تعديل العلامات والالتزام بالمعايير
-- [Vector Graphics & SVG]({{< relref "vector-graphics-svg/_index.md" >}}) - معالجة رسومات متجهية قابلة للتوسع، تحسين SVG، وتحويل المتجه إلى نقطية
-- [Animation & Multi-frame Images]({{< relref "animation-multi-frame-images/_index.md" >}}) - إنشاء رسوم متحركة GIF، تعديل إطارات TIFF، وتوليد محتوى ديناميكي
+- [Medical Imaging (DICOM)](medical-imaging-dicom/) - معالجة DICOM متوافقة مع الرعاية الصحية مع تعديل العلامات والالتزام بالمعايير
+- [Vector Graphics & SVG](vector-graphics-svg/) - معالجة رسومات متجهية قابلة للتوسع، تحسين SVG، وتحويل المتجه إلى نقطية
+- [Animation & Multi-frame Images](animation-multi-frame-images/) - إنشاء رسوم متحركة GIF، تعديل إطارات TIFF، وتوليد محتوى ديناميكي
 
 ### خبرة متخصصة في الصيغ
-- [Format‑Specific Operations]({{< relref "format-specific-operations/_index.md" >}}) - معالجة محسّنة لـ JPEG و PNG و TIFF وغيرها من الصيغ مع الاستفادة من ميزات الصيغة المحددة
-- [Format Conversion & Export]({{< relref "format-conversion-export/_index.md" >}}) - تحويل سلس بين الصيغ مع الحفاظ على البيانات الوصفية وتحسين الجودة
-- [Metadata & EXIF Operations]({{< relref "metadata-exif-operations/_index.md" >}}) - إدارة شاملة للبيانات الوصفية لتدفقات عمل الأصول الرقمية
+- [Format‑Specific Operations](format-specific-operations/) - معالجة محسّنة لـ JPEG و PNG و TIFF وغيرها من الصيغ مع الاستفادة من ميزات الصيغة المحددة
+- [Format Conversion & Export](format-conversion-export/) - تحويل سلس بين الصيغ مع الحفاظ على البيانات الوصفية وتحسين الجودة
+- [Metadata & EXIF Operations](metadata-exif-operations/) - إدارة شاملة للبيانات الوصفية لتدفقات عمل الأصول الرقمية
 
 ### حلول مؤسسية
-- [Batch Processing & Multi‑threading]({{< relref "batch-processing-multi-threading/_index.md" >}}) - سير عمل معالجة عالي الحجم مع تنفيذ متوازي ومراقبة التقدم
-- [Memory Management & Performance]({{< relref "memory-management-performance/_index.md" >}}) - استراتيجيات تحسين JVM لتطبيقات معالجة الصور على نطاق واسع
-- [Watermarking & Protection]({{< relref "watermarking-protection/_index.md" >}}) - إدارة الحقوق الرقمية، حماية حقوق النشر، وتنفيذ أمان العلامة التجارية
+- [Batch Processing & Multi‑threading](batch-processing-multi-threading/) - سير عمل معالجة عالي الحجم مع تنفيذ متوازي ومراقبة التقدم
+- [Memory Management & Performance](memory-management-performance/) - استراتيجيات تحسين JVM لتطبيقات معالجة الصور على نطاق واسع
+- [Watermarking & Protection](watermarking-protection/) - إدارة الحقوق الرقمية، حماية حقوق النشر، وتنفيذ أمان العلامة التجارية
 
 ### تطوير متقدم
-- [Advanced Drawing & Graphics]({{< relref "advanced-drawing-graphics/_index.md" >}}) - برمجة رسومات معقدة، أشكال مخصصة، وتقنيات عرض متطورة
-- [Image Conversion and Optimization]({{< relref "image-conversion-and-optimization/_index.md" >}}) - تحويل صيغ ذكي مع استراتيجيات تحسين تلقائية
-- [Image Processing and Enhancement]({{< relref "image-processing-and-enhancement/_index.md" >}}) - خوارزميات تحسين الجودة، تقليل الضوضاء، وتقنيات الاستعادة
+- [Advanced Drawing & Graphics](advanced-drawing-graphics/) - برمجة رسومات معقدة، أشكال مخصصة، وتقنيات عرض متطورة
+- [Image Conversion and Optimization](image-conversion-and-optimization/) - تحويل صيغ ذكي مع استراتيجيات تحسين تلقائية
+- [Image Processing and Enhancement](image-processing-and-enhancement/) - خوارزميات تحسين الجودة، تقليل الضوضاء، وتقنيات الاستعادة
 
 ### التكامل وسير العمل
-- [Document Conversion and Processing]({{< relref "document-conversion-and-processing/_index.md" >}}) - سير عمل تصوير المستندات لإدارة محتوى المؤسسات
-- [Metafile and Vector Image Handling]({{< relref "metafile-and-vector-image-handling/_index.md" >}}) - دعم متقدم لصيغ المتجهات بما في ذلك WMF و EMF ومعالجة ملفات الميتا المخصصة
+- [Document Conversion and Processing](document-conversion-and-processing/) - سير عمل تصوير المستندات لإدارة محتوى المؤسسات
+- [Metafile and Vector Image Handling](metafile-and-vector-image-handling/) - دعم متقدم لصيغ المتجهات بما في ذلك WMF و EMF ومعالجة ملفات الميتا المخصصة
 
 ## تطبيقات واقعية وحالات استخدام
 **الرعاية الصحية وتصوير الطب** – بناء تطبيقات متوافقة مع DICOM مع تصورات متقدمة، أدوات قياس، وتعامل آمن مع البيانات.  
@@ -228,10 +224,3 @@ public class CreateAnimatedGif {
 - [Resize JPG & Create TIFF with Aspose.Imaging Java: Complete Guide](/imaging/java/getting-started/master-image-processing-aspose-imaging-java/)
 - [Efficient Image Manipulation in Java with Aspose.Imaging: A Complete Guide](/imaging/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/)
 - [Java Image Processing Tutorial: JPEG to PNG using Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

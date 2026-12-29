@@ -40,11 +40,6 @@ url: /pl/java/compression-optimization/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kompresować obrazy JPEG przy użyciu Aspose.Imaging dla Javy
 
 W tym przewodniku odkryjesz **jak kompresować pliki JPEG** efektywnie, zachowując jakość wizualną, a także zobaczysz, jak **optymalizować obrazy JPEG**, **zmniejszyć rozmiar pliku obrazu** oraz wykonać powiązane konwersje, takie jak **jak konwertować PNG** do innych formatów lub **jak tworzyć obrazy WebP**. Aspose.Imaging dla Javy zapewnia bogate API obsługujące przetwarzanie wsadowe, kodowanie progresywne i opcje bezstratne — wszystko bez konieczności używania zewnętrznych bibliotek natywnych.
@@ -133,17 +128,8 @@ A: A free temporary license removes evaluation limits for testing; a full licens
 **Tested With:** Aspose.Imaging 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Konwersja JPEG do PNG przy użyciu Aspose.Imaging Java: przewodnik programisty](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Kompresja obrazów TIFF w Javie z Aspose.Imaging: przewodnik po kompresji LZW](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Optymalizacja obrazów JPEG2000 przy użyciu Aspose.Imaging dla Javy](/imaging/java/image-conversion-and-optimization/jpeg2000-image-optimization-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

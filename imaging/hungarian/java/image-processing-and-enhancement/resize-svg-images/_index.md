@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG képek átméretezése az Aspose.Imaging segítségével Java-ban
 
 Szeretnéd hatékonyan és eredményesen átméretezni az SVG képeket Java használatával? Az Aspose.Imaging for Java egy hatékony megoldást kínál ehhez. Ebben az átfogó útmutatóban lépésről lépésre végigvezetünk a folyamaton, az előfeltételektől kezdve a csomagok importálásán át az egyes példák részletes lépésekre bontásáig.
@@ -43,7 +37,6 @@ import com.aspose.imaging.imageoptions.SvgRasterizationOptions;
 ```
 
 Most, hogy importáltad a szükséges csomagokat, bontsuk a példát több lépésre, és méretezzük át az SVG képet lépésről lépésre.
-
 
 ## 1. lépés: A könyvtár elérési útjainak meghatározása
 
@@ -121,11 +114,3 @@ A4: Igen, az Aspose.Imaging számos funkciót kínál, beleértve a képvágást
 ### 5. kérdés: Használhatom az Aspose.Imaging-et kereskedelmi projektekben?
 
 V5: Igen, az Aspose.Imaging használható kereskedelmi projektekben. A licencelési információkat az Aspose weboldalán találja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

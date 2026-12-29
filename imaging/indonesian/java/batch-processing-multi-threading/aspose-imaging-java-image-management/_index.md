@@ -50,10 +50,6 @@ url: /id/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengimplementasikan Aspose.Imaging Java: memuat, menyimpan, dan menghapus gambar
 
 ## Pendahuluan
@@ -217,12 +213,3 @@ Dengan mengikuti panduan ini, Anda kini memiliki fondasi yang kuat untuk **load 
 - [Pemrosesan Gambar Efisien di Java dengan Aspose.Imaging: Muat, Filter, Simpan](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Tutorial Pemrosesan Gambar Java: JPEG ke PNG menggunakan Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Tutorial Pemrosesan Gambar Java - Ekspor Gambar Multi-Threaded dengan Aspose.Imaging untuk Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

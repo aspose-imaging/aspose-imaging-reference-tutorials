@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 포괄적인 튜토리얼: Java를 사용하여 수동 이미지 마스킹 및 내보내기를 위한 Aspose.Imaging 구현
 
 ## 소개
@@ -219,11 +214,3 @@ Aspose.Imaging은 다음을 포함한 다양한 색상 유형을 지원합니다
 - [무료 체험판 액세스](https://releases.aspose.com/imaging/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

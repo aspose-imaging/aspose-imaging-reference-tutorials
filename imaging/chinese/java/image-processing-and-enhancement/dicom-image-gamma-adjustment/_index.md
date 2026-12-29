@@ -9,12 +9,6 @@ url: /zh/java/image-processing-and-enhancement/dicom-image-gamma-adjustment/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 DICOM 转换为 BMP – 使用 Aspose.Imaging for Java 进行伽马校正
 
 如果您需要 **将 DICOM 转换为 BMP** 并微调图像对比度，您来对地方了。在本教程中，我们将逐步演示如何加载 DICOM 文件、应用伽马校正，并使用 Aspose.Imaging for Java 将结果保存为 BMP 图像。完成后，您将了解 **如何以编程方式处理 DICOM** 文件并生成高质量的位图输出，以供后续医学影像工作流使用。
@@ -135,11 +129,3 @@ A: 访问 [Aspose.Imaging documentation](https://reference.aspose.com/imaging/ja
 **作者：** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

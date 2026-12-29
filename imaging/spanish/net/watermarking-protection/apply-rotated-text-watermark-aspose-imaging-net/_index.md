@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo aplicar una marca de agua de texto rotado en .NET con Aspose.Imaging
 
 ## Introducción
@@ -162,11 +157,3 @@ Has aprendido a aplicar una marca de agua de texto rotado a una imagen con Aspos
 - [Foro de soporte](https://forum.aspose.com/c/imaging/14)
 
 Pruebe a implementar estos pasos y vea cómo Aspose.Imaging puede simplificar sus tareas de procesamiento de imágenes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh-hant/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加水印 – 斜向影像水印 (Java)
 
 如果你想 **how to add watermark** 到圖片，並以時尚的斜向方式呈現，Aspose.Imaging for Java 讓這件事變得輕而易舉。在本步驟教學中，我們將示範如何在 JPG（或任何支援格式）影像上加入 45 度旋轉的文字水印。即使你不是 Java 大師，也能在幾分鐘內照著說明完成。
@@ -172,11 +166,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **最後更新：** 2026-01-09  
 **測試環境：** Aspose.Imaging for Java 24.11（撰寫時最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용하여 .NET에 회전된 텍스트 워터마크를 적용하는 방법
 
 ## 소개
@@ -162,11 +157,3 @@ Aspose.Imaging for .NET을 사용하여 이미지에 회전된 텍스트 워터�
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이러한 단계를 구현해보고 Aspose.Imaging이 어떻게 이미지 처리 작업을 간소화할 수 있는지 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

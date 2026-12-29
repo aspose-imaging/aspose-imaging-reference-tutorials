@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging Java : chargement et enregistrement d'images TIFF
 
 **Introduction**
@@ -169,11 +164,3 @@ Prêt à mettre en œuvre cette solution ? Approfondissez vos connaissances en 
 - [Forum d'assistance](https://forum.aspose.com/c/imaging/14)
 
 En suivant ce guide complet, vous pourrez exploiter tout le potentiel d'Aspose.Imaging pour Java et gérer efficacement les images TIFF. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

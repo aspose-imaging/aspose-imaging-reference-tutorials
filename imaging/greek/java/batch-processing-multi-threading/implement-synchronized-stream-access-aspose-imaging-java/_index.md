@@ -70,10 +70,6 @@ url: /el/java/batch-processing-multi-threading/implement-synchronized-stream-acc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε συγχρονισμένη ροή με το Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -207,14 +203,6 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 **Δοκιμάστηκε με:** Aspose.Imaging 25.5 for Java  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.imaging.StreamContainer;
 
@@ -244,11 +232,3 @@ public class SyncRootPropertyExample {
 - [Java Επεξεργασία Εικόνας - Πολυνηματική Εξαγωγή Εικόνας με Aspose.Imaging για Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Πλήρης Οδηγός: Aspose.Imaging Java για Επεξεργασία & Εξαγωγή Εικόνας](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Δημιουργία BMP Εικόνων σε Java με Aspose.Imaging: Οδηγός βήμα‑βήμα](/imaging/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG'yi Aspose.Imaging for Java ile HTML5 Canvas'a Dönüştürme: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -172,11 +167,3 @@ Bu kılavuzu takip ederek, Aspose.Imaging for Java kullanarak SVG dosyalarını 
 - [Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kapsamlı kılavuzla, SVG'leri HTML5 tuval öğelerine dönüştürmede Aspose.Imaging for Java'nın gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

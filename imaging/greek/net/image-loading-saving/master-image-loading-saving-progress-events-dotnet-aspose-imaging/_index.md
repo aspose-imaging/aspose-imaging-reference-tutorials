@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της φόρτωσης και αποθήκευσης εικόνων σε .NET με συμβάντα προόδου χρησιμοποιώντας το Aspose.Imaging
 
 ## Εισαγωγή
@@ -214,11 +209,3 @@ public class ImageSavingProgressFeature
    - Είναι μια ισχυρή βιβλιοθήκη για διάφορες εργασίες επεξεργασίας εικόνας, όπως μετατροπή μορφοποίησης, επεξεργασία και χειρισμό μεταδεδομένων.
 4. **Μπορώ να χρησιμοποιήσω το Aspose.Imaging σε ένα εμπορικό έργο;**
    - Ναι, μετά την αγορά μιας άδειας χρήσης. Μπορείτε να ζητήσετε μια προσωρινή άδεια χρήσης για αξιολόγηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

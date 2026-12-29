@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animált PNG-k (APNG) létrehozása egyetlen képből az Aspose.Imaging for .NET használatával
 
 A statikus képekből dinamikus vizuális elemek létrehozása javíthatja projektjeid hatékonyságát, különösen akkor, ha animációkra van szükséged a videofájlok túlterhelése nélkül. Ez az átfogó útmutató végigvezet azon, hogyan hozhatsz létre animált PNG-t (APNG) egyetlen képből az Aspose.Imaging for .NET használatával.
@@ -175,11 +170,3 @@ Most már megtanultad, hogyan hozhatsz létre APNG-t egyetlen képből az Aspose
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/imaging/14).
 
 Indulj el az Aspose.Imaging for .NET segítségével lenyűgöző animációk létrehozásának útjára, fejlesztve mind a technikai készségeidet, mind a projekt eredményeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

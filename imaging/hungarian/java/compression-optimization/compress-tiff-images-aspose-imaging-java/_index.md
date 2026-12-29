@@ -15,11 +15,6 @@ url: /hu/java/compression-optimization/compress-tiff-images-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemutató: TIFF képek tömörítése Aspose.Imaging Java segítségével
 
 ## Bevezetés
@@ -200,11 +195,3 @@ A: A könyvtár kezeli a BMP, JPEG, PNG, GIF és még sok más formátumot. Teki
 **Legutóbb frissítve:** 2026-03-20  
 **Tesztelt verzió:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε εικόνες ράστερ από SVG χρησιμοποιώντας το Aspose.Imaging για .NET
 
 ## Εισαγωγή
@@ -144,11 +139,3 @@ foreach (var resource in imageResources)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/imaging/14)
 
 Αυτό το σεμινάριο έχει σχεδιαστεί για να σας καθοδηγήσει στην αποτελεσματική χρήση του Aspose.Imaging για .NET, διασφαλίζοντας ότι θα αξιοποιήσετε στο έπακρο αυτήν την ισχυρή βιβλιοθήκη. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

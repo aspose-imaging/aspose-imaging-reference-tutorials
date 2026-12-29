@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie animowanych plików GIF za pomocą Aspose.Imaging .NET: kompleksowy przewodnik
 
 Tworzenie animowanych GIF-ów z wielu ramek może znacznie ulepszyć Twoje aplikacje internetowe lub desktopowe. Niezależnie od tego, czy projektujesz interaktywną stronę internetową, czy tworzysz oprogramowanie wymagające animacji obrazu, opanowanie tworzenia GIF-ów jest kluczowe. W tym kompleksowym przewodniku badamy, jak generować animowane GIF-y przy użyciu Aspose.Imaging dla .NET, ze szczególnym uwzględnieniem implementacji wieloklatkowej.
@@ -156,11 +151,3 @@ Kolejne kroki obejmują eksperymentowanie z różnymi sekwencjami klatek i ekspl
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/imaging/14)
 
 Skorzystaj z tych zasobów i zacznij tworzyć dynamiczne pliki GIF już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

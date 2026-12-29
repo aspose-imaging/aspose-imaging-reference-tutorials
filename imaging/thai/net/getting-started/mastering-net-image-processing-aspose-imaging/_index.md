@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การประมวลผลภาพ .NET: การโหลดและการดึงข้อมูลวันที่แก้ไขด้วย Aspose.Imaging
 
 ## การแนะนำ
@@ -136,11 +131,3 @@ A: Aspose.Imaging รองรับการดำเนินการแบ�
 - **ฟอรั่มสนับสนุน**- [ถามคำถามที่นี่](https://forum.aspose.com/c/imaging/14)
 
 เริ่มใช้ Aspose.Imaging วันนี้เพื่อปรับปรุงแอปพลิเคชัน .NET ของคุณด้วยความสามารถในการประมวลผลภาพอันแข็งแกร่ง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

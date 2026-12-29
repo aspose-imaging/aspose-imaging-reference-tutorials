@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for Java 从 JPEG 图像读取 EXIF 数据
 
 ## 介绍
@@ -147,11 +142,3 @@ EXIF 数据提取有许多实际应用：
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/imaging/14)
 
 通过遵循本指南，您可以使用 Aspose.Imaging 在 Java 应用程序中有效地实现 EXIF 数据读取。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

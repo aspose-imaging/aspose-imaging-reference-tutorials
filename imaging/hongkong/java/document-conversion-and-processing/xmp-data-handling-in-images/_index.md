@@ -86,12 +86,6 @@ url: /zh-hant/java/document-conversion-and-processing/xmp-data-handling-in-image
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 處理圖像中的 XMP 資料
 
 Aspose.Imaging 是一個 **java image processing library**，讓您能夠處理數十種點陣圖與向量格式。在本教學中，您將學會如何使用 Aspose.Imaging for Java 在圖像中嵌入與取得 XMP（Extensible Metadata Platform）資料。完成後，您即可將作者、說明與自訂中繼資料直接儲存於圖像檔案內，使其具備可搜尋且自我描述的特性。
@@ -282,20 +276,11 @@ A：請造訪 [Aspose.Imaging 論壇](https://forum.aspose.com/) 取得社群協
 **測試環境：** Aspose.Imaging for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通 Java 圖像處理：使用 Aspose.Imaging 修改 EXIF 資料](/imaging/java/metadata-exif-operations/java-image-processing-copy-modify-exif-aspose-imaging/)
 - [Java 圖像處理與 Aspose.Imaging：載入、增強與儲存圖像](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [進階 Java 圖像處理與 Aspose.Imaging 函式庫](/imaging/java/advanced-drawing-graphics/mastering-image-processing-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
         

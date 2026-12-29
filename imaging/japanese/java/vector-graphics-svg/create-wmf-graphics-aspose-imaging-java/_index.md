@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java を使用して WMF グラフィックスを作成する方法
 
 Javaアプリケーションにベクターグラフィック機能を追加して強化したいとお考えですか？レポートの作成、ダイナミックな画像の作成、カスタムイラストのデザインなど、Windowsメタファイル（WMF）グラフィックの作成方法を習得すれば、プロジェクトの質を大幅に向上させることができます。このチュートリアルでは、画像処理タスクを簡素化する強力なライブラリ、Aspose.Imaging for Javaを使用してWMFグラフィックを実装する方法を説明します。
@@ -298,11 +293,3 @@ try (WmfImage image = graphics.endRecording()) {
 - [サポートフォーラム](https://forum.aspose.com/c/imaging/14)
 
 さらなる学習とサポートのために、これらのリソースをぜひご活用ください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

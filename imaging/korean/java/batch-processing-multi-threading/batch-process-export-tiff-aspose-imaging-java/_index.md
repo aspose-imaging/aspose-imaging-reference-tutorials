@@ -63,10 +63,6 @@ url: /ko/java/batch-processing-multi-threading/batch-process-export-tiff-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 TIFF 페이지를 회전하고 Aspose로 내보내는 방법
 
 ### 소개
@@ -238,11 +234,3 @@ A: [support forum](https://forum.aspose.com/c/imaging/14)에서 커뮤니티와 
 - [Aspose.Imaging으로 다중 페이지 TIFF 처리하기 (Java)](/imaging/java/image-conversion-and-optimization/raster-image-frame-saving/)
 - [Aspose.Imaging for Java로 다중 페이지 TIFF 프레임 분할](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Aspose.Imaging을 사용한 Java의 효율적인 TIFF 프레임 처리](/imaging/java/format-specific-operations/master-tiff-frame-processing-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

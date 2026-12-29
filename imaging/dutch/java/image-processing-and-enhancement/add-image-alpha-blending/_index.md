@@ -10,12 +10,6 @@ url: /nl/java/image-processing-and-enhancement/add-image-alpha-blending/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PNG-afbeeldingen te mengen met Aspose.Imaging voor Java
 
 Het mengen van PNG‑bestanden is een veelvoorkomende taak wanneer je samengestelde graphics, watermerken of dynamische UI‑elementen moet maken. In deze tutorial leer je **hoe PNG te mengen** afbeeldingen met Aspose.Imaging voor Java, inclusief een overlay‑afbeelding met opaciteitsregeling. We lopen elke stap door, van het opzetten van de omgeving tot het opslaan van de uiteindelijke gemengde afbeelding, zodat je meteen professionele visuals kunt maken.
@@ -150,11 +144,3 @@ Het mengen van PNG‑afbeeldingen met Aspose.Imaging voor Java is eenvoudig en z
 **Laatst bijgewerkt:** 2026-01-09  
 **Getest met:** Aspose.Imaging for Java 24.11 (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

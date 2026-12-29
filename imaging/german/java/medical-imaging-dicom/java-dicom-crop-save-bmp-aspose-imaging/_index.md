@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden, beschneiden und speichern Sie ein DICOM-Bild als BMP mit Aspose.Imaging für Java
 
 ## Einführung
@@ -223,11 +218,3 @@ In diesem Tutorial haben wir das Laden, Zuschneiden und Speichern von DICOM-Bild
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/imaging/14)
 
 Mit diesem umfassenden Leitfaden sind Sie nun in der Lage, die DICOM-Bildverarbeitung in Java mit Aspose.Imaging zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

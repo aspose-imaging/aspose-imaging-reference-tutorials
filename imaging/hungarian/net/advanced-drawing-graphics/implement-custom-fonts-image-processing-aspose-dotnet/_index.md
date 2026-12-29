@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni betűtípus-könyvtárak és képfeldolgozás megvalósítása az Aspose.Imaging for .NET segítségével
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Most már felfedezted, hogyan használhatod az Aspose.Imaging for .NET-et egyén
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Reméljük, hogy ez az oktatóanyag értékes betekintést nyújtott az Aspose.Imaging .NET-hez való hatékony használatába. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

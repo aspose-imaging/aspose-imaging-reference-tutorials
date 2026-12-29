@@ -76,10 +76,6 @@ url: /th/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนสีเส้นโค้งเบเซียร์ใน Java ด้วย Aspose.Imaging
 
 ## บทนำ
@@ -268,10 +264,3 @@ A: ตรวจสอบว่า `pom.xml` ของคุณอ้างอิ
 - [เรียนรู้การสร้างภาพวาดขั้นสูงด้วย Aspose.Imaging สำหรับ Java](/imaging/java/advanced-drawing-graphics/)
 - [เชี่ยวชาญการวาดเส้นใน Java ด้วย Aspose.Imaging: คู่มือขั้นตอนต่อขั้นตอน](/imaging/java/image-creation-drawing/aspose-imaging-java-draw-lines/)
 - [สร้างกราฟิก WMF ใน Java ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์](/imaging/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

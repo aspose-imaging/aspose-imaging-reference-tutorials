@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF konvertálása PDF-be Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -206,11 +201,3 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz WMF fájlokat PDF f
 - [Támogatási fórum](https://forum.aspose.com/c/imaging/14)
 
 Ezen lépések elsajátításával könnyedén elvégezheted a WMF-PDF konverziókat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách vẽ hình ảnh Raster trên Canvas EMF bằng Aspose.Imaging .NET
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Hạn chế chính đến từ tài nguyên hệ thống khả dụng chứ khô
 
 **5. Aspose.Imaging hỗ trợ những định dạng tệp nào cho hình ảnh raster?**
 Aspose.Imaging hỗ trợ nhiều định dạng raster, bao gồm PNG, JPEG, BMP và TIFF, cùng nhiều định dạng khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

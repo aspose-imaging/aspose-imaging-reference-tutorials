@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET Kullanarak JPEG EXIF Etiketleri Nasıl Okunur
 
 ## giriiş
@@ -157,11 +152,3 @@ A5: Ziyaret edin [Aspose.Görüntüleme forumu](https://forum.aspose.com/c/imagi
 - **İndirmek**: En son sürümü şu adresten edinin: [bu sayfa](https://releases.aspose.com/imaging/net/).
 - **Satın almak**: Lisans almak için şu adresi ziyaret edin: [Aspose'un satın alma sitesi](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Şurada mevcuttur: [bu bağlantılar](https://releases.aspose.com/imaging/net/) Ve [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

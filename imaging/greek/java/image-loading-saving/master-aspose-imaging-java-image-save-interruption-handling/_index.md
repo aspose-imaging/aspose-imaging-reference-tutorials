@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τις λειτουργίες αποθήκευσης εικόνας με χειρισμό διακοπών χρησιμοποιώντας το Aspose.Imaging Java
 
 ## Εισαγωγή
@@ -240,11 +235,3 @@ try {
 - **Αγορά και Άδειες Χρήσης:** Για αγορά ή απόκτηση δοκιμαστικών αδειών χρήσης, επισκεφθείτε την ιστοσελίδα [Σελίδα αγορών της Aspose](https://purchase.aspose.com/buy) ή να ζητήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 
 Αυτός ο ολοκληρωμένος οδηγός σας εξοπλίζει με τις γνώσεις για την αποτελεσματική εφαρμογή του χειρισμού διακοπών σε εργασίες επεξεργασίας εικόνας χρησιμοποιώντας το Aspose.Imaging Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

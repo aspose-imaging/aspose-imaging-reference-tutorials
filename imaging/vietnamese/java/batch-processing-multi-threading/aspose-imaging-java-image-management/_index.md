@@ -50,10 +50,6 @@ url: /vi/java/batch-processing-multi-threading/aspose-imaging-java-image-managem
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách triển khai Aspose.Imaging Java: tải, lưu và xóa hình ảnh
 
 ## Giới thiệu
@@ -221,11 +217,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã có nền tảng vững c
 - [Xử lý ảnh hiệu quả trong Java với Aspose.Imaging: Tải, Lọc, Lưu](/imaging/java/getting-started/master-image-processing-java-aspose-imaging/)
 - [Hướng dẫn xử lý ảnh Java: JPEG sang PNG bằng Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [Hướng dẫn xử lý ảnh Java - Xuất ảnh đa luồng với Aspose.Imaging cho Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

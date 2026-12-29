@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý hình ảnh DICOM với Aspose.Imaging cho .NET
-
 
 Bạn có háo hức muốn thành thạo nghệ thuật xử lý hình ảnh DICOM với Aspose.Imaging cho .NET không? Không cần tìm đâu xa! Trong loạt bài hướng dẫn này, chúng tôi sẽ hướng dẫn bạn qua nhiều kỹ thuật khác nhau để nâng cao và xử lý hình ảnh y tế một cách dễ dàng. Cho dù bạn là chuyên gia y tế, nhà phát triển hay chỉ là người học tò mò, các bài hướng dẫn này sẽ trang bị cho bạn kiến thức và kỹ năng để tận dụng tối đa Aspose.Imaging cho .NET.
 
@@ -116,11 +109,3 @@ Tìm hiểu cách xuất hình ảnh sang định dạng DICOM trong .NET bằng
 Tìm hiểu cách thực hiện hiệu ứng thang độ xám trên hình ảnh DICOM bằng Aspose.Imaging cho .NET, một thư viện xử lý hình ảnh mạnh mẽ.
 ### [Hỗ trợ lưu trữ thẻ XMP trong Aspose.Imaging cho .NET](./support-storing-xmp-tags/)
 Tìm hiểu cách thêm siêu dữ liệu XMP vào hình ảnh DICOM bằng Aspose.Imaging cho .NET. Tối ưu hóa quản lý và tổ chức hình ảnh với hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

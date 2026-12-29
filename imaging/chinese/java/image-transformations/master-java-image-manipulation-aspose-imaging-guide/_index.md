@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Imaging 进行 Java 图像处理：综合指南
 
 ## 介绍
@@ -216,11 +211,3 @@ A5: Aspose.Imaging 与大多数 Java 框架兼容。您可以轻松地将其集�
 - **支持**：加入讨论 [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 立即开始使用 Aspose.Imaging for Java 进行实验并释放新的创意可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

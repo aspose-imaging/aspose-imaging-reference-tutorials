@@ -10,12 +10,6 @@ url: /cs/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit prázdný obrázek Aspose – kreslení obdélníků v .NET
 
 Vytváření a manipulace s obrázky v .NET aplikacích může působit odstrašujícím dojmem, ale s Aspose.Imaging můžete **create blank image Aspose** během několika řádků kódu a poté na něm kreslit tvary. V tomto tutoriálu projdeme celý proces — od nastavení prázdného plátna po kreslení obdélníků — abyste mohli okamžitě začít přidávat grafiku do svých .NET projektů.
@@ -126,14 +120,6 @@ A: Nahraďte `BmpOptions` za `PngOptions` a podle toho upravte příponu souboru
 
 **Q: Kde najdu podrobnější dokumentaci?**  
 A: Přístup k úplné referenci API získáte [zde](https://reference.aspose.com/imaging/net/) a můžete se připojit ke komunitě na [fóru Aspose.Imaging](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

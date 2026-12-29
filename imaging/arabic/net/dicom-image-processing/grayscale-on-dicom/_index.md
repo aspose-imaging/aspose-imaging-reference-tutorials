@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صور DICOM بدرجات الرمادي مع Aspose.Imaging لـ .NET
 
 إذا كنت تعمل على بيانات التصوير الطبي بتنسيق DICOM وتحتاج إلى إجراء تحويلات تدرج الرمادي، فإن Aspose.Imaging for .NET يقدم حلاً فعالاً. في هذا البرنامج التعليمي المفصل، سنشرح لك عملية تحويل صورة DICOM إلى تدرج الرمادي باستخدام Aspose.Imaging. تُعد هذه المكتبة أداة متعددة الاستخدامات تتيح لك العمل مع تنسيقات صور متنوعة، بما في ذلك DICOM، في بيئة .NET. هيا بنا نبدأ!
@@ -93,11 +87,3 @@ image.Save(dataDir + "GrayscalingOnDICOM_out.bmp", new BmpOptions());
 ### س5: كيف يمكنني الحصول على الدعم لـ Aspose.Imaging؟
 
 ج5: إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة، يمكنك زيارة [منتدى Aspose.Imaging](https://forum.aspose.com/) لطلب المساعدة من المجتمع أو الاتصال بفريق الدعم الخاص بهم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

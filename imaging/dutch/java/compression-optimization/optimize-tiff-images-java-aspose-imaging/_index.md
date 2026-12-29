@@ -13,11 +13,6 @@ url: /nl/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe TIFF-afbeeldingen efficiënt te schalen in Java met Aspose.Imaging
 
 ## Inleiding
@@ -216,14 +211,6 @@ A: Bezoek het [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14) voor
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 Met deze gids ben je klaar om TIFF‑afbeeldingen efficiënt te laden, schalen en opslaan in Java terwijl je het geheugenverbruik onder controle houdt. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

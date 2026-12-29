@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Imaging Java: โหลดและปรับปรุงภาพ DICOM
 
 ## การแนะนำ
@@ -206,11 +201,3 @@ try (FileInputStream fis = new FileInputStream(file)) {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/imaging/14)
 
 ด้วยบทช่วยสอนนี้ ตอนนี้คุณก็พร้อมที่จะปรับปรุงแอปพลิเคชัน Java ของคุณด้วยความสามารถในการประมวลผลภาพอันทรงพลังโดยใช้ Aspose.Imaging แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

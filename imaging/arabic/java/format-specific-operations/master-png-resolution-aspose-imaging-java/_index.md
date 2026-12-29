@@ -78,10 +78,6 @@ url: /ar/java/format-specific-operations/master-png-resolution-aspose-imaging-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط دقة PNG في Java باستخدام Aspose.Imaging
 
 ## مقدمة
@@ -290,10 +286,3 @@ try (PngImage png = new PngImage(width, height)) {
 - [إتقان شفافية PNG في Java باستخدام مكتبة Aspose.Imaging](/imaging/java/image-masking-transparency/mastering-png-opacity-aspose-imaging-java/)
 - [دقة صورة Java – إتقان محاذاة دقة الصورة مع Aspose.Imaging لـ Java](/imaging/java/image-processing-and-enhancement/image-resolution-alignment/)
 - [إتقان تحميل الصور في Java باستخدام Aspose.Imaging: دليل خطوة بخطوة](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

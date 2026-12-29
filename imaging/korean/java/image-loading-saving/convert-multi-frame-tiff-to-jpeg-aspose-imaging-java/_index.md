@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for Java를 사용하여 다중 프레임 TIFF 이미지를 JPEG로 변환하는 방법
 
 ## 소개
@@ -259,11 +254,3 @@ Aspose.Imaging을 사용하여 Java에서 이미지 처리 작업을 수행하�
 - [지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 이러한 리소스와 새로운 지식을 활용하면 Aspose.Imaging for Java를 사용하여 TIFF 이미지를 JPEG로 변환할 준비가 완료되었습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

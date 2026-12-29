@@ -58,12 +58,6 @@ url: /ru/java/document-conversion-and-processing/convert-png-images-to-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF из PNG‑изображений с помощью Aspose.Imaging для Java
 
 ## Быстрые ответы
@@ -179,12 +173,3 @@ pngImage.save(dataDir + "output.pdf", exportOptions);
 - [Конвертировать растровые изображения в PDF с помощью Aspose.Imaging для Java](/imaging/java/document-conversion-and-processing/convert-raster-images-to-pdf/)
 - [Обработка PNG‑изображений в Java с Aspose.Imaging: Полное руководство](/imaging/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/)
 - [Конвертировать WebP в PDF с помощью Aspose.Imaging в Java: Пошаговое руководство](/imaging/java/format-conversion-export/convert-webp-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 WMF를 SVG로 변환하는 방법
 
 ## 소개
@@ -193,11 +188,3 @@ image.save(outputFileNameSvg, svgOptions);
 - [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Imaging을 Java로 효과적으로 구현하여 WMF 파일을 SVG로 변환하고 다양한 기능을 살펴볼 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

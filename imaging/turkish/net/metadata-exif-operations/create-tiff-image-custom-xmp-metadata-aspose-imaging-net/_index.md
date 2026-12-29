@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET Kullanarak Özel XMP Meta Verileriyle TIFF Görüntüleri Oluşturun ve Kaydedin
 ## giriiş
 Yazılım geliştirme veya dijital varlık yönetimi üzerinde çalışırken görüntü meta verilerini etkili bir şekilde yönetmek mi istiyorsunuz? Görüntü meta verilerini yönetmek, hassas düzenleme ve organizasyon için olmazsa olmazdır. Bu eğitim, Aspose.Imaging for .NET kullanarak özel XMP meta verileriyle TIFF görüntüleri oluşturma ve kaydetme, iş akışınızı geliştirme ve kapsamlı meta veri kayıtlarını zahmetsizce sürdürme konusunda size rehberlik edecektir.
@@ -199,11 +194,3 @@ using (var ms = new MemoryStream())
 
 ## Çözüm
 Bu eğitimde, Aspose.Imaging for .NET kullanarak özel XMP meta verileriyle TIFF resimlerinin nasıl oluşturulacağını ve kaydedileceğini inceledik. Belirtilen adımları izleyerek, resim yönetimi yeteneklerinizi geliştirebilir ve kapsamlı meta veri kayıtları sağlayabilirsiniz. Anlayışınızı derinleştirmek için, farklı meta veri paketi türleriyle daha fazla deney yapın ve Aspose.Imaging tarafından sunulan ek özellikleri keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

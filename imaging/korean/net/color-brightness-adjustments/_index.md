@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging을 사용한 .NET 색상 및 밝기 조정 튜토리얼
 
 Aspose.Imaging .NET 튜토리얼을 활용하여 색상 및 밝기 조정을 통해 이미지 품질을 향상시키는 방법을 알아보세요. 이 단계별 가이드는 밝기, 대비 및 감마 값을 조정하고, 자동 보정을 구현하고, 색상 속성을 프로그래밍 방식으로 미세 조정하는 방법을 알려줍니다. 각 튜토리얼은 일반적인 향상 시나리오에 대한 실용적인 C# 코드 예제를 제공하여 이미지 품질과 시각적 매력을 향상시키는 더욱 효과적인 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -39,11 +34,3 @@ Aspose.Imaging for .NET을 사용하여 이미지를 효율적으로 로드하�
 - [Aspose.Imaging 포럼](https://forum.aspose.com/c/imaging)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

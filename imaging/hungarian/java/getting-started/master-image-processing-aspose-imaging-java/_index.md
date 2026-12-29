@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan sajátíthatod el a képfeldolgozást az Aspose.Imaging Java segítségével: JPG-k átméretezése és TIFF-keretek létrehozása
 
 ## Bevezetés
@@ -210,11 +205,3 @@ Most már elsajátítottad a JPG képek átméretezését és a több képkocká
    Több kép egyetlen fájlba való összevonásával megkönnyíti a kapcsolódó képek nagyméretű gyűjteményeinek kezelését és terjesztését.
 
 További forrásokért lásd az Aspose.Imaging oldalát. [dokumentáció](https://reference.aspose.com/imaging/java/) és fedezd fel a [letöltési oldal](https://releases.aspose.com/imaging/java/) a legújabb frissítésekért. Bármilyen támogatási kérdés esetén látogassa meg a következőt: [Aspose fórum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по обработке медицинских изображений Java и DICOM для Aspose.Imaging
 
 Наши руководства по медицинской визуализации покажут вам, как обрабатывать файлы DICOM с помощью Aspose.Imaging в Java. Эти специализированные руководства знакомят вас с настройками медицинских изображений, манипуляциями с тегами DICOM, методами сжатия и преобразованиями форматов, характерными для рабочих процессов медицинской визуализации. Каждое руководство содержит подробные примеры кода Java для сценариев медицинской визуализации, помогая вам создавать приложения для здравоохранения, которые могут эффективно обрабатывать и управлять данными медицинских изображений, сохраняя при этом качество диагностики.
@@ -90,11 +85,3 @@
 - [Форум Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

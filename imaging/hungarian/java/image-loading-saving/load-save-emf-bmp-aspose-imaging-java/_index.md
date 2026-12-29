@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Oktatóanyag: EMF fájlok betöltése és mentése BMP formátumban Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -175,11 +170,3 @@ V: Mindig tesztelj különböző fájlméretekkel, kezeld a kivételeket szabál
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Az oktatóanyag követésével hatékonyan kezelheted az EMF fájlokat, és kihasználhatod az Aspose.Imaging hatékony funkcióit Java projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ tags:
 title: Aspose.Imaging képfeldolgozási útmutató .NET és Java számára
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging képfeldolgozási útmutató .NET és Java számára
 
 ## Gyors válaszok
@@ -89,9 +85,8 @@ Adja hozzá a Maven függőséget vagy töltse le a JAR-t, helyezze el a licencf
 
 ## Aspose.Imaging .NET tutorialok
 
-{{% alert color="primary" %}}
-Fedezze fel, hogyan alakíthatja át az Aspose.Imaging .NET a képfeldolgozási képességeit. Tutorialjaink mindent lefednek az alapvető képszerkesztéstől a fejlett grafikus programozásig, az orvosi képalkotásig (DICOM), és a nagy teljesítményű kötegelt feldolgozásig. Tanulja meg, hogyan valósítson meg kifinomult szűrőket, dolgozzon vektorgrafikákkal, optimalizálja a memóriahasználatot, és hozzon létre professzionális képszerkesztő alkalmazásokat.
-{{% /alert %}}
+> [!NOTE]
+> Fedezze fel, hogyan alakíthatja át az Aspose.Imaging .NET a képfeldolgozási képességeit. Tutorialjaink mindent lefednek az alapvető képszerkesztéstől a fejlett grafikus programozásig, az orvosi képalkotásig (DICOM), és a nagy teljesítményű kötegelt feldolgozásig. Tanulja meg, hogyan valósítson meg kifinomult szűrőket, dolgozzon vektorgrafikákkal, optimalizálja a memóriahasználatot, és hozzon létre professzionális képszerkesztő alkalmazásokat.
 
 ### Alapvető .NET képfeldolgozási tutorialok
 
@@ -126,9 +121,8 @@ Fedezze fel, hogyan alakíthatja át az Aspose.Imaging .NET a képfeldolgozási 
 
 ## Aspose.Imaging for Java tutorialok
 
-{{% alert color="primary" %}}
-Az Aspose.Imaging for Java felhatalmazza a fejlesztőket, hogy robusztus képfeldolgozó megoldásokat valósítsanak meg vállalati alkalmazásokban. Átfogó Java tutorialjaink bemutatják, hogyan kezelhetők összetett képműveletek, az alapvető formátumkonverziótól a fejlett orvosi képalkotási munkafolyamatokig. Sajátítsa el a professzionális technikákat a képjavításhoz, szűréshez, tömörítéshez és kötegelt feldolgozáshoz, miközben optimális teljesítményt tart fenn több szálas környezetben.
-{{% /alert %}}
+> [!NOTE]
+> Az Aspose.Imaging for Java felhatalmazza a fejlesztőket, hogy robusztus képfeldolgozó megoldásokat valósítsanak meg vállalati alkalmazásokban. Átfogó Java tutorialjaink bemutatják, hogyan kezelhetők összetett képműveletek, az alapvető formátumkonverziótól a fejlett orvosi képalkotási munkafolyamatokig. Sajátítsa el a professzionális technikákat a képjavításhoz, szűréshez, tömörítéshez és kötegelt feldolgozáshoz, miközben optimális teljesítményt tart fenn több szálas környezetben.
 
 ### Alapvető Java képfeldolgozási tutorialok
 
@@ -212,10 +206,3 @@ A: Az “Kötegelt feldolgozás és több szálas feldolgozás” alatti minden 
 **Utoljára frissítve:** 2026-10-24  
 **Tesztelve:** Aspose.Imaging 24.12 .NET és Java számára  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

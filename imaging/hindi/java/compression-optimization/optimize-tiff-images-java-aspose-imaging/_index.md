@@ -13,11 +13,6 @@ url: /hi/java/compression-optimization/optimize-tiff-images-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Imaging के साथ TIFF छवियों को कुशलतापूर्वक रिसाइज़ कैसे करें
 
 ## परिचय
@@ -216,14 +211,6 @@ A: समुदाय और आधिकारिक समर्थन के 
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड के साथ, आप जावा में मेमोरी उपयोग को नियंत्रित रखते हुए TIFF छवियों को कुशलतापूर्वक लोड, रिसाइज़ और सेव करने के लिए तैयार हैं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

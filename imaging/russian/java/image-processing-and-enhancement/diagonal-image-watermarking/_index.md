@@ -10,12 +10,6 @@ url: /ru/java/image-processing-and-enhancement/diagonal-image-watermarking/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить водяной знак – Диагональное наложение изображения (Java)
 
 Если вы хотите **how to add watermark** к своим изображениям со стильной диагональной ориентацией, Aspose.Imaging for Java делает это без усилий. В этом пошаговом руководстве мы покажем, как добавить текстовый водяной знак, повернутый на 45 градусов, к JPG (или любому поддерживаемому) изображению. Не нужно быть мастером Java — каждый блок объясняется простым языком, чтобы вы могли воспроизвести результат за несколько минут.
@@ -174,11 +168,3 @@ image.save("Your Document Directory" + "AddDiagonalWatermarkToImage_out.jpg");
 **Последнее обновление:** 2026-01-09  
 **Тестировано с:** Aspose.Imaging for Java 24.11 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /ar/java/advanced-drawing-graphics/master-image-manipulation-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير حجم صورة java باستخدام Aspose Imaging وقراءة الحجم
 
 ## مقدمة
@@ -327,11 +323,3 @@ try (RasterImage raster = (RasterImage) Image.load(dataDir + "aspose-logo.jpg"))
 - [دروس معالجة الصور في Java: تحويل JPEG إلى PNG باستخدام Aspose.Imaging](/imaging/java/format-conversion-export/convert-jpeg-to-png-aspose-imaging-java/)
 - [دليل تحميل الصور في Java باستخدام Aspose.Imaging: خطوة‑بخطوة](/imaging/java/image-loading-saving/load-images-java-aspose-imaging-guide/)
 - [دليل شامل لتعديل الصور في Java باستخدام Aspose.Imaging](/imaging/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

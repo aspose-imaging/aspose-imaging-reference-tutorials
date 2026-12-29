@@ -21,12 +21,6 @@ Make sure to keep markdown syntax.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tom bild Aspose – Rita rektanglar i .NET
 
 Att skapa och manipulera bilder i .NET‑applikationer kan kännas skrämmande, men med Aspose.Imaging kan du **skapa en tom bild Aspose** med bara några rader kod och sedan rita former på den. I den här handledningen går vi igenom hela processen — från att skapa en tom duk till att rita rektanglar—så att du snabbt kan börja lägga till grafik i dina .NET‑projekt.
@@ -137,14 +131,6 @@ A: Byt ut `BmpOptions` mot `PngOptions` och justera filändelsen därefter.
 
 **Q: Var kan jag hitta mer detaljerad dokumentation?**  
 A: Se hela API‑referensen [här](https://reference.aspose.com/imaging/net/) och gå med i communityn på [Aspose.Imaging‑forumet](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

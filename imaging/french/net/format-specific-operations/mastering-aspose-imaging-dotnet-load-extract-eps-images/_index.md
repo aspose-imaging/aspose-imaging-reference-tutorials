@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Imaging pour .NET : chargement et extraction d'images EPS
 
 ## Introduction
@@ -208,11 +203,3 @@ Prêt à passer à la vitesse supérieure ? Essayez cette solution en situation
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Grâce à ce guide, vous serez parfaitement équipé pour exploiter Aspose.Imaging et gérer efficacement vos fichiers EPS dans vos applications .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

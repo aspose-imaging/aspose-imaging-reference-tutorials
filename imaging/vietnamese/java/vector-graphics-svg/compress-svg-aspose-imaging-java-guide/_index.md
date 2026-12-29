@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về cách nén tệp SVG bằng Aspose.Imaging cho Java
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tải, cấu hình 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Bằng cách sử dụng các tài nguyên này, bạn có thể khám phá thêm khả năng của Aspose.Imaging và nâng cao các ứng dụng Java của mình bằng các chức năng xử lý hình ảnh mạnh mẽ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

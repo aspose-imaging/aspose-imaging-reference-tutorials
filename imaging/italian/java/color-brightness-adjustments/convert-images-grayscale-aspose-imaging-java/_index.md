@@ -18,11 +18,6 @@ weight: 1
 
  unchanged placeholders.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come memorizzare nella cache le immagini e convertirle in scala di grigi con Aspose.Imaging Java
 
 ## Introduzione
@@ -186,11 +181,3 @@ A: Controlla regolarmente la [pagina delle versioni di Aspose.Imaging](https://r
 **Ultimo aggiornamento:** 2026-03-15  
 **Testato con:** Aspose.Imaging 25.5 per Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

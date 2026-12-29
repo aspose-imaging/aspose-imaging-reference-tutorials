@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bézier-curven tekenen in Aspose.Imaging voor .NET
 
 Aspose.Imaging voor .NET is een krachtige bibliotheek die uitgebreide ondersteuning biedt voor beeldmanipulatie en -verwerking. In deze tutorial begeleiden we u bij het tekenen van Bézier-curven met Aspose.Imaging voor .NET. Bézier-curven zijn essentieel voor het creëren van vloeiende en visueel aantrekkelijke graphics in uw .NET-applicaties.
@@ -134,11 +128,3 @@ A4: Ja, Aspose.Imaging voor .NET ondersteunt een breed scala aan afbeeldingsform
 ### V5: Waar kan ik aanvullende bronnen en ondersteuning vinden voor Aspose.Imaging voor .NET?
 
 A5: Je kunt de [documentatie](https://reference.aspose.com/imaging/net/) voor Aspose.Imaging voor .NET en zoek hulp in de [Aspose.Imaging forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

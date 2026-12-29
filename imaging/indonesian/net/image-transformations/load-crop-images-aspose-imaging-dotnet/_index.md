@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pemuatan dan Pemotongan Gambar yang Efisien dengan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -183,11 +178,3 @@ Untuk lebih mengembangkan keterampilan Anda, pertimbangkan untuk menjelajahi fit
 - **Forum Dukungan:** https://forum.aspose.com/c/imaging/14
 
 Mulailah mengintegrasikan teknik penanganan gambar ini ke dalam proyek Anda hari ini dan lihat perbedaan dalam kinerja dan efisiensi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

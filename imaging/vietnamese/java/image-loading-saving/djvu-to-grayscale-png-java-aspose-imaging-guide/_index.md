@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ chuyển đổi hình ảnh DjVu trong Java: Hướng dẫn sử dụng Aspose.Imaging
 
 ## Giới thiệu
@@ -209,11 +204,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/imagi
 - **Mua:** Mua giấy phép để được truy cập và hỗ trợ đầy đủ [đây](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để kiểm tra các tính năng [đây](https://releases.aspose.com/imaging/java/).
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

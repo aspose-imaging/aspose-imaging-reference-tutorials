@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging Java: تحميل صور DICOM وحفظها
 
 ## مقدمة
@@ -184,11 +179,3 @@ Utils.deleteFile("YOUR_OUTPUT_DIRECTORY/SupportDicomYBR422.png");
 - **منتدى الدعم:** [مجتمع Aspose](https://forum.aspose.com/c/imaging/14)
 
 هذا الدليل الشامل يزودك بالمهارات اللازمة لإدارة صور DICOM بكفاءة في تطبيقات Java باستخدام Aspose.Imaging. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

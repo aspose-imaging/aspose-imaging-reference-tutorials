@@ -9,12 +9,6 @@ url: /vi/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Hình Bầu Tròn với Aspose.Imaging cho .NET
 
 Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn **cách vẽ hình bầu tròn** bằng Aspose.Imaging cho .NET. Aspose.Imaging là một thư viện mạnh mẽ cho phép bạn thao tác và tạo ảnh ở nhiều định dạng khác nhau trong các ứng dụng .NET. Chúng tôi sẽ bắt đầu bằng cách giới thiệu khái niệm và các yêu cầu trước, sau đó chia nhỏ từng ví dụ thành nhiều bước để đảm bảo bạn hiểu rõ.
@@ -163,14 +157,6 @@ Bạn có thể truy cập tài liệu chi tiết về Aspose.Imaging cho .NET t
 ### Q5: Làm sao tôi có thể nhận hỗ trợ cho Aspose.Imaging cho .NET nếu gặp vấn đề?
 
 Bạn có thể tìm kiếm hỗ trợ và tham gia cộng đồng Aspose trên [diễn đàn](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

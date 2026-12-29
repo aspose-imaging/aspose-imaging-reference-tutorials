@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar bilder till gråskala JPEG med Aspose.Imaging för .NET
 
 ## Introduktion
@@ -164,11 +159,3 @@ Redo att dyka djupare? Försök att implementera dessa tekniker idag!
 - **Gratis provperiod:** https://releases.aspose.com/imaging/net/
 - **Tillfällig licens:** https://purchase.aspose.com/temporary-license/
 - **Stöd:** https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

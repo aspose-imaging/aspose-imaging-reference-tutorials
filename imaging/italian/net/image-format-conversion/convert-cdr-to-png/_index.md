@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti CDR in PNG con Aspose.Imaging per .NET
 
 ## Introduzione
@@ -111,11 +105,3 @@ A4: Aspose.Imaging supporta un'ampia gamma di formati immagine, tra cui BMP, JPE
 ### D5: Dove posso ottenere supporto o porre domande su Aspose.Imaging per .NET?
 
 A5: Puoi visitare il [Forum di Aspose.Imaging](https://forum.aspose.com/) per supporto, domande e discussioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

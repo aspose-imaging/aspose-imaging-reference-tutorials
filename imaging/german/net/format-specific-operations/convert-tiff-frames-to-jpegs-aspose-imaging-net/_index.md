@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie TIFF-Frames mit Aspose.Imaging .NET in JPEGs: Ein umfassendes Tutorial
 
 ## Einführung
@@ -227,11 +222,3 @@ Sie haben nun gelernt, wie Sie TIFF-Frames mit Aspose.Imaging für .NET effektiv
    - Es handelt sich um eine leistungsstarke Bibliothek, die die Bildbearbeitung, einschließlich Konvertierungs- und Bearbeitungsaufgaben, vereinfacht.
 2. **Kann ich TIFF-Bilder mit Aspose.Imaging in andere Formate als JPEG konvertieren?**
    - Ja, Aspose.Imaging unterstützt eine Vielzahl von Bildformaten für die Konvertierung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

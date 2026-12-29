@@ -14,12 +14,6 @@ keywords:
 - expand image canvas java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Crop Image to Rectangle with Aspose.Imaging for Java
 
 In today’s fast‑moving digital world, knowing **how to crop image** quickly and reliably is a core requirement for any Java‑based image workflow. Whether you’re trimming user‑uploaded photos for a web service, generating consistent thumbnails for an e‑commerce catalog, or preparing assets for a marketing campaign, Aspose.Imaging for Java provides a clean, high‑performance API to get the job done. In this tutorial we’ll walk through cropping a rectangle from an image and expanding an image canvas—perfect for anyone looking to master Java image processing techniques.
@@ -135,11 +129,3 @@ You’ve now learned **how to crop image** to a rectangle and even **expand imag
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

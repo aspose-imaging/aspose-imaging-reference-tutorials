@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # برنامج تعليمي شامل: تنفيذ Aspose.Imaging باستخدام Java لإخفاء الصور يدويًا وتصديرها
 
 ## مقدمة
@@ -219,11 +214,3 @@ try (MaskingResult maskingResults = new ImageMasking(image).decompose(maskingOpt
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/imaging/java/)
 - [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور باستخدام Aspose.Imaging Java: تحميل ملفات FODG وحفظها بتنسيق PNG
 
 ## مقدمة
@@ -216,11 +211,3 @@ public class FeatureSaveImageAsPng {
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
 
 بإتقان هذه التقنيات، ستكون على الطريق الصحيح للاستفادة من Aspose.Imaging في مهام معالجة الصور المعقدة بلغة Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

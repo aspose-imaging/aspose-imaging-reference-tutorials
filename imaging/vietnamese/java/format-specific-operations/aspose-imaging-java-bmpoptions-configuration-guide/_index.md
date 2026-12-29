@@ -49,11 +49,6 @@ url: /vi/java/format-specific-operations/aspose-imaging-java-bmpoptions-configur
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo ảnh BMP Java với Aspose.Imaging BmpOptions
 
 ## Giới thiệu
@@ -248,12 +243,3 @@ Cấu hình `BmpOptions` hữu ích trong một số kịch bản thực tế:
 - [Cách tạo ảnh BMP với Aspose.Imaging cho Java: Hướng dẫn toàn diện](/imaging/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/)
 - [Hướng dẫn toàn diện: Aspose.Imaging Java cho xử lý và xuất ảnh](/imaging/java/getting-started/aspose-imaging-java-image-processing-guide/)
 - [Xử lý ảnh PNG hiệu quả với Aspose.Imaging cho Java - Hướng dẫn từng bước](/imaging/java/format-specific-operations/aspose-imaging-java-png-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

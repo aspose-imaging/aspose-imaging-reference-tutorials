@@ -15,11 +15,6 @@ url: /hi/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java का उपयोग इमेज संपीड़न और फ़ॉर्मेट रूपांतरण के लिए कैसे करें
 
 डिजिटल इमेजिंग के क्षेत्र में, कुशल फ़ाइल प्रबंधन अत्यंत महत्वपूर्ण है, विशेष रूप से जब बड़ी मात्रा में उच्च‑रिज़ॉल्यूशन छवियों से निपटना हो। चाहे आप एक डेवलपर हों या फ़ोटोग्राफ़र, **how to use Aspose** को प्रभावी ढंग से उपयोग करना समय और स्टोरेज स्पेस दोनों बचा सकता है। इस ट्यूटोरियल में आप सीखेंगे कि कैसे एक PNG को संपीड़ित करें, इसे Deflate संपीड़न का उपयोग करके TIFF में बदलें, अल्फा चैनल की जाँच करें, और फिर इमेज को फिर से PNG में true‑color ट्रांसपैरेंसी के साथ बदलें—सभी Aspose.Imaging for Java के साथ।
@@ -185,11 +180,3 @@ A: एक मुफ्त ट्रायल उपलब्ध है; हा�
 - **फ़्री ट्रायल:** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **अस्थायी लाइसेंस:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **समर्थन:** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging 在 Java 中实现线条和形状绘制
 
 ## 介绍
@@ -244,11 +239,3 @@ try (EmfImage image = graphics.endRecording()) {
 - [支持论坛](https://forum.aspose.com/c/imaging/14)
 
 现在您已经掌握了使用 Aspose.Imaging for Java 实现绘图功能的全面指南，可以开始尝试并将这些技术集成到您的项目中了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

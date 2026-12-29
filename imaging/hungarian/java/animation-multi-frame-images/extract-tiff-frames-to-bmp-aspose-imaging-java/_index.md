@@ -49,10 +49,6 @@ url: /hu/java/animation-multi-frame-images/extract-tiff-frames-to-bmp-aspose-ima
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF keret kinyerése BMP formátumba Aspose.Imaging Java használatával
 
 ## Bevezetés
@@ -220,10 +216,3 @@ A: Teljesen. Csomagold a kódrészletet egy ciklusba, amely beolvas egy mappát 
 - [Többkeretes TIFF konvertálása JPEG-re Aspose.Imaging for Java segítségével – Teljes útmutató](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Többoldalas TIFF keretek szétválasztása Aspose.Imaging for Java-val](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [többkeretes TIFF feldolgozása Java-ban Aspose.Imaging használatával](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

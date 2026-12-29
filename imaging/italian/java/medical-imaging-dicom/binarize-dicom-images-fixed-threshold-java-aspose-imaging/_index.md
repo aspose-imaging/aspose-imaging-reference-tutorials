@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come eseguire la binarizzazione con soglia fissa su immagini DICOM utilizzando Aspose.Imaging per Java
 
 ## Introduzione
@@ -174,11 +169,3 @@ Pronti a provarlo? Implementate questa soluzione nel vostro progetto oggi stesso
 - **Prova gratuita e licenza temporanea**: Prova prima di acquistare su [Comunicati stampa](https://releases.aspose.com/imaging/java/) o ottenere una licenza temporanea da [Licenze temporanee](https://purchase.aspose.com/temporary-license/).
 
 Seguendo questo tutorial, dovresti essere in grado di implementare efficacemente la binarizzazione a soglia fissa su immagini DICOM utilizzando Aspose.Imaging per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

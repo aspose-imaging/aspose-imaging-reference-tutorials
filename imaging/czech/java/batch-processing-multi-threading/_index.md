@@ -70,10 +70,6 @@ url: /cs/java/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paralelní zpracování obrázků v Javě s Aspose.Imaging
 
 Zpracování tisíců obrázků jeden po druhém se rychle stává úzkým místem v moderních Java aplikacích. **Parallel image processing java** rozděluje zátěž mezi všechny dostupné CPU jádra, což dramaticky zkracuje dobu provádění a zároveň udržuje předvídatelnou spotřebu paměti. V tomto tutoriálu uvidíte, jak Aspose.Imaging pro Javu usnadňuje dávkové zpracování, škálování a ladění výkonu, a projdete kompletním, připraveným pracovním postupem pro produkci.
@@ -112,16 +108,16 @@ Pro efektivní dávkové zpracování obrázků nejprve shromážděte všechny 
 
 ## Dostupné tutoriály
 
-### [Dávkové zpracování TIFF souborů s Aspose.Imaging pro Java – Tutoriál]({{< relref "./batch-process-export-tiff-aspose-imaging-java/" >}})
+### [Dávkové zpracování TIFF souborů s Aspose.Imaging pro Java – Tutoriál](./batch-process-export-tiff-aspose-imaging-java/)
 Naučte se efektivně dávkově zpracovávat a exportovat TIFF obrázky pomocí Aspose.Imaging v Javě. Zjednodušte svůj workflow zpracování obrázků.
 
-### [Mistrovské řízení obrázků v Javě s Aspose.Imaging: dávky a multithreading]({{< relref "./aspose-imaging-java-image-management/" >}})
+### [Mistrovské řízení obrázků v Javě s Aspose.Imaging: dávky a multithreading](./aspose-imaging-java-image-management/)
 Naučte se efektivně načítat, ukládat a mazat obrázky pomocí Aspose.Imaging pro Javu. Vylepšete své Java aplikace pomocí výkonných technik správy obrázků.
 
-### [Paralelní zpracování obrázků v Javě s Aspose.Imaging: multithreading a dávkové zpracování]({{< relref "./parallel-image-processing-aspose-imaging-java/" >}})
+### [Paralelní zpracování obrázků v Javě s Aspose.Imaging: multithreading a dávkové zpracování](./parallel-image-processing-aspose-imaging-java/)
 Naučte se zvýšit efektivitu zpracování obrázků pomocí Aspose.Imaging a ExecutorService pro paralelní úlohy v Javě. Zvýšte produktivitu pomocí technik multithreadingu.
 
-### [Synchronizovaný přístup ke streamům v Javě s Aspose.Imaging: kompletní průvodce]({{< relref "./implement-synchronized-stream-access-aspose-imaging-java/" >}})
+### [Synchronizovaný přístup ke streamům v Javě s Aspose.Imaging: kompletní průvodce](./implement-synchronized-stream-access-aspose-imaging-java/)
 Naučte se implementovat synchronizovaný přístup ke streamům pomocí Aspose.Imaging pro Javu. Zajistěte thread‑safe operace a zlepšete výkon ve svých multithreaded aplikacích.
 
 ## Další zdroje
@@ -156,14 +152,6 @@ A: Tutoriál „Paralelní zpracování obrázků v Javě s Aspose.Imaging : m
 **Testováno s:** Aspose.Imaging 24.12 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 ExecutorService executor = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
@@ -187,11 +175,3 @@ executor.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
 - [Tutoriál zpracování obrázků v Javě – Vícevláknový export obrázků s Aspose.Imaging pro Java](/imaging/java/image-conversion-and-optimization/multi-threaded-image-export/)
 - [Zpracování obrázků v Javě s Aspose.Imaging: Efektivní načítání a extrakce pixelů](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/)
 - [Mistrovství v Aspose.Imaging pro Java: Techniky zpracování obrázků a optimalizace](/imaging/java/image-transformations/mastering-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

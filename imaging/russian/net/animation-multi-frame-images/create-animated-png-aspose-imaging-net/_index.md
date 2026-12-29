@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание анимированных PNG-файлов (APNG) из отдельных изображений с помощью Aspose.Imaging для .NET
 
 Создание динамических визуальных эффектов из статических изображений может улучшить ваши проекты, особенно когда вам нужна анимация без накладных расходов на видеофайлы. Это всеобъемлющее руководство проведет вас через создание анимированного PNG (APNG) из одного изображения с помощью Aspose.Imaging для .NET.
@@ -175,11 +170,3 @@ apngImage.Save();
 - **Поддерживать**: Присоединяйтесь к обсуждениям или задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/imaging/14).
 
 Начните свой путь по созданию захватывающих анимаций с помощью Aspose.Imaging для .NET, улучшая как свои технические навыки, так и результаты проекта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

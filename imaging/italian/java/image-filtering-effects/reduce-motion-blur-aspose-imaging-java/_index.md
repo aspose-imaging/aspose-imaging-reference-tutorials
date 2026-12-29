@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come ridurre la sfocatura da movimento nelle immagini utilizzando Aspose.Imaging Java
 
 ## Introduzione
@@ -240,11 +235,3 @@ Per ulteriori approfondimenti e supporto, fare riferimento alle seguenti risorse
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/imaging/14)
 
 Questa guida completa ti fornirà le conoscenze necessarie per ridurre efficacemente il motion blur nelle tue immagini utilizzando Aspose.Imaging per Java. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

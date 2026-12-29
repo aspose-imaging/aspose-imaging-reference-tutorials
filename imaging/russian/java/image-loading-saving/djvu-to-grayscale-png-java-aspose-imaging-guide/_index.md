@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение преобразования изображений DjVu в Java: руководство по использованию Aspose.Imaging
 
 ## Введение
@@ -209,11 +204,3 @@ A5: Посетите [Форум поддержки Aspose](https://forum.aspose
 - **Покупка:** Купите лицензию для полного доступа и поддержки [здесь](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы протестировать функции [здесь](https://releases.aspose.com/imaging/java/).
 - **Временная лицензия:** Получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

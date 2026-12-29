@@ -8,12 +8,6 @@ date: 2026-01-09
 url: /java/image-processing-and-enhancement/diagonal-image-watermarking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Watermark – Diagonal Image Watermarking (Java)
 
 If you're looking to **how to add watermark** to your pictures with a stylish diagonal orientation, Aspose.Imaging for Java makes it painless. In this step‑by‑step tutorial we’ll walk through adding a 45‑degree rotated text watermark to a JPG (or any supported) image. You don’t need to be a Java wizard – each block is explained in plain language so you can replicate the result in minutes.
@@ -172,11 +166,3 @@ When you open `AddDiagonalWatermarkToImage_out.jpg` you’ll see the red, semi�
 **Last Updated:** 2026-01-09  
 **Tested With:** Aspose.Imaging for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,11 +50,6 @@ url: /id/java/format-specific-operations/aspose-imaging-java-png-processing-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Pengolahan Gambar: PNG dengan Aspose.Imaging untuk Java
 
 **Pendahuluan**
@@ -218,12 +213,3 @@ A: Tentu – atur tipe filter yang berbeda pada instance `PngOptions` yang sama 
 - [Pemrosesan Gambar Java dengan Aspose.Imaging: Memuat, Meningkatkan & Menyimpan Gambar](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Mengonversi PNG ke JPEG di Java dengan Aspose.Imaging: Panduan Komprehensif](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
 - [Mengonversi PNG ke PDF di Java dengan Aspose.Imaging: Panduan Lengkap](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

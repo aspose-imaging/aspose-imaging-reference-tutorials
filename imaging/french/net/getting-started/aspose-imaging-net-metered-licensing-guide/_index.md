@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de licences mesurées dans Aspose.Imaging pour .NET
 
 ## Introduction
@@ -171,11 +166,3 @@ A5 : Visite [Documentation d'Aspose](https://reference.aspose.com/imaging/net/) 
 - **Achat**: Achetez des licences via [Portail d'achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Commencez par un essai gratuit sur [Essais gratuits d'Aspose](https://releases.aspose.com/imaging/net/).
 - **Permis temporaire**:Obtenir un permis temporaire via [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

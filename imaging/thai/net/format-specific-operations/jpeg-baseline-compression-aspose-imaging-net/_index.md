@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการบีบอัดข้อมูลพื้นฐาน JPEG ด้วย Aspose.Imaging .NET
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ image.Save(outputFile, new JpegOptions { CompressionType = JpegCompressionMode.B
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 คู่มือฉบับสมบูรณ์นี้จะช่วยให้คุณเรียนรู้วิธีการบีบอัดไฟล์ JPEG ขั้นพื้นฐานด้วย Aspose.Imaging สำหรับ .NET ได้อย่างถูกวิธี ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

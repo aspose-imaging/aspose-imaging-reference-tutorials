@@ -10,12 +10,6 @@ url: /hi/java/image-processing-and-enhancement/resize-svg-images/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ SVG छवियों को कैसे रिसाइज़ करें
 
 क्या आप **SVG को कैसे रिसाइज़ करें** छवियों को Java का उपयोग करके कुशल और प्रभावी तरीके से रिसाइज़ करने के बारे में सोच रहे हैं? इस व्यापक गाइड में हम आपको पूरी प्रक्रिया के माध्यम से ले जाएंगे—अपने विकास पर्यावरण की सेटअप से लेकर SVG को स्केल करने, SVG का आकार बढ़ाने, और यहाँ तक कि Java के साथ SVG को PNG में बदलने तक। अंत तक, आपके पास एक ठोसज़िंगब्रे- **क्या मैं गुणवत्ता खोए बिना SVG का आकार बढ़ा सकता हूँ?** हाँ – SVG वेक्टर‑आधारित है, इसलिए स्केलिंग लॉस‑लेस होती है।  
@@ -132,11 +126,3 @@ Aspose.Imaging for Java के साथ SVG छवियों को रिस
 **अंतिम अपडेट:** 2026-01-19  
 **परीक्षित संस्करण:** Aspose.Imaging for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

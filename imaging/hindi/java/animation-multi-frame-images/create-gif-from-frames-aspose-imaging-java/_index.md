@@ -83,10 +83,6 @@ url: /hi/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java का उपयोग करके फ्रेम से GIF कैसे बनाएं
 
 ## परिचय
@@ -265,10 +261,3 @@ A: बिल्कुल—सिर्फ मेमोरी को समझ�
 - [Aspose.Imaging Java के साथ एनीमेटेड GIF कैसे बनाएं: फ्रेम और लूप कंट्रोल](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Java में PNG लोड करें, Aspose.Imaging के साथ एनीमेटेड PNG बनाएं](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [Aspose.Imaging for Java के साथ मल्टी‑पेज TIFF कैसे बनाएं – एक पूर्ण गाइड](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

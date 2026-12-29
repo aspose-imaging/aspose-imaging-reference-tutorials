@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Imaging का उपयोग करके BMP फ़ाइलों में आयत कैसे बनाएं
 
 ## परिचय
@@ -185,11 +180,3 @@ The `BmpOptions` क्लास आपको BMP इमेज निर्म�
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/imaging/14)
 
 अब जब आपके पास सभी उपकरण और ज्ञान है, तो छवि प्रसंस्करण में अपनी रचनात्मकता को उजागर करने के लिए Aspose.Imaging for Java के साथ प्रयोग करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

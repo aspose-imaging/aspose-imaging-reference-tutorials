@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java elsajátítása: Metafájlok betöltése és betűtípusadatok elérése
 
 ## Bevezetés
@@ -240,11 +235,3 @@ V5: Bár az Aspose.Imaging műveletek nem eredendően szálbiztosak, a párhuzam
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/imaging/14)
 
 Kezdje el utazását még ma az Aspose.Imaging for Java segítségével, és aknázza ki a képfeldolgozás teljes potenciálját alkalmazásaiban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

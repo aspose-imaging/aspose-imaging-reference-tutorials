@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير حجم صور DICOM باستخدام Aspose.Imaging لـ .NET
 
 في مجال التصوير الطبي المتطور باستمرار، تُعد المرونة والدقة في التعامل مع ملفات DICOM (التصوير الرقمي والاتصالات في الطب) أمرًا بالغ الأهمية. يبرز Aspose.Imaging for .NET كحلٍّ فعّال، إذ يُقدّم مجموعة شاملة من الأدوات للتعامل مع الصور الطبية. في هذا البرنامج التعليمي، سنستكشف العملية البسيطة لتغيير حجم صور DICOM باستخدام Aspose.Imaging for .NET. 
@@ -122,11 +116,3 @@ image.Save(dataDir + "DICOMSimpleResizing_out.bmp", new BmpOptions());
 ### س5: أين يمكنني العثور على المزيد من دروس Aspose.Imaging لـ .NET؟
 
 أ5: يمكنك استكشاف   [توثيق Aspose.Imaging لـ .NET](https://reference.aspose.com/imaging/net/) لمجموعة واسعة من الدروس والأمثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Imaging v Javě: Načítání, kopírování a ukládání TIFF rámců
 
 ## Zavedení
@@ -212,11 +207,3 @@ tomto tutoriálu jsme se zabývali základy načítání, kopírování a uklád
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte si funkce na [Webové stránky společnosti Aspose](https://releases.aspose.com/imaging/java/)
 - **Dočasná licence**Získejte dočasnou licenci pro rozšířené hodnocení od [zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Zapojte se do diskusí nebo vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

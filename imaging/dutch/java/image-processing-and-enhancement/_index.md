@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beeldverwerking en -verbetering
 
 ## Invoering 
@@ -124,11 +118,3 @@ Leer hoe je de helderheid van afbeeldingen kunt aanpassen met Aspose.Imaging voo
 Leer hoe u filters toepast op DICOM-afbeeldingen met Aspose.Imaging voor Java. Verbeter medische beeldvorming eenvoudig.
 ### [Beeldbinarisatie](./bradleys-adaptive-threshold-binarization/)
 Leer binarisatie van afbeeldingen met Aspose.Imaging voor Java. Transformeer DICOM-afbeeldingen eenvoudig. Bekijk een stapsgewijze handleiding met codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przezroczystości obrazu: Implementacja Aspose.Imaging Java w celu wyświetlania nieprzezroczystości PNG
 
 ## Wstęp
@@ -180,11 +175,3 @@ Gotowy na dalsze odkrywanie? Spróbuj wdrożyć to rozwiązanie i zobacz, jak pr
 - **Wsparcie**:Dołącz do dyskusji i zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/imaging/14).
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz gotowy, aby opanować przezroczystość obrazu w Javie przy użyciu Aspose.Imaging. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

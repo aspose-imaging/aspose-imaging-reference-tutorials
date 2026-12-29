@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET के साथ बड़ी PNG फ़ाइलों को JPEG में बदलें
 
 ## परिचय
@@ -141,11 +136,3 @@ Aspose.Imaging for .NET का उपयोग करते समय इष्�
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 .NET के लिए Aspose.Imaging की शक्ति का उपयोग करने के लिए अपनी परियोजनाओं में इस समाधान को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

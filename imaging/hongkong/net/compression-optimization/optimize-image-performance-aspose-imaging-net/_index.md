@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging 優化 .NET 中的圖像效能：載入和調整對比度
 
 ## 介紹
@@ -173,11 +168,3 @@ using (Image image = Image.Load(dataDir + "/aspose-logo.jpg"))
 - **支援論壇**： [Aspose.Imaging 支持](https://forum.aspose.com/c/imaging/14)
 
 透過在您的.NET專案中實作這些最佳化來採取下一步，並探索Aspose.Imaging如何提升您的影像處理任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Φόρτωση και αποθήκευση εικόνας TIFF με επιλογές πρωτοτύπου στο Aspose.Imaging για Java
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ Utils.deleteFile(output1);
 - **Υποστήριξη**: [Φόρουμ Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Αυτός ο οδηγός στοχεύει να σας παρέχει όλα όσα χρειάζεστε για να ξεκινήσετε να εργάζεστε αποτελεσματικά με εικόνες TIFF σε Java χρησιμοποιώντας το Aspose.Imaging. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java 마스터하기: 점선 및 연속선으로 타원 그리기
 
 ## 소개
@@ -209,11 +204,3 @@ Aspose.Imaging을 사용할 때 다음 사항을 고려하세요.
 - **지원하다**: https://forum.aspose.com/c/imaging/14
 
 이 튜토리얼이 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

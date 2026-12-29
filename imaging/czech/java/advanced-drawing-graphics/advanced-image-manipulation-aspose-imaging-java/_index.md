@@ -51,10 +51,6 @@ url: /cs/java/advanced-drawing-graphics/advanced-image-manipulation-aspose-imagi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit barvu pozadí v Javě s Aspose.Imaging
 
 ## Úvod
@@ -308,11 +304,3 @@ A: Nastavte `image.getGraphics().setSmoothingMode(SmoothingMode.AntiAlias)` pře
 - [Java Manipulace s obrázky: Kreslení tvarů s Aspose.Imaging](/imaging/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/)
 - [Načtení a uložení obrázků jako PDF s Aspose.Imaging v Javě: Kompletní průvodce](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/)
 - [Mistrovství v zpracování obrázků s Aspose.Imaging pro Javu: Načtení, uložení a odstranění pozadí](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

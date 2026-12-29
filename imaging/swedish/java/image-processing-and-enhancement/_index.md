@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildbehandling och förbättring
 
 ## Introduktion 
@@ -124,11 +118,3 @@ Lär dig hur du justerar bilders ljusstyrka med Aspose.Imaging för Java. Förb�
 Lär dig hur du använder filter på DICOM-bilder med Aspose.Imaging för Java. Förbättra medicinsk avbildning med lätthet.
 ### [Bildbinarisering](./bradleys-adaptive-threshold-binarization/)
 Lär dig bildbinarisering med Aspose.Imaging för Java. Transformera DICOM-bilder enkelt. Utforska en steg-för-steg-guide med kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

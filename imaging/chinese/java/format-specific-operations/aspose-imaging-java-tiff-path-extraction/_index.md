@@ -74,10 +74,6 @@ url: /zh/java/format-specific-operations/aspose-imaging-java-tiff-path-extractio
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 TIFF 中使用 Aspose.Imaging for Java 创建裁剪路径
 
 ## 快速答案
@@ -275,10 +271,3 @@ A: 复杂形状在创建后可能需要手动调整；API 能可靠处理标准 
 - [使用 Aspose.Imaging for Java 将图像转换为 PSD – 步骤指南](/imaging/java/format-conversion-export/convert-images-to-psd-using-aspose-imaging-java-guide/)
 - [如何使用 Aspose.Imaging Java 将 TIFF 转换为 GraphicsPath](/imaging/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-conversion/)
 - [使用 Aspose.Imaging 在 Java 中高效加载和保存 TIFF 图像](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

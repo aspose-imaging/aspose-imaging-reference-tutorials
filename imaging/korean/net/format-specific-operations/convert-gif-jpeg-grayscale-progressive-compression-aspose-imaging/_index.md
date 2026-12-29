@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 종합 가이드: Aspose.Imaging .NET을 사용하여 회색조 및 점진적 압축을 통해 GIF를 JPEG로 변환
 
 ## 소개
@@ -156,11 +151,3 @@ A: 네, 다양한 .NET Framework 및 Core 버전에서 작동하도록 설계되
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging을 사용하여 변환 프로세스를 마스터하면 .NET 애플리케이션에서 복잡한 이미지 처리 작업을 효율적으로 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

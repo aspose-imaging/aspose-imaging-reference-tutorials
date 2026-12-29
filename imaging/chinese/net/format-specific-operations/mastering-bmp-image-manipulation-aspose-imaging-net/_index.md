@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 进行 BMP 图像处理的综合指南
 
 ## 介绍
@@ -211,11 +206,3 @@ graphics.FillPath(hatchBrush, graphicsPath); // 使用画笔填充路径
 
 - [文档](https://reference.aspose.com/imaging/net/)
 - [下载库](https://releases.aspose.com/imaging/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

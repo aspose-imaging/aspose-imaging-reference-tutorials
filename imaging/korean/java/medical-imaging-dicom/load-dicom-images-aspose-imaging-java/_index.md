@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 DICOM 이미지를 로드하는 방법: 완전 가이드
 
 ## 소개
@@ -172,11 +167,3 @@ Aspose.Imaging은 주로 DICOM에 초점을 맞추지만, 다른 다양한 이�
 - **지원하다:** 도움이 필요하면 Aspose 커뮤니티의 지원 포럼에 가입하세요.
 
 이 가이드를 따라 하면 Java 애플리케이션에서 Aspose.Imaging의 기능을 활용할 준비가 된 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,11 +9,6 @@ url: /hi/net/batch-processing-multi-threading/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में Aspose.Imaging को मल्टीथ्रेड कैसे करें: बैच प्रोसेसिंग और मल्टी‑थ्रेडिंग ट्यूटोरियल्स
 
 इस गाइड में, आप **.NET में Aspose.Imaging को मल्टीथ्रेड कैसे करें** यह जानेंगे ताकि आप बैच इमेज वर्कफ़्लो को तेज़ कर सकें, मेमोरी प्रेशर को कम कर सकें, और आधुनिक मल्टी‑कोर प्रोसेसर का अधिकतम उपयोग कर सकें। हम मुख्य अवधारणाओं को समझाएंगे, यह बताएँगे कि मल्टी‑थ्रेडेड इमेज प्रोसेसिंग क्यों महत्वपूर्ण है, और तैयार‑टू‑यूज़ ट्यूटोरियल्स की ओर इशारा करेंगे जो वास्तविक प्रोजेक्ट्स में इस तकनीक को दर्शाते हैं।
@@ -74,11 +69,3 @@ weight: 14
 **अंतिम अपडेट:** 2026-02-12  
 **टेस्टेड विथ:** Aspose.Imaging 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

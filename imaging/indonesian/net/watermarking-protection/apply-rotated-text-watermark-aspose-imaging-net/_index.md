@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Tanda Air Teks yang Diputar di .NET Menggunakan Aspose.Imaging
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Anda telah berhasil mempelajari cara menerapkan tanda air teks yang diputar ke g
 - [Forum Dukungan](https://forum.aspose.com/c/imaging/14)
 
 Cobalah menerapkan langkah-langkah ini dan lihat bagaimana Aspose.Imaging dapat menyederhanakan tugas pemrosesan gambar Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

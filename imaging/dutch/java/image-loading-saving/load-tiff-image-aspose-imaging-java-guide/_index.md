@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een TIFF-afbeelding laden met Aspose.Imaging Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -199,11 +194,3 @@ Probeer vervolgens deze mogelijkheid te integreren in een bestaand project of ve
 - [Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Verken deze bronnen om uw begrip te verdiepen en de beeldverwerkingsmogelijkheden van uw applicatie verder te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

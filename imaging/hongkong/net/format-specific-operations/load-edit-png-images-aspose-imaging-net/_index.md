@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging .NET 載入和編輯 PNG 圖像：綜合指南
 
 歡迎閱讀本篇關於利用的詳細教學 **Aspose.Imaging for .NET** 有效率地載入和編輯 PNG 映像。無論您是經驗豐富的開發人員，還是軟體開發新手，掌握影像處理技巧都能顯著提升您的專案效率。本指南將引導您存取現有 PNG 影像的像素數據，以及如何使用特定解析度設定建立新影像。
@@ -151,11 +146,3 @@ png.Save("YOUR_OUTPUT_DIRECTORY/SettingResolution_output.png", options);
 - [免費試用](https://releases.aspose.com/imaging/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [社群支援論壇](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

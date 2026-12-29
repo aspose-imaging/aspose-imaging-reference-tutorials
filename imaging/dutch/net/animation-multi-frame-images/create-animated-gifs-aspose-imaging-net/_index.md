@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Geanimeerde GIF's maken met Aspose.Imaging .NET: een uitgebreide handleiding
 
 Het maken van geanimeerde GIF's van meerdere frames kan je web- of desktopapplicaties aanzienlijk verbeteren. Of je nu een interactieve website ontwerpt of software ontwikkelt die beeldanimaties vereist, het is cruciaal om de creatie van GIF's onder de knie te krijgen. In deze uitgebreide handleiding onderzoeken we hoe je geanimeerde GIF's kunt genereren met Aspose.Imaging voor .NET, met een focus op multi-frame-implementatie.
@@ -156,11 +151,3 @@ De volgende stappen zijn het experimenteren met verschillende framereeksen en he
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/imaging/14)
 
 Maak gebruik van deze hulpmiddelen en begin vandaag nog met het maken van dynamische GIF's!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

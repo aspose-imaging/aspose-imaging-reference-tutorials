@@ -78,10 +78,6 @@ url: /ko/java/color-brightness-adjustments/aspose-imaging-java-image-color-manag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging Java를 사용한 마스터 이미지 색상 관리
 
 ## 소개
@@ -289,10 +285,3 @@ Aspose.Imaging for Java를 사용하여 오늘 바로 색상 정밀도로 이미
 - [How to Use Aspose.Imaging: Load and Set ICC Profiles in Java](/imaging/java/color-brightness-adjustments/master-image-processing-aspose-imaging-java-icc-profiles/)
 - [java image conversion library – Convert JPEG to CMYK/YCCK and Save as PNG with Aspose.Imaging Java](/imaging/java/format-conversion-export/jpeg-to-cmyk-ycck-conversion-aspose-imaging-java/)
 - [Aspose Imaging Java Image Management](/imaging/java/batch-processing-multi-threading/aspose-imaging-java-image-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

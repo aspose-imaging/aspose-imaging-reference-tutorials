@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس ضبط الألوان والسطوع في .NET باستخدام Aspose.Imaging
 
 اكتشف كيفية تحسين جودة الصورة من خلال تعديلات الألوان والسطوع باستخدام دروسنا التعليمية الشاملة Aspose.Imaging .NET. تُعلّمك هذه الأدلة خطوة بخطوة كيفية ضبط السطوع والتباين وقيم جاما، وتطبيق التصحيحات التلقائية، وضبط خصائص الألوان برمجيًا. يوفر كل درس أمثلة عملية على أكواد C# لحالات التحسين الشائعة، مما يساعدك على بناء تطبيقات أكثر فعالية تُحسّن جودة الصورة وجاذبيتها البصرية.
@@ -39,11 +34,3 @@
 - [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

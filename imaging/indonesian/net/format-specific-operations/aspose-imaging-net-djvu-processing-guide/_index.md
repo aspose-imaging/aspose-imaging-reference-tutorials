@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Imaging .NET untuk Pemrosesan Gambar DjVu
 
 ## Perkenalan
@@ -200,11 +195,3 @@ A: Ya, dapat diintegrasikan ke dalam aplikasi ASP.NET dan kerangka kerja sisi se
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Kami harap panduan ini memberdayakan Anda untuk memanfaatkan Aspose.Imaging untuk kebutuhan pemrosesan gambar DjVu Anda dalam .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ lưu trữ thẻ XMP trong Aspose.Imaging cho .NET
 
 Aspose.Imaging for .NET là một thư viện mạnh mẽ cho phép bạn làm việc với nhiều định dạng hình ảnh khác nhau trong môi trường .NET. Trong hướng dẫn này, chúng ta sẽ khám phá cách hỗ trợ lưu trữ thẻ XMP (Nền tảng siêu dữ liệu mở rộng) trong Aspose.Imaging for .NET. Thẻ XMP rất cần thiết để thêm thông tin siêu dữ liệu vào hình ảnh, giúp bạn dễ dàng sắp xếp và quản lý tài sản kỹ thuật số của mình hơn. Chúng tôi sẽ chia nhỏ quy trình thành nhiều bước để giúp bạn hiểu cách thực hiện điều này.
@@ -122,12 +116,3 @@ A4: Bạn có thể ghé thăm [Diễn đàn Aspose.Imaging cho .NET](https://fo
 ### Câu hỏi 5: Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Imaging cho .NET?
 
 A5: Bạn có thể nhận được giấy phép tạm thời cho Aspose.Imaging cho .NET bằng cách truy cập [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

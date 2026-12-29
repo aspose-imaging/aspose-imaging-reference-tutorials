@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Imaging Java: загрузка и преобразование изображений WMF
 
 При работе с графикой или устаревшими документами обработка форматов Windows Metafile (WMF) может быть сложной задачей. Это руководство проведет вас через процесс загрузки и преобразования изображений WMF в PNG с помощью Aspose.Imaging для Java, упростив рабочий процесс и повысив совместимость документов.
@@ -211,11 +206,3 @@ public class SaveWMFAsPNG {
 - **Покупка и пробная версия:** Изучите варианты лицензирования на их [Страница покупки](https://purchase.aspose.com/buy) или начните с бесплатной пробной версии на [Страница бесплатной пробной версии](https://releases.aspose.com/imaging/java/). Для временных лицензий посетите [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 
 Теперь, когда у вас есть вся необходимая информация и инструменты, попробуйте преобразовать файлы WMF в PNG с помощью Aspose.Imaging для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

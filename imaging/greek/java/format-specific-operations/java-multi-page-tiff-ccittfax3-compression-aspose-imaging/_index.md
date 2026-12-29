@@ -50,10 +50,6 @@ url: /el/java/format-specific-operations/java-multi-page-tiff-ccittfax3-compress
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτώντας τη δημιουργία πολυ-σελίδων TIFF με συμπίεση ccittfax3 java χρησιμοποιώντας το Aspose.Imaging
 
 ## Εισαγωγή
@@ -274,11 +270,3 @@ A: Το Aspose.Imaging υποστηρίζει Java 8 έως Java 21, συμ�
 - [Πώς να δημιουργήσετε πολυ‑σελίδων TIFF με το Aspose.Imaging για Java – Ένας πλήρης οδηγός](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Πώς να μειώσετε το μέγεθος αρχείου εικόνας με συμπίεση LZW σε Java](/imaging/java/compression-optimization/compress-tiff-images-aspose-imaging-java/)
 - [Διαχωρισμός καρέ πολυ‑σελίδων TIFF με το Aspose.Imaging για Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

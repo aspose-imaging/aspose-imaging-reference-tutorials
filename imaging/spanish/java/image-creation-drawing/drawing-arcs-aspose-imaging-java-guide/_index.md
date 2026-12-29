@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree impresionantes imágenes de mapa de bits con Aspose.Imaging Java: dibujar arcos fácilmente
 
 ## Introducción
@@ -195,11 +190,3 @@ Explore la clase Graphics en la documentación de la API, que ofrece métodos pa
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/imaging/14)
 
 Explora estos recursos para profundizar tu comprensión y ampliar las capacidades de Aspose.Imaging Java en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить и преобразовать изображение JPEG с помощью Aspose.Imaging .NET
 
 ## Введение
@@ -162,11 +157,3 @@ image.Save(outputDir + "/ColorConversionUsingDefaultProfiles_out.icc");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/imaging/14)
 
 Не стесняйтесь изучать эти ресурсы для получения более подробной информации и поддержки. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

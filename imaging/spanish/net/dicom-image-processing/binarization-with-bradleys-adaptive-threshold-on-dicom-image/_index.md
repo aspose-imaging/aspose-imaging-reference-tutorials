@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Binarización con umbral adaptativo de Bradley en imagen DICOM en Aspose.Imaging para .NET
 
 ¿Desea aplicar el Umbral Adaptativo de Bradley a una imagen DICOM con Aspose.Imaging para .NET? En este completo tutorial, le guiaremos paso a paso por el proceso. Al finalizar esta guía, podrá binarizar imágenes DICOM de forma eficiente. Cubriremos todo, desde los prerrequisitos hasta la importación de espacios de nombres y desglosaremos cada ejemplo en varios pasos.
@@ -32,7 +26,6 @@ Prepare la imagen DICOM que desea binarizar. Debe tener la ruta del archivo a la
 ## Importación de espacios de nombres
 
 En esta sección, importaremos los espacios de nombres necesarios para trabajar con Aspose.Imaging para .NET. Este paso es esencial para que todas las funcionalidades estén disponibles en su código.
-
 
 ```csharp
 using System;
@@ -105,11 +98,3 @@ A4: Sí, puedes acceder a una versión de prueba gratuita [aquí](https://releas
 ### Q5: ¿Cómo puedo obtener soporte para Aspose.Imaging para .NET?
 
 A5: Puedes unirte a la comunidad Aspose y obtener apoyo de otros desarrolladores en el [Foro de Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

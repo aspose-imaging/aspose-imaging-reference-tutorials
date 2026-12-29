@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور باستخدام Aspose.Imaging Java: تحميل الصور النقطية ودمجها
 
 ## مقدمة
@@ -195,11 +190,3 @@ image.save(output); // يحفظ الصورة المعدلة في مسار الإ
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لاستكشاف الميزات في [تنزيلات Aspose](https://releases.aspose.com/imaging/java/).
 - **رخصة مؤقتة**:اطلب ترخيصًا مؤقتًا للاختبار الموسع في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المجتمع واطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

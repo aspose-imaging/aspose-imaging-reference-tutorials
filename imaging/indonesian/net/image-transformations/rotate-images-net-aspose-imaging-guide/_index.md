@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memutar Gambar di .NET Menggunakan Aspose.Imaging: Panduan Lengkap
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Untuk bacaan lebih lanjut dan bantuan:
 - **Mendukung**:Kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14) untuk bantuan dan diskusi komunitas.
 
 Dengan menguasai teknik-teknik ini, Anda akan siap untuk menangani berbagai tugas pemrosesan gambar dengan percaya diri. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

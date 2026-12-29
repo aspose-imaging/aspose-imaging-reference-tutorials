@@ -65,10 +65,6 @@ url: /pt/java/format-specific-operations/aspose-imaging-java-tiff-frame-manipula
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar a manipulação de quadros de imagem TIFF com Aspose.Imaging Java
 
 ## Introdução
@@ -269,10 +265,3 @@ Com esses recursos à sua disposição, você está pronto para extrair quadros 
 - [Converter TIFF Multi‑Frame para JPEG com Aspose.Imaging para Java – Um Guia Completo](/imaging/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/)
 - [Dividir Quadros de TIFF Multi‑Página com Aspose.Imaging para Java](/imaging/java/image-conversion-and-optimization/tiff-image-frame-splitting/)
 - [Processar TIFF multi‑frame em Java usando Aspose.Imaging](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

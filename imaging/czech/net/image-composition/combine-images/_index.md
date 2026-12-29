@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinování obrázků s Aspose.Imaging pro .NET
 
 dnešní digitální době je zpracování a manipulace s obrázky nedílnou součástí mnoha aplikací, od vývoje webových stránek až po grafický design. Aspose.Imaging for .NET je výkonná knihovna, která umožňuje vývojářům v .NET provádět širokou škálu operací s obrázky. V tomto podrobném návodu prozkoumáme, jak kombinovat obrázky pomocí Aspose.Imaging for .NET. 
@@ -140,11 +134,3 @@ A4: Ano, pomoc a podporu můžete najít v [Fórum komunity Aspose.Imaging](http
 ### Q5: Mohu používat Aspose.Imaging pro .NET s jinými frameworky .NET, jako je ASP.NET nebo WinForms?
 
 A5: Rozhodně. Aspose.Imaging pro .NET je kompatibilní s různými frameworky .NET, takže je všestranný pro různé typy aplikací, včetně webových aplikací ASP.NET a desktopových aplikací Windows Forms.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

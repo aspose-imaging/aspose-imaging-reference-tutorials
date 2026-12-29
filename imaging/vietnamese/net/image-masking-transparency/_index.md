@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về che mặt nạ và độ trong suốt của hình ảnh .NET cho Aspose.Imaging
 
 Hướng dẫn về che chắn và độ trong suốt của hình ảnh của chúng tôi sẽ chỉ cho bạn cách triển khai các kỹ thuật che chắn và lựa chọn nâng cao bằng Aspose.Imaging trong .NET. Các hướng dẫn thực tế này sẽ trình bày cách tạo mặt nạ tự động và thủ công, triển khai các công cụ lựa chọn Magic Wand, làm việc với các kênh alpha và áp dụng các hiệu ứng trong suốt. Mỗi hướng dẫn đều bao gồm các ví dụ mã C# chi tiết cho các tình huống che chắn phổ biến, giúp bạn xây dựng các ứng dụng chỉnh sửa hình ảnh tinh vi với khả năng lựa chọn cấp độ chuyên nghiệp.
@@ -45,11 +40,3 @@ Tìm hiểu cách thiết lập độ trong suốt trong hình ảnh raster bằ
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

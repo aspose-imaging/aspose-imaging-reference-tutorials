@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านค่าพิกเซลจากรูปภาพ TIFF 16 บิตโดยใช้ Aspose.Imaging สำหรับ .NET
 ## การแนะนำ
 คุณกำลังมองหาวิธีแยกค่าพิกเซลจากภาพ TIFF 16 บิตโดยใช้ .NET หรือไม่ การจัดการภาพที่มีความลึกบิตสูงเช่น TIFF อาจมีความซับซ้อน **Aspose.Imaging สำหรับ .NET**คุณสามารถทำให้กระบวนการนี้ง่ายขึ้น โดยควบคุมข้อมูลภาพของคุณได้อย่างแม่นยำ โดยไม่ต้องเข้าไปจัดการบิตด้วยตนเอง
@@ -136,11 +131,3 @@ using (RasterImage image = (RasterImage)Image.Load(dataDir + fileName, loadOptio
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/imaging/14)
 
 เริ่มต้นการเดินทางของคุณสู่การเชี่ยวชาญการประมวลผลภาพด้วย Aspose.Imaging สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

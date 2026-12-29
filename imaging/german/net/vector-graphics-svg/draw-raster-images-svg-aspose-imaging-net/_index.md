@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So zeichnen Sie Rasterbilder mit Aspose.Imaging .NET auf eine SVG-Leinwand
 
 ## Einführung
@@ -190,11 +185,3 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung noch heute in Ihrem Proj
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/imaging/14)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Imaging für .NET und verändern Sie die Art und Weise, wie Sie in Ihren Anwendungen mit Bildern umgehen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

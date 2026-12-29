@@ -84,10 +84,6 @@ url: /pl/java/animation-multi-frame-images/create-gif-from-frames-aspose-imaging
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć gif z klatek przy użyciu Aspose.Imaging dla Java
 
 ## Wprowadzenie
@@ -265,10 +261,3 @@ Opanowując powyższe kroki, możesz teraz **tworzyć gif z klatek** efektywnie 
 - [Jak utworzyć animowany gif przy użyciu Aspose.Imaging Java: kontrola klatek i pętli](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Wczytaj PNG w Javie, utwórz animowane PNG przy użyciu Aspose.Imaging](/imaging/java/animation-multi-frame-images/create-animated-png-aspose-imaging-java-guide/)
 - [Jak utworzyć wielostronicowy TIFF przy użyciu Aspose.Imaging dla Java – Kompletny przewodnik](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

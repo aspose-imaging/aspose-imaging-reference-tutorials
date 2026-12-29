@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazu za pomocą Aspose.Imaging Java: Konfigurowanie opcji BMP i rysowanie kształtów
 
 ## Wstęp
@@ -217,11 +212,3 @@ A: Oczywiście. Wydajnie obsługuje różne formaty obrazów, w tym pliki BMP o 
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Teraz, gdy posiadasz już tę wiedzę, możesz spróbować zaimplementować te funkcje w swoich aplikacjach Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

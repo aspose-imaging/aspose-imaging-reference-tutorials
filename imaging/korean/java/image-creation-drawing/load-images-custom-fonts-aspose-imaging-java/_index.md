@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 사용자 정의 글꼴 소스로 이미지를 로드하는 방법
 
 ## 소개
@@ -196,11 +191,3 @@ Aspose.Imaging을 사용할 때 다음과 같은 성능 최적화 팁을 고려�
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/imaging/java/)
 
 이 가이드가 유익하고 도움이 되었기를 바랍니다. 추가 질문이 있으시면 언제든지 문의해 주세요. [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

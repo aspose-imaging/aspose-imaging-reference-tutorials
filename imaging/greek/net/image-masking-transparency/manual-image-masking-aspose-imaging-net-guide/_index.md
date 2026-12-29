@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για χειροκίνητη μάσκα εικόνας με το Aspose.Imaging .NET για απρόσκοπτο έλεγχο διαφάνειας
 
 ## Εισαγωγή
@@ -175,11 +170,3 @@ using (RasterImage image = (RasterImage)Image.Load(sourceFileName))
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)
 - **Λήψη**: [Εκδόσεις Aspose.Imaging](https://releases.aspose.com/imaging/net/)
 - **Αγορά**: [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

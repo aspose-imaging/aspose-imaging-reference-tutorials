@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเปลี่ยนแบบอักษรหลักใน Metafiles โดยใช้ Aspose.Imaging สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -200,11 +195,3 @@ A1: ใช้บล็อก try-catch รอบๆ `Image.Load` วิธีจ
 
 **คำถามที่ 2: ฉันสามารถใช้แบบอักษรอื่นนอกเหนือจาก "Comic Sans MS" เพื่อแทนที่แบบอักษรที่หายไปได้หรือไม่**
 A2: ใช่ คุณสามารถตั้งค่าแบบอักษรที่ติดตั้งใดๆ ให้เป็นแบบอักษรสำรองเริ่มต้นได้โดยการแก้ไข `FontSettings-DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

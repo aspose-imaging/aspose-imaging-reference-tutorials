@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverwerking onder de knie krijgen met Aspose.Imaging Java: het Gauss-Wiener-filter toepassen
 
 ## Invoering
@@ -215,11 +210,3 @@ Je hebt nu geleerd hoe je Aspose.Imaging voor Java kunt gebruiken om afbeeldinge
 - **Ondersteuningsforum**: [Aspose.Imaging-community](https://forum.aspose.com/c/imaging/14)
 
 We hopen dat deze gids je helpt je projecten te verbeteren met geavanceerde beeldverwerkingsmogelijkheden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

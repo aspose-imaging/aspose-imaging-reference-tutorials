@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Imaging Java: تحميل ونسخ وحفظ إطارات TIFF
 
 ## مقدمة
@@ -212,11 +207,3 @@ public class SaveConcatenatedTIFFImages {
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لاختبار الميزات في [موقع Aspose](https://releases.aspose.com/imaging/java/)
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للتقييم الموسع من [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المناقشات أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

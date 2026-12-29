@@ -13,11 +13,6 @@ url: /ko/java/compression-optimization/master-image-compression-conversion-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용한 이미지 압축 및 형식 변환 방법
 
 디지털 이미징 분야에서는 특히 고해상도 이미지를 대량으로 다룰 때 효율적인 파일 관리가 중요합니다. 개발자이든 사진작가이든 **Aspose를 효과적으로 사용하는 방법**은 시간과 저장 공간을 절약할 수 있습니다. 이 튜토리얼에서는 PNG를 압축하고, Deflate 압축을 사용해 TIFF로 변환한 뒤 알파 채널을 확인하고, 최종적으로 투명성을 유지한 true‑color PNG로 다시 변환하는 방법을 Aspose.Imaging for Java를 통해 배웁니다.
@@ -192,11 +187,3 @@ A: 무료 체험판을 제공하지만, 프로덕션 환경에서 전체 기능�
 - **무료 체험:** [Start Your Free Trial](https://releases.aspose.com/imaging/java/)  
 - **임시 라이선스:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **지원:** [Aspose.Imaging Forum](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

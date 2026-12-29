@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar una imagen desde el disco usando Aspose.Imaging para Java
 
 ## Introducción
@@ -185,11 +180,3 @@ Ya domina la carga de imágenes desde el disco con Aspose.Imaging para Java. Est
 - [Apoyo comunitario](https://forum.aspose.com/c/imaging/14)
 
 Siguiendo esta guía, estarás bien preparado para aprovechar el potencial de Aspose.Imaging para Java en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

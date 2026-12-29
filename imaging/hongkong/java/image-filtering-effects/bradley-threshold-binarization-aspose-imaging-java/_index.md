@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging for Java 的 Bradley 閾值演算法掌握影像二值化
 
 ## 介紹
@@ -201,11 +196,3 @@ A5：考慮優化 Java 環境的記憶體管理並探索批次選項。
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 探索這些資源，加深您的理解，並使用 Aspose.Imaging for Java 增強您的影像處理專案。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

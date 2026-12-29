@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET を使用したメタファイルでのマスターフォント置換: 包括的なガイド
 
 ## 導入
@@ -200,11 +195,3 @@ A1: try-catchブロックを使って `Image.Load` 発生したエラーを適�
 
 **Q2: 不足しているフォントの置換に「Comic Sans MS」以外のフォントを使用できますか?**
 A2: はい、インストールされているフォントをデフォルトのフォールバックフォントとして設定できます。 `FontSettings。DefaultFontName`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

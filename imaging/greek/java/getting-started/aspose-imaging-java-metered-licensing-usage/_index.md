@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Imaging Java: Άδεια χρήσης και χρήση με μετρητή
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ public class CheckConsumptionAfterProcessing {
 - **Αγορά και Δωρεάν Δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή στο [Σελίδα αγορών Aspose](https://purchase.aspose.com/buy).
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να εφαρμόσετε αποτελεσματικά την άδεια χρήσης με μετρητή του Aspose.Imaging στις εφαρμογές Java σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

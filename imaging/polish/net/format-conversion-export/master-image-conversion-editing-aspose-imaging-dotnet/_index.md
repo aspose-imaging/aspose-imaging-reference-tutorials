@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj konwersję i edycję obrazów dzięki Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -222,11 +217,3 @@ A5: Tak, Aspose.Imaging pozwala na wszechstronne dostosowywanie pól metadanych 
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/imaging/14) 
 
 Rozpocznij przygodę z Aspose.Imaging for .NET już dziś i zrewolucjonizuj sposób pracy z obrazami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /id/java/format-conversion-export/convert-wmf-svg-java-aspose-imaging/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi WMF ke SVG di Java Menggunakan Aspose.Imaging
 
 ## Pendahuluan
@@ -267,16 +262,7 @@ Selanjutnya, coba nilai `WmfRasterizationOptions` yang berbeda—seperti DPI ata
 **Diuji Dengan:** Aspose.Imaging 24.12 untuk Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Mengonversi WMF ke WebP dengan Aspose.Imaging di Java: Panduan Langkah demi Langkah](/imaging/java/format-conversion-export/convert-wmf-webp-aspose-imaging-java-guide/)
 - [Mengonversi EMF ke SVG dengan Aspose.Imaging untuk Java: Panduan Lengkap](/imaging/java/format-conversion-export/convert-emf-to-svg-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

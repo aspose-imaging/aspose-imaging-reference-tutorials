@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpracování obrazu s Aspose.Imaging v Javě: Načtení a binarizace PNG
 
 ## Zavedení
@@ -165,11 +160,3 @@ A5: Zpracovávejte obrázky sekvenčně a efektivně spravujte paměť zavírán
 - **Podpora:** [Fórum komunity](https://forum.aspose.com/c/imaging/14)
 
 Využitím těchto zdrojů si můžete dále prohloubit znalosti a aplikaci Aspose.Imaging pro Javu. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

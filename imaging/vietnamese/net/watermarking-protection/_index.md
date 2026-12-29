@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn bảo vệ và đóng dấu hình ảnh .NET cho Aspose.Imaging
 
 Nắm vững các kỹ thuật bảo vệ hình ảnh với hướng dẫn về watermarking Aspose.Imaging dành cho các nhà phát triển .NET. Các hướng dẫn từng bước này sẽ trình bày cách thêm watermark văn bản và hình ảnh, triển khai watermarking chéo, tạo chữ ký bảo vệ và áp dụng nhiều chiến lược watermarking khác nhau. Mỗi hướng dẫn đều cung cấp các ví dụ mã C# hoạt động cho các tình huống bảo vệ phổ biến, giúp bạn xây dựng các ứng dụng có thể bảo mật và xây dựng thương hiệu cho nội dung hình ảnh một cách hiệu quả trong khi vẫn duy trì chất lượng hình ảnh.
@@ -36,11 +31,3 @@ Tìm hiểu cách bảo vệ hình ảnh của bạn bằng hình mờ văn bả
 - [Diễn đàn Aspose.Imaging](https://forum.aspose.com/c/imaging)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

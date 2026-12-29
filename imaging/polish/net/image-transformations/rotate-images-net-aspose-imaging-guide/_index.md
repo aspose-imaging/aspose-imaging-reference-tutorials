@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obracanie obrazów w .NET przy użyciu Aspose.Imaging: kompleksowy przewodnik
 
 ## Wstęp
@@ -159,11 +154,3 @@ W celu uzyskania dalszych informacji i pomocy:
 - **Wsparcie**:Odwiedź [Forum Aspose](https://forum.aspose.com/c/imaging/14) w celu uzyskania pomocy i dyskusji społeczności.
 
 Opanowując te techniki, będziesz dobrze wyposażony, aby pewnie zająć się szerokim zakresem zadań przetwarzania obrazu. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

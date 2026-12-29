@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la segmentazione delle immagini con Aspose.Imaging .NET: una guida completa al mascheramento automatico del taglio dei grafici
 
 ## Introduzione
@@ -179,11 +174,3 @@ Prossimi passi? Sperimenta diverse configurazioni o integra questa funzionalità
 - **Scaricamento**: Accedi alle ultime versioni tramite [Rilasci di Aspose](https://releases.aspose.com/imaging/net/).
 - **Acquisto e prova gratuita**: Considera di provare o acquistare tramite il sito ufficiale [Pagina di acquisto Aspose](https://purchase.aspose.com/buy) E [Prove gratuite](https://releases.aspose.com/imaging/net/).
 - **Supporto**: Per qualsiasi domanda, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

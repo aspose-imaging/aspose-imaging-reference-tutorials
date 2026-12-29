@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí zpracování obrázků TIFF pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -248,11 +243,3 @@ Naučili jste se, jak využít sílu Aspose.Imaging pro Javu k efektivnímu zpra
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu jste nyní vybaveni k bezproblémové integraci zpracování obrázků TIFF do vašich aplikací v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

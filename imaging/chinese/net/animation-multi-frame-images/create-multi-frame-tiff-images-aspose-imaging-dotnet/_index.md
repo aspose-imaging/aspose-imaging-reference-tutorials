@@ -21,11 +21,6 @@ Also not translate code block placeholders.
 
 Let's write.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 将 JPEG 转换为 TIFF 并创建多帧 TIFF 图像
 
 ## 介绍
@@ -269,14 +264,6 @@ A: 将 `TiffCompressions.CcittFax3` 替换为 `TiffCompressions.Lzw` 或 `TiffCo
 - 尝试其他压缩类型和色深。  
 - 探索 Aspose.Imaging 的其他功能，如元数据处理或 PDF 转换。  
 - 查阅 [official documentation](https://reference.aspose.com/imaging/net/) 获取更深入的洞见。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

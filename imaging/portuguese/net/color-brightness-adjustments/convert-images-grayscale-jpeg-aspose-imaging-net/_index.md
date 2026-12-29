@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter imagens para JPEG em tons de cinza usando Aspose.Imaging para .NET
 
 ## Introdução
@@ -164,11 +159,3 @@ Pronto para se aprofundar? Experimente implementar essas técnicas hoje mesmo!
 - **Teste gratuito:** https://releases.aspose.com/imaging/net/
 - **Licença temporária:** https://purchase.aspose.com/temporary-license/
 - **Apoiar:** https://forum.aspose.com/c/imaging/14
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging .NET을 사용하여 JPEG 이미지를 로드하고 변환하는 방법
 
 ## 소개
@@ -162,11 +157,3 @@ image.Save(outputDir + "/ColorConversionUsingDefaultProfiles_out.icc");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/imaging/14)
 
 더 자세한 정보와 지원을 원하시면 다음 리소스를 자유롭게 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

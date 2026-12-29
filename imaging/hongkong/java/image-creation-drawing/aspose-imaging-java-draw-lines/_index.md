@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Imaging Java 創建令人驚嘆的圖像：繪製線條的綜合指南
 
 ## 介紹
@@ -237,11 +232,3 @@ Aspose.Imaging 的繪圖功能可以整合到各種應用程式中：
 - [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 透過利用這些資源，您可以增強對 Aspose.Imaging for Java 的理解，並在專案中更好地運用。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

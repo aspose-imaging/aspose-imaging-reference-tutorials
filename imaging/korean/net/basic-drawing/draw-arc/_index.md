@@ -9,12 +9,6 @@ url: /ko/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET으로 호 그리기
 
 이미지 처리 분야에서 **호 그리기**는 어떤 그래픽에도 시각적 멋을 더할 수 있는 일반적인 작업입니다. Aspose.Imaging for .NET을 사용하면 BMP 이미지를 생성하고, 이미지 크기를 설정하며, C# 몇 줄만으로 펜으로 호를 그릴 수 있습니다. 이 튜토리얼을 마치면 호를 정확히 그리는 방법, 그래픽 배경을 설정하는 방법, 그리고 결과 BMP 파일을 손쉽게 저장하는 방법을 알게 됩니다.
@@ -154,11 +148,3 @@ A5: 지원 및 토론을 위해 Aspose.Imaging 포럼을 [여기](https://forum.
 **마지막 업데이트:** 2026-02-09  
 **테스트 환경:** Aspose.Imaging 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

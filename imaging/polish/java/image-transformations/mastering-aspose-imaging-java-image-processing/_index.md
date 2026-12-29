@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przetwarzania obrazu w Javie z Aspose.Imaging
 
 **Odblokuj moc Aspose.Imaging, aby ładować i identyfikować różne formaty obrazów za pomocą Java**
@@ -190,11 +185,3 @@ Aby uzyskać więcej informacji i zasobów, przejrzyj [Dokumentacja Aspose.Imagi
    - Odwiedź [Repozytorium Aspose.Imaging GitHub](https://github.com/aspose-imaging/Aspose.Imaging-for-Java) aby uzyskać szczegółowe przykłady kodu i przypadków użycia.
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i rozszerzyć możliwości swoich aplikacji Java o potężne funkcje przetwarzania obrazu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

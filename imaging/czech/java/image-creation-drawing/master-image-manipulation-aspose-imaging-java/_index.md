@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky v Javě s Aspose.Imaging
 
 **Zavedení**
@@ -210,11 +205,3 @@ Gratulujeme! Naučili jste se, jak načítat, manipulovat a ukládat obrázky po
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Začněte implementovat tyto výkonné techniky manipulace s obrázky ve svých projektech v Javě ještě dnes s Aspose.Imaging!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

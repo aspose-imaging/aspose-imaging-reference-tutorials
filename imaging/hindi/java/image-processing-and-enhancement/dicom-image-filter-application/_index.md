@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के लिए Aspose.Imaging के साथ DICOM छवि फ़िल्टरिंग
 
 जैसे-जैसे मेडिकल इमेजिंग का क्षेत्र आगे बढ़ता है, DICOM (डिजिटल इमेजिंग और मेडिसिन में संचार) छवियों को संसाधित करने की क्षमता तेजी से महत्वपूर्ण होती जा रही है। DICOM छवियाँ चिकित्सा संबंधी जानकारी से भरपूर होती हैं, लेकिन कभी-कभी, उनकी गुणवत्ता में सुधार करने या विशिष्ट विशेषताओं को निकालने के लिए उन्हें संवर्द्धन और फ़िल्टर की आवश्यकता होती है। इस व्यापक गाइड में, हम आपको Aspose.Imaging for Java का उपयोग करके DICOM छवियों पर फ़िल्टर लगाने की प्रक्रिया से परिचित कराएँगे। यह शक्तिशाली लाइब्रेरी छवि प्रसंस्करण और हेरफेर के लिए कई प्रकार की सुविधाएँ प्रदान करती है, जो इसे स्वास्थ्य सेवा पेशेवरों, शोधकर्ताओं और डेवलपर्स के लिए एक अमूल्य उपकरण बनाती है।
@@ -117,11 +111,3 @@ A4: हां, Aspose.Imaging for Java छवि प्रसंस्करण 
 ### प्रश्न 5: मुझे Aspose.Imaging for Java के लिए समर्थन कहां मिल सकता है?
 
 A5: आप Aspose.Imaging समुदाय फोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/) प्रश्न पूछना, सहायता मांगना और समुदाय के साथ जुड़ना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

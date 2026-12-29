@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dibujar una imagen rasterizada en un lienzo EMF usando Aspose.Imaging .NET
 
 ## Introducción
@@ -159,11 +154,3 @@ La principal limitación proviene de los recursos disponibles del sistema, más 
 
 **5. ¿Qué formatos de archivo admite Aspose.Imaging para imágenes rasterizadas?**
 Aspose.Imaging admite una amplia gama de formatos raster, incluidos PNG, JPEG, BMP y TIFF, entre otros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Image Manipulation trong .NET: Sử dụng Aspose.Imaging cho các tệp BMP
 
 ## Giới thiệu
@@ -230,11 +225,3 @@ Khám phá các tính năng bổ sung của Aspose.Imaging hoặc tích hợp n�
    - Aspose.Imaging hỗ trợ nhiều định dạng; tham khảo [Tài liệu của Aspose](https://reference.aspose.com/imaging/net/) để có phương pháp cụ thể.
 4. **Liệu nén RLE4 có phù hợp với hình ảnh có độ phân giải cao không?**  
    - Phù hợp nhất với những hình ảnh có bảng màu hạn chế, chẳng hạn như biểu tượng hoặc sơ đồ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

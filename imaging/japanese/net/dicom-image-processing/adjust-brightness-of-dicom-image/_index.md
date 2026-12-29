@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for .NET で DICOM 画像の明るさを調整する
 
 医用画像の世界では、DICOM（Digital Imaging and Communications in Medicine：医療におけるデジタル画像と通信）ファイルの取り扱いが極めて重要です。これらのファイルには重要な医療データが含まれており、明るさの変更など、画像を調整する必要がある場合もあります。このステップバイステップガイドでは、Aspose.Imaging for .NET を使用してDICOM画像の明るさを調整する方法を説明します。
@@ -103,11 +97,3 @@ A4: Aspose.Imagingコミュニティでサポートを受けたり、交流し�
 ### Q5: Aspose.Imaging には他にどのような画像操作機能がありますか?
 
 A5: Aspose.Imaging は、サイズ変更、切り取り、回転、さまざまなフィルタリング オプションなど、画像操作のための幅広い機能を提供しており、医療用画像を扱うための包括的なソリューションとなっています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

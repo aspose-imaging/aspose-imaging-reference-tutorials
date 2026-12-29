@@ -10,12 +10,6 @@ url: /hu/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres kép létrehozása Aspose – Téglalapok rajzolása .NET-ben
 
 ## Gyors válaszok
@@ -123,14 +117,6 @@ A: Cserélje le a `BmpOptions`-t `PngOptions`-ra, és ennek megfelelően módos�
 
 **Q: Hol találok részletesebb dokumentációt?**  
 A: A teljes API referenciához férjen hozzá [itt](https://reference.aspose.com/imaging/net/), és csatlakozzon a közösséghez a [Aspose.Imaging fórumon](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und speichern Sie eine erweiterte Metadatei (EMF) mit Aspose.Imaging für Java
 
 ## Einführung
@@ -199,11 +194,3 @@ Verwenden Sie immer Try-Catch-Blöcke, um potenzielle IOExceptions oder andere L
 - **Unterstützung**: Diskutieren Sie mit auf [Aspose Forum](https://forum.aspose.com/c/imaging/14).
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um tiefer in die Bildverarbeitung mit Aspose.Imaging für Java einzutauchen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

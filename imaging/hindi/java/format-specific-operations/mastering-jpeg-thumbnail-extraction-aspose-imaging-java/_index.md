@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # शीर्षक: मास्टरिंग Aspose.Imaging Java: JPEG थंबनेल लोड करें और सहेजें
 
 ## परिचय
@@ -205,11 +200,3 @@ Aspose.Imaging के साथ काम करते समय, इन सु�
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/imaging/14)
 
 इन संसाधनों के साथ, आप अपने जावा प्रोजेक्ट में Aspose.Imaging का अधिकतम लाभ उठाने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

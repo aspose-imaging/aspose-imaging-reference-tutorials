@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez de superbes images bitmap avec Aspose.Imaging Java : dessiner des arcs en toute simplicité
 
 ## Introduction
@@ -195,11 +190,3 @@ Explorez la classe Graphics dans la documentation de l'API, qui propose des mét
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/imaging/14)
 
 Explorez ces ressources pour approfondir votre compréhension et étendre les capacités d'Aspose.Imaging Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

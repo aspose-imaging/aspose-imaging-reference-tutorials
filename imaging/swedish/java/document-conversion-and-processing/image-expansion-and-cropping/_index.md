@@ -37,12 +37,6 @@ url: /sv/java/document-conversion-and-processing/image-expansion-and-cropping/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildmanipuleringsbibliotek Java – Expandera och beskära bilder med Aspose.Imaging
 
 Att manipulera bilder är ett dagligt behov för webbutvecklare, formgivare och alla som arbetar med digital media. I den här handledningen kommer du att lära dig **how to expand image**-filer och sedan beskära dem effektivt med Aspose.Imaging för Java, ett ledande **image manipulation library java**. Vi går igenom hela arbetsflödet – från att ladda källbilden till att cacha data, definiera en beskärningsrektangel och slutligen spara det beskurna resultatet.
@@ -160,17 +154,8 @@ Utforska vidare genom att experimentera med andra transformationer som rotation,
 **Testat med:** Aspose.Imaging för Java 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Java bildbehandling med Aspose.Imaging: Ladda, cacha och beskära](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
 - [Mästra bildbehandling med Aspose.Imaging för Java: Ladda, spara & ta bort bakgrunder](/imaging/java/image-transformations/aspose-imaging-java-master-image-processing/)
 - [Parallell bildbehandling i Java med Aspose.Imaging: Multitrådning & batch‑hantering](/imaging/java/batch-processing-multi-threading/parallel-image-processing-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

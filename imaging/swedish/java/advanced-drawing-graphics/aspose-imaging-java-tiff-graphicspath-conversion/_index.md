@@ -69,10 +69,6 @@ url: /sv/java/advanced-drawing-graphics/aspose-imaging-java-tiff-graphicspath-co
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar GraphicsPath från TIFF med Aspose.Imaging för Java
 
 **Introduktion**
@@ -301,11 +297,3 @@ Du vet nu hur du **skapar GraphicsPath från TIFF** med Aspose.Imaging för Java
 - [Lär dig skapa avancerade ritningar med Aspose.Imaging för Java](/imaging/java/advanced-drawing-graphics/)
 - [Aspose.Imaging Java: Ladda och spara TIFF‑ramar effektivt](/imaging/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/)
 - [Skapa Bezier‑bild Java med Aspose.Imaging – Handledning](/imaging/java/advanced-drawing-graphics/master-bezier-curves-java-aspose-imaging/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

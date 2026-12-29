@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل صورة TIFF تالفة باستخدام Aspose.Imaging Java
 
 **مقدمة**
@@ -158,11 +153,3 @@ try (Image image = Image.load(dataDir, loadOptions)) {
 - **منتدى الدعم**: https://forum.aspose.com/c/imaging/14
 
 يُزوِّدك هذا الدليل بالمعرفة والأدوات اللازمة لمعالجة صور TIFF التالفة باستخدام Aspose.Imaging لـ Java. ابدأ بتجربة هذه الإمكانيات ودمجها في تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

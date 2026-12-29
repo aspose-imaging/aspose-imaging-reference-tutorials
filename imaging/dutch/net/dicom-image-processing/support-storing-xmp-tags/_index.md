@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ondersteuning voor het opslaan van XMP-tags in Aspose.Imaging voor .NET
 
 Aspose.Imaging voor .NET is een krachtige bibliotheek waarmee u met verschillende afbeeldingsformaten in de .NET-omgeving kunt werken. In deze tutorial onderzoeken we hoe u de opslag van XMP-tags (Extensible Metadata Platform) in Aspose.Imaging voor .NET kunt ondersteunen. XMP-tags zijn essentieel voor het toevoegen van metadata aan afbeeldingen, waardoor u uw digitale assets gemakkelijker kunt organiseren en beheren. We splitsen het proces op in meerdere stappen om u te helpen begrijpen hoe u dit kunt bereiken.
@@ -122,12 +116,3 @@ A4: U kunt de [Aspose.Imaging voor .NET-forum](https://forum.aspose.com/) om ond
 ### V5: Hoe kan ik een tijdelijke licentie voor Aspose.Imaging voor .NET verkrijgen?
 
 A5: U kunt een tijdelijke licentie voor Aspose.Imaging voor .NET verkrijgen door naar [deze link](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

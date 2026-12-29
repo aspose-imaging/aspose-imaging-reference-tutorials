@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Judul: Menguasai Pemrosesan Gambar DICOM dengan Aspose.Imaging Java: Menerapkan Filter Median
 
 ## Perkenalan
@@ -188,11 +183,3 @@ A: Gunakan yang berbeda `ImageOptions` kelas yang disediakan oleh Aspose.Imaging
 - **Forum Dukungan**: [Dukungan Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Mulailah menjelajahi kemampuan pemrosesan gambar hebat Aspose.Imaging untuk Java hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

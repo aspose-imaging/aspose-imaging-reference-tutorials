@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ضبط صور DICOM وحفظها بتنسيق BMP باستخدام Aspose.Imaging لـ .NET: دليل شامل
 
 ## مقدمة
@@ -182,11 +177,3 @@ license.SetLicense("PathToYourLicenseFile.lic");
 - **التوثيق**: [توثيق Aspose.Imaging](https://reference.aspose.com/imaging/net/)
 - **تنزيل المكتبة**: [الإصدارات](https://releases.aspose.com/imaging/net/)
 - **شراء الترخيص**: [بوابة شراء Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ nâng cao
-
 
 Nếu bạn từng muốn khám phá thế giới hấp dẫn của việc vẽ và chỉnh sửa hình ảnh nâng cao bằng Aspose.Imaging cho .NET, bạn đã đến đúng nơi rồi. Bài viết này sẽ đưa bạn vào hành trình khám phá những điều thú vị khi khai thác sức mạnh của Aspose.Imaging để tạo ra đồ họa tuyệt đẹp, cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu.
 
@@ -46,11 +39,3 @@ Vậy thì còn chần chừ gì nữa? Hãy đắm mình vào thế giới Aspo
 Khám phá việc tạo và chỉnh sửa hình ảnh với Aspose.Imaging cho .NET. Học cách vẽ và chỉnh sửa hình ảnh trong C# một cách dễ dàng.
 ### [Vẽ bằng GraphicsPath trong Aspose.Imaging cho .NET](./draw-using-graphicspath/)
 Tạo đồ họa tuyệt đẹp trong .NET với Aspose.Imaging. Khám phá hướng dẫn từng bước và mở khóa sức mạnh của xử lý hình ảnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

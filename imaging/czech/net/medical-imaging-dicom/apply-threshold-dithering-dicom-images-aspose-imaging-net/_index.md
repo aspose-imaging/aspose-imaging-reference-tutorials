@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aplikovat prahové rozklady na DICOM obrázky pomocí Aspose.Imaging pro .NET
 
 ## Zavedení
@@ -157,11 +152,3 @@ Jste připraveni posunout své dovednosti ve zpracování obrazu DICOM dále? Im
 - [Fórum podpory](https://forum.aspose.com/c/imaging/14)
 
 Tato komplexní příručka vás vybaví vším, co potřebujete k aplikaci prahového ditheringu na snímky DICOM pomocí Aspose.Imaging pro .NET, a tím vylepší vaše možnosti zpracování obrazu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

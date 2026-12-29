@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте эффективную загрузку и изменение размера изображений в .NET с помощью Aspose.Imaging
 
 ## Введение
@@ -169,11 +164,3 @@ image.Save(outputPath);
 - [Форум поддержки](https://forum.aspose.com/c/imaging/14)
 
 Погрузитесь в Aspose.Imaging для .NET и выведите свои возможности обработки изображений на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

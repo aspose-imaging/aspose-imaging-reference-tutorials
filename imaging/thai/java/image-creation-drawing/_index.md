@@ -7,11 +7,6 @@ url: /th/java/image-creation-drawing/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างภาพและการวาดภาพด้วย Aspose.Imaging สำหรับ Java
 
 หากคุณกำลังมองหา **combine images Java**‑style หรือวาดกราฟิกด้วยโปรแกรม คุณมาถูกที่แล้ว ศูนย์รวมนี้รวบรวมบทแนะนำ Aspose.Imaging สำหรับ Java ที่จำเป็นทั้งหมดเพื่อให้คุณเชี่ยวชาญการสร้างภาพ, การวาดรูปทรง, และการจัดการขั้นสูง ไม่ว่าคุณต้องการ **draw shapes Java**, **create BMP images Java**, หรือเพียงแค่ผสานและรวมภาพแต่ละคู่มือจะพาคุณผ่านโค้ดขั้นตอนต่อขั้นตอน
@@ -93,11 +88,3 @@ A: ได้แน่นอน. ไลบรารีเป็น Java แท้
 **อัปเดตล่าสุด:** 2026-01-04  
 **ทดสอบด้วย:** Aspose.Imaging 24.11 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

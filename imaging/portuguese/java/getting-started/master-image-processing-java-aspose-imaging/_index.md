@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o processamento de imagens em Java com Aspose.Imaging
 
 **Carregando e filtrando imagens de forma eficiente usando Aspose.Imaging para Java**
@@ -173,11 +168,3 @@ Pronto para levar seu processamento de imagens para o próximo nível? Experimen
 - **Fórum de suporte:** [Fazer perguntas](https://forum.aspose.com/c/imaging/14)
 
 Seguindo este guia, você estará bem equipado para lidar com tarefas de processamento de imagens com facilidade usando o Aspose.Imaging para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

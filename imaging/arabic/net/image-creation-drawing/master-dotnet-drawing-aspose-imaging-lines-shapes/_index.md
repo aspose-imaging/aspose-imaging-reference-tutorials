@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان الرسم في .NET باستخدام Aspose.Imaging: الخطوط والأشكال
 
 ## مقدمة
@@ -258,11 +253,3 @@ using (EmfImage image = graphics.EndRecording())
 - استكشف النطاق الكامل للميزات التي يقدمها Aspose.Imaging.
 - فكر في دمج قدرات الرسم هذه في مشاريعك الحالية.
 - شارك بإبداعاتك أو اطلب التعليقات من مجتمعات المطورين لتحسين مهاراتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

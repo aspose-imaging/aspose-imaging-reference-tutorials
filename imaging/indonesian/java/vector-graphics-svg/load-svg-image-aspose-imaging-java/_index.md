@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Gambar SVG dengan Aspose.Imaging Java: Tutorial Lengkap
 
 ## Perkenalan
@@ -181,11 +176,3 @@ Untuk lebih mengeksplorasi Aspose.Imaging, pertimbangkan untuk mendalami fitur l
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/imaging/14)
 
 Sekarang Anda telah dilengkapi dengan pengetahuan untuk memuat gambar SVG menggunakan Aspose.Imaging untuk Java, mulailah proyek Anda dengan percaya diri dan kreatif!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

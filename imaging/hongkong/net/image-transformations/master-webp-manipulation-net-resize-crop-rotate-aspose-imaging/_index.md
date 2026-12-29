@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握.NET 中的 WebP 影像處理：使用 Aspose.Imaging 調整大小、裁切與旋轉
 
 ## 介紹
@@ -219,11 +214,3 @@ using (MemoryStream ms = new MemoryStream())
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/imaging/14)
 
 使用 Aspose.Imaging for .NET 自信地踏上您的影像處理之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

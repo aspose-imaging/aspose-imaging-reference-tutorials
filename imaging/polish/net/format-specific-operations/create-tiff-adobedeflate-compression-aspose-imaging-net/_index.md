@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć obraz TIFF z kompresją AdobeDeflate przy użyciu Aspose.Imaging dla .NET
 
 ## Wstęp
@@ -180,11 +175,3 @@ Dowiedz się więcej o Aspose.Imaging, korzystając z poniższych zasobów:
 - [Forum wsparcia](https://forum.aspose.com/c/imaging/14)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do tworzenia i zarządzania obrazami TIFF z kompresją AdobeDeflate przy użyciu Aspose.Imaging dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

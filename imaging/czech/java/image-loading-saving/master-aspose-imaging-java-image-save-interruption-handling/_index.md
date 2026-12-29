@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí operací ukládání obrázků s ošetřením přerušení pomocí Aspose.Imaging v Javě
 
 ## Zavedení
@@ -240,11 +235,3 @@ Díky tomuto tutoriálu jste se naučili, jak implementovat knihovnu Aspose.Imag
 - **Nákup a licence:** Pro zakoupení nebo získání zkušebních licencí navštivte [Nákupní stránka Aspose](https://purchase.aspose.com/buy) nebo požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 
 Tato komplexní příručka vás vybaví znalostmi pro efektivní implementaci ošetření přerušení v úlohách zpracování obrazu pomocí Aspose.Imaging v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

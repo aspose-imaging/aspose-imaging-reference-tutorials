@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 教程：如何使用 Aspose.Imaging Java 加载和保存 EMF 文件为 BMP
 
 ## 介绍
@@ -175,11 +170,3 @@ Aspose.Imaging for Java 可用于各种场景：
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/imaging/14)
 
 通过学习本教程，您将能够高效地处理 EMF 文件，并在 Java 项目中充分利用 Aspose.Imaging 的强大功能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

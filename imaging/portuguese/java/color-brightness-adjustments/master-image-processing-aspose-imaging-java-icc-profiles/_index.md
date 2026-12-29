@@ -14,11 +14,6 @@ url: /pt/java/color-brightness-adjustments/master-image-processing-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Processamento de Imagens: Carregando e Definindo Perfis ICC com Aspose.Imaging Java
 
 ## Introdução
@@ -212,14 +207,6 @@ A: Não — uma imagem deve conter um único perfil que corresponda ao meio de s
 - [Fórum de Suporte da Aspose](https://forum.aspose.com/c/imaging/14)
 
 Explore esses recursos para aprofundar seu entendimento e expandir seu conjunto de ferramentas de processamento de imagens com Aspose.Imaging para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

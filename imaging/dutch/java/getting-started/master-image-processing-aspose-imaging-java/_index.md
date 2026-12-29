@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe je beeldverwerking onder de knie krijgt met Aspose.Imaging Java: JPG's verkleinen en TIFF-frames maken
 
 ## Invoering
@@ -210,11 +205,3 @@ Je beheerst nu hoe je JPG-afbeeldingen kunt verkleinen en multi-frame TIFF-besta
    Door meerdere afbeeldingen in één bestand te consolideren, kunt u grotere verzamelingen van gerelateerde afbeeldingen eenvoudiger verwerken en distribueren.
 
 Voor meer informatie, zie Aspose.Imaging's [documentatie](https://reference.aspose.com/imaging/java/) en hun verkennen [downloadpagina](https://releases.aspose.com/imaging/java/) voor de laatste updates. Voor ondersteuningsvragen kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

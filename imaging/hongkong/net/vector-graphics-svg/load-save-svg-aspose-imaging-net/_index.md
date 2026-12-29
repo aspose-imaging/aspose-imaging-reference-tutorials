@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Imaging for .NET 載入並儲存 SVG 圖像
 
 ## 介紹
@@ -193,11 +188,3 @@ Aspose.Imaging 的功能遠不止於載入和保存 SVG。以下是一些實際�
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 立即踏上 Aspose.Imaging 之旅，釋放 .NET 應用程式影像處理的新潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

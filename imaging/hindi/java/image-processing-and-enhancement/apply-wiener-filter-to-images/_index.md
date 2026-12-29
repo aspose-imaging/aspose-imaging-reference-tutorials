@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging for Java के साथ छवियों पर Wiener फ़िल्टर लागू करें
-
 
 डिजिटल इमेज प्रोसेसिंग की दुनिया में, वीनर फ़िल्टर शोर को कम करके और उनकी स्पष्टता में सुधार करके छवियों की गुणवत्ता बढ़ाने के लिए एक शक्तिशाली उपकरण है। Aspose.Imaging for Java, एक अग्रणी Java इमेजिंग लाइब्रेरी, डेवलपर्स को आसानी से छवियों पर वीनर फ़िल्टर लागू करने की क्षमता प्रदान करती है। इस चरण-दर-चरण ट्यूटोरियल में, हम आपको Aspose.Imaging for Java का उपयोग करके छवियों पर वीनर फ़िल्टर लागू करने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे।
 
@@ -113,11 +106,3 @@ A4: Aspose.Imaging for Java को शुरुआती लोगों के 
 ### प्रश्न 5: मैं Java के लिए Aspose.Imaging का समर्थन कैसे प्राप्त कर सकता हूं?
 
 A5: आप समर्थन और सहायता पा सकते हैं [Aspose.Imaging for Java फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل الصور وتحريرها باستخدام Aspose.Imaging لـ .NET
 
 ## مقدمة
@@ -222,11 +217,3 @@ A3: تحقق من مسارات الملفات، وتأكد من التثبيت �
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/imaging/14) 
 
 ابدأ رحلتك مع Aspose.Imaging لـ .NET اليوم، وأحدث ثورة في طريقة عملك مع الصور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

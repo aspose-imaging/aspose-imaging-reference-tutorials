@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Název: Zvládnutí Aspose.Imaging v Javě: Bezproblémové načítání a ořezávání obrázků
 
 ## Zavedení
@@ -158,11 +153,3 @@ Jste připraveni implementovat toto řešení? Začněte experimentovat s různ�
 - **Bezplatná zkušební verze a dočasná licence:** Začněte se zkušební verzí nebo si požádejte o dočasnou licenci na [Aspose Trials](https://releases.aspose.com/imaging/java/) a [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto komplexního průvodce jste nyní vybaveni k snadnému řešení problémů se zpracováním obrazu pomocí Aspose.Imaging pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

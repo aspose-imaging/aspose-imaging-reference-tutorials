@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 제목: Aspose.Imaging Java 마스터링: JPEG 썸네일 로드 및 저장
 
 ## 소개
@@ -205,11 +200,3 @@ Aspose.Imaging을 사용할 때 다음 팁을 염두에 두세요.
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/imaging/14)
 
 이 자료들을 활용하면 Java 프로젝트에서 Aspose.Imaging을 최대한 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

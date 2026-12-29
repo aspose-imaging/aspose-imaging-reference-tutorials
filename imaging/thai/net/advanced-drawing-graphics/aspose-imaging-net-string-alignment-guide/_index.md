@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดตำแหน่งสตริงหลักใน .NET โดยใช้ Aspose.Imaging
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ File.Delete(outputFileName);
    - ไลบรารีอันทรงพลังสำหรับประมวลผลภาพ รวมถึงการวาดข้อความด้วยการจัดตำแหน่งที่หลากหลาย
 2. **ฉันจะตั้งค่า Aspose.Imaging สำหรับ .NET ได้อย่างไร**
    - ติดตั้งผ่านตัวจัดการแพ็คเกจ NuGet หรือ CLI ตามที่อธิบายไว้ในส่วนการตั้งค่า
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

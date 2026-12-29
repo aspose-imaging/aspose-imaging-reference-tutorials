@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carregamento e redimensionamento eficientes de imagens com Aspose.Imaging para .NET
 
 ## Introdução
@@ -199,11 +194,3 @@ Pronto para experimentar? Comece a implementar essas soluções em seus projetos
    - Sim, escolhendo métodos de reamostragem apropriados, como Lanczos ou Nearest Neighbor, com base em suas necessidades.
 3. **Existe algum custo associado ao uso do Aspose.Imaging para .NET?**
    - Embora ofereça um teste gratuito, o uso a longo prazo exige a compra de uma licença no site.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

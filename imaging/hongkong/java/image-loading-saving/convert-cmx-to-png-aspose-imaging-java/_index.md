@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 標題：掌握 Aspose.Imaging Java：將 CMX 檔案轉換為 PNG
 
 ## 介紹
@@ -221,11 +216,3 @@ try (Image image = Image.load(dataDir + "Rectangle.cmx")) {
 - **支援**：參與影像處理挑戰的討論 [Aspose 論壇](https://forum.aspose.com/c/imaging/14)
 
 自信地開始您的下一個項目，因為您擁有無縫轉換 CMX 檔案的工具和知識。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

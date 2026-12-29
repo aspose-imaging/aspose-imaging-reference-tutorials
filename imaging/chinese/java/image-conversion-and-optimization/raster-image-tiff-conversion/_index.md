@@ -9,12 +9,6 @@ url: /zh/java/image-conversion-and-optimization/raster-image-tiff-conversion/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Imaging 从光栅文件创建 TIFF 图像
 
 如果您需要在 Java 应用程序中从光栅源 **create tiff image** 文件，Aspose.Imaging for Java 可以让工作变得简单。在本教程中，我们将完整演示整个过程——从设置环境、加载光栅图像、配置 TIFF 选项，到最终将结果保存为 TIFF 文件。完成后，您不仅会了解如何 **convert raster to tiff**，还会掌握如何微调压缩、分辨率以及其他 TIFF 特定设置。
@@ -150,11 +144,3 @@ A: 您可以加入 Aspose.Imaging 社区并在 [Aspose.Imaging Forum](https://fo
 **Last Updated:** 2026-01-04  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging Java를 사용하여 DICOM 이미지를 회색조로 변환
 
 ## 소개
@@ -157,11 +152,3 @@ Aspose.Imaging Java를 사용하여 DICOM 이미지를 회색조 처리하는 �
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging Java와 함께 여정을 떠나 Java에서 이미지 처리의 광대한 잠재력을 탐험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

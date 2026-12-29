@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور باستخدام Aspose.Imaging لـ Java: تحميل الخلفية وحفظها وإزالتها
 
 ## مقدمة
@@ -220,11 +215,3 @@ Aspose.Imaging لـ Java متوافق مع JDK 8 والإصدارات الأحد
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من إمكانيات معالجة الصور القوية لبرنامج Aspose.Imaging لجافا في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

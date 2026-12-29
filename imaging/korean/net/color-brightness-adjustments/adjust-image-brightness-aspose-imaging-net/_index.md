@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging for .NET을 사용하여 이미지 밝기 조정
 
 **소개**
@@ -175,11 +170,3 @@ A: 기술적으로는 가능하지만 극단적인 조정은 이미지 품질을
 - **지원 포럼**: [Aspose.Imaging 커뮤니티](https://forum.aspose.com/c/imaging/14)
 
 이 가이드는 Aspose.Imaging for .NET을 사용하여 밝기를 조정하는 방법을 익히는 데 도움이 되는 포괄적인 자료입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

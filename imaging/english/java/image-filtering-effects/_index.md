@@ -6,11 +6,6 @@ url: "/java/image-filtering-effects/"
 date: 2026-01-04
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gauss Wiener Filter Java: Image Filtering and Effects Tutorials for Aspose.Imaging
 
 If you're looking to boost the visual quality of your Java applications, mastering the **gauss wiener filter java** technique is essential. In this guide we’ll walk through why this filter matters, how it fits into the broader Aspose.Imaging toolbox, and where you can find step‑by‑step tutorials that demonstrate real‑world usage.
@@ -98,11 +93,3 @@ A: A paid Aspose.Imaging license removes evaluation limitations and grants full 
 **Last Updated:** 2026-01-04  
 **Tested With:** Aspose.Imaging for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

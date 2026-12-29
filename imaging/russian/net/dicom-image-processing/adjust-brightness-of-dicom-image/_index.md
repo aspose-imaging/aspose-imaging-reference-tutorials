@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка яркости изображения DICOM с помощью Aspose.Imaging для .NET
 
 В мире медицинской визуализации обработка файлов DICOM (Digital Imaging and Communications in Medicine) имеет первостепенное значение. Эти файлы содержат важные медицинские данные, и иногда необходимо вносить изменения в изображения внутри них, например, изменять их яркость. В этом пошаговом руководстве мы покажем вам, как настроить яркость изображения DICOM с помощью Aspose.Imaging для .NET.
@@ -103,11 +97,3 @@ A4: Вы можете получить поддержку и присоедин�
 ### В5: Какие еще функции обработки изображений предлагает Aspose.Imaging?
 
 A5: Aspose.Imaging предоставляет широкий спектр функций для обработки изображений, включая изменение размера, обрезку, поворот и различные параметры фильтрации, что делает его комплексным решением для работы с медицинскими изображениями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

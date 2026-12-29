@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تشويش الصورة باستخدام Aspose.Imaging لـ .NET
 
 يُمكن أن يُعزز تشويش الصور جمالها أو يُخفي المعلومات الحساسة بكفاءة، وهو مطلب شائع في مهام معالجة الصور. سيُوضح لك هذا الدليل الشامل كيفية استخدام مكتبة Aspose.Imaging لـ .NET لتطبيق تأثيرات التمويه الغاوسي.
@@ -154,11 +149,3 @@ rasterImage.Save(outputDir + "/BlurAnImage_out.gif");
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://releases.aspose.com/imaging/net/)
 - **رخصة مؤقتة**: [احصل على رخصتك المؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

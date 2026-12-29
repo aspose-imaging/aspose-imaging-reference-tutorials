@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här beskär och sparar du DICOM-bilder med Aspose.Imaging för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -185,11 +180,3 @@ Testa att implementera lösningen idag för att se hur den passar in i ditt arbe
 - **Gratis provperiod:** [Aspose.Imaging Gratis provperioder](https://releases.aspose.com/imaging/net/)
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

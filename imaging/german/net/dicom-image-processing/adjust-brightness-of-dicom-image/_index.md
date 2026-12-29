@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passen Sie die Helligkeit von DICOM-Bildern mit Aspose.Imaging für .NET an
 
 In der medizinischen Bildgebung ist der Umgang mit DICOM-Dateien (Digital Imaging and Communications in Medicine) von größter Bedeutung. Diese Dateien enthalten wichtige medizinische Daten, und manchmal ist es notwendig, Anpassungen an den darin enthaltenen Bildern vorzunehmen, beispielsweise deren Helligkeit zu ändern. In dieser Schritt-für-Schritt-Anleitung zeigen wir Ihnen, wie Sie die Helligkeit eines DICOM-Bildes mit Aspose.Imaging für .NET anpassen.
@@ -103,11 +97,3 @@ A4: Sie können Unterstützung erhalten und sich mit der Aspose.Imaging-Communit
 ### F5: Welche anderen Bildbearbeitungsfunktionen bietet Aspose.Imaging?
 
 A5: Aspose.Imaging bietet eine breite Palette an Funktionen zur Bildbearbeitung, darunter Größenänderung, Zuschneiden, Drehen und verschiedene Filteroptionen, und ist damit eine umfassende Lösung für die Arbeit mit medizinischen Bildern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

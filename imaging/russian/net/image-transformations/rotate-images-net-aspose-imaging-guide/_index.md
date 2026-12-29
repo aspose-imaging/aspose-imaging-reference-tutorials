@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Поворот изображений в .NET с помощью Aspose.Imaging: подробное руководство
 
 ## Введение
@@ -159,11 +154,3 @@ A: К распространенным проблемам относятся н�
 - **Поддерживать**: Посетите [Форум Aspose](https://forum.aspose.com/c/imaging/14) для помощи и общественных обсуждений.
 
 Освоив эти методы, вы будете хорошо подготовлены к решению широкого спектра задач по обработке изображений с уверенностью. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

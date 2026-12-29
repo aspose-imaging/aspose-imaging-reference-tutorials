@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Imaging के साथ छवियों को संयोजित करें
 
 आज के डिजिटल युग में, इमेज प्रोसेसिंग और हेरफेर वेब डेवलपमेंट से लेकर ग्राफिक डिज़ाइन तक कई अनुप्रयोगों का अभिन्न अंग है। Aspose.Imaging for .NET एक शक्तिशाली लाइब्रेरी है जो .NET डेवलपर्स को कई तरह के इमेज ऑपरेशन करने में सक्षम बनाती है। इस चरण-दर-चरण मार्गदर्शिका में, हम Aspose.Imaging for .NET का उपयोग करके छवियों को संयोजित करने का तरीका जानेंगे। 
@@ -140,11 +134,3 @@ A4: हाँ, आप यहाँ सहायता और समर्थन 
 ### प्रश्न 5: क्या मैं अन्य .NET फ्रेमवर्क, जैसे ASP.NET या WinForms के साथ .NET के लिए Aspose.Imaging का उपयोग कर सकता हूँ?
 
 A5: बिल्कुल। Aspose.Imaging for .NET विभिन्न .NET फ्रेमवर्क के साथ संगत है, जो इसे ASP.NET वेब अनुप्रयोगों और Windows Forms डेस्कटॉप अनुप्रयोगों सहित विभिन्न प्रकार के अनुप्रयोगों के लिए बहुमुखी बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

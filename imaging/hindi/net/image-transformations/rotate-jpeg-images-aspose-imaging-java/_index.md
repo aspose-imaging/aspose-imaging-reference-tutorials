@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Imaging का उपयोग करके JPEG छवियों को घुमाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -177,11 +172,3 @@ Java के साथ Aspose.Imaging का उपयोग करते सम�
 - **Aspose.Imaging डाउनलोड करें**: [विज्ञप्ति पृष्ठ](https://releases.aspose.com/imaging/net/)
 - **खरीद लाइसेंसिंग विकल्प**: [अभी खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: यहां पर परीक्षण विकल्प देखें [डाउनलोड अनुभाग](https://releases.aspose.com/imaging/net/) या के माध्यम से एक अस्थायी लाइसेंस प्राप्त करें [लाइसेंस अनुरोध प्रपत्र](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

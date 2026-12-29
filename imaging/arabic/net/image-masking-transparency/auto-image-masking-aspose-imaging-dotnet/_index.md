@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إخفاء الصور تلقائيًا باستخدام Aspose.Imaging لـ .NET: دليل خطوة بخطوة
 ## مقدمة
 في عصرنا الرقمي، يُعدّ التلاعب الفعّال بالصور أمرًا بالغ الأهمية لإنشاء المحتوى وعرضه. أتمتة مهام مثل إخفاء الصور تُوفّر الوقت وتُحسّن الجودة. **Aspose.Imaging لـ .NET** يقوم بتبسيط ميزات معالجة الصور المتقدمة مثل إخفاء الصور تلقائيًا باستخدام طريقة Graph Cut.
@@ -159,11 +154,3 @@ license.SetLicense("path_to_license.lic");
    يساعد إخفاء الصورة التلقائي على فصل المقدمة عن الخلفية، وهو أمر مثالي لصور منتجات التجارة الإلكترونية.
 2. **كيف يمكنني تحسين الأداء عند استخدام Aspose.Imaging لـ .NET؟**
    قم بإدارة الموارد بكفاءة وفكر في المعالجة المتوازية للتعامل مع مهام متعددة في وقت واحد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

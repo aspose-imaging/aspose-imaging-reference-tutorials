@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Imaging का उपयोग करके .NET में SVG को BMP में कैसे बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -145,11 +140,3 @@ Aspose.Imaging के साथ अपने कौशल को और बढ�
 - [सहयता मंच](https://forum.aspose.com/c/imaging/14)
 
 Aspose.Imaging for .NET के साथ छवि रूपांतरण में महारत हासिल करने के लिए अपनी यात्रा शुरू करें, और इस शक्तिशाली लाइब्रेरी द्वारा प्रदान की जाने वाली संभावनाओं का पता लगाएं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi kích thước hình ảnh theo tỷ lệ bằng Aspose.Imaging cho .NET
 ## Giới thiệu
 Việc thay đổi kích thước hình ảnh trong khi vẫn giữ nguyên tỷ lệ ban đầu là rất quan trọng trong nhiều ứng dụng khác nhau, chẳng hạn như tối ưu hóa web, tạo hình thu nhỏ hoặc chuẩn bị in. Với Aspose.Imaging for .NET, bạn có thể dễ dàng thay đổi kích thước hình ảnh theo tỷ lệ, đảm bảo hình ảnh của bạn vẫn sắc nét và chuyên nghiệp.
@@ -129,11 +124,3 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 - [Dùng thử miễn phí](https://releases.aspose.com/imaging/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

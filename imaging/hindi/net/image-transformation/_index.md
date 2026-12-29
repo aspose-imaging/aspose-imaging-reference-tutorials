@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Imaging .NET के साथ छवि रूपांतरण का जादू अनलॉक करें
-
 
 क्या आप छवि परिवर्तन की दुनिया में उतरने के लिए तैयार हैं? Aspose.Imaging for .NET, DICOM छवियों के निर्बाध और कुशल हेरफेर के लिए द्वार खोलता है, जो चिकित्सा अनुप्रयोगों और उससे परे के लिए अनुकूलित है। इस व्यापक ट्यूटोरियल में, हम आपको दो आवश्यक छवि परिवर्तन तकनीकों के बारे में मार्गदर्शन करेंगे: DICOM छवियों को फ़्लिप करना और घुमाना। 
 
@@ -45,11 +38,3 @@ Aspose.Imaging for .NET के साथ DICOM इमेज रोटेशन �
 ## निष्कर्ष
 
 Aspose.Imaging for .NET आपको छवि रूपांतरण की कला में महारत हासिल करने में सक्षम बनाता है, जो इसे चिकित्सा पेशेवरों और डेवलपर्स दोनों के लिए एक अमूल्य उपकरण बनाता है। चाहे आपको DICOM छवियों को फ़्लिप या घुमाना हो, यह ट्यूटोरियल छवि हेरफेर की दुनिया में एक सहज यात्रा प्रदान करता है। Aspose.Imaging for .NET के साथ आज ही अपने चिकित्सा अनुप्रयोगों और छवि प्रसंस्करण को उन्नत करें। छवि रूपांतरण के जादू को अभी अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

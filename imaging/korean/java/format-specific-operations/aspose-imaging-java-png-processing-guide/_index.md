@@ -48,11 +48,6 @@ url: /ko/java/format-specific-operations/aspose-imaging-java-png-processing-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이미지 처리 가이드: PNG와 Aspose.Imaging for Java
 
 **소개**
@@ -214,12 +209,3 @@ A: 물론 – `save` 호출 전에 동일 `PngOptions` 인스턴스에 다른 �
 - [Aspose.Imaging을 사용한 Java 이미지 처리: 로드, 향상 및 저장](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [Aspose.Imaging을 사용한 Java에서 PNG를 JPEG로 변환: 종합 가이드](/imaging/java/format-specific-operations/aspose-imaging-java-png-to-jpeg-conversion/)
 - [Aspose.Imaging을 사용한 Java에서 PNG를 PDF로 변환: 완전 가이드](/imaging/java/format-conversion-export/convert-png-to-pdf-aspose-imaging-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

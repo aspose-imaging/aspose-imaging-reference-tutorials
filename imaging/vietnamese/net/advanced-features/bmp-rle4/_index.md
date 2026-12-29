@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn nén BMP RLE4 trong Aspose.Imaging cho .NET
 
 Aspose.Imaging for .NET là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với nhiều định dạng hình ảnh khác nhau, bao gồm cả BMP. Trong hướng dẫn này, chúng ta sẽ khám phá kỹ thuật nén BMP RLE4 và cách sử dụng nó trong Aspose.Imaging for .NET. Hướng dẫn từng bước này sẽ hướng dẫn bạn quy trình làm việc với nén BMP RLE4, từ thiết lập môi trường đến tạo và lưu hình ảnh BMP đã nén.
@@ -120,11 +114,3 @@ A4: Nếu bạn gặp bất kỳ vấn đề nào hoặc có thắc mắc về A
 ### Câu hỏi 5: Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Imaging cho .NET?
 
 A5: Bạn có thể lấy giấy phép tạm thời cho Aspose.Imaging cho .NET bằng cách truy cập [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

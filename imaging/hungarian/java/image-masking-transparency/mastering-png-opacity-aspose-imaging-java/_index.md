@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képátlátszóság elsajátítása: Aspose.Imaging Java implementálása PNG átlátszóságának megjelenítéséhez
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Készen áll a további felfedezésre? Próbálja ki ezt a megoldást, és nézz
 - **Támogatás**: Csatlakozz a beszélgetésekhez és tegyél fel kérdéseket a [Aspose fórum](https://forum.aspose.com/c/imaging/14).
 
 Ezzel az átfogó útmutatóval most már készen állsz a képátlátszóság elsajátítására Java nyelven az Aspose.Imaging használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

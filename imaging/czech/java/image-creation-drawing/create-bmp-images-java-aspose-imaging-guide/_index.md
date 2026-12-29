@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet obrázky BMP pomocí Aspose.Imaging v Javě: Podrobný návod
 
 ## Zavedení
@@ -242,11 +237,3 @@ Dalšími kroky je prozkoumání dalších funkcí Aspose.Imaging nebo jeho inte
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/imaging/14)
 
 Dodržováním tohoto návodu byste nyní měli mít solidní základ pro efektivní používání Aspose.Imaging ve vašich projektech Java k vytváření a správě obrázků BMP.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

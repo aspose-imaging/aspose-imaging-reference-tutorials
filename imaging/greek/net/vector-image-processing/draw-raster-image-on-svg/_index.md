@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε μια εικόνα ράστερ σε SVG στο Aspose.Imaging για .NET
-
 
 Στον κόσμο του προγραμματισμού .NET, το Aspose.Imaging αποτελεί μια αξιόπιστη και ευέλικτη βιβλιοθήκη για τον χειρισμό διαφόρων εργασιών που σχετίζονται με εικόνες. Μια συναρπαστική δυνατότητα που προσφέρει είναι η δυνατότητα σχεδίασης μιας εικόνας raster σε έναν καμβά SVG. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία σχεδίασης μιας εικόνας raster σε ένα SVG χρησιμοποιώντας το Aspose.Imaging για .NET.
 
@@ -106,14 +99,3 @@ using (SvgImage resultImage = graphics.EndRecording())
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Imaging για .NET;
    Μπορείτε να λάβετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et dessiner une image raster sur un canevas EMF avec Aspose.Imaging pour Java
 
 ## Introduction
@@ -194,11 +189,3 @@ Les problèmes courants incluent une mauvaise gestion de l'élimination des imag
 - **Soutien**: https://forum.aspose.com/c/imaging/14
 
 Nous espérons que ce guide vous sera utile pour vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

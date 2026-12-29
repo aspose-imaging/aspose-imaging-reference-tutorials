@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memutar Gambar DICOM Menggunakan Aspose.Imaging .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -148,11 +143,3 @@ Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk informasi 
 - **Unduh:** Dapatkan versi terbaru Aspose.Imaging dari [Halaman Rilis](https://releases.aspose.com/imaging/net/).
 - **Pembelian dan Lisensi:** Rincian lebih lanjut tentang pilihan pembelian tersedia di [Pembelian](https://purchase.aspose.com/buy) Dan [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung:** Untuk pertanyaan atau masalah, kunjungi [Forum Aspose](https://forum.aspose.com/c/imaging/14).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

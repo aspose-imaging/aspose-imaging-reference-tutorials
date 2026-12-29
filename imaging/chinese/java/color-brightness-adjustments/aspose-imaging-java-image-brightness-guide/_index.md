@@ -42,10 +42,6 @@ url: /zh/java/color-brightness-adjustments/aspose-imaging-java-image-brightness-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Imaging for Java 调整亮度
 
 ## 介绍
@@ -261,11 +257,3 @@ void saveAsTiff(RasterImage rasterImage) {
 - [在 Java 中使用 Aspose.Imaging 高效加载和保存 TIFF 图像](/imaging/java/image-loading-saving/aspose-imaging-java-tiff-image-saving/)
 - [使用 Aspose.Imaging 的 Java 图像处理：加载、增强和保存图像](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
 - [使用 Aspose.Imaging 的 Java 图像处理：加载、缓存和裁剪](/imaging/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # WMF-graphics onder de knie krijgen met Aspose.Imaging voor .NET: vectorafbeeldingen maken en tekenen
 
 ## Invoering
@@ -208,11 +203,3 @@ Deze tutorial biedt een uitgebreide handleiding voor het maken en bewerken van W
 - "WMF Graphics"
 - "Aspose.Imaging voor .NET"
 - "Vectorgebaseerde afbeeldingen"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

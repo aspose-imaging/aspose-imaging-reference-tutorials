@@ -8,12 +8,6 @@ url: /java/metafile-and-vector-image-handling/otg-file-format-support/
 date: 2026-01-24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert OTG to PDF with Aspose.Imaging for Java
 
 If you need to **convert OTG to PDF** quickly and reliably, you’ve come to the right place. In this tutorial we’ll walk through everything you need—from setting up the environment, importing the right packages, to actually converting an OTG (OpenDocument Drawing Template) file into both PNG and PDF formats. By the end, you’ll be comfortable using this **Java image processing library** to *save image as PDF* and handle other image‑format conversions.
@@ -162,11 +156,3 @@ You now have a complete, production‑ready recipe to **convert OTG to PDF** (an
 **Last Updated:** 2026-01-24  
 **Tested With:** Aspose.Imaging for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Imaging Kullanarak WebP'yi BMP'ye Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -176,11 +171,3 @@ Bu adımları kendi geliştirme ortamınızda uygulamayı deneyebilir ve Aspose.
 - **Destek Forumu:** [Aspose Görüntüleme Destek Forumu](https://forum.aspose.com/c/imaging/14)
 
 Bu kaynakları keşfetmekten ve Aspose.Imaging'i projelerinize entegre ederek kusursuz görüntü işleme yetenekleri kazanmaktan çekinmeyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

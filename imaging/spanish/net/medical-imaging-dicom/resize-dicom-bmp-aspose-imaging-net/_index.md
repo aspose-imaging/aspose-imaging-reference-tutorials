@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cambiar el tamaño de DICOM a BMP con Aspose.Imaging .NET para imágenes médicas
 
 ## Introducción
@@ -150,11 +145,3 @@ Sí, pero necesitarás una licencia válida para entornos de producción.
 - **Licencia temporal**:Obtener una licencia temporal para pruebas extendidas.
 
 Explora estos recursos para profundizar tus conocimientos y habilidades en el uso eficaz de Aspose.Imaging .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

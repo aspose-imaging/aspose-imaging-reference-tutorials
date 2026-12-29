@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मेटाफ़ाइल और वेक्टर इमेज हैंडलिंग
 
 ## परिचय
@@ -63,11 +57,3 @@ Aspose.Imaging for Java के साथ छवियों को PDF में
 Java के लिए Aspose.Imaging का उपयोग करके SVG को EMF में बदलना सीखें। छवि गुणवत्ता और मापनीयता को सहजता से बनाए रखें।
 ### [छवियों में रूट प्रॉपर्टी को सिंक्रनाइज़ करें](./synchronize-root-property-in-images/)
 Java के लिए Aspose.Imaging का उपयोग करके छवियों में रूट प्रॉपर्टी को सिंक्रोनाइज़ करना सीखें। इस चरण-दर-चरण मार्गदर्शिका के साथ थ्रेड-सुरक्षित छवि प्रसंस्करण सुनिश्चित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

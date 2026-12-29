@@ -15,11 +15,6 @@ url: /hu/java/format-conversion-export/convert-images-to-psd-using-aspose-imagin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kép PSD formátumba konvertálása Aspose.Imaging Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -259,11 +254,3 @@ A7: A 25.5‑ös (vagy újabb) verzió teljes mértékben támogatja a PSD 4‑e
 **Utolsó frissítés:** 2026-04-02  
 **Tesztelve ezzel:** Aspose.Imaging 25.5 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

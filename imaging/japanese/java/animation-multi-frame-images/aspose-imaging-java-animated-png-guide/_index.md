@@ -65,10 +65,6 @@ url: /ja/java/animation-multi-frame-images/aspose-imaging-java-animated-png-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Imaging ライセンスを使用して Java でアニメーション PNG を作成する
 
 ## はじめに
@@ -245,11 +241,3 @@ A: もちろんです。Spring、Apache Commons、JavaFX など任意の UI フ�
 - [Aspose.Imaging Java でアニメーション GIF を作成する方法: フレームとループ制御](/imaging/java/animation-multi-frame-images/gif-manipulation-java-aspose-imaging-guide/)
 - [Aspose.Imaging for Java でマルチページ TIFF を作成する方法 – 完全ガイド](/imaging/java/animation-multi-frame-images/create-multi-page-tiff-aspose-imaging-java/)
 - [Aspose.Imaging を使用して Java でマルチフレーム TIFF を処理する](/imaging/java/animation-multi-frame-images/java-aspose-imaging-multi-frame-tiff-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ru/java/format-specific-operations/create-tiff-images-aspose-imaging-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать TIFF в Java с помощью Aspose.Imaging
 
 ## Введение
@@ -280,10 +276,3 @@ try (TiffImage tiffImage = new TiffImage(new TiffFrame(options, 100, 100))) {
 - [Мастер обработки TIFF‑изображений в Java с Aspose.Imaging](/imaging/java/image-loading-saving/load-save-tiff-images-aspose-imaging-java/)
 - [Продвинутая обработка TIFF‑изображений в Java с Aspose.Imaging](/imaging/java/format-specific-operations/mastering-tiff-image-processing-java-aspose-imaging/)
 - [Обработка изображений Java с Aspose.Imaging: загрузка, улучшение и сохранение](/imaging/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

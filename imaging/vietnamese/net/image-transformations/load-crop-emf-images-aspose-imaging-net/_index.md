@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và cắt hình ảnh EMF bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ Sẵn sàng áp dụng những gì bạn đã học vào thực tế? Hãy tìm 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/imaging/14)
 
 Hướng dẫn toàn diện này được thiết kế để trang bị cho bạn kiến thức và kỹ năng cần thiết để tích hợp khả năng xử lý hình ảnh EMF vào các ứng dụng .NET của bạn một cách hiệu quả. Với Aspose.Imaging, hãy mở rộng bộ công cụ phát triển của bạn và nâng cao chức năng của dự án.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

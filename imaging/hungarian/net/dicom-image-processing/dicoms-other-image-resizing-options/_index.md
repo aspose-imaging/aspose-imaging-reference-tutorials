@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A DICOM egyéb képátméretezési lehetőségei az Aspose.Imaging for .NET programban
 
 DICOM (Digital Imaging and Communications in Medicine) képekkel szeretne dolgozni .NET alkalmazásában? Az Aspose.Imaging for .NET hatékony eszközkészletet biztosít a DICOM képek hatékony kezeléséhez. Ebben az oktatóanyagban az Aspose.Imaging for .NET használatával részletesebben is bemutatjuk a "DICOM egyéb képátméretezési lehetőségeit". Áttekintjük az előfeltételeket, importáljuk a névtereket, és lépésről lépésre bemutatjuk a DICOM képátméretezés hatékony megértését és megvalósítását.
@@ -115,11 +109,3 @@ V4: Igen, az Aspose.Imaging for .NET-et gyakran használják az egészségügyi 
 ### 5. kérdés: Szerezhetek ideiglenes licencet az Aspose.Imaging for .NET-hez?
 w
 V5: Igen, szerezhet ideiglenes engedélyt tesztelési és értékelési célokra. Látogassa meg a következőt: [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) további információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o pontilhamento de imagens com Aspose.Imaging .NET: converta JPEG para BMP
 
 ## Introdução
@@ -153,11 +148,3 @@ A5: A documentação detalhada pode ser encontrada em [Documentação do Aspose.
 - **Fórum de Suporte**: [Suporte Aspose.Imaging](https://forum.aspose.com/c/imaging/14)
 
 Boa codificação e divirta-se experimentando o Aspose.Imaging para dar vida às suas necessidades de processamento de imagens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

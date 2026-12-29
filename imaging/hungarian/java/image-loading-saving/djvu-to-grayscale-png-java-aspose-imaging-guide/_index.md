@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DjVu képkonvertálás elsajátítása Java-ban: Útmutató az Aspose.Imaging használatához
 
 ## Bevezetés
@@ -209,11 +204,3 @@ A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/ima
 - **Vásárlás:** Vásároljon licencet a teljes hozzáférésért és támogatásért [itt](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval a funkciók tesztelését [itt](https://releases.aspose.com/imaging/java/).
 - **Ideiglenes engedély:** Szerezzen be egy ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Transforming DICOM Images to Grayscale using Aspose.Imaging Java
 
 ## Introduction
@@ -164,11 +159,3 @@ For further reading and support:
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/imaging/14)
 
 Embark on your journey with Aspose.Imaging Java and explore the vast potential of image processing in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

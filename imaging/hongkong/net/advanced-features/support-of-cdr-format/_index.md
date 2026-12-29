@@ -16,12 +16,6 @@ Now ensure we keep the shortcodes.
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Imaging for .NET 讀取 CDR 檔案
 
 在當今快速變化的圖形領域，能夠直接從 .NET 應用程式 **讀取 CDR 檔案**（CorelDRAW 格式）可大幅提升生產力。無論您是自動化批次轉換的設計師，還是開發自訂檢視器的開發者，了解 *如何讀取 cdr* 檔案即可在不需手動匯出的情況下整合 CorelDRAW 資產。在本教學中，我們將逐步說明如何載入 CDR 檔案、驗證其格式，並確認您確實在處理 CorelDRAW 文件——全部使用 Aspose.Imaging for .NET。
@@ -142,11 +136,3 @@ A: 在現代硬體上，檔案大小至 10 MB 時的載入時間通常在 200�
 **最後更新：** 2026-02-12  
 **測試環境：** Aspose.Imaging 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
