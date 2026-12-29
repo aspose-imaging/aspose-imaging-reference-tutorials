@@ -14,10 +14,6 @@ url: /pt/java/compression-optimization/advanced-jpeg-compression-java-aspose-ima
 weight: 1
 ---
 
-Now produce final output.
-
-Let's construct.
-
 # Dominando a Compressão JPEG Avançada em Java com Aspose.Imaging
 
 ## Introdução

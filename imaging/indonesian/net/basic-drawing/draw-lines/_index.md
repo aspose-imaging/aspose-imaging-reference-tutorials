@@ -10,10 +10,6 @@ url: /id/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
- "Terakhir Diperbarui". "Tested With" => "Diuji Dengan". "Author" => "Penulis". Keep dates.
-
-Let's craft.
-
 # Menguasai Penggambaran Garis di Aspose.Imaging untuk .NET
 
 Jika Anda ingin **membuat gambar aspose.imaging** dan menambahkan garis yang menakjubkan serta presisi dalam aplikasi .NET Anda, Aspose.Imaging untuk .NET adalah alat yang kuat yang dapat membantu Anda mencapainya. Dalam tutorial ini, kami akan memandu Anda melalui proses menggambar garis menggunakan Aspose.Imaging untuk .NET. Panduan langkah‑demi‑langkah ini akan mencakup semua hal mulai dari menyiapkan namespace yang diperlukan hingga membuat gambar indah dengan garis.

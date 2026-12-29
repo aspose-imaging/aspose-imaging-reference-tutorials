@@ -9,18 +9,6 @@ url: /sv/net/basic-drawing/draw-rectangle/
 weight: 14
 ---
 
- images..." translate.
-
-Let's produce Swedish.
-
-Will keep code block placeholders unchanged.
-
-Tables: translate column headers and content.
-
-Make sure to keep markdown syntax.
-
-Proceed.
-
 # Skapa tom bild Aspose – Rita rektanglar i .NET
 
 Att skapa och manipulera bilder i .NET‑applikationer kan kännas skrämmande, men med Aspose.Imaging kan du **skapa en tom bild Aspose** med bara några rader kod och sedan rita former på den. I den här handledningen går vi igenom hela processen — från att skapa en tom duk till att rita rektanglar—så att du snabbt kan börja lägga till grafik i dina .NET‑projekt.

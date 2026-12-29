@@ -15,20 +15,6 @@ url: /es/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
- "Introduction" => "Introducción"
-
-- The paragraph etc.
-
-We need to translate bullet points, etc.
-
-Make sure to keep code block placeholders unchanged.
-
-Also note "Quick Answers" => "Respuestas rápidas" maybe.
-
-Let's go through each section.
-
-I'll produce final content.
-
 # Cómo almacenar en caché imágenes y convertir imágenes a escala de grises con Aspose.Imaging Java
 
 ## Introducción

@@ -10,24 +10,6 @@ url: /tr/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
- list syntax.
-
-Translate "Mastering Line Drawing in Aspose.Imaging for .NET" to Turkish: "Aspose.Imaging for .NET'te Çizgi Çizimini Ustalıkla Öğrenme" maybe.
-
-Check each section.
-
-Also "Quick Answers" -> "Hızlı Yanıtlar". Items.
-
-"create image aspose.imaging" maybe keep as is? It's a phrase; but translate surrounding text.
-
-But rule: technical terms keep English. "create image aspose.imaging" is phrase; maybe keep as is but translate description.
-
-We'll translate.
-
-Also tables: translate headers and cells.
-
-Let's craft.
-
 # Aspose.Imaging for .NET'te Çizgi Çizimini Ustalıkla Öğrenme
 
 .NET uygulamanızda **create image aspose.imaging** oluşturmak ve çarpıcı, hassas çizgiler eklemek istiyorsanız, Aspose.Imaging for .NET bu konuda size yardımcı olabilecek güçlü bir araçtır. Bu öğreticide, Aspose.Imaging for .NET kullanarak çizgi çizme sürecini adım adım anlatacağız. Bu rehber, gerekli ad alanlarını ayarlamaktan çizgili güzel görüntüler oluşturmaya kadar her şeyi kapsayacak.

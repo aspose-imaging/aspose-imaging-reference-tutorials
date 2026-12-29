@@ -9,12 +9,6 @@ url: /pt/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
-`, etc. Should remain unchanged.
-
-Also keep URLs unchanged.
-
-Now produce final translation.
-
 # Como Desenhar Elipse com Aspose.Imaging para .NET
 
 Neste tutorial, mostraremos **como desenhar elipse** usando Aspose.Imaging para .NET. Aspose.Imaging é uma biblioteca poderosa que permite manipular e criar imagens em vários formatos dentro de suas aplicações .NET. Começaremos apresentando o conceito e os pré‑requisitos, depois detalharemos cada exemplo em múltiplas etapas para garantir um entendimento claro.

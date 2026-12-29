@@ -8,12 +8,6 @@ url: /zh/net/basic-drawing/draw-ellipse/
 weight: 12
 ---
 
- maybe keep as "常见问题". We'll translate.
-
-Make sure to keep URLs unchanged.
-
-Let's craft.
-
 # 如何使用 Aspose.Imaging for .NET 绘制椭圆
 
 在本教程中，我们将向您展示 **如何绘制椭圆**，使用 Aspose.Imaging for .NET。Aspose.Imaging 是一个强大的库，能够在 .NET 应用程序中操作和创建各种格式的图像。我们将先介绍概念和前置条件，然后将每个示例拆分为多个步骤，以确保您能清晰理解。
