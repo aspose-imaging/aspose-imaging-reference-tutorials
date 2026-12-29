@@ -117,6 +117,8 @@ implementation 'com.aspose:aspose-imaging:25.5'
 ```java
 com.aspose.imaging.License license = new com.aspose.imaging.License();
 license.setLicense("Aspose.Imaging.lic");
+```
+
 ```java
 // 必要なインポートを含めてください
 import com.aspose.imaging.Image; // Image は Aspose.Imaging のすべての画像タイプの基底クラスで、共通のロード/セーブ機能を提供します。
@@ -126,18 +128,12 @@ String filepath = "YOUR_DOCUMENT_DIRECTORY/your-image.gif";
 try (GifImage image = (GifImage) Image.load(filepath)) {
     // GIF の操作コードはここに記述します
 }
-```java
-// No code block added – placeholder retained from original tutorial
-```java
-// 元のチュートリアルから保持されたプレースホルダー
 ```
 
 ## How to edit gif frames java with Aspose.Imaging?
 
 ### Loading a GIF image
 The first step in **how to edit gif frames java** is loading the source file.
-
-```
 
 `try‑with‑resources` 文により画像ストリームが自動的に閉じられ、メモリリークが防止されます。
 
@@ -150,16 +146,14 @@ String filepath = "YOUR_DOCUMENT_DIRECTORY/ezgif.com-gif-maker(1)___.gif";
 try (GifImage image = (GifImage) Image.load(filepath)) {
     // Proceed to manipulate the GIF
 }
+```
+
 ```java
 // デフォルトのフレーム持続時間を 2000 ミリ秒（2 秒）に設定
 image.setFrameTime(2000); // setFrameTime はフレームの表示時間をミリ秒単位で設定します。
 
 // 最初のフレームだけ 200 ミリ秒に設定
 ((com.aspose.imaging.fileformats.gif.blocks.GifFrameBlock) image.getPages()[0]).setFrameTime(200);
-```java
-// Placeholder retained from original tutorial
-```java
-// 元のチュートリアルから保持されたプレースホルダー
 ```
 
 Here the first frame is set to display for only 200 ms, while the rest inherit the 2‑second default.
@@ -168,6 +162,10 @@ Here the first frame is set to display for only 200 ms, while the rest inherit
 
 `GifOptions` is Aspose.Imaging's configuration class for GIF‑specific settings, such as loop count and frame timing.
 
+```java
+image.save("YOUR_OUTPUT_DIRECTORY/output.gif", new GifOptions() {
+{ setLoopsCount(4); }
+});
 ```
 
 `setLoopsCount(4)` を呼び出すと、アニメーションは停止するまで正確に 4 回繰り返されます。これが **change gif loop count** や **control gif loops** の標準的な方法です。
@@ -223,24 +221,6 @@ A: [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)（
 **最終更新日:** 2026-12-06  
 **テスト環境:** Aspose.Imaging 25.5 for Java  
 **作者:** Aspose  
-
-```java
-image.save("YOUR_OUTPUT_DIRECTORY/output.gif", new GifOptions() {
-{ setLoopsCount(4); }
-});
-```
-
-```xml
-<dependency>
-    <groupId>com.aspose</groupId>
-    <artifactId>aspose-imaging</artifactId>
-    <version>25.5</version>
-</dependency>
-```
-
-```gradle
-compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
-```
 
 ## 関連チュートリアル
 

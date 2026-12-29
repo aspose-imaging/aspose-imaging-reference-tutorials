@@ -117,6 +117,8 @@ implementation 'com.aspose:aspose-imaging:25.5'
 ```java
 com.aspose.imaging.License license = new com.aspose.imaging.License();
 license.setLicense("Aspose.Imaging.lic");
+```
+
 ```java
 // Ensure necessary imports are included
 import com.aspose.imaging.Image; // Image is the base class for all image types in Aspose.Imaging, providing common load/save functionality.
@@ -126,18 +128,12 @@ String filepath = "YOUR_DOCUMENT_DIRECTORY/your-image.gif";
 try (GifImage image = (GifImage) Image.load(filepath)) {
     // Your code to manipulate the GIF will go here
 }
-```java
-// No code block added – placeholder retained from original tutorial
-```java
-// Placeholder retained from original tutorial
 ```
 
 ## How to edit gif frames java with Aspose.Imaging?
 
 ### Loading a GIF image
 The first step in **how to edit gif frames java** is loading the source file.
-
-```
 
 `try‑with‑resources` 语句确保图像流自动关闭，防止内存泄漏。
 
@@ -150,16 +146,14 @@ String filepath = "YOUR_DOCUMENT_DIRECTORY/ezgif.com-gif-maker(1)___.gif";
 try (GifImage image = (GifImage) Image.load(filepath)) {
     // Proceed to manipulate the GIF
 }
+```
+
 ```java
 // Set default frame duration to 2000 milliseconds (2 seconds)
 image.setFrameTime(2000); // setFrameTime sets the display duration of a frame in milliseconds.
 
 // Set specific frame duration for the first frame to 200 milliseconds
 ((com.aspose.imaging.fileformats.gif.blocks.GifFrameBlock) image.getPages()[0]).setFrameTime(200);
-```java
-// Placeholder retained from original tutorial
-```java
-// Placeholder retained from original tutorial
 ```
 
 Here the first frame is set to display for only 200 ms, while the rest inherit the 2‑second default.
@@ -168,6 +162,10 @@ Here the first frame is set to display for only 200 ms, while the rest inherit
 
 `GifOptions` is Aspose.Imaging's configuration class for GIF‑specific settings, such as loop count and frame timing.
 
+```java
+image.save("YOUR_OUTPUT_DIRECTORY/output.gif", new GifOptions() {
+{ setLoopsCount(4); }
+});
 ```
 
 调用 `setLoopsCount(4)` 可使动画在停止前恰好重复四次。这是 **change gif loop count** 或 **control gif loops** 的标准方法。
@@ -223,26 +221,6 @@ A: 请访问 [Aspose.Imaging Documentation](https://reference.aspose.com/imaging
 **Last Updated:** 2026-12-06  
 **Tested With:** Aspose.Imaging 25.5 for Java  
 **Author:** Aspose  
-
-
-
-```java
-image.save("YOUR_OUTPUT_DIRECTORY/output.gif", new GifOptions() {
-{ setLoopsCount(4); }
-});
-```
-
-```xml
-<dependency>
-    <groupId>com.aspose</groupId>
-    <artifactId>aspose-imaging</artifactId>
-    <version>25.5</version>
-</dependency>
-```
-
-```gradle
-compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
-```
 
 ## 相关教程
 
