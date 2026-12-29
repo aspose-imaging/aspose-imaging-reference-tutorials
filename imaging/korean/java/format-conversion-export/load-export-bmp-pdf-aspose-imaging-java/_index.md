@@ -196,7 +196,7 @@ PdfOptions를 사용하면 PDF 버전 지정, 폰트 포함, 문서 메타데이
 
 ## 추가 리소스
 
-- [Documentation](httpshttps://reference.aspose.com/imaging/java/)
+- [Documentation](https://reference.aspose.com/imaging/java/)
 - [Download](https://releases.aspose.com/imaging/java/)
 - [Purchase License](https://purchase.aspose.com/buy)
 - [Free Trial](https://releases.aspose.com/imaging/java/)

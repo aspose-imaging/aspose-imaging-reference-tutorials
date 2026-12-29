@@ -140,7 +140,7 @@ Learn how to convert raster images to PDF with Aspose.Imaging for Java. Simple s
 Learn how to handle XMP metadata in images using Aspose.Imaging for Java. Embed and retrieve metadata to enhance your image files.
 ### [了解 RGB 颜色系统](./understanding-rgb-color-system/)
 Learn how to optimize and manipulate images with Aspose.Imaging for Java. Get started with our step‑by‑step guide.
-### [在不同栅格格式中保存帧](./frame-saving-in-different-raster-forms/)
+### [在不同栅格格式中保存帧](./frame-saving-in-different-raster-formats/)
 Learn how to save frames from a TIFF image in various raster formats using Aspose.Imaging for Java. Enhance image manipulation in your Java applications.
 ### [恢复 TIFF 图像数据](./recovering-tiff-image-data/)
 Learn how to recover damaged TIFF image data using Aspose.Imaging for Java. Restore image integrity with this step‑by‑step guide.

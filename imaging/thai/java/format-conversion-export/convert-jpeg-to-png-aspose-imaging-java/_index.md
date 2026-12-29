@@ -70,7 +70,7 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 
 ### การได้รับใบอนุญาต
 
-คุณสามารถรับใบอนุญาตชั่วคราวหรือซื้อใบอนุญาตเต็มได้ผ่าน [ลิงก์นี้](httpshttps://purchase.aspose.com/buy). มีการทดลองใช้ฟรีที่ [Aspose Imaging Free Trial](https://releases.aspose.com/imaging/java/), ซึ่งให้คุณสำรวจฟีเจอร์โดยไม่มีข้อจำกัด.
+คุณสามารถรับใบอนุญาตชั่วคราวหรือซื้อใบอนุญาตเต็มได้ผ่าน [ลิงก์นี้](https://purchase.aspose.com/buy). มีการทดลองใช้ฟรีที่ [Aspose Imaging Free Trial](https://releases.aspose.com/imaging/java/), ซึ่งให้คุณสำรวจฟีเจอร์โดยไม่มีข้อจำกัด.
 
 **การเริ่มต้นพื้นฐาน:**
 
