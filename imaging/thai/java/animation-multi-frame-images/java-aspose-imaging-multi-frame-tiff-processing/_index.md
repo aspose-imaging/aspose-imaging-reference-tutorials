@@ -184,20 +184,20 @@ A: แต่ละ `TiffFrame` มีเมธอด `getMetadata()` ที่�
 **Q: What if the TIFF uses compression (LZW, CCITT)?**  
 A: Aspose.Imaging จะทำการดีคอมเพรสสก์แบบ TIFF ที่รองรับโดยอัตโนมัติในระหว่างการโหลด.
 
-- **What is a multi‑frame TIFF?**  
-  TIFF แบบหลายเฟรมมีหลายภาพภายในไฟล์เดียว, มักใช้เก็บลำดับเช่นการสแกนหรือแอนิเมชัน.  
+**Q: What is a multi‑frame TIFF?**  
+A: TIFF แบบหลายเฟรมมีหลายภาพภายในไฟล์เดียว, มักใช้เก็บลำดับเช่นการสแกนหรือแอนิเมชัน.  
 
-- **Can I convert other image formats using Aspose.Imaging?**  
-  ใช่, Aspose.Imaging รองรับ PNG, BMP, GIF, และรูปแบบอื่น ๆ อีกมาก.  
+**Q: Can I convert other image formats using Aspose.Imaging?**  
+A: ใช่, Aspose.Imaging รองรับ PNG, BMP, GIF, และรูปแบบอื่น ๆ อีกมาก.  
 
-- **What are the system requirements for running Aspose.Imaging?**  
-  ตรวจสอบให้แน่ใจว่ามี Java ติดตั้งและ IDE ของคุณตั้งค่าให้ใช้ Maven หรือ Gradle ตามต้องการ.  
+**Q: What are the system requirements for running Aspose.Imaging?**  
+A: ตรวจสอบให้แน่ใจว่ามี Java ติดตั้งและ IDE ของคุณตั้งค่าให้ใช้ Maven หรือ Gradle ตามต้องการ.  
 
-- **How do I handle large TIFF files?**  
-  ใช้ try‑with‑resources เพื่อจัดการหน่วยความจำและประมวลผลภาพเป็นชิ้น ๆ หากจำเป็น.  
+**Q: How do I handle large TIFF files?**  
+A: ใช้ try‑with‑resources เพื่อจัดการหน่วยความจำและประมวลผลภาพเป็นชิ้น ๆ หากจำเป็น.  
 
-- **Is there support for additional image manipulations with Aspose.Imaging?**  
-  แน่นอน—คุณสามารถปรับขนาด, ครอป, ใส่ฟิลเตอร์, และอื่น ๆ ได้.
+**Q: Is there support for additional image manipulations with Aspose.Imaging?**  
+A: แน่นอน—คุณสามารถปรับขนาด, ครอป, ใส่ฟิลเตอร์, และอื่น ๆ ได้.
 
 ## แหล่งข้อมูล
 - [เอกสาร Aspose.Imaging](https://reference.aspose.com/imaging/java/)  

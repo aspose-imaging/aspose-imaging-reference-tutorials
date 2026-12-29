@@ -182,16 +182,20 @@ Khám phá thêm các khả năng — như thay đổi kích thước, cắt ả
 **H: Nếu TIFF sử dụng nén (LZW, CCITT) thì sao?**  
 Đ: Aspose.Imaging tự động giải nén các scheme nén TIFF được hỗ trợ khi tải.  
 
-- **TIFF đa khung là gì?**  
-  Một TIFF đa khung chứa nhiều hình ảnh trong một tệp duy nhất, thường được dùng để lưu trữ các chuỗi như quét hoặc hoạt hình.  
-- **Tôi có thể chuyển đổi các định dạng ảnh khác bằng Aspose.Imaging không?**  
-  Có, Aspose.Imaging hỗ trợ PNG, BMP, GIF và nhiều định dạng khác.  
-- **Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**  
-  Đảm bảo bạn đã cài đặt Java và IDE của bạn được cấu hình để sử dụng Maven hoặc Gradle khi cần.  
-- **Làm sao để xử lý các tệp TIFF lớn?**  
-  Sử dụng try‑with‑resources để quản lý bộ nhớ và xử lý ảnh theo các phần nếu cần.  
-- **Có hỗ trợ các thao tác xử lý ảnh bổ sung với Aspose.Imaging không?**  
-  Chắc chắn — bạn có thể thay đổi kích thước, cắt, lọc và nhiều hơn nữa.
+**H: TIFF đa khung là gì?**  
+Đ: Một TIFF đa khung chứa nhiều hình ảnh trong một tệp duy nhất, thường được dùng để lưu trữ các chuỗi như quét hoặc hoạt hình.  
+
+**H: Tôi có thể chuyển đổi các định dạng ảnh khác bằng Aspose.Imaging không?**  
+Đ: Có, Aspose.Imaging hỗ trợ PNG, BMP, GIF và nhiều định dạng khác.  
+
+**H: Yêu cầu hệ thống để chạy Aspose.Imaging là gì?**  
+Đ: Đảm bảo bạn đã cài đặt Java và IDE của bạn được cấu hình để sử dụng Maven hoặc Gradle khi cần.  
+
+**H: Làm sao để xử lý các tệp TIFF lớn?**  
+Đ: Sử dụng try‑with‑resources để quản lý bộ nhớ và xử lý ảnh theo các phần nếu cần.  
+
+**H: Có hỗ trợ các thao tác xử lý ảnh bổ sung với Aspose.Imaging không?**  
+Đ: Chắc chắn — bạn có thể thay đổi kích thước, cắt, lọc và nhiều hơn nữa.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Imaging](https://reference.aspose.com/imaging/java/)  

@@ -185,20 +185,20 @@ R : Chaque `TiffFrame` expose une méthode `getMetadata()` qui renvoie les bal
 **Q : Que se passe‑t‑il si le TIFF utilise une compression (LZW, CCITT) ?**  
 R : Aspose.Imaging décompresse automatiquement les schémas de compression TIFF pris en charge lors du chargement.
 
-- **Qu’est‑ce qu’un TIFF multi‑cadres ?**  
-  Un TIFF multi‑cadres contient plusieurs images dans un seul fichier, souvent utilisé pour stocker des séquences comme des numérisations ou des animations.  
+**Q: Qu’est‑ce qu’un TIFF multi‑cadres ?**  
+R: Un TIFF multi‑cadres contient plusieurs images dans un seul fichier, souvent utilisé pour stocker des séquences comme des numérisations ou des animations.  
 
-- **Puis‑je convertir d’autres formats d’image avec Aspose.Imaging ?**  
-  Oui, Aspose.Imaging prend en charge PNG, BMP, GIF et bien d’autres formats.  
+**Q: Puis‑je convertir d’autres formats d’image avec Aspose.Imaging ?**  
+R: Oui, Aspose.Imaging prend en charge PNG, BMP, GIF et bien d’autres formats.  
 
-- **Quelles sont les exigences système pour exécuter Aspose.Imaging ?**  
-  Assurez‑vous d’avoir Java installé et que votre IDE soit configuré pour utiliser Maven ou Gradle selon les besoins.  
+**Q: Quelles sont les exigences système pour exécuter Aspose.Imaging ?**  
+R: Assurez‑vous d’avoir Java installé et que votre IDE soit configuré pour utiliser Maven ou Gradle selon les besoins.  
 
-- **Comment gérer les gros fichiers TIFF ?**  
-  Utilisez try‑with‑resources pour la gestion de la mémoire et traitez les images par morceaux si nécessaire.  
+**Q: Comment gérer les gros fichiers TIFF ?**  
+R: Utilisez try‑with‑resources pour la gestion de la mémoire et traitez les images par morceaux si nécessaire.  
 
-- **Existe‑t‑il un support pour des manipulations d’image supplémentaires avec Aspose.Imaging ?**  
-  Absolument — vous pouvez redimensionner, recadrer, appliquer des filtres, etc.
+**Q: Existe‑t‑il un support pour des manipulations d’image supplémentaires avec Aspose.Imaging ?**  
+R: Absolument — vous pouvez redimensionner, recadrer, appliquer des filtres, etc.
 
 ## Ressources
 - [Documentation Aspose.Imaging](https://reference.aspose.com/imaging/java/)  

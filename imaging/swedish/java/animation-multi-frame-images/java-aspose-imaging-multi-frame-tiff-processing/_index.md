@@ -187,20 +187,20 @@ A: Varje `TiffFrame` exponerar en `getMetadata()`‑metod som returnerar EXIF‑
 **Q: Vad händer om TIFF‑filen använder kompression (LZW, CCITT)?**  
 A: Aspose.Imaging dekomprimerar automatiskt stödjade TIFF‑komprimeringsscheman vid inläsning.
 
-- **Vad är en multi‑frame TIFF?**  
-  En multi‑frame TIFF innehåller flera bilder i en enda fil, ofta använd för att lagra sekvenser som skanningar eller animationer.  
+**Q: Vad är en multi‑frame TIFF?**  
+A: En multi‑frame TIFF innehåller flera bilder i en enda fil, ofta använd för att lagra sekvenser som skanningar eller animationer.  
 
-- **Kan jag konvertera andra bildformat med Aspose.Imaging?**  
-  Ja, Aspose.Imaging stödjer PNG, BMP, GIF och många fler format.  
+**Q: Kan jag konvertera andra bildformat med Aspose.Imaging?**  
+A: Ja, Aspose.Imaging stödjer PNG, BMP, GIF och många fler format.  
 
-- **Vilka systemkrav finns för att köra Aspose.Imaging?**  
-  Säkerställ att Java är installerat och att din IDE är konfigurerad för att använda Maven eller Gradle efter behov.  
+**Q: Vilka systemkrav finns för att köra Aspose.Imaging?**  
+A: Säkerställ att Java är installerat och att din IDE är konfigurerad för att använda Maven eller Gradle efter behov.  
 
-- **Hur hanterar jag stora TIFF‑filer?**  
-  Använd try‑with‑resources för minneshantering och bearbeta bilder i delar om det behövs.  
+**Q: Hur hanterar jag stora TIFF‑filer?**  
+A: Använd try‑with‑resources för minneshantering och bearbeta bilder i delar om det behövs.  
 
-- **Finns stöd för ytterligare bildmanipulationer med Aspose.Imaging?**  
-  Absolut—du kan ändra storlek, beskära, filtrera och mer.
+**Q: Finns stöd för ytterligare bildmanipulationer med Aspose.Imaging?**  
+A: Absolut—du kan ändra storlek, beskära, filtrera och mer.
 
 ## Resurser
 - [Aspose.Imaging Documentation](https://reference.aspose.com/imaging/java/)  

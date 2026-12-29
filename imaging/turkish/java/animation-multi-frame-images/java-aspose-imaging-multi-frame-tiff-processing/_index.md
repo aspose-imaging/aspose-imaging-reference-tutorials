@@ -185,20 +185,20 @@ C: Her `TiffFrame`, EXIF ve diğer TIFF etiketlerini döndüren bir `getMetadata
 **S: TIFF LZW, CCITT gibi sıkıştırma kullanıyorsa ne olur?**  
 C: Aspose.Imaging, yükleme sırasında desteklenen TIFF sıkıştırma şemalarını otomatik olarak açar.
 
-- **Çok‑çerçeveli TIFF nedir?**  
-  Çok‑çerçeveli bir TIFF, tek bir dosya içinde birden fazla görüntü içerir ve genellikle tarama veya animasyon gibi dizileri depolamak için kullanılır.  
+**S: Çok‑çerçeveli TIFF nedir?**  
+C: Çok‑çerçeveli bir TIFF, tek bir dosya içinde birden fazla görüntü içerir ve genellikle tarama veya animasyon gibi dizileri depolamak için kullanılır.  
 
-- **Aspose.Imaging ile diğer görüntü formatlarını dönüştürebilir miyim?**  
-  Evet, Aspose.Imaging PNG, BMP, GIF ve daha birçok formatı destekler.  
+**S: Aspose.Imaging ile diğer görüntü formatlarını dönüştürebilir miyim?**  
+C: Evet, Aspose.Imaging PNG, BMP, GIF ve daha birçok formatı destekler.  
 
-- **Aspose.Imaging'i çalıştırmak için sistem gereksinimleri nelerdir?**  
-  Java'nın yüklü olduğundan ve IDE'nizin gerektiğinde Maven veya Gradle kullanacak şekilde yapılandırıldığından emin olun.  
+**S: Aspose.Imaging'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+C: Java'nın yüklü olduğundan ve IDE'nizin gerektiğinde Maven veya Gradle kullanacak şekilde yapılandırıldığından emin olun.  
 
-- **Büyük TIFF dosyalarını nasıl yönetirim?**  
-  Bellek yönetimi için try‑with‑resources kullanın ve gerekirse görüntüleri parçalar halinde işleyin.  
+**S: Büyük TIFF dosyalarını nasıl yönetirim?**  
+C: Bellek yönetimi için try‑with‑resources kullanın ve gerekirse görüntüleri parçalar halinde işleyin.  
 
-- **Aspose.Imaging ile ek görüntü manipülasyonları destekleniyor mu?**  
-  Kesinlikle—boyutlandırabilir, kırpabilir, filtre uygulayabilir ve daha fazlasını yapabilirsiniz.
+**S: Aspose.Imaging ile ek görüntü manipülasyonları destekleniyor mu?**  
+C: Kesinlikle—boyutlandırabilir, kırpabilir, filtre uygulayabilir ve daha fazlasını yapabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Imaging Dokümantasyonu](https://reference.aspose.com/imaging/java/)  

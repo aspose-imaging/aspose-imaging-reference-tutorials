@@ -182,20 +182,20 @@ A: Each `TiffFrame` exposes a `getMetadata()` method that returns EXIF and other
 **Q: What if the TIFF uses compression (LZW, CCITT)?**  
 A: Aspose.Imaging automatically decompresses supported TIFF compression schemes during load.
 
-- **什么是多帧 TIFF？**  
-  多帧 TIFF 在单个文件中包含多张图像，通常用于存储扫描或动画等序列。  
+**Q: 什么是多帧 TIFF？**  
+A: 多帧 TIFF 在单个文件中包含多张图像，通常用于存储扫描或动画等序列。  
 
-- **我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
-  是的，Aspose.Imaging 支持 PNG、BMP、GIF 等许多格式。  
+**Q: 我可以使用 Aspose.Imaging 转换其他图像格式吗？**  
+A: 是的，Aspose.Imaging 支持 PNG、BMP、GIF 等许多格式。  
 
-- **运行 Aspose.Imaging 的系统要求是什么？**  
-  确保已安装 Java，并根据需要在 IDE 中配置使用 Maven 或 Gradle。  
+**Q: 运行 Aspose.Imaging 的系统要求是什么？**  
+A: 确保已安装 Java，并根据需要在 IDE 中配置使用 Maven 或 Gradle。  
 
-- **如何处理大型 TIFF 文件？**  
-  使用 try‑with‑resources 进行内存管理，并在必要时将图像分块处理。  
+**Q: 如何处理大型 TIFF 文件？**  
+A: 使用 try‑with‑resources 进行内存管理，并在必要时将图像分块处理。  
 
-- **Aspose.Imaging 是否支持额外的图像操作？**  
-  当然——您可以进行缩放、裁剪、滤镜等操作。
+**Q: Aspose.Imaging 是否支持额外的图像操作？**  
+A: 当然——您可以进行缩放、裁剪、滤镜等操作。
 
 ## 资源
 - [Aspose.Imaging 文档](https://reference.aspose.com/imaging/java/)  

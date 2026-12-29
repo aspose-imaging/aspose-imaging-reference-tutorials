@@ -187,20 +187,20 @@ A: Jeder `TiffFrame` stellt eine `getMetadata()`‑Methode bereit, die EXIF‑ u
 **F: Was, wenn das TIFF eine Kompression (LZW, CCITT) verwendet?**  
 A: Aspose.Imaging dekomprimiert unterstützte TIFF‑Kompressionsschemata automatisch beim Laden.
 
-- **Was ist ein mehrseitiges TIFF?**  
-  Ein mehrseitiges TIFF enthält mehrere Bilder in einer einzigen Datei und wird häufig zur Speicherung von Sequenzen wie Scans oder Animationen verwendet.  
+**F: Was ist ein mehrseitiges TIFF?**  
+A: Ein mehrseitiges TIFF enthält mehrere Bilder in einer einzigen Datei und wird häufig zur Speicherung von Sequenzen wie Scans oder Animationen verwendet.  
 
-- **Kann ich andere Bildformate mit Aspose.Imaging konvertieren?**  
-  Ja, Aspose.Imaging unterstützt PNG, BMP, GIF und viele weitere Formate.  
+**F: Kann ich andere Bildformate mit Aspose.Imaging konvertieren?**  
+A: Ja, Aspose.Imaging unterstützt PNG, BMP, GIF und viele weitere Formate.  
 
-- **Was sind die Systemanforderungen für Aspose.Imaging?**  
-  Stellen Sie sicher, dass Java installiert ist und Ihre IDE für die Nutzung von Maven oder Gradle konfiguriert ist.  
+**F: Was sind die Systemanforderungen für Aspose.Imaging?**  
+A: Stellen Sie sicher, dass Java installiert ist und Ihre IDE für die Nutzung von Maven oder Gradle konfiguriert ist.  
 
-- **Wie gehe ich mit großen TIFF‑Dateien um?**  
-  Nutzen Sie try‑with‑resources für das Speicher‑Management und verarbeiten Sie Bilder bei Bedarf in Teilen.  
+**F: Wie gehe ich mit großen TIFF‑Dateien um?**  
+A: Nutzen Sie try‑with‑resources für das Speicher‑Management und verarbeiten Sie Bilder bei Bedarf in Teilen.  
 
-- **Gibt es Unterstützung für zusätzliche Bildmanipulationen mit Aspose.Imaging?**  
-  Absolut – Sie können skalieren, zuschneiden, filtern und vieles mehr.
+**F: Gibt es Unterstützung für zusätzliche Bildmanipulationen mit Aspose.Imaging?**  
+A: Absolut – Sie können skalieren, zuschneiden, filtern und vieles mehr.
 
 ## Ressourcen
 - [Aspose.Imaging Dokumentation](https://reference.aspose.com/imaging/java/)  

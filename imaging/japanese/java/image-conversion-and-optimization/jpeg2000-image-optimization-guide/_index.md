@@ -13,27 +13,6 @@ weight: 12
 今日の急速に変化するデジタル環境では、**creating JP2 image Java** アプリケーションを効率的に実行させることがかつてないほど重要です。Web ポータル、医療画像ビューア、バッチ処理パイプラインのいずれを構築する場合でも、Aspose.Imaging for Java は JPEG2000（JP2 および J2K）ファイルを生成・最適化し、メモリ使用量を抑えるためのツールを提供します。本ガイドでは、環境設定から JP2 画像の読み込み、作成、保存まで必要な手順をすべて解説し、パフォーマンスを犠牲にせず高品質なビジュアルを提供できるようにします。
 
 ## よくある質問
-
-### Q1: JPEG2000とは何ですか？
-
-A1: JPEG2000は、可逆圧縮と非可逆圧縮の両方に優れた汎用性の高い画像圧縮規格です。医療画像処理をはじめ、様々な業界で広く利用されています。
-
-### Q2: JPEG2000画像を扱う際にメモリ制限が重要なのはなぜですか？
-
-A2: 大容量画像を扱う際にメモリ関連の問題を回避するには、メモリ制限を設定することが不可欠です。これにより、画像処理中のメモリ使用効率が向上します。
-
-### Q3: Aspose.Imaging for Javaは無料で利用できますか？
-
-A3: Aspose.Imaging for Javaは無料ではありません。ライセンスと価格に関する情報は[こちら](https://purchase.aspose.com/buy)をご覧ください。
-
-### Q4: Aspose.Imaging for Javaのサポートはどこで受けられますか？
-
-A4: ご質問、問題、サポートが必要な場合は、[Aspose.Imaging フォーラム](https://forum.aspose.com/) をご覧ください。
-
-### Q5: Aspose.Imaging for Java を購入前に試用できますか？
-
-A5: はい、Aspose.Imaging for Java の無料トライアルを[こちら](https://releases.aspose.com/)でお試しいただけます。
-
 - **JavaでJP2画像を作成するのに役立つライブラリは何ですか？** Aspose.Imaging for Java
 - **メモリ不足エラーを防ぐには、どのメモリ設定を使用すればよいですか？** `setBufferSizeHint(10)`（大きなファイルの場合は、より大きな値）
 - **JP2形式とJ2K形式の両方を生成できますか？** はい、`Jpeg2000Codec.Jp2`または`Jpeg2000Codec.J2K`を使用すれば可能です。
@@ -137,6 +116,28 @@ try (Jpeg2000Options createOptions = new Jpeg2000Options())
 - **MemoryLimitExceededException** – 発生した場合は `setBufferSizeHint` の値を増やすか、画像を小さなタイルに分割して処理してください。  
 - **File path errors** – `Path.combine`（または `java.nio.file.Paths`）を使用して、プラットフォームに依存しないパスを構築します。  
 - **Unsupported color spaces** – JPEG2000 は多数のカラーモデルをサポートしています。ソース画像がコーデックの期待する形式と一致していることを確認してください。  
+
+## よくある質問
+
+### Q1: JPEG2000とは何ですか？
+
+A1: JPEG2000は、可逆圧縮と非可逆圧縮の両方に優れた汎用性の高い画像圧縮規格です。医療画像処理をはじめ、様々な業界で広く利用されています。
+
+### Q2: JPEG2000画像を扱う際にメモリ制限が重要なのはなぜですか？
+
+A2: 大容量画像を扱う際にメモリ関連の問題を回避するには、メモリ制限を設定することが不可欠です。これにより、画像処理中のメモリ使用効率が向上します。
+
+### Q3: Aspose.Imaging for Javaは無料で利用できますか？
+
+A3: Aspose.Imaging for Javaは無料ではありません。ライセンスと価格に関する情報は[こちら](https://purchase.aspose.com/buy)をご覧ください。
+
+### Q4: Aspose.Imaging for Javaのサポートはどこで受けられますか？
+
+A4: ご質問、問題、サポートが必要な場合は、[Aspose.Imaging フォーラム](https://forum.aspose.com/) をご覧ください。
+
+### Q5: Aspose.Imaging for Java を購入前に試用できますか？
+
+A5: はい、Aspose.Imaging for Java の無料トライアルを[こちら](https://releases.aspose.com/)でお試しいただけます。
 
 ## まとめ
 

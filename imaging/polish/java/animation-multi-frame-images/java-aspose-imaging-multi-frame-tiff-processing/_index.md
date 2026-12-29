@@ -187,20 +187,20 @@ A: Każdy `TiffFrame` udostępnia metodę `getMetadata()`, która zwraca tagi EX
 **Q: Co jeśli TIFF używa kompresji (LZW, CCITT)?**  
 A: Aspose.Imaging automatycznie dekompresuje obsługiwane schematy kompresji TIFF podczas ładowania.
 
-- **Czym jest wieloklatkowy TIFF?**  
-  Wieloklatkowy TIFF zawiera wiele obrazów w jednym pliku, często używany do przechowywania sekwencji, takich jak skany lub animacje.  
+**Q: Czym jest wieloklatkowy TIFF?**  
+A: Wieloklatkowy TIFF zawiera wiele obrazów w jednym pliku, często używany do przechowywania sekwencji, takich jak skany lub animacje.  
 
-- **Czy mogę konwertować inne formaty obrazów przy użyciu Aspose.Imaging?**  
-  Tak, Aspose.Imaging obsługuje PNG, BMP, GIF i wiele innych formatów.  
+**Q: Czy mogę konwertować inne formaty obrazów przy użyciu Aspose.Imaging?**  
+A: Tak, Aspose.Imaging obsługuje PNG, BMP, GIF i wiele innych formatów.  
 
-- **Jakie są wymagania systemowe dla uruchomienia Aspose.Imaging?**  
-  Upewnij się, że masz zainstalowaną Javę oraz że Twoje IDE jest skonfigurowane do używania Maven lub Gradle w razie potrzeby.  
+**Q: Jakie są wymagania systemowe dla uruchomienia Aspose.Imaging?**  
+A: Upewnij się, że masz zainstalowaną Javę oraz że Twoje IDE jest skonfigurowane do używania Maven lub Gradle w razie potrzeby.  
 
-- **Jak radzić sobie z dużymi plikami TIFF?**  
-  Używaj try‑with‑resources do zarządzania pamięcią i przetwarzaj obrazy w fragmentach, jeśli to konieczne.  
+**Q: Jak radzić sobie z dużymi plikami TIFF?**  
+A: Używaj try‑with‑resources do zarządzania pamięcią i przetwarzaj obrazy w fragmentach, jeśli to konieczne.  
 
-- **Czy Aspose.Imaging wspiera dodatkowe manipulacje obrazami?**  
-  Oczywiście — możesz zmieniać rozmiar, przycinać, stosować filtry i wiele więcej.
+**Q: Czy Aspose.Imaging wspiera dodatkowe manipulacje obrazami?**  
+A: Oczywiście — możesz zmieniać rozmiar, przycinać, stosować filtry i wiele więcej.
 
 ## Zasoby
 - [Dokumentacja Aspose.Imaging](https://reference.aspose.com/imaging/java/)  

@@ -189,20 +189,20 @@ A: Minden `TiffFrame` rendelkezik egy `getMetadata()` metódussal, amely visszaa
 **Q: Mi van, ha a TIFF tömörítést használ (LZW, CCITT)?**  
 A: Az Aspose.Imaging automatikusan kitömöríti a támogatott TIFF tömörítési sémákat a betöltés során.
 
-- **Mi az a többkeretes TIFF?**  
-  A többkeretes TIFF több képet tartalmaz egyetlen fájlban, gyakran szkennelések vagy animációk sorozatának tárolására használják.  
+**Q: Mi az a többkeretes TIFF?**  
+A: A többkeretes TIFF több képet tartalmaz egyetlen fájlban, gyakran szkennelések vagy animációk sorozatának tárolására használják.  
 
-- **Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
-  Igen, az Aspose.Imaging támogatja a PNG, BMP, GIF és még sok más formátumot.  
+**Q: Konvertálhatok más képformátumokat az Aspose.Imaging segítségével?**  
+A: Igen, az Aspose.Imaging támogatja a PNG, BMP, GIF és még sok más formátumot.  
 
-- **Mik a rendszerkövetelmények az Aspose.Imaging futtatásához?**  
-  Győződjön meg róla, hogy a Java telepítve van, és az IDE-je megfelelően konfigurálva van a Maven vagy Gradle használatához.  
+**Q: Mik a rendszerkövetelmények az Aspose.Imaging futtatásához?**  
+A: Győződjön meg róla, hogy a Java telepítve van, és az IDE-je megfelelően konfigurálva van a Maven vagy Gradle használatához.  
 
-- **Hogyan kezeljem a nagy TIFF fájlokat?**  
-  Használjon try‑with‑resources blokkot a memória kezeléséhez, és szükség esetén darabokban dolgozza fel a képeket.  
+**Q: Hogyan kezeljem a nagy TIFF fájlokat?**  
+A: Használjon try‑with‑resources blokkot a memória kezeléséhez, és szükség esetén darabokban dolgozza fel a képeket.  
 
-- **Van támogatás további képmanipulációkra az Aspose.Imaging-ben?**  
-  Természetesen—átméretezhet, vághat, szűrhet és még sok mást.
+**Q: Van támogatás további képmanipulációkra az Aspose.Imaging-ben?**  
+A: Természetesen—átméretezhet, vághat, szűrhet és még sok mást.
 
 ## Források
 - [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/)  
