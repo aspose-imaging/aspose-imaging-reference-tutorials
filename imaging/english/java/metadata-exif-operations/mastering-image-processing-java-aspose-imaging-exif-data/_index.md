@@ -1,5 +1,5 @@
 ---
-title: "Accessing JPEG EXIF Data in Java with Aspose.Imaging&#58; A Complete Guide"
+title: "Accessing JPEG EXIF Data in Java with Aspose.Imaging: A Complete Guide"
 description: "Learn how to load and process JPEG images and extract valuable EXIF data using Aspose.Imaging for Java. Perfect for enhancing photo gallery apps and managing digital assets."
 date: "2025-06-04"
 weight: 1

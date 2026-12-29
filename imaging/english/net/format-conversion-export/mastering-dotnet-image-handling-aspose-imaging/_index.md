@@ -1,5 +1,5 @@
 ---
-title: "Mastering Image Handling in .NET&#58; A Comprehensive Guide to Aspose.Imaging"
+title: "Mastering Image Handling in .NET: A Comprehensive Guide to Aspose.Imaging"
 description: "Learn how to load, manipulate, and save images efficiently using Aspose.Imaging for .NET. Perfect for developers needing robust image processing solutions."
 date: "2025-06-03"
 weight: 1

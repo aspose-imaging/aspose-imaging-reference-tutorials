@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak wydajnie tworzyć i przetwarzać obrazy BMP w aplikacjach .NET przy użyciu Aspose.Imaging. Ten przewodnik krok po kroku obejmuje wszystko, od konfiguracji po zaawansowane techniki przetwarzania."
-"title": "Tworzenie i przetwarzanie obrazów BMP przy użyciu Aspose.Imaging dla .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie i przetwarzanie obrazów BMP przy użyciu Aspose.Imaging dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/format-specific-operations/create-process-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

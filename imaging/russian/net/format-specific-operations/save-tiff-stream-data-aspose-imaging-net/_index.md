@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно сохранять потоковые данные TIFF с помощью Aspose.Imaging для .NET с помощью этого всеобъемлющего руководства. Освойте методы обработки изображений и работы с файлами."
-"title": "Сохранение потоковых данных TIFF с помощью Aspose.Imaging в .NET&#58; Полное руководство"
+"title": "Сохранение потоковых данных TIFF с помощью Aspose.Imaging в .NET: Полное руководство"
 "url": "/ru/net/format-specific-operations/save-tiff-stream-data-aspose-imaging-net/"
 "weight": 1
 ---

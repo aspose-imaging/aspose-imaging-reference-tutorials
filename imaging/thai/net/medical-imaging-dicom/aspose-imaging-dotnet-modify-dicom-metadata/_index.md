@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีโหลด แก้ไข และบันทึกข้อมูลเมตา DICOM ด้วย Aspose.Imaging สำหรับ .NET ปรับปรุงเวิร์กโฟลว์การถ่ายภาพทางการแพทย์ของคุณวันนี้"
-"title": "Aspose.Imaging สำหรับ .NET&#58; วิธีการปรับเปลี่ยนข้อมูลเมตา DICOM อย่างมีประสิทธิภาพ"
+"title": "Aspose.Imaging สำหรับ .NET: วิธีการปรับเปลี่ยนข้อมูลเมตา DICOM อย่างมีประสิทธิภาพ"
 "url": "/th/net/medical-imaging-dicom/aspose-imaging-dotnet-modify-dicom-metadata/"
 "weight": 1
 ---

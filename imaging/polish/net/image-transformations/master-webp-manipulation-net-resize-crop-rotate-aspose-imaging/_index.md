@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie zmieniać rozmiar, przycinać i obracać obrazy WebP przy użyciu Aspose.Imaging dla .NET. Zwiększ możliwości obsługi obrazów w swojej aplikacji już dziś!"
-"title": "Opanowanie manipulacji obrazami WebP w .NET&#58; zmiana rozmiaru, przycinanie i obracanie za pomocą Aspose.Imaging"
+"title": "Opanowanie manipulacji obrazami WebP w .NET: zmiana rozmiaru, przycinanie i obracanie za pomocą Aspose.Imaging"
 "url": "/pl/net/image-transformations/master-webp-manipulation-net-resize-crop-rotate-aspose-imaging/"
 "weight": 1
 ---

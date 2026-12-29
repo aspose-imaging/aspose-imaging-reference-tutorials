@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak konwertować pliki DNG na JPEG za pomocą Aspose.Imaging dla .NET. Ten samouczek obejmuje instalację, przykłady kodu i praktyczne zastosowania."
-"title": "Konwersja DNG do JPEG przy użyciu Aspose.Imaging dla .NET&#58; Przewodnik krok po kroku"
+"title": "Konwersja DNG do JPEG przy użyciu Aspose.Imaging dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/format-conversion-export/convert-dng-to-jpeg-aspose-imaging-net/"
 "weight": 1
 ---

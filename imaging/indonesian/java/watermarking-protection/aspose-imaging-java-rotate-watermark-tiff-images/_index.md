@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memutar dan menambahkan tanda air ke gambar TIFF dengan mudah menggunakan Aspose.Imaging untuk Java. Ideal bagi pengembang yang mencari teknik manipulasi gambar tingkat lanjut."
-"title": "Aspose.Imaging Java&#58; Memutar dan Memberi Tanda Air pada Gambar TIFF dengan Mudah"
+"title": "Aspose.Imaging Java: Memutar dan Memberi Tanda Air pada Gambar TIFF dengan Mudah"
 "url": "/id/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara membuat dan menyimpan gambar bitmap (BMP) secara terprogram menggunakan Aspose.Imaging untuk .NET. Ikuti panduan langkah demi langkah ini tentang mengonfigurasi opsi BMP, membuat gambar, dan mengoptimalkan kinerja."
-"title": "Cara Membuat dan Menyimpan Gambar BMP Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat dan Menyimpan Gambar BMP Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/image-loading-saving/create-save-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

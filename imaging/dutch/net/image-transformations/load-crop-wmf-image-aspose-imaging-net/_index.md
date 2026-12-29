@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u WMF-afbeeldingen efficiënt kunt laden, bijsnijden en converteren met Aspose.Imaging voor .NET. Volg deze stapsgewijze handleiding voor naadloze beeldverwerking."
-"title": "WMF-afbeeldingen laden en bijsnijden met Aspose.Imaging voor .NET&#58; een complete handleiding"
+"title": "WMF-afbeeldingen laden en bijsnijden met Aspose.Imaging voor .NET: een complete handleiding"
 "url": "/nl/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

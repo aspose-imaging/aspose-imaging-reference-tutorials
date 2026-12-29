@@ -1,5 +1,5 @@
 ---
-title: "Rotate DICOM Images in Java with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Rotate DICOM Images in Java with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to efficiently load, rotate, and save DICOM images using Aspose.Imaging for Java. Perfect for medical imaging projects."
 date: "2025-06-04"
 weight: 1

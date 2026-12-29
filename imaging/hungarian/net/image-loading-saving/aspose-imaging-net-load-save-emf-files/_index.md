@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tanulja meg, hogyan tölthet be és menthet könnyedén Enhanced Metafile (EMF) fájlokat .NET alkalmazásaiban az Aspose.Imaging segítségével. Ez az átfogó útmutató az integrációs, betöltési, mentési és optimalizálási technikákat ismerteti."
-"title": "Aspose.Imaging .NET&#58; EMF fájlok egyszerű betöltése és mentése"
+"title": "Aspose.Imaging .NET: EMF fájlok egyszerű betöltése és mentése"
 "url": "/hu/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

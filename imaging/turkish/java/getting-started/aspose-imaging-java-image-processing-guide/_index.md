@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java'da Aspose.Imaging ile görüntü işlemede ustalaşmayı öğrenin. Bu eğitim, görüntüleri yüklemeyi, döndürmeyi ve çevirmeyi ve JPEG, PNG ve TIFF formatlarında dışa aktarmayı kapsar."
-"title": "Kapsamlı Kılavuz&#58; Aspose.Imaging Java Görüntü İşleme ve Dışa Aktarma"
+"title": "Kapsamlı Kılavuz: Aspose.Imaging Java Görüntü İşleme ve Dışa Aktarma"
 "url": "/tr/java/getting-started/aspose-imaging-java-image-processing-guide/"
 "weight": 1
 ---

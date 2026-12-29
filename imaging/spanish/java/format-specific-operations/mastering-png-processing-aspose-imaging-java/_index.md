@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a dominar el procesamiento de imágenes PNG en Java con Aspose.Imaging para cargar, guardar y manipular imágenes. ¡Mejore sus aplicaciones hoy mismo!"
-"title": "Procesamiento de imágenes PNG en Java con Aspose.Imaging&#58; una guía completa"
+"title": "Procesamiento de imágenes PNG en Java con Aspose.Imaging: una guía completa"
 "url": "/es/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/"
 "weight": 1
 ---

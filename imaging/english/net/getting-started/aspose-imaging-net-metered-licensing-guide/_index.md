@@ -1,5 +1,5 @@
 ---
-title: "Implementing Metered Licensing in Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Implementing Metered Licensing in Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to implement metered licensing with Aspose.Imaging for .NET. This guide covers setup, configuration, and practical applications to optimize API usage effectively."
 date: "2025-06-02"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Enhance DICOM Images with Aspose.Imaging Java&#58; Median Filter Tutorial"
+title: "Enhance DICOM Images with Aspose.Imaging Java: Median Filter Tutorial"
 description: "Learn how to apply a median filter to DICOM images using Aspose.Imaging for Java, improving image quality by reducing noise while preserving edges. Perfect for medical imaging applications."
 date: "2025-06-04"
 weight: 1

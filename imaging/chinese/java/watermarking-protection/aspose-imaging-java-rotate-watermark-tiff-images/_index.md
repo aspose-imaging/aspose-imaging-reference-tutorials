@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习如何使用 Aspose.Imaging for Java 轻松旋转 TIFF 图像并添加水印。非常适合寻求高级图像处理技术的开发人员。"
-"title": "Aspose.Imaging Java&#58;轻松旋转和添加水印TIFF图像"
+"title": "Aspose.Imaging Java:轻松旋转和添加水印TIFF图像"
 "url": "/zh/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

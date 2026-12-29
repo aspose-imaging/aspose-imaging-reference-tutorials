@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menyesuaikan kontras gambar DICOM menggunakan Aspose.Imaging untuk .NET. Panduan langkah demi langkah ini mencakup pemuatan, modifikasi, dan penyimpanan gambar medis dengan kejelasan yang lebih baik."
-"title": "Cara Menyesuaikan Kontras Gambar DICOM Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyesuaikan Kontras Gambar DICOM Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/medical-imaging-dicom/adjust-dicom-image-contrast-aspose-imaging-net/"
 "weight": 1
 ---

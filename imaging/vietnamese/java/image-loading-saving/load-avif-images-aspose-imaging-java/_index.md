@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và xử lý hình ảnh AVIF bằng Aspose.Imaging for Java. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất để xử lý hình ảnh hiệu quả."
-"title": "Tải hình ảnh AVIF trong Java bằng Aspose.Imaging&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tải hình ảnh AVIF trong Java bằng Aspose.Imaging: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/java/image-loading-saving/load-avif-images-aspose-imaging-java/"
 "weight": 1
 ---

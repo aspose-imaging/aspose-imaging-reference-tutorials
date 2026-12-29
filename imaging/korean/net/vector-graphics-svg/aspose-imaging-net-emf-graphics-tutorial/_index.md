@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 텍스트가 포함된 향상된 메타파일 그래픽(EMF)을 만들고 저장하는 방법을 알아보세요. 이 가이드에서는 벡터 그래픽 설정, 텍스트 그리기, 저장 방법을 다룹니다."
-"title": "Aspose.Imaging for .NET&#58; 텍스트를 포함한 EMF 그래픽을 만들고 저장하는 방법"
+"title": "Aspose.Imaging for .NET: 텍스트를 포함한 EMF 그래픽을 만들고 저장하는 방법"
 "url": "/ko/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

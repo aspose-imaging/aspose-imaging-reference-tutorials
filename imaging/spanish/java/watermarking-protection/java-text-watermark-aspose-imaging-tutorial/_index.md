@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprende a crear marcas de agua de texto efectivas en Java con Aspose.Imaging. Protege tus imágenes añadiendo una marca profesional sin esfuerzo."
-"title": "Marcas de agua de texto en Java con Aspose.Imaging&#58; guía paso a paso"
+"title": "Marcas de agua de texto en Java con Aspose.Imaging: guía paso a paso"
 "url": "/es/java/watermarking-protection/java-text-watermark-aspose-imaging-tutorial/"
 "weight": 1
 ---

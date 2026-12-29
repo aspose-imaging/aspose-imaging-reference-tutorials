@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig att ändra storlek på JPG-filer och skapa TIFF-filer med flera bildrutor med Aspose.Imaging för Java. Öka dina bildbehandlingsfärdigheter med den här steg-för-steg-handledningen."
-"title": "Ändra storlek på JPG och skapa TIFF med Aspose.Imaging Java&#5; komplett guide"
+"title": "Ändra storlek på JPG och skapa TIFF med Aspose.Imaging Java: komplett guide"
 "url": "/sv/java/getting-started/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

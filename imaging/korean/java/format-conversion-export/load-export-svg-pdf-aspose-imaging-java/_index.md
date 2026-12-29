@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 SVG 파일을 PDF로 효율적으로 변환하는 방법을 알아보세요. 글꼴을 처리하고, 성능을 최적화하고, 실제 시나리오에서 구현하는 방법을 알아봅니다."
-"title": "Aspose.Imaging Java&#58; 글꼴 처리를 통해 SVG를 PDF로 변환"
+"title": "Aspose.Imaging Java: 글꼴 처리를 통해 SVG를 PDF로 변환"
 "url": "/ko/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

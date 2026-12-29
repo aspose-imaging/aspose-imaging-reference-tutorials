@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat dan mengekspor gambar ke format WebP secara efisien menggunakan Aspose.Imaging untuk .NET. Optimalkan aplikasi web Anda hari ini."
-"title": "Master Image Processing&#58; Memuat dan Mengekspor Gambar ke WebP dengan Aspose.Imaging .NET"
+"title": "Master Image Processing: Memuat dan Mengekspor Gambar ke WebP dengan Aspose.Imaging .NET"
 "url": "/id/net/image-loading-saving/aspose-imaging-net-load-export-webp-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการโหลดและบันทึกรูปภาพในรูปแบบ PNG อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ .NET คู่มือนี้ครอบคลุมถึงเทคนิคการโหลด การจัดการ และการบันทึก"
-"title": "จัดการรูปภาพอย่างมืออาชีพใน .NET ด้วย Aspose.Imaging&#58; โหลดและบันทึกรูปภาพ PNG ได้อย่างง่ายดาย"
+"title": "จัดการรูปภาพอย่างมืออาชีพใน .NET ด้วย Aspose.Imaging: โหลดและบันทึกรูปภาพ PNG ได้อย่างง่ายดาย"
 "url": "/th/net/image-loading-saving/mastering-image-handling-dotnet-aspose-imaging/"
 "weight": 1
 ---

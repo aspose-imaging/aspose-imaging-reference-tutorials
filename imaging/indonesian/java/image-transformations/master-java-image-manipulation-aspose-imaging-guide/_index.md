@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menguasai manipulasi gambar di Java menggunakan Aspose.Imaging. Panduan ini mencakup pemuatan gambar, pembuatan grafik, dan pengukuran ukuran teks."
-"title": "Manipulasi Gambar Java dengan Aspose.Imaging&#58; Panduan Lengkap untuk Pengembang"
+"title": "Manipulasi Gambar Java dengan Aspose.Imaging: Panduan Lengkap untuk Pengembang"
 "url": "/id/java/image-transformations/master-java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

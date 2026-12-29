@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Domina el procesamiento de imágenes en Java con Aspose.Imaging. Aprende a cargar imágenes, ajustar el contraste y guardarlas como archivos TIFF de alta calidad."
-"title": "Procesamiento de imágenes en Java con Aspose.Imaging&#58; Carga, mejora y guardado de imágenes"
+"title": "Procesamiento de imágenes en Java con Aspose.Imaging: Carga, mejora y guardado de imágenes"
 "url": "/es/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Découvrez comment configurer et surveiller les licences mesurées dans Aspose.Imaging pour Java, garantissant ainsi un traitement d'images rentable. Idéal pour optimiser l'utilisation des API."
-"title": "Aspose.Imaging Java &#58; implémenter des licences mesurées pour une utilisation efficace des API"
+"title": "Aspose.Imaging Java: implémenter des licences mesurées pour une utilisation efficace des API"
 "url": "/fr/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

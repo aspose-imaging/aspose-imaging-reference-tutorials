@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Implement Metered Licensing for Efficient API Usage"
+title: "Aspose.Imaging Java: Implement Metered Licensing for Efficient API Usage"
 description: "Learn how to set up and monitor metered licensing in Aspose.Imaging for Java, ensuring cost-effective image processing. Perfect for optimizing API usage."
 date: "2025-06-04"
 weight: 1

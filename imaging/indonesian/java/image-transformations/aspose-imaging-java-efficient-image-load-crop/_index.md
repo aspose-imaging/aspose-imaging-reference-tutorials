@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat dan memotong gambar secara efisien di Java menggunakan Aspose.Imaging. Tingkatkan kinerja aplikasi Anda dengan panduan langkah demi langkah tentang teknik caching dan pemotongan."
-"title": "Aspose.Imaging Java&#58; Master Teknik Pemuatan dan Pemotongan Gambar yang Efisien"
+"title": "Aspose.Imaging Java: Master Teknik Pemuatan dan Pemotongan Gambar yang Efisien"
 "url": "/id/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

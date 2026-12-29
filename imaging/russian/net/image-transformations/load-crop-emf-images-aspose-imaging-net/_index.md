@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Мастер загрузки, обрезки и сохранения изображений EMF с помощью Aspose.Imaging для .NET. В этом руководстве описывается настройка, примеры кода и практические приложения."
-"title": "Загрузка и обрезка изображений EMF с помощью Aspose.Imaging для .NET&#58; Полное руководство"
+"title": "Загрузка и обрезка изображений EMF с помощью Aspose.Imaging для .NET: Полное руководство"
 "url": "/ru/net/image-transformations/load-crop-emf-images-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "जानें कि छवियों को लोड करने और दिनांक मेटाडेटा को कुशलतापूर्वक निकालने के लिए Aspose.Imaging for Java का उपयोग कैसे करें। मजबूत छवि प्रबंधन समाधान चाहने वाले डेवलपर्स के लिए बिल्कुल सही।"
-"title": "Aspose.Imaging Java&#58; छवियाँ लोड करें और दिनांक मेटाडेटा निकालें गाइड"
+"title": "Aspose.Imaging Java: छवियाँ लोड करें और दिनांक मेटाडेटा निकालें गाइड"
 "url": "/hi/java/metadata-exif-operations/master-aspose-imaging-java-load-images-date-info/"
 "weight": 1
 ---

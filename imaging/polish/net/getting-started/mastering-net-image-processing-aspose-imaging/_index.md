@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak ładować obrazy i pobierać metadane za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, ładowanie i pobieranie daty modyfikacji."
-"title": "Opanuj przetwarzanie obrazów w .NET z Aspose.Imaging&#58; Ładowanie obrazów i pobieranie metadanych"
+"title": "Opanuj przetwarzanie obrazów w .NET z Aspose.Imaging: Ładowanie obrazów i pobieranie metadanych"
 "url": "/pl/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

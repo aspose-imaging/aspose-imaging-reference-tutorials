@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak bir GIF görüntüsünün gri tonlamalı renk türü ve aşamalı sıkıştırma ile JPEG formatına nasıl dönüştürüleceğini öğrenin. Bu adım adım kılavuz, kurulum, yapılandırma ve uygulamayı kapsar."
-"title": "Kapsamlı Kılavuz&#58; Aspose.Imaging .NET kullanarak Gri Tonlama ve Aşamalı Sıkıştırma ile GIF'i JPEG'e Dönüştürme"
+"title": "Kapsamlı Kılavuz: Aspose.Imaging .NET kullanarak Gri Tonlama ve Aşamalı Sıkıştırma ile GIF'i JPEG'e Dönüştürme"
 "url": "/tr/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

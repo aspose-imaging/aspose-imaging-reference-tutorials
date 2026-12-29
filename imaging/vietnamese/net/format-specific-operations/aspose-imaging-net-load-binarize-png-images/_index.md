@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và nhị phân hóa hình ảnh PNG bằng Aspose.Imaging cho .NET. Nâng cao khả năng xử lý hình ảnh của ứng dụng."
-"title": "Xử lý hình ảnh chuyên nghiệp&#58; Tải và nhị phân hóa hình ảnh PNG với Aspose.Imaging cho .NET"
+"title": "Xử lý hình ảnh chuyên nghiệp: Tải và nhị phân hóa hình ảnh PNG với Aspose.Imaging cho .NET"
 "url": "/vi/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

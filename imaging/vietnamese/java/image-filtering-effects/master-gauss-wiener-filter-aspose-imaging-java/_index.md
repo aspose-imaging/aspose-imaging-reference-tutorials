@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách nâng cao chất lượng hình ảnh bằng bộ lọc Gauss Wiener với Aspose.Imaging for Java. Hướng dẫn này bao gồm các kỹ thuật thiết lập, ứng dụng và lưu."
-"title": "Áp dụng bộ lọc Gauss Wiener trong Java với Aspose.Imaging&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Áp dụng bộ lọc Gauss Wiener trong Java với Aspose.Imaging: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/java/image-filtering-effects/master-gauss-wiener-filter-aspose-imaging-java/"
 "weight": 1
 ---

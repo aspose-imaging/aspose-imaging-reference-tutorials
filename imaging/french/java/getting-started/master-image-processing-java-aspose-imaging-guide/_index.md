@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à automatiser les tâches de traitement d'images en Java avec Aspose.Imaging. Découvrez des techniques de chargement, d'enregistrement et d'application de fonctionnalités avancées comme l'outil Baguette magique et les effets de contour progressif."
-"title": "Maîtriser le traitement d'images en Java avec Aspose.Imaging &#58; Guide du développeur"
+"title": "Maîtriser le traitement d'images en Java avec Aspose.Imaging: Guide du développeur"
 "url": "/fr/java/getting-started/master-image-processing-java-aspose-imaging-guide/"
 "weight": 1
 ---

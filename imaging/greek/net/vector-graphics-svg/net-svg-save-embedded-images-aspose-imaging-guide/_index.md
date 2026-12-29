@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Μάθετε πώς να αποθηκεύετε αρχεία .NET SVG με ενσωματωμένες εικόνες χρησιμοποιώντας το Aspose.Imaging. Βελτιώστε τις δυνατότητες γραφικών της εφαρμογής σας χωρίς κόπο."
-"title": "Αποθήκευση .NET SVG με ενσωματωμένες εικόνες&#58; Ένας πλήρης οδηγός χρήσης του Aspose.Imaging"
+"title": "Αποθήκευση .NET SVG με ενσωματωμένες εικόνες: Ένας πλήρης οδηγός χρήσης του Aspose.Imaging"
 "url": "/el/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 EMF 이미지를 로드, 자르기, 저장하는 방법을 익혀보세요. 이 가이드에서는 설정, 코드 예제, 그리고 실제 적용 사례를 다룹니다."
-"title": "Aspose.Imaging for .NET을 사용하여 EMF 이미지 로드 및 자르기&#58; 종합 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 EMF 이미지 로드 및 자르기: 종합 가이드"
 "url": "/ko/net/image-transformations/load-crop-emf-images-aspose-imaging-net/"
 "weight": 1
 ---

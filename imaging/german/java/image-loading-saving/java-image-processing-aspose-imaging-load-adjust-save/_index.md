@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Meistern Sie die Bildverarbeitung in Java mit Aspose.Imaging. Erfahren Sie, wie Sie Bilder laden, den Kontrast anpassen und als hochwertige TIFF-Dateien speichern."
-"title": "Java-Bildverarbeitung mit Aspose.Imaging&#58; Laden, Verbessern und Speichern von Bildern"
+"title": "Java-Bildverarbeitung mit Aspose.Imaging: Laden, Verbessern und Speichern von Bildern"
 "url": "/de/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习在 Aspose.Imaging Java 中自定义光栅化。轻松将 EMF、ODG、SVG 和 WMF 等矢量格式转换为高质量的 PNG。"
-"title": "Aspose.Imaging Java&#58; 适用于 EMF、ODG、SVG、WMF 的高级自定义光栅化"
+"title": "Aspose.Imaging Java: 适用于 EMF、ODG、SVG、WMF 的高级自定义光栅化"
 "url": "/zh/java/vector-graphics-svg/aspose-imaging-java-custom-rasterization-techniques/"
 "weight": 1
 ---

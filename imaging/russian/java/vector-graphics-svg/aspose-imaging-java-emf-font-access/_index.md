@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как использовать Aspose.Imaging для Java для загрузки и доступа к данным шрифтов из файлов EMF. Оптимизируйте свой рабочий процесс с помощью эффективной обработки метафайлов."
-"title": "Aspose.Imaging Java&#58; Доступ к шрифтам EMF и данным метафайлов"
+"title": "Aspose.Imaging Java: Доступ к шрифтам EMF и данным метафайлов"
 "url": "/ru/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

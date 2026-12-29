@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u kleurprofielen kunt laden, converteren en toepassen op JPEG-afbeeldingen met Aspose.Imaging voor .NET. Zorg voor nauwkeurig kleurbeheer in uw projecten."
-"title": "JPEG-afbeeldingen laden en converteren met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "JPEG-afbeeldingen laden en converteren met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/image-loading-saving/load-convert-jpeg-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come convertire in modo efficiente i file CDR in PNG utilizzando Aspose.Imaging per Java. Questo tutorial illustra opzioni avanzate per le immagini, suggerimenti sulle prestazioni e applicazioni pratiche per gli sviluppatori."
-"title": "Convertire CDR in PNG con Aspose.Imaging per Java&#58; una guida completa"
+"title": "Convertire CDR in PNG con Aspose.Imaging per Java: una guida completa"
 "url": "/it/java/format-conversion-export/java-image-conversion-cdr-to-png-aspose-imaging/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Load AVIF Images in Java with Aspose.Imaging&#58; A Developer's Guide"
+title: "Load AVIF Images in Java with Aspose.Imaging: A Developer's Guide"
 description: "Learn how to load and process AVIF images using Aspose.Imaging for Java. This guide covers setup, implementation, and best practices for efficient image handling."
 date: "2025-06-04"
 weight: 1

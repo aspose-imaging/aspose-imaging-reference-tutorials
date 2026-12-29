@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je SVG-bestanden in Java beheert met Aspose.Imaging. Deze tutorial behandelt het laden, opslaan, insluiten van resources en het effectief exporteren van afbeeldingen."
-"title": "Efficiënt SVG-beheer in Java met Aspose.Imaging&#58; laden, opslaan en exporteren"
+"title": "Efficiënt SVG-beheer in Java met Aspose.Imaging: laden, opslaan en exporteren"
 "url": "/nl/java/vector-graphics-svg/master-svg-handling-java-aspose-imaging/"
 "weight": 1
 ---

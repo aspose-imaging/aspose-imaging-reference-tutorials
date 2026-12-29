@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u TIFF-frames efficiënt kunt laden, bewerken en opslaan met Aspose.Imaging voor Java. Deze handleiding biedt praktische stappen om uw beeldverwerkingstoepassingen te verbeteren."
-"title": "Aspose.Imaging Java&#58; TIFF-frames efficiënt laden en opslaan"
+"title": "Aspose.Imaging Java: TIFF-frames efficiënt laden en opslaan"
 "url": "/nl/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

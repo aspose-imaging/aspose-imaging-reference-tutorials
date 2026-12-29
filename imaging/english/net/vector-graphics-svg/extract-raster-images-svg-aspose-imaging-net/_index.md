@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Raster Images from SVG Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "How to Extract Raster Images from SVG Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract raster images from SVG files using Aspose.Imaging for .NET. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-06-03"
 weight: 1

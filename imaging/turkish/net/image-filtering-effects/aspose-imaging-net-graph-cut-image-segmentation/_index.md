@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Graph Cut yöntemlerini kullanarak verimli görüntü segmentasyonu için Aspose.Imaging .NET'i nasıl kullanacağınızı öğrenin. Gelişmiş otomatik maskeleme teknikleriyle uygulamalarınızı geliştirin."
-"title": "Aspose.Imaging .NET ile Görüntü Bölümlendirmede Ustalaşın&#58; Grafik Kesme Otomatik Maskeleme Kılavuzu"
+"title": "Aspose.Imaging .NET ile Görüntü Bölümlendirmede Ustalaşın: Grafik Kesme Otomatik Maskeleme Kılavuzu"
 "url": "/tr/net/image-filtering-effects/aspose-imaging-net-graph-cut-image-segmentation/"
 "weight": 1
 ---

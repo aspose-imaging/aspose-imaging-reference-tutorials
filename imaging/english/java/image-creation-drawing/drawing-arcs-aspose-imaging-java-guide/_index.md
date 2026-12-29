@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; How to Draw Arcs on Bitmap Images (Complete Guide)"
+title: "Aspose.Imaging Java: How to Draw Arcs on Bitmap Images (Complete Guide)"
 description: "Learn how to draw arcs using Aspose.Imaging for Java with this complete guide. Enhance your bitmap images effortlessly by mastering image manipulation and graphics drawing."
 date: "2025-06-04"
 weight: 1

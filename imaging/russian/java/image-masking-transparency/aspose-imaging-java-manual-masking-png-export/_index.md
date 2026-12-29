@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Освойте ручное маскирование изображений и прозрачный экспорт PNG с помощью Aspose.Imaging в Java. Научитесь создавать собственные графические пути и применять точную сегментацию для профессиональных результатов."
-"title": "Aspose.Imaging для Java&#58; Расширенное руководство по ручному маскированию и экспорту PNG"
+"title": "Aspose.Imaging для Java: Расширенное руководство по ручному маскированию и экспорту PNG"
 "url": "/ru/java/image-masking-transparency/aspose-imaging-java-manual-masking-png-export/"
 "weight": 1
 ---

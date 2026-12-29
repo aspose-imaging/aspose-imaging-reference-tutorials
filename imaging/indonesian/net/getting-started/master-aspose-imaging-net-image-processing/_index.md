@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menggunakan Aspose.Imaging .NET untuk memuat, memfilter, dan menyimpan gambar dengan mudah. Panduan ini mencakup penginstalan, penerapan filter Gaussian Wiener, dan pengoptimalan kinerja."
-"title": "Kuasai Aspose.Imaging .NET untuk Pemrosesan Gambar yang Efektif&#58; Muat, Filter, dan Simpan"
+"title": "Kuasai Aspose.Imaging .NET untuk Pemrosesan Gambar yang Efektif: Muat, Filter, dan Simpan"
 "url": "/id/net/getting-started/master-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

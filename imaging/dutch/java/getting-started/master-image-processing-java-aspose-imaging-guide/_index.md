@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je beeldverwerkingstaken in Java kunt automatiseren met Aspose.Imaging. Ontdek technieken voor het laden, opslaan en toepassen van geavanceerde functies zoals de toverstaf en doezeleffecten."
-"title": "Beheers beeldverwerking in Java met Aspose.Imaging&#58; een handleiding voor ontwikkelaars"
+"title": "Beheers beeldverwerking in Java met Aspose.Imaging: een handleiding voor ontwikkelaars"
 "url": "/nl/java/getting-started/master-image-processing-java-aspose-imaging-guide/"
 "weight": 1
 ---

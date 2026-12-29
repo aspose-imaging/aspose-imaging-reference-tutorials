@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET을 사용하여 이미지에 타원을 그리는 방법을 알아보세요. 이 단계별 가이드에서는 설치, 코드 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Imaging for .NET을 사용하여 이미지에 타원을 그리는 방법&#58; 종합 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 이미지에 타원을 그리는 방법: 종합 가이드"
 "url": "/ko/net/image-creation-drawing/draw-ellipses-aspose-imaging-net/"
 "weight": 1
 ---

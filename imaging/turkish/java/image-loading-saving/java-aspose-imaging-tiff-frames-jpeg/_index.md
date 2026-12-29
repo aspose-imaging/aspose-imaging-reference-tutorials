@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java ve Aspose.Imaging kullanarak çok çerçeveli TIFF görüntülerini JPEG'e verimli bir şekilde nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, kurulumu, çerçeve yinelemesini, çözünürlük ayarlarını ve görüntüleri kaydetmeyi kapsar."
-"title": "Java Kılavuzu&#58; Aspose.Imaging ile TIFF Çerçevelerini JPEG'e Dönüştürme"
+"title": "Java Kılavuzu: Aspose.Imaging ile TIFF Çerçevelerini JPEG'e Dönüştürme"
 "url": "/tr/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách sử dụng Aspose.Imaging với .NET để xử lý hình ảnh DjVu hiệu quả. Hướng dẫn này bao gồm tải, kiểm tra và xuất hình ảnh DjVu trong C#."
-"title": "Master Aspose.Imaging .NET cho Xử lý hình ảnh DjVu&#58; Hướng dẫn toàn diện"
+"title": "Master Aspose.Imaging .NET cho Xử lý hình ảnh DjVu: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/aspose-imaging-net-djvu-processing-guide/"
 "weight": 1
 ---

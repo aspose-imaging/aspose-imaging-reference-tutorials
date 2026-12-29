@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à maîtriser le traitement d'images en Java avec Aspose.Imaging. Ce guide aborde le chargement d'images dans des objets RasterImage, l'optimisation des performances grâce à la mise en cache et le recadrage efficace des sections."
-"title": "Traitement d'images Java avec Aspose.Imaging &#58; chargement, mise en cache et recadrage"
+"title": "Traitement d'images Java avec Aspose.Imaging: chargement, mise en cache et recadrage"
 "url": "/fr/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

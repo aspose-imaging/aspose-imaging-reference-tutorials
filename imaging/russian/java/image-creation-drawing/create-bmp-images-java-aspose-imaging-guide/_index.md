@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Мастер создания изображений BMP в Java с помощью Aspose.Imaging. В этом руководстве рассматривается управление временными файлами, обработка потоков и конфигурация изображений для эффективной обработки."
-"title": "Создание изображений BMP в Java с помощью Aspose.Imaging&#58; Пошаговое руководство"
+"title": "Создание изображений BMP в Java с помощью Aspose.Imaging: Пошаговое руководство"
 "url": "/ru/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/"
 "weight": 1
 ---

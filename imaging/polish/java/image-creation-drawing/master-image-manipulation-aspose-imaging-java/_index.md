@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak efektywnie ładować, rysować i zapisywać obrazy za pomocą Aspose.Imaging for Java. Idealne dla programistów poszukujących wydajnych możliwości przetwarzania obrazów."
-"title": "Opanuj manipulację obrazami w Javie za pomocą Aspose.Imaging&#58; Kompletny przewodnik"
+"title": "Opanuj manipulację obrazami w Javie za pomocą Aspose.Imaging: Kompletny przewodnik"
 "url": "/pl/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/"
 "weight": 1
 ---

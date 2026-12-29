@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak bezproblemowo łączyć obrazy za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, techniki i praktyczne zastosowania."
-"title": "Jak łączyć obrazy za pomocą Aspose.Imaging dla .NET&#58; Kompletny przewodnik"
+"title": "Jak łączyć obrazy za pomocą Aspose.Imaging dla .NET: Kompletny przewodnik"
 "url": "/pl/net/image-creation-drawing/combine-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

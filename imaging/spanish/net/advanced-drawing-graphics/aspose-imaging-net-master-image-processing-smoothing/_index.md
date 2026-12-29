@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a cargar eficientemente varios formatos de imagen y a aplicar técnicas de suavizado con Aspose.Imaging para .NET. Mejore su flujo de trabajo gráfico con nuestra guía completa."
-"title": "Tutorial de procesamiento de imágenes en .NET&#58; Aspose.Imaging para cargar y suavizar imágenes"
+"title": "Tutorial de procesamiento de imágenes en .NET: Aspose.Imaging para cargar y suavizar imágenes"
 "url": "/es/net/advanced-drawing-graphics/aspose-imaging-net-master-image-processing-smoothing/"
 "weight": 1
 ---

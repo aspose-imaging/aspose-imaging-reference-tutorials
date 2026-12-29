@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u een GIF-afbeelding converteert naar JPEG-formaat met grijstinten en progressieve compressie met Aspose.Imaging voor .NET. Deze stapsgewijze handleiding behandelt de installatie, configuratie en implementatie."
-"title": "Uitgebreide handleiding&#58; GIF naar JPEG converteren met grijstinten en progressieve compressie met Aspose.Imaging .NET"
+"title": "Uitgebreide handleiding: GIF naar JPEG converteren met grijstinten en progressieve compressie met Aspose.Imaging .NET"
 "url": "/nl/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

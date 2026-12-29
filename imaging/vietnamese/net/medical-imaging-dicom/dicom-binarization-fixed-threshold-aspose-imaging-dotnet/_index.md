@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách thực hiện nhị phân hóa hình ảnh DICOM với ngưỡng cố định bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và tối ưu hóa."
-"title": "Hướng dẫn về nhị phân hóa DICOM trong .NET bằng Aspose.Imaging&#58; ngưỡng cố định"
+"title": "Hướng dẫn về nhị phân hóa DICOM trong .NET bằng Aspose.Imaging: ngưỡng cố định"
 "url": "/vi/net/medical-imaging-dicom/dicom-binarization-fixed-threshold-aspose-imaging-dotnet/"
 "weight": 1
 ---

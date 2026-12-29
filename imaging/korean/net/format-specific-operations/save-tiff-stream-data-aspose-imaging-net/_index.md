@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "이 종합 가이드를 통해 Aspose.Imaging for .NET을 사용하여 TIFF 스트림 데이터를 효율적으로 저장하는 방법을 알아보세요. 이미지 처리 및 파일 처리 기술을 완벽하게 익히세요."
-"title": ".NET에서 Aspose.Imaging을 사용하여 TIFF 스트림 데이터 저장하기&#58; 완벽한 가이드"
+"title": ".NET에서 Aspose.Imaging을 사용하여 TIFF 스트림 데이터 저장하기: 완벽한 가이드"
 "url": "/ko/net/format-specific-operations/save-tiff-stream-data-aspose-imaging-net/"
 "weight": 1
 ---

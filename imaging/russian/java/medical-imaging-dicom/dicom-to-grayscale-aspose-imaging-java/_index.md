@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно преобразовывать изображения DICOM в оттенки серого с помощью Aspose.Imaging для Java. Идеально подходит для обработки и анализа медицинских изображений."
-"title": "Преобразование DICOM в оттенки серого с помощью Aspose.Imaging Java&#58; Пошаговое руководство"
+"title": "Преобразование DICOM в оттенки серого с помощью Aspose.Imaging Java: Пошаговое руководство"
 "url": "/ru/java/medical-imaging-dicom/dicom-to-grayscale-aspose-imaging-java/"
 "weight": 1
 ---

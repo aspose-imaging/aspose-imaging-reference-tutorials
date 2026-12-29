@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Zvládněte zpracování obrazu v Javě s Aspose.Imaging. Naučte se, jak efektivně načítat, binarizovat a ukládat obrázky PNG. Ideální pro vývojáře, kteří vylepšují aplikace."
-"title": "Aspose.Imaging Java&#58; Načítání a binarizace obrázků PNG pro vývojáře"
+"title": "Aspose.Imaging Java: Načítání a binarizace obrázků PNG pro vývojáře"
 "url": "/cs/java/image-creation-drawing/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

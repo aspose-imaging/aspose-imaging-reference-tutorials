@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u TIFF-frames efficiënt naar JPEG kunt converteren met Aspose.Imaging voor .NET. Deze handleiding behandelt het laden, itereren en opslaan met geoptimaliseerde instellingen."
-"title": "Converteer TIFF-frames naar JPEG's met Aspose.Imaging .NET&#58; een complete handleiding"
+"title": "Converteer TIFF-frames naar JPEG's met Aspose.Imaging .NET: een complete handleiding"
 "url": "/nl/net/format-specific-operations/convert-tiff-frames-to-jpegs-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u DICOM-afbeeldingen efficiënt kunt omzetten naar grijstinten met Aspose.Imaging voor Java. Perfect voor de verwerking en analyse van medische beeldvorming."
-"title": "Converteer DICOM naar grijstinten met Aspose.Imaging Java&#58; een stapsgewijze handleiding"
+"title": "Converteer DICOM naar grijstinten met Aspose.Imaging Java: een stapsgewijze handleiding"
 "url": "/nl/java/medical-imaging-dicom/dicom-to-grayscale-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak bitmap görüntülerine elips çizmeyi öğrenin. BMP seçeneklerini en iyi kalite için nasıl yapılandıracağınızı ve görüntü düzenleme görevlerinizi nasıl kolaylaştıracağınızı keşfedin."
-"title": "Java'da Aspose ile Elips Çizin.Görüntüleme&#58; BMP Seçenekleri Kılavuzu"
+"title": "Java'da Aspose ile Elips Çizin.Görüntüleme: BMP Seçenekleri Kılavuzu"
 "url": "/tr/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

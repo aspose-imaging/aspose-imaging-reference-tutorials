@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как рисовать прямоугольники в файлах BMP с помощью Aspose.Imaging для Java. В этом руководстве рассматриваются конфигурация, методы рисования и практические приложения для разработчиков."
-"title": "Рисование прямоугольников в BMP с помощью Aspose.Imaging для Java&#58; Полное руководство"
+"title": "Рисование прямоугольников в BMP с помощью Aspose.Imaging для Java: Полное руководство"
 "url": "/ru/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

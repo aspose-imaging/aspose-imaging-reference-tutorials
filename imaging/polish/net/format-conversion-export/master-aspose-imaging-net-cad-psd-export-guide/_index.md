@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak konwertować pliki CAD do PSD za pomocą Aspose.Imaging w .NET. Ten przewodnik obejmuje ładowanie, eksportowanie i czyszczenie po konwersji."
-"title": "Aspose.Imaging .NET&#58; Przewodnik konwersji CAD do PSD w celu bezproblemowej konwersji formatu"
+"title": "Aspose.Imaging .NET: Przewodnik konwersji CAD do PSD w celu bezproblemowej konwersji formatu"
 "url": "/pl/net/format-conversion-export/master-aspose-imaging-net-cad-psd-export-guide/"
 "weight": 1
 ---

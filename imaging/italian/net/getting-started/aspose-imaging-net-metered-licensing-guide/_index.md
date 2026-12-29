@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come implementare le licenze a consumo con Aspose.Imaging per .NET. Questa guida illustra installazione, configurazione e applicazioni pratiche per ottimizzare efficacemente l'utilizzo delle API."
-"title": "Implementazione delle licenze a consumo in Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Implementazione delle licenze a consumo in Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

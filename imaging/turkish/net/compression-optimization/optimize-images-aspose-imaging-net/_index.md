@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging kullanarak .NET uygulamalarında görüntü işlemeyi optimize etmeyi öğrenin. Daha iyi performans için verimli yükleme, önbelleğe alma, kırpma tekniklerini keşfedin."
-"title": "Aspose.Imaging .NET&#58; Yükleme, Önbelleğe Alma ve Kırpma Teknikleriyle Usta Görüntü Optimizasyonu"
+"title": "Aspose.Imaging .NET: Yükleme, Önbelleğe Alma ve Kırpma Teknikleriyle Usta Görüntü Optimizasyonu"
 "url": "/tr/net/compression-optimization/optimize-images-aspose-imaging-net/"
 "weight": 1
 ---

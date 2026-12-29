@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da etkili metin filigranlarının nasıl oluşturulacağını öğrenin. Profesyonel markalamayı zahmetsizce ekleyerek görsellerinizi koruyun."
-"title": "Aspose.Imaging ile Java Metin Filigranlama&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging ile Java Metin Filigranlama: Adım Adım Kılavuz"
 "url": "/tr/java/watermarking-protection/java-text-watermark-aspose-imaging-tutorial/"
 "weight": 1
 ---

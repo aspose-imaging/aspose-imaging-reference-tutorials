@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách trích xuất và lưu ảnh thu nhỏ JPEG bằng Aspose.Imaging for Java. Hướng dẫn từng bước này bao gồm cách tải ảnh, truy cập dữ liệu EXIF và lưu tệp BMP hiệu quả."
-"title": "Trích xuất hình thu nhỏ JPEG bằng Aspose.Imaging cho Java&#58; Hướng dẫn từng bước"
+"title": "Trích xuất hình thu nhỏ JPEG bằng Aspose.Imaging cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET을 사용하여 캐시 설정을 최적화하고 사용자 지정 팔레트 GIF를 만드는 방법을 알아보세요. 성능을 향상시키고 이미지 출력을 효과적으로 사용자 지정하세요."
-"title": "Aspose.Imaging for .NET을 사용하여 이미지 처리 최적화&#58; 캐시 설정 및 사용자 지정 GIF 팔레트"
+"title": "Aspose.Imaging for .NET을 사용하여 이미지 처리 최적화: 캐시 설정 및 사용자 지정 GIF 팔레트"
 "url": "/ko/net/compression-optimization/aspose-imaging-net-optimize-cache-create-gifs/"
 "weight": 1
 ---

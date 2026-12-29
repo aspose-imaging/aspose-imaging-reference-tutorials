@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải, sửa đổi và lưu siêu dữ liệu DICOM bằng Aspose.Imaging cho .NET. Tối ưu hóa quy trình chụp ảnh y tế của bạn ngay hôm nay."
-"title": "Aspose.Imaging cho .NET&#58; Cách sửa đổi siêu dữ liệu DICOM hiệu quả"
+"title": "Aspose.Imaging cho .NET: Cách sửa đổi siêu dữ liệu DICOM hiệu quả"
 "url": "/vi/net/medical-imaging-dicom/aspose-imaging-dotnet-modify-dicom-metadata/"
 "weight": 1
 ---

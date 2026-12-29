@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tải, cắt và lưu ảnh EMF bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và ứng dụng thực tế."
-"title": "Tải và cắt hình ảnh EMF bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tải và cắt hình ảnh EMF bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-transformations/load-crop-emf-images-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách tạo và quản lý tệp BMP trong các dự án .NET của bạn bằng thư viện Aspose.Imaging. Hướng dẫn này bao gồm thiết lập, tùy chỉnh và ứng dụng thực tế."
-"title": "Tạo ảnh BMP trong .NET bằng Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Tạo ảnh BMP trong .NET bằng Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/image-creation-drawing/create-bmp-image-aspose-imaging-dotnet/"
 "weight": 1
 ---

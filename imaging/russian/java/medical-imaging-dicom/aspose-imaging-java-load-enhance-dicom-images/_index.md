@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как загружать, улучшать и сохранять изображения DICOM с помощью Aspose.Imaging для Java. Улучшите свои проекты медицинской визуализации с помощью расширенных настроек гаммы и преобразований форматов."
-"title": "Aspose.Imaging Java&#58; Master Обработка и улучшение изображений DICOM"
+"title": "Aspose.Imaging Java: Master Обработка и улучшение изображений DICOM"
 "url": "/ru/java/medical-imaging-dicom/aspose-imaging-java-load-enhance-dicom-images/"
 "weight": 1
 ---

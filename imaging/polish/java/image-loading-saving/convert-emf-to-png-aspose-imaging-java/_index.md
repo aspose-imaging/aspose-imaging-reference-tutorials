@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak konwertować obrazy Enhanced Metafile (EMF) na Portable Network Graphics (PNG) przy użyciu Aspose.Imaging for Java. Ten przewodnik obejmuje wszystkie kroki od odczytu pliku do jego zapisania, co czyni go idealnym dla programistów."
-"title": "Konwersja EMF do PNG w Javie za pomocą Aspose.Imaging&#58; Kompletny przewodnik"
+"title": "Konwersja EMF do PNG w Javie za pomocą Aspose.Imaging: Kompletny przewodnik"
 "url": "/pl/java/image-loading-saving/convert-emf-to-png-aspose-imaging-java/"
 "weight": 1
 ---

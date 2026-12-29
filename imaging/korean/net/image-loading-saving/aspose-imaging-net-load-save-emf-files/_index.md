@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging을 사용하여 .NET 애플리케이션에서 EMF(Enhanced Metafile) 파일을 손쉽게 로드하고 저장하는 방법을 알아보세요. 이 포괄적인 가이드에서는 통합, 로드, 저장 및 최적화 기술을 다룹니다."
-"title": "Aspose.Imaging .NET&#58; EMF 파일을 쉽게 로드하고 저장하는 방법"
+"title": "Aspose.Imaging .NET: EMF 파일을 쉽게 로드하고 저장하는 방법"
 "url": "/ko/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

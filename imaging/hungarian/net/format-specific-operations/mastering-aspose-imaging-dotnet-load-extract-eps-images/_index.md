@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tanuld meg, hogyan tölthetsz be, kinyerhetsz és kezelhetsz EPS képeket az Aspose.Imaging for .NET segítségével ebből a lépésről lépésre bemutató útmutatóból."
-"title": "Az Aspose.Imaging .NET-hez való elsajátítása&#58; EPS képek hatékony betöltése és kinyerése"
+"title": "Az Aspose.Imaging .NET-hez való elsajátítása: EPS képek hatékony betöltése és kinyerése"
 "url": "/hu/net/format-specific-operations/mastering-aspose-imaging-dotnet-load-extract-eps-images/"
 "weight": 1
 ---

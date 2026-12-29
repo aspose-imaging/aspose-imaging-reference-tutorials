@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как легко загружать и сохранять изображения в формате PDF с помощью Aspose.Imaging для Java. Освойте методы обработки изображений, которые повышают производительность."
-"title": "Загрузка и сохранение изображений в формате PDF с помощью Aspose.Imaging в Java&#58; Подробное руководство"
+"title": "Загрузка и сохранение изображений в формате PDF с помощью Aspose.Imaging в Java: Подробное руководство"
 "url": "/ru/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/"
 "weight": 1
 ---

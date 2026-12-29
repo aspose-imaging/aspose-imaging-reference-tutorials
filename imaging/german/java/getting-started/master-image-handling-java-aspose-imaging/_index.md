@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie PNG-Bilder mit Aspose.Imaging effizient in Java laden und komprimieren. Entdecken Sie Techniken zur optimierten Bildverarbeitung anhand praktischer Beispiele."
-"title": "Aspose.Imaging Java-Tutorial&#58; Laden und Komprimieren von Bildern meistern"
+"title": "Aspose.Imaging Java-Tutorial: Laden und Komprimieren von Bildern meistern"
 "url": "/de/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

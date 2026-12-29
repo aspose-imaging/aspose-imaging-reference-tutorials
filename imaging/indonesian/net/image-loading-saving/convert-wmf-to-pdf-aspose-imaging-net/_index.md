@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi Windows Metafiles (WMF) ke PDF secara efisien menggunakan Aspose.Imaging for .NET. Panduan langkah demi langkah ini mencakup penyiapan, proses konversi, dan kiat performa."
-"title": "Konversi WMF ke PDF Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Konversi WMF ke PDF Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-loading-saving/convert-wmf-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

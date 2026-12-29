@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi file PNG besar ke JPEG secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Mengonversi PNG Besar ke JPEG Menggunakan Aspose.Imaging .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengonversi PNG Besar ke JPEG Menggunakan Aspose.Imaging .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/image-loading-saving/convert-large-png-to-jpeg-aspose-imaging-dotnet/"
 "weight": 1
 ---

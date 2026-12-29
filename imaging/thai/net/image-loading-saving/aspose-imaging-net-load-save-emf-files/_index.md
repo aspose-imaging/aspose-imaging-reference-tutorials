@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการโหลดและบันทึกไฟล์ Enhanced Metafile (EMF) ในแอปพลิเคชัน .NET ของคุณได้อย่างง่ายดายโดยใช้ Aspose.Imaging คู่มือฉบับสมบูรณ์นี้ครอบคลุมเทคนิคการรวม การโหลด การบันทึก และการเพิ่มประสิทธิภาพ"
-"title": "Aspose.Imaging .NET&#58; วิธีการโหลดและบันทึกไฟล์ EMF อย่างง่ายดาย"
+"title": "Aspose.Imaging .NET: วิธีการโหลดและบันทึกไฟล์ EMF อย่างง่ายดาย"
 "url": "/th/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

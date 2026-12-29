@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging .NET을 사용하여 이미지를 쉽게 로드, 필터링 및 저장하는 방법을 알아보세요. 이 가이드에서는 설치, 가우시안 위너 필터 적용, 그리고 성능 최적화에 대해 다룹니다."
-"title": "효과적인 이미지 처리를 위한 Aspose.Imaging .NET 마스터하기&#58; 로드, 필터링 및 저장"
+"title": "효과적인 이미지 처리를 위한 Aspose.Imaging .NET 마스터하기: 로드, 필터링 및 저장"
 "url": "/ko/net/getting-started/master-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

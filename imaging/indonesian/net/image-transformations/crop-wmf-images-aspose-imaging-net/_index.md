@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memotong gambar Windows Metafile (WMF) secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini membahas cara memuat, memotong, dan menyimpan gambar WMF dengan contoh kode terperinci."
-"title": "Cara Memotong Gambar WMF Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memotong Gambar WMF Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-transformations/crop-wmf-images-aspose-imaging-net/"
 "weight": 1
 ---

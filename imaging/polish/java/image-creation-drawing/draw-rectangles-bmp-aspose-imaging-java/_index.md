@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak rysować prostokąty w plikach BMP za pomocą Aspose.Imaging for Java. Ten samouczek obejmuje konfigurację, techniki rysowania i praktyczne zastosowania dla programistów."
-"title": "Rysuj prostokąty w BMP za pomocą Aspose.Imaging for Java&#58; Kompletny przewodnik"
+"title": "Rysuj prostokąty w BMP za pomocą Aspose.Imaging for Java: Kompletny przewodnik"
 "url": "/pl/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

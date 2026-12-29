@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "カスタムフォントの使い方や、SVGなどのベクターグラフィックをPNGに変換し、一貫したレンダリングを実現する方法を学び、Aspose.Imaging for .NETをマスターしましょう。.NET開発者に最適です。"
-"title": "Aspose.Imaging .NET&#58; カスタムフォントを使用してベクターグラフィックをPNGに変換する"
+"title": "Aspose.Imaging .NET: カスタムフォントを使用してベクターグラフィックをPNGに変換する"
 "url": "/ja/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

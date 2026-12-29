@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come utilizzare in modo efficiente Aspose.Imaging per Java per caricare, modificare e salvare immagini. Migliora le tue applicazioni Java con funzionalità avanzate di elaborazione delle immagini."
-"title": "Padroneggia la manipolazione delle immagini in Java con Aspose.Imaging&#58; una guida dettagliata"
+"title": "Padroneggia la manipolazione delle immagini in Java con Aspose.Imaging: una guida dettagliata"
 "url": "/it/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

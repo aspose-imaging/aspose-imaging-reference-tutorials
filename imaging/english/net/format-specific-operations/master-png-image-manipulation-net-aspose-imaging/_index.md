@@ -1,5 +1,5 @@
 ---
-title: "Master PNG Image Manipulation in .NET with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Master PNG Image Manipulation in .NET with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to load and modify PNG images using Aspose.Imaging for .NET. Enhance your projects with powerful image manipulation techniques."
 date: "2025-06-03"
 weight: 1

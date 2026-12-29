@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à utiliser Aspose.Imaging pour .NET pour charger et convertir des images, créer des masques de chemin graphique et supprimer les filigranes en toute simplicité."
-"title": "Aspose.Imaging .NET &#58; techniques avancées de manipulation d'images et de suppression de filigranes"
+"title": "Aspose.Imaging .NET: techniques avancées de manipulation d'images et de suppression de filigranes"
 "url": "/fr/net/watermarking-protection/aspose-imaging-net-image-manipulation-watermark-removal/"
 "weight": 1
 ---

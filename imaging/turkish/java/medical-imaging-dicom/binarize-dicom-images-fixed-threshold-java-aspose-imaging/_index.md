@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak DICOM görüntülerinde sabit eşikli ikilileştirmenin nasıl gerçekleştirileceğini öğrenin. Gri tonlamalı pikselleri ikiliye dönüştürerek tıbbi görüntüleme uygulamalarını geliştirin."
-"title": "Aspose.Imaging Kullanarak Java&#58; Sabit Eşik ile DICOM Görüntülerini Binarize Etme"
+"title": "Aspose.Imaging Kullanarak Java: Sabit Eşik ile DICOM Görüntülerini Binarize Etme"
 "url": "/tr/java/medical-imaging-dicom/binarize-dicom-images-fixed-threshold-java-aspose-imaging/"
 "weight": 1
 ---

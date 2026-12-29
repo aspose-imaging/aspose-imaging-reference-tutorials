@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải hình ảnh và trích xuất dữ liệu pixel bằng Aspose.Imaging trong Java. Tối ưu hóa xử lý hình ảnh để phát triển web, ứng dụng đa phương tiện hoặc phân tích dữ liệu."
-"title": "Xử lý hình ảnh Java với Aspose.Imaging&#58; Tải và trích xuất pixel hiệu quả"
+"title": "Xử lý hình ảnh Java với Aspose.Imaging: Tải và trích xuất pixel hiệu quả"
 "url": "/vi/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/"
 "weight": 1
 ---

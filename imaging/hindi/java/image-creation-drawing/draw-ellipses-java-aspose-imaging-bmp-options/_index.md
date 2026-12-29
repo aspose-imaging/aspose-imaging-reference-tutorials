@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके बिटमैप छवियों पर दीर्घवृत्त बनाना सीखें। जानें कि इष्टतम गुणवत्ता के लिए BMP विकल्पों को कैसे कॉन्फ़िगर करें और अपनी छवि हेरफेर कार्यों को कैसे सुव्यवस्थित करें।"
-"title": "Aspose.Imaging&#58; BMP विकल्प गाइड के साथ जावा में दीर्घवृत्त बनाएं"
+"title": "Aspose.Imaging: BMP विकल्प गाइड के साथ जावा में दीर्घवृत्त बनाएं"
 "url": "/hi/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

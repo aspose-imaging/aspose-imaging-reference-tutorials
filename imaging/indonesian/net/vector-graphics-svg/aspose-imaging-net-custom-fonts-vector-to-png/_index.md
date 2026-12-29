@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Kuasai Aspose.Imaging untuk .NET dengan mempelajari cara menggunakan font khusus dan mengonversi grafik vektor seperti SVG ke PNG dengan rendering yang konsisten. Sempurna untuk pengembang .NET."
-"title": "Aspose.Imaging .NET&#58; Mengonversi Grafik Vektor ke PNG Menggunakan Font Kustom"
+"title": "Aspose.Imaging .NET: Mengonversi Grafik Vektor ke PNG Menggunakan Font Kustom"
 "url": "/id/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

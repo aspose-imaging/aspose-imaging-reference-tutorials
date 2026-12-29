@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak opanować przetwarzanie obrazów w .NET przy użyciu Aspose.Imaging. Ten przewodnik obejmuje wydajne ładowanie, przycinanie i zapisywanie obrazów."
-"title": "Opanuj przetwarzanie obrazu w .NET z Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Opanuj przetwarzanie obrazu w .NET z Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/mastering-image-processing-net-aspose-imaging/"
 "weight": 1
 ---

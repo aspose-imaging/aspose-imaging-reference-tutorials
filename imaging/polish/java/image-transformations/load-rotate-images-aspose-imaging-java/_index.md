@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak bezproblemowo ładować i obracać obrazy za pomocą Aspose.Imaging w Javie. Ulepsz swoje aplikacje dzięki wydajnym technikom przetwarzania obrazu."
-"title": "Ładowanie i obracanie obrazów za pomocą Aspose.Imaging for Java&#58; Podręcznik programisty"
+"title": "Ładowanie i obracanie obrazów za pomocą Aspose.Imaging for Java: Podręcznik programisty"
 "url": "/pl/java/image-transformations/load-rotate-images-aspose-imaging-java/"
 "weight": 1
 ---

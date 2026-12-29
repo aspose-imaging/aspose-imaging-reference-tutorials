@@ -1,5 +1,5 @@
 ---
-title: "Java Line & Shape Drawing with Aspose.Imaging&#58; A Complete Tutorial"
+title: "Java Line & Shape Drawing with Aspose.Imaging: A Complete Tutorial"
 description: "Learn how to draw lines and shapes in Java using Aspose.Imaging. This tutorial covers setup, drawing techniques, and exporting graphics as PDFs."
 date: "2025-06-04"
 weight: 1

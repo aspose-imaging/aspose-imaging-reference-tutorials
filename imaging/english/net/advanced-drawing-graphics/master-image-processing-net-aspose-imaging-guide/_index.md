@@ -1,5 +1,5 @@
 ---
-title: "Master Image Processing in .NET with Aspose.Imaging&#58; A Comprehensive Guide for Developers"
+title: "Master Image Processing in .NET with Aspose.Imaging: A Comprehensive Guide for Developers"
 description: "Learn to master image processing in .NET using Aspose.Imaging. This guide covers loading, normalizing, and adjusting images effectively."
 date: "2025-06-02"
 weight: 1

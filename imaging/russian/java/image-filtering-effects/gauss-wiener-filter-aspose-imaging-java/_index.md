@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как применять фильтр Гаусса-Винера с помощью Aspose.Imaging для Java. Это руководство охватывает загрузку изображений, шумоподавление и эффективное сохранение обработанных изображений."
-"title": "Фильтр Гаусса-Винера в Java с Aspose.Imaging&#58; Улучшение качества изображения"
+"title": "Фильтр Гаусса-Винера в Java с Aspose.Imaging: Улучшение качества изображения"
 "url": "/ru/java/image-filtering-effects/gauss-wiener-filter-aspose-imaging-java/"
 "weight": 1
 ---

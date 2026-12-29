@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat dan mengedit gambar PNG menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup manipulasi data piksel, pembuatan gambar dengan resolusi khusus, dan banyak lagi."
-"title": "Memuat & Mengedit Gambar PNG Menggunakan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Memuat & Mengedit Gambar PNG Menggunakan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/load-edit-png-images-aspose-imaging-net/"
 "weight": 1
 ---

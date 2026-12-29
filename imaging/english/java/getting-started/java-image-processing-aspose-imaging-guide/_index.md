@@ -1,5 +1,5 @@
 ---
-title: "Java Image Processing with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Java Image Processing with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to master Java image processing using Aspose.Imaging. This guide covers loading, caching, adjusting gamma, and saving images efficiently."
 date: "2025-06-04"
 weight: 1

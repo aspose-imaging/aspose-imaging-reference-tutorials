@@ -1,5 +1,5 @@
 ---
-title: "Convert DjVu to TIFF with Aspose.Imaging for Java&#58; A Complete Guide"
+title: "Convert DjVu to TIFF with Aspose.Imaging for Java: A Complete Guide"
 description: "Learn how to convert DjVu images to high-quality TIFF files using Aspose.Imaging for Java. This guide covers installation, configuration, and multi-page export options."
 date: "2025-06-04"
 weight: 1

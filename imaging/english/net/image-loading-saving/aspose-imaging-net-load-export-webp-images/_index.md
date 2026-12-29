@@ -1,5 +1,5 @@
 ---
-title: "Master Image Processing&#58; Load and Export Images to WebP with Aspose.Imaging .NET"
+title: "Master Image Processing: Load and Export Images to WebP with Aspose.Imaging .NET"
 description: "Learn how to efficiently load and export images to WebP format using Aspose.Imaging for .NET. Optimize your web applications today."
 date: "2025-06-03"
 weight: 1

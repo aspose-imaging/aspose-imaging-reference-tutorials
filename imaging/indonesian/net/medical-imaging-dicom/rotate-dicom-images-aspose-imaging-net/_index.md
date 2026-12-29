@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Kuasai seni memutar gambar DICOM dengan Aspose.Imaging .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan aplikasi praktis."
-"title": "Memutar Gambar DICOM Menggunakan Aspose.Imaging .NET&#58; Panduan Lengkap untuk Pengembang"
+"title": "Memutar Gambar DICOM Menggunakan Aspose.Imaging .NET: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/medical-imaging-dicom/rotate-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

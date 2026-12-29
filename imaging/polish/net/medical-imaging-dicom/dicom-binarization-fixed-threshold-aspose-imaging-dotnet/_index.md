@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak wykonać binaryzację obrazu DICOM ze stałym progiem przy użyciu Aspose.Imaging dla .NET. Ten przewodnik obejmuje wskazówki dotyczące konfiguracji, implementacji i optymalizacji."
-"title": "Binaryzacja DICOM w .NET przy użyciu Aspose.Imaging&#58; Przewodnik po stałych progach"
+"title": "Binaryzacja DICOM w .NET przy użyciu Aspose.Imaging: Przewodnik po stałych progach"
 "url": "/pl/net/medical-imaging-dicom/dicom-binarization-fixed-threshold-aspose-imaging-dotnet/"
 "weight": 1
 ---

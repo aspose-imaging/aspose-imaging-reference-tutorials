@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat gambar secara efisien menggunakan Aspose.Imaging untuk Java. Ikuti panduan langkah demi langkah ini untuk mengintegrasikan pemrosesan gambar ke dalam aplikasi Anda."
-"title": "Memuat Gambar di Java dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Memuat Gambar di Java dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/java/image-loading-saving/load-image-aspose-imaging-java-guide/"
 "weight": 1
 ---

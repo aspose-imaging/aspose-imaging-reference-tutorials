@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak optymalizować ustawienia pamięci podręcznej i tworzyć niestandardowe palety GIF-ów przy użyciu Aspose.Imaging dla .NET. Zwiększ wydajność i skutecznie dostosuj dane wyjściowe obrazu."
-"title": "Optymalizacja przetwarzania obrazu za pomocą Aspose.Imaging dla .NET&#58; Ustawienia pamięci podręcznej i niestandardowe palety GIF"
+"title": "Optymalizacja przetwarzania obrazu za pomocą Aspose.Imaging dla .NET: Ustawienia pamięci podręcznej i niestandardowe palety GIF"
 "url": "/pl/net/compression-optimization/aspose-imaging-net-optimize-cache-create-gifs/"
 "weight": 1
 ---

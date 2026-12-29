@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách tự động hóa các tác vụ xử lý hình ảnh trong Java bằng Aspose.Imaging. Khám phá các kỹ thuật để tải, lưu và áp dụng các tính năng nâng cao như công cụ Magic Wand và hiệu ứng lông vũ."
-"title": "Làm chủ xử lý hình ảnh trong Java với Aspose.Imaging&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Làm chủ xử lý hình ảnh trong Java với Aspose.Imaging: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/java/getting-started/master-image-processing-java-aspose-imaging-guide/"
 "weight": 1
 ---

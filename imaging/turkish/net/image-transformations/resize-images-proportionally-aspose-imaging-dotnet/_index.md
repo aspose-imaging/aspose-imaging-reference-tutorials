@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak görüntüleri orantılı olarak yeniden boyutlandırmayı öğrenin, görüntü kalitesini ve en boy oranını garantileyin. Sorunsuz uygulama için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Imaging ile .NET'te Orantılı Görüntü Yeniden Boyutlandırma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Imaging ile .NET'te Orantılı Görüntü Yeniden Boyutlandırma: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/image-transformations/resize-images-proportionally-aspose-imaging-dotnet/"
 "weight": 1
 ---

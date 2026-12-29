@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a converter imagens TIFF multiquadros para JPEG com eficiência usando Java e Aspose.Imaging. Este guia aborda configuração, iteração de quadros, configurações de resolução e salvamento de imagens."
-"title": "Guia Java&#58; converter quadros TIFF para JPEG com Aspose.Imaging"
+"title": "Guia Java: converter quadros TIFF para JPEG com Aspose.Imaging"
 "url": "/pt/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

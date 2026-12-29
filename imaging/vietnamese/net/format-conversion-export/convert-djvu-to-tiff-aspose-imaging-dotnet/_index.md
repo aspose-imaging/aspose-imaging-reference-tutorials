@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi tệp DjVu sang TIFF chất lượng cao bằng Aspose.Imaging cho .NET. Hướng dẫn từng bước này bao gồm tất cả các điều kiện tiên quyết cần thiết và thông tin chi tiết kỹ thuật."
-"title": "Chuyển đổi DjVu sang TIFF bằng Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi DjVu sang TIFF bằng Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-conversion-export/convert-djvu-to-tiff-aspose-imaging-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie DICOM-Bilder mit Aspose.Imaging für Java effizient laden, zuschneiden und als BMP speichern. Perfekt für medizinische Bildverarbeitungsanwendungen."
-"title": "Java DICOM zu BMP&#58; Laden, Zuschneiden und Speichern mit Aspose.Imaging"
+"title": "Java DICOM zu BMP: Laden, Zuschneiden und Speichern mit Aspose.Imaging"
 "url": "/de/java/medical-imaging-dicom/java-dicom-crop-save-bmp-aspose-imaging/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Page Rasterization with Aspose.Imaging in Java&#58; Vector Graphics Guide"
+title: "Master Page Rasterization with Aspose.Imaging in Java: Vector Graphics Guide"
 description: "Learn how to handle complex vector multipage images in Java using Aspose.Imaging. Gain precise control over each page's rasterization for high-quality image processing."
 date: "2025-06-04"
 weight: 1

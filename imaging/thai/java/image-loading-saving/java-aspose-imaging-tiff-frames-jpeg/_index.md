@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีการแปลงรูปภาพ TIFF หลายเฟรมเป็น JPEG อย่างมีประสิทธิภาพโดยใช้ Java และ Aspose.Imaging คู่มือนี้ครอบคลุมถึงการตั้งค่า การวนซ้ำของเฟรม การตั้งค่าความละเอียด และการบันทึกรูปภาพ"
-"title": "คู่มือ Java &#58; แปลง TIFF Frames เป็น JPEG ด้วย Aspose.Imaging"
+"title": "คู่มือ Java: แปลง TIFF Frames เป็น JPEG ด้วย Aspose.Imaging"
 "url": "/th/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

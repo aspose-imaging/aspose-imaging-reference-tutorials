@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java için Aspose.Imaging kullanarak görüntüleri nasıl eğikleştireceğinizi öğrenin. Bu kılavuz, eğik görüntüleri programatik olarak düzeltmek ve belge sunumunu geliştirmek için adım adım bir yaklaşım sağlar."
-"title": "Java'da Aspose.Imaging ile Görüntüleri Eğrilikten Kurtarın&#58; Adım Adım Kılavuz"
+"title": "Java'da Aspose.Imaging ile Görüntüleri Eğrilikten Kurtarın: Adım Adım Kılavuz"
 "url": "/tr/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

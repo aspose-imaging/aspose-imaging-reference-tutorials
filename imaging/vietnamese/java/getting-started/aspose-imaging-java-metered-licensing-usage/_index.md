@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách thiết lập và giám sát cấp phép theo định mức trong Aspose.Imaging cho Java, đảm bảo xử lý hình ảnh tiết kiệm chi phí. Hoàn hảo để tối ưu hóa việc sử dụng API."
-"title": "Aspose.Imaging Java&#58; Triển khai cấp phép theo lưu lượng để sử dụng API hiệu quả"
+"title": "Aspose.Imaging Java: Triển khai cấp phép theo lưu lượng để sử dụng API hiệu quả"
 "url": "/vi/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

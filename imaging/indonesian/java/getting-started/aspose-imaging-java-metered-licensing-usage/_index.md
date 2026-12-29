@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menyiapkan dan memantau lisensi terukur di Aspose.Imaging untuk Java, yang memastikan pemrosesan gambar yang hemat biaya. Sempurna untuk mengoptimalkan penggunaan API."
-"title": "Aspose.Imaging Java&#58; Menerapkan Lisensi Terukur untuk Penggunaan API yang Efisien"
+"title": "Aspose.Imaging Java: Menerapkan Lisensi Terukur untuk Penggunaan API yang Efisien"
 "url": "/id/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

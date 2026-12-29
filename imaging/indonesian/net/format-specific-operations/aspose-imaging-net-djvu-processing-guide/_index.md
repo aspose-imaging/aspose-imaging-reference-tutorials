@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menggunakan Aspose.Imaging dengan .NET untuk pemrosesan gambar DjVu yang efisien. Panduan ini mencakup pemuatan, pemeriksaan, dan pengeksporan gambar DjVu dalam C#."
-"title": "Master Aspose.Imaging .NET untuk Pemrosesan Gambar DjVu&#58; Panduan Lengkap"
+"title": "Master Aspose.Imaging .NET untuk Pemrosesan Gambar DjVu: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/aspose-imaging-net-djvu-processing-guide/"
 "weight": 1
 ---

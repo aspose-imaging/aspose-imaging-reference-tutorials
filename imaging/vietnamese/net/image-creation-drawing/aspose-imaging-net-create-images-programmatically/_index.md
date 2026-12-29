@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách tạo hình ảnh tuyệt đẹp theo chương trình bằng Aspose.Imaging cho .NET. Làm chủ việc tạo hình ảnh, vẽ hình dạng và áp dụng hiệu ứng với hướng dẫn toàn diện này."
-"title": "Aspose.Imaging .NET&#58; Tạo và chỉnh sửa hình ảnh theo chương trình trong C#"
+"title": "Aspose.Imaging .NET: Tạo và chỉnh sửa hình ảnh theo chương trình trong C#"
 "url": "/vi/net/image-creation-drawing/aspose-imaging-net-create-images-programmatically/"
 "weight": 1
 ---

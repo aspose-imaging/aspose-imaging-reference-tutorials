@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan konvertálhatsz hatékonyan SVG fájlokat PDF-be az Aspose.Imaging for Java segítségével. Kezeld a betűtípusokat, optimalizáld a teljesítményt, és valós helyzetekben implementáld."
-"title": "Aspose.Imaging Java&#58; SVG konvertálása PDF-be betűtípus-kezeléssel"
+"title": "Aspose.Imaging Java: SVG konvertálása PDF-be betűtípus-kezeléssel"
 "url": "/hu/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

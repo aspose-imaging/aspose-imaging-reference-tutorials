@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da görüntü işleme görevlerini otomatikleştirmeyi öğrenin. Sihirli Değnek aracı ve tüy efektleri gibi gelişmiş özellikleri yükleme, kaydetme ve uygulama tekniklerini keşfedin."
-"title": "Aspose.Imaging ile Java'da Görüntü İşlemede Ustalaşın&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Aspose.Imaging ile Java'da Görüntü İşlemede Ustalaşın: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/java/getting-started/master-image-processing-java-aspose-imaging-guide/"
 "weight": 1
 ---

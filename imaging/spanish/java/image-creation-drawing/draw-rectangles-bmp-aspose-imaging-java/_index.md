@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a dibujar rectángulos en archivos BMP con Aspose.Imaging para Java. Este tutorial abarca la configuración, las técnicas de dibujo y aplicaciones prácticas para desarrolladores."
-"title": "Dibujar rectángulos en BMP con Aspose.Imaging para Java&#58; una guía completa"
+"title": "Dibujar rectángulos en BMP con Aspose.Imaging para Java: una guía completa"
 "url": "/es/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

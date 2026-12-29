@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak görüntüleri verimli bir şekilde nasıl yükleyeceğinizi ve kaydedeceğinizi öğrenin. Bu kapsamlı kılavuzla görüntü işleme becerilerinizi geliştirin."
-"title": "Aspose.Imaging for Java&#58; Resimleri Yükleme ve Kaydetme Eğitimi"
+"title": "Aspose.Imaging for Java: Resimleri Yükleme ve Kaydetme Eğitimi"
 "url": "/tr/java/image-loading-saving/load-save-images-aspose-imaging-java/"
 "weight": 1
 ---

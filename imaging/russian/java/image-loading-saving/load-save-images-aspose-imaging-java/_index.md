@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно загружать и сохранять изображения с помощью Aspose.Imaging для Java. Улучшите свои навыки обработки изображений с помощью этого всеобъемлющего руководства."
-"title": "Aspose.Imaging для Java&#58; Учебное пособие по загрузке и сохранению изображений"
+"title": "Aspose.Imaging для Java: Учебное пособие по загрузке и сохранению изображений"
 "url": "/ru/java/image-loading-saving/load-save-images-aspose-imaging-java/"
 "weight": 1
 ---

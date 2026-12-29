@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a crear y dibujar imágenes BMP con Aspose.Imaging en .NET. Esta guía abarca la configuración, las técnicas de dibujo y la optimización para desarrolladores."
-"title": "Cree y dibuje imágenes BMP con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Cree y dibuje imágenes BMP con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/image-creation-drawing/create-draw-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

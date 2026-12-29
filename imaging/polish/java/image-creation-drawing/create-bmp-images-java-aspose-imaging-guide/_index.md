@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Opanuj tworzenie obrazów BMP w Javie przy użyciu Aspose.Imaging. Ten przewodnik obejmuje zarządzanie plikami tymczasowymi, obsługę strumieni i konfigurację obrazu w celu wydajnego przetwarzania."
-"title": "Tworzenie obrazów BMP w Javie za pomocą Aspose.Imaging&#58; Przewodnik krok po kroku"
+"title": "Tworzenie obrazów BMP w Javie za pomocą Aspose.Imaging: Przewodnik krok po kroku"
 "url": "/pl/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/"
 "weight": 1
 ---

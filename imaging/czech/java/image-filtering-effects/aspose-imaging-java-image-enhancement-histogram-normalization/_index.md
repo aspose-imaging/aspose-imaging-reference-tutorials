@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak zlepšit kvalitu obrazu pomocí Aspose.Imaging v Javě normalizací histogramů. Efektivně zvyšte kontrast a jas vašich obrázků."
-"title": "Aspose.Imaging Java&#58; Vylepšení obrázků pomocí normalizace histogramu"
+"title": "Aspose.Imaging Java: Vylepšení obrázků pomocí normalizace histogramu"
 "url": "/cs/java/image-filtering-effects/aspose-imaging-java-image-enhancement-histogram-normalization/"
 "weight": 1
 ---

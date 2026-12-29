@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u DNG-bestanden naar JPEG converteert met Aspose.Imaging voor .NET. Deze tutorial behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Converteer DNG naar JPEG met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "Converteer DNG naar JPEG met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/format-conversion-export/convert-dng-to-jpeg-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar y binarizar imágenes PNG con Aspose.Imaging para .NET. Mejore las capacidades de procesamiento de imágenes de su aplicación."
-"title": "Domine el procesamiento de imágenes&#58; cargue y binarice imágenes PNG con Aspose.Imaging para .NET"
+"title": "Domine el procesamiento de imágenes: cargue y binarice imágenes PNG con Aspose.Imaging para .NET"
 "url": "/es/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

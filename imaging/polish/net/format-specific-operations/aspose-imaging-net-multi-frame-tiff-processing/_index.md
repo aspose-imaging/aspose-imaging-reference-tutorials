@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie zarządzać wieloklatkowymi obrazami TIFF przy użyciu Aspose.Imaging dla .NET. Ten przewodnik obejmuje instalację, ładowanie, przetwarzanie i zapisywanie klatek pojedynczo."
-"title": "Opanuj przetwarzanie wieloklatkowe TIFF za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj przetwarzanie wieloklatkowe TIFF za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/format-specific-operations/aspose-imaging-net-multi-frame-tiff-processing/"
 "weight": 1
 ---

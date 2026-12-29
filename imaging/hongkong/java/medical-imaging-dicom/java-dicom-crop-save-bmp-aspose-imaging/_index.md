@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging for Java 有效地載入、裁切和儲存 DICOM 映像為 BMP 格式。非常適合醫學影像處理應用。"
-"title": "使用 Aspose.Imaging 將 Java DICOM 轉換為 BMP&#58; 載入、裁剪和儲存"
+"title": "使用 Aspose.Imaging 將 Java DICOM 轉換為 BMP: 載入、裁剪和儲存"
 "url": "/zh-hant/java/medical-imaging-dicom/java-dicom-crop-save-bmp-aspose-imaging/"
 "weight": 1
 ---

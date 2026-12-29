@@ -1,5 +1,5 @@
 ---
-title: "Enhance Images&#58; Convolution & Deconvolution with Aspose.Imaging for Java"
+title: "Enhance Images: Convolution & Deconvolution with Aspose.Imaging for Java"
 description: "Learn to apply convolution and deconvolution filters using Aspose.Imaging for Java. Enhance image quality, automate workflows, and explore practical applications."
 date: "2025-06-04"
 weight: 1

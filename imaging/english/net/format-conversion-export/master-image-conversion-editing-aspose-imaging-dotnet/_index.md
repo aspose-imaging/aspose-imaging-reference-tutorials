@@ -1,5 +1,5 @@
 ---
-title: "Master Image Conversion & Editing with Aspose.Imaging for .NET&#58; JPEG to TGA and Metadata Editing"
+title: "Master Image Conversion & Editing with Aspose.Imaging for .NET: JPEG to TGA and Metadata Editing"
 description: "Learn how to convert JPEG/PNG images to TGA format and edit metadata using Aspose.Imaging for .NET. Streamline your workflow with these efficient image processing techniques."
 date: "2025-06-03"
 weight: 1

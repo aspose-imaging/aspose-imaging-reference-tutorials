@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à convertir efficacement des images TIFF multi-images en JPEG avec Java et Aspose.Imaging. Ce guide couvre la configuration, l'itération des images, les paramètres de résolution et l'enregistrement des images."
-"title": "Guide Java &#58; Conversion d'images TIFF en JPEG avec Aspose.Imaging"
+"title": "Guide Java: Conversion d'images TIFF en JPEG avec Aspose.Imaging"
 "url": "/fr/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

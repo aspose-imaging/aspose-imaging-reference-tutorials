@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menyematkan gambar mini ke dalam data EXIF file JPEG menggunakan Aspose.Imaging untuk .NET. Tingkatkan pengelolaan metadata gambar dengan panduan lengkap ini."
-"title": "Menambahkan Thumbnail ke EXIF dalam JPEG Menggunakan Aspose.Imaging .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Thumbnail ke EXIF dalam JPEG Menggunakan Aspose.Imaging .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/metadata-exif-operations/aspose-imaging-net-add-thumbnail-exif-jpeg/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách tải và nén ảnh TIFF hiệu quả bằng Aspose.Imaging cho .NET. Nâng cao chất lượng ảnh trong khi giảm kích thước tệp bằng Adobe Deflate compression."
-"title": "Tải và nén ảnh TIFF hiệu quả với Aspose.Imaging .NET&#58; Hướng dẫn từng bước"
+"title": "Tải và nén ảnh TIFF hiệu quả với Aspose.Imaging .NET: Hướng dẫn từng bước"
 "url": "/vi/net/compression-optimization/load-compress-tiff-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

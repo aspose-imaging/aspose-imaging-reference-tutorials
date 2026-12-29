@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menggambar dan memanipulasi bentuk di Java menggunakan pustaka Aspose.Imaging yang canggih. Panduan ini mencakup konfigurasi bitmap, inisialisasi grafis, dan teknik menggambar bentuk."
-"title": "Manipulasi Gambar Java&#58; Menggambar Bentuk dengan Aspose.Imaging"
+"title": "Manipulasi Gambar Java: Menggambar Bentuk dengan Aspose.Imaging"
 "url": "/id/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

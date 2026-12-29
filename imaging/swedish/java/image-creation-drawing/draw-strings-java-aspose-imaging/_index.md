@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du ritar strängar med olika justeringar med Aspose.Imaging för Java. Förbättra din apps visuella effekter genom att bemästra vänster-, centrerad- och högerjustering av text."
-"title": "Bemästra textjustering i Java med Aspose.Imaging &#5; Rita strängar enkelt"
+"title": "Bemästra textjustering i Java med Aspose.Imaging: Rita strängar enkelt"
 "url": "/sv/java/image-creation-drawing/draw-strings-java-aspose-imaging/"
 "weight": 1
 ---

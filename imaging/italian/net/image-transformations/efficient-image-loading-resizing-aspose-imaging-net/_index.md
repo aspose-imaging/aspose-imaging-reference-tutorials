@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Padroneggia il caricamento e il ridimensionamento efficiente delle immagini utilizzando Aspose.Imaging per .NET. Questa guida illustra best practice, esempi di codice e suggerimenti sulle prestazioni per migliorare le capacità di elaborazione delle immagini della tua applicazione."
-"title": "Caricamento e ridimensionamento efficienti delle immagini con Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Caricamento e ridimensionamento efficienti delle immagini con Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/image-transformations/efficient-image-loading-resizing-aspose-imaging-net/"
 "weight": 1
 ---

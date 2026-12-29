@@ -1,5 +1,5 @@
 ---
-title: "Master Java Image Processing&#58; Modify EXIF Data with Aspose.Imaging"
+title: "Master Java Image Processing: Modify EXIF Data with Aspose.Imaging"
 description: "Learn how to efficiently manage and modify JPEG image metadata using Aspose.Imaging for Java. Master techniques for updating EXIF data in your digital assets."
 date: "2025-06-04"
 weight: 1

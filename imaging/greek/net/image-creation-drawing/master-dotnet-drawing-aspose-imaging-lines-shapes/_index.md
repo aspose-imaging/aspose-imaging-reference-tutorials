@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Μάθετε πώς να σχεδιάζετε γραμμές, σχήματα και να τα αποθηκεύετε ως PDF χρησιμοποιώντας το Aspose.Imaging για .NET. Βελτιώστε τις εφαρμογές γραφικών σας με ακριβείς τεχνικές σχεδίασης."
-"title": "Μάθετε να σχεδιάζετε γραμμές και σχήματα σε .NET με το Aspose.Imaging&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Μάθετε να σχεδιάζετε γραμμές και σχήματα σε .NET με το Aspose.Imaging: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/net/image-creation-drawing/master-dotnet-drawing-aspose-imaging-lines-shapes/"
 "weight": 1
 ---

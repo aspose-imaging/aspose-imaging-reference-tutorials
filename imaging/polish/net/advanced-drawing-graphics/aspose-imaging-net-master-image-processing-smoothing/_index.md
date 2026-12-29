@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie ładować różne formaty obrazów i stosować techniki wygładzania za pomocą Aspose.Imaging dla .NET. Udoskonal swój obieg pracy graficznej dzięki naszemu kompleksowemu przewodnikowi."
-"title": "Opanuj przetwarzanie obrazów w .NET&#58; Aspose.Imaging Tutorial do ładowania i wygładzania obrazów"
+"title": "Opanuj przetwarzanie obrazów w .NET: Aspose.Imaging Tutorial do ładowania i wygładzania obrazów"
 "url": "/pl/net/advanced-drawing-graphics/aspose-imaging-net-master-image-processing-smoothing/"
 "weight": 1
 ---

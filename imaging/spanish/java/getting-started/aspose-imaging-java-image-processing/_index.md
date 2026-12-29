@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar y procesar imágenes raster de forma eficiente con Aspose.Imaging para Java. Descubra técnicas como el tramado Floyd-Steinberg para mejorar la calidad de la imagen."
-"title": "Domine el procesamiento de imágenes en Java con Aspose.Imaging&#58; técnicas de carga y tramado"
+"title": "Domine el procesamiento de imágenes en Java con Aspose.Imaging: técnicas de carga y tramado"
 "url": "/es/java/getting-started/aspose-imaging-java-image-processing/"
 "weight": 1
 ---

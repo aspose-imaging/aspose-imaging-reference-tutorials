@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara mengonversi file SVG ke PDF secara efisien menggunakan Aspose.Imaging untuk Java. Tangani font, optimalkan kinerja, dan terapkan dalam skenario dunia nyata."
-"title": "Aspose.Imaging Java&#58; Mengonversi SVG ke PDF dengan Penanganan Font"
+"title": "Aspose.Imaging Java: Mengonversi SVG ke PDF dengan Penanganan Font"
 "url": "/id/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

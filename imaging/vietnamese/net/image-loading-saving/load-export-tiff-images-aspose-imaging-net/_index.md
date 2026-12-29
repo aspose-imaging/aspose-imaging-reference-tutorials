@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Làm chủ việc tải và xuất hình ảnh TIFF bằng Aspose.Imaging cho .NET. Tìm hiểu cách quản lý thuộc tính hình ảnh, chuyển đổi sang PDF và tối ưu hóa cài đặt độ phân giải trong ứng dụng .NET của bạn."
-"title": "Cách tải và xuất hình ảnh TIFF bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tải và xuất hình ảnh TIFF bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-loading-saving/load-export-tiff-images-aspose-imaging-net/"
 "weight": 1
 ---

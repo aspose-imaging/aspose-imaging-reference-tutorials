@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Làm chủ việc che hình ảnh thủ công và xuất PNG trong suốt với Aspose.Imaging trong Java. Học cách tạo đường dẫn đồ họa tùy chỉnh và áp dụng phân đoạn chính xác để có kết quả chuyên nghiệp."
-"title": "Hướng dẫn sử dụng Aspose.Imaging for Java&#58; Masking thủ công nâng cao & Xuất PNG"
+"title": "Hướng dẫn sử dụng Aspose.Imaging for Java: Masking thủ công nâng cao & Xuất PNG"
 "url": "/vi/java/image-masking-transparency/aspose-imaging-java-manual-masking-png-export/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come disegnare ellissi sulle immagini usando Aspose.Imaging per .NET. Questa guida passo passo illustra l'installazione, l'implementazione del codice e le applicazioni pratiche."
-"title": "Come disegnare ellissi sulle immagini usando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Come disegnare ellissi sulle immagini usando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/image-creation-drawing/draw-ellipses-aspose-imaging-net/"
 "weight": 1
 ---

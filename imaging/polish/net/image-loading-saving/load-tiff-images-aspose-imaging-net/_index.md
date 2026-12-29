@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak ładować i zarządzać obrazami TIFF o wysokiej rozdzielczości przy użyciu Aspose.Imaging dla .NET. Ten przewodnik zawiera instrukcje krok po kroku, praktyczne zastosowania i wskazówki dotyczące optymalizacji wydajności."
-"title": "Efektywne ładowanie obrazów TIFF za pomocą Aspose.Imaging dla .NET&#58; Przewodnik krok po kroku"
+"title": "Efektywne ładowanie obrazów TIFF za pomocą Aspose.Imaging dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/image-loading-saving/load-tiff-images-aspose-imaging-net/"
 "weight": 1
 ---

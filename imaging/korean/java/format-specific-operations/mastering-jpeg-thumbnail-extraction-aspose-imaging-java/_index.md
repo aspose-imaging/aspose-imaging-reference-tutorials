@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 JPEG 썸네일을 추출하고 저장하는 방법을 알아보세요. 이 단계별 가이드에서는 이미지 로딩, EXIF 데이터 접근, BMP 파일의 효율적인 저장 방법을 다룹니다."
-"title": "Aspose.Imaging for Java를 사용하여 JPEG 썸네일 추출하기&#58; 단계별 가이드"
+"title": "Aspose.Imaging for Java를 사용하여 JPEG 썸네일 추출하기: 단계별 가이드"
 "url": "/ko/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/"
 "weight": 1
 ---

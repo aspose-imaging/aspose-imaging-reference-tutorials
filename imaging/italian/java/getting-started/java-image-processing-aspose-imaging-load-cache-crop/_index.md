@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Impara a padroneggiare l'elaborazione delle immagini in Java utilizzando Aspose.Imaging. Questa guida illustra come caricare immagini in oggetti RasterImage, ottimizzare le prestazioni tramite la memorizzazione nella cache e ritagliare sezioni in modo efficiente."
-"title": "Elaborazione delle immagini Java con Aspose.Imaging&#58; caricamento, memorizzazione nella cache e ritaglio"
+"title": "Elaborazione delle immagini Java con Aspose.Imaging: caricamento, memorizzazione nella cache e ritaglio"
 "url": "/it/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

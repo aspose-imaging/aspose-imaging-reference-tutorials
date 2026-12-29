@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je beeldmanipulatie in Java onder de knie krijgt met Aspose.Imaging. Deze handleiding behandelt het laden, opslaan van afbeeldingen en meer voor ontwikkelaars."
-"title": "Efficiënte beeldmanipulatie in Java met Aspose.Imaging&#58; een complete gids"
+"title": "Efficiënte beeldmanipulatie in Java met Aspose.Imaging: een complete gids"
 "url": "/nl/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/"
 "weight": 1
 ---

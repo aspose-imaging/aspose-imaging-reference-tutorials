@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีการโหลด กรอง และบันทึกภาพอย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ Java พัฒนาทักษะการประมวลผลภาพของคุณวันนี้"
-"title": "การประมวลผลภาพอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging&#58; โหลด กรอง บันทึก"
+"title": "การประมวลผลภาพอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Imaging: โหลด กรอง บันทึก"
 "url": "/th/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

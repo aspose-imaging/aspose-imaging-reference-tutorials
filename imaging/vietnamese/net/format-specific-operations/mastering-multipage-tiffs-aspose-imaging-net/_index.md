@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tạo tệp TIFF nhiều trang hiệu quả bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm tải hình ảnh, tối ưu hóa hiệu suất và các ứng dụng thực tế."
-"title": "Làm chủ việc tạo TIFF nhiều trang với Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc tạo TIFF nhiều trang với Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/mastering-multipage-tiffs-aspose-imaging-net/"
 "weight": 1
 ---

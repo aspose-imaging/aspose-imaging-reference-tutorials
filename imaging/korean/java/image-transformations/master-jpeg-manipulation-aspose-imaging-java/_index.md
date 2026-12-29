@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 JPEG 이미지를 생성, 조작 및 저장하는 방법을 알아보세요. 이 자세한 튜토리얼을 통해 EXIF 데이터 편집 및 썸네일 추가 방법을 익혀보세요."
-"title": "Aspose.Imaging for Java를 사용하여 JPEG를 조작하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Imaging for Java를 사용하여 JPEG를 조작하는 방법: 완벽한 가이드"
 "url": "/ko/java/image-transformations/master-jpeg-manipulation-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak obsługiwać złożone obrazy wektorowe wielostronicowe w Javie za pomocą Aspose.Imaging. Uzyskaj precyzyjną kontrolę nad rasteryzacją każdej strony, aby uzyskać wysokiej jakości przetwarzanie obrazu."
-"title": "Rasteryzacja strony głównej z Aspose.Imaging w Java&#58; Przewodnik po grafice wektorowej"
+"title": "Rasteryzacja strony głównej z Aspose.Imaging w Java: Przewodnik po grafice wektorowej"
 "url": "/pl/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/"
 "weight": 1
 ---

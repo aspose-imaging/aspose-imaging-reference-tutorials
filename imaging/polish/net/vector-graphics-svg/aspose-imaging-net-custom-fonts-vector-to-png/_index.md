@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Opanuj Aspose.Imaging dla .NET, ucząc się, jak używać niestandardowych czcionek i konwertować grafikę wektorową, taką jak SVG, na PNG z spójnym renderowaniem. Idealne dla programistów .NET."
-"title": "Aspose.Imaging .NET&#58; Konwertuj grafikę wektorową do PNG za pomocą niestandardowych czcionek"
+"title": "Aspose.Imaging .NET: Konwertuj grafikę wektorową do PNG za pomocą niestandardowych czcionek"
 "url": "/pl/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

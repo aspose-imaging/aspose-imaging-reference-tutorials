@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Μάθετε πώς να χρησιμοποιείτε αποτελεσματικά το Aspose.Imaging για Java για τη φόρτωση, τροποποίηση και αποθήκευση εικόνων. Βελτιώστε τις εφαρμογές Java σας με προηγμένες δυνατότητες επεξεργασίας εικόνας."
-"title": "Εξοικείωση με τον χειρισμό εικόνων σε Java με το Aspose.Imaging&#58; Ένας λεπτομερής οδηγός"
+"title": "Εξοικείωση με τον χειρισμό εικόνων σε Java με το Aspose.Imaging: Ένας λεπτομερής οδηγός"
 "url": "/el/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

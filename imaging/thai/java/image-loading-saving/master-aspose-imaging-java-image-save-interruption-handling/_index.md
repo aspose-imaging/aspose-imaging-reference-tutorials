@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้การบันทึกภาพโดยใช้ Aspose.Imaging Java ซึ่งใช้การจัดการการขัดจังหวะที่มีประสิทธิภาพเพื่อการทำงานที่ราบรื่น เหมาะสำหรับนักพัฒนาที่กำลังมองหาโซลูชันการประมวลผลภาพที่มีประสิทธิภาพ"
-"title": "Aspose.Imaging Java&#58; บันทึกภาพด้วยการจัดการการขัดจังหวะ"
+"title": "Aspose.Imaging Java: บันทึกภาพด้วยการจัดการการขัดจังหวะ"
 "url": "/th/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

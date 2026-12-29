@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan tölthetsz be hatékonyan képeket az Aspose.Imaging for Java használatával. Ez az oktatóanyag a beállítást, az erőforrás-kezelést és a bevált gyakorlatokat ismerteti."
-"title": "Képek betöltése lemezről az Aspose.Imaging segítségével Java-hoz&#58; Teljes körű útmutató"
+"title": "Képek betöltése lemezről az Aspose.Imaging segítségével Java-hoz: Teljes körű útmutató"
 "url": "/hu/java/image-loading-saving/load-image-disk-aspose-imaging-java/"
 "weight": 1
 ---

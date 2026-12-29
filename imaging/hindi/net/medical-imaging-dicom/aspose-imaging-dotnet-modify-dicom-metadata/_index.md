@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET के साथ DICOM मेटाडेटा को लोड, संशोधित और सहेजना सीखें। आज ही अपने मेडिकल इमेजिंग वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": "Aspose.Imaging for .NET&#58; DICOM मेटाडेटा को कुशलतापूर्वक कैसे संशोधित करें"
+"title": "Aspose.Imaging for .NET: DICOM मेटाडेटा को कुशलतापूर्वक कैसे संशोधित करें"
 "url": "/hi/net/medical-imaging-dicom/aspose-imaging-dotnet-modify-dicom-metadata/"
 "weight": 1
 ---

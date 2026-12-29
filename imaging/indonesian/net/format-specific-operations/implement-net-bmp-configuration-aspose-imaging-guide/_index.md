@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Kuasai konfigurasi gambar BMP dalam .NET menggunakan Aspose.Imaging. Pelajari cara mengatur kedalaman warna, mengoptimalkan kinerja, dan menerapkan aplikasi praktis."
-"title": "Mengonfigurasi Gambar BMP di .NET dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Mengonfigurasi Gambar BMP di .NET dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/implement-net-bmp-configuration-aspose-imaging-guide/"
 "weight": 1
 ---

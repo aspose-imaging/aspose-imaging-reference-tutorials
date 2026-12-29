@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menguasai pemrosesan gambar Java menggunakan Aspose.Imaging. Panduan ini mencakup pemuatan, penyimpanan sementara, penyesuaian gamma, dan penyimpanan gambar secara efisien."
-"title": "Pemrosesan Gambar Java dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Pemrosesan Gambar Java dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/java/getting-started/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

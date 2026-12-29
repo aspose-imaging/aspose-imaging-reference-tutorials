@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je beeldmanipulatie in Java onder de knie krijgt met Aspose.Imaging. Deze handleiding behandelt het laden van afbeeldingen, het maken van grafieken en het meten van tekstgroottes."
-"title": "Java-afbeeldingmanipulatie met Aspose.Imaging&#58; een complete gids voor ontwikkelaars"
+"title": "Java-afbeeldingmanipulatie met Aspose.Imaging: een complete gids voor ontwikkelaars"
 "url": "/nl/java/image-transformations/master-java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

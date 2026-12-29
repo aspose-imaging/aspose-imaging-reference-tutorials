@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Imaging for .NET&#58; Image Loading and Binarization Techniques"
+title: "Mastering Aspose.Imaging for .NET: Image Loading and Binarization Techniques"
 description: "Learn how to efficiently load, cache, and binarize images using Otsu threshold with Aspose.Imaging for .NET. Enhance your image processing skills today."
 date: "2025-06-02"
 weight: 1

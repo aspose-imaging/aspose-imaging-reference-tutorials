@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Làm chủ xử lý hình ảnh trong Java với Aspose.Imaging. Tìm hiểu cách tải, nhị phân hóa và lưu hình ảnh PNG hiệu quả. Hoàn hảo cho các nhà phát triển cải tiến ứng dụng."
-"title": "Aspose.Imaging Java&#58; Tải và nhị phân hóa hình ảnh PNG cho nhà phát triển"
+"title": "Aspose.Imaging Java: Tải và nhị phân hóa hình ảnh PNG cho nhà phát triển"
 "url": "/vi/java/image-creation-drawing/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

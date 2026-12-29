@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je strings met verschillende uitlijningen tekent met Aspose.Imaging voor Java. Verbeter de visuele weergave van je app door tekst links, gecentreerd en rechts uit te lijnen."
-"title": "Beheers tekstuitlijning in Java met Aspose.Imaging&#58; teken eenvoudig snaren"
+"title": "Beheers tekstuitlijning in Java met Aspose.Imaging: teken eenvoudig snaren"
 "url": "/nl/java/image-creation-drawing/draw-strings-java-aspose-imaging/"
 "weight": 1
 ---

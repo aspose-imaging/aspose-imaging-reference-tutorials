@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Освойте искусство вращения изображений DICOM с помощью Aspose.Imaging .NET. Это руководство содержит пошаговые инструкции и практические приложения."
-"title": "Поворот изображений DICOM с помощью Aspose.Imaging .NET&#58; Подробное руководство для разработчиков"
+"title": "Поворот изображений DICOM с помощью Aspose.Imaging .NET: Подробное руководство для разработчиков"
 "url": "/ru/net/medical-imaging-dicom/rotate-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

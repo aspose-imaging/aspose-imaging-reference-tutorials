@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Μάθετε πώς να αποθηκεύετε αποτελεσματικά εικόνες TIFF πολλαπλών καρέ ως μεμονωμένα αρχεία PNG χρησιμοποιώντας το Aspose.Imaging για .NET. Αυτός ο οδηγός καλύπτει τα πάντα, από την εγκατάσταση έως την υλοποίηση."
-"title": "Αποθήκευση πλαισίων TIFF ως PNG σε .NET χρησιμοποιώντας το Aspose.Imaging&#58; Οδηγός βήμα προς βήμα"
+"title": "Αποθήκευση πλαισίων TIFF ως PNG σε .NET χρησιμοποιώντας το Aspose.Imaging: Οδηγός βήμα προς βήμα"
 "url": "/el/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

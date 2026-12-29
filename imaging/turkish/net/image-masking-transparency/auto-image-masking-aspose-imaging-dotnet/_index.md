@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging kullanarak .NET uygulamalarınızda görüntü maskelemeyi nasıl otomatikleştireceğinizi öğrenin. Görüntü işleme görevlerini basitleştirmek ve geliştirmek için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Imaging for .NET ile Otomatik Görüntü Maskeleme&#58; Sorunsuz Entegrasyona Adım Adım Kılavuz"
+"title": "Aspose.Imaging for .NET ile Otomatik Görüntü Maskeleme: Sorunsuz Entegrasyona Adım Adım Kılavuz"
 "url": "/tr/net/image-masking-transparency/auto-image-masking-aspose-imaging-dotnet/"
 "weight": 1
 ---

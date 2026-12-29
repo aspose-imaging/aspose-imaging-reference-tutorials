@@ -1,5 +1,5 @@
 ---
-title: "How to Draw Ellipses in Java Using Aspose.Imaging&#58; Dotted & Continuous Outlines"
+title: "How to Draw Ellipses in Java Using Aspose.Imaging: Dotted & Continuous Outlines"
 description: "Master drawing ellipses with dotted and continuous outlines in Java using Aspose.Imaging. This guide covers setup, implementation, and practical applications for developers."
 date: "2025-06-04"
 weight: 1

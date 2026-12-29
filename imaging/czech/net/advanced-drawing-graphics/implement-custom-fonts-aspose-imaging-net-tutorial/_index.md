@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak vylepšit své .NET aplikace implementací vlastních písem do obrázků pomocí Aspose.Imaging. Tato příručka se zabývá nastavením, konfigurací a praktickými aplikacemi."
-"title": "Implementace vlastních písem v obrázcích pomocí Aspose.Imaging .NET&#58; Komplexní průvodce"
+"title": "Implementace vlastních písem v obrázcích pomocí Aspose.Imaging .NET: Komplexní průvodce"
 "url": "/cs/net/advanced-drawing-graphics/implement-custom-fonts-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

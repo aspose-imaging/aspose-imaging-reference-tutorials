@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Kuasai pemrosesan gambar di Java dengan Aspose.Imaging. Pelajari cara memuat, mengombinasikan, dan menyimpan gambar PNG secara efisien. Sempurna untuk pengembang yang menyempurnakan aplikasi."
-"title": "Aspose.Imaging Java&#58; Memuat dan Membinerisasi Gambar PNG untuk Pengembang"
+"title": "Aspose.Imaging Java: Memuat dan Membinerisasi Gambar PNG untuk Pengembang"
 "url": "/id/java/image-creation-drawing/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

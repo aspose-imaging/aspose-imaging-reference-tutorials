@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java के साथ ब्रैडली थ्रेशोल्ड एल्गोरिदम का उपयोग करके इमेज बाइनरीज़ेशन को लागू करना सीखें। अपनी इमेज प्रोसेसिंग स्किल्स को बेहतर बनाएँ।"
-"title": "जावा के लिए Aspose.Imaging के साथ ब्रैडली थ्रेशोल्ड बिनराइजेशन&#58; चरण-दर-चरण गाइड"
+"title": "जावा के लिए Aspose.Imaging के साथ ब्रैडली थ्रेशोल्ड बिनराइजेशन: चरण-दर-चरण गाइड"
 "url": "/hi/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/"
 "weight": 1
 ---

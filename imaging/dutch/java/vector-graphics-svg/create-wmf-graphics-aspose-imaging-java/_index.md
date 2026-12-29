@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je WMF-afbeeldingen in Java kunt genereren en bewerken met Aspose.Imaging. Deze handleiding behandelt het tekenen van vormen, het integreren van afbeeldingen en het opslaan van bestanden."
-"title": "Maak WMF-afbeeldingen in Java met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Maak WMF-afbeeldingen in Java met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/"
 "weight": 1
 ---

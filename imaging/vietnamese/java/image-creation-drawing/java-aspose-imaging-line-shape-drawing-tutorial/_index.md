@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách vẽ đường và hình dạng trong Java bằng Aspose.Imaging. Hướng dẫn này bao gồm thiết lập, kỹ thuật vẽ và xuất đồ họa dưới dạng PDF."
-"title": "Vẽ đường thẳng và hình dạng Java với Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Vẽ đường thẳng và hình dạng Java với Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/java/image-creation-drawing/java-aspose-imaging-line-shape-drawing-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "掌握 Aspose.Imaging for .NET，学习如何使用自定义字体以及如何将矢量图形（如 SVG）转换为 PNG 并保持渲染一致性。非常适合 .NET 开发人员。"
-"title": "Aspose.Imaging .NET&#58; 使用自定义字体将矢量图形转换为 PNG"
+"title": "Aspose.Imaging .NET: 使用自定义字体将矢量图形转换为 PNG"
 "url": "/zh/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

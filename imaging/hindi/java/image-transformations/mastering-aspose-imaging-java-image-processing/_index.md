@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging का उपयोग करके जावा में छवियों को प्रोसेस करना सीखें। यह गाइड लोडिंग, फ़ॉर्मेट की पहचान, रास्टराइज़ेशन विकल्प सेट करना और टेक्स्ट रेंडरिंग को कवर करता है।"
-"title": "Aspose.Imaging जावा ट्यूटोरियल&#58; मास्टर इमेज प्रोसेसिंग और प्रारूप पहचान"
+"title": "Aspose.Imaging जावा ट्यूटोरियल: मास्टर इमेज प्रोसेसिंग और प्रारूप पहचान"
 "url": "/hi/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

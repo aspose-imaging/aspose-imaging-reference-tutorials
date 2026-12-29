@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat gambar dan mengambil metadata menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup penyiapan, pemuatan, dan pengambilan tanggal modifikasi."
-"title": "Menguasai Pemrosesan Gambar di .NET dengan Aspose.Imaging&#58; Memuat Gambar & Mengambil Metadata"
+"title": "Menguasai Pemrosesan Gambar di .NET dengan Aspose.Imaging: Memuat Gambar & Mengambil Metadata"
 "url": "/id/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

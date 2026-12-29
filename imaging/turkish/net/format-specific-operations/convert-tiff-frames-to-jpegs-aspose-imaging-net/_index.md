@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "TIFF karelerini Aspose.Imaging for .NET kullanarak JPEG'e nasıl verimli bir şekilde dönüştüreceğinizi öğrenin. Bu kılavuz, optimize edilmiş ayarlarla yükleme, yineleme ve kaydetmeyi kapsar."
-"title": "Aspose.Imaging .NET&#58;i Kullanarak TIFF Karelerini JPEG'lere Dönüştürme Tam Bir Kılavuz"
+"title": "Aspose.Imaging .NET:i Kullanarak TIFF Karelerini JPEG'lere Dönüştürme Tam Bir Kılavuz"
 "url": "/tr/net/format-specific-operations/convert-tiff-frames-to-jpegs-aspose-imaging-net/"
 "weight": 1
 ---

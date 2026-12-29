@@ -1,5 +1,5 @@
 ---
-title: "Create and Process BMP Images Using Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "Create and Process BMP Images Using Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently create and process BMP images in your .NET applications using Aspose.Imaging. This step-by-step guide covers everything from setup to advanced processing techniques."
 date: "2025-06-03"
 weight: 1

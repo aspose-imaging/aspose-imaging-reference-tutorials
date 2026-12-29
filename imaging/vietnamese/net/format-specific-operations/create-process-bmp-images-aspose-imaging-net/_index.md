@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tạo và xử lý hiệu quả hình ảnh BMP trong ứng dụng .NET của bạn bằng Aspose.Imaging. Hướng dẫn từng bước này bao gồm mọi thứ từ thiết lập đến các kỹ thuật xử lý nâng cao."
-"title": "Tạo và xử lý hình ảnh BMP bằng Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo và xử lý hình ảnh BMP bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/format-specific-operations/create-process-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

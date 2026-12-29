@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie mit Aspose.Imaging in Java Bilder laden und Pixeldaten extrahieren. Optimieren Sie die Bildverarbeitung für Webentwicklung, Multimedia-Apps oder Datenanalyse."
-"title": "Java-Bildverarbeitung mit Aspose.Imaging&#58; Pixel effizient laden und extrahieren"
+"title": "Java-Bildverarbeitung mit Aspose.Imaging: Pixel effizient laden und extrahieren"
 "url": "/de/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/"
 "weight": 1
 ---

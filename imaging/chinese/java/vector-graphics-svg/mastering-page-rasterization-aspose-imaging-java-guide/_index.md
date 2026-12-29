@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习如何使用 Aspose.Imaging 在 Java 中处理复杂的矢量多页图像。精确控制每页的光栅化，实现高质量的图像处理。"
-"title": "Java 中的 Aspose.Imaging 母版页光栅化&#58;矢量图形指南"
+"title": "Java 中的 Aspose.Imaging 母版页光栅化:矢量图形指南"
 "url": "/zh/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/"
 "weight": 1
 ---

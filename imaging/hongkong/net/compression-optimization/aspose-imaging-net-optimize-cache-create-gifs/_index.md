@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "了解如何使用 Aspose.Imaging for .NET 最佳化快取設定並建立自訂調色板 GIF。有效提升效能並自訂影像輸出。"
-"title": "使用 Aspose.Imaging for .NET&#58; 快取設定和自訂 GIF 調色板優化映像處理"
+"title": "使用 Aspose.Imaging for .NET: 快取設定和自訂 GIF 調色板優化映像處理"
 "url": "/zh-hant/net/compression-optimization/aspose-imaging-net-optimize-cache-create-gifs/"
 "weight": 1
 ---

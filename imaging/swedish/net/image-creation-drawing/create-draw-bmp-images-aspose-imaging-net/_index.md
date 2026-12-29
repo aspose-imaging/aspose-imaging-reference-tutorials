@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Lär dig hur du skapar och ritar BMP-bilder med Aspose.Imaging i .NET. Den här guiden täcker installation, konfiguration, rittekniker och optimering för utvecklare."
-"title": "Skapa och rita BMP-bilder med Aspose.Imaging .NET &#5; En omfattande guide"
+"title": "Skapa och rita BMP-bilder med Aspose.Imaging .NET: En omfattande guide"
 "url": "/sv/net/image-creation-drawing/create-draw-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

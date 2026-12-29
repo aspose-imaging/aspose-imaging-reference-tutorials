@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Μάθετε πώς να φορτώνετε και να συμπιέζετε αποτελεσματικά εικόνες TIFF χρησιμοποιώντας το Aspose.Imaging για .NET. Βελτιώστε την ποιότητα της εικόνας μειώνοντας παράλληλα το μέγεθος του αρχείου με τη συμπίεση Adobe Deflate."
-"title": "Αποτελεσματική φόρτωση και συμπίεση εικόνας TIFF με το Aspose.Imaging .NET™&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Αποτελεσματική φόρτωση και συμπίεση εικόνας TIFF με το Aspose.Imaging .NET™: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/net/compression-optimization/load-compress-tiff-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

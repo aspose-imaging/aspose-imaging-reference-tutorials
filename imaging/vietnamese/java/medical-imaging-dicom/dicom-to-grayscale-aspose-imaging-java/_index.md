@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả hình ảnh DICOM sang thang độ xám bằng Aspose.Imaging for Java. Hoàn hảo cho xử lý và phân tích hình ảnh y tế."
-"title": "Chuyển đổi DICOM sang thang độ xám với Aspose.Imaging Java&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi DICOM sang thang độ xám với Aspose.Imaging Java: Hướng dẫn từng bước"
 "url": "/vi/java/medical-imaging-dicom/dicom-to-grayscale-aspose-imaging-java/"
 "weight": 1
 ---

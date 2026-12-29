@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Làm chủ xử lý hình ảnh bằng cách triển khai bộ lọc tích chập sử dụng Aspose.Imaging .NET. Học cách tạo và áp dụng các hạt nhân tùy chỉnh để tăng cường hiệu ứng hình ảnh."
-"title": "Triển khai Bộ lọc Tích chập với Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Triển khai Bộ lọc Tích chập với Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-filtering-effects/aspose-imaging-net-convolution-filters-guide/"
 "weight": 1
 ---

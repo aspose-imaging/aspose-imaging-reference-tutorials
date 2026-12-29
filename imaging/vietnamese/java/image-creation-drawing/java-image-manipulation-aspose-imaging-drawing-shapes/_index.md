@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách vẽ và thao tác hình dạng trong Java bằng thư viện Aspose.Imaging mạnh mẽ. Hướng dẫn này bao gồm cấu hình bitmap, khởi tạo đồ họa và kỹ thuật vẽ hình dạng."
-"title": "Java Image Manipulation&#58; Vẽ hình dạng với Aspose.Imaging"
+"title": "Java Image Manipulation: Vẽ hình dạng với Aspose.Imaging"
 "url": "/vi/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

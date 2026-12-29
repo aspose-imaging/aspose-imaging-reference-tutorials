@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách xoay và thêm hình mờ vào ảnh TIFF một cách dễ dàng bằng Aspose.Imaging for Java. Lý tưởng cho các nhà phát triển đang tìm kiếm các kỹ thuật xử lý ảnh nâng cao."
-"title": "Aspose.Imaging Java&#58; Xoay và đóng dấu hình ảnh TIFF dễ dàng"
+"title": "Aspose.Imaging Java: Xoay và đóng dấu hình ảnh TIFF dễ dàng"
 "url": "/vi/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

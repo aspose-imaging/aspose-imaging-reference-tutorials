@@ -1,5 +1,5 @@
 ---
-title: "Efficient SVG to PDF Conversion Using Aspose.Imaging .NET&#58; Font Management and Techniques"
+title: "Efficient SVG to PDF Conversion Using Aspose.Imaging .NET: Font Management and Techniques"
 description: "Master SVG to PDF conversion with Aspose.Imaging .NET while preserving font quality. Learn directory setup, embedding fonts, and more."
 date: "2025-06-03"
 weight: 1

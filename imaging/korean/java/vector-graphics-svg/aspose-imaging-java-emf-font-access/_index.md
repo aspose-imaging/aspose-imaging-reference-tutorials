@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 EMF 파일에서 글꼴 데이터를 로드하고 액세스하는 방법을 알아보세요. 효율적인 메타파일 처리로 워크플로를 간소화하세요."
-"title": "Aspose.Imaging Java&#58; EMF 글꼴 및 메타파일 데이터 액세스"
+"title": "Aspose.Imaging Java: EMF 글꼴 및 메타파일 데이터 액세스"
 "url": "/ko/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

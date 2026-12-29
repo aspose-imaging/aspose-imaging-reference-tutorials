@@ -2,7 +2,7 @@
 "description": "استغل كامل إمكانات Aspose.Imaging لـ .NET مع دليلنا المفصل للحصول على خيارات أصلية. تعلّم كيفية التعامل مع الصور في تطبيقات .NET بسهولة."
 "linktitle": "الحصول على الخيارات الأصلية في Aspose.Imaging لـ .NET"
 "second_title": "واجهة برمجة تطبيقات معالجة الصور Aspose.Imaging .NET"
-"title": "إتقان Aspose.Imaging لـ .NET&#58; دليل للحصول على خيارات الصورة الأصلية"
+"title": "إتقان Aspose.Imaging لـ .NET: دليل للحصول على خيارات الصورة الأصلية"
 "url": "/ar/net/advanced-features/get-original-options/"
 "weight": 10
 ---

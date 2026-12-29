@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menangani gambar secara efisien dalam aplikasi .NET dengan Aspose.Imaging, yang akan meningkatkan kinerja dan kompatibilitas. Temukan praktik terbaik dan contoh praktis."
-"title": "Penanganan Gambar yang Efisien di .NET Menggunakan Aspose.Imaging&#58; Panduan Lengkap untuk Peningkatan Performa"
+"title": "Penanganan Gambar yang Efisien di .NET Menggunakan Aspose.Imaging: Panduan Lengkap untuk Peningkatan Performa"
 "url": "/id/net/memory-management-performance/efficient-image-handling-net-aspose-imaging/"
 "weight": 1
 ---

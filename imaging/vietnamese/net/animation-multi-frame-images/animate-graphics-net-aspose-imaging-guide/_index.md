@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tạo hoạt ảnh đồ họa trong ứng dụng .NET của bạn bằng Aspose.Imaging. Hướng dẫn này bao gồm mọi thứ từ thiết lập cảnh đến triển khai hoạt ảnh để nâng cao UI/UX."
-"title": "Hoạt hình đồ họa trong .NET với Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Hoạt hình đồ họa trong .NET với Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/net/animation-multi-frame-images/animate-graphics-net-aspose-imaging-guide/"
 "weight": 1
 ---

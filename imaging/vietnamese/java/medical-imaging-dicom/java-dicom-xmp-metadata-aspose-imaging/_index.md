@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách thêm và quản lý siêu dữ liệu XMP tùy chỉnh hiệu quả trong các tệp DICOM bằng Aspose.Imaging for Java, đảm bảo quản lý dữ liệu tốt hơn trong chăm sóc sức khỏe kỹ thuật số."
-"title": "Cải thiện hình ảnh DICOM bằng Java&#58; Thêm siêu dữ liệu XMP bằng Aspose.Imaging"
+"title": "Cải thiện hình ảnh DICOM bằng Java: Thêm siêu dữ liệu XMP bằng Aspose.Imaging"
 "url": "/vi/java/medical-imaging-dicom/java-dicom-xmp-metadata-aspose-imaging/"
 "weight": 1
 ---

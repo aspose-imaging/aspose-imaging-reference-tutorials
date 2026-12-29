@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a dibujar y formatear imágenes con Aspose.Imaging para .NET. Esta guía explica cómo configurar la biblioteca, dibujar rectángulos y guardar imágenes de forma eficiente."
-"title": "Cómo dibujar y formatear imágenes con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Cómo dibujar y formatear imágenes con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/image-creation-drawing/draw-format-images-aspose-imaging-net/"
 "weight": 1
 ---

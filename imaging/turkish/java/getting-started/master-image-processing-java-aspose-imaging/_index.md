@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak görüntüleri etkili bir şekilde yüklemeyi, filtrelemeyi ve kaydetmeyi öğrenin. Görüntü işleme becerilerinizi bugün geliştirin."
-"title": "Java'da Aspose.Imaging ile Verimli Görüntü İşleme&#58; Yükle, Filtrele, Kaydet"
+"title": "Java'da Aspose.Imaging ile Verimli Görüntü İşleme: Yükle, Filtrele, Kaydet"
 "url": "/tr/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

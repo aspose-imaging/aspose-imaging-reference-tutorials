@@ -1,5 +1,5 @@
 ---
-title: "Drawing Bezier Curves in .NET Using Aspose.Imaging&#58; A Step-by-Step Guide"
+title: "Drawing Bezier Curves in .NET Using Aspose.Imaging: A Step-by-Step Guide"
 description: "Learn how to draw Bezier curves with Aspose.Imaging for .NET. Follow this step-by-step guide to enhance your graphic designs and UI elements."
 date: "2025-06-02"
 weight: 1

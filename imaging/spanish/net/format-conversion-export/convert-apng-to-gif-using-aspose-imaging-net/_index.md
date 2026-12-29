@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir archivos PNG animados (APNG) a GIF sin problemas con Aspose.Imaging para .NET. Esta guía paso a paso explica la instalación, el proceso de conversión y las técnicas de optimización."
-"title": "Cómo convertir APNG a GIF con Aspose.Imaging para .NET&#58; guía paso a paso"
+"title": "Cómo convertir APNG a GIF con Aspose.Imaging para .NET: guía paso a paso"
 "url": "/es/net/format-conversion-export/convert-apng-to-gif-using-aspose-imaging-net/"
 "weight": 1
 ---

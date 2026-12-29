@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно управлять изображениями PNG с помощью Aspose.Imaging для .NET. В этом руководстве рассматривается загрузка, изменение и сохранение файлов PNG с сохранением качества."
-"title": "Мастер обработки PNG с Aspose.Imaging для .NET&#58; Пошаговое руководство"
+"title": "Мастер обработки PNG с Aspose.Imaging для .NET: Пошаговое руководство"
 "url": "/ru/net/format-specific-operations/master-png-handling-aspose-imaging-net/"
 "weight": 1
 ---

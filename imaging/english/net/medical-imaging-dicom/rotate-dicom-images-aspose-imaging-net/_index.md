@@ -1,5 +1,5 @@
 ---
-title: "Rotate DICOM Images Using Aspose.Imaging .NET&#58; A Comprehensive Guide for Developers"
+title: "Rotate DICOM Images Using Aspose.Imaging .NET: A Comprehensive Guide for Developers"
 description: "Master the art of rotating DICOM images with Aspose.Imaging .NET. This guide provides step-by-step instructions and practical applications."
 date: "2025-06-03"
 weight: 1

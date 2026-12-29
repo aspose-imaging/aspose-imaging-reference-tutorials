@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging kullanarak .NET'te BMP görüntülerini yapılandırmayı öğrenin. Renk derinliklerini ayarlamayı, performansı optimize etmeyi ve pratik uygulamaları kullanmayı öğrenin."
-"title": ".NET'te Aspose.Imaging ile BMP Görüntülerini Yapılandırma&#58; Eksiksiz Bir Kılavuz"
+"title": ".NET'te Aspose.Imaging ile BMP Görüntülerini Yapılandırma: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/format-specific-operations/implement-net-bmp-configuration-aspose-imaging-guide/"
 "weight": 1
 ---

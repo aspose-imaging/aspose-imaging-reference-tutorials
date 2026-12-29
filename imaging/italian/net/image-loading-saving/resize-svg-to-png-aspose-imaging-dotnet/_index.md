@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come ridimensionare e convertire le immagini SVG in PNG utilizzando Aspose.Imaging in .NET. Semplifica i tuoi flussi di lavoro di elaborazione delle immagini con questo tutorial passo passo."
-"title": "Ridimensiona SVG in PNG con Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Ridimensiona SVG in PNG con Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/image-loading-saving/resize-svg-to-png-aspose-imaging-dotnet/"
 "weight": 1
 ---

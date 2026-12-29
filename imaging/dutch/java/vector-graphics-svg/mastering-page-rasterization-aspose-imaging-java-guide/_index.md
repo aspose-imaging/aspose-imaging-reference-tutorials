@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je complexe vectorafbeeldingen van meerdere pagina's in Java verwerkt met Aspose.Imaging. Krijg nauwkeurige controle over de rastering van elke pagina voor hoogwaardige beeldverwerking."
-"title": "Masterpagina-rasterisatie met Aspose.Imaging in Java&#58; handleiding voor vectorafbeeldingen"
+"title": "Masterpagina-rasterisatie met Aspose.Imaging in Java: handleiding voor vectorafbeeldingen"
 "url": "/nl/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/"
 "weight": 1
 ---

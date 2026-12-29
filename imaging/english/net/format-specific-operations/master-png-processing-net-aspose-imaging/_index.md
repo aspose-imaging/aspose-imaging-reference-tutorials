@@ -1,5 +1,5 @@
 ---
-title: "Master PNG Image Processing in .NET Using Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Master PNG Image Processing in .NET Using Aspose.Imaging: A Comprehensive Guide"
 description: "Learn to process PNG images efficiently with Aspose.Imaging for .NET. This guide covers loading, saving with advanced compression, and optimizing image performance."
 date: "2025-06-03"
 weight: 1

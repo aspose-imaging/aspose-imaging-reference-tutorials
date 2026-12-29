@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à gérer efficacement les images dans les applications .NET avec Aspose.Imaging, améliorant ainsi les performances et la compatibilité. Découvrez les bonnes pratiques et des exemples concrets."
-"title": "Gestion efficace des images dans .NET avec Aspose.Imaging &#58; un guide complet pour des performances améliorées"
+"title": "Gestion efficace des images dans .NET avec Aspose.Imaging: un guide complet pour des performances améliorées"
 "url": "/fr/net/memory-management-performance/efficient-image-handling-net-aspose-imaging/"
 "weight": 1
 ---

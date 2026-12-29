@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat dan memproses gambar JPEG serta mengekstrak data EXIF yang berharga menggunakan Aspose.Imaging untuk Java. Sempurna untuk menyempurnakan aplikasi galeri foto dan mengelola aset digital."
-"title": "Mengakses Data JPEG EXIF di Java dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Mengakses Data JPEG EXIF di Java dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/java/metadata-exif-operations/mastering-image-processing-java-aspose-imaging-exif-data/"
 "weight": 1
 ---

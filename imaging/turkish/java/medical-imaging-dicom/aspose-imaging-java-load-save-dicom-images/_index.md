@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak DICOM görüntülerini nasıl verimli bir şekilde yükleyeceğinizi ve kaydedeceğinizi öğrenin. Gerçek dünya uygulamalarıyla temel tekniklerde ustalaşın."
-"title": "Java için Aspose.Imaging&#58; Zahmetsiz DICOM Görüntü Yükleme ve Kaydetme"
+"title": "Java için Aspose.Imaging: Zahmetsiz DICOM Görüntü Yükleme ve Kaydetme"
 "url": "/tr/java/medical-imaging-dicom/aspose-imaging-java-load-save-dicom-images/"
 "weight": 1
 ---

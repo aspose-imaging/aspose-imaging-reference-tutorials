@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je beeldverwerking onder de knie krijgt met Aspose.Imaging in Java. Deze tutorial behandelt het laden van afbeeldingen, roteren en spiegelen, en exporteren naar JPEG-, PNG- en TIFF-indeling."
-"title": "Uitgebreide handleiding&#58; Aspose.Imaging Java voor beeldverwerking en export"
+"title": "Uitgebreide handleiding: Aspose.Imaging Java voor beeldverwerking en export"
 "url": "/nl/java/getting-started/aspose-imaging-java-image-processing-guide/"
 "weight": 1
 ---

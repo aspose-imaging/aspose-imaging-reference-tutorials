@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak wdrożyć licencjonowanie mierzone za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, ustawienia i praktyczne zastosowania w celu efektywnej optymalizacji wykorzystania API."
-"title": "Wdrażanie licencjonowania licznikowego w Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wdrażanie licencjonowania licznikowego w Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

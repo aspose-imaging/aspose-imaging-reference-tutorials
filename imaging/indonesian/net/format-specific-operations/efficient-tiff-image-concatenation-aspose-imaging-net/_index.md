@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menggabungkan beberapa gambar TIFF secara efisien menggunakan Aspose.Imaging for .NET. Panduan ini mencakup pemuatan, pemrosesan, dan penyimpanan file TIFF dengan lancar."
-"title": "Penggabungan Gambar TIFF yang Efisien dengan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Penggabungan Gambar TIFF yang Efisien dengan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/efficient-tiff-image-concatenation-aspose-imaging-net/"
 "weight": 1
 ---

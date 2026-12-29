@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe je beeldverwerking in .NET onder de knie krijgt met Aspose.Imaging. Deze handleiding behandelt het efficiënt laden, bijsnijden en opslaan van afbeeldingen."
-"title": "Beheers beeldverwerking in .NET met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Beheers beeldverwerking in .NET met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/net/getting-started/mastering-image-processing-net-aspose-imaging/"
 "weight": 1
 ---

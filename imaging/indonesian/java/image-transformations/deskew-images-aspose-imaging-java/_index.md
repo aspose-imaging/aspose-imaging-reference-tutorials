@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memiringkan gambar menggunakan Aspose.Imaging untuk Java. Panduan ini menyediakan pendekatan langkah demi langkah untuk mengoreksi gambar miring secara terprogram, yang akan meningkatkan tampilan dokumen."
-"title": "Gambar Deskew di Java dengan Aspose.Imaging&#58; Panduan Langkah demi Langkah"
+"title": "Gambar Deskew di Java dengan Aspose.Imaging: Panduan Langkah demi Langkah"
 "url": "/id/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

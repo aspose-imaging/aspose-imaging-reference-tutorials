@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menyimpan data aliran TIFF secara efisien menggunakan Aspose.Imaging for .NET dengan panduan lengkap ini. Kuasai teknik pemrosesan gambar dan penanganan berkas."
-"title": "Menyimpan Data Aliran TIFF Menggunakan Aspose.Imaging di .NET&#58; Panduan Lengkap"
+"title": "Menyimpan Data Aliran TIFF Menggunakan Aspose.Imaging di .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/save-tiff-stream-data-aspose-imaging-net/"
 "weight": 1
 ---

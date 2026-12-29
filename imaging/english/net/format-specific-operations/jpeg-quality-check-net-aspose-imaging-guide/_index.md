@@ -1,5 +1,5 @@
 ---
-title: "How to Check JPEG Quality in .NET Using Aspose.Imaging&#58; A Complete Guide"
+title: "How to Check JPEG Quality in .NET Using Aspose.Imaging: A Complete Guide"
 description: "Learn how to check and adjust JPEG quality settings using Aspose.Imaging for .NET. Optimize image performance with our comprehensive guide."
 date: "2025-06-03"
 weight: 1

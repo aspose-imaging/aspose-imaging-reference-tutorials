@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java'da Aspose.Imaging ile manuel görüntü maskeleme ve şeffaf PNG dışa aktarma konusunda uzmanlaşın. Özel grafik yolları oluşturmayı öğrenin ve profesyonel sonuçlar için hassas segmentasyon uygulayın."
-"title": "Aspose.Imaging for Java&#58; Gelişmiş Manuel Maskeleme ve PNG Dışa Aktarma Eğitimi"
+"title": "Aspose.Imaging for Java: Gelişmiş Manuel Maskeleme ve PNG Dışa Aktarma Eğitimi"
 "url": "/tr/java/image-masking-transparency/aspose-imaging-java-manual-masking-png-export/"
 "weight": 1
 ---

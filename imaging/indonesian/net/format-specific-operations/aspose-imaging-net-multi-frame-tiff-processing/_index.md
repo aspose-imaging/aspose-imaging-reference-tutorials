@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengelola gambar TIFF multi-frame secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup instalasi, pemuatan, pemrosesan, dan penyimpanan frame secara individual."
-"title": "Kuasai Pemrosesan TIFF Multi-Frame dengan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Kuasai Pemrosesan TIFF Multi-Frame dengan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/aspose-imaging-net-multi-frame-tiff-processing/"
 "weight": 1
 ---

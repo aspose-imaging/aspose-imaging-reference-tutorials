@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u Aspose.Imaging voor .NET gebruikt om CDR-bestanden te laden en op te slaan als PNG's met rasteropties. Perfect voor ontwikkelaars die werken aan beeldverwerkingsprojecten."
-"title": "CDR laden en opslaan als PNG met Aspose.Imaging voor .NET&#58; een complete handleiding"
+"title": "CDR laden en opslaan als PNG met Aspose.Imaging voor .NET: een complete handleiding"
 "url": "/nl/net/image-loading-saving/load-save-cdr-png-aspose-imaging-net/"
 "weight": 1
 ---

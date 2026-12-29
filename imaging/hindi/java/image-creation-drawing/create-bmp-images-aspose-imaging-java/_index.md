@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging का उपयोग करके Java में BMP इमेज बनाना और उसमें हेरफेर करना सीखें। यह चरण-दर-चरण ट्यूटोरियल सेटअप, कॉन्फ़िगरेशन और व्यावहारिक अनुप्रयोगों को कवर करता है।"
-"title": "Aspose.Imaging for Java के साथ BMP छवियाँ कैसे बनाएँ&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Imaging for Java के साथ BMP छवियाँ कैसे बनाएँ: एक संपूर्ण गाइड"
 "url": "/hi/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/"
 "weight": 1
 ---

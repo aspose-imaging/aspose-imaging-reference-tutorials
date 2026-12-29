@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak opanować przetwarzanie obrazów Java za pomocą Aspose.Imaging. Ten przewodnik obejmuje ładowanie, buforowanie, dostosowywanie gamma i wydajne zapisywanie obrazów."
-"title": "Przetwarzanie obrazów w Javie za pomocą Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Przetwarzanie obrazów w Javie za pomocą Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/java/getting-started/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

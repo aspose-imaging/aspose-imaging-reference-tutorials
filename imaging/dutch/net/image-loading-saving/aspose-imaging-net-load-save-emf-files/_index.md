@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u moeiteloos Enhanced Metafile (EMF)-bestanden in uw .NET-applicaties kunt laden en opslaan met Aspose.Imaging. Deze uitgebreide handleiding behandelt technieken voor integratie, laden, opslaan en optimaliseren."
-"title": "Aspose.Imaging .NET&#58; Hoe u EMF-bestanden eenvoudig kunt laden en opslaan"
+"title": "Aspose.Imaging .NET: Hoe u EMF-bestanden eenvoudig kunt laden en opslaan"
 "url": "/nl/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

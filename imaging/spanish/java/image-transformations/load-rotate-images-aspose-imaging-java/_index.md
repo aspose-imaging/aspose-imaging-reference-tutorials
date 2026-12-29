@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar y rotar imágenes sin problemas con Aspose.Imaging en Java. Mejore sus aplicaciones con técnicas eficientes de procesamiento de imágenes."
-"title": "Cargar y rotar imágenes con Aspose.Imaging para Java&#58; Guía para desarrolladores"
+"title": "Cargar y rotar imágenes con Aspose.Imaging para Java: Guía para desarrolladores"
 "url": "/es/java/image-transformations/load-rotate-images-aspose-imaging-java/"
 "weight": 1
 ---

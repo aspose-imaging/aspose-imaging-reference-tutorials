@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và xử lý hình ảnh raster hiệu quả bằng Aspose.Imaging cho Java. Khám phá các kỹ thuật như FloydSteinberg dithering để nâng cao chất lượng hình ảnh."
-"title": "Làm chủ xử lý hình ảnh trong Java với Aspose.Imaging&#58; Kỹ thuật tải và dithering"
+"title": "Làm chủ xử lý hình ảnh trong Java với Aspose.Imaging: Kỹ thuật tải và dithering"
 "url": "/vi/java/getting-started/aspose-imaging-java-image-processing/"
 "weight": 1
 ---

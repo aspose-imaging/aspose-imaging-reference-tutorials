@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come combinare immagini in modo impeccabile con Aspose.Imaging per .NET. Questa guida illustra la configurazione, le tecniche e le applicazioni pratiche."
-"title": "Come combinare le immagini usando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Come combinare le immagini usando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/image-creation-drawing/combine-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

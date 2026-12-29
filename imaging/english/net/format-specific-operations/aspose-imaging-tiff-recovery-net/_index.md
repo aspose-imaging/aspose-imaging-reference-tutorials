@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for .NET&#58; Recovering Damaged TIFF Files in C#"
+title: "Aspose.Imaging for .NET: Recovering Damaged TIFF Files in C#"
 description: "Learn how to recover damaged TIFF files using Aspose.Imaging for .NET. This guide covers setup, configuration, and practical examples in C#."
 date: "2025-06-03"
 weight: 1

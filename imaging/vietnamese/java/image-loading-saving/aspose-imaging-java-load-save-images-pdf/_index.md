@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và lưu hình ảnh dưới dạng PDF dễ dàng bằng Aspose.Imaging cho Java. Nắm vững các kỹ thuật xử lý hình ảnh giúp tăng năng suất."
-"title": "Tải và lưu hình ảnh dưới dạng PDF với Aspose.Imaging trong Java&#58; Hướng dẫn toàn diện"
+"title": "Tải và lưu hình ảnh dưới dạng PDF với Aspose.Imaging trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/"
 "weight": 1
 ---

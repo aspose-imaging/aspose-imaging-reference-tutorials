@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a aprovechar Aspose.Imaging para Java con un procesamiento de imágenes integral, que incluye conversión de formato y redimensionamiento. ¡Mejore la eficiencia de su aplicación Java ahora!"
-"title": "Domine Aspose.Imaging para Java&#58; técnicas de procesamiento de imágenes y optimización"
+"title": "Domine Aspose.Imaging para Java: técnicas de procesamiento de imágenes y optimización"
 "url": "/es/java/image-transformations/mastering-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Load and Save SVG Images with Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Load and Save SVG Images with Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently load and save SVG images in your .NET applications using Aspose.Imaging. This guide covers installation, code examples, and performance tips."
 date: "2025-06-03"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak efektywnie ładować obrazy za pomocą Aspose.Imaging for Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zintegrować przetwarzanie obrazów ze swoimi aplikacjami."
-"title": "Załaduj obraz w Javie za pomocą Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Załaduj obraz w Javie za pomocą Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/java/image-loading-saving/load-image-aspose-imaging-java-guide/"
 "weight": 1
 ---

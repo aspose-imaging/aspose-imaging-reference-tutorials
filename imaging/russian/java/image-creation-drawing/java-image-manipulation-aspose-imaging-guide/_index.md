@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно использовать Aspose.Imaging для Java для загрузки, изменения и сохранения изображений. Улучшите свои приложения Java с помощью расширенных возможностей обработки изображений."
-"title": "Мастер обработки изображений в Java с помощью Aspose.Imaging&#58; Подробное руководство"
+"title": "Мастер обработки изображений в Java с помощью Aspose.Imaging: Подробное руководство"
 "url": "/ru/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

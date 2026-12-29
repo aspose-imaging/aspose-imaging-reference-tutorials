@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách áp dụng bộ lọc tích chập và giải tích chập bằng Aspose.Imaging cho Java. Nâng cao chất lượng hình ảnh, tự động hóa quy trình làm việc và khám phá các ứng dụng thực tế."
-"title": "Cải thiện hình ảnh&#58; Convolution & Deconvolution với Aspose.Imaging cho Java"
+"title": "Cải thiện hình ảnh: Convolution & Deconvolution với Aspose.Imaging cho Java"
 "url": "/vi/java/image-filtering-effects/master-convolution-deconvolution-aspose-imaging-java/"
 "weight": 1
 ---

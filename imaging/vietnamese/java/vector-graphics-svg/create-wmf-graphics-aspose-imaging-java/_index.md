@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách tạo và thao tác đồ họa WMF trong Java bằng Aspose.Imaging. Hướng dẫn này bao gồm cách vẽ hình dạng, tích hợp hình ảnh và lưu tệp."
-"title": "Tạo đồ họa WMF trong Java với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Tạo đồ họa WMF trong Java với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/"
 "weight": 1
 ---

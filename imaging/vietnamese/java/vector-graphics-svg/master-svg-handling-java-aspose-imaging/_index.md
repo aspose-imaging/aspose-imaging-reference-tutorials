@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách quản lý tệp SVG trong Java bằng Aspose.Imaging. Hướng dẫn này bao gồm tải, lưu, nhúng tài nguyên và xuất hình ảnh hiệu quả."
-"title": "Quản lý SVG hiệu quả trong Java với Aspose.Imaging&#58; Tải, Lưu và Xuất"
+"title": "Quản lý SVG hiệu quả trong Java với Aspose.Imaging: Tải, Lưu và Xuất"
 "url": "/vi/java/vector-graphics-svg/master-svg-handling-java-aspose-imaging/"
 "weight": 1
 ---

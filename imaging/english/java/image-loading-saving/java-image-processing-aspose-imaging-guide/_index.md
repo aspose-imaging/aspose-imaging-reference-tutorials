@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for Java&#58; Advanced Image Processing Techniques"
+title: "Aspose.Imaging for Java: Advanced Image Processing Techniques"
 description: "Learn advanced image processing in Java with Aspose.Imaging. Master loading, filtering, and saving images efficiently."
 date: "2025-06-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách chuyển đổi liền mạch các tệp CMX sang PNG chất lượng cao bằng Aspose.Imaging Java. Hướng dẫn từng bước này bao gồm mọi thứ từ tải và xử lý hình ảnh đến cấu hình các tùy chọn rasterization."
-"title": "Chuyển đổi CMX sang PNG bằng Aspose.Imaging Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi CMX sang PNG bằng Aspose.Imaging Java: Hướng dẫn toàn diện"
 "url": "/vi/java/image-loading-saving/convert-cmx-to-png-aspose-imaging-java/"
 "weight": 1
 ---

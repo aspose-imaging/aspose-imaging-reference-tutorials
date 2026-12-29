@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET ile dizinli PSD dosyalarının nasıl oluşturulacağını, iş akışınızı ve görüntü kalitenizi nasıl optimize edeceğinizi öğrenin. Dijital görüntülemede verimli renk yönetimi için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Imaging for .NET Kullanılarak Dizinlenmiş PSD Dosyaları Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging for .NET Kullanılarak Dizinlenmiş PSD Dosyaları Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/net/format-specific-operations/create-indexed-psd-aspose-imaging-net/"
 "weight": 1
 ---

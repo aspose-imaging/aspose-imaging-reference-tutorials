@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và thao tác hiệu quả hình ảnh GIF trong ứng dụng .NET của bạn bằng Aspose.Imaging. Hướng dẫn toàn diện này bao gồm thiết lập, ví dụ mã và mẹo về hiệu suất."
-"title": "Cách tải và xử lý ảnh GIF trong .NET bằng Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Cách tải và xử lý ảnh GIF trong .NET bằng Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/net/format-specific-operations/load-gif-images-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

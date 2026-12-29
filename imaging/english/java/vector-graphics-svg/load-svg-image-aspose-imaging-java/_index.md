@@ -1,5 +1,5 @@
 ---
-title: "Load SVG Image in Java with Aspose.Imaging&#58; A Step-by-Step Guide"
+title: "Load SVG Image in Java with Aspose.Imaging: A Step-by-Step Guide"
 description: "Learn how to load and process SVG files efficiently using Aspose.Imaging for Java. Master key techniques and configuration options."
 date: "2025-06-04"
 weight: 1

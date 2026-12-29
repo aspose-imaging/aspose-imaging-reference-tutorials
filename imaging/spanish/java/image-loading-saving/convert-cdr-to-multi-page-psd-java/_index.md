@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a convertir archivos CDR de varias páginas a formato PSD con Aspose.Imaging para Java. Esta guía explica las técnicas de configuración, carga y guardado."
-"title": "Convertir CDR a PSD multipágina en Java&#58; una guía completa con Aspose.Imaging"
+"title": "Convertir CDR a PSD multipágina en Java: una guía completa con Aspose.Imaging"
 "url": "/es/java/image-loading-saving/convert-cdr-to-multi-page-psd-java/"
 "weight": 1
 ---

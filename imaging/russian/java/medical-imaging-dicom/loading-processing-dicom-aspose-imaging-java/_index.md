@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно загружать, бинаризировать с помощью метода Оцу и сохранять изображения DICOM в виде файлов BMP с помощью Aspose.Imaging для Java. Оптимизируйте свои задачи по медицинской визуализации уже сегодня!"
-"title": "Освойте обработку DICOM в Java с помощью Aspose.Imaging&#58; загрузка, бинаризация и сохранение BMP"
+"title": "Освойте обработку DICOM в Java с помощью Aspose.Imaging: загрузка, бинаризация и сохранение BMP"
 "url": "/ru/java/medical-imaging-dicom/loading-processing-dicom-aspose-imaging-java/"
 "weight": 1
 ---

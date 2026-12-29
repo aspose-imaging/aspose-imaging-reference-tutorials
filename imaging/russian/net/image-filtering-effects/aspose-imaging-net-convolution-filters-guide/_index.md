@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Освойте обработку изображений, реализуя сверточные фильтры с помощью Aspose.Imaging .NET. Научитесь создавать и применять пользовательские ядра для улучшения эффектов изображений."
-"title": "Реализация фильтров свертки с помощью Aspose.Imaging .NET&#58; Подробное руководство"
+"title": "Реализация фильтров свертки с помощью Aspose.Imaging .NET: Подробное руководство"
 "url": "/ru/net/image-filtering-effects/aspose-imaging-net-convolution-filters-guide/"
 "weight": 1
 ---

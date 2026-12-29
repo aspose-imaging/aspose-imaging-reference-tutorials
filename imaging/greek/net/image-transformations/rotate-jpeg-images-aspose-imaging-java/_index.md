@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Μάθετε πώς να περιστρέφετε εικόνες JPEG κατά 270 μοίρες χρησιμοποιώντας το Aspose.Imaging για Java. Αυτός ο οδηγός καλύπτει την αποτελεσματική φόρτωση, περιστροφή και αποθήκευση εικόνων."
-"title": "Περιστροφή εικόνων JPEG χρησιμοποιώντας Aspose.Imaging σε Java&#58; Οδηγός βήμα προς βήμα"
+"title": "Περιστροφή εικόνων JPEG χρησιμοποιώντας Aspose.Imaging σε Java: Οδηγός βήμα προς βήμα"
 "url": "/el/net/image-transformations/rotate-jpeg-images-aspose-imaging-java/"
 "weight": 1
 ---

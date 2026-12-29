@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak načítat, extrahovat a spravovat obrázky EPS pomocí Aspose.Imaging pro .NET v tomto podrobném návodu."
-"title": "Zvládnutí Aspose.Imaging pro .NET&#58; Efektivní načítání a extrakce obrázků EPS"
+"title": "Zvládnutí Aspose.Imaging pro .NET: Efektivní načítání a extrakce obrázků EPS"
 "url": "/cs/net/format-specific-operations/mastering-aspose-imaging-dotnet-load-extract-eps-images/"
 "weight": 1
 ---

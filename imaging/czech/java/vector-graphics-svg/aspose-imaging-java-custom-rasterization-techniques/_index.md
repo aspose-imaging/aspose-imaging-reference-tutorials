@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se přizpůsobovat rastrování v Aspose.Imaging v Javě. Snadno převádějte vektorové formáty jako EMF, ODG, SVG a WMF do vysoce kvalitních PNG souborů."
-"title": "Aspose.Imaging Java&#58; Pokročilá vlastní rastrizace pro EMF, ODG, SVG, WMF"
+"title": "Aspose.Imaging Java: Pokročilá vlastní rastrizace pro EMF, ODG, SVG, WMF"
 "url": "/cs/java/vector-graphics-svg/aspose-imaging-java-custom-rasterization-techniques/"
 "weight": 1
 ---

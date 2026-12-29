@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanulja meg, hogyan tölthet be, javíthat és menthet DICOM képeket az Aspose.Imaging for Java segítségével. Turbózza fel orvosi képalkotási projektjeit fejlett gamma-korrekciókkal és formátumkonverziókkal."
-"title": "Aspose.Imaging Java&#58; Master DICOM képfeldolgozás és -javítás"
+"title": "Aspose.Imaging Java: Master DICOM képfeldolgozás és -javítás"
 "url": "/hu/java/medical-imaging-dicom/aspose-imaging-java-load-enhance-dicom-images/"
 "weight": 1
 ---

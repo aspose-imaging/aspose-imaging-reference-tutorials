@@ -1,5 +1,5 @@
 ---
-title: "Load and Crop WMF Images Using Aspose.Imaging for .NET&#58; A Complete Guide"
+title: "Load and Crop WMF Images Using Aspose.Imaging for .NET: A Complete Guide"
 description: "Learn how to efficiently load, crop, and convert WMF images using Aspose.Imaging for .NET. Follow this step-by-step guide for seamless image processing."
 date: "2025-06-03"
 weight: 1

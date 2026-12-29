@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Bradley eşik algoritmasını kullanarak görüntü ikilileştirmeyi Aspose.Imaging for Java ile nasıl uygulayacağınızı öğrenin. Görüntü işleme becerilerinizi geliştirin."
-"title": "Bradley Eşik İkilileştirmesi Aspose.Imaging for Java&#58; Adım Adım Kılavuzu"
+"title": "Bradley Eşik İkilileştirmesi Aspose.Imaging for Java: Adım Adım Kılavuzu"
 "url": "/tr/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/"
 "weight": 1
 ---

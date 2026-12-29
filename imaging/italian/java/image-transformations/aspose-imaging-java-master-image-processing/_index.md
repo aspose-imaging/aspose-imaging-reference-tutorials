@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come caricare, salvare e rimuovere in modo efficiente gli sfondi dalle immagini utilizzando Aspose.Imaging per Java. Perfetto per gli sviluppatori che cercano tecniche avanzate di elaborazione delle immagini."
-"title": "Padroneggia l'elaborazione delle immagini con Aspose.Imaging per Java&#58; carica, salva e rimuovi gli sfondi"
+"title": "Padroneggia l'elaborazione delle immagini con Aspose.Imaging per Java: carica, salva e rimuovi gli sfondi"
 "url": "/it/java/image-transformations/aspose-imaging-java-master-image-processing/"
 "weight": 1
 ---

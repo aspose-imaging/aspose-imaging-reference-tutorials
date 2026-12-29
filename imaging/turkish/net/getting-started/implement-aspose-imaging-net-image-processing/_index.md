@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET ile Otsu eşiğini kullanarak görüntüleri verimli bir şekilde yüklemeyi, önbelleğe almayı ve ikili hale getirmeyi öğrenin. Görüntü işleme becerilerinizi bugün geliştirin."
-"title": ".NET için Aspose.Imaging&#58;de Ustalaşma Görüntü Yükleme ve İkilileştirme Teknikleri"
+"title": ".NET için Aspose.Imaging:de Ustalaşma Görüntü Yükleme ve İkilileştirme Teknikleri"
 "url": "/tr/net/getting-started/implement-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menyesuaikan rasterisasi di Aspose.Imaging Java. Ubah format vektor seperti EMF, ODG, SVG, dan WMF menjadi PNG berkualitas tinggi dengan mudah."
-"title": "Aspose.Imaging Java&#58; Rasterisasi Kustom Canggih untuk EMF, ODG, SVG, WMF"
+"title": "Aspose.Imaging Java: Rasterisasi Kustom Canggih untuk EMF, ODG, SVG, WMF"
 "url": "/id/java/vector-graphics-svg/aspose-imaging-java-custom-rasterization-techniques/"
 "weight": 1
 ---

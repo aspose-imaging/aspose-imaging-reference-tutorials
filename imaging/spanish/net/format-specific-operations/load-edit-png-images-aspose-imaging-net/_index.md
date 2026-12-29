@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a cargar y editar imágenes PNG con Aspose.Imaging para .NET. Esta guía abarca la manipulación de datos de píxeles, la creación de imágenes con resoluciones personalizadas y mucho más."
-"title": "Cargar y editar imágenes PNG con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Cargar y editar imágenes PNG con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-specific-operations/load-edit-png-images-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à utiliser Aspose.Imaging pour Java pour charger et accéder aux données de polices à partir de fichiers EMF. Simplifiez votre flux de travail grâce à une gestion efficace des métafichiers."
-"title": "Aspose.Imaging Java &#58; accès aux polices EMF et aux données de métafichiers"
+"title": "Aspose.Imaging Java: accès aux polices EMF et aux données de métafichiers"
 "url": "/fr/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

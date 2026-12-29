@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java için Aspose.Imaging kullanarak Gelişmiş Meta Dosyasını (EMF) Ölçeklenebilir Vektör Grafiklerine (SVG) nasıl dönüştüreceğinizi öğrenin. Bu kılavuz kurulum, yapılandırma ve dönüştürme adımlarını kapsar."
-"title": "Java EMF'yi Aspose.Imaging ile SVG'ye Dönüştürme&#58; Tam Bir Kılavuz"
+"title": "Java EMF'yi Aspose.Imaging ile SVG'ye Dönüştürme: Tam Bir Kılavuz"
 "url": "/tr/java/vector-graphics-svg/emf-to-svg-conversion-java-aspose-imaging/"
 "weight": 1
 ---

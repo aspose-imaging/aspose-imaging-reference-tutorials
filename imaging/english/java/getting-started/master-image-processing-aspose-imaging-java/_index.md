@@ -1,5 +1,5 @@
 ---
-title: "Resize JPG & Create TIFF with Aspose.Imaging Java&#58; Complete Guide"
+title: "Resize JPG & Create TIFF with Aspose.Imaging Java: Complete Guide"
 description: "Learn to resize JPGs and create multi-frame TIFF files using Aspose.Imaging for Java. Boost your image processing skills with this step-by-step tutorial."
 date: "2025-06-04"
 weight: 1

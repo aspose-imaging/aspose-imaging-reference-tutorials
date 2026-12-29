@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как преобразовать изображения JPEG/PNG в формат TGA и редактировать метаданные с помощью Aspose.Imaging для .NET. Оптимизируйте свой рабочий процесс с помощью этих эффективных методов обработки изображений."
-"title": "Преобразование и редактирование мастер-изображений с помощью Aspose.Imaging для .NET&#58; JPEG в TGA и редактирование метаданных"
+"title": "Преобразование и редактирование мастер-изображений с помощью Aspose.Imaging для .NET: JPEG в TGA и редактирование метаданных"
 "url": "/ru/net/format-conversion-export/master-image-conversion-editing-aspose-imaging-dotnet/"
 "weight": 1
 ---

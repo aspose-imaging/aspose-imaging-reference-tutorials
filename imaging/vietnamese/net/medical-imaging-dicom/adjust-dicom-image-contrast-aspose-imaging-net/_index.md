@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách điều chỉnh độ tương phản hình ảnh DICOM bằng Aspose.Imaging cho .NET. Hướng dẫn từng bước này bao gồm việc tải, sửa đổi và lưu hình ảnh y tế với độ rõ nét được cải thiện."
-"title": "Cách điều chỉnh độ tương phản hình ảnh DICOM bằng Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách điều chỉnh độ tương phản hình ảnh DICOM bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/medical-imaging-dicom/adjust-dicom-image-contrast-aspose-imaging-net/"
 "weight": 1
 ---

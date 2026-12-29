@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके DICOM छवियों पर मीडियन फ़िल्टर लागू करना सीखें, किनारों को संरक्षित करते हुए शोर को कम करके छवि गुणवत्ता में सुधार करें। मेडिकल इमेजिंग अनुप्रयोगों के लिए बिल्कुल सही।"
-"title": "Aspose.Imaging Java&#58; मीडियन फ़िल्टर ट्यूटोरियल के साथ DICOM छवियों को बेहतर बनाएँ"
+"title": "Aspose.Imaging Java: मीडियन फ़िल्टर ट्यूटोरियल के साथ DICOM छवियों को बेहतर बनाएँ"
 "url": "/hi/java/medical-imaging-dicom/apply-median-filter-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

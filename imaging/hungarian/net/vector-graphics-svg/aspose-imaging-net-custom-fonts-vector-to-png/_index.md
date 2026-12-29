@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Sajátítsd el az Aspose.Imaging .NET-es verzióját az egyéni betűtípusok használatának és a vektorgrafikák, például az SVG PNG-vé konvertálásának elsajátításával, konzisztens megjelenítéssel. Tökéletes .NET fejlesztők számára."
-"title": "Aspose.Imaging .NET&#58; Vektorgrafikák konvertálása PNG-vé egyéni betűtípusok használatával"
+"title": "Aspose.Imaging .NET: Vektorgrafikák konvertálása PNG-vé egyéni betűtípusok használatával"
 "url": "/hu/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách làm chủ xử lý hình ảnh với Aspose.Imaging trong Java. Hướng dẫn này bao gồm tải hình ảnh, xoay và lật, và xuất dưới dạng định dạng JPEG, PNG và TIFF."
-"title": "Hướng dẫn toàn diện&#58; Aspose.Imaging Java để xử lý và xuất hình ảnh"
+"title": "Hướng dẫn toàn diện: Aspose.Imaging Java để xử lý và xuất hình ảnh"
 "url": "/vi/java/getting-started/aspose-imaging-java-image-processing-guide/"
 "weight": 1
 ---

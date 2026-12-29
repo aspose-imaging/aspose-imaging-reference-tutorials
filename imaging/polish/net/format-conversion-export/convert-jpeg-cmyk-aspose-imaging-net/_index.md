@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Opanuj konwersję obrazów JPEG do bezstratnego formatu CMYK przy użyciu Aspose.Imaging dla .NET. Dowiedz się, jak zachować integralność kolorów i poprawić jakość wydruku."
-"title": "Konwersja JPEG do bezstratnego CMYK za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Konwersja JPEG do bezstratnego CMYK za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/format-conversion-export/convert-jpeg-cmyk-aspose-imaging-net/"
 "weight": 1
 ---

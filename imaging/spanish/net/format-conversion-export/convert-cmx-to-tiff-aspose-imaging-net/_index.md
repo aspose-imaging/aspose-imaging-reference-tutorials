@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Domine la conversión de imágenes CMX a formato TIFF con Aspose.Imaging para .NET. Aprenda a personalizar las opciones de rasterización y a optimizar el procesamiento de imágenes."
-"title": "Conversión eficiente de CMX a TIFF con Aspose.Imaging .NET&#58; guía paso a paso"
+"title": "Conversión eficiente de CMX a TIFF con Aspose.Imaging .NET: guía paso a paso"
 "url": "/es/net/format-conversion-export/convert-cmx-to-tiff-aspose-imaging-net/"
 "weight": 1
 ---

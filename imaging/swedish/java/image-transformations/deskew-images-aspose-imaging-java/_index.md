@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du korrigerar sneda bilder med Aspose.Imaging för Java. Den här guiden ger en steg-för-steg-metod för att korrigera sneda bilder programmatiskt och förbättra dokumentpresentationen."
-"title": "Korrigera bilder i Java med Aspose.Imaging&#58; En steg-för-steg-guide"
+"title": "Korrigera bilder i Java med Aspose.Imaging: En steg-för-steg-guide"
 "url": "/sv/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe je JPEG-afbeeldingen 270 graden kunt roteren met Aspose.Imaging voor Java. Deze handleiding behandelt het efficiënt laden, roteren en opslaan van afbeeldingen."
-"title": "JPEG-afbeeldingen roteren met Aspose.Imaging in Java&#58; een stapsgewijze handleiding"
+"title": "JPEG-afbeeldingen roteren met Aspose.Imaging in Java: een stapsgewijze handleiding"
 "url": "/nl/net/image-transformations/rotate-jpeg-images-aspose-imaging-java/"
 "weight": 1
 ---

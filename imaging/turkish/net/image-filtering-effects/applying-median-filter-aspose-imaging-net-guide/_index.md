@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET'te medyan filtresini kullanarak görüntü gürültüsünü nasıl azaltacağınızı ve netliği nasıl artıracağınızı öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Imaging .NET&#58; Kullanarak Medyan Filtresi Nasıl Uygulanır Kapsamlı Bir Kılavuz"
+"title": "Aspose.Imaging .NET: Kullanarak Medyan Filtresi Nasıl Uygulanır Kapsamlı Bir Kılavuz"
 "url": "/tr/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

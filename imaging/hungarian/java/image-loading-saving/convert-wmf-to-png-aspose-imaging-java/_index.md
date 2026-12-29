@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Ismerd meg, hogyan konvertálhatsz zökkenőmentesen WMF képeket PNG formátumba az Aspose.Imaging for Java segítségével. Ismerd meg a képek átméretezését, a képarány karbantartását és sok mást ebben a részletes útmutatóban."
-"title": "WMF PNG-vé konvertálása Aspose.Imaging Java segítségével&#58; Átfogó útmutató"
+"title": "WMF PNG-vé konvertálása Aspose.Imaging Java segítségével: Átfogó útmutató"
 "url": "/hu/java/image-loading-saving/convert-wmf-to-png-aspose-imaging-java/"
 "weight": 1
 ---

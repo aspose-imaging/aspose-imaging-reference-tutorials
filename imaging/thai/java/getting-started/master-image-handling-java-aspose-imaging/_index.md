@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีการโหลดและบีบอัดรูปภาพ PNG อย่างมีประสิทธิภาพใน Java โดยใช้ Aspose.Imaging ค้นพบเทคนิคในการจัดการรูปภาพที่เหมาะสมที่สุดด้วยตัวอย่างจริง"
-"title": "บทช่วยสอน Java ของ Aspose.Imaging &#58; การโหลดและการบีบอัดรูปภาพหลัก"
+"title": "บทช่วยสอน Java ของ Aspose.Imaging: การโหลดและการบีบอัดรูปภาพหลัก"
 "url": "/th/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

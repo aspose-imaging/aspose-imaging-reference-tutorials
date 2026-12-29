@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh BMP sang PDF bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, các bước chuyển đổi và mẹo tối ưu hóa."
-"title": "Chuyển đổi BMP sang PDF bằng Aspose.Imaging .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi BMP sang PDF bằng Aspose.Imaging .NET: Hướng dẫn từng bước"
 "url": "/vi/net/format-conversion-export/convert-bmp-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

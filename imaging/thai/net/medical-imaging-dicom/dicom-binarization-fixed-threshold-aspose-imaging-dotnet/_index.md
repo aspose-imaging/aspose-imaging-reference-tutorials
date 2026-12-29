@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการดำเนินการไบนารีภาพ DICOM ด้วยเกณฑ์คงที่โดยใช้ Aspose.Imaging สำหรับ .NET คู่มือนี้ครอบคลุมถึงเคล็ดลับการตั้งค่า การใช้งาน และการปรับแต่ง"
-"title": "การแปลงไบนารีของ DICOM ใน .NET โดยใช้ Aspose.Imaging&#58; คำแนะนำเกี่ยวกับเกณฑ์คงที่"
+"title": "การแปลงไบนารีของ DICOM ใน .NET โดยใช้ Aspose.Imaging: คำแนะนำเกี่ยวกับเกณฑ์คงที่"
 "url": "/th/net/medical-imaging-dicom/dicom-binarization-fixed-threshold-aspose-imaging-dotnet/"
 "weight": 1
 ---

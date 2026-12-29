@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 Windows 메타파일(WMF) 그래픽을 만들고 조작하는 방법을 알아보세요. 벡터 기반 이미지, 도형, 텍스트로 애플리케이션을 더욱 풍부하게 만들어 보세요."
-"title": "Aspose.Imaging for .NET을 사용하여 WMF 그래픽 마스터하기&#58; 벡터 이미지 만들기 및 그리기"
+"title": "Aspose.Imaging for .NET을 사용하여 WMF 그래픽 마스터하기: 벡터 이미지 만들기 및 그리기"
 "url": "/ko/net/image-creation-drawing/aspose-imaging-dotnet-create-draw-wmf-graphics/"
 "weight": 1
 ---

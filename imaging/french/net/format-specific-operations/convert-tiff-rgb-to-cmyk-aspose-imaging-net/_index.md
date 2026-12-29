@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à convertir des images TIFF RVB en CMJN à l'aide d'Aspose.Imaging pour .NET avec ce guide complet, idéal pour l'impression et la conception graphique."
-"title": "Convertir un fichier TIFF RVB en CMJN à l'aide d'Aspose.Imaging pour .NET &#58; un guide étape par étape"
+"title": "Convertir un fichier TIFF RVB en CMJN à l'aide d'Aspose.Imaging pour .NET: un guide étape par étape"
 "url": "/fr/net/format-specific-operations/convert-tiff-rgb-to-cmyk-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh sang thang độ xám hiệu quả bằng Aspose.Imaging cho .NET, nâng cao nội dung kỹ thuật số của bạn trong các ứng dụng web và máy tính để bàn."
-"title": "Chuyển đổi hình ảnh sang thang độ xám với Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi hình ảnh sang thang độ xám với Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/color-brightness-adjustments/aspose-imaging-dotnet-grayscale-image/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u SVG-bestanden kunt converteren naar gecomprimeerd SVGZ-formaat met Aspose.Imaging voor .NET, waarmee u de efficiëntie en prestaties van webafbeeldingen kunt verbeteren."
-"title": "Converteer SVG naar SVGZ met Aspose.Imaging voor .NET&#58; een complete handleiding"
+"title": "Converteer SVG naar SVGZ met Aspose.Imaging voor .NET: een complete handleiding"
 "url": "/nl/net/vector-graphics-svg/convert-svg-to-svgz-aspose-imaging-net/"
 "weight": 1
 ---

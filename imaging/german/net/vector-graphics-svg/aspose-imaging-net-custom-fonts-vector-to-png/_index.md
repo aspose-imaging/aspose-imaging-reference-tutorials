@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Meistern Sie Aspose.Imaging für .NET, indem Sie lernen, benutzerdefinierte Schriftarten zu verwenden und Vektorgrafiken wie SVG in PNG mit konsistenter Darstellung zu konvertieren. Perfekt für .NET-Entwickler."
-"title": "Aspose.Imaging .NET&#58; Konvertieren Sie Vektorgrafiken mit benutzerdefinierten Schriftarten in PNG"
+"title": "Aspose.Imaging .NET: Konvertieren Sie Vektorgrafiken mit benutzerdefinierten Schriftarten in PNG"
 "url": "/de/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

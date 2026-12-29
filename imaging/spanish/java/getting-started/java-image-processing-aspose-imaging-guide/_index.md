@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a dominar el procesamiento de imágenes en Java con Aspose.Imaging. Esta guía explica cómo cargar, almacenar en caché, ajustar la gamma y guardar imágenes de forma eficiente."
-"title": "Procesamiento de imágenes en Java con Aspose.Imaging&#58; una guía completa"
+"title": "Procesamiento de imágenes en Java con Aspose.Imaging: una guía completa"
 "url": "/es/java/getting-started/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

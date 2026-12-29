@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak metinle gelişmiş meta dosya grafikleri (EMF) oluşturmayı ve kaydetmeyi öğrenin. Bu kılavuz, kurulum, metin çizme ve vektör grafiklerinizi kaydetmeyi kapsar."
-"title": "Aspose.Imaging for .NET&#58; Metinli EMF Grafikleri Nasıl Oluşturulur ve Kaydedilir"
+"title": "Aspose.Imaging for .NET: Metinli EMF Grafikleri Nasıl Oluşturulur ve Kaydedilir"
 "url": "/tr/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

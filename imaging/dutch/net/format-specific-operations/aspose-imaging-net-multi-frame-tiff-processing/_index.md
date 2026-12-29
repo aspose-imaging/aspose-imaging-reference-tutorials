@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u efficiënt multi-frame TIFF-afbeeldingen kunt beheren met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, het laden, verwerken en opslaan van frames afzonderlijk."
-"title": "Beheers multi-frame TIFF-verwerking met Aspose.Imaging .NET&#58; een uitgebreide handleiding"
+"title": "Beheers multi-frame TIFF-verwerking met Aspose.Imaging .NET: een uitgebreide handleiding"
 "url": "/nl/net/format-specific-operations/aspose-imaging-net-multi-frame-tiff-processing/"
 "weight": 1
 ---

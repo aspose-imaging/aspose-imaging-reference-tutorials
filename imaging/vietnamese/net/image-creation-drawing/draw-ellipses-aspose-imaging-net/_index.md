@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách vẽ hình elip trên hình ảnh bằng Aspose.Imaging cho .NET. Hướng dẫn từng bước này bao gồm cài đặt, triển khai mã và ứng dụng thực tế."
-"title": "Cách vẽ hình elip trên ảnh bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách vẽ hình elip trên ảnh bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-creation-drawing/draw-ellipses-aspose-imaging-net/"
 "weight": 1
 ---

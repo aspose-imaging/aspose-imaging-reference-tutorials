@@ -1,5 +1,5 @@
 ---
-title: "Animating Graphics in .NET with Aspose.Imaging&#58; A Complete Guide"
+title: "Animating Graphics in .NET with Aspose.Imaging: A Complete Guide"
 description: "Learn how to animate graphics in your .NET applications using Aspose.Imaging. This guide covers everything from setting up scenes to implementing animations for UI/UX enhancement."
 date: "2025-06-03"
 weight: 1

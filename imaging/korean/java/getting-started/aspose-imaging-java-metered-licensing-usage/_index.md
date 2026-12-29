@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java에서 계량형 라이선스를 설정하고 모니터링하여 비용 효율적인 이미지 처리를 보장하는 방법을 알아보세요. API 사용 최적화에 적합합니다."
-"title": "Aspose.Imaging Java&#58; 효율적인 API 사용을 위한 계량형 라이선스 구현"
+"title": "Aspose.Imaging Java: 효율적인 API 사용을 위한 계량형 라이선스 구현"
 "url": "/ko/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

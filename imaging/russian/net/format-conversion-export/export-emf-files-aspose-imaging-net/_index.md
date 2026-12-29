@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как преобразовать файлы Enhanced Metafile (EMF) в различные растровые форматы с помощью Aspose.Imaging для .NET. В этом руководстве рассматриваются методы настройки, конфигурации и преобразования."
-"title": "Экспорт файлов EMF в растровые форматы с помощью Aspose.Imaging for .NET&#58; Полное руководство"
+"title": "Экспорт файлов EMF в растровые форматы с помощью Aspose.Imaging for .NET: Полное руководство"
 "url": "/ru/net/format-conversion-export/export-emf-files-aspose-imaging-net/"
 "weight": 1
 ---

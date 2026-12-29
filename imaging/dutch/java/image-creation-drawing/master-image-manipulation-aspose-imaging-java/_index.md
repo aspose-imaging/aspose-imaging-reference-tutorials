@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je afbeeldingen efficiënt kunt laden, tekenen en opslaan met Aspose.Imaging voor Java. Ideaal voor ontwikkelaars die op zoek zijn naar krachtige beeldverwerkingsmogelijkheden."
-"title": "Beheers beeldmanipulatie in Java met Aspose.Imaging&#58; een complete gids"
+"title": "Beheers beeldmanipulatie in Java met Aspose.Imaging: een complete gids"
 "url": "/nl/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/"
 "weight": 1
 ---

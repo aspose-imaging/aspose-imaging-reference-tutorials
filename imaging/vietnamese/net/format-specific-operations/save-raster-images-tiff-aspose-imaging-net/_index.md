@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách lưu ảnh raster dưới dạng tệp TIFF bằng Aspose.Imaging cho .NET với tính năng nén AdobeDeflate, tối ưu hóa kích thước tệp mà không làm giảm chất lượng."
-"title": "Lưu hình ảnh Raster dưới dạng TIFF bằng Aspose.Imaging .NET&#58; Hướng dẫn nén AdobeDeflate"
+"title": "Lưu hình ảnh Raster dưới dạng TIFF bằng Aspose.Imaging .NET: Hướng dẫn nén AdobeDeflate"
 "url": "/vi/net/format-specific-operations/save-raster-images-tiff-aspose-imaging-net/"
 "weight": 1
 ---

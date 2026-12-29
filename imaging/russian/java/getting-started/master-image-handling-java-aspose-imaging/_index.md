@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно загружать и сжимать изображения PNG в Java с помощью Aspose.Imaging. Откройте для себя методы оптимизированной обработки изображений с практическими примерами."
-"title": "Aspose.Imaging Java Tutorial&#58; Загрузка и сжатие главного изображения"
+"title": "Aspose.Imaging Java Tutorial: Загрузка и сжатие главного изображения"
 "url": "/ru/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

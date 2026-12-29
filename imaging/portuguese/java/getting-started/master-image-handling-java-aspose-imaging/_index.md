@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a carregar e compactar imagens PNG com eficiência em Java usando Aspose.Imaging. Descubra técnicas para otimizar o processamento de imagens com exemplos práticos."
-"title": "Tutorial Java Aspose.Imaging&#58; Carregamento e compactação de imagens"
+"title": "Tutorial Java Aspose.Imaging: Carregamento e compactação de imagens"
 "url": "/pt/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

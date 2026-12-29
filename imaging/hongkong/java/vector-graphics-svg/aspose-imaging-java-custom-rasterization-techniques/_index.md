@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習在 Aspose.Imaging Java 中自訂光柵化。輕鬆將 EMF、ODG、SVG 和 WMF 等向量格式轉換為高品質的 PNG。"
-"title": "Aspose.Imaging Java&#58; 適用於 EMF、ODG、SVG、WMF 的高階自訂光柵化"
+"title": "Aspose.Imaging Java: 適用於 EMF、ODG、SVG、WMF 的高階自訂光柵化"
 "url": "/zh-hant/java/vector-graphics-svg/aspose-imaging-java-custom-rasterization-techniques/"
 "weight": 1
 ---

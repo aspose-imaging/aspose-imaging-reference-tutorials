@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a carregar e recortar imagens com eficiência em Java usando o Aspose.Imaging. Melhore o desempenho do seu aplicativo com guias passo a passo sobre técnicas de cache e recorte."
-"title": "Aspose.Imaging Java&#58; Domine técnicas eficientes de carregamento e corte de imagens"
+"title": "Aspose.Imaging Java: Domine técnicas eficientes de carregamento e corte de imagens"
 "url": "/pt/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

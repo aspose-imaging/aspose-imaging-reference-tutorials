@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie zapisywać strumieniowe dane TIFF przy użyciu Aspose.Imaging dla .NET z tego kompleksowego przewodnika. Opanuj techniki przetwarzania obrazu i obsługi plików."
-"title": "Zapisywanie strumieniowych danych TIFF przy użyciu Aspose.Imaging w .NET&#58; Kompletny przewodnik"
+"title": "Zapisywanie strumieniowych danych TIFF przy użyciu Aspose.Imaging w .NET: Kompletny przewodnik"
 "url": "/pl/net/format-specific-operations/save-tiff-stream-data-aspose-imaging-net/"
 "weight": 1
 ---

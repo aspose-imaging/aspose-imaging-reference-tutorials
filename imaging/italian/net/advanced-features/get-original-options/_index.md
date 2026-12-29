@@ -2,7 +2,7 @@
 "description": "Sfrutta appieno il potenziale di Aspose.Imaging per .NET con la nostra guida passo passo per ottenere opzioni originali. Scopri come lavorare con le immagini nelle tue applicazioni .NET con facilità."
 "linktitle": "Ottieni le opzioni originali in Aspose.Imaging per .NET"
 "second_title": "API di elaborazione delle immagini .NET Aspose.Imaging"
-"title": "Padroneggiare Aspose.Imaging per .NET&#58; una guida per ottenere le opzioni delle immagini originali"
+"title": "Padroneggiare Aspose.Imaging per .NET: una guida per ottenere le opzioni delle immagini originali"
 "url": "/it/net/advanced-features/get-original-options/"
 "weight": 10
 ---

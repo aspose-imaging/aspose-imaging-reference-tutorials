@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar y guardar imágenes eficientemente con Aspose.Imaging para Java. Mejore sus habilidades de procesamiento de imágenes con esta guía completa."
-"title": "Tutorial de Aspose.Imaging para Java&#58; Cargar y guardar imágenes"
+"title": "Tutorial de Aspose.Imaging para Java: Cargar y guardar imágenes"
 "url": "/es/java/image-loading-saving/load-save-images-aspose-imaging-java/"
 "weight": 1
 ---

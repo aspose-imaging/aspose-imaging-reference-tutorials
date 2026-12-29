@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Impara a elaborare le immagini in Java usando Aspose.Imaging. Questa guida illustra il caricamento, l'identificazione dei formati, l'impostazione delle opzioni di rasterizzazione e il rendering del testo."
-"title": "Tutorial Java su Aspose.Imaging&#58; come padroneggiare l'elaborazione delle immagini e l'identificazione del formato"
+"title": "Tutorial Java su Aspose.Imaging: come padroneggiare l'elaborazione delle immagini e l'identificazione del formato"
 "url": "/it/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

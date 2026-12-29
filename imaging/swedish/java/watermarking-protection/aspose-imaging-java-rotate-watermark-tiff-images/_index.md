@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du enkelt roterar och lägger till vattenstämplar i TIFF-bilder med Aspose.Imaging för Java. Perfekt för utvecklare som söker avancerade bildmanipulationstekniker."
-"title": "Aspose.Imaging Java&#50; Rotera och vattenstämpla TIFF-bilder med lätthet"
+"title": "Aspose.Imaging Java: Rotera och vattenstämpla TIFF-bilder med lätthet"
 "url": "/sv/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

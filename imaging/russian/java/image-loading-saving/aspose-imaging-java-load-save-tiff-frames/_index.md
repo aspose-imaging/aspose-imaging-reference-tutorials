@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно загружать, обрабатывать и сохранять кадры TIFF с помощью Aspose.Imaging для Java. Это руководство содержит практические шаги по улучшению ваших приложений обработки изображений."
-"title": "Aspose.Imaging Java&#58; Эффективная загрузка и сохранение кадров TIFF"
+"title": "Aspose.Imaging Java: Эффективная загрузка и сохранение кадров TIFF"
 "url": "/ru/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

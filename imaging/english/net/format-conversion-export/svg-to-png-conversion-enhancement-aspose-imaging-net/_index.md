@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide&#58; Convert SVG to PNG and Enhance Images Using Aspose.Imaging for .NET"
+title: "Comprehensive Guide: Convert SVG to PNG and Enhance Images Using Aspose.Imaging for .NET"
 description: "Learn how to seamlessly convert SVG files into high-quality PNGs and enhance them with custom graphics using Aspose.Imaging for .NET. Perfect for developers seeking efficient image processing solutions."
 date: "2025-06-02"
 weight: 1

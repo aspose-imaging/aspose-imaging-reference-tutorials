@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Kuasai penggabungan gambar dengan Aspose.Imaging untuk Java. Pelajari cara melapisi gambar dengan transparansi alfa menggunakan tutorial lengkap ini."
-"title": "Cara Memadukan Gambar Menggunakan Aspose.Imaging untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memadukan Gambar Menggunakan Aspose.Imaging untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/image-creation-drawing/blend-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách sử dụng Aspose.Imaging .NET để chỉnh sửa hình ảnh TIFF liền mạch. Hướng dẫn này bao gồm cách sao chép, đổi tên và chỉnh sửa hình ảnh TIFF hiệu quả."
-"title": "Làm chủ thao tác TIFF với Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác TIFF với Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/master-tiff-manipulation-aspose-imaging-net/"
 "weight": 1
 ---

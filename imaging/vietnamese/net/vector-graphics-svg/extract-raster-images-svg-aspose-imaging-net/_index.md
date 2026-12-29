@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách trích xuất hiệu quả hình ảnh raster từ tệp SVG bằng Aspose.Imaging cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách trích xuất hình ảnh Raster từ SVG bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách trích xuất hình ảnh Raster từ SVG bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/vector-graphics-svg/extract-raster-images-svg-aspose-imaging-net/"
 "weight": 1
 ---

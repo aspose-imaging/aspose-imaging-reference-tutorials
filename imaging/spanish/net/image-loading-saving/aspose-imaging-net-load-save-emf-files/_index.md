@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a cargar y guardar fácilmente archivos de metarchivo mejorado (EMF) en sus aplicaciones .NET con Aspose.Imaging. Esta guía completa abarca técnicas de integración, carga, guardado y optimización."
-"title": "Aspose.Imaging .NET&#58; Cómo cargar y guardar archivos EMF fácilmente"
+"title": "Aspose.Imaging .NET: Cómo cargar y guardar archivos EMF fácilmente"
 "url": "/es/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

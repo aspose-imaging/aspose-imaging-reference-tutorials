@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách thay đổi kích thước, cắt và xoay hình ảnh WebP hiệu quả bằng Aspose.Imaging cho .NET. Tăng cường khả năng xử lý hình ảnh của ứng dụng ngay hôm nay!"
-"title": "Làm chủ việc xử lý hình ảnh WebP trong .NET&#58; Thay đổi kích thước, cắt và xoay bằng Aspose.Imaging"
+"title": "Làm chủ việc xử lý hình ảnh WebP trong .NET: Thay đổi kích thước, cắt và xoay bằng Aspose.Imaging"
 "url": "/vi/net/image-transformations/master-webp-manipulation-net-resize-crop-rotate-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 復原損壞的 TIFF 檔案。本指南涵蓋 C# 的設定、配置和實際範例。"
-"title": "Aspose.Imaging for .NET&#58; 使用 C# 恢復損壞的 TIFF 文件"
+"title": "Aspose.Imaging for .NET: 使用 C# 恢復損壞的 TIFF 文件"
 "url": "/zh-hant/net/format-specific-operations/aspose-imaging-tiff-recovery-net/"
 "weight": 1
 ---

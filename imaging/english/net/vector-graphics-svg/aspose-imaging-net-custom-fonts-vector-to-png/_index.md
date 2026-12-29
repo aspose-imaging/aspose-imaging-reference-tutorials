@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging .NET&#58; Convert Vector Graphics to PNG Using Custom Fonts"
+title: "Aspose.Imaging .NET: Convert Vector Graphics to PNG Using Custom Fonts"
 description: "Master Aspose.Imaging for .NET by learning how to use custom fonts and convert vector graphics like SVG to PNG with consistent rendering. Perfect for .NET developers."
 date: "2025-06-03"
 weight: 1

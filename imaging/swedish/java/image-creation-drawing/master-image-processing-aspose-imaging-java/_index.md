@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Bemästra bildbehandling i Java med Aspose.Imaging. Lär dig hur du laddar, binariserar och sparar PNG-bilder effektivt. Perfekt för utvecklare som förbättrar applikationer."
-"title": "Aspose.Imaging Java&#50; Laddar och binariserar PNG-bilder för utvecklare"
+"title": "Aspose.Imaging Java: Laddar och binariserar PNG-bilder för utvecklare"
 "url": "/sv/java/image-creation-drawing/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

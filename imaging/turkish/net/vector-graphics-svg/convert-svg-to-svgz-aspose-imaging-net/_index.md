@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak SVG dosyalarını sıkıştırılmış SVGZ formatına nasıl dönüştüreceğinizi öğrenin, web grafiklerinin verimliliğini ve performansını artırın."
-"title": "Aspose.Imaging for .NET Kullanarak SVG'yi SVGZ'ye Dönüştürme&#58; Tam Bir Kılavuz"
+"title": "Aspose.Imaging for .NET Kullanarak SVG'yi SVGZ'ye Dönüştürme: Tam Bir Kılavuz"
 "url": "/tr/net/vector-graphics-svg/convert-svg-to-svgz-aspose-imaging-net/"
 "weight": 1
 ---

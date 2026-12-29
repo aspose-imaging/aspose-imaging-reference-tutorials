@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naucz się efektywnie zmieniać rozmiar obrazów za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje resampling Lanczos, zapewniając wysokiej jakości rezultaty."
-"title": "Opanuj zmianę rozmiaru obrazu w .NET z Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Opanuj zmianę rozmiaru obrazu w .NET z Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/net/image-transformations/master-image-resizing-aspose-imaging-dotnet/"
 "weight": 1
 ---

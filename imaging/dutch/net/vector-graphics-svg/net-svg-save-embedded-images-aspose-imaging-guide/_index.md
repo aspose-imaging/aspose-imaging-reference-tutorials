@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u .NET SVG-bestanden met ingesloten afbeeldingen kunt opslaan met Aspose.Imaging. Verbeter de grafische mogelijkheden van uw applicatie moeiteloos."
-"title": ".NET SVG opslaan met ingesloten afbeeldingen&#58; een complete handleiding voor het gebruik van Aspose.Imaging"
+"title": ".NET SVG opslaan met ingesloten afbeeldingen: een complete handleiding voor het gebruik van Aspose.Imaging"
 "url": "/nl/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

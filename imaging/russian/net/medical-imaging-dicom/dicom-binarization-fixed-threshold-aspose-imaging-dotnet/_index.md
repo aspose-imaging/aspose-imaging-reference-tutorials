@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как выполнить бинаризацию изображений DICOM с фиксированным порогом с помощью Aspose.Imaging для .NET. В этом руководстве рассматриваются советы по настройке, внедрению и оптимизации."
-"title": "Бинаризация DICOM в .NET с использованием Aspose.Imaging&#58; Руководство по фиксированному порогу"
+"title": "Бинаризация DICOM в .NET с использованием Aspose.Imaging: Руководство по фиксированному порогу"
 "url": "/ru/net/medical-imaging-dicom/dicom-binarization-fixed-threshold-aspose-imaging-dotnet/"
 "weight": 1
 ---

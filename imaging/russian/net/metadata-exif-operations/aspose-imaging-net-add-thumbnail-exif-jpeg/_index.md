@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как встраивать миниатюры в данные EXIF файлов JPEG с помощью Aspose.Imaging для .NET. Улучшите управление метаданными изображений с помощью этого всеобъемлющего руководства."
-"title": "Добавление миниатюры в EXIF в JPEG с помощью Aspose.Imaging .NET&#58; Пошаговое руководство"
+"title": "Добавление миниатюры в EXIF в JPEG с помощью Aspose.Imaging .NET: Пошаговое руководство"
 "url": "/ru/net/metadata-exif-operations/aspose-imaging-net-add-thumbnail-exif-jpeg/"
 "weight": 1
 ---

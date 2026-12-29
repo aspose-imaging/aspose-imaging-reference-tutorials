@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके TIFF छवियों को आसानी से घुमाना और वॉटरमार्क जोड़ना सीखें। उन्नत छवि हेरफेर तकनीकों की तलाश करने वाले डेवलपर्स के लिए आदर्श।"
-"title": "Aspose.Imaging Java&#58; आसानी से TIFF छवियों को घुमाएँ और वॉटरमार्क करें"
+"title": "Aspose.Imaging Java: आसानी से TIFF छवियों को घुमाएँ और वॉटरमार्क करें"
 "url": "/hi/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

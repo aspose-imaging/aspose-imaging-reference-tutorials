@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a cargar, almacenar en caché y recortar imágenes de forma eficiente con Aspose.Imaging para .NET. Este tutorial explica las prácticas recomendadas para la transformación de imágenes en sus aplicaciones .NET."
-"title": "Carga y recorte eficiente de imágenes con Aspose.Imaging para .NET&#58; guía paso a paso"
+"title": "Carga y recorte eficiente de imágenes con Aspose.Imaging para .NET: guía paso a paso"
 "url": "/es/net/image-transformations/load-crop-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

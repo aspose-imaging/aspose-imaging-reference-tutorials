@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Java 中的 Aspose.Imaging 載入 SVG 映像並將其轉換為 PNG。使用強大的影像處理功能增強您的專案。"
-"title": "Aspose.Imaging Java&#58;輕鬆載入和轉換 SVG 為 PNG"
+"title": "Aspose.Imaging Java:輕鬆載入和轉換 SVG 為 PNG"
 "url": "/zh-hant/java/vector-graphics-svg/mastering-aspose-imaging-java-svg-load-convert/"
 "weight": 1
 ---

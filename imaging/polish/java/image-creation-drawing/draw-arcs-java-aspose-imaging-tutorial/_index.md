@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak rysować łuki na obrazach za pomocą Aspose.Imaging for Java. Opanuj konfiguracje BMP i ulepsz swoją grafikę dzięki temu szczegółowemu przewodnikowi."
-"title": "Jak rysować łuki w Javie za pomocą Aspose.Imaging&#58; - kompletny samouczek"
+"title": "Jak rysować łuki w Javie za pomocą Aspose.Imaging: - kompletny samouczek"
 "url": "/pl/java/image-creation-drawing/draw-arcs-java-aspose-imaging-tutorial/"
 "weight": 1
 ---

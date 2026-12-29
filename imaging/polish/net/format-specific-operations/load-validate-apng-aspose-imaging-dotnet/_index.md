@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak skutecznie ładować i weryfikować obrazy Animated Portable Network Graphics (APNG) przy użyciu Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, implementację, weryfikację i rozwiązywanie problemów."
-"title": "Ładowanie i sprawdzanie poprawności obrazów APNG przy użyciu Aspose.Imaging w .NET&#58; Podręcznik programisty"
+"title": "Ładowanie i sprawdzanie poprawności obrazów APNG przy użyciu Aspose.Imaging w .NET: Podręcznik programisty"
 "url": "/pl/net/format-specific-operations/load-validate-apng-aspose-imaging-dotnet/"
 "weight": 1
 ---

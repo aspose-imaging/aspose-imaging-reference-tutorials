@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách xử lý hình ảnh trong Java bằng Aspose.Imaging. Hướng dẫn này bao gồm tải, xác định định dạng, thiết lập tùy chọn rasterization và hiển thị văn bản."
-"title": "Hướng dẫn Java Aspose.Imaging&#58; Xử lý hình ảnh và nhận dạng định dạng"
+"title": "Hướng dẫn Java Aspose.Imaging: Xử lý hình ảnh và nhận dạng định dạng"
 "url": "/vi/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

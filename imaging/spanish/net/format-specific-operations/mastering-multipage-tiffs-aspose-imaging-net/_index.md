@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a crear eficientemente archivos TIFF multipágina con Aspose.Imaging para .NET. Esta guía explica cómo cargar imágenes, optimizar el rendimiento y sus aplicaciones prácticas."
-"title": "Domine la creación de TIFF multipágina con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Domine la creación de TIFF multipágina con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-specific-operations/mastering-multipage-tiffs-aspose-imaging-net/"
 "weight": 1
 ---

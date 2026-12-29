@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for Java&#58; Effortless DICOM Image Loading and Saving"
+title: "Aspose.Imaging for Java: Effortless DICOM Image Loading and Saving"
 description: "Learn how to efficiently load and save DICOM images using Aspose.Imaging for Java. Master essential techniques with real-world applications."
 date: "2025-06-04"
 weight: 1

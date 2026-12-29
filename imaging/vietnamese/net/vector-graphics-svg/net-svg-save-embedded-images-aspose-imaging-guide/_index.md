@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách lưu tệp .NET SVG có hình ảnh nhúng bằng Aspose.Imaging. Nâng cao khả năng đồ họa của ứng dụng một cách dễ dàng."
-"title": ".NET SVG Lưu với Hình ảnh nhúng&#58; Hướng dẫn đầy đủ sử dụng Aspose.Imaging"
+"title": ".NET SVG Lưu với Hình ảnh nhúng: Hướng dẫn đầy đủ sử dụng Aspose.Imaging"
 "url": "/vi/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

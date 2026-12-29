@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Ismerd meg, hogyan konvertálhatsz DjVu képeket kiváló minőségű TIFF fájlokká az Aspose.Imaging for Java segítségével. Ez az útmutató a telepítést, a konfigurációt és a többoldalas exportálási lehetőségeket ismerteti."
-"title": "DjVu konvertálása TIFF-be az Aspose.Imaging for Java segítségével&#58; Teljes körű útmutató"
+"title": "DjVu konvertálása TIFF-be az Aspose.Imaging for Java segítségével: Teljes körű útmutató"
 "url": "/hu/java/image-loading-saving/djvu-to-tiff-aspose-imaging-java/"
 "weight": 1
 ---

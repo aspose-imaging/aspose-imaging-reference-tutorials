@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как бинаризировать изображения BMP с помощью порогового алгоритма Брэдли в Aspose.Imaging для .NET. Следуйте этому пошаговому руководству для эффективной обработки изображений."
-"title": "Бинаризация изображений BMP с помощью Aspose.Imaging .NET&#58; Полное руководство"
+"title": "Бинаризация изображений BMP с помощью Aspose.Imaging .NET: Полное руководство"
 "url": "/ru/net/format-specific-operations/bmp-binarization-aspose-imaging-net/"
 "weight": 1
 ---

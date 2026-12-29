@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके JPG का आकार बदलना और मल्टी-फ़्रेम TIFF फ़ाइलें बनाना सीखें। इस चरण-दर-चरण ट्यूटोरियल के साथ अपने इमेज प्रोसेसिंग कौशल को बढ़ाएँ।"
-"title": "Aspose.Imaging Java की सहायता से JPG का आकार बदलें और TIFF बनाएँ&#58; संपूर्ण गाइड"
+"title": "Aspose.Imaging Java की सहायता से JPG का आकार बदलें और TIFF बनाएँ: संपूर्ण गाइड"
 "url": "/hi/java/getting-started/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "형식 변환 및 크기 조절을 포함한 포괄적인 이미지 처리 기능을 갖춘 Aspose.Imaging for Java를 활용하는 방법을 알아보세요. 지금 바로 Java 앱의 효율성을 높여 보세요!"
-"title": "Java용 Aspose.Imaging 마스터하기&#58; 이미지 처리 기술 및 최적화"
+"title": "Java용 Aspose.Imaging 마스터하기: 이미지 처리 기술 및 최적화"
 "url": "/ko/java/image-transformations/mastering-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và xác thực hiệu quả hình ảnh Animated Portable Network Graphics (APNG) bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai, xác thực và khắc phục sự cố."
-"title": "Tải và xác thực hình ảnh APNG bằng Aspose.Imaging trong .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tải và xác thực hình ảnh APNG bằng Aspose.Imaging trong .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/format-specific-operations/load-validate-apng-aspose-imaging-dotnet/"
 "weight": 1
 ---

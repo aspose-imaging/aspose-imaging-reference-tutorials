@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải, nhị phân hóa hiệu quả bằng phương pháp của Otsu và lưu hình ảnh DICOM dưới dạng tệp BMP với Aspose.Imaging for Java. Đơn giản hóa các tác vụ chụp ảnh y tế của bạn ngay hôm nay!"
-"title": "Làm chủ xử lý DICOM trong Java với Aspose.Imaging&#58; Tải, nhị phân hóa và lưu BMP"
+"title": "Làm chủ xử lý DICOM trong Java với Aspose.Imaging: Tải, nhị phân hóa và lưu BMP"
 "url": "/vi/java/medical-imaging-dicom/loading-processing-dicom-aspose-imaging-java/"
 "weight": 1
 ---

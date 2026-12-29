@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a crear archivos PSD indexados con Aspose.Imaging para .NET, optimizando su flujo de trabajo y la calidad de imagen. Siga esta guía completa para una gestión eficiente del color en imágenes digitales."
-"title": "Cómo crear archivos PSD indexados con Aspose.Imaging para .NET&#58; guía paso a paso"
+"title": "Cómo crear archivos PSD indexados con Aspose.Imaging para .NET: guía paso a paso"
 "url": "/es/net/format-specific-operations/create-indexed-psd-aspose-imaging-net/"
 "weight": 1
 ---

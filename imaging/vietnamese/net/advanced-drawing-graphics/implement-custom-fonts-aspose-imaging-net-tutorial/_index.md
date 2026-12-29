@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách nâng cao ứng dụng .NET của bạn bằng cách triển khai phông chữ tùy chỉnh trong hình ảnh bằng Aspose.Imaging. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Triển khai Phông chữ Tùy chỉnh trong Hình ảnh với Aspose.Imaging .NET&#58; Hướng dẫn Toàn diện"
+"title": "Triển khai Phông chữ Tùy chỉnh trong Hình ảnh với Aspose.Imaging .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/advanced-drawing-graphics/implement-custom-fonts-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

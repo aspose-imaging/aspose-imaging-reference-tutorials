@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách triển khai cấp phép theo mét với Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và các ứng dụng thực tế để tối ưu hóa việc sử dụng API hiệu quả."
-"title": "Triển khai cấp phép theo mét trong Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Triển khai cấp phép theo mét trong Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

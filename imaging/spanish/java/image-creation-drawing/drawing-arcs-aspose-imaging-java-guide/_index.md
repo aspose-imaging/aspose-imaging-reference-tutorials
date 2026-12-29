@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprende a dibujar arcos con Aspose.Imaging para Java con esta guía completa. Mejora tus imágenes de mapa de bits fácilmente dominando la manipulación de imágenes y el dibujo gráfico."
-"title": "Aspose.Imaging Java&#58; Cómo dibujar arcos en imágenes de mapa de bits (Guía completa)"
+"title": "Aspose.Imaging Java: Cómo dibujar arcos en imágenes de mapa de bits (Guía completa)"
 "url": "/es/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

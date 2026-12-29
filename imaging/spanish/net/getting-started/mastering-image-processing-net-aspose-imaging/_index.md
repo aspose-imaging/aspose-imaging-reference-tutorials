@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a dominar el procesamiento de imágenes en .NET con Aspose.Imaging. Esta guía explica cómo cargar, recortar y guardar imágenes de forma eficiente."
-"title": "Domine el procesamiento de imágenes en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Domine el procesamiento de imágenes en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/getting-started/mastering-image-processing-net-aspose-imaging/"
 "weight": 1
 ---

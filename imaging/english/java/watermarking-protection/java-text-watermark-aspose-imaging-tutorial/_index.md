@@ -1,5 +1,5 @@
 ---
-title: "Java Text Watermarking with Aspose.Imaging&#58; A Step-by-Step Guide"
+title: "Java Text Watermarking with Aspose.Imaging: A Step-by-Step Guide"
 description: "Learn how to create effective text watermarks in Java using Aspose.Imaging. Protect your images by adding professional branding effortlessly."
 date: "2025-06-04"
 weight: 1

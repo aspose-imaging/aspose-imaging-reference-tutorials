@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách thay đổi kích thước hiệu quả hình ảnh Windows Metafile (WMF) và chuyển đổi nó thành PNG bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm toàn bộ quy trình với các ví dụ mã."
-"title": "Thay đổi kích thước và chuyển đổi WMF sang PNG bằng Aspose.Imaging .NET&#58; Hướng dẫn đầy đủ"
+"title": "Thay đổi kích thước và chuyển đổi WMF sang PNG bằng Aspose.Imaging .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/format-conversion-export/resize-wmf-to-png-aspose-imaging-net/"
 "weight": 1
 ---

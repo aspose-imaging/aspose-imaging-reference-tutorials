@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je SVG-bestanden efficiënt naar PDF converteert met Aspose.Imaging voor Java. Verwerk lettertypen, optimaliseer de prestaties en implementeer ze in praktijksituaties."
-"title": "Aspose.Imaging Java&#58; SVG naar PDF converteren met lettertypeverwerking"
+"title": "Aspose.Imaging Java: SVG naar PDF converteren met lettertypeverwerking"
 "url": "/nl/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

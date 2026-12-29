@@ -1,5 +1,5 @@
 ---
-title: "Load & Edit PNG Images Using Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "Load & Edit PNG Images Using Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to load and edit PNG images using Aspose.Imaging for .NET. This guide covers pixel data manipulation, image creation with custom resolutions, and more."
 date: "2025-06-03"
 weight: 1

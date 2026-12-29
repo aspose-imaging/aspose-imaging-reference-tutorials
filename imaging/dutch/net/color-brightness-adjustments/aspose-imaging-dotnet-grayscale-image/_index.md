@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u afbeeldingen efficiënt naar grijstinten kunt converteren met Aspose.Imaging voor .NET, waarmee u uw digitale content in web- en desktoptoepassingen kunt verbeteren."
-"title": "Afbeeldingen converteren naar grijstinten met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen converteren naar grijstinten met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/color-brightness-adjustments/aspose-imaging-dotnet-grayscale-image/"
 "weight": 1
 ---

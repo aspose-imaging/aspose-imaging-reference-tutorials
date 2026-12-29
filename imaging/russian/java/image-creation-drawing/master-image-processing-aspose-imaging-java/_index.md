@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Освойте обработку изображений в Java с помощью Aspose.Imaging. Узнайте, как эффективно загружать, бинаризировать и сохранять изображения PNG. Идеально подходит для разработчиков, улучшающих приложения."
-"title": "Aspose.Imaging Java&#58; Загрузка и бинаризация изображений PNG для разработчиков"
+"title": "Aspose.Imaging Java: Загрузка и бинаризация изображений PNG для разработчиков"
 "url": "/ru/java/image-creation-drawing/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à dessiner des arcs avec Aspose.Imaging pour Java grâce à ce guide complet. Améliorez vos images bitmap sans effort en maîtrisant la manipulation d'images et le dessin graphique."
-"title": "Aspose.Imaging Java &#58; Comment dessiner des arcs sur des images bitmap (Guide complet)"
+"title": "Aspose.Imaging Java: Comment dessiner des arcs sur des images bitmap (Guide complet)"
 "url": "/fr/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Μάθετε πώς να μετατρέπετε αποτελεσματικά εικόνες TIFF σε παρτίδες χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Imaging με αυτόν τον λεπτομερή οδηγό. Βελτιώστε τις εφαρμογές .NET σας τώρα!"
-"title": "Μετατροπή TIFF σε παρτίδα σε .NET χρησιμοποιώντας το Aspose.Imaging&#58; Ένας πλήρης οδηγός"
+"title": "Μετατροπή TIFF σε παρτίδα σε .NET χρησιμοποιώντας το Aspose.Imaging: Ένας πλήρης οδηγός"
 "url": "/el/net/batch-processing-multi-threading/batch-tiff-conversion-net-aspose-imaging/"
 "weight": 1
 ---

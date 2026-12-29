@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come regolare la luminosità delle immagini con Aspose.Imaging per .NET. Questa guida illustra come caricare, manipolare e salvare le immagini, ideale per migliorare le tue applicazioni .NET."
-"title": "Regolare la luminosità dell'immagine utilizzando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Regolare la luminosità dell'immagine utilizzando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/color-brightness-adjustments/adjust-image-brightness-aspose-imaging-net/"
 "weight": 1
 ---

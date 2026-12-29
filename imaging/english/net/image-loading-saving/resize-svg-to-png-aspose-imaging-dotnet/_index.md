@@ -1,5 +1,5 @@
 ---
-title: "Resize SVG to PNG with Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Resize SVG to PNG with Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to resize and convert SVG images to PNG using Aspose.Imaging in .NET. Streamline your image processing workflows with this step-by-step tutorial."
 date: "2025-06-03"
 weight: 1

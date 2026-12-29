@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come disegnare rettangoli in file BMP usando Aspose.Imaging per Java. Questo tutorial tratta la configurazione, le tecniche di disegno e le applicazioni pratiche per gli sviluppatori."
-"title": "Disegna rettangoli in BMP con Aspose.Imaging per Java&#58; una guida completa"
+"title": "Disegna rettangoli in BMP con Aspose.Imaging per Java: una guida completa"
 "url": "/it/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

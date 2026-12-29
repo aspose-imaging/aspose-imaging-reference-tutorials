@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara membuat tanda air teks yang efektif di Java menggunakan Aspose.Imaging. Lindungi gambar Anda dengan menambahkan merek profesional dengan mudah."
-"title": "Watermarking Teks Java dengan Aspose.Imaging&#58; Panduan Langkah demi Langkah"
+"title": "Watermarking Teks Java dengan Aspose.Imaging: Panduan Langkah demi Langkah"
 "url": "/id/java/watermarking-protection/java-text-watermark-aspose-imaging-tutorial/"
 "weight": 1
 ---

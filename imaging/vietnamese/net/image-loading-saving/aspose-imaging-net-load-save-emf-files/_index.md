@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và lưu tệp Enhanced Metafile (EMF) dễ dàng trong ứng dụng .NET của bạn bằng Aspose.Imaging. Hướng dẫn toàn diện này bao gồm các kỹ thuật tích hợp, tải, lưu và tối ưu hóa."
-"title": "Aspose.Imaging .NET&#58; Cách Tải và Lưu Tệp EMF Dễ Dàng"
+"title": "Aspose.Imaging .NET: Cách Tải và Lưu Tệp EMF Dễ Dàng"
 "url": "/vi/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

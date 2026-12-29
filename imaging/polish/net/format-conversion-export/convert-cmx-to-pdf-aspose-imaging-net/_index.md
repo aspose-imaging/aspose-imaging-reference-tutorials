@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak konwertować obrazy CMX do formatu PDF za pomocą Aspose.Imaging dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby łatwo zintegrować je z przepływem pracy."
-"title": "Jak przekonwertować CMX do PDF za pomocą Aspose.Imaging dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak przekonwertować CMX do PDF za pomocą Aspose.Imaging dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/format-conversion-export/convert-cmx-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

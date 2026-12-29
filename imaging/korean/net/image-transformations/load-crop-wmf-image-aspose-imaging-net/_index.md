@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 WMF 이미지를 효율적으로 로드하고, 자르고, 변환하는 방법을 알아보세요. 원활한 이미지 처리를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Imaging for .NET을 사용하여 WMF 이미지 로드 및 자르기&#58; 완전 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 WMF 이미지 로드 및 자르기: 완전 가이드"
 "url": "/ko/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak zarządzać plikami SVG w Javie za pomocą Aspose.Imaging. Ten samouczek obejmuje ładowanie, zapisywanie, osadzanie zasobów i efektywne eksportowanie obrazów."
-"title": "Efektywne zarządzanie SVG w Javie z Aspose.Imaging&#58; Ładowanie, zapisywanie i eksportowanie"
+"title": "Efektywne zarządzanie SVG w Javie z Aspose.Imaging: Ładowanie, zapisywanie i eksportowanie"
 "url": "/pl/java/vector-graphics-svg/master-svg-handling-java-aspose-imaging/"
 "weight": 1
 ---

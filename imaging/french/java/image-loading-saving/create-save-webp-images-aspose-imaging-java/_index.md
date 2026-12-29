@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à créer et enregistrer efficacement des images WebP avec Aspose.Imaging pour Java et à améliorer vos performances web. Suivez ce guide étape par étape."
-"title": "Optimiser les images WebP avec Aspose.Imaging en Java &#58; un guide étape par étape"
+"title": "Optimiser les images WebP avec Aspose.Imaging en Java: un guide étape par étape"
 "url": "/fr/java/image-loading-saving/create-save-webp-images-aspose-imaging-java/"
 "weight": 1
 ---

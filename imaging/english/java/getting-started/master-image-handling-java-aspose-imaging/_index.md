@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java Tutorial&#58; Master Image Loading and Compression"
+title: "Aspose.Imaging Java Tutorial: Master Image Loading and Compression"
 description: "Learn how to efficiently load and compress PNG images in Java using Aspose.Imaging. Discover techniques for optimized image handling with practical examples."
 date: "2025-06-04"
 weight: 1

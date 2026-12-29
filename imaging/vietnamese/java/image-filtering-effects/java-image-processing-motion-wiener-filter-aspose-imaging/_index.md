@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách áp dụng Bộ lọc Motion Wiener trong Java bằng Aspose.Imaging. Tăng cường độ rõ nét của hình ảnh và giảm mờ chuyển động hiệu quả."
-"title": "Bộ lọc Wiener chuyển động Java với hướng dẫn xử lý hình ảnh Aspose.Imaging&#58;"
+"title": "Bộ lọc Wiener chuyển động Java với hướng dẫn xử lý hình ảnh Aspose.Imaging:"
 "url": "/vi/java/image-filtering-effects/java-image-processing-motion-wiener-filter-aspose-imaging/"
 "weight": 1
 ---

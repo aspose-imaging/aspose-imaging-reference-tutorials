@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách hợp nhất nhiều hình ảnh liền mạch bằng Aspose.Imaging for Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách kết hợp hình ảnh bằng Aspose.Imaging trong Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách kết hợp hình ảnh bằng Aspose.Imaging trong Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/image-creation-drawing/combine-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

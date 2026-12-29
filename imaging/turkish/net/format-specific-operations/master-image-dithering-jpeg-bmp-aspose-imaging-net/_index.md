@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak JPEG görüntüleri BMP formatına etkili bir şekilde nasıl dönüştüreceğinizi ve titreteceğinizi öğrenin. Gelişmiş renk derinliği için Floyd Steinberg titretmesini öğrenin."
-"title": "Master Image Dithering&#58; JPEG'i Aspose.Imaging ile .NET'te BMP'ye Dönüştürme"
+"title": "Master Image Dithering: JPEG'i Aspose.Imaging ile .NET'te BMP'ye Dönüştürme"
 "url": "/tr/net/format-specific-operations/master-image-dithering-jpeg-bmp-aspose-imaging-net/"
 "weight": 1
 ---

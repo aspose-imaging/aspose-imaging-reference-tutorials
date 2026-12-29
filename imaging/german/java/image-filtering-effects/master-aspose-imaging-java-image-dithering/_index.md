@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie mit Aspose.Imaging für Java Floyd Steinberg-Dithering auf Bilder anwenden und Dateipfade dynamisch konfigurieren. Verbessern Sie noch heute Ihre Bildverarbeitungsfähigkeiten."
-"title": "Aspose.Imaging Java&#58; Master Image Dithering und konfigurierbare Pfade"
+"title": "Aspose.Imaging Java: Master Image Dithering und konfigurierbare Pfade"
 "url": "/de/java/image-filtering-effects/master-aspose-imaging-java-image-dithering/"
 "weight": 1
 ---

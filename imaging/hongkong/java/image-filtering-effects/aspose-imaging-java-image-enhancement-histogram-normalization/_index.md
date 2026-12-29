@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging Java 透過規範化直方圖來提升影像品質。有效提升影像的對比度和亮度。"
-"title": "Aspose.Imaging Java&#58; 使用直方圖歸一化增強影像"
+"title": "Aspose.Imaging Java: 使用直方圖歸一化增強影像"
 "url": "/zh-hant/java/image-filtering-effects/aspose-imaging-java-image-enhancement-histogram-normalization/"
 "weight": 1
 ---

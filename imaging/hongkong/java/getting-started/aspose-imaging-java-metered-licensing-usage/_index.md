@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "了解如何在 Aspose.Imaging for Java 中設定和監控計量許可，確保經濟高效的影像處理。非常適合優化 API 使用。"
-"title": "Aspose.Imaging Java&#58; 實作計量許可，實現高效的 API 使用"
+"title": "Aspose.Imaging Java: 實作計量許可，實現高效的 API 使用"
 "url": "/zh-hant/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

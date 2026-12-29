@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig rita ellipser med prickade och kontinuerliga konturer i Java med hjälp av Aspose.Imaging. Den här guiden täcker installation, implementering och praktiska tillämpningar för utvecklare."
-"title": "Hur man ritar ellipser i Java med hjälp av Aspose.Imaging&#50; prickade och kontinuerliga konturer"
+"title": "Hur man ritar ellipser i Java med hjälp av Aspose.Imaging: prickade och kontinuerliga konturer"
 "url": "/sv/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

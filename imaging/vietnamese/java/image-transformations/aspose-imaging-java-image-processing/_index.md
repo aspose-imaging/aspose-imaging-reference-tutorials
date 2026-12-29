@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách sử dụng Aspose.Imaging for Java để tải và lưu hình ảnh hiệu quả. Hướng dẫn này bao gồm các kỹ thuật thiết yếu, thiết lập và mẹo tối ưu hóa cho nhà phát triển."
-"title": "Aspose.Imaging Java&#58; Kỹ thuật tải và lưu hình ảnh chính"
+"title": "Aspose.Imaging Java: Kỹ thuật tải và lưu hình ảnh chính"
 "url": "/vi/java/image-transformations/aspose-imaging-java-image-processing/"
 "weight": 1
 ---

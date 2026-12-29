@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách tận dụng Aspose.Imaging cho Java với khả năng xử lý hình ảnh toàn diện, bao gồm chuyển đổi định dạng và thay đổi kích thước. Tăng hiệu quả ứng dụng Java của bạn ngay!"
-"title": "Làm chủ Aspose.Imaging cho Java&#58; Kỹ thuật xử lý hình ảnh & Tối ưu hóa"
+"title": "Làm chủ Aspose.Imaging cho Java: Kỹ thuật xử lý hình ảnh & Tối ưu hóa"
 "url": "/vi/java/image-transformations/mastering-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

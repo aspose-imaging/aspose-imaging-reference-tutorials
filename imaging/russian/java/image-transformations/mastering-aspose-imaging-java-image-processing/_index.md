@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Научитесь обрабатывать изображения в Java с помощью Aspose.Imaging. В этом руководстве рассматривается загрузка, определение форматов, настройка параметров растеризации и рендеринг текста."
-"title": "Aspose.Imaging Java Tutorial&#58; Обработка основных изображений и идентификация формата"
+"title": "Aspose.Imaging Java Tutorial: Обработка основных изображений и идентификация формата"
 "url": "/ru/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

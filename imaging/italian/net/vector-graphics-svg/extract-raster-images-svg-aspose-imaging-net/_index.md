@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come estrarre in modo efficiente immagini raster da file SVG utilizzando Aspose.Imaging per .NET. Questa guida passo passo illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come estrarre immagini raster da SVG utilizzando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Come estrarre immagini raster da SVG utilizzando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/vector-graphics-svg/extract-raster-images-svg-aspose-imaging-net/"
 "weight": 1
 ---

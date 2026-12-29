@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie mit der leistungsstarken Aspose.Imaging-Bibliothek in Java Formen zeichnen und bearbeiten. Diese Anleitung behandelt Bitmap-Konfiguration, Grafikinitialisierung und Techniken zum Zeichnen von Formen."
-"title": "Java-Bildbearbeitung&#58; Zeichnen von Formen mit Aspose.Imaging"
+"title": "Java-Bildbearbeitung: Zeichnen von Formen mit Aspose.Imaging"
 "url": "/de/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

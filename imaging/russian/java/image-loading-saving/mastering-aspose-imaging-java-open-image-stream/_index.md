@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Научитесь эффективно открывать и обрабатывать изображения с помощью потоков в Java с Aspose.Imaging. Оптимизируйте производительность своего приложения, исключив промежуточное хранение файлов."
-"title": "Обработка изображений Java&#58; открытие изображений с помощью Aspose.Imaging Stream"
+"title": "Обработка изображений Java: открытие изображений с помощью Aspose.Imaging Stream"
 "url": "/ru/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

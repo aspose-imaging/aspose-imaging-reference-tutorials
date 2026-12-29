@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "掌握如何使用 Aspose.Imaging 在 Java 中繪製帶有虛線和連續輪廓的橢圓。本指南涵蓋了開發人員的設定、實作和實際應用。"
-"title": "如何使用 Aspose.Imaging&#58; 虛線和連續輪廓在 Java 中繪製橢圓"
+"title": "如何使用 Aspose.Imaging: 虛線和連續輪廓在 Java 中繪製橢圓"
 "url": "/zh-hant/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

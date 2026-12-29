@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come padroneggiare l'elaborazione delle immagini PNG in Java utilizzando Aspose.Imaging per caricare, salvare e manipolare le immagini. Migliora le tue applicazioni oggi stesso!"
-"title": "Elaborazione delle immagini PNG in Java con Aspose.Imaging&#58; una guida completa"
+"title": "Elaborazione delle immagini PNG in Java con Aspose.Imaging: una guida completa"
 "url": "/it/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/"
 "weight": 1
 ---

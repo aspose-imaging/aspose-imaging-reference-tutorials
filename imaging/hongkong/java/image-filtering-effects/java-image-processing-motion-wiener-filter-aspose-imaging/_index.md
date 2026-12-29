@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging 在 Java 中套用運動維納濾波器。有效增強影像清晰度並減少運動模糊。"
-"title": "Java Motion Wiener Filter 與 Aspose.Imaging&#58; 影像處理指南"
+"title": "Java Motion Wiener Filter 與 Aspose.Imaging: 影像處理指南"
 "url": "/zh-hant/java/image-filtering-effects/java-image-processing-motion-wiener-filter-aspose-imaging/"
 "weight": 1
 ---

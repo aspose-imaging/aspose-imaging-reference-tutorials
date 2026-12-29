@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come caricare, estrarre e gestire le immagini EPS utilizzando Aspose.Imaging per .NET con questa guida dettagliata."
-"title": "Padroneggiare Aspose.Imaging per .NET&#58; caricare ed estrarre immagini EPS in modo efficiente"
+"title": "Padroneggiare Aspose.Imaging per .NET: caricare ed estrarre immagini EPS in modo efficiente"
 "url": "/it/net/format-specific-operations/mastering-aspose-imaging-dotnet-load-extract-eps-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách thêm hình mờ vào hình ảnh bằng Aspose.Imaging cho .NET với hướng dẫn từng bước này. Bảo vệ và xây dựng thương hiệu cho tài sản kỹ thuật số của bạn một cách dễ dàng."
-"title": "Thêm hình mờ vào hình ảnh bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm hình mờ vào hình ảnh bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/watermarking-protection/add-watermark-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

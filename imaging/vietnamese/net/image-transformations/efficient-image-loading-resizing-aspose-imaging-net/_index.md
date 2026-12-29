@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Làm chủ việc tải và thay đổi kích thước hình ảnh hiệu quả bằng Aspose.Imaging cho .NET. Hướng dẫn này đề cập đến các phương pháp hay nhất, ví dụ về mã và mẹo về hiệu suất để nâng cao khả năng xử lý hình ảnh của ứng dụng."
-"title": "Tải và thay đổi kích thước hình ảnh hiệu quả với Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tải và thay đổi kích thước hình ảnh hiệu quả với Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-transformations/efficient-image-loading-resizing-aspose-imaging-net/"
 "weight": 1
 ---

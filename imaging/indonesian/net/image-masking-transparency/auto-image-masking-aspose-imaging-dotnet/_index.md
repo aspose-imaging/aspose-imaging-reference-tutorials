@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara mengotomatiskan penyamaran gambar dalam aplikasi .NET Anda menggunakan Aspose.Imaging. Ikuti panduan lengkap ini untuk menyederhanakan dan menyempurnakan tugas pemrosesan gambar."
-"title": "Penyamaran Gambar Otomatis dengan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah untuk Integrasi yang Sempurna"
+"title": "Penyamaran Gambar Otomatis dengan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah untuk Integrasi yang Sempurna"
 "url": "/id/net/image-masking-transparency/auto-image-masking-aspose-imaging-dotnet/"
 "weight": 1
 ---

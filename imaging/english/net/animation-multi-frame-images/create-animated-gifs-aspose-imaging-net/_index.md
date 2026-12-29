@@ -1,5 +1,5 @@
 ---
-title: "Create Animated GIFs Using Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "Create Animated GIFs Using Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to create animated GIFs with Aspose.Imaging for .NET, ideal for web and desktop applications. Enhance your skills in image processing with this detailed guide."
 date: "2025-06-03"
 weight: 1

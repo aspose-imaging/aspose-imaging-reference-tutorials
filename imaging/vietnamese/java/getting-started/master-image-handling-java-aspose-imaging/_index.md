@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và nén hình ảnh PNG hiệu quả trong Java bằng Aspose.Imaging. Khám phá các kỹ thuật xử lý hình ảnh tối ưu với các ví dụ thực tế."
-"title": "Hướng dẫn sử dụng Java Aspose.Imaging&#58; Tải và nén hình ảnh chính"
+"title": "Hướng dẫn sử dụng Java Aspose.Imaging: Tải và nén hình ảnh chính"
 "url": "/vi/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

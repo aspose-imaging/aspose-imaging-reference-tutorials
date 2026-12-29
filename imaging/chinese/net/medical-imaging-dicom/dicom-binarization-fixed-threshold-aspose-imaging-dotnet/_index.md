@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "学习如何使用 Aspose.Imaging for .NET 执行固定阈值的 DICOM 图像二值化。本指南涵盖设置、实施和优化技巧。"
-"title": "在 .NET 中使用 Aspose.Imaging&#58; 固定阈值指南进行 DICOM 二值化"
+"title": "在 .NET 中使用 Aspose.Imaging: 固定阈值指南进行 DICOM 二值化"
 "url": "/zh/net/medical-imaging-dicom/dicom-binarization-fixed-threshold-aspose-imaging-dotnet/"
 "weight": 1
 ---

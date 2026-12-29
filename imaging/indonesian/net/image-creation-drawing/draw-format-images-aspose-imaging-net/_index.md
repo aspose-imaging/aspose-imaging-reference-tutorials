@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menggambar dan memformat gambar menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pengaturan pustaka, menggambar persegi panjang, dan menyimpan gambar secara efisien."
-"title": "Cara Menggambar dan Memformat Gambar dengan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menggambar dan Memformat Gambar dengan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-creation-drawing/draw-format-images-aspose-imaging-net/"
 "weight": 1
 ---

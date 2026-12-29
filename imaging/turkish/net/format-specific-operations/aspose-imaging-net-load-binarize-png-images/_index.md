@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for .NET kullanarak PNG görüntülerini nasıl yükleyeceğinizi ve ikili hale getireceğinizi öğrenin. Uygulamanızın görüntü işleme yeteneklerini geliştirin."
-"title": "Master Image Processing&#58; PNG Görüntülerini Aspose.Imaging for .NET ile Yükleyin ve İkili Hale Getirin"
+"title": "Master Image Processing: PNG Görüntülerini Aspose.Imaging for .NET ile Yükleyin ve İkili Hale Getirin"
 "url": "/tr/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

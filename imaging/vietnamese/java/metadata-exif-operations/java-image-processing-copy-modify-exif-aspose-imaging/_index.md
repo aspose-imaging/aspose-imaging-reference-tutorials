@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách quản lý và sửa đổi siêu dữ liệu hình ảnh JPEG hiệu quả bằng Aspose.Imaging cho Java. Nắm vững các kỹ thuật cập nhật dữ liệu EXIF trong tài sản kỹ thuật số của bạn."
-"title": "Làm chủ xử lý hình ảnh Java&#58; Sửa đổi dữ liệu EXIF với Aspose.Imaging"
+"title": "Làm chủ xử lý hình ảnh Java: Sửa đổi dữ liệu EXIF với Aspose.Imaging"
 "url": "/vi/java/metadata-exif-operations/java-image-processing-copy-modify-exif-aspose-imaging/"
 "weight": 1
 ---

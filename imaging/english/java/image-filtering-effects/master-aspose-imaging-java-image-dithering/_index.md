@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Master Image Dithering & Configurable Paths"
+title: "Aspose.Imaging Java: Master Image Dithering & Configurable Paths"
 description: "Learn how to use Aspose.Imaging for Java to apply Floyd Steinberg dithering on images and configure file paths dynamically. Enhance your image processing skills today."
 date: "2025-06-04"
 weight: 1

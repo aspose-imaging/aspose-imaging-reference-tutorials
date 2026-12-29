@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Học cách xử lý hình ảnh PNG hiệu quả với Aspose.Imaging cho .NET. Hướng dẫn này bao gồm tải, lưu với nén nâng cao và tối ưu hóa hiệu suất hình ảnh."
-"title": "Làm chủ xử lý hình ảnh PNG trong .NET bằng Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ xử lý hình ảnh PNG trong .NET bằng Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/master-png-processing-net-aspose-imaging/"
 "weight": 1
 ---

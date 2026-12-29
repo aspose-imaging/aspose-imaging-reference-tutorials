@@ -1,5 +1,5 @@
 ---
-title: "How to Manipulate JPEG with Aspose.Imaging for Java&#58; A Complete Guide"
+title: "How to Manipulate JPEG with Aspose.Imaging for Java: A Complete Guide"
 description: "Learn how to create, manipulate, and save JPEG images using Aspose.Imaging for Java. Master EXIF data editing and thumbnail addition in this detailed tutorial."
 date: "2025-06-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีโหลดและแปลงภาพ PNG เป็นไบนารีโดยใช้ Aspose.Imaging สำหรับ .NET ปรับปรุงความสามารถในการประมวลผลภาพของแอปพลิเคชันของคุณ"
-"title": "การประมวลผลภาพหลัก&#58; โหลดและแปลงรูปภาพ PNG เป็นไบนารีด้วย Aspose.Imaging สำหรับ .NET"
+"title": "การประมวลผลภาพหลัก: โหลดและแปลงรูปภาพ PNG เป็นไบนารีด้วย Aspose.Imaging สำหรับ .NET"
 "url": "/th/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

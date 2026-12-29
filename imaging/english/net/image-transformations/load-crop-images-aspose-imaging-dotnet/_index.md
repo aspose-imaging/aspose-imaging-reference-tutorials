@@ -1,5 +1,5 @@
 ---
-title: "Efficient Image Loading and Cropping with Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "Efficient Image Loading and Cropping with Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently load, cache, crop images using Aspose.Imaging for .NET. This tutorial covers best practices for image transformations in your .NET applications."
 date: "2025-06-03"
 weight: 1

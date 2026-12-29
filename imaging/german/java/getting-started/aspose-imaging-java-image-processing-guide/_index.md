@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie die Bildverarbeitung mit Aspose.Imaging in Java meistern. Dieses Tutorial behandelt das Laden, Drehen und Spiegeln von Bildern sowie den Export in die Formate JPEG, PNG und TIFF."
-"title": "Umfassender Leitfaden&#58; Aspose.Imaging Java für die Bildverarbeitung und den Bildexport"
+"title": "Umfassender Leitfaden: Aspose.Imaging Java für die Bildverarbeitung und den Bildexport"
 "url": "/de/java/getting-started/aspose-imaging-java-image-processing-guide/"
 "weight": 1
 ---

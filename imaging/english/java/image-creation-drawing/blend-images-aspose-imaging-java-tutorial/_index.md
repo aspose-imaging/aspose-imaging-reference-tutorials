@@ -1,5 +1,5 @@
 ---
-title: "How to Blend Images Using Aspose.Imaging for Java&#58; A Step-by-Step Guide"
+title: "How to Blend Images Using Aspose.Imaging for Java: A Step-by-Step Guide"
 description: "Master image blending with Aspose.Imaging for Java. Learn how to overlay images with alpha transparency using this comprehensive tutorial."
 date: "2025-06-04"
 weight: 1

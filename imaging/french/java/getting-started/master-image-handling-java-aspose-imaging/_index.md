@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à charger et compresser efficacement des images PNG en Java avec Aspose.Imaging. Découvrez des techniques de gestion optimisée des images grâce à des exemples pratiques."
-"title": "Tutoriel Java Aspose.Imaging &#58; Maîtriser le chargement et la compression d'images"
+"title": "Tutoriel Java Aspose.Imaging: Maîtriser le chargement et la compression d'images"
 "url": "/fr/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je efficiënt achtergronden van afbeeldingen kunt laden, opslaan en verwijderen met Aspose.Imaging voor Java. Perfect voor ontwikkelaars die op zoek zijn naar geavanceerde beeldverwerkingstechnieken."
-"title": "Beheers beeldverwerking met Aspose.Imaging voor Java&#58; achtergronden laden, opslaan en verwijderen"
+"title": "Beheers beeldverwerking met Aspose.Imaging voor Java: achtergronden laden, opslaan en verwijderen"
 "url": "/nl/java/image-transformations/aspose-imaging-java-master-image-processing/"
 "weight": 1
 ---

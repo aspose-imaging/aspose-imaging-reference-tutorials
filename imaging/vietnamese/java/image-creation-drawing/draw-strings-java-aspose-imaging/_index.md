@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách vẽ các chuỗi với các căn chỉnh khác nhau bằng Aspose.Imaging for Java. Nâng cao hình ảnh của ứng dụng bằng cách thành thạo căn chỉnh văn bản trái, giữa và phải."
-"title": "Làm chủ căn chỉnh văn bản trong Java với Aspose.Imaging&#58; Vẽ chuỗi dễ dàng"
+"title": "Làm chủ căn chỉnh văn bản trong Java với Aspose.Imaging: Vẽ chuỗi dễ dàng"
 "url": "/vi/java/image-creation-drawing/draw-strings-java-aspose-imaging/"
 "weight": 1
 ---

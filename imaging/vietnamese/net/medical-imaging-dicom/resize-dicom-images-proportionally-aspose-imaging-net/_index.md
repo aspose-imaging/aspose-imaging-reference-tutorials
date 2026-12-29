@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách thay đổi kích thước hình ảnh DICOM theo tỷ lệ bằng Aspose.Imaging cho .NET, duy trì chất lượng và hiệu quả trong quy trình chụp ảnh y tế."
-"title": "Thay đổi kích thước hình ảnh DICOM theo tỷ lệ với Aspose.Imaging cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Thay đổi kích thước hình ảnh DICOM theo tỷ lệ với Aspose.Imaging cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/medical-imaging-dicom/resize-dicom-images-proportionally-aspose-imaging-net/"
 "weight": 1
 ---

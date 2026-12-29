@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Otsu'nun yöntemini kullanarak DICOM görüntülerini nasıl verimli bir şekilde yükleyeceğinizi, ikili hale getireceğinizi ve Aspose.Imaging for Java ile DICOM görüntülerini BMP dosyaları olarak nasıl kaydedeceğinizi öğrenin. Tıbbi görüntüleme görevlerinizi bugün kolaylaştırın!"
-"title": "Aspose.Imaging ile Java'da DICOM İşlemede Ustalaşın&#58; BMP'yi Yükleyin, İkili Hale Getirin ve Kaydedin"
+"title": "Aspose.Imaging ile Java'da DICOM İşlemede Ustalaşın: BMP'yi Yükleyin, İkili Hale Getirin ve Kaydedin"
 "url": "/tr/java/medical-imaging-dicom/loading-processing-dicom-aspose-imaging-java/"
 "weight": 1
 ---

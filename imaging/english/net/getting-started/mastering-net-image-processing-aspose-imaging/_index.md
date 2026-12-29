@@ -1,5 +1,5 @@
 ---
-title: "Master Image Processing in .NET with Aspose.Imaging&#58; Load Images & Retrieve Metadata"
+title: "Master Image Processing in .NET with Aspose.Imaging: Load Images & Retrieve Metadata"
 description: "Learn how to load images and retrieve metadata using Aspose.Imaging for .NET. This guide covers setup, loading, and modification date retrieval."
 date: "2025-06-03"
 weight: 1

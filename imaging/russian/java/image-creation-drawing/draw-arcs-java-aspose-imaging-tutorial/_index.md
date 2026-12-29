@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как рисовать дуги на изображениях с помощью Aspose.Imaging для Java. Освойте конфигурации BMP и улучшите свою графику с помощью этого подробного руководства."
-"title": "Как рисовать дуги в Java с помощью Aspose.Imaging&#58; Полное руководство"
+"title": "Как рисовать дуги в Java с помощью Aspose.Imaging: Полное руководство"
 "url": "/ru/java/image-creation-drawing/draw-arcs-java-aspose-imaging-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải, vẽ và lưu hình ảnh hiệu quả bằng Aspose.Imaging for Java. Lý tưởng cho các nhà phát triển đang tìm kiếm khả năng xử lý hình ảnh mạnh mẽ."
-"title": "Làm chủ việc xử lý hình ảnh trong Java với Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ việc xử lý hình ảnh trong Java với Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/java/image-creation-drawing/master-image-manipulation-aspose-imaging-java/"
 "weight": 1
 ---

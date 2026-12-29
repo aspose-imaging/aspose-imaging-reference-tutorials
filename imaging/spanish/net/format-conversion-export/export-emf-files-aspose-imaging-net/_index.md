@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir archivos de metarchivo mejorado (EMF) a varios formatos ráster con Aspose.Imaging para .NET. Esta guía abarca las técnicas de instalación, configuración y conversión."
-"title": "Exportar archivos EMF a formatos raster con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Exportar archivos EMF a formatos raster con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/format-conversion-export/export-emf-files-aspose-imaging-net/"
 "weight": 1
 ---

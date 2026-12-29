@@ -1,5 +1,5 @@
 ---
-title: "Master Image Segmentation with Aspose.Imaging .NET&#58; A Guide to Graph Cut Auto Masking"
+title: "Master Image Segmentation with Aspose.Imaging .NET: A Guide to Graph Cut Auto Masking"
 description: "Learn how to use Aspose.Imaging .NET for efficient image segmentation using Graph Cut methods. Enhance your applications with advanced auto masking techniques."
 date: "2025-06-03"
 weight: 1

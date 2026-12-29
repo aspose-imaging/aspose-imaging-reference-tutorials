@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u afbeeldingen efficiënt kunt bijsnijden met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, technieken en praktische toepassingen."
-"title": "Meester in het bijsnijden van afbeeldingen in .NET met Aspose.Imaging&#58; een stapsgewijze handleiding"
+"title": "Meester in het bijsnijden van afbeeldingen in .NET met Aspose.Imaging: een stapsgewijze handleiding"
 "url": "/nl/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

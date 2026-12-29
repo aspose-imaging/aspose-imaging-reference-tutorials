@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memotong gambar secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pengaturan, teknik, dan aplikasi praktis."
-"title": "Menguasai Pemotongan Gambar di .NET dengan Aspose.Imaging&#58; Panduan Langkah demi Langkah"
+"title": "Menguasai Pemotongan Gambar di .NET dengan Aspose.Imaging: Panduan Langkah demi Langkah"
 "url": "/id/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

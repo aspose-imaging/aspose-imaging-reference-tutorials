@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как загружать и бинаризировать изображения PNG с помощью Aspose.Imaging для .NET. Расширьте возможности обработки изображений вашего приложения."
-"title": "Основная обработка изображений&#58; загрузка и бинаризация изображений PNG с помощью Aspose.Imaging для .NET"
+"title": "Основная обработка изображений: загрузка и бинаризация изображений PNG с помощью Aspose.Imaging для .NET"
 "url": "/ru/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

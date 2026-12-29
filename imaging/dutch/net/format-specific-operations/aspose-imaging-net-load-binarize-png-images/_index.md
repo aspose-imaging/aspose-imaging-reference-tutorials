@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u PNG-afbeeldingen laadt en binariseert met Aspose.Imaging voor .NET. Verbeter de beeldverwerkingsmogelijkheden van uw applicatie."
-"title": "Master Image Processing&#58; PNG-afbeeldingen laden en binariseren met Aspose.Imaging voor .NET"
+"title": "Master Image Processing: PNG-afbeeldingen laden en binariseren met Aspose.Imaging voor .NET"
 "url": "/nl/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

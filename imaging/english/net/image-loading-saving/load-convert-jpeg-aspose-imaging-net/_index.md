@@ -1,5 +1,5 @@
 ---
-title: "How to Load and Convert JPEG Images Using Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "How to Load and Convert JPEG Images Using Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to load, convert, and apply color profiles to JPEG images using Aspose.Imaging for .NET. Ensure accurate color management in your projects."
 date: "2025-06-02"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 이미지를 효율적으로 자르는 방법을 알아보세요. 이 가이드에서는 설정, 기술 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Imaging을 사용한 .NET에서의 마스터 이미지 자르기&#58; 단계별 가이드"
+"title": "Aspose.Imaging을 사용한 .NET에서의 마스터 이미지 자르기: 단계별 가이드"
 "url": "/ko/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

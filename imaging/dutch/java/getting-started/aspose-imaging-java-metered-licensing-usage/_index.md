@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u gedoseerde licenties instelt en bewaakt in Aspose.Imaging voor Java, voor kosteneffectieve beeldverwerking. Perfect voor het optimaliseren van API-gebruik."
-"title": "Aspose.Imaging Java&#58; implementeer gemeterde licenties voor efficiënt API-gebruik"
+"title": "Aspose.Imaging Java: implementeer gemeterde licenties voor efficiënt API-gebruik"
 "url": "/nl/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

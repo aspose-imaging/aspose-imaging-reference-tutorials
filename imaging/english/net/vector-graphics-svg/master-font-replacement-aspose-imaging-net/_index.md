@@ -1,5 +1,5 @@
 ---
-title: "Master Font Replacement in Metafiles Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Master Font Replacement in Metafiles Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly replace missing fonts in vector images with Aspose.Imaging for .NET. This guide covers setting default fonts, handling various vector formats, and optimizing your image processing workflow."
 date: "2025-06-03"
 weight: 1

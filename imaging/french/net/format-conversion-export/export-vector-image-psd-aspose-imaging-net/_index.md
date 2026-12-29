@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Découvrez comment exporter des images vectorielles du format CDR au format PSD avec Aspose.Imaging .NET tout en préservant les propriétés vectorielles. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Exporter des images vectorielles au format PSD avec Aspose.Imaging .NET &#58; Guide complet"
+"title": "Exporter des images vectorielles au format PSD avec Aspose.Imaging .NET: Guide complet"
 "url": "/fr/net/format-conversion-export/export-vector-image-psd-aspose-imaging-net/"
 "weight": 1
 ---

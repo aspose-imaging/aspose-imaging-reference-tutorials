@@ -1,5 +1,5 @@
 ---
-title: "Java Image Processing with Aspose.Imaging&#58; Load & Extract Pixels Efficiently"
+title: "Java Image Processing with Aspose.Imaging: Load & Extract Pixels Efficiently"
 description: "Learn how to load images and extract pixel data using Aspose.Imaging in Java. Optimize image processing for web development, multimedia apps, or data analysis."
 date: "2025-06-04"
 weight: 1

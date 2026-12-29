@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Узнайте, как легко комбинировать изображения с помощью Aspose.Imaging для .NET. Это руководство охватывает настройку, методы и практические приложения."
-"title": "Как объединить изображения с помощью Aspose.Imaging для .NET&#58; Полное руководство"
+"title": "Как объединить изображения с помощью Aspose.Imaging для .NET: Полное руководство"
 "url": "/ru/net/image-creation-drawing/combine-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

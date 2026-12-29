@@ -1,5 +1,5 @@
 ---
-title: "How to Draw Ellipses on Images Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "How to Draw Ellipses on Images Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to draw ellipses on images using Aspose.Imaging for .NET. This step-by-step guide covers installation, code implementation, and practical applications."
 date: "2025-06-02"
 weight: 1

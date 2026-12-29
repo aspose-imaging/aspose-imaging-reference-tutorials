@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้การประมวลผลภาพใน Java โดยใช้ Aspose.Imaging คู่มือนี้ครอบคลุมถึงการโหลด การระบุรูปแบบ การตั้งค่าตัวเลือกแรสเตอร์ไรเซชัน และการเรนเดอร์ข้อความ"
-"title": "บทช่วยสอน Java ของ Aspose.Imaging &#58; หลักการประมวลผลภาพและการระบุรูปแบบ"
+"title": "บทช่วยสอน Java ของ Aspose.Imaging: หลักการประมวลผลภาพและการระบุรูปแบบ"
 "url": "/th/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

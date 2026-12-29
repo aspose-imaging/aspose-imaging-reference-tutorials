@@ -1,5 +1,5 @@
 ---
-title: "Rotate JPEG Images Using Aspose.Imaging in Java&#58; A Step-by-Step Guide"
+title: "Rotate JPEG Images Using Aspose.Imaging in Java: A Step-by-Step Guide"
 description: "Learn how to rotate JPEG images by 270 degrees using Aspose.Imaging for Java. This guide covers loading, rotating, and saving images efficiently."
 date: "2025-06-03"
 weight: 1

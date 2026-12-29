@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการแปลงไฟล์ภาพ WMF เป็นรูปแบบ SVG ได้อย่างง่ายดายโดยใช้ Aspose.Imaging สำหรับ .NET คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการตั้งค่า ขั้นตอนการแปลง และเคล็ดลับการเพิ่มประสิทธิภาพ"
-"title": "วิธีการแปลง WMF เป็น SVG โดยใช้ Aspose.Imaging สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการแปลง WMF เป็น SVG โดยใช้ Aspose.Imaging สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/format-conversion-export/convert-wmf-to-svg-aspose-imaging-dotnet/"
 "weight": 1
 ---

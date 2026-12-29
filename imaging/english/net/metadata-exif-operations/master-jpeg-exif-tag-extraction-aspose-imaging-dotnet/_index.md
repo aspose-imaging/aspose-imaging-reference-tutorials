@@ -1,5 +1,5 @@
 ---
-title: "Extracting EXIF Tags from JPEG Images Using Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "Extracting EXIF Tags from JPEG Images Using Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract and display EXIF tags from JPEG images using Aspose.Imaging for .NET. This step-by-step guide covers installation, code examples, and practical applications."
 date: "2025-06-03"
 weight: 1

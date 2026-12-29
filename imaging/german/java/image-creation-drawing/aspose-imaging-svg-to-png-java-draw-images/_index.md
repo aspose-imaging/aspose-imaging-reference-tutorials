@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie mit Aspose.Imaging für Java SVG-Dateien in hochwertige PNG-Bilder konvertieren, Rasterbilder zeichnen und als skalierbare SVGs speichern. Ideal für Entwickler, die mit Grafiken arbeiten."
-"title": "Aspose.Imaging für Java&#58; SVG in PNG konvertieren und auf Bildern zeichnen"
+"title": "Aspose.Imaging für Java: SVG in PNG konvertieren und auf Bildern zeichnen"
 "url": "/de/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/"
 "weight": 1
 ---

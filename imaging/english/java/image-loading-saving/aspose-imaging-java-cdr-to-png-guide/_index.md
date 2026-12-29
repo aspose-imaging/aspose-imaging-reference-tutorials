@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Convert CDR to PNG Efficiently"
+title: "Aspose.Imaging Java: Convert CDR to PNG Efficiently"
 description: "Learn how to use Aspose.Imaging for Java to convert CorelDRAW (CDR) files into high-quality PNG images. This guide covers loading, rasterizing, and saving with optimal performance."
 date: "2025-06-04"
 weight: 1

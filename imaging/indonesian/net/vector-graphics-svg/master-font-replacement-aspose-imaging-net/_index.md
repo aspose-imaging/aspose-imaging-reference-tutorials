@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengganti font yang hilang dalam gambar vektor dengan mudah menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pengaturan font default, penanganan berbagai format vektor, dan pengoptimalan alur kerja pemrosesan gambar Anda."
-"title": "Penggantian Font Utama dalam Metafile Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Penggantian Font Utama dalam Metafile Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/vector-graphics-svg/master-font-replacement-aspose-imaging-net/"
 "weight": 1
 ---

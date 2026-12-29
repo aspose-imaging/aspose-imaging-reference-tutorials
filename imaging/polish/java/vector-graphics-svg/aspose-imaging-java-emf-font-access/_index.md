@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak używać Aspose.Imaging for Java do ładowania i uzyskiwania dostępu do danych czcionek z plików EMF. Usprawnij swój przepływ pracy dzięki wydajnej obsłudze metaplików."
-"title": "Aspose.Imaging Java&#58; Dostęp do czcionek EMF i danych metapliku"
+"title": "Aspose.Imaging Java: Dostęp do czcionek EMF i danych metapliku"
 "url": "/pl/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Java Image Processing&#58; Open Images with Aspose.Imaging Stream"
+title: "Java Image Processing: Open Images with Aspose.Imaging Stream"
 description: "Learn to efficiently open and process images using streams in Java with Aspose.Imaging. Optimize your application's performance by eliminating intermediate file storage."
 date: "2025-06-04"
 weight: 1

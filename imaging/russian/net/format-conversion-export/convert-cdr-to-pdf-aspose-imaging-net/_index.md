@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как преобразовать файлы CorelDRAW (CDR) в многостраничные PDF-файлы с помощью Aspose.Imaging для .NET. В этом руководстве рассматриваются процессы настройки, растеризации страниц и преобразования."
-"title": "Конвертируйте CDR в PDF с помощью Aspose.Imaging для .NET&#58; Пошаговое руководство"
+"title": "Конвертируйте CDR в PDF с помощью Aspose.Imaging для .NET: Пошаговое руководство"
 "url": "/ru/net/format-conversion-export/convert-cdr-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

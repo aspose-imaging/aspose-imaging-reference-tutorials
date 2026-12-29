@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menggunakan Aspose.Imaging untuk Java guna memuat dan mengakses data fon dari berkas EMF. Sederhanakan alur kerja Anda dengan penanganan metafile yang efisien."
-"title": "Aspose.Imaging Java&#58; Mengakses Font EMF & Data Metafile"
+"title": "Aspose.Imaging Java: Mengakses Font EMF & Data Metafile"
 "url": "/id/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

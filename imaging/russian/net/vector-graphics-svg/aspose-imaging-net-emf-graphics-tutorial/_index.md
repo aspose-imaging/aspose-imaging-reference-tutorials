@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как создавать и сохранять расширенную метафайловую графику (EMF) с текстом с помощью Aspose.Imaging для .NET. Это руководство охватывает настройку, рисование текста и сохранение векторной графики."
-"title": "Aspose.Imaging для .NET&#58; Как создавать и сохранять графику EMF с текстом"
+"title": "Aspose.Imaging для .NET: Как создавать и сохранять графику EMF с текстом"
 "url": "/ru/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

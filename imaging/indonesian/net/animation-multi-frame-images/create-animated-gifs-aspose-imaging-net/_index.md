@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara membuat GIF animasi dengan Aspose.Imaging for .NET, ideal untuk aplikasi web dan desktop. Tingkatkan keterampilan Anda dalam pemrosesan gambar dengan panduan terperinci ini."
-"title": "Membuat GIF Animasi Menggunakan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Membuat GIF Animasi Menggunakan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/animation-multi-frame-images/create-animated-gifs-aspose-imaging-net/"
 "weight": 1
 ---

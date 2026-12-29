@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menyimpan gambar TIFF multi-frame secara efisien sebagai file PNG individual menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga penerapan."
-"title": "Cara Menyimpan Frame TIFF sebagai PNG di .NET Menggunakan Aspose.Imaging&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyimpan Frame TIFF sebagai PNG di .NET Menggunakan Aspose.Imaging: Panduan Langkah demi Langkah"
 "url": "/id/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

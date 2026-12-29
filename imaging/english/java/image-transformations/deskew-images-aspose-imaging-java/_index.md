@@ -1,5 +1,5 @@
 ---
-title: "Deskew Images in Java with Aspose.Imaging&#58; A Step-by-Step Guide"
+title: "Deskew Images in Java with Aspose.Imaging: A Step-by-Step Guide"
 description: "Learn how to deskew images using Aspose.Imaging for Java. This guide provides a step-by-step approach to correcting skewed images programmatically, enhancing document presentation."
 date: "2025-06-04"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Load Images from Disk with Aspose.Imaging for Java&#58; A Complete Guide"
+title: "Load Images from Disk with Aspose.Imaging for Java: A Complete Guide"
 description: "Learn how to efficiently load images using Aspose.Imaging for Java. This tutorial covers setup, resource management, and best practices."
 date: "2025-06-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách quản lý và tối ưu hóa hiệu quả hình ảnh TIFF trong các dự án .NET của bạn bằng Aspose.Imaging. Hướng dẫn này bao gồm thiết lập, cấu hình và các kỹ thuật xử lý hình ảnh nâng cao."
-"title": "Quản lý hình ảnh TIFF chuyên nghiệp với Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý hình ảnh TIFF chuyên nghiệp với Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/manage-tiff-images-aspose-imaging-net/"
 "weight": 1
 ---

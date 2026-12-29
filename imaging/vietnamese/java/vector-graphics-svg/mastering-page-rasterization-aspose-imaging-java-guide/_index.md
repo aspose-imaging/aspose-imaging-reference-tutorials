@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách xử lý hình ảnh nhiều trang vector phức tạp trong Java bằng Aspose.Imaging. Kiểm soát chính xác quá trình quét hình ảnh của từng trang để xử lý hình ảnh chất lượng cao."
-"title": "Hướng dẫn Rasterization trang chính với Aspose.Imaging trong Java&#58; Đồ họa vector"
+"title": "Hướng dẫn Rasterization trang chính với Aspose.Imaging trong Java: Đồ họa vector"
 "url": "/vi/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET を使用して、JPEG 画像を BMP 形式に効果的に変換およびディザリングする方法を学びます。Floyd Steinberg のディザリングをマスターして、色深度を強化します。"
-"title": "マスターイメージディザリング&#58; .NET で Aspose.Imaging を使用して JPEG を BMP に変換する"
+"title": "マスターイメージディザリング: .NET で Aspose.Imaging を使用して JPEG を BMP に変換する"
 "url": "/ja/net/format-specific-operations/master-image-dithering-jpeg-bmp-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan rajzolhatsz téglalapokat BMP fájlokban az Aspose.Imaging for Java segítségével. Ez az oktatóanyag a konfigurációt, a rajzolási technikákat és a fejlesztők számára készült gyakorlati alkalmazásokat ismerteti."
-"title": "Téglalapok rajzolása BMP-ben az Aspose.Imaging for Java segítségével&#58; Teljes útmutató"
+"title": "Téglalapok rajzolása BMP-ben az Aspose.Imaging for Java segítségével: Teljes útmutató"
 "url": "/hu/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

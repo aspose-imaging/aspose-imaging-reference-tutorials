@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "व्यापक छवि प्रसंस्करण के साथ जावा के लिए Aspose.Imaging का लाभ उठाना सीखें, जिसमें प्रारूप रूपांतरण और आकार बदलना शामिल है। अपने जावा ऐप की दक्षता को अभी बढ़ाएँ!"
-"title": "जावा के लिए मास्टर Aspose.Imaging&#58; इमेज प्रोसेसिंग तकनीक और अनुकूलन"
+"title": "जावा के लिए मास्टर Aspose.Imaging: इमेज प्रोसेसिंग तकनीक और अनुकूलन"
 "url": "/hi/java/image-transformations/mastering-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

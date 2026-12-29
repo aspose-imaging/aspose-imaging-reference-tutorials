@@ -1,5 +1,5 @@
 ---
-title: "How to Load and Manipulate GIF Images in .NET Using Aspose.Imaging&#58; A Complete Guide"
+title: "How to Load and Manipulate GIF Images in .NET Using Aspose.Imaging: A Complete Guide"
 description: "Learn how to efficiently load and manipulate GIF images in your .NET applications using Aspose.Imaging. This comprehensive guide covers setup, code examples, and performance tips."
 date: "2025-06-03"
 weight: 1

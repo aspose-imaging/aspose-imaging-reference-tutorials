@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Học cách thay đổi kích thước hình ảnh hiệu quả bằng Aspose.Imaging cho .NET. Hướng dẫn này đề cập đến việc lấy mẫu lại Lanczos, đảm bảo kết quả chất lượng cao."
-"title": "Làm chủ việc thay đổi kích thước hình ảnh trong .NET với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc thay đổi kích thước hình ảnh trong .NET với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/image-transformations/master-image-resizing-aspose-imaging-dotnet/"
 "weight": 1
 ---

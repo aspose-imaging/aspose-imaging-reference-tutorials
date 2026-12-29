@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно вращать изображения на определенные углы с помощью Aspose.Imaging для .NET. Это пошаговое руководство охватывает советы по настройке, внедрению и оптимизации."
-"title": "Поворот изображений в .NET с помощью Aspose.Imaging&#58; Подробное руководство"
+"title": "Поворот изображений в .NET с помощью Aspose.Imaging: Подробное руководство"
 "url": "/ru/net/image-transformations/rotate-images-net-aspose-imaging-guide/"
 "weight": 1
 ---

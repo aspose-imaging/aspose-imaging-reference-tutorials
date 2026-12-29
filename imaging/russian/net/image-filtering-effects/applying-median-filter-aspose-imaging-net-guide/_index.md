@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Узнайте, как уменьшить шум изображения и повысить четкость с помощью медианного фильтра в Aspose.Imaging для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как применить медианный фильтр с помощью Aspose.Imaging .NET&#58; Подробное руководство"
+"title": "Как применить медианный фильтр с помощью Aspose.Imaging .NET: Подробное руководство"
 "url": "/ru/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

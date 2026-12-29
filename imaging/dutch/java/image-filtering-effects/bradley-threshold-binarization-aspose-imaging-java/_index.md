@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u binarisatie van afbeeldingen implementeert met behulp van het Bradley-drempelalgoritme met Aspose.Imaging voor Java. Verbeter uw beeldverwerkingsvaardigheden."
-"title": "Bradley-drempelbinarisatie met Aspose.Imaging voor Java&#58; stapsgewijze handleiding"
+"title": "Bradley-drempelbinarisatie met Aspose.Imaging voor Java: stapsgewijze handleiding"
 "url": "/nl/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/"
 "weight": 1
 ---

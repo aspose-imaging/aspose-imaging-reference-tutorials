@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно загружать и обрезать изображения в Java с помощью Aspose.Imaging. Повысьте производительность своего приложения с помощью пошаговых руководств по методам кэширования и обрезки."
-"title": "Aspose.Imaging Java&#58; Освойте эффективные методы загрузки и обрезки изображений"
+"title": "Aspose.Imaging Java: Освойте эффективные методы загрузки и обрезки изображений"
 "url": "/ru/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

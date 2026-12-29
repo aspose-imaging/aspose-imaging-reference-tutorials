@@ -1,5 +1,5 @@
 ---
-title: "How to Blur an Image Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "How to Blur an Image Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to apply Gaussian blur effects to images using Aspose.Imaging for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-06-02"
 weight: 1

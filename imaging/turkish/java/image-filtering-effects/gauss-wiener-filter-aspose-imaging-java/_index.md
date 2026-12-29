@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java için Aspose.Imaging kullanarak Gauss Wiener filtresinin nasıl uygulanacağını öğrenin. Bu kılavuz, görüntü yükleme, gürültü azaltma ve işlenmiş görüntüleri etkili bir şekilde kaydetme konularını kapsar."
-"title": "Java'da Aspose.Imaging ile Gauss Wiener Filtresi&#58; Görüntü Kalitesini Geliştirin"
+"title": "Java'da Aspose.Imaging ile Gauss Wiener Filtresi: Görüntü Kalitesini Geliştirin"
 "url": "/tr/java/image-filtering-effects/gauss-wiener-filter-aspose-imaging-java/"
 "weight": 1
 ---

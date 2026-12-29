@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak TIFF karelerini nasıl verimli bir şekilde yükleyeceğinizi, işleyeceğinizi ve kaydedeceğinizi öğrenin. Bu kılavuz, görüntü işleme uygulamalarınızı geliştirmek için pratik adımlar sağlar."
-"title": "Aspose.Imaging Java&#58; TIFF Çerçevelerini Verimli Şekilde Yükleyin ve Kaydedin"
+"title": "Aspose.Imaging Java: TIFF Çerçevelerini Verimli Şekilde Yükleyin ve Kaydedin"
 "url": "/tr/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

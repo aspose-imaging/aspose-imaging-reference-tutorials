@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengatur transparansi pada gambar raster dengan Aspose.Imaging untuk .NET. Panduan ini mencakup pemuatan, pengeditan, dan penyimpanan file PNG secara efisien."
-"title": "Mengatur Transparansi dalam Gambar Raster Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Mengatur Transparansi dalam Gambar Raster Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-masking-transparency/aspose-imaging-net-set-transparency-raster-images/"
 "weight": 1
 ---

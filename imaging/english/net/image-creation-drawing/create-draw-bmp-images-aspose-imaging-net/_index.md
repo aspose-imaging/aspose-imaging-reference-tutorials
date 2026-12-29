@@ -1,5 +1,5 @@
 ---
-title: "Create and Draw BMP Images Using Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "Create and Draw BMP Images Using Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to create and draw BMP images with Aspose.Imaging in .NET. This guide covers setup, configuration, drawing techniques, and optimization for developers."
 date: "2025-06-02"
 weight: 1

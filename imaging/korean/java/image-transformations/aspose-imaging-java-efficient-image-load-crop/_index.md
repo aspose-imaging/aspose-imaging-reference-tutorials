@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging을 사용하여 Java에서 이미지를 효율적으로 로드하고 자르는 방법을 알아보세요. 캐싱 및 자르기 기술에 대한 단계별 가이드를 통해 애플리케이션 성능을 향상시키세요."
-"title": "Aspose.Imaging Java&#58; 효율적인 이미지 로드 및 자르기 기술 마스터"
+"title": "Aspose.Imaging Java: 효율적인 이미지 로드 및 자르기 기술 마스터"
 "url": "/ko/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

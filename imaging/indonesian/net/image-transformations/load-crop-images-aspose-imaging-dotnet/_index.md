@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat, menyimpan, dan memotong gambar secara efisien menggunakan Aspose.Imaging untuk .NET. Tutorial ini membahas praktik terbaik untuk transformasi gambar dalam aplikasi .NET Anda."
-"title": "Pemuatan dan Pemotongan Gambar yang Efisien dengan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Pemuatan dan Pemotongan Gambar yang Efisien dengan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/image-transformations/load-crop-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

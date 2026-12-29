@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Domine la conversión de imágenes JPEG a formato CMYK sin pérdida con Aspose.Imaging para .NET. Aprenda a mantener la integridad del color y a mejorar la calidad de impresión."
-"title": "Convierta JPEG a CMYK sin pérdida con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Convierta JPEG a CMYK sin pérdida con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/format-conversion-export/convert-jpeg-cmyk-aspose-imaging-net/"
 "weight": 1
 ---

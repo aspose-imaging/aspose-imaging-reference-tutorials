@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Lär dig bemästra bildmanipulation i .NET med hjälp av Aspose.Imaging. Optimera PNG-transparens, komprimering och konvertering mellan format som PNG och JPEG."
-"title": "Bemästra bildmanipulation i .NET med Aspose.Imaging &#50; transparens-, komprimerings- och konverteringstekniker"
+"title": "Bemästra bildmanipulation i .NET med Aspose.Imaging: transparens-, komprimerings- och konverteringstekniker"
 "url": "/sv/net/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-net/"
 "weight": 1
 ---

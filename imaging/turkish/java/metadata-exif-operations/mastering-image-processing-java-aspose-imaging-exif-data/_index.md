@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak JPEG görüntülerini nasıl yükleyeceğinizi ve işleyeceğinizi ve değerli EXIF verilerini nasıl çıkaracağınızı öğrenin. Fotoğraf galerisi uygulamalarını geliştirmek ve dijital varlıkları yönetmek için mükemmeldir."
-"title": "Java'da Aspose.Imaging ile JPEG EXIF Verilerine Erişim&#58; Eksiksiz Bir Kılavuz"
+"title": "Java'da Aspose.Imaging ile JPEG EXIF Verilerine Erişim: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/metadata-exif-operations/mastering-image-processing-java-aspose-imaging-exif-data/"
 "weight": 1
 ---

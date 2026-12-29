@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Floyd Steinberg dithering'i görüntülere uygulamak ve dosya yollarını dinamik olarak yapılandırmak için Java için Aspose.Imaging'i nasıl kullanacağınızı öğrenin. Görüntü işleme becerilerinizi bugün geliştirin."
-"title": "Aspose.Imaging Java&#58; Ana Görüntü Dithering ve Yapılandırılabilir Yollar"
+"title": "Aspose.Imaging Java: Ana Görüntü Dithering ve Yapılandırılabilir Yollar"
 "url": "/tr/java/image-filtering-effects/master-aspose-imaging-java-image-dithering/"
 "weight": 1
 ---

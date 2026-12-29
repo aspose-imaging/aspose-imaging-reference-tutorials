@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir imágenes a escala de grises de manera eficiente utilizando Aspose.Imaging para .NET, mejorando su contenido digital en aplicaciones web y de escritorio."
-"title": "Convertir imágenes a escala de grises con Aspose.Imaging para .NET&#58; una guía paso a paso"
+"title": "Convertir imágenes a escala de grises con Aspose.Imaging para .NET: una guía paso a paso"
 "url": "/es/net/color-brightness-adjustments/aspose-imaging-dotnet-grayscale-image/"
 "weight": 1
 ---

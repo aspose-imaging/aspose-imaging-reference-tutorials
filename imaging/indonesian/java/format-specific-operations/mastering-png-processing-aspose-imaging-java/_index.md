@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menguasai pemrosesan gambar PNG di Java menggunakan Aspose.Imaging untuk memuat, menyimpan, dan memanipulasi gambar. Tingkatkan aplikasi Anda hari ini!"
-"title": "Pemrosesan Gambar PNG di Java dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Pemrosesan Gambar PNG di Java dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/"
 "weight": 1
 ---

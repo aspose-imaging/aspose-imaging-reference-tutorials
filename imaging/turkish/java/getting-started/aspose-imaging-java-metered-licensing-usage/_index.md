@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java için Aspose.Imaging'de ölçülü lisanslamayı nasıl kuracağınızı ve izleyeceğinizi öğrenin, maliyet etkin görüntü işlemeyi garantileyin. API kullanımını optimize etmek için mükemmel."
-"title": "Aspose.Imaging Java&#58; Verimli API Kullanımı için Ölçülü Lisanslamayı Uygulayın"
+"title": "Aspose.Imaging Java: Verimli API Kullanımı için Ölçülü Lisanslamayı Uygulayın"
 "url": "/tr/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

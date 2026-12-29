@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a redimensionar eficientemente una imagen de metarchivo de Windows (WMF) y convertirla a PNG con Aspose.Imaging para .NET. Esta guía explica todo el proceso con ejemplos de código."
-"title": "Cambiar el tamaño y convertir WMF a PNG con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Cambiar el tamaño y convertir WMF a PNG con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-conversion-export/resize-wmf-to-png-aspose-imaging-net/"
 "weight": 1
 ---

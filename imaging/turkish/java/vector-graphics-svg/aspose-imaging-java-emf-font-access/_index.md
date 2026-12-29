@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "EMF dosyalarından font verilerini yüklemek ve erişmek için Aspose.Imaging for Java'yı nasıl kullanacağınızı öğrenin. Verimli meta dosyası işlemeyle iş akışınızı kolaylaştırın."
-"title": "Aspose.Imaging Java&#58; EMF Yazı Tiplerine ve Meta Dosyası Verilerine Erişim"
+"title": "Aspose.Imaging Java: EMF Yazı Tiplerine ve Meta Dosyası Verilerine Erişim"
 "url": "/tr/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

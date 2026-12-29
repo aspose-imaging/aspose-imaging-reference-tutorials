@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Научитесь изменять размер JPG и создавать многокадровые файлы TIFF с помощью Aspose.Imaging для Java. Повысьте свои навыки обработки изображений с помощью этого пошагового руководства."
-"title": "Изменение размера JPG и создание TIFF с помощью Aspose.Imaging Java&#58; Полное руководство"
+"title": "Изменение размера JPG и создание TIFF с помощью Aspose.Imaging Java: Полное руководство"
 "url": "/ru/java/getting-started/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

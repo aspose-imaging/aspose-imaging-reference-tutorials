@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải hiệu quả nhiều định dạng hình ảnh khác nhau và áp dụng các kỹ thuật làm mịn bằng Aspose.Imaging cho .NET. Nâng cao quy trình làm việc đồ họa của bạn với hướng dẫn toàn diện của chúng tôi."
-"title": "Master Image Processing trong .NET&#58; Hướng dẫn Aspose.Imaging để tải và làm mịn hình ảnh"
+"title": "Master Image Processing trong .NET: Hướng dẫn Aspose.Imaging để tải và làm mịn hình ảnh"
 "url": "/vi/net/advanced-drawing-graphics/aspose-imaging-net-master-image-processing-smoothing/"
 "weight": 1
 ---

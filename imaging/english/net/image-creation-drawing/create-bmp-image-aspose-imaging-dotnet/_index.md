@@ -1,5 +1,5 @@
 ---
-title: "Creating BMP Images in .NET Using Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Creating BMP Images in .NET Using Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to create and manage BMP files in your .NET projects using the Aspose.Imaging library. This guide covers setup, customization, and practical applications."
 date: "2025-06-02"
 weight: 1

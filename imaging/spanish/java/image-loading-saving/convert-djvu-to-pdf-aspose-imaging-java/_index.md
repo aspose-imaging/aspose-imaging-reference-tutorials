@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a convertir imágenes de DjVu a PDF con Aspose.Imaging para Java. Esta guía ofrece un método paso a paso para una conversión fluida de documentos en sus aplicaciones Java."
-"title": "Convertir DjVu a PDF con Aspose.Imaging para Java&#58; guía paso a paso"
+"title": "Convertir DjVu a PDF con Aspose.Imaging para Java: guía paso a paso"
 "url": "/es/java/image-loading-saving/convert-djvu-to-pdf-aspose-imaging-java/"
 "weight": 1
 ---

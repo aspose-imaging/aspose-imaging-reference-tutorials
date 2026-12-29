@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging 在 Java 中高效載入和裁剪圖像。透過快取和裁剪技術的逐步指南，提升應用程式的效能。"
-"title": "Aspose.Imaging Java&#58; 掌握高效率的圖片載入與裁切技術"
+"title": "Aspose.Imaging Java: 掌握高效率的圖片載入與裁切技術"
 "url": "/zh-hant/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

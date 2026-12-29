@@ -1,5 +1,5 @@
 ---
-title: "Master Drawing Lines in Java with Aspose.Imaging&#58; A Step-by-Step Guide"
+title: "Master Drawing Lines in Java with Aspose.Imaging: A Step-by-Step Guide"
 description: "Learn how to draw lines in images using Aspose.Imaging for Java. This guide covers bitmap options, graphics initialization, and saving edited images efficiently."
 date: "2025-06-04"
 weight: 1

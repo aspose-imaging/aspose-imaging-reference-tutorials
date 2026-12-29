@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menggambar busur menggunakan Aspose.Imaging untuk Java dengan panduan lengkap ini. Sempurnakan gambar bitmap Anda dengan mudah dengan menguasai manipulasi gambar dan menggambar grafik."
-"title": "Aspose.Imaging Java&#58; Cara Menggambar Lengkungan pada Gambar Bitmap (Panduan Lengkap)"
+"title": "Aspose.Imaging Java: Cara Menggambar Lengkungan pada Gambar Bitmap (Panduan Lengkap)"
 "url": "/id/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

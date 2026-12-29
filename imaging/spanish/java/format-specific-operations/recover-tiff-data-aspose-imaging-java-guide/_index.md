@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a recuperar y procesar imágenes TIFF dañadas con Aspose.Imaging para Java. Esta guía abarca la configuración, las técnicas de recuperación y la optimización del rendimiento."
-"title": "Recuperación de datos TIFF de Java con Aspose.Imaging&#58; una guía completa"
+"title": "Recuperación de datos TIFF de Java con Aspose.Imaging: una guía completa"
 "url": "/es/java/format-specific-operations/recover-tiff-data-aspose-imaging-java-guide/"
 "weight": 1
 ---

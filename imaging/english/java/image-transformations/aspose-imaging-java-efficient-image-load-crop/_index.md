@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Master Efficient Image Load & Crop Techniques"
+title: "Aspose.Imaging Java: Master Efficient Image Load & Crop Techniques"
 description: "Learn how to efficiently load and crop images in Java using Aspose.Imaging. Enhance your application's performance with step-by-step guides on caching and cropping techniques."
 date: "2025-06-04"
 weight: 1

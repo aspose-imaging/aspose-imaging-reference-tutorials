@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u AVIF-afbeeldingen laadt en verwerkt met Aspose.Imaging voor Java. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures voor efficiënte beeldverwerking."
-"title": "AVIF-afbeeldingen laden in Java met Aspose.Imaging&#58; een handleiding voor ontwikkelaars"
+"title": "AVIF-afbeeldingen laden in Java met Aspose.Imaging: een handleiding voor ontwikkelaars"
 "url": "/nl/java/image-loading-saving/load-avif-images-aspose-imaging-java/"
 "weight": 1
 ---

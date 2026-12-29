@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for .NET&#58; How to Modify DICOM Metadata Efficiently"
+title: "Aspose.Imaging for .NET: How to Modify DICOM Metadata Efficiently"
 description: "Learn how to load, modify, and save DICOM metadata with Aspose.Imaging for .NET. Streamline your medical imaging workflow today."
 date: "2025-06-03"
 weight: 1

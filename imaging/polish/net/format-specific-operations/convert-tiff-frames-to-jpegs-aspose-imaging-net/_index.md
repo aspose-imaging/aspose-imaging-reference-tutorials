@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak skutecznie konwertować klatki TIFF na JPEG za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje ładowanie, iterowanie i zapisywanie z zoptymalizowanymi ustawieniami."
-"title": "Konwersja ramek TIFF do JPEG za pomocą Aspose.Imaging .NET&#58; Kompletny przewodnik"
+"title": "Konwersja ramek TIFF do JPEG za pomocą Aspose.Imaging .NET: Kompletny przewodnik"
 "url": "/pl/net/format-specific-operations/convert-tiff-frames-to-jpegs-aspose-imaging-net/"
 "weight": 1
 ---

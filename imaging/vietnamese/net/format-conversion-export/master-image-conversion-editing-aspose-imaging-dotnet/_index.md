@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh JPEG/PNG sang định dạng TGA và chỉnh sửa siêu dữ liệu bằng Aspose.Imaging cho .NET. Đơn giản hóa quy trình làm việc của bạn bằng các kỹ thuật xử lý hình ảnh hiệu quả này."
-"title": "Chuyển đổi và chỉnh sửa hình ảnh chuyên nghiệp với Aspose.Imaging để chỉnh sửa siêu dữ liệu và JPEG từ .NET&#58; sang TGA"
+"title": "Chuyển đổi và chỉnh sửa hình ảnh chuyên nghiệp với Aspose.Imaging để chỉnh sửa siêu dữ liệu và JPEG từ .NET: sang TGA"
 "url": "/vi/net/format-conversion-export/master-image-conversion-editing-aspose-imaging-dotnet/"
 "weight": 1
 ---

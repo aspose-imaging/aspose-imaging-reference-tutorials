@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách sử dụng Aspose.Imaging .NET để phân đoạn hình ảnh hiệu quả bằng phương pháp Graph Cut. Nâng cao ứng dụng của bạn bằng các kỹ thuật che mặt tự động tiên tiến."
-"title": "Phân đoạn hình ảnh chính với Aspose.Imaging .NET&#58; Hướng dẫn về Graph Cut Auto Masking"
+"title": "Phân đoạn hình ảnh chính với Aspose.Imaging .NET: Hướng dẫn về Graph Cut Auto Masking"
 "url": "/vi/net/image-filtering-effects/aspose-imaging-net-graph-cut-image-segmentation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके TIFF फ़्रेम को कुशलतापूर्वक लोड, मैनिपुलेट और सेव करना सीखें। यह गाइड आपके इमेज प्रोसेसिंग अनुप्रयोगों को बेहतर बनाने के लिए व्यावहारिक कदम प्रदान करता है।"
-"title": "Aspose.Imaging Java&#58; TIFF फ़्रेम को कुशलतापूर्वक लोड और सेव करें"
+"title": "Aspose.Imaging Java: TIFF फ़्रेम को कुशलतापूर्वक लोड और सेव करें"
 "url": "/hi/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

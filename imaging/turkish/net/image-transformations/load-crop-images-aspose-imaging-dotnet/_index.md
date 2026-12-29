@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak görüntüleri verimli bir şekilde yüklemeyi, önbelleğe almayı ve kırpmayı öğrenin. Bu eğitim, .NET uygulamalarınızdaki görüntü dönüşümleri için en iyi uygulamaları kapsar."
-"title": "Aspose.Imaging for .NET ile Etkili Görüntü Yükleme ve Kırpma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging for .NET ile Etkili Görüntü Yükleme ve Kırpma: Adım Adım Kılavuz"
 "url": "/tr/net/image-transformations/load-crop-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

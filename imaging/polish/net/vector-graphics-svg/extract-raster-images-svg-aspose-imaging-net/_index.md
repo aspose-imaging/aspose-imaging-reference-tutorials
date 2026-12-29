@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak wydajnie wyodrębniać obrazy rastrowe z plików SVG za pomocą Aspose.Imaging dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak wyodrębnić obrazy rastrowe z SVG za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wyodrębnić obrazy rastrowe z SVG za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/vector-graphics-svg/extract-raster-images-svg-aspose-imaging-net/"
 "weight": 1
 ---

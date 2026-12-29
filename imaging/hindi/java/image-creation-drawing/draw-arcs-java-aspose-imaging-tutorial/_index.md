@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके छवियों पर आर्क बनाना सीखें। इस विस्तृत गाइड के साथ BMP कॉन्फ़िगरेशन में महारत हासिल करें और अपने ग्राफ़िक्स को बेहतर बनाएँ।"
-"title": "Aspose.Imaging के साथ जावा में आर्क्स कैसे बनाएं&#58; संपूर्ण ट्यूटोरियल"
+"title": "Aspose.Imaging के साथ जावा में आर्क्स कैसे बनाएं: संपूर्ण ट्यूटोरियल"
 "url": "/hi/java/image-creation-drawing/draw-arcs-java-aspose-imaging-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Научитесь сохранять изображения с помощью Aspose.Imaging Java, реализуя надежную обработку прерываний для бесперебойных операций. Идеально подходит для разработчиков, ищущих эффективные решения для обработки изображений."
-"title": "Aspose.Imaging Java&#58; Сохранение изображений с обработкой прерываний"
+"title": "Aspose.Imaging Java: Сохранение изображений с обработкой прерываний"
 "url": "/ru/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

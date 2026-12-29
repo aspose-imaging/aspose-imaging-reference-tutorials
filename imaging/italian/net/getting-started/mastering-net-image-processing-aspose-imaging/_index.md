@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come caricare immagini e recuperare metadati utilizzando Aspose.Imaging per .NET. Questa guida illustra la configurazione, il caricamento e il recupero della data di modifica."
-"title": "Padroneggia l'elaborazione delle immagini in .NET con Aspose.Imaging&#58; carica immagini e recupera metadati"
+"title": "Padroneggia l'elaborazione delle immagini in .NET con Aspose.Imaging: carica immagini e recupera metadati"
 "url": "/it/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

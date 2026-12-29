@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Domine la configuración de imágenes BMP en .NET con Aspose.Imaging. Aprenda a configurar la profundidad de color, optimizar el rendimiento y aplicar aplicaciones prácticas."
-"title": "Configuración de imágenes BMP en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Configuración de imágenes BMP en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/format-specific-operations/implement-net-bmp-configuration-aspose-imaging-guide/"
 "weight": 1
 ---

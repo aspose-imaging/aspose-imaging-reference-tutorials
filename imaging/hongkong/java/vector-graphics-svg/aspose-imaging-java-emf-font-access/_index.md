@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "了解如何使用 Aspose.Imaging for Java 從 EMF 檔案載入和存取字體資料。高效率的圖元文件處理簡化您的工作流程。"
-"title": "Aspose.Imaging Java&#58; 存取 EMF 字體和元文件數據"
+"title": "Aspose.Imaging Java: 存取 EMF 字體和元文件數據"
 "url": "/zh-hant/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

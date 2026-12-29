@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Научитесь генерировать и обрабатывать графику WMF в Java с помощью Aspose.Imaging. В этом руководстве рассматривается рисование фигур, интеграция изображений и сохранение файлов."
-"title": "Создание графики WMF на Java с помощью Aspose.Imaging&#58; Подробное руководство"
+"title": "Создание графики WMF на Java с помощью Aspose.Imaging: Подробное руководство"
 "url": "/ru/java/vector-graphics-svg/create-wmf-graphics-aspose-imaging-java/"
 "weight": 1
 ---

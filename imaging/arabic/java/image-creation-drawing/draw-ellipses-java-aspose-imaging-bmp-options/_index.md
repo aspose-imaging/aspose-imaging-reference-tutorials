@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "تعلّم كيفية رسم القطع الناقص على صور نقطية باستخدام Aspose.Imaging لجافا. اكتشف كيفية ضبط خيارات BMP للحصول على جودة مثالية وتبسيط مهام معالجة الصور."
-"title": "رسم القطع الناقص في جافا باستخدام دليل خيارات Aspose.Imaging&#58; BMP"
+"title": "رسم القطع الناقص في جافا باستخدام دليل خيارات Aspose.Imaging: BMP"
 "url": "/ar/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

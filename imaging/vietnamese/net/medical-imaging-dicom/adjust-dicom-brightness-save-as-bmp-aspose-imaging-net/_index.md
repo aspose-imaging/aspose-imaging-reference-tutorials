@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách điều chỉnh độ sáng của hình ảnh DICOM và lưu chúng ở định dạng BMP bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Điều chỉnh và lưu hình ảnh DICOM dưới dạng BMP bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Điều chỉnh và lưu hình ảnh DICOM dưới dạng BMP bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/medical-imaging-dicom/adjust-dicom-brightness-save-as-bmp-aspose-imaging-net/"
 "weight": 1
 ---

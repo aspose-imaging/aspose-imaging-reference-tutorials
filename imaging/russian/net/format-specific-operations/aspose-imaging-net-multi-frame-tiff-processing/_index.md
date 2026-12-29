@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно управлять многокадровыми изображениями TIFF с помощью Aspose.Imaging для .NET. Это руководство охватывает установку, загрузку, обработку и сохранение кадров по отдельности."
-"title": "Мастер многокадровой обработки TIFF с помощью Aspose.Imaging .NET&#58; Полное руководство"
+"title": "Мастер многокадровой обработки TIFF с помощью Aspose.Imaging .NET: Полное руководство"
 "url": "/ru/net/format-specific-operations/aspose-imaging-net-multi-frame-tiff-processing/"
 "weight": 1
 ---

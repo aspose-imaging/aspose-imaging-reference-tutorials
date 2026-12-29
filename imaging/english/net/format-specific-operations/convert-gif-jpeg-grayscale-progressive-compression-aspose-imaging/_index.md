@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide&#58; Convert GIF to JPEG with Grayscale and Progressive Compression using Aspose.Imaging .NET"
+title: "Comprehensive Guide: Convert GIF to JPEG with Grayscale and Progressive Compression using Aspose.Imaging .NET"
 description: "Learn how to convert a GIF image to JPEG format with grayscale color type and progressive compression using Aspose.Imaging for .NET. This step-by-step guide covers installation, configuration, and implementation."
 date: "2025-06-03"
 weight: 1

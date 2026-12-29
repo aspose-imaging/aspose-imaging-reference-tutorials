@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách nhúng hình thu nhỏ vào dữ liệu EXIF của tệp JPEG bằng Aspose.Imaging cho .NET. Nâng cao khả năng quản lý siêu dữ liệu hình ảnh với hướng dẫn toàn diện này."
-"title": "Thêm hình thu nhỏ vào EXIF trong JPEG bằng Aspose.Imaging .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm hình thu nhỏ vào EXIF trong JPEG bằng Aspose.Imaging .NET: Hướng dẫn từng bước"
 "url": "/vi/net/metadata-exif-operations/aspose-imaging-net-add-thumbnail-exif-jpeg/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u Aspose.Imaging voor Java kunt gebruiken om CorelDRAW (CDR)-bestanden te converteren naar hoogwaardige PNG-afbeeldingen. Deze handleiding behandelt het laden, rasteren en opslaan met optimale prestaties."
-"title": "Aspose.Imaging Java&#58; CDR efficiënt naar PNG converteren"
+"title": "Aspose.Imaging Java: CDR efficiënt naar PNG converteren"
 "url": "/nl/java/image-loading-saving/aspose-imaging-java-cdr-to-png-guide/"
 "weight": 1
 ---

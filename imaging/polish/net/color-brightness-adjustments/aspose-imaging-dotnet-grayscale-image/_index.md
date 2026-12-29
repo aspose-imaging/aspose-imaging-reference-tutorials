@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie konwertować obrazy do skali szarości za pomocą Aspose.Imaging dla platformy .NET, wzbogacając w ten sposób swoją zawartość cyfrową w aplikacjach internetowych i komputerowych."
-"title": "Konwersja obrazów do skali szarości za pomocą Aspose.Imaging dla .NET&#58; Przewodnik krok po kroku"
+"title": "Konwersja obrazów do skali szarości za pomocą Aspose.Imaging dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/color-brightness-adjustments/aspose-imaging-dotnet-grayscale-image/"
 "weight": 1
 ---

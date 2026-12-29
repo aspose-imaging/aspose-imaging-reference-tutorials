@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как рисовать линии, фигуры и сохранять их в формате PDF с помощью Aspose.Imaging для .NET. Улучшите свои графические приложения с помощью точных методов рисования."
-"title": "Мастер рисования линий и фигур в .NET с Aspose.Imaging&#58; Подробное руководство"
+"title": "Мастер рисования линий и фигур в .NET с Aspose.Imaging: Подробное руководство"
 "url": "/ru/net/image-creation-drawing/master-dotnet-drawing-aspose-imaging-lines-shapes/"
 "weight": 1
 ---

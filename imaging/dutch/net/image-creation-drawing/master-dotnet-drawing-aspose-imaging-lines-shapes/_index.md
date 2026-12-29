@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u lijnen en vormen tekent en opslaat als pdf's met Aspose.Imaging voor .NET. Verbeter uw grafische applicaties met nauwkeurige tekentechnieken."
-"title": "Leer lijnen en vormen tekenen in .NET met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Leer lijnen en vormen tekenen in .NET met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/net/image-creation-drawing/master-dotnet-drawing-aspose-imaging-lines-shapes/"
 "weight": 1
 ---

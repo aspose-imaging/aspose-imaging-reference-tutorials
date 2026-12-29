@@ -1,5 +1,5 @@
 ---
-title: "Efficient Image Handling in .NET Using Aspose.Imaging&#58; A Comprehensive Guide for Enhanced Performance"
+title: "Efficient Image Handling in .NET Using Aspose.Imaging: A Comprehensive Guide for Enhanced Performance"
 description: "Learn how to efficiently handle images in .NET applications with Aspose.Imaging, improving performance and compatibility. Discover best practices and practical examples."
 date: "2025-06-03"
 weight: 1

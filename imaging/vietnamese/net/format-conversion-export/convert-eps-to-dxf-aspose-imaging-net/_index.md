@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả hình ảnh Encapsulated PostScript (EPS) sang Drawing Exchange Format (DXF) bằng Aspose.Imaging cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi EPS sang DXF bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi EPS sang DXF bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-conversion-export/convert-eps-to-dxf-aspose-imaging-net/"
 "weight": 1
 ---

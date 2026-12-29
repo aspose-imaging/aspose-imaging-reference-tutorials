@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u multi-frame TIFF-afbeeldingen efficiënt kunt opslaan als afzonderlijke PNG-bestanden met Aspose.Imaging voor .NET. Deze handleiding behandelt alles van installatie tot implementatie."
-"title": "Sla TIFF-frames op als PNG in .NET met Aspose.Imaging&#58; een stapsgewijze handleiding"
+"title": "Sla TIFF-frames op als PNG in .NET met Aspose.Imaging: een stapsgewijze handleiding"
 "url": "/nl/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

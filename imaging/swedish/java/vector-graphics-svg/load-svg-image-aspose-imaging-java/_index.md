@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du laddar och bearbetar SVG-filer effektivt med Aspose.Imaging för Java. Bemästra viktiga tekniker och konfigurationsalternativ."
-"title": "Ladda SVG-bilder i Java med Aspose.Imaging &#58; En steg-för-steg-guide"
+"title": "Ladda SVG-bilder i Java med Aspose.Imaging: En steg-för-steg-guide"
 "url": "/sv/java/vector-graphics-svg/load-svg-image-aspose-imaging-java/"
 "weight": 1
 ---

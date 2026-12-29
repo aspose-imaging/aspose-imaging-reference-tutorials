@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET का उपयोग करके ग्रेस्केल कलर टाइप और प्रगतिशील संपीड़न के साथ GIF छवि को JPEG प्रारूप में परिवर्तित करना सीखें। यह चरण-दर-चरण मार्गदर्शिका इंस्टॉलेशन, कॉन्फ़िगरेशन और कार्यान्वयन को कवर करती है।"
-"title": "व्यापक गाइड&#58; Aspose.Imaging .NET का उपयोग करके ग्रेस्केल और प्रगतिशील संपीड़न के साथ GIF को JPEG में परिवर्तित करें"
+"title": "व्यापक गाइड: Aspose.Imaging .NET का उपयोग करके ग्रेस्केल और प्रगतिशील संपीड़न के साथ GIF को JPEG में परिवर्तित करें"
 "url": "/hi/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

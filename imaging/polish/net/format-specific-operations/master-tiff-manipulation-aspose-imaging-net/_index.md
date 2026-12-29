@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak używać Aspose.Imaging .NET do bezproblemowej manipulacji obrazami TIFF. Ten przewodnik obejmuje wydajne kopiowanie, zmienianie nazw i modyfikowanie obrazów TIFF."
-"title": "Opanuj manipulację plikami TIFF za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj manipulację plikami TIFF za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/format-specific-operations/master-tiff-manipulation-aspose-imaging-net/"
 "weight": 1
 ---

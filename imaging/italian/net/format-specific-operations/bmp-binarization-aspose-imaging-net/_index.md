@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come binarizzare le immagini BMP utilizzando l'algoritmo di soglia Bradley in Aspose.Imaging per .NET. Segui questa guida passo passo per un'elaborazione efficiente delle immagini."
-"title": "Binarizzazione delle immagini BMP con Aspose.Imaging .NET&#58; una guida completa"
+"title": "Binarizzazione delle immagini BMP con Aspose.Imaging .NET: una guida completa"
 "url": "/it/net/format-specific-operations/bmp-binarization-aspose-imaging-net/"
 "weight": 1
 ---

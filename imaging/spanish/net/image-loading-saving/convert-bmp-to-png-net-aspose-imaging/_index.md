@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir imágenes BMP a formato PNG con Aspose.Imaging para .NET. Esta guía abarca la instalación, ejemplos de programación y prácticas recomendadas."
-"title": "Cómo convertir BMP a PNG en .NET con Aspose.Imaging&#58; guía paso a paso"
+"title": "Cómo convertir BMP a PNG en .NET con Aspose.Imaging: guía paso a paso"
 "url": "/es/net/image-loading-saving/convert-bmp-to-png-net-aspose-imaging/"
 "weight": 1
 ---

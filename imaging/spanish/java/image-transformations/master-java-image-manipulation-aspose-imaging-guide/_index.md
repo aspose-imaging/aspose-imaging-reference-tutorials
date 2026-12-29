@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a dominar la manipulación de imágenes en Java con Aspose.Imaging. Esta guía explica cómo cargar imágenes, crear gráficos y medir el tamaño del texto."
-"title": "Manipulación de imágenes en Java con Aspose.Imaging&#58; una guía completa para desarrolladores"
+"title": "Manipulación de imágenes en Java con Aspose.Imaging: una guía completa para desarrolladores"
 "url": "/es/java/image-transformations/master-java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

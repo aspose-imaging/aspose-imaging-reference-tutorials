@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memutar gambar JPEG secara otomatis dengan Aspose.Imaging untuk .NET dengan memanfaatkan metadata EXIF. Sederhanakan alur kerja Anda dan pastikan orientasi gambar konsisten dengan mudah."
-"title": "Cara Memutar Otomatis Gambar JPEG menggunakan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Cara Memutar Otomatis Gambar JPEG menggunakan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/aspose-imaging-net-auto-rotate-jpeg-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à faire pivoter et filigraner facilement des images TIFF avec Aspose.Imaging pour Java. Idéal pour les développeurs recherchant des techniques avancées de manipulation d'images."
-"title": "Aspose.Imaging Java &#58; rotation et filigrane des images TIFF en toute simplicité"
+"title": "Aspose.Imaging Java: rotation et filigrane des images TIFF en toute simplicité"
 "url": "/fr/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

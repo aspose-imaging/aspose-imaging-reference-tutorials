@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à binariser des images à l'aide d'un seuil fixe en Java avec Aspose.Imaging. Simplifiez vos projets d'OCR et d'extraction de données dès aujourd'hui."
-"title": "Tutoriel sur la binarisation d'images Java avec Aspose.Imaging &#58; seuil fixe"
+"title": "Tutoriel sur la binarisation d'images Java avec Aspose.Imaging: seuil fixe"
 "url": "/fr/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

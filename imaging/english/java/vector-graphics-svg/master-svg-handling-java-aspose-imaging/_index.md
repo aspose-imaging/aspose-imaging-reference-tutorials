@@ -1,5 +1,5 @@
 ---
-title: "Efficient SVG Management in Java with Aspose.Imaging&#58; Load, Save, and Export"
+title: "Efficient SVG Management in Java with Aspose.Imaging: Load, Save, and Export"
 description: "Learn how to manage SVG files in Java using Aspose.Imaging. This tutorial covers loading, saving, embedding resources, and exporting images effectively."
 date: "2025-06-04"
 weight: 1

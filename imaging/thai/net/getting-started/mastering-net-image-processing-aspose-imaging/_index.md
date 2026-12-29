@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีโหลดรูปภาพและเรียกค้นข้อมูลเมตาโดยใช้ Aspose.Imaging สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การโหลด และการเรียกค้นวันที่แก้ไข"
-"title": "จัดการการประมวลผลภาพอย่างมืออาชีพใน .NET ด้วย Aspose.Imaging&#58; โหลดภาพและดึงข้อมูลเมตา"
+"title": "จัดการการประมวลผลภาพอย่างมืออาชีพใน .NET ด้วย Aspose.Imaging: โหลดภาพและดึงข้อมูลเมตา"
 "url": "/th/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

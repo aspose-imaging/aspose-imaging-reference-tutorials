@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Học cách làm chủ xử lý hình ảnh trong .NET bằng Aspose.Imaging. Hướng dẫn này bao gồm tải, chuẩn hóa và điều chỉnh hình ảnh hiệu quả."
-"title": "Làm chủ xử lý hình ảnh trong .NET với Aspose.Imaging&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Làm chủ xử lý hình ảnh trong .NET với Aspose.Imaging: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/advanced-drawing-graphics/master-image-processing-net-aspose-imaging-guide/"
 "weight": 1
 ---

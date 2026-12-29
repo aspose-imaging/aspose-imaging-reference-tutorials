@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Opanuj konwersję SVG do PDF z Aspose.Imaging .NET, zachowując jakość czcionek. Poznaj konfigurację katalogów, osadzanie czcionek i wiele więcej."
-"title": "Efektywna konwersja SVG do PDF przy użyciu Aspose.Imaging .NET&#58; Zarządzanie czcionkami i techniki"
+"title": "Efektywna konwersja SVG do PDF przy użyciu Aspose.Imaging .NET: Zarządzanie czcionkami i techniki"
 "url": "/pl/net/format-conversion-export/aspose-imaging-net-svg-to-pdf-conversion/"
 "weight": 1
 ---

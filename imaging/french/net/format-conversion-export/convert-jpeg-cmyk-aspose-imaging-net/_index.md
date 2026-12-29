@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Maîtrisez la conversion d'images JPEG au format CMJN sans perte avec Aspose.Imaging pour .NET. Apprenez à préserver l'intégrité des couleurs et à améliorer la qualité d'impression."
-"title": "Convertissez des fichiers JPEG en CMJN sans perte avec Aspose.Imaging pour .NET &#58; un guide complet"
+"title": "Convertissez des fichiers JPEG en CMJN sans perte avec Aspose.Imaging pour .NET: un guide complet"
 "url": "/fr/net/format-conversion-export/convert-jpeg-cmyk-aspose-imaging-net/"
 "weight": 1
 ---

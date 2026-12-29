@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naucz się efektywnie ładować obrazy za pomocą Aspose.Imaging for Java. Ten przewodnik obejmuje konfigurację, techniki ładowania i najlepsze praktyki dla bezproblemowego przetwarzania obrazów."
-"title": "Ładowanie obrazu głównego w Javie za pomocą Aspose.Imaging&#58; Przewodnik krok po kroku"
+"title": "Ładowanie obrazu głównego w Javie za pomocą Aspose.Imaging: Przewodnik krok po kroku"
 "url": "/pl/java/image-loading-saving/load-images-java-aspose-imaging-guide/"
 "weight": 1
 ---

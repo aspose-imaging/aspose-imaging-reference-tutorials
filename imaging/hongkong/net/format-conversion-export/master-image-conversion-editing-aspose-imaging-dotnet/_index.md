@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 將 JPEG/PNG 影像轉換為 TGA 格式並編輯元資料。使用這些高效的影像處理技術簡化您的工作流程。"
-"title": "使用 Aspose.Imaging for .NET&#58; JPEG 到 TGA 和元資料編輯掌握影像轉換和編輯"
+"title": "使用 Aspose.Imaging for .NET: JPEG 到 TGA 和元資料編輯掌握影像轉換和編輯"
 "url": "/zh-hant/net/format-conversion-export/master-image-conversion-editing-aspose-imaging-dotnet/"
 "weight": 1
 ---

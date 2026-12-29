@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u afbeeldingen kunt rechtzetten met Aspose.Imaging voor Java. Deze handleiding biedt een stapsgewijze aanpak voor het programmatisch corrigeren van scheve afbeeldingen, waardoor de presentatie van documenten wordt verbeterd."
-"title": "Afbeeldingen rechtzetten in Java met Aspose.Imaging&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen rechtzetten in Java met Aspose.Imaging: een stapsgewijze handleiding"
 "url": "/nl/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

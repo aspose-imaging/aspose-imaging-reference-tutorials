@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u BMP-afbeeldingen kunt maken en tekenen met Aspose.Imaging in .NET. Deze handleiding behandelt installatie, configuratie, tekentechnieken en optimalisatie voor ontwikkelaars."
-"title": "BMP-afbeeldingen maken en tekenen met Aspose.Imaging .NET&#58; een uitgebreide handleiding"
+"title": "BMP-afbeeldingen maken en tekenen met Aspose.Imaging .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-creation-drawing/create-draw-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

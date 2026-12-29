@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da resimleri nasıl verimli bir şekilde yükleyeceğinizi ve kırpacağınızı öğrenin. Önbelleğe alma ve kırpma tekniklerine ilişkin adım adım kılavuzlarla uygulamanızın performansını artırın."
-"title": "Aspose.Imaging Java&#58; Verimli Görüntü Yükleme ve Kırpma Tekniklerini Ustalaştırın"
+"title": "Aspose.Imaging Java: Verimli Görüntü Yükleme ve Kırpma Tekniklerini Ustalaştırın"
 "url": "/tr/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

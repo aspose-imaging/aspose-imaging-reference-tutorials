@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come eseguire la binarizzazione a soglia fissa su immagini DICOM utilizzando Aspose.Imaging per Java. Migliora le applicazioni di imaging medico convertendo i pixel in scala di grigi in binari."
-"title": "Binarizzazione di immagini DICOM con Java&#58; Fixed Threshold utilizzando Aspose.Imaging"
+"title": "Binarizzazione di immagini DICOM con Java: Fixed Threshold utilizzando Aspose.Imaging"
 "url": "/it/java/medical-imaging-dicom/binarize-dicom-images-fixed-threshold-java-aspose-imaging/"
 "weight": 1
 ---

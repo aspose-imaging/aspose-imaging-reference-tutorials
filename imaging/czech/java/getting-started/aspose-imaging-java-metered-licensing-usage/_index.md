@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak nastavit a monitorovat měřené licencování v Aspose.Imaging pro Javu a zajistit tak nákladově efektivní zpracování obrazu. Ideální pro optimalizaci využití API."
-"title": "Aspose.Imaging Java&#58; Implementace měřeného licencování pro efektivní využití API"
+"title": "Aspose.Imaging Java: Implementace měřeného licencování pro efektivní využití API"
 "url": "/cs/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

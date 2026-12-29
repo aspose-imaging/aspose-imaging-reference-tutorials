@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách thay đổi kích thước JPG và tạo tệp TIFF nhiều khung hình bằng Aspose.Imaging cho Java. Nâng cao kỹ năng xử lý hình ảnh của bạn với hướng dẫn từng bước này."
-"title": "Thay đổi kích thước JPG & Tạo TIFF bằng Aspose.Imaging Java&#58; Hướng dẫn đầy đủ"
+"title": "Thay đổi kích thước JPG & Tạo TIFF bằng Aspose.Imaging Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/getting-started/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java'da Aspose.Imaging ile sabit bir eşik kullanarak görüntü ikilileştirmeyi nasıl gerçekleştireceğinizi öğrenin. OCR ve veri çıkarma projelerinizi bugün basitleştirin."
-"title": "Aspose.Imaging ile Java Görüntü İkilileştirme&#58; Sabit Eşik Eğitimi"
+"title": "Aspose.Imaging ile Java Görüntü İkilileştirme: Sabit Eşik Eğitimi"
 "url": "/tr/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

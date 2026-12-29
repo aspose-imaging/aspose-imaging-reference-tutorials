@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar y manipular imágenes DICOM con Aspose.Imaging para Java. Esta guía abarca la configuración, los procesos de carga y las funciones clave."
-"title": "Cargue imágenes DICOM de forma eficiente con Aspose.Imaging Java&#58; guía para desarrolladores"
+"title": "Cargue imágenes DICOM de forma eficiente con Aspose.Imaging Java: guía para desarrolladores"
 "url": "/es/java/medical-imaging-dicom/load-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

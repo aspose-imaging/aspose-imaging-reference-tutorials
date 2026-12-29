@@ -1,5 +1,5 @@
 ---
-title: "Resize and Convert WMF to PNG Using Aspose.Imaging .NET&#58; A Complete Guide"
+title: "Resize and Convert WMF to PNG Using Aspose.Imaging .NET: A Complete Guide"
 description: "Learn how to efficiently resize a Windows Metafile (WMF) image and convert it to PNG using Aspose.Imaging for .NET. This guide covers the entire process with code examples."
 date: "2025-06-03"
 weight: 1

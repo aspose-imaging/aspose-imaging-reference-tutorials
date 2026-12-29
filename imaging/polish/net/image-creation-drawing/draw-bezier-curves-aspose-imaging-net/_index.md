@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak rysować krzywe Beziera za pomocą Aspose.Imaging dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć swoje projekty graficzne i elementy interfejsu użytkownika."
-"title": "Rysowanie krzywych Béziera w .NET przy użyciu Aspose.Imaging&#58; Przewodnik krok po kroku"
+"title": "Rysowanie krzywych Béziera w .NET przy użyciu Aspose.Imaging: Przewodnik krok po kroku"
 "url": "/pl/net/image-creation-drawing/draw-bezier-curves-aspose-imaging-net/"
 "weight": 1
 ---

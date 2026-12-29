@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memproses gambar PNG secara efisien dengan Aspose.Imaging untuk .NET. Panduan ini mencakup pemuatan, penyimpanan dengan kompresi tingkat lanjut, dan pengoptimalan kinerja gambar."
-"title": "Menguasai Pemrosesan Gambar PNG di .NET Menggunakan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Menguasai Pemrosesan Gambar PNG di .NET Menggunakan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/master-png-processing-net-aspose-imaging/"
 "weight": 1
 ---

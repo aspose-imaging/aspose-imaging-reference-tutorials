@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak BMP dosyalarında dikdörtgenler çizmeyi öğrenin. Bu eğitim, yapılandırma, çizim teknikleri ve geliştiriciler için pratik uygulamaları kapsar."
-"title": "Aspose.Imaging for Java ile BMP'de Dikdörtgenler Çizin&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Imaging for Java ile BMP'de Dikdörtgenler Çizin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

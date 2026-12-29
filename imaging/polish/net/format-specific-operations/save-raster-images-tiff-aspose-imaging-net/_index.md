@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak zapisywać obrazy rastrowe w plikach TIFF za pomocą Aspose.Imaging dla .NET z kompresją AdobeDeflate, optymalizując rozmiar pliku bez utraty jakości."
-"title": "Zapisywanie obrazów rastrowych jako TIFF przy użyciu Aspose.Imaging .NET&#58; Przewodnik po kompresji AdobeDeflate"
+"title": "Zapisywanie obrazów rastrowych jako TIFF przy użyciu Aspose.Imaging .NET: Przewodnik po kompresji AdobeDeflate"
 "url": "/pl/net/format-specific-operations/save-raster-images-tiff-aspose-imaging-net/"
 "weight": 1
 ---

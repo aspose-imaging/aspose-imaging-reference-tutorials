@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно конвертировать пакетные изображения TIFF с помощью мощной библиотеки Aspose.Imaging с помощью этого подробного руководства. Улучшите свои приложения .NET прямо сейчас!"
-"title": "Пакетное преобразование TIFF в .NET с использованием Aspose.Imaging&#58; Полное руководство"
+"title": "Пакетное преобразование TIFF в .NET с использованием Aspose.Imaging: Полное руководство"
 "url": "/ru/net/batch-processing-multi-threading/batch-tiff-conversion-net-aspose-imaging/"
 "weight": 1
 ---

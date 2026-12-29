@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a dominar o processamento de imagens com o Aspose.Imaging em Java. Este tutorial aborda o carregamento, a rotação e a inversão de imagens, além da exportação para os formatos JPEG, PNG e TIFF."
-"title": "Guia completo&#58; Aspose.Imaging Java para processamento e exportação de imagens"
+"title": "Guia completo: Aspose.Imaging Java para processamento e exportação de imagens"
 "url": "/pt/java/getting-started/aspose-imaging-java-image-processing-guide/"
 "weight": 1
 ---

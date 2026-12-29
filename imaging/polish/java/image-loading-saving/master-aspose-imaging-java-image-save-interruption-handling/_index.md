@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naucz się zapisywać obrazy za pomocą Aspose.Imaging Java, implementując solidną obsługę przerwań dla bezproblemowych operacji. Idealne dla programistów poszukujących wydajnych rozwiązań do przetwarzania obrazów."
-"title": "Aspose.Imaging Java&#58; Zapisywanie obrazów z obsługą przerwań"
+"title": "Aspose.Imaging Java: Zapisywanie obrazów z obsługą przerwań"
 "url": "/pl/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

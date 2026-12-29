@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak bezproblemowo zastąpić brakujące czcionki w obrazach wektorowych za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje ustawianie domyślnych czcionek, obsługę różnych formatów wektorowych i optymalizację przepływu pracy przetwarzania obrazów."
-"title": "Zastępowanie głównych czcionek w metaplikach przy użyciu Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zastępowanie głównych czcionek w metaplikach przy użyciu Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/vector-graphics-svg/master-font-replacement-aspose-imaging-net/"
 "weight": 1
 ---

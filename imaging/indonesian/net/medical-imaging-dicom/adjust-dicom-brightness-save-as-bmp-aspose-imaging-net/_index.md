@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menyesuaikan kecerahan gambar DICOM dan menyimpannya dalam format BMP menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Menyesuaikan dan Menyimpan Gambar DICOM sebagai BMP Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Menyesuaikan dan Menyimpan Gambar DICOM sebagai BMP Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/medical-imaging-dicom/adjust-dicom-brightness-save-as-bmp-aspose-imaging-net/"
 "weight": 1
 ---

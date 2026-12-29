@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u Animated Portable Network Graphics (APNG)-afbeeldingen efficiënt kunt laden en valideren met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, implementatie, validatie en probleemoplossing."
-"title": "APNG-afbeeldingen laden en valideren met Aspose.Imaging in .NET&#58; een handleiding voor ontwikkelaars"
+"title": "APNG-afbeeldingen laden en valideren met Aspose.Imaging in .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/format-specific-operations/load-validate-apng-aspose-imaging-dotnet/"
 "weight": 1
 ---

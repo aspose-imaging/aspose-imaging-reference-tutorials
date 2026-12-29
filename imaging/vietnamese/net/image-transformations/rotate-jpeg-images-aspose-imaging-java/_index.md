@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách xoay ảnh JPEG 270 độ bằng Aspose.Imaging for Java. Hướng dẫn này bao gồm cách tải, xoay và lưu ảnh hiệu quả."
-"title": "Xoay ảnh JPEG bằng Aspose.Imaging trong Java&#58; Hướng dẫn từng bước"
+"title": "Xoay ảnh JPEG bằng Aspose.Imaging trong Java: Hướng dẫn từng bước"
 "url": "/vi/net/image-transformations/rotate-jpeg-images-aspose-imaging-java/"
 "weight": 1
 ---

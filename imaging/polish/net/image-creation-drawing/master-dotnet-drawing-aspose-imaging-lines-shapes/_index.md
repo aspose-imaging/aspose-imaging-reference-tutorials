@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak rysować linie, kształty i zapisywać je jako pliki PDF za pomocą Aspose.Imaging dla .NET. Ulepsz swoje aplikacje graficzne dzięki precyzyjnym technikom rysowania."
-"title": "Opanuj rysowanie linii i kształtów w .NET za pomocą Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Opanuj rysowanie linii i kształtów w .NET za pomocą Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/net/image-creation-drawing/master-dotnet-drawing-aspose-imaging-lines-shapes/"
 "weight": 1
 ---

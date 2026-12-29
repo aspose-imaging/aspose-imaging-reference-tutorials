@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menulis dan memodifikasi data EXIF untuk gambar JPEG dengan mudah menggunakan Aspose.Imaging .NET. Panduan ini mencakup instalasi, pengeditan langkah demi langkah, dan aplikasi praktis."
-"title": "Menguasai Pengeditan JPEG EXIF dengan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Menguasai Pengeditan JPEG EXIF dengan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/metadata-exif-operations/master-jpeg-exif-editing-aspose-imaging-net/"
 "weight": 1
 ---

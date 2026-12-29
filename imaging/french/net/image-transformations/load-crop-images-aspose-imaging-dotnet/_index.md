@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à charger, mettre en cache et recadrer efficacement des images avec Aspose.Imaging pour .NET. Ce tutoriel présente les bonnes pratiques pour la transformation d'images dans vos applications .NET."
-"title": "Chargement et recadrage efficaces des images avec Aspose.Imaging pour .NET &#58; guide étape par étape"
+"title": "Chargement et recadrage efficaces des images avec Aspose.Imaging pour .NET: guide étape par étape"
 "url": "/fr/net/image-transformations/load-crop-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

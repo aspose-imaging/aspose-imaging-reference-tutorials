@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come salvare file SVG .NET con immagini incorporate utilizzando Aspose.Imaging. Migliora le capacità grafiche della tua applicazione senza sforzo."
-"title": "Salvataggio SVG .NET con immagini incorporate&#58; una guida completa all'utilizzo di Aspose.Imaging"
+"title": "Salvataggio SVG .NET con immagini incorporate: una guida completa all'utilizzo di Aspose.Imaging"
 "url": "/it/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

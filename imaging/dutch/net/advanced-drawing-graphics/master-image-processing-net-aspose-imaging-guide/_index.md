@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer beeldverwerking in .NET beheersen met Aspose.Imaging. Deze handleiding behandelt het effectief laden, normaliseren en aanpassen van afbeeldingen."
-"title": "Beheers beeldverwerking in .NET met Aspose.Imaging&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Beheers beeldverwerking in .NET met Aspose.Imaging: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/net/advanced-drawing-graphics/master-image-processing-net-aspose-imaging-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak efektivně převádět soubory SVG do PDF pomocí Aspose.Imaging pro Javu. Pracujte s fonty, optimalizujte výkon a implementujte v reálných situacích."
-"title": "Aspose.Imaging Java&#58; Převod SVG do PDF s úpravou fontů"
+"title": "Aspose.Imaging Java: Převod SVG do PDF s úpravou fontů"
 "url": "/cs/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

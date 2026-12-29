@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
-"description": "Узнайте, как эффективно сохранять многокадровые изображения TIFF в виде отдельных файлов PNG с помощью Aspose.Imaging для .NET. Это руководство охватывает все&#58; от настройки до внедрения."
-"title": "Сохраните кадры TIFF как PNG в .NET с помощью Aspose.Imaging&#58; Пошаговое руководство"
+"description": "Узнайте, как эффективно сохранять многокадровые изображения TIFF в виде отдельных файлов PNG с помощью Aspose.Imaging для .NET. Это руководство охватывает все: от настройки до внедрения."
+"title": "Сохраните кадры TIFF как PNG в .NET с помощью Aspose.Imaging: Пошаговое руководство"
 "url": "/ru/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

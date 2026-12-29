@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come ridimensionare proporzionalmente le immagini DICOM utilizzando Aspose.Imaging per .NET, mantenendo qualità ed efficienza nei flussi di lavoro di imaging medico."
-"title": "Ridimensionamento proporzionale delle immagini DICOM con Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Ridimensionamento proporzionale delle immagini DICOM con Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/medical-imaging-dicom/resize-dicom-images-proportionally-aspose-imaging-net/"
 "weight": 1
 ---

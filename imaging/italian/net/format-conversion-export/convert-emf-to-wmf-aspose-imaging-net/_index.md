@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come convertire gli Enhanced Metafile (EMF) in Windows Metafile (WMF) utilizzando Aspose.Imaging per .NET. Questa guida fornisce istruzioni dettagliate e best practice."
-"title": "Convertire EMF in WMF utilizzando Aspose.Imaging .NET&#58; una guida passo passo"
+"title": "Convertire EMF in WMF utilizzando Aspose.Imaging .NET: una guida passo passo"
 "url": "/it/net/format-conversion-export/convert-emf-to-wmf-aspose-imaging-net/"
 "weight": 1
 ---

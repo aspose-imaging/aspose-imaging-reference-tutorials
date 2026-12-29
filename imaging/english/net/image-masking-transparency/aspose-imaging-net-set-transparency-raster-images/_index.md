@@ -1,5 +1,5 @@
 ---
-title: "Set Transparency in Raster Images Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Set Transparency in Raster Images Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to set transparency in raster images with Aspose.Imaging for .NET. This guide covers loading, editing, and saving PNG files efficiently."
 date: "2025-06-03"
 weight: 1

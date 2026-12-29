@@ -1,5 +1,5 @@
 ---
-title: "Optimize Image Performance in .NET with Aspose.Imaging&#58; Loading and Adjusting Contrast"
+title: "Optimize Image Performance in .NET with Aspose.Imaging: Loading and Adjusting Contrast"
 description: "Learn how to enhance your .NET applications by optimizing image performance using Aspose.Imaging. Discover techniques for loading, caching, and adjusting contrast efficiently."
 date: "2025-06-02"
 weight: 1

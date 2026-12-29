@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách vẽ và định dạng hình ảnh bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm cách thiết lập thư viện, vẽ hình chữ nhật và lưu hình ảnh hiệu quả."
-"title": "Cách vẽ và định dạng hình ảnh bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách vẽ và định dạng hình ảnh bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-creation-drawing/draw-format-images-aspose-imaging-net/"
 "weight": 1
 ---

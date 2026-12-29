@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging Java에서 래스터화를 사용자 정의하는 방법을 알아보세요. EMF, ODG, SVG, WMF와 같은 벡터 형식을 고품질 PNG로 손쉽게 변환하세요."
-"title": "Aspose.Imaging Java&#58; EMF, ODG, SVG, WMF를 위한 고급 사용자 정의 래스터화"
+"title": "Aspose.Imaging Java: EMF, ODG, SVG, WMF를 위한 고급 사용자 정의 래스터화"
 "url": "/ko/java/vector-graphics-svg/aspose-imaging-java-custom-rasterization-techniques/"
 "weight": 1
 ---

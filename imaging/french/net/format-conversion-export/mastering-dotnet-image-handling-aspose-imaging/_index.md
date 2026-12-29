@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à charger, manipuler et enregistrer efficacement des images avec Aspose.Imaging pour .NET. Idéal pour les développeurs à la recherche de solutions de traitement d'images robustes."
-"title": "Maîtriser la gestion des images dans .NET &#58; un guide complet sur Aspose.Imaging"
+"title": "Maîtriser la gestion des images dans .NET: un guide complet sur Aspose.Imaging"
 "url": "/fr/net/format-conversion-export/mastering-dotnet-image-handling-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat, menyempurnakan, dan menyimpan gambar DICOM menggunakan Aspose.Imaging untuk Java. Tingkatkan proyek pencitraan medis Anda dengan penyesuaian gamma dan konversi format tingkat lanjut."
-"title": "Aspose.Imaging Java&#58; Master Pemrosesan & Peningkatan Gambar DICOM"
+"title": "Aspose.Imaging Java: Master Pemrosesan & Peningkatan Gambar DICOM"
 "url": "/id/java/medical-imaging-dicom/aspose-imaging-java-load-enhance-dicom-images/"
 "weight": 1
 ---

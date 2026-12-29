@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET을 사용하여 이미지에 워터마크를 추가하는 방법을 단계별 가이드를 통해 알아보세요. 디지털 자산을 손쉽게 보호하고 브랜드를 구축하세요."
-"title": "Aspose.Imaging for .NET을 사용하여 이미지에 워터마크 추가하기&#58; 종합 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 이미지에 워터마크 추가하기: 종합 가이드"
 "url": "/ko/net/watermarking-protection/add-watermark-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

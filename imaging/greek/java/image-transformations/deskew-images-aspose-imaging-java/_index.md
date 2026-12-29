@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Μάθετε πώς να κάνετε ledge εικόνες χρησιμοποιώντας το Aspose.Imaging για Java. Αυτός ο οδηγός παρέχει μια βήμα προς βήμα προσέγγιση για τη διόρθωση παραμορφωμένων εικόνων μέσω προγραμματισμού, βελτιώνοντας την παρουσίαση εγγράφων."
-"title": "Διόρθωση εικόνας σε Java με το Aspose.Imaging&#58; Οδηγός βήμα προς βήμα"
+"title": "Διόρθωση εικόνας σε Java με το Aspose.Imaging: Οδηγός βήμα προς βήμα"
 "url": "/el/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

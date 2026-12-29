@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a rotar y añadir marcas de agua a imágenes TIFF fácilmente con Aspose.Imaging para Java. Ideal para desarrolladores que buscan técnicas avanzadas de manipulación de imágenes."
-"title": "Aspose.Imaging Java&#58; Rota y añade marcas de agua a imágenes TIFF fácilmente"
+"title": "Aspose.Imaging Java: Rota y añade marcas de agua a imágenes TIFF fácilmente"
 "url": "/es/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

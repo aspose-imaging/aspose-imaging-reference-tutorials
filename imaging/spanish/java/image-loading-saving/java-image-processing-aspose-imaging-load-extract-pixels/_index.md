@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar imágenes y extraer datos de píxeles con Aspose.Imaging en Java. Optimice el procesamiento de imágenes para desarrollo web, aplicaciones multimedia o análisis de datos."
-"title": "Procesamiento de imágenes en Java con Aspose.Imaging&#58; carga y extracción de píxeles de forma eficiente"
+"title": "Procesamiento de imágenes en Java con Aspose.Imaging: carga y extracción de píxeles de forma eficiente"
 "url": "/es/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/"
 "weight": 1
 ---

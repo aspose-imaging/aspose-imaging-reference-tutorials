@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java'da Aspose.Imaging kullanarak görüntüleri sorunsuz bir şekilde nasıl yükleyeceğinizi ve döndüreceğinizi öğrenin. Uygulamalarınızı verimli görüntü işleme teknikleriyle geliştirin."
-"title": "Aspose.Imaging for Java ile Görüntüleri Yükleyin ve Döndürün&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Aspose.Imaging for Java ile Görüntüleri Yükleyin ve Döndürün: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/java/image-transformations/load-rotate-images-aspose-imaging-java/"
 "weight": 1
 ---

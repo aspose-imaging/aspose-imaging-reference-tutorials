@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Save Images with Interrupt Handling"
+title: "Aspose.Imaging Java: Save Images with Interrupt Handling"
 description: "Learn to save images using Aspose.Imaging Java, implementing robust interruption handling for seamless operations. Ideal for developers seeking efficient image processing solutions."
 date: "2025-06-04"
 weight: 1

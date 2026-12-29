@@ -1,5 +1,5 @@
 ---
-"description": "Conversion CMX en TIFF sans effort avec Aspose.Imaging pour .NET. Guide étape par étape &#58; transformez vos images en toute simplicité."
+"description": "Conversion CMX en TIFF sans effort avec Aspose.Imaging pour .NET. Guide étape par étape: transformez vos images en toute simplicité."
 "linktitle": "Convertir CMX en TIFF dans Aspose.Imaging pour .NET"
 "second_title": "API de traitement d'images .NET Aspose.Imaging"
 "title": "Convertir CMX en TIFF dans Aspose.Imaging pour .NET"

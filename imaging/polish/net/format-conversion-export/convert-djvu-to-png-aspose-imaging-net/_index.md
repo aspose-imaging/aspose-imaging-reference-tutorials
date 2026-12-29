@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak konwertować pliki DJVU na obrazy PNG za pomocą Aspose.Imaging w .NET. Ten przewodnik zawiera instrukcje krok po kroku i praktyczne zastosowania."
-"title": "Konwertuj DJVU do PNG za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik dla programistów"
+"title": "Konwertuj DJVU do PNG za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/format-conversion-export/convert-djvu-to-png-aspose-imaging-net/"
 "weight": 1
 ---

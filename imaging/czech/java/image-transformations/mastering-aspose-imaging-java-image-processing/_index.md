@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se zpracovávat obrázky v Javě pomocí Aspose.Imaging. Tato příručka se zabývá načítáním, identifikací formátů, nastavením možností rastrování a vykreslováním textu."
-"title": "Výukový program Aspose.Imaging v Javě&#58; Základy zpracování obrazu a identifikace formátu"
+"title": "Výukový program Aspose.Imaging v Javě: Základy zpracování obrazu a identifikace formátu"
 "url": "/cs/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

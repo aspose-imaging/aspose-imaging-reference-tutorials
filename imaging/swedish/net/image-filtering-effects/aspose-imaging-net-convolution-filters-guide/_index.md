@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Bemästra bildbehandling genom att implementera faltningsfilter med Aspose.Imaging .NET. Lär dig att skapa och tillämpa anpassade kärnor för förbättrade bildeffekter."
-"title": "Implementera faltningsfilter med Aspose.Imaging .NET &#5; En omfattande guide"
+"title": "Implementera faltningsfilter med Aspose.Imaging .NET: En omfattande guide"
 "url": "/sv/net/image-filtering-effects/aspose-imaging-net-convolution-filters-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và xoay hình ảnh liền mạch bằng Aspose.Imaging trong Java. Nâng cao ứng dụng của bạn bằng các kỹ thuật xử lý hình ảnh hiệu quả."
-"title": "Tải và xoay hình ảnh với Aspose.Imaging cho Java&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tải và xoay hình ảnh với Aspose.Imaging cho Java: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/java/image-transformations/load-rotate-images-aspose-imaging-java/"
 "weight": 1
 ---

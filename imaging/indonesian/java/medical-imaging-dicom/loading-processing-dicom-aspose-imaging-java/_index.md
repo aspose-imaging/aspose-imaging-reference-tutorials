@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat, melakukan binerisasi secara efisien menggunakan metode Otsu, dan menyimpan gambar DICOM sebagai file BMP dengan Aspose.Imaging untuk Java. Sederhanakan tugas pencitraan medis Anda hari ini!"
-"title": "Menguasai Pemrosesan DICOM di Java dengan Aspose.Imaging&#58; Memuat, Membinerisasi, dan Menyimpan BMP"
+"title": "Menguasai Pemrosesan DICOM di Java dengan Aspose.Imaging: Memuat, Membinerisasi, dan Menyimpan BMP"
 "url": "/id/java/medical-imaging-dicom/loading-processing-dicom-aspose-imaging-java/"
 "weight": 1
 ---

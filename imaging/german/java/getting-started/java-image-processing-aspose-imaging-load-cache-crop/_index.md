@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lernen Sie die Bildverarbeitung in Java mit Aspose.Imaging. Diese Anleitung behandelt das Laden von Bildern in RasterImage-Objekte, die Leistungsoptimierung durch Caching und das effiziente Zuschneiden von Abschnitten."
-"title": "Java-Bildverarbeitung mit Aspose.Imaging&#58; Laden, Zwischenspeichern und Zuschneiden"
+"title": "Java-Bildverarbeitung mit Aspose.Imaging: Laden, Zwischenspeichern und Zuschneiden"
 "url": "/de/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

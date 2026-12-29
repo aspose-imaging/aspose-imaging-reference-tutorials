@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "JavaとAspose.Imagingを使用して、マルチフレームTIFF画像をJPEGに効率的に変換する方法を学びます。このガイドでは、セットアップ、フレームの反復処理、解像度設定、画像の保存について説明します。"
-"title": "Java ガイド&#58; Aspose.Imaging を使用して TIFF フレームを JPEG に変換する"
+"title": "Java ガイド: Aspose.Imaging を使用して TIFF フレームを JPEG に変換する"
 "url": "/ja/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

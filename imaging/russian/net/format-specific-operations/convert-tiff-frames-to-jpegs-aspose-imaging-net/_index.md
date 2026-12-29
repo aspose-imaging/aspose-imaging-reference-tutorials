@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно конвертировать кадры TIFF в JPEG с помощью Aspose.Imaging для .NET. Это руководство охватывает загрузку, итерацию и сохранение с оптимизированными настройками."
-"title": "Конвертируйте кадры TIFF в JPEG с помощью Aspose.Imaging .NET&#58; Полное руководство"
+"title": "Конвертируйте кадры TIFF в JPEG с помощью Aspose.Imaging .NET: Полное руководство"
 "url": "/ru/net/format-specific-operations/convert-tiff-frames-to-jpegs-aspose-imaging-net/"
 "weight": 1
 ---

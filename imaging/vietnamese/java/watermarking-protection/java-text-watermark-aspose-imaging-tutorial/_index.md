@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tạo hình mờ văn bản hiệu quả trong Java bằng Aspose.Imaging. Bảo vệ hình ảnh của bạn bằng cách thêm thương hiệu chuyên nghiệp một cách dễ dàng."
-"title": "Đóng dấu văn bản Java bằng Aspose.Imaging&#58; Hướng dẫn từng bước"
+"title": "Đóng dấu văn bản Java bằng Aspose.Imaging: Hướng dẫn từng bước"
 "url": "/vi/java/watermarking-protection/java-text-watermark-aspose-imaging-tutorial/"
 "weight": 1
 ---

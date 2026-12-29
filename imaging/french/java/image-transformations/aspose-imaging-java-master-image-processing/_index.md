@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à charger, enregistrer et supprimer efficacement l'arrière-plan des images avec Aspose.Imaging pour Java. Idéal pour les développeurs recherchant des techniques avancées de traitement d'images."
-"title": "Maîtriser le traitement d'images avec Aspose.Imaging pour Java &#58; Charger, enregistrer et supprimer des arrière-plans"
+"title": "Maîtriser le traitement d'images avec Aspose.Imaging pour Java: Charger, enregistrer et supprimer des arrière-plans"
 "url": "/fr/java/image-transformations/aspose-imaging-java-master-image-processing/"
 "weight": 1
 ---

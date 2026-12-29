@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 이미지에서 배경을 효율적으로 로드, 저장 및 제거하는 방법을 알아보세요. 고급 이미지 처리 기술을 찾는 개발자에게 적합합니다."
-"title": "Aspose.Imaging for Java를 활용한 이미지 처리 마스터하기&#58; 배경 로드, 저장 및 제거"
+"title": "Aspose.Imaging for Java를 활용한 이미지 처리 마스터하기: 배경 로드, 저장 및 제거"
 "url": "/ko/java/image-transformations/aspose-imaging-java-master-image-processing/"
 "weight": 1
 ---

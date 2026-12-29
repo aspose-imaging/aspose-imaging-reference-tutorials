@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách cắt ảnh DICOM bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm tải, cắt, lưu dưới dạng BMP và mẹo tích hợp."
-"title": "Cách cắt và lưu hình ảnh DICOM bằng Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách cắt và lưu hình ảnh DICOM bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/medical-imaging-dicom/crop-save-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

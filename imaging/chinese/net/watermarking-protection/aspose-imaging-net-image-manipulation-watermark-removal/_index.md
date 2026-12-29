@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 加载和转换图像、创建图形路径蒙版以及轻松去除水印。"
-"title": "Aspose.Imaging .NET&#58; 高级图像处理和水印去除技术"
+"title": "Aspose.Imaging .NET: 高级图像处理和水印去除技术"
 "url": "/zh/net/watermarking-protection/aspose-imaging-net-image-manipulation-watermark-removal/"
 "weight": 1
 ---

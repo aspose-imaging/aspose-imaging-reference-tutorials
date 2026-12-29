@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a guardar archivos SVG .NET con imágenes incrustadas usando Aspose.Imaging. Mejore las capacidades gráficas de su aplicación sin esfuerzo."
-"title": "Guardar SVG .NET con imágenes incrustadas&#58; una guía completa con Aspose.Imaging"
+"title": "Guardar SVG .NET con imágenes incrustadas: una guía completa con Aspose.Imaging"
 "url": "/es/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

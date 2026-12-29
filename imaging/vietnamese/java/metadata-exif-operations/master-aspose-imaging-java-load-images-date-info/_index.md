@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách sử dụng Aspose.Imaging for Java để tải hình ảnh và trích xuất siêu dữ liệu ngày tháng một cách hiệu quả. Hoàn hảo cho các nhà phát triển đang tìm kiếm giải pháp quản lý hình ảnh mạnh mẽ."
-"title": "Hướng dẫn tải hình ảnh và trích xuất siêu dữ liệu ngày tháng của Aspose.Imaging Java&#58;"
+"title": "Hướng dẫn tải hình ảnh và trích xuất siêu dữ liệu ngày tháng của Aspose.Imaging Java:"
 "url": "/vi/java/metadata-exif-operations/master-aspose-imaging-java-load-images-date-info/"
 "weight": 1
 ---

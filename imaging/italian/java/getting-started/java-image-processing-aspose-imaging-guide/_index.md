@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come padroneggiare l'elaborazione delle immagini Java utilizzando Aspose.Imaging. Questa guida illustra il caricamento, la memorizzazione nella cache, la regolazione della gamma e il salvataggio efficiente delle immagini."
-"title": "Elaborazione delle immagini Java con Aspose.Imaging&#58; una guida completa"
+"title": "Elaborazione delle immagini Java con Aspose.Imaging: una guida completa"
 "url": "/it/java/getting-started/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

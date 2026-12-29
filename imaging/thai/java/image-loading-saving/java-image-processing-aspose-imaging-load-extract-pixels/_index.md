@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีโหลดรูปภาพและแยกข้อมูลพิกเซลโดยใช้ Aspose.Imaging ใน Java เพิ่มประสิทธิภาพการประมวลผลรูปภาพสำหรับการพัฒนาเว็บ แอปมัลติมีเดีย หรือการวิเคราะห์ข้อมูล"
-"title": "การประมวลผลภาพ Java ด้วย Aspose.Imaging&#58; โหลดและแยกพิกเซลอย่างมีประสิทธิภาพ"
+"title": "การประมวลผลภาพ Java ด้วย Aspose.Imaging: โหลดและแยกพิกเซลอย่างมีประสิทธิภาพ"
 "url": "/th/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/"
 "weight": 1
 ---

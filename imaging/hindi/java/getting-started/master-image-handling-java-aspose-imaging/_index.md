@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging का उपयोग करके Java में PNG छवियों को कुशलतापूर्वक लोड और संपीड़ित करना सीखें। व्यावहारिक उदाहरणों के साथ अनुकूलित छवि प्रबंधन के लिए तकनीकों की खोज करें।"
-"title": "Aspose.Imaging जावा ट्यूटोरियल&#58; मास्टर छवि लोडिंग और संपीड़न"
+"title": "Aspose.Imaging जावा ट्यूटोरियल: मास्टर छवि लोडिंग और संपीड़न"
 "url": "/hi/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

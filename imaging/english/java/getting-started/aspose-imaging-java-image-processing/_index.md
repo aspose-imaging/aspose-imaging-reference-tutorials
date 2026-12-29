@@ -1,5 +1,5 @@
 ---
-title: "Master Image Processing in Java with Aspose.Imaging&#58; Loading and Dithering Techniques"
+title: "Master Image Processing in Java with Aspose.Imaging: Loading and Dithering Techniques"
 description: "Learn how to efficiently load and process raster images using Aspose.Imaging for Java. Discover techniques like FloydSteinberg dithering to enhance image quality."
 date: "2025-06-04"
 weight: 1

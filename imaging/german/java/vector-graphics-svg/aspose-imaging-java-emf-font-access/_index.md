@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie mit Aspose.Imaging für Java Schriftdaten aus EMF-Dateien laden und darauf zugreifen. Optimieren Sie Ihren Workflow durch effiziente Metadateiverwaltung."
-"title": "Aspose.Imaging Java&#58; Zugriff auf EMF-Schriftarten und Metadateidaten"
+"title": "Aspose.Imaging Java: Zugriff auf EMF-Schriftarten und Metadateidaten"
 "url": "/de/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

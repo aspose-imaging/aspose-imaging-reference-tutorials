@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak efektivně načítat a ověřovat obrázky APNG (Animovaná přenositelná síťová grafika) pomocí nástroje Aspose.Imaging pro .NET. Tato příručka se zabývá nastavením, implementací, ověřováním a řešením problémů."
-"title": "Načítání a ověření obrázků APNG pomocí Aspose.Imaging v .NET&#58; Průvodce vývojáře"
+"title": "Načítání a ověření obrázků APNG pomocí Aspose.Imaging v .NET: Průvodce vývojáře"
 "url": "/cs/net/format-specific-operations/load-validate-apng-aspose-imaging-dotnet/"
 "weight": 1
 ---

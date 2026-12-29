@@ -1,5 +1,5 @@
 ---
-title: "DICOM Binarization in .NET Using Aspose.Imaging&#58; Fixed Threshold Guide"
+title: "DICOM Binarization in .NET Using Aspose.Imaging: Fixed Threshold Guide"
 description: "Learn how to perform DICOM image binarization with a fixed threshold using Aspose.Imaging for .NET. This guide covers setup, implementation, and optimization tips."
 date: "2025-06-03"
 weight: 1

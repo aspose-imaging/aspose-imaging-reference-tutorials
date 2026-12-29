@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak sabit bir eşikle DICOM görüntü ikilileştirmesinin nasıl gerçekleştirileceğini öğrenin. Bu kılavuz kurulum, uygulama ve optimizasyon ipuçlarını kapsar."
-"title": ".NET'te Aspose.Imaging Kullanarak DICOM İkilileştirme&#58; Sabit Eşik Kılavuzu"
+"title": ".NET'te Aspose.Imaging Kullanarak DICOM İkilileştirme: Sabit Eşik Kılavuzu"
 "url": "/tr/net/medical-imaging-dicom/dicom-binarization-fixed-threshold-aspose-imaging-dotnet/"
 "weight": 1
 ---

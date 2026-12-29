@@ -1,5 +1,5 @@
 ---
-title: "Load & Save CDR as PNG Using Aspose.Imaging for .NET&#58; A Complete Guide"
+title: "Load & Save CDR as PNG Using Aspose.Imaging for .NET: A Complete Guide"
 description: "Learn how to use Aspose.Imaging for .NET to load and save CDR files as PNGs with rasterization options. Perfect for developers working on image processing projects."
 date: "2025-06-03"
 weight: 1

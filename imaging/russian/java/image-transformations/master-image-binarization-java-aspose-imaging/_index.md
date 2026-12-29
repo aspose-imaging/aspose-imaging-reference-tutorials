@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как выполнить бинаризацию изображений с использованием фиксированного порога в Java с Aspose.Imaging. Упростите свои проекты OCR и извлечения данных сегодня."
-"title": "Бинаризация изображений Java с помощью Aspose.Imaging&#58; Учебное пособие по фиксированному порогу"
+"title": "Бинаризация изображений Java с помощью Aspose.Imaging: Учебное пособие по фиксированному порогу"
 "url": "/ru/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

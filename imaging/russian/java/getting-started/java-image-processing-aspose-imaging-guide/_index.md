@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как освоить обработку изображений Java с помощью Aspose.Imaging. В этом руководстве рассматриваются загрузка, кэширование, настройка гаммы и эффективное сохранение изображений."
-"title": "Обработка изображений Java с помощью Aspose.Imaging&#58; Полное руководство"
+"title": "Обработка изображений Java с помощью Aspose.Imaging: Полное руководство"
 "url": "/ru/java/getting-started/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

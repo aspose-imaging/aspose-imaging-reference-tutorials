@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "學習如何使用 Aspose.Imaging .NET 將 JPEG 和 TIFF 影像轉換為必要的 DICOM 格式。非常適合醫學影像專業人士。"
-"title": "Aspose.Imaging .NET&#58; 將 JPEG 和 TIFF 轉換為用於醫學成像的 DICOM 格式"
+"title": "Aspose.Imaging .NET: 將 JPEG 和 TIFF 轉換為用於醫學成像的 DICOM 格式"
 "url": "/zh-hant/net/format-conversion-export/aspose-imaging-net-jpeg-tiff-to-dicom-conversion/"
 "weight": 1
 ---

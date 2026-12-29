@@ -1,5 +1,5 @@
 ---
-title: "Master Image Loading with Aspose.Imaging for Java&#58; Ultimate Guide"
+title: "Master Image Loading with Aspose.Imaging for Java: Ultimate Guide"
 description: "Learn how to effortlessly load images in your Java apps using Aspose.Imaging. This comprehensive guide covers setup, best practices, and troubleshooting."
 date: "2025-06-04"
 weight: 1

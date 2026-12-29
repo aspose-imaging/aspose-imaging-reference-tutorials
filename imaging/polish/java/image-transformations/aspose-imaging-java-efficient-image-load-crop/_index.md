@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak efektywnie ładować i przycinać obrazy w Javie za pomocą Aspose.Imaging. Zwiększ wydajność swojej aplikacji dzięki przewodnikom krok po kroku dotyczącym technik buforowania i przycinania."
-"title": "Aspose.Imaging Java&#58; Opanuj wydajne techniki ładowania i przycinania obrazów"
+"title": "Aspose.Imaging Java: Opanuj wydajne techniki ładowania i przycinania obrazów"
 "url": "/pl/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

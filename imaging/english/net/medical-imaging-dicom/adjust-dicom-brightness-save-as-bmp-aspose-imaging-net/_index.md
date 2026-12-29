@@ -1,5 +1,5 @@
 ---
-title: "Adjust and Save DICOM Images as BMP Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Adjust and Save DICOM Images as BMP Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to adjust the brightness of DICOM images and save them in BMP format using Aspose.Imaging for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-06-03"
 weight: 1

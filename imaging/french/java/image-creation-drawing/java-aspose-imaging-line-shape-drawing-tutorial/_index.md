@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à dessiner des lignes et des formes en Java avec Aspose.Imaging. Ce tutoriel couvre la configuration, les techniques de dessin et l'exportation de graphiques au format PDF."
-"title": "Dessin de lignes et de formes en Java avec Aspose.Imaging &#58; un tutoriel complet"
+"title": "Dessin de lignes et de formes en Java avec Aspose.Imaging: un tutoriel complet"
 "url": "/fr/java/image-creation-drawing/java-aspose-imaging-line-shape-drawing-tutorial/"
 "weight": 1
 ---

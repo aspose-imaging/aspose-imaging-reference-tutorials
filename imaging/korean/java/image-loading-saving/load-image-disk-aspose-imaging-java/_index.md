@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 이미지를 효율적으로 로드하는 방법을 알아보세요. 이 튜토리얼에서는 설정, 리소스 관리 및 모범 사례를 다룹니다."
-"title": "Aspose.Imaging for Java를 사용하여 디스크에서 이미지 로드하기&#58; 완벽한 가이드"
+"title": "Aspose.Imaging for Java를 사용하여 디스크에서 이미지 로드하기: 완벽한 가이드"
 "url": "/ko/java/image-loading-saving/load-image-disk-aspose-imaging-java/"
 "weight": 1
 ---

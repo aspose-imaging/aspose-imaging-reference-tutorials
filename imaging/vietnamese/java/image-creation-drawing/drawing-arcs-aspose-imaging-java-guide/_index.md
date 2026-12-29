@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách vẽ cung tròn bằng Aspose.Imaging for Java với hướng dẫn đầy đủ này. Cải thiện hình ảnh bitmap của bạn một cách dễ dàng bằng cách thành thạo thao tác hình ảnh và vẽ đồ họa."
-"title": "Aspose.Imaging Java&#58; Cách vẽ cung tròn trên ảnh Bitmap (Hướng dẫn đầy đủ)"
+"title": "Aspose.Imaging Java: Cách vẽ cung tròn trên ảnh Bitmap (Hướng dẫn đầy đủ)"
 "url": "/vi/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

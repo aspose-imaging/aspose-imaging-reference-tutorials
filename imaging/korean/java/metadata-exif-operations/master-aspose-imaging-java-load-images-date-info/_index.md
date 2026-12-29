@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 이미지를 로드하고 날짜 메타데이터를 효율적으로 추출하는 방법을 알아보세요. 강력한 이미지 관리 솔루션을 찾는 개발자에게 적합합니다."
-"title": "Aspose.Imaging Java&#58; 이미지 로드 및 날짜 메타데이터 추출 가이드"
+"title": "Aspose.Imaging Java: 이미지 로드 및 날짜 메타데이터 추출 가이드"
 "url": "/ko/java/metadata-exif-operations/master-aspose-imaging-java-load-images-date-info/"
 "weight": 1
 ---

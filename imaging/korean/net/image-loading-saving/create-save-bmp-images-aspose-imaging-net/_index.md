@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET을 사용하여 프로그래밍 방식으로 비트맵(BMP) 이미지를 만들고 저장하는 방법을 알아보세요. BMP 옵션 구성, 이미지 생성 및 성능 최적화에 대한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Imaging for .NET을 사용하여 BMP 이미지를 만들고 저장하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 BMP 이미지를 만들고 저장하는 방법: 단계별 가이드"
 "url": "/ko/net/image-loading-saving/create-save-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

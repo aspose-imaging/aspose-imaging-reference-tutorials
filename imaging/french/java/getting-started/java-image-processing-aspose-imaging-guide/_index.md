@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à maîtriser le traitement d'images Java avec Aspose.Imaging. Ce guide aborde le chargement, la mise en cache, le réglage gamma et l'enregistrement efficace des images."
-"title": "Traitement d'images Java avec Aspose.Imaging &#58; un guide complet"
+"title": "Traitement d'images Java avec Aspose.Imaging: un guide complet"
 "url": "/fr/java/getting-started/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "हिस्टोग्राम को सामान्य करके Aspose.Imaging Java का उपयोग करके छवि गुणवत्ता में सुधार करना सीखें। अपनी छवियों में कंट्रास्ट और चमक को प्रभावी ढंग से बढ़ाएँ।"
-"title": "Aspose.Imaging Java&#58; हिस्टोग्राम सामान्यीकरण के साथ छवियों को बेहतर बनाएँ"
+"title": "Aspose.Imaging Java: हिस्टोग्राम सामान्यीकरण के साथ छवियों को बेहतर बनाएँ"
 "url": "/hi/java/image-filtering-effects/aspose-imaging-java-image-enhancement-histogram-normalization/"
 "weight": 1
 ---

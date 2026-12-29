@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie ładować, przycinać i konwertować obrazy WMF za pomocą Aspose.Imaging dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby bezproblemowo przetwarzać obrazy."
-"title": "Ładowanie i przycinanie obrazów WMF za pomocą Aspose.Imaging dla .NET&#58; Kompletny przewodnik"
+"title": "Ładowanie i przycinanie obrazów WMF za pomocą Aspose.Imaging dla .NET: Kompletny przewodnik"
 "url": "/pl/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

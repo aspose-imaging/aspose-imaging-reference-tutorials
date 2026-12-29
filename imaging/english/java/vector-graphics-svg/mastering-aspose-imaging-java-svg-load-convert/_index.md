@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Load and Convert SVG to PNG with Ease"
+title: "Aspose.Imaging Java: Load and Convert SVG to PNG with Ease"
 description: "Learn how to load and convert SVG images to PNG using Aspose.Imaging in Java. Enhance your projects with powerful image processing features."
 date: "2025-06-04"
 weight: 1

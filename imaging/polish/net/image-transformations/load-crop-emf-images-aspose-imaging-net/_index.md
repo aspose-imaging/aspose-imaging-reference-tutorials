@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Opanuj ładowanie, przycinanie i zapisywanie obrazów EMF za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania."
-"title": "Ładowanie i przycinanie obrazów EMF za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Ładowanie i przycinanie obrazów EMF za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-transformations/load-crop-emf-images-aspose-imaging-net/"
 "weight": 1
 ---

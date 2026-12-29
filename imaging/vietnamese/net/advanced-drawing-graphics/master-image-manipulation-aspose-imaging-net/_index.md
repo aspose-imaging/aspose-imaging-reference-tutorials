@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Học cách làm chủ thao tác hình ảnh trong .NET bằng Aspose.Imaging. Tối ưu hóa độ trong suốt, nén và chuyển đổi PNG giữa các định dạng như PNG và JPEG."
-"title": "Làm chủ việc xử lý hình ảnh trong .NET với Aspose.Imaging&#58; Kỹ thuật minh bạch, nén và chuyển đổi"
+"title": "Làm chủ việc xử lý hình ảnh trong .NET với Aspose.Imaging: Kỹ thuật minh bạch, nén và chuyển đổi"
 "url": "/vi/net/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-net/"
 "weight": 1
 ---

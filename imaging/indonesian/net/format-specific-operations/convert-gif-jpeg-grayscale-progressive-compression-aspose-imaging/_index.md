@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi gambar GIF ke format JPEG dengan tipe warna skala abu-abu dan kompresi progresif menggunakan Aspose.Imaging untuk .NET. Panduan langkah demi langkah ini mencakup instalasi, konfigurasi, dan implementasi."
-"title": "Panduan Lengkap&#58; Mengonversi GIF ke JPEG dengan Skala Abu-abu dan Kompresi Progresif menggunakan Aspose.Imaging .NET"
+"title": "Panduan Lengkap: Mengonversi GIF ke JPEG dengan Skala Abu-abu dan Kompresi Progresif menggunakan Aspose.Imaging .NET"
 "url": "/id/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

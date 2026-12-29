@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak skonfigurować i monitorować licencjonowanie mierzone w Aspose.Imaging for Java, zapewniając ekonomiczne przetwarzanie obrazów. Idealne do optymalizacji wykorzystania API."
-"title": "Aspose.Imaging Java&#58; Wdrażanie licencjonowania opartego na licznikach w celu wydajnego wykorzystania interfejsu API"
+"title": "Aspose.Imaging Java: Wdrażanie licencjonowania opartego na licznikach w celu wydajnego wykorzystania interfejsu API"
 "url": "/pl/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

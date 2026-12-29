@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và chỉnh sửa hình ảnh PNG bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thao tác dữ liệu pixel, tạo hình ảnh với độ phân giải tùy chỉnh và nhiều hơn nữa."
-"title": "Tải & Chỉnh sửa Hình ảnh PNG Sử dụng Aspose.Imaging .NET&#58; Hướng dẫn Toàn diện"
+"title": "Tải & Chỉnh sửa Hình ảnh PNG Sử dụng Aspose.Imaging .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/format-specific-operations/load-edit-png-images-aspose-imaging-net/"
 "weight": 1
 ---

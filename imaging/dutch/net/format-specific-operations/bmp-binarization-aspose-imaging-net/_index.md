@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u BMP-afbeeldingen kunt binariseren met behulp van het Bradley-drempelalgoritme in Aspose.Imaging voor .NET. Volg deze stapsgewijze handleiding voor efficiënte beeldverwerking."
-"title": "BMP-afbeeldingbinarisatie met Aspose.Imaging .NET&#58; een uitgebreide handleiding"
+"title": "BMP-afbeeldingbinarisatie met Aspose.Imaging .NET: een uitgebreide handleiding"
 "url": "/nl/net/format-specific-operations/bmp-binarization-aspose-imaging-net/"
 "weight": 1
 ---

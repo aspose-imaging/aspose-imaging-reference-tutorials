@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menggabungkan gambar dengan mudah menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pengaturan, teknik, dan aplikasi praktis."
-"title": "Cara Menggabungkan Gambar Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menggabungkan Gambar Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-creation-drawing/combine-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

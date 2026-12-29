@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging .NET&#58; Advanced Image Manipulation & Watermark Removal Techniques"
+title: "Aspose.Imaging .NET: Advanced Image Manipulation & Watermark Removal Techniques"
 description: "Learn how to use Aspose.Imaging for .NET to load and convert images, create graphic path masks, and remove watermarks with ease."
 date: "2025-06-03"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Master Image Manipulation in .NET with Aspose.Imaging&#58; Transparency, Compression, and Conversion Techniques"
+title: "Master Image Manipulation in .NET with Aspose.Imaging: Transparency, Compression, and Conversion Techniques"
 description: "Learn to master image manipulation in .NET using Aspose.Imaging. Optimize PNG transparency, compression, and conversion between formats like PNG and JPEG."
 date: "2025-06-03"
 weight: 1

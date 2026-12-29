@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการสร้างและจัดการกราฟิก Windows Metafile (WMF) โดยใช้ Aspose.Imaging สำหรับ .NET ปรับปรุงแอปพลิเคชันของคุณด้วยรูปภาพ รูปทรง และข้อความแบบเวกเตอร์"
-"title": "เรียนรู้กราฟิก WMF ด้วย Aspose.Imaging สำหรับ .NET&#58; สร้างและวาดภาพเวกเตอร์"
+"title": "เรียนรู้กราฟิก WMF ด้วย Aspose.Imaging สำหรับ .NET: สร้างและวาดภาพเวกเตอร์"
 "url": "/th/net/image-creation-drawing/aspose-imaging-dotnet-create-draw-wmf-graphics/"
 "weight": 1
 ---

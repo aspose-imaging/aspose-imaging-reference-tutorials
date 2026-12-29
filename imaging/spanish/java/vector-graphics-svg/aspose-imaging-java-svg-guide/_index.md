@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Domine la carga y el almacenamiento de imágenes SVG en Java con Aspose.Imaging. Aprenda la configuración, los pasos de procesamiento y optimice el manejo de imágenes de su aplicación."
-"title": "Cómo cargar y guardar SVG de forma eficiente con Aspose.Imaging para Java&#58; guía completa"
+"title": "Cómo cargar y guardar SVG de forma eficiente con Aspose.Imaging para Java: guía completa"
 "url": "/es/java/vector-graphics-svg/aspose-imaging-java-svg-guide/"
 "weight": 1
 ---

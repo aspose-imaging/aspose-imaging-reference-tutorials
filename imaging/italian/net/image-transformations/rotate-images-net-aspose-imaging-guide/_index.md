@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come ruotare in modo efficiente le immagini di angoli specifici utilizzando Aspose.Imaging per .NET. Questa guida dettagliata include suggerimenti per la configurazione, l'implementazione e l'ottimizzazione."
-"title": "Ruotare le immagini in .NET utilizzando Aspose.Imaging&#58; una guida completa"
+"title": "Ruotare le immagini in .NET utilizzando Aspose.Imaging: una guida completa"
 "url": "/it/net/image-transformations/rotate-images-net-aspose-imaging-guide/"
 "weight": 1
 ---

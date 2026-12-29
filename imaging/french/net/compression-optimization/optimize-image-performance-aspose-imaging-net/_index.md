@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Apprenez à améliorer vos applications .NET en optimisant les performances des images avec Aspose.Imaging. Découvrez des techniques de chargement, de mise en cache et de réglage du contraste efficaces."
-"title": "Optimiser les performances des images dans .NET avec Aspose.Imaging &#58; chargement et réglage du contraste"
+"title": "Optimiser les performances des images dans .NET avec Aspose.Imaging: chargement et réglage du contraste"
 "url": "/fr/net/compression-optimization/optimize-image-performance-aspose-imaging-net/"
 "weight": 1
 ---

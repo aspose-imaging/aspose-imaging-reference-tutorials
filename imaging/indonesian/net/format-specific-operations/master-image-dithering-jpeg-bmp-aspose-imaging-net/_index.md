@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi dan memanipulasi gambar JPEG ke format BMP secara efektif menggunakan Aspose.Imaging untuk .NET. Kuasai teknik dithering Floyd Steinberg untuk meningkatkan kedalaman warna."
-"title": "Master Image Dithering&#58; Mengonversi JPEG ke BMP dengan Aspose.Imaging di .NET"
+"title": "Master Image Dithering: Mengonversi JPEG ke BMP dengan Aspose.Imaging di .NET"
 "url": "/id/net/format-specific-operations/master-image-dithering-jpeg-bmp-aspose-imaging-net/"
 "weight": 1
 ---

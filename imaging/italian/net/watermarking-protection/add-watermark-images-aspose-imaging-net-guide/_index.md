@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come aggiungere filigrane alle immagini utilizzando Aspose.Imaging per .NET con questa guida passo passo. Proteggi e personalizza facilmente i tuoi contenuti digitali."
-"title": "Aggiungere una filigrana alle immagini utilizzando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Aggiungere una filigrana alle immagini utilizzando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/watermarking-protection/add-watermark-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

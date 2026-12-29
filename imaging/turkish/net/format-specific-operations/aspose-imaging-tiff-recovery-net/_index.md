@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak hasarlı TIFF dosyalarının nasıl kurtarılacağını öğrenin. Bu kılavuz, C# dilinde kurulum, yapılandırma ve pratik örnekleri kapsar."
-"title": "Aspose.Imaging for .NET&#58; C# ile Hasarlı TIFF Dosyalarını Kurtarma"
+"title": "Aspose.Imaging for .NET: C# ile Hasarlı TIFF Dosyalarını Kurtarma"
 "url": "/tr/net/format-specific-operations/aspose-imaging-tiff-recovery-net/"
 "weight": 1
 ---

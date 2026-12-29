@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 다중 프레임 TIFF 이미지를 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 프레임을 개별적으로 설치, 로드, 처리 및 저장하는 방법을 다룹니다."
-"title": "Aspose.Imaging .NET을 사용한 다중 프레임 TIFF 처리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Imaging .NET을 사용한 다중 프레임 TIFF 처리 마스터하기: 종합 가이드"
 "url": "/ko/net/format-specific-operations/aspose-imaging-net-multi-frame-tiff-processing/"
 "weight": 1
 ---

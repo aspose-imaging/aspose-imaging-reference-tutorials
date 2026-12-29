@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Lär dig hur du laddar bilder och hämtar metadata med Aspose.Imaging för .NET. Den här guiden behandlar installation, laddning och hämtning av modifieringsdatum."
-"title": "Bemästra bildbehandling i .NET med Aspose.Imaging &#5; Läs in bilder och hämta metadata"
+"title": "Bemästra bildbehandling i .NET med Aspose.Imaging: Läs in bilder och hämta metadata"
 "url": "/sv/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

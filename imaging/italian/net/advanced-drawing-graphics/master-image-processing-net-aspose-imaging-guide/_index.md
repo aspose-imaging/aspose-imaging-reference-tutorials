@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Impara a padroneggiare l'elaborazione delle immagini in .NET utilizzando Aspose.Imaging. Questa guida illustra come caricare, normalizzare e modificare le immagini in modo efficace."
-"title": "Padroneggia l'elaborazione delle immagini in .NET con Aspose.Imaging&#58; una guida completa per gli sviluppatori"
+"title": "Padroneggia l'elaborazione delle immagini in .NET con Aspose.Imaging: una guida completa per gli sviluppatori"
 "url": "/it/net/advanced-drawing-graphics/master-image-processing-net-aspose-imaging-guide/"
 "weight": 1
 ---

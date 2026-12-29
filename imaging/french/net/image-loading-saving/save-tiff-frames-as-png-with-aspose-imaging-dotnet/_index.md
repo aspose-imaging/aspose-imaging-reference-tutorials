@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Découvrez comment enregistrer efficacement des images TIFF multi-images au format PNG individuel avec Aspose.Imaging pour .NET. Ce guide couvre toutes les étapes, de la configuration à la mise en œuvre."
-"title": "Enregistrer des images TIFF au format PNG dans .NET à l'aide d'Aspose.Imaging &#58; un guide étape par étape"
+"title": "Enregistrer des images TIFF au format PNG dans .NET à l'aide d'Aspose.Imaging: un guide étape par étape"
 "url": "/fr/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

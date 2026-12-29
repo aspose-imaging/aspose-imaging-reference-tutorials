@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak tworzyć i rysować obrazy BMP za pomocą Aspose.Imaging w .NET. Ten przewodnik obejmuje konfigurację, ustawienia, techniki rysowania i optymalizację dla programistów."
-"title": "Tworzenie i rysowanie obrazów BMP za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i rysowanie obrazów BMP za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-creation-drawing/create-draw-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

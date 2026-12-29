@@ -1,5 +1,5 @@
 ---
-title: "Binarize DICOM Images with Java&#58; Fixed Threshold Using Aspose.Imaging"
+title: "Binarize DICOM Images with Java: Fixed Threshold Using Aspose.Imaging"
 description: "Learn how to perform fixed threshold binarization on DICOM images using Aspose.Imaging for Java. Enhance medical imaging applications by converting grayscale pixels to binary."
 date: "2025-06-04"
 weight: 1

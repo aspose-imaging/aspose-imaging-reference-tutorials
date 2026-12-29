@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak stosować filtr Gaussa Wienera za pomocą Aspose.Imaging dla Java. Ten przewodnik obejmuje ładowanie obrazów, redukcję szumów i efektywne zapisywanie przetworzonych obrazów."
-"title": "Filtr Gaussa Wienera w Javie z Aspose.Imaging&#58; poprawa jakości obrazu"
+"title": "Filtr Gaussa Wienera w Javie z Aspose.Imaging: poprawa jakości obrazu"
 "url": "/pl/java/image-filtering-effects/gauss-wiener-filter-aspose-imaging-java/"
 "weight": 1
 ---

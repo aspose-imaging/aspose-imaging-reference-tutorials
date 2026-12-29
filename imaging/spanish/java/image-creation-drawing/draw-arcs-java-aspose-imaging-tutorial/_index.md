@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprende a dibujar arcos en imágenes con Aspose.Imaging para Java. Domina las configuraciones BMP y mejora tus gráficos con esta guía detallada."
-"title": "Cómo dibujar arcos en Java con Aspose.Imaging&#58; Tutorial completo"
+"title": "Cómo dibujar arcos en Java con Aspose.Imaging: Tutorial completo"
 "url": "/es/java/image-creation-drawing/draw-arcs-java-aspose-imaging-tutorial/"
 "weight": 1
 ---

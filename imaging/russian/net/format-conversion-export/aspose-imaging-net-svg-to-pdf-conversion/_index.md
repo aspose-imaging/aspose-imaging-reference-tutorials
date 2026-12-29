@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Мастер конвертации SVG в PDF с Aspose.Imaging .NET, сохраняя качество шрифтов. Изучите настройку каталогов, встраивание шрифтов и многое другое."
-"title": "Эффективное преобразование SVG в PDF с использованием Aspose.Imaging .NET&#58; Управление шрифтами и методы"
+"title": "Эффективное преобразование SVG в PDF с использованием Aspose.Imaging .NET: Управление шрифтами и методы"
 "url": "/ru/net/format-conversion-export/aspose-imaging-net-svg-to-pdf-conversion/"
 "weight": 1
 ---

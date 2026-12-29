@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u multi-frame TIFF-afbeeldingen efficiënt naar JPEG kunt converteren met behulp van Java en Aspose.Imaging. Deze handleiding behandelt de installatie, frame-iteratie, resolutie-instellingen en het opslaan van afbeeldingen."
-"title": "Java-handleiding&#58; converteer TIFF-frames naar JPEG met Aspose.Imaging"
+"title": "Java-handleiding: converteer TIFF-frames naar JPEG met Aspose.Imaging"
 "url": "/nl/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

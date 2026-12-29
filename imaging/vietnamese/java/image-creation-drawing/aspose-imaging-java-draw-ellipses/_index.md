@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Vẽ hình elip với các đường viền chấm và liên tục trong Java bằng Aspose.Imaging. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế cho nhà phát triển."
-"title": "Cách vẽ hình elip trong Java bằng Aspose.Imaging&#58; Đường viền chấm và liên tục"
+"title": "Cách vẽ hình elip trong Java bằng Aspose.Imaging: Đường viền chấm và liên tục"
 "url": "/vi/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

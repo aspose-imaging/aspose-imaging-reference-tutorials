@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak snadno otáčet a přidávat vodoznaky do obrázků TIFF pomocí Aspose.Imaging pro Javu. Ideální pro vývojáře, kteří hledají pokročilé techniky manipulace s obrázky."
-"title": "Aspose.Imaging Java&#58; Snadné otáčení a vodoznakování obrázků TIFF"
+"title": "Aspose.Imaging Java: Snadné otáčení a vodoznakování obrázků TIFF"
 "url": "/cs/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

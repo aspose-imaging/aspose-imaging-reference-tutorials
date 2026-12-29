@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách vẽ cung tròn trên hình ảnh bằng Aspose.Imaging cho Java. Làm chủ cấu hình BMP và nâng cao đồ họa của bạn với hướng dẫn chi tiết này."
-"title": "Cách vẽ cung tròn trong Java bằng Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Cách vẽ cung tròn trong Java bằng Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/java/image-creation-drawing/draw-arcs-java-aspose-imaging-tutorial/"
 "weight": 1
 ---

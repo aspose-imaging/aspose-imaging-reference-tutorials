@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Apprenez à utiliser Aspose.Imaging .NET pour charger, filtrer et enregistrer facilement des images. Ce guide couvre l'installation, l'application des filtres de Wiener gaussiens et l'optimisation des performances."
-"title": "Maîtrisez Aspose.Imaging .NET pour un traitement d'image efficace &#58; chargement, filtrage et enregistrement"
+"title": "Maîtrisez Aspose.Imaging .NET pour un traitement d'image efficace: chargement, filtrage et enregistrement"
 "url": "/fr/net/getting-started/master-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

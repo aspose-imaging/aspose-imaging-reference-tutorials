@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách ghép nối hiệu quả nhiều hình ảnh TIFF bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm việc tải, xử lý và lưu tệp TIFF một cách liền mạch."
-"title": "Ghép ảnh TIFF hiệu quả với Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Ghép ảnh TIFF hiệu quả với Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/efficient-tiff-image-concatenation-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à animer des graphiques dans vos applications .NET avec Aspose.Imaging. Ce guide couvre tous les aspects, de la configuration des scènes à l'implémentation d'animations pour améliorer l'interface utilisateur et l'expérience utilisateur."
-"title": "Animation de graphiques dans .NET avec Aspose.Imaging &#58; un guide complet"
+"title": "Animation de graphiques dans .NET avec Aspose.Imaging: un guide complet"
 "url": "/fr/net/animation-multi-frame-images/animate-graphics-net-aspose-imaging-guide/"
 "weight": 1
 ---

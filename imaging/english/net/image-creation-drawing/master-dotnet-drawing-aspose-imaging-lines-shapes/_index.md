@@ -1,5 +1,5 @@
 ---
-title: "Master Drawing Lines and Shapes in .NET with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Master Drawing Lines and Shapes in .NET with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to draw lines, shapes, and save them as PDFs using Aspose.Imaging for .NET. Enhance your graphics applications with precise drawing techniques."
 date: "2025-06-03"
 weight: 1

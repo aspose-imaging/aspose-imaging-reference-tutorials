@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u transparantie in rasterafbeeldingen instelt met Aspose.Imaging voor .NET. Deze handleiding behandelt het efficiënt laden, bewerken en opslaan van PNG-bestanden."
-"title": "Transparantie instellen in rasterafbeeldingen met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Transparantie instellen in rasterafbeeldingen met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-masking-transparency/aspose-imaging-net-set-transparency-raster-images/"
 "weight": 1
 ---

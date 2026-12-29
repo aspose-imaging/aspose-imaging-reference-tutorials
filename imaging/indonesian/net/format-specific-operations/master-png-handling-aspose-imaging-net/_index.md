@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengelola gambar PNG secara efisien menggunakan Aspose.Imaging for .NET. Panduan ini membahas cara memuat, memodifikasi, dan menyimpan file PNG dengan tetap mempertahankan kualitasnya."
-"title": "Menguasai Penanganan PNG dengan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menguasai Penanganan PNG dengan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/format-specific-operations/master-png-handling-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a redimensionar imágenes proporcionalmente con Aspose.Imaging para .NET, garantizando la calidad y la relación de aspecto de la imagen. Siga esta guía paso a paso para una implementación fluida."
-"title": "Cambio de tamaño de imágenes proporcional en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Cambio de tamaño de imágenes proporcional en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/image-transformations/resize-images-proportionally-aspose-imaging-dotnet/"
 "weight": 1
 ---

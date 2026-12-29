@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно обрезать изображения с помощью Aspose.Imaging для .NET. Это руководство охватывает настройку, методы и практическое применение."
-"title": "Мастер-кадрирование изображений в .NET с помощью Aspose.Imaging&#58; Пошаговое руководство"
+"title": "Мастер-кадрирование изображений в .NET с помощью Aspose.Imaging: Пошаговое руководство"
 "url": "/ru/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

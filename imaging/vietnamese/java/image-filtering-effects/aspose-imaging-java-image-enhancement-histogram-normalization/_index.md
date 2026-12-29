@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách cải thiện chất lượng hình ảnh bằng Aspose.Imaging Java bằng cách chuẩn hóa histogram. Tăng độ tương phản và độ sáng trong hình ảnh của bạn một cách hiệu quả."
-"title": "Aspose.Imaging Java&#58; Nâng cao hình ảnh với Histogram Normalization"
+"title": "Aspose.Imaging Java: Nâng cao hình ảnh với Histogram Normalization"
 "url": "/vi/java/image-filtering-effects/aspose-imaging-java-image-enhancement-histogram-normalization/"
 "weight": 1
 ---

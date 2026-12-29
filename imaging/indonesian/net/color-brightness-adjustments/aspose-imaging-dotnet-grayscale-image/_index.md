@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi gambar ke skala abu-abu secara efisien menggunakan Aspose.Imaging untuk .NET, menyempurnakan konten digital Anda di aplikasi web dan desktop."
-"title": "Mengubah Gambar ke Skala Abu-abu dengan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengubah Gambar ke Skala Abu-abu dengan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/color-brightness-adjustments/aspose-imaging-dotnet-grayscale-image/"
 "weight": 1
 ---

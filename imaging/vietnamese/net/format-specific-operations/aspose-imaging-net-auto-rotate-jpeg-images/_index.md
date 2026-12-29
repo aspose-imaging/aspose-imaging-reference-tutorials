@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tự động xoay ảnh JPEG bằng Aspose.Imaging cho .NET bằng cách tận dụng siêu dữ liệu EXIF. Hợp lý hóa quy trình làm việc của bạn và đảm bảo định hướng ảnh nhất quán một cách dễ dàng."
-"title": "Cách tự động xoay ảnh JPEG bằng Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tự động xoay ảnh JPEG bằng Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/aspose-imaging-net-auto-rotate-jpeg-images/"
 "weight": 1
 ---

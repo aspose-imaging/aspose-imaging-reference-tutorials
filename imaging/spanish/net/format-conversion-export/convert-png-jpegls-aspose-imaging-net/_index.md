@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir imágenes PNG a formato JPEG-LS de forma eficiente con Aspose.Imaging para .NET, reduciendo el tamaño del archivo y manteniendo la calidad. Siga nuestra guía detallada."
-"title": "Convertir PNG a JPEG-LS en .NET con Aspose.Imaging&#58; guía paso a paso"
+"title": "Convertir PNG a JPEG-LS en .NET con Aspose.Imaging: guía paso a paso"
 "url": "/es/net/format-conversion-export/convert-png-jpegls-aspose-imaging-net/"
 "weight": 1
 ---

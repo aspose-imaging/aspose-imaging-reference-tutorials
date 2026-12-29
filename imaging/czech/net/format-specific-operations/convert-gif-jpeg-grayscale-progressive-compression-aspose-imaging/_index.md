@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak převést obrázek GIF do formátu JPEG s barevným typem ve stupních šedi a progresivní kompresí pomocí Aspose.Imaging pro .NET. Tato podrobná příručka zahrnuje instalaci, konfiguraci a implementaci."
-"title": "Komplexní průvodce&#58; Převod GIF do JPEG s kompresí ve stupních šedi a progresivní kompresí pomocí Aspose.Imaging .NET"
+"title": "Komplexní průvodce: Převod GIF do JPEG s kompresí ve stupních šedi a progresivní kompresí pomocí Aspose.Imaging .NET"
 "url": "/cs/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как освоить обработку изображений PNG в Java с помощью Aspose.Imaging для загрузки, сохранения и обработки изображений. Улучшите свои приложения сегодня!"
-"title": "Обработка изображений PNG в Java с помощью Aspose.Imaging&#58; Подробное руководство"
+"title": "Обработка изображений PNG в Java с помощью Aspose.Imaging: Подробное руководство"
 "url": "/ru/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 AdobeDeflate 압축을 통해 래스터 이미지를 TIFF 파일로 저장하는 방법을 알아보고, 품질을 저하시키지 않고 파일 크기를 최적화합니다."
-"title": "Aspose.Imaging .NET&#58; AdobeDeflate 압축 가이드를 사용하여 래스터 이미지를 TIFF로 저장"
+"title": "Aspose.Imaging .NET: AdobeDeflate 압축 가이드를 사용하여 래스터 이미지를 TIFF로 저장"
 "url": "/ko/net/format-specific-operations/save-raster-images-tiff-aspose-imaging-net/"
 "weight": 1
 ---

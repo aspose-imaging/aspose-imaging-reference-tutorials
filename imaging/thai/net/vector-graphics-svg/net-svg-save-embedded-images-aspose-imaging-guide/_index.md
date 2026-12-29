@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการบันทึกไฟล์ .NET SVG พร้อมรูปภาพที่ฝังไว้โดยใช้ Aspose.Imaging ปรับปรุงความสามารถด้านกราฟิกของแอปพลิเคชันของคุณได้อย่างง่ายดาย"
-"title": ".NET SVG บันทึกด้วยรูปภาพที่ฝังไว้&#58; คู่มือฉบับสมบูรณ์ในการใช้ Aspose.Imaging"
+"title": ".NET SVG บันทึกด้วยรูปภาพที่ฝังไว้: คู่มือฉบับสมบูรณ์ในการใช้ Aspose.Imaging"
 "url": "/th/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je effectieve tekstwatermerken in Java maakt met Aspose.Imaging. Bescherm je afbeeldingen door er moeiteloos professionele branding aan toe te voegen."
-"title": "Java-tekstwatermerken met Aspose.Imaging&#58; een stapsgewijze handleiding"
+"title": "Java-tekstwatermerken met Aspose.Imaging: een stapsgewijze handleiding"
 "url": "/nl/java/watermarking-protection/java-text-watermark-aspose-imaging-tutorial/"
 "weight": 1
 ---

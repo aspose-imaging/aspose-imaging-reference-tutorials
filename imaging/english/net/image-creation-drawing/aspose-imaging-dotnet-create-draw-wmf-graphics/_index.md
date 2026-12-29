@@ -1,5 +1,5 @@
 ---
-title: "Mastering WMF Graphics with Aspose.Imaging for .NET&#58; Create and Draw Vector Images"
+title: "Mastering WMF Graphics with Aspose.Imaging for .NET: Create and Draw Vector Images"
 description: "Learn how to create and manipulate Windows Metafile (WMF) graphics using Aspose.Imaging for .NET. Enhance your applications with vector-based images, shapes, and text."
 date: "2025-06-03"
 weight: 1

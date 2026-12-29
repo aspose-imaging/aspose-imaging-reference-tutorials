@@ -1,5 +1,5 @@
 ---
-title: "How to Create Indexed PSD Files Using Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "How to Create Indexed PSD Files Using Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to create indexed PSD files with Aspose.Imaging for .NET, optimizing your workflow and image quality. Follow this comprehensive guide for efficient color management in digital imaging."
 date: "2025-06-03"
 weight: 1

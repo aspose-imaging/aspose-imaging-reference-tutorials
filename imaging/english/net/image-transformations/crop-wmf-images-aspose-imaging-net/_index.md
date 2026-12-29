@@ -1,5 +1,5 @@
 ---
-title: "How to Crop WMF Images Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "How to Crop WMF Images Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to crop Windows Metafile (WMF) images efficiently using Aspose.Imaging for .NET. This guide covers loading, cropping, and saving WMF images with detailed code examples."
 date: "2025-06-03"
 weight: 1

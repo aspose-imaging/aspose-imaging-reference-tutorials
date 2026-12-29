@@ -1,5 +1,5 @@
 ---
-title: "Configuring BMP Images in .NET with Aspose.Imaging&#58; A Complete Guide"
+title: "Configuring BMP Images in .NET with Aspose.Imaging: A Complete Guide"
 description: "Master configuring BMP images in .NET using Aspose.Imaging. Learn to set color depths, optimize performance, and apply practical applications."
 date: "2025-06-02"
 weight: 1

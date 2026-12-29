@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Làm chủ Aspose.Imaging cho .NET bằng cách học cách sử dụng phông chữ tùy chỉnh và chuyển đổi đồ họa vector như SVG sang PNG với kết xuất nhất quán. Hoàn hảo cho các nhà phát triển .NET."
-"title": "Aspose.Imaging .NET&#58; Chuyển đổi đồ họa vector sang PNG bằng phông chữ tùy chỉnh"
+"title": "Aspose.Imaging .NET: Chuyển đổi đồ họa vector sang PNG bằng phông chữ tùy chỉnh"
 "url": "/vi/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

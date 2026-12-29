@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak görüntüleri etkili bir şekilde nasıl kırpacağınızı öğrenin. Bu kılavuz kurulum, teknikler ve pratik uygulamaları kapsar."
-"title": "Aspose.Imaging ile .NET'te Görüntü Kırpmada Ustalaşın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging ile .NET'te Görüntü Kırpmada Ustalaşın: Adım Adım Kılavuz"
 "url": "/tr/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

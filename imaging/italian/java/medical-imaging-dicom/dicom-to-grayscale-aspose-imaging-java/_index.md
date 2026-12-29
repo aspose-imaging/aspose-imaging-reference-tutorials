@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come trasformare in modo efficiente le immagini DICOM in scala di grigi utilizzando Aspose.Imaging per Java. Perfetto per l'elaborazione e l'analisi di immagini mediche."
-"title": "Converti DICOM in scala di grigi con Aspose.Imaging Java&#58; una guida passo passo"
+"title": "Converti DICOM in scala di grigi con Aspose.Imaging Java: una guida passo passo"
 "url": "/it/java/medical-imaging-dicom/dicom-to-grayscale-aspose-imaging-java/"
 "weight": 1
 ---

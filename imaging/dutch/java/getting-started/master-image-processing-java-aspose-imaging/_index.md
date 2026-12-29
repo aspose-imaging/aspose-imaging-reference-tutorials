@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je afbeeldingen efficiënt kunt laden, filteren en opslaan met Aspose.Imaging voor Java. Verbeter vandaag nog je beeldverwerkingsvaardigheden."
-"title": "Efficiënte beeldverwerking in Java met Aspose.Imaging&#58; laden, filteren, opslaan"
+"title": "Efficiënte beeldverwerking in Java met Aspose.Imaging: laden, filteren, opslaan"
 "url": "/nl/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

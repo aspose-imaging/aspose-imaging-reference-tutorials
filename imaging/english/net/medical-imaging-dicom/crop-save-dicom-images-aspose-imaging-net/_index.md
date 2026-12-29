@@ -1,5 +1,5 @@
 ---
-title: "How to Crop and Save DICOM Images Using Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "How to Crop and Save DICOM Images Using Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to crop DICOM images using Aspose.Imaging for .NET. This guide covers loading, cropping, saving as BMP, and integration tips."
 date: "2025-06-03"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно конвертировать многокадровые изображения TIFF в JPEG с помощью Java и Aspose.Imaging. В этом руководстве рассматриваются настройка, итерация кадров, настройки разрешения и сохранение изображений."
-"title": "Руководство по Java&#58; конвертация кадров TIFF в JPEG с помощью Aspose.Imaging"
+"title": "Руководство по Java: конвертация кадров TIFF в JPEG с помощью Aspose.Imaging"
 "url": "/ru/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

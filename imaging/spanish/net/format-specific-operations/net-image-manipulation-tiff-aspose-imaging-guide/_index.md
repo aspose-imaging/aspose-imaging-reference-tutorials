@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a dominar la manipulación de imágenes en .NET convirtiendo y alineando imágenes TIFF con Aspose.Imaging. Siga esta guía para una integración fluida y una funcionalidad potente."
-"title": "Domine la manipulación de imágenes en .NET&#58; convierta y alinee imágenes TIFF con Aspose.Imaging"
+"title": "Domine la manipulación de imágenes en .NET: convierta y alinee imágenes TIFF con Aspose.Imaging"
 "url": "/es/net/format-specific-operations/net-image-manipulation-tiff-aspose-imaging-guide/"
 "weight": 1
 ---

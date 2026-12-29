@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Lär dig hur du effektivt konverterar och dithrar JPEG-bilder till BMP-format med Aspose.Imaging för .NET. Bemästra Floyd Steinberg-dithring för förbättrat färgdjup."
-"title": "Master Image Dithering&#50; Konvertera JPEG till BMP med Aspose.Imaging i .NET"
+"title": "Master Image Dithering: Konvertera JPEG till BMP med Aspose.Imaging i .NET"
 "url": "/sv/net/format-specific-operations/master-image-dithering-jpeg-bmp-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak bez wysiłku obracać i dodawać znaki wodne do obrazów TIFF za pomocą Aspose.Imaging for Java. Idealne dla programistów poszukujących zaawansowanych technik manipulacji obrazami."
-"title": "Aspose.Imaging Java&#58; Obracanie i dodawanie znaku wodnego do obrazów TIFF z łatwością"
+"title": "Aspose.Imaging Java: Obracanie i dodawanie znaku wodnego do obrazów TIFF z łatwością"
 "url": "/pl/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

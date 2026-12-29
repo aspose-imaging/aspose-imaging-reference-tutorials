@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging का उपयोग करके Java में छवियों को कुशलतापूर्वक लोड और क्रॉप करना सीखें। कैशिंग और क्रॉपिंग तकनीकों पर चरण-दर-चरण मार्गदर्शिकाओं के साथ अपने एप्लिकेशन के प्रदर्शन को बेहतर बनाएँ।"
-"title": "Aspose.Imaging Java&#58; कुशल छवि लोड और फसल तकनीक मास्टर"
+"title": "Aspose.Imaging Java: कुशल छवि लोड और फसल तकनीक मास्टर"
 "url": "/hi/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Padroneggia il mascheramento manuale delle immagini e l'esportazione in PNG trasparenti con Aspose.Imaging in Java. Impara a creare percorsi grafici personalizzati e ad applicare una segmentazione precisa per risultati professionali."
-"title": "Tutorial avanzato per Aspose.Imaging per Java&#58; mascheramento manuale e esportazione PNG"
+"title": "Tutorial avanzato per Aspose.Imaging per Java: mascheramento manuale e esportazione PNG"
 "url": "/it/java/image-masking-transparency/aspose-imaging-java-manual-masking-png-export/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách nhị phân hóa hình ảnh BMP bằng thuật toán ngưỡng Bradley trong Aspose.Imaging cho .NET. Thực hiện theo hướng dẫn từng bước này để xử lý hình ảnh hiệu quả."
-"title": "BMP Image Binarization với Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "BMP Image Binarization với Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/bmp-binarization-aspose-imaging-net/"
 "weight": 1
 ---

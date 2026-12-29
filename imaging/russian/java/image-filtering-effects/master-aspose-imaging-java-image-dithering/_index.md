@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как использовать Aspose.Imaging для Java, чтобы применять сглаживание Floyd Steinberg к изображениям и динамически настраивать пути к файлам. Улучшите свои навыки обработки изображений сегодня."
-"title": "Aspose.Imaging Java&#58; Дизеринг главного изображения и настраиваемые пути"
+"title": "Aspose.Imaging Java: Дизеринг главного изображения и настраиваемые пути"
 "url": "/ru/java/image-filtering-effects/master-aspose-imaging-java-image-dithering/"
 "weight": 1
 ---

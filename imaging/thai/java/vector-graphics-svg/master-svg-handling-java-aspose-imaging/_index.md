@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีจัดการไฟล์ SVG ใน Java โดยใช้ Aspose.Imaging บทช่วยสอนนี้ครอบคลุมถึงการโหลด การบันทึก การฝังทรัพยากร และการส่งออกรูปภาพอย่างมีประสิทธิภาพ"
-"title": "การจัดการ SVG ที่มีประสิทธิภาพใน Java ด้วย Aspose.Imaging&#58; โหลด บันทึก และส่งออก"
+"title": "การจัดการ SVG ที่มีประสิทธิภาพใน Java ด้วย Aspose.Imaging: โหลด บันทึก และส่งออก"
 "url": "/th/java/vector-graphics-svg/master-svg-handling-java-aspose-imaging/"
 "weight": 1
 ---

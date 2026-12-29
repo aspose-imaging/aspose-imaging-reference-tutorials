@@ -1,5 +1,5 @@
 ---
-title: "Create WebP Images Using Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "Create WebP Images Using Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to create and optimize WebP images using Aspose.Imaging for .NET, enhancing website performance without losing quality. Follow this comprehensive guide."
 date: "2025-06-03"
 weight: 1

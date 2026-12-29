@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách tải, cải thiện và lưu hình ảnh DICOM bằng Aspose.Imaging for Java. Tăng cường các dự án hình ảnh y tế của bạn với các điều chỉnh gamma và chuyển đổi định dạng nâng cao."
-"title": "Aspose.Imaging Java&#58; Master DICOM Xử lý hình ảnh & Cải tiến"
+"title": "Aspose.Imaging Java: Master DICOM Xử lý hình ảnh & Cải tiến"
 "url": "/vi/java/medical-imaging-dicom/aspose-imaging-java-load-enhance-dicom-images/"
 "weight": 1
 ---

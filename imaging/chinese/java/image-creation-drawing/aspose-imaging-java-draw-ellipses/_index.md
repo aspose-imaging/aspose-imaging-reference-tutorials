@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "掌握如何使用 Aspose.Imaging 在 Java 中绘制带虚线和连续轮廓的椭圆。本指南涵盖了开发人员的设置、实现和实际应用。"
-"title": "如何使用 Aspose.Imaging&#58; 虚线和连续轮廓在 Java 中绘制椭圆"
+"title": "如何使用 Aspose.Imaging: 虚线和连续轮廓在 Java 中绘制椭圆"
 "url": "/zh/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

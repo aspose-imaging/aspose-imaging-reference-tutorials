@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie przycinać obrazy Windows Metafile (WMF) za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje ładowanie, przycinanie i zapisywanie obrazów WMF ze szczegółowymi przykładami kodu."
-"title": "Jak przycinać obrazy WMF za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak przycinać obrazy WMF za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-transformations/crop-wmf-images-aspose-imaging-net/"
 "weight": 1
 ---

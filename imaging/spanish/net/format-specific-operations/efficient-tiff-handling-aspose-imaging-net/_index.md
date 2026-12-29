@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a gestionar imágenes TIFF de forma eficiente con Aspose.Imaging para .NET. Esta guía abarca técnicas de instalación, carga y guardado con aplicaciones prácticas."
-"title": "Domine el manejo de imágenes TIFF en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Domine el manejo de imágenes TIFF en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/format-specific-operations/efficient-tiff-handling-aspose-imaging-net/"
 "weight": 1
 ---

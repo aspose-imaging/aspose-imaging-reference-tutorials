@@ -1,5 +1,5 @@
 ---
-title: "BMP Image Binarization with Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "BMP Image Binarization with Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to binarize BMP images using the Bradley threshold algorithm in Aspose.Imaging for .NET. Follow this step-by-step guide for efficient image processing."
 date: "2025-06-03"
 weight: 1

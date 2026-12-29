@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come convertire senza problemi le immagini SVG in formato BMP utilizzando Aspose.Imaging per .NET con questa guida completa."
-"title": "Come convertire SVG in BMP in .NET utilizzando Aspose.Imaging&#58; una guida passo passo"
+"title": "Come convertire SVG in BMP in .NET utilizzando Aspose.Imaging: una guida passo passo"
 "url": "/it/net/format-conversion-export/svg-to-bmp-conversion-aspose-imaging-net/"
 "weight": 1
 ---

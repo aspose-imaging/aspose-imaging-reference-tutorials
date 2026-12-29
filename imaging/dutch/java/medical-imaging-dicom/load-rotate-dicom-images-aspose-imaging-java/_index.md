@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u DICOM-afbeeldingen efficiënt kunt laden, roteren en opslaan met Aspose.Imaging voor Java. Perfect voor medische beeldvormingsprojecten."
-"title": "DICOM-afbeeldingen roteren in Java met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "DICOM-afbeeldingen roteren in Java met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/java/medical-imaging-dicom/load-rotate-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

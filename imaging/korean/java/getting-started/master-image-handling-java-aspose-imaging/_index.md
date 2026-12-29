@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging을 사용하여 Java에서 PNG 이미지를 효율적으로 로드하고 압축하는 방법을 알아보세요. 실제 예제를 통해 최적화된 이미지 처리 기술을 살펴보세요."
-"title": "Aspose.Imaging Java 튜토리얼&#58; 이미지 로딩 및 압축 마스터"
+"title": "Aspose.Imaging Java 튜토리얼: 이미지 로딩 및 압축 마스터"
 "url": "/ko/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

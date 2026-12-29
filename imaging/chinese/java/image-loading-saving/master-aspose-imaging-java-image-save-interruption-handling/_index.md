@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习使用 Aspose.Imaging Java 保存图像，实现强大的中断处理，实现无缝操作。非常适合寻求高效图像处理解决方案的开发人员。"
-"title": "Aspose.Imaging Java&#58; 使用中断处理保存图像"
+"title": "Aspose.Imaging Java: 使用中断处理保存图像"
 "url": "/zh/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

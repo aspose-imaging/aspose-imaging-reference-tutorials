@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Zjistěte, jak efektivně spravovat a manipulovat s obrázky ve vašich .NET aplikacích pomocí Aspose.Imaging. Seznamte se s nastavením, klíčovými funkcemi a integrací."
-"title": "Zvládněte zpracování obrazu s Aspose.Imaging pro .NET&#58; Průvodce pro vývojáře"
+"title": "Zvládněte zpracování obrazu s Aspose.Imaging pro .NET: Průvodce pro vývojáře"
 "url": "/cs/net/advanced-drawing-graphics/mastering-image-processing-aspose-imaging-net/"
 "weight": 1
 ---

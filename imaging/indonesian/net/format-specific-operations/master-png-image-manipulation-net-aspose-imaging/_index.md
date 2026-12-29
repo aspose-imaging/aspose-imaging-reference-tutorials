@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat dan memodifikasi gambar PNG menggunakan Aspose.Imaging for .NET. Sempurnakan proyek Anda dengan teknik manipulasi gambar yang canggih."
-"title": "Kuasai Manipulasi Gambar PNG di .NET dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Kuasai Manipulasi Gambar PNG di .NET dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/master-png-image-manipulation-net-aspose-imaging/"
 "weight": 1
 ---

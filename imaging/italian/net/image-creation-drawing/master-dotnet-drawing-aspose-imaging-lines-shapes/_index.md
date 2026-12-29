@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come disegnare linee e forme e salvarle in PDF utilizzando Aspose.Imaging per .NET. Migliora le tue applicazioni grafiche con tecniche di disegno precise."
-"title": "Padroneggia il disegno di linee e forme in .NET con Aspose.Imaging&#58; una guida completa"
+"title": "Padroneggia il disegno di linee e forme in .NET con Aspose.Imaging: una guida completa"
 "url": "/it/net/image-creation-drawing/master-dotnet-drawing-aspose-imaging-lines-shapes/"
 "weight": 1
 ---

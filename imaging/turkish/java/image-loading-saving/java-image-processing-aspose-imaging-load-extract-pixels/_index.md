@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java'da Aspose.Imaging kullanarak görüntüleri nasıl yükleyeceğinizi ve piksel verilerini nasıl çıkaracağınızı öğrenin. Web geliştirme, multimedya uygulamaları veya veri analizi için görüntü işlemeyi optimize edin."
-"title": "Aspose.Imaging ile Java Görüntü İşleme&#58; Pikselleri Verimli Şekilde Yükleyin ve Çıkarın"
+"title": "Aspose.Imaging ile Java Görüntü İşleme: Pikselleri Verimli Şekilde Yükleyin ve Çıkarın"
 "url": "/tr/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/"
 "weight": 1
 ---

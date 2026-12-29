@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và xuất hình ảnh hiệu quả sang định dạng WebP bằng Aspose.Imaging cho .NET. Tối ưu hóa ứng dụng web của bạn ngay hôm nay."
-"title": "Xử lý hình ảnh chuyên nghiệp&#58; Tải và xuất hình ảnh sang WebP với Aspose.Imaging .NET"
+"title": "Xử lý hình ảnh chuyên nghiệp: Tải và xuất hình ảnh sang WebP với Aspose.Imaging .NET"
 "url": "/vi/net/image-loading-saving/aspose-imaging-net-load-export-webp-images/"
 "weight": 1
 ---

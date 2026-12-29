@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải, xử lý và lưu ảnh JPEG2000 hiệu quả trong .NET với Aspose.Imaging. Tối ưu hóa hiệu suất và quản lý việc sử dụng bộ nhớ hiệu quả."
-"title": "Làm chủ xử lý hình ảnh JPEG2000 trong .NET bằng Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ xử lý hình ảnh JPEG2000 trong .NET bằng Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/aspose-imaging-net-jpeg2000-handling/"
 "weight": 1
 ---

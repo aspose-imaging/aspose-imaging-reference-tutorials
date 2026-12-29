@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Научитесь автоматизировать задачи обработки изображений в Java с помощью Aspose.Imaging. Узнайте о методах загрузки, сохранения и применения расширенных функций, таких как инструмент Magic Wand и эффекты растушевки."
-"title": "Мастер обработки изображений в Java с Aspose.Imaging&#58; Руководство разработчика"
+"title": "Мастер обработки изображений в Java с Aspose.Imaging: Руководство разработчика"
 "url": "/ru/java/getting-started/master-image-processing-java-aspose-imaging-guide/"
 "weight": 1
 ---

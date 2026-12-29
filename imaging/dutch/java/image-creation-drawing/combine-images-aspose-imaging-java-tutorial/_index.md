@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je meerdere afbeeldingen naadloos kunt samenvoegen met Aspose.Imaging voor Java. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Afbeeldingen combineren met Aspose.Imaging in Java&#58; een complete gids"
+"title": "Afbeeldingen combineren met Aspose.Imaging in Java: een complete gids"
 "url": "/nl/java/image-creation-drawing/combine-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

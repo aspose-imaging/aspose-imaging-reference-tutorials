@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a guardar imágenes con Aspose.Imaging Java, implementando un manejo robusto de interrupciones para operaciones fluidas. Ideal para desarrolladores que buscan soluciones eficientes de procesamiento de imágenes."
-"title": "Aspose.Imaging Java&#58; Guardar imágenes con gestión de interrupciones"
+"title": "Aspose.Imaging Java: Guardar imágenes con gestión de interrupciones"
 "url": "/es/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

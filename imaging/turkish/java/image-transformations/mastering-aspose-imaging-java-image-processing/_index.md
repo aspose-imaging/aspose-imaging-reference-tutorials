@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da görüntüleri işlemeyi öğrenin. Bu kılavuz yüklemeyi, biçimleri tanımlamayı, rasterleştirme seçeneklerini ayarlamayı ve metin oluşturmayı kapsar."
-"title": "Aspose.Imaging Java Eğitimi&#58; Ana Görüntü İşleme ve Biçim Tanımlama"
+"title": "Aspose.Imaging Java Eğitimi: Ana Görüntü İşleme ve Biçim Tanımlama"
 "url": "/tr/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

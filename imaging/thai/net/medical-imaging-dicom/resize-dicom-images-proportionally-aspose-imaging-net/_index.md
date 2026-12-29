@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการปรับขนาดภาพ DICOM ตามสัดส่วนโดยใช้ Aspose.Imaging สำหรับ .NET เพื่อรักษาคุณภาพและประสิทธิภาพในเวิร์กโฟลว์การถ่ายภาพทางการแพทย์"
-"title": "การปรับขนาดภาพ DICOM ตามสัดส่วนด้วย Aspose.Imaging สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การปรับขนาดภาพ DICOM ตามสัดส่วนด้วย Aspose.Imaging สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/medical-imaging-dicom/resize-dicom-images-proportionally-aspose-imaging-net/"
 "weight": 1
 ---

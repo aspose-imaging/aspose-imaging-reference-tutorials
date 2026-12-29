@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Enhance Images with Histogram Normalization"
+title: "Aspose.Imaging Java: Enhance Images with Histogram Normalization"
 description: "Learn how to improve image quality using Aspose.Imaging Java by normalizing histograms. Boost contrast and brightness in your images effectively."
 date: "2025-06-04"
 weight: 1

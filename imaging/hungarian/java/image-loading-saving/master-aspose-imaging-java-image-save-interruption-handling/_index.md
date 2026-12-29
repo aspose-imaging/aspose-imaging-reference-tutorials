@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanulja meg a képek mentését Aspose.Imaging Java használatával, robusztus megszakításkezelés megvalósításával a zökkenőmentes működés érdekében. Ideális fejlesztők számára, akik hatékony képfeldolgozási megoldásokat keresnek."
-"title": "Aspose.Imaging Java&#58; Képek mentése megszakításkezeléssel"
+"title": "Aspose.Imaging Java: Képek mentése megszakításkezeléssel"
 "url": "/hu/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

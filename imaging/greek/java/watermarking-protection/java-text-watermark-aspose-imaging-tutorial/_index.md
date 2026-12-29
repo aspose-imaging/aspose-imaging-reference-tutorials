@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Μάθετε πώς να δημιουργείτε αποτελεσματικά υδατογραφήματα κειμένου σε Java χρησιμοποιώντας το Aspose.Imaging. Προστατέψτε τις εικόνες σας προσθέτοντας επαγγελματική επωνυμία χωρίς κόπο."
-"title": "Υδατογράφημα κειμένου Java με Aspose.Imaging&#58; Οδηγός βήμα προς βήμα"
+"title": "Υδατογράφημα κειμένου Java με Aspose.Imaging: Οδηγός βήμα προς βήμα"
 "url": "/el/java/watermarking-protection/java-text-watermark-aspose-imaging-tutorial/"
 "weight": 1
 ---

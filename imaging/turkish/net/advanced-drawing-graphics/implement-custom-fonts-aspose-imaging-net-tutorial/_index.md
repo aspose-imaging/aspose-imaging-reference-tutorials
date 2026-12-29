@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging kullanarak resimlerde özel yazı tipleri uygulayarak .NET uygulamalarınızı nasıl geliştireceğinizi öğrenin. Bu kılavuz kurulum, yapılandırma ve pratik uygulamaları kapsar."
-"title": "Aspose.Imaging .NET&#58; ile Görüntülerde Özel Yazı Tiplerinin Uygulanması Kapsamlı Bir Kılavuz"
+"title": "Aspose.Imaging .NET: ile Görüntülerde Özel Yazı Tiplerinin Uygulanması Kapsamlı Bir Kılavuz"
 "url": "/tr/net/advanced-drawing-graphics/implement-custom-fonts-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

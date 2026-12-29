@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a dominar el procesamiento de imágenes en Java con Aspose.Imaging. Esta guía explica cómo cargar imágenes en objetos RasterImage, optimizar el rendimiento mediante el almacenamiento en caché y recortar secciones de forma eficiente."
-"title": "Procesamiento de imágenes en Java con Aspose.Imaging&#58; Carga, almacenamiento en caché y recorte"
+"title": "Procesamiento de imágenes en Java con Aspose.Imaging: Carga, almacenamiento en caché y recorte"
 "url": "/es/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

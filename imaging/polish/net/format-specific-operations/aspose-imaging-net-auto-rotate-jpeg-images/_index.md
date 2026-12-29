@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak automatycznie obracać obrazy JPEG za pomocą Aspose.Imaging dla .NET, wykorzystując metadane EXIF. Usprawnij swój przepływ pracy i zapewnij spójną orientację obrazu bez wysiłku."
-"title": "Jak automatycznie obracać obrazy JPEG za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Jak automatycznie obracać obrazy JPEG za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/format-specific-operations/aspose-imaging-net-auto-rotate-jpeg-images/"
 "weight": 1
 ---

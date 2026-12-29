@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Bu eksiksiz kılavuzla Java için Aspose.Imaging kullanarak yay çizmeyi öğrenin. Görüntü işleme ve grafik çiziminde ustalaşarak bitmap görüntülerinizi zahmetsizce geliştirin."
-"title": "Aspose.Imaging Java&#58; Bitmap Görüntülerde Yaylar Nasıl Çizilir (Tam Kılavuz)"
+"title": "Aspose.Imaging Java: Bitmap Görüntülerde Yaylar Nasıl Çizilir (Tam Kılavuz)"
 "url": "/tr/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

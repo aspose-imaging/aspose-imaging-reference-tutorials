@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách lưu hình ảnh bằng Aspose.Imaging Java, triển khai xử lý gián đoạn mạnh mẽ cho các hoạt động liền mạch. Lý tưởng cho các nhà phát triển đang tìm kiếm các giải pháp xử lý hình ảnh hiệu quả."
-"title": "Aspose.Imaging Java&#58; Lưu hình ảnh với Xử lý ngắt"
+"title": "Aspose.Imaging Java: Lưu hình ảnh với Xử lý ngắt"
 "url": "/vi/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

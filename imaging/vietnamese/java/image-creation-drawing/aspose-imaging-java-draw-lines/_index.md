@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách vẽ đường trong hình ảnh bằng Aspose.Imaging for Java. Hướng dẫn này bao gồm các tùy chọn bitmap, khởi tạo đồ họa và lưu hình ảnh đã chỉnh sửa một cách hiệu quả."
-"title": "Làm chủ việc vẽ đường thẳng trong Java với Aspose.Imaging&#58; Hướng dẫn từng bước"
+"title": "Làm chủ việc vẽ đường thẳng trong Java với Aspose.Imaging: Hướng dẫn từng bước"
 "url": "/vi/java/image-creation-drawing/aspose-imaging-java-draw-lines/"
 "weight": 1
 ---

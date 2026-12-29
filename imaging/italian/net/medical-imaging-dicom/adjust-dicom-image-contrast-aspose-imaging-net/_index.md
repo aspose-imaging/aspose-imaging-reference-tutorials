@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come regolare il contrasto delle immagini DICOM utilizzando Aspose.Imaging per .NET. Questa guida passo passo illustra come caricare, modificare e salvare immagini mediche con maggiore nitidezza."
-"title": "Come regolare il contrasto delle immagini DICOM utilizzando Aspose.Imaging per .NET&#58; una guida passo passo"
+"title": "Come regolare il contrasto delle immagini DICOM utilizzando Aspose.Imaging per .NET: una guida passo passo"
 "url": "/it/net/medical-imaging-dicom/adjust-dicom-image-contrast-aspose-imaging-net/"
 "weight": 1
 ---

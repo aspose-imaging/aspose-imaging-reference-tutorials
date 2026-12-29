@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe je bogen op afbeeldingen tekent met Aspose.Imaging voor .NET. Deze handleiding biedt stapsgewijze instructies en codevoorbeelden."
-"title": "Bogen tekenen in .NET met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Bogen tekenen in .NET met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/net/image-creation-drawing/drawing-arcs-aspose-imaging-net/"
 "weight": 1
 ---

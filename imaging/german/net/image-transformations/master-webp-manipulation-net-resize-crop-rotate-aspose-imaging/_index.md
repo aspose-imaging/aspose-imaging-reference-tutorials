@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Erfahren Sie, wie Sie WebP-Bilder mit Aspose.Imaging für .NET effizient skalieren, zuschneiden und drehen. Verbessern Sie noch heute die Bildverarbeitungsfunktionen Ihrer App!"
-"title": "WebP-Bildbearbeitung in .NET meistern&#58; Größe ändern, zuschneiden und drehen mit Aspose.Imaging"
+"title": "WebP-Bildbearbeitung in .NET meistern: Größe ändern, zuschneiden und drehen mit Aspose.Imaging"
 "url": "/de/net/image-transformations/master-webp-manipulation-net-resize-crop-rotate-aspose-imaging/"
 "weight": 1
 ---

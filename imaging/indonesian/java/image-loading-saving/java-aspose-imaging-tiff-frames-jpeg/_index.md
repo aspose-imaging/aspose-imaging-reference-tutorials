@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara mengonversi gambar TIFF multi-frame ke JPEG secara efisien menggunakan Java dan Aspose.Imaging. Panduan ini mencakup penyiapan, iterasi frame, pengaturan resolusi, dan penyimpanan gambar."
-"title": "Panduan Java&#58; Mengonversi Bingkai TIFF ke JPEG dengan Aspose.Imaging"
+"title": "Panduan Java: Mengonversi Bingkai TIFF ke JPEG dengan Aspose.Imaging"
 "url": "/id/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

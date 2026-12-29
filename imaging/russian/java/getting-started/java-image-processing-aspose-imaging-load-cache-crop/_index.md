@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Изучите обработку изображений в Java с помощью Aspose.Imaging. В этом руководстве рассматривается загрузка изображений в объекты RasterImage, оптимизация производительности с помощью кэширования и эффективная обрезка разделов."
-"title": "Обработка изображений Java с помощью Aspose.Imaging&#58; загрузка, кэширование и обрезка"
+"title": "Обработка изображений Java с помощью Aspose.Imaging: загрузка, кэширование и обрезка"
 "url": "/ru/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

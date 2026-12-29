@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके DICOM छवियों को लोड करना, बढ़ाना और सहेजना सीखें। उन्नत गामा समायोजन और प्रारूप रूपांतरणों के साथ अपने मेडिकल इमेजिंग प्रोजेक्ट को बढ़ावा दें।"
-"title": "Aspose.Imaging Java&#58; मास्टर DICOM इमेज प्रोसेसिंग और संवर्द्धन"
+"title": "Aspose.Imaging Java: मास्टर DICOM इमेज प्रोसेसिंग और संवर्द्धन"
 "url": "/hi/java/medical-imaging-dicom/aspose-imaging-java-load-enhance-dicom-images/"
 "weight": 1
 ---

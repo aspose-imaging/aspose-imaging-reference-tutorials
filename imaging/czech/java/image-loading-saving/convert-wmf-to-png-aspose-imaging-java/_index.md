@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak bez problémů převést obrázky WMF do formátu PNG pomocí nástroje Aspose.Imaging pro Javu. V tomto podrobném průvodci se seznámíte se změnou velikosti obrázků, údržbou poměru stran a dalšími funkcemi."
-"title": "Převod WMF do PNG pomocí Aspose.Imaging v Javě&#58; Komplexní průvodce"
+"title": "Převod WMF do PNG pomocí Aspose.Imaging v Javě: Komplexní průvodce"
 "url": "/cs/java/image-loading-saving/convert-wmf-to-png-aspose-imaging-java/"
 "weight": 1
 ---

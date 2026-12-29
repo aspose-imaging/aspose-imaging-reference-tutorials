@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET을 사용하여 계량형 라이선스를 구현하는 방법을 알아보세요. 이 가이드에서는 API 사용을 효과적으로 최적화하기 위한 설정, 구성 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Imaging for .NET에서 계량형 라이선스 구현하기&#58; 종합 가이드"
+"title": "Aspose.Imaging for .NET에서 계량형 라이선스 구현하기: 종합 가이드"
 "url": "/ko/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

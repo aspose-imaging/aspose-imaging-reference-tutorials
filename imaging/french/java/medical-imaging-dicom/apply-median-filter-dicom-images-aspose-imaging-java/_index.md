@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à appliquer un filtre médian aux images DICOM avec Aspose.Imaging pour Java. Vous améliorerez ainsi la qualité de l'image en réduisant le bruit tout en préservant les contours. Idéal pour les applications d'imagerie médicale."
-"title": "Améliorer les images DICOM avec Aspose.Imaging Java &#58; tutoriel sur le filtre médian"
+"title": "Améliorer les images DICOM avec Aspose.Imaging Java: tutoriel sur le filtre médian"
 "url": "/fr/java/medical-imaging-dicom/apply-median-filter-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

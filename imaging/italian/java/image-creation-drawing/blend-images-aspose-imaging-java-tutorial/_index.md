@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Padroneggia la fusione di immagini con Aspose.Imaging per Java. Scopri come sovrapporre le immagini con trasparenza alfa con questo tutorial completo."
-"title": "Come fondere le immagini usando Aspose.Imaging per Java&#58; una guida passo passo"
+"title": "Come fondere le immagini usando Aspose.Imaging per Java: una guida passo passo"
 "url": "/it/java/image-creation-drawing/blend-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a processar imagens em Java usando Aspose.Imaging. Este guia aborda carregamento, identificação de formatos, configuração de opções de rasterização e renderização de texto."
-"title": "Tutorial Java Aspose.Imaging&#58; Domine o processamento de imagens e a identificação de formatos"
+"title": "Tutorial Java Aspose.Imaging: Domine o processamento de imagens e a identificação de formatos"
 "url": "/pt/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

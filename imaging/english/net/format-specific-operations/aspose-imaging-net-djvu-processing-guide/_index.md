@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Imaging .NET for DjVu Image Processing&#58; A Comprehensive Guide"
+title: "Master Aspose.Imaging .NET for DjVu Image Processing: A Comprehensive Guide"
 description: "Learn how to use Aspose.Imaging with .NET for efficient DjVu image processing. This guide covers loading, inspecting, and exporting DjVu images in C#."
 date: "2025-06-03"
 weight: 1

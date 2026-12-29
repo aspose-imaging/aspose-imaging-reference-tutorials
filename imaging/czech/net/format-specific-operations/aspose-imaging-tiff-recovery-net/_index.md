@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak obnovit poškozené soubory TIFF pomocí Aspose.Imaging pro .NET. Tato příručka zahrnuje nastavení, konfiguraci a praktické příklady v jazyce C#."
-"title": "Aspose.Imaging pro .NET&#58; Obnova poškozených souborů TIFF v C#"
+"title": "Aspose.Imaging pro .NET: Obnova poškozených souborů TIFF v C#"
 "url": "/cs/net/format-specific-operations/aspose-imaging-tiff-recovery-net/"
 "weight": 1
 ---

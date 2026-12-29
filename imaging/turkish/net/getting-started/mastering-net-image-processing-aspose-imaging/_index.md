@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak görüntüleri nasıl yükleyeceğinizi ve meta verileri nasıl alacağınızı öğrenin. Bu kılavuz kurulum, yükleme ve değişiklik tarihi alma işlemlerini kapsar."
-"title": "Aspose.Imaging ile .NET'te Görüntü İşlemede Ustalaşın&#58; Görüntüleri Yükleyin ve Meta Verileri Alın"
+"title": "Aspose.Imaging ile .NET'te Görüntü İşlemede Ustalaşın: Görüntüleri Yükleyin ve Meta Verileri Alın"
 "url": "/tr/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

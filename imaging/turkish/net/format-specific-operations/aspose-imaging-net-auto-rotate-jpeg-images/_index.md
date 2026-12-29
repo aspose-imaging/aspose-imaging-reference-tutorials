@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "EXIF meta verilerinden yararlanarak Aspose.Imaging for .NET ile JPEG görüntülerini otomatik olarak döndürmeyi öğrenin. İş akışınızı kolaylaştırın ve tutarlı görüntü yönlendirmesini zahmetsizce sağlayın."
-"title": "Aspose.Imaging .NET&#58;i Kullanarak JPEG Görüntülerini Otomatik Olarak Döndürme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Imaging .NET:i Kullanarak JPEG Görüntülerini Otomatik Olarak Döndürme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/format-specific-operations/aspose-imaging-net-auto-rotate-jpeg-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách cắt ảnh Windows Metafile (WMF) hiệu quả bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm tải, cắt và lưu ảnh WMF với các ví dụ mã chi tiết."
-"title": "Cách cắt ảnh WMF bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách cắt ảnh WMF bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-transformations/crop-wmf-images-aspose-imaging-net/"
 "weight": 1
 ---

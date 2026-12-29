@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging Java를 사용하여 히스토그램을 정규화하여 이미지 품질을 개선하는 방법을 알아보세요. 이미지의 대비와 밝기를 효과적으로 향상시켜 보세요."
-"title": "Aspose.Imaging Java&#58; 히스토그램 정규화를 통한 이미지 향상"
+"title": "Aspose.Imaging Java: 히스토그램 정규화를 통한 이미지 향상"
 "url": "/ko/java/image-filtering-effects/aspose-imaging-java-image-enhancement-histogram-normalization/"
 "weight": 1
 ---

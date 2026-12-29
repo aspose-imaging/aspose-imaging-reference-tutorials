@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "शक्तिशाली Aspose.Imaging लाइब्रेरी का उपयोग करके जावा में आकृतियाँ बनाना और उनमें हेरफेर करना सीखें। यह मार्गदर्शिका बिटमैप कॉन्फ़िगरेशन, ग्राफ़िक आरंभीकरण और आकृति आरेखण तकनीकों को कवर करती है।"
-"title": "जावा इमेज मैनिपुलेशन&#58; Aspose.Imaging के साथ आकृतियाँ बनाना"
+"title": "जावा इमेज मैनिपुलेशन: Aspose.Imaging के साथ आकृतियाँ बनाना"
 "url": "/hi/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

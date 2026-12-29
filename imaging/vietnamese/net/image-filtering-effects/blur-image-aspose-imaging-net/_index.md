@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách áp dụng hiệu ứng làm mờ Gaussian cho hình ảnh bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách làm mờ hình ảnh bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách làm mờ hình ảnh bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-filtering-effects/blur-image-aspose-imaging-net/"
 "weight": 1
 ---

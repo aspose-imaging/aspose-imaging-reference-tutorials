@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat, menyimpan dengan kompresi RLE4, dan menghapus gambar BMP secara efisien menggunakan Aspose.Imaging untuk .NET. Sederhanakan tugas pemrosesan gambar Anda dengan panduan terperinci kami."
-"title": "Menguasai Manipulasi Gambar di .NET&#58; Menggunakan Aspose.Imaging untuk File BMP"
+"title": "Menguasai Manipulasi Gambar di .NET: Menggunakan Aspose.Imaging untuk File BMP"
 "url": "/id/net/image-transformations/master-image-manipulation-dotnet-aspose-imaging/"
 "weight": 1
 ---

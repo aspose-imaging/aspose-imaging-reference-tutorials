@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi gambar TIFF multihalaman menjadi file PNG animasi (APNG) menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup penginstalan, contoh kode, dan kiat performa."
-"title": "Membuat PNG Animasi dari File TIFF Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat PNG Animasi dari File TIFF Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/animation-multi-frame-images/create-animated-png-from-tiff-aspose-imaging-net/"
 "weight": 1
 ---

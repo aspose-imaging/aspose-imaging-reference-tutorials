@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Maîtrisez la création d'images BMP en Java avec Aspose.Imaging. Ce guide couvre la gestion des fichiers temporaires, la gestion des flux et la configuration des images pour un traitement efficace."
-"title": "Créer des images BMP en Java avec Aspose.Imaging &#58; guide étape par étape"
+"title": "Créer des images BMP en Java avec Aspose.Imaging: guide étape par étape"
 "url": "/fr/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/"
 "weight": 1
 ---

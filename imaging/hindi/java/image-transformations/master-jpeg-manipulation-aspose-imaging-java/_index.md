@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके JPEG इमेज बनाना, उनमें बदलाव करना और उन्हें सहेजना सीखें। इस विस्तृत ट्यूटोरियल में EXIF डेटा संपादन और थंबनेल जोड़ना सीखें।"
-"title": "Aspose.Imaging for Java के साथ JPEG में हेरफेर कैसे करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Imaging for Java के साथ JPEG में हेरफेर कैसे करें: एक संपूर्ण गाइड"
 "url": "/hi/java/image-transformations/master-jpeg-manipulation-aspose-imaging-java/"
 "weight": 1
 ---

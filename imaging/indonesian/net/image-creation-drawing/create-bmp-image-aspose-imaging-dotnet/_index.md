@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara membuat dan mengelola file BMP dalam proyek .NET Anda menggunakan pustaka Aspose.Imaging. Panduan ini mencakup penyiapan, penyesuaian, dan aplikasi praktis."
-"title": "Membuat Gambar BMP di .NET Menggunakan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Membuat Gambar BMP di .NET Menggunakan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/image-creation-drawing/create-bmp-image-aspose-imaging-dotnet/"
 "weight": 1
 ---

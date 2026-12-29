@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tạo và thao tác đồ họa Windows Metafile (WMF) bằng Aspose.Imaging cho .NET. Nâng cao ứng dụng của bạn bằng hình ảnh, hình dạng và văn bản dựa trên vector."
-"title": "Làm chủ đồ họa WMF với Aspose.Imaging cho .NET&#58; Tạo và vẽ hình ảnh vector"
+"title": "Làm chủ đồ họa WMF với Aspose.Imaging cho .NET: Tạo và vẽ hình ảnh vector"
 "url": "/vi/net/image-creation-drawing/aspose-imaging-dotnet-create-draw-wmf-graphics/"
 "weight": 1
 ---

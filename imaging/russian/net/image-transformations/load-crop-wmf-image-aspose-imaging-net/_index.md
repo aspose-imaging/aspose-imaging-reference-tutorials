@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно загружать, обрезать и конвертировать изображения WMF с помощью Aspose.Imaging для .NET. Следуйте этому пошаговому руководству для бесшовной обработки изображений."
-"title": "Загрузка и обрезка изображений WMF с помощью Aspose.Imaging для .NET&#58; Полное руководство"
+"title": "Загрузка и обрезка изображений WMF с помощью Aspose.Imaging для .NET: Полное руководство"
 "url": "/ru/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

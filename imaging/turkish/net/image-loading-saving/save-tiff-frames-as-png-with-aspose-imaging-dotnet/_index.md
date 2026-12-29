@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak çok çerçeveli TIFF görüntülerini tek tek PNG dosyaları olarak nasıl verimli bir şekilde kaydedeceğinizi öğrenin. Bu kılavuz kurulumdan uygulamaya kadar her şeyi kapsar."
-"title": ".NET'te Aspose.Imaging Kullanarak TIFF Çerçevelerini PNG Olarak Kaydetme&#58; Adım Adım Kılavuz"
+"title": ".NET'te Aspose.Imaging Kullanarak TIFF Çerçevelerini PNG Olarak Kaydetme: Adım Adım Kılavuz"
 "url": "/tr/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

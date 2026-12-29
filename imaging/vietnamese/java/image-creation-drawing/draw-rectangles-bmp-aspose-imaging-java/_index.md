@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách vẽ hình chữ nhật trong tệp BMP bằng Aspose.Imaging for Java. Hướng dẫn này bao gồm cấu hình, kỹ thuật vẽ và ứng dụng thực tế cho nhà phát triển."
-"title": "Vẽ hình chữ nhật trong BMP bằng Aspose.Imaging cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Vẽ hình chữ nhật trong BMP bằng Aspose.Imaging cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

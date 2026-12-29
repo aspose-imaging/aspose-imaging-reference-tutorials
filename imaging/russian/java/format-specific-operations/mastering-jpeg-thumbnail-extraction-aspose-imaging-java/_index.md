@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как извлекать и сохранять эскизы JPEG с помощью Aspose.Imaging для Java. Это пошаговое руководство охватывает загрузку изображений, доступ к данным EXIF и эффективное сохранение файлов BMP."
-"title": "Извлечение миниатюр JPEG с помощью Aspose.Imaging для Java&#58; пошаговое руководство"
+"title": "Извлечение миниатюр JPEG с помощью Aspose.Imaging для Java: пошаговое руководство"
 "url": "/ru/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/"
 "weight": 1
 ---

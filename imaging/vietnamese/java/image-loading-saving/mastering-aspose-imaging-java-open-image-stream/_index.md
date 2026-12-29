@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách mở và xử lý hình ảnh hiệu quả bằng luồng trong Java với Aspose.Imaging. Tối ưu hóa hiệu suất ứng dụng của bạn bằng cách loại bỏ lưu trữ tệp trung gian."
-"title": "Xử lý hình ảnh Java&#58; Mở hình ảnh bằng Aspose.Imaging Stream"
+"title": "Xử lý hình ảnh Java: Mở hình ảnh bằng Aspose.Imaging Stream"
 "url": "/vi/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

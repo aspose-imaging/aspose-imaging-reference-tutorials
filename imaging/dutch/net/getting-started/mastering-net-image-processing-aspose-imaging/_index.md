@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u afbeeldingen laadt en metadata ophaalt met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, het laden en het ophalen van wijzigingsdata."
-"title": "Beheers beeldverwerking in .NET met Aspose.Imaging&#58; afbeeldingen laden en metagegevens ophalen"
+"title": "Beheers beeldverwerking in .NET met Aspose.Imaging: afbeeldingen laden en metagegevens ophalen"
 "url": "/nl/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

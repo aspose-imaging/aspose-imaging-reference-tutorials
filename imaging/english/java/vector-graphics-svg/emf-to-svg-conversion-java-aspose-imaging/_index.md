@@ -1,5 +1,5 @@
 ---
-title: "Java EMF to SVG Conversion with Aspose.Imaging&#58; A Complete Guide"
+title: "Java EMF to SVG Conversion with Aspose.Imaging: A Complete Guide"
 description: "Learn how to convert Enhanced Metafile (EMF) to Scalable Vector Graphics (SVG) using Aspose.Imaging for Java. This guide covers setup, configuration, and conversion steps."
 date: "2025-06-04"
 weight: 1

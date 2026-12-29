@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Μάθετε πώς να βελτιώνετε την ποιότητα εικόνας χρησιμοποιώντας το Aspose.Imaging Java ομαλοποιώντας τα ιστογράμματα. Ενισχύστε αποτελεσματικά την αντίθεση και τη φωτεινότητα στις εικόνες σας."
-"title": "Aspose.Imaging Java&#58; Βελτίωση εικόνων με κανονικοποίηση ιστογράμματος"
+"title": "Aspose.Imaging Java: Βελτίωση εικόνων με κανονικοποίηση ιστογράμματος"
 "url": "/el/java/image-filtering-effects/aspose-imaging-java-image-enhancement-histogram-normalization/"
 "weight": 1
 ---

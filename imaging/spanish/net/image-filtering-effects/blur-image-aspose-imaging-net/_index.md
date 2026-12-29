@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a aplicar efectos de desenfoque gaussiano a imágenes con Aspose.Imaging para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo desenfocar una imagen con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Cómo desenfocar una imagen con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/image-filtering-effects/blur-image-aspose-imaging-net/"
 "weight": 1
 ---

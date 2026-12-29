@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging 在 Java 中處理複雜的向量多頁圖像。精確控制每頁的光柵化，實現高品質的影像處理。"
-"title": "Java 中的 Aspose.Imaging 母版頁光柵化&#58;向量圖形指南"
+"title": "Java 中的 Aspose.Imaging 母版頁光柵化:向量圖形指南"
 "url": "/zh-hant/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/"
 "weight": 1
 ---

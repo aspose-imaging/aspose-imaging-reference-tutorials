@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "डिजिटल स्वास्थ्य सेवा में बेहतर डेटा प्रबंधन सुनिश्चित करने के लिए, Aspose.Imaging for Java का उपयोग करके DICOM फ़ाइलों में कस्टम XMP मेटाडेटा को कुशलतापूर्वक जोड़ने और प्रबंधित करने का तरीका जानें।"
-"title": "Java के साथ DICOM छवियों को बेहतर बनाएं&#58; Aspose.Imaging का उपयोग करके XMP मेटाडेटा जोड़ें"
+"title": "Java के साथ DICOM छवियों को बेहतर बनाएं: Aspose.Imaging का उपयोग करके XMP मेटाडेटा जोड़ें"
 "url": "/hi/java/medical-imaging-dicom/java-dicom-xmp-metadata-aspose-imaging/"
 "weight": 1
 ---

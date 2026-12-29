@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak efektywnie łączyć wiele obrazów TIFF za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje bezproblemowe ładowanie, przetwarzanie i zapisywanie plików TIFF."
-"title": "Efektywne łączenie obrazów TIFF za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Efektywne łączenie obrazów TIFF za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/format-specific-operations/efficient-tiff-image-concatenation-aspose-imaging-net/"
 "weight": 1
 ---

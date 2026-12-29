@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come convertire senza problemi i file EMF in PDF utilizzando Aspose.Imaging per .NET. Questa guida fornisce passaggi chiari e applicazioni pratiche."
-"title": "Convertire EMF in PDF in .NET&#58; una guida passo passo con Aspose.Imaging"
+"title": "Convertire EMF in PDF in .NET: una guida passo passo con Aspose.Imaging"
 "url": "/it/net/format-conversion-export/convert-emf-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

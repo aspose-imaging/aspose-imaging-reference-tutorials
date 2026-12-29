@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách đồng bộ hóa quyền truy cập MemoryStream trong .NET bằng Aspose.Imaging. Nâng cao hiệu suất và tính an toàn của luồng với hướng dẫn từng bước này."
-"title": "Đồng bộ hóa MemoryStream trong .NET với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Đồng bộ hóa MemoryStream trong .NET với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/memory-management-performance/synchronize-memory-stream-net-aspose-imaging/"
 "weight": 1
 ---

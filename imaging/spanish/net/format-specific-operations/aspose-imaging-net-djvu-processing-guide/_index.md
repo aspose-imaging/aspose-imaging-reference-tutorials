@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a usar Aspose.Imaging con .NET para un procesamiento eficiente de imágenes DjVu. Esta guía explica cómo cargar, inspeccionar y exportar imágenes DjVu en C#."
-"title": "Domine Aspose.Imaging .NET para el procesamiento de imágenes DjVu&#58; una guía completa"
+"title": "Domine Aspose.Imaging .NET para el procesamiento de imágenes DjVu: una guía completa"
 "url": "/es/net/format-specific-operations/aspose-imaging-net-djvu-processing-guide/"
 "weight": 1
 ---

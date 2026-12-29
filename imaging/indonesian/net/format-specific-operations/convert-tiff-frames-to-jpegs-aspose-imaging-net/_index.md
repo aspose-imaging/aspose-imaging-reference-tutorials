@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi frame TIFF ke JPEG secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pemuatan, pengulangan, dan penyimpanan dengan pengaturan yang dioptimalkan."
-"title": "Mengonversi Bingkai TIFF ke JPEG Menggunakan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Mengonversi Bingkai TIFF ke JPEG Menggunakan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/convert-tiff-frames-to-jpegs-aspose-imaging-net/"
 "weight": 1
 ---

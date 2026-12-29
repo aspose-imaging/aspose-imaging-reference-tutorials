@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da noktalı ve sürekli ana hatlara sahip elips çiziminde ustalaşın. Bu kılavuz, geliştiriciler için kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Imaging&#58; Noktalı ve Sürekli Ana Hatlar Kullanarak Java'da Elips Nasıl Çizilir"
+"title": "Aspose.Imaging: Noktalı ve Sürekli Ana Hatlar Kullanarak Java'da Elips Nasıl Çizilir"
 "url": "/tr/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

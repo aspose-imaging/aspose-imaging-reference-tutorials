@@ -1,5 +1,5 @@
 ---
-title: "Java Image Manipulation with Aspose.Imaging&#58; A Complete Guide for Developers"
+title: "Java Image Manipulation with Aspose.Imaging: A Complete Guide for Developers"
 description: "Learn how to master image manipulation in Java using Aspose.Imaging. This guide covers loading images, creating graphics, and measuring text sizes."
 date: "2025-06-04"
 weight: 1

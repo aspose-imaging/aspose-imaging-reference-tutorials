@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe je ellipsen op afbeeldingen tekent met Aspose.Imaging voor .NET. Deze stapsgewijze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "Ellipsen tekenen op afbeeldingen met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Ellipsen tekenen op afbeeldingen met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-creation-drawing/draw-ellipses-aspose-imaging-net/"
 "weight": 1
 ---

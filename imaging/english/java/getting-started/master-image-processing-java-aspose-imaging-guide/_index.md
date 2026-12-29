@@ -1,5 +1,5 @@
 ---
-title: "Master Image Processing in Java with Aspose.Imaging&#58; A Developer's Guide"
+title: "Master Image Processing in Java with Aspose.Imaging: A Developer's Guide"
 description: "Learn to automate image processing tasks in Java using Aspose.Imaging. Discover techniques for loading, saving, and applying advanced features like the Magic Wand tool and feathering effects."
 date: "2025-06-04"
 weight: 1

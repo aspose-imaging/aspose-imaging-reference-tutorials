@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menguasai pemrosesan gambar dalam .NET menggunakan Aspose.Imaging. Panduan ini mencakup pemuatan, pemotongan, dan penyimpanan gambar secara efisien."
-"title": "Menguasai Pemrosesan Gambar dalam .NET dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Menguasai Pemrosesan Gambar dalam .NET dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/getting-started/mastering-image-processing-net-aspose-imaging/"
 "weight": 1
 ---

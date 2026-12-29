@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a recortar imágenes de metarchivo de Windows (WMF) de forma eficiente con Aspose.Imaging para .NET. Esta guía explica cómo cargar, recortar y guardar imágenes WMF con ejemplos de código detallados."
-"title": "Cómo recortar imágenes WMF con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Cómo recortar imágenes WMF con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/image-transformations/crop-wmf-images-aspose-imaging-net/"
 "weight": 1
 ---

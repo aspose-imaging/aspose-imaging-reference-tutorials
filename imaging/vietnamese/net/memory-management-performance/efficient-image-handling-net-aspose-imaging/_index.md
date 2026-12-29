@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách xử lý hình ảnh hiệu quả trong các ứng dụng .NET với Aspose.Imaging, cải thiện hiệu suất và khả năng tương thích. Khám phá các phương pháp hay nhất và ví dụ thực tế."
-"title": "Xử lý hình ảnh hiệu quả trong .NET bằng Aspose.Imaging&#58; Hướng dẫn toàn diện để nâng cao hiệu suất"
+"title": "Xử lý hình ảnh hiệu quả trong .NET bằng Aspose.Imaging: Hướng dẫn toàn diện để nâng cao hiệu suất"
 "url": "/vi/net/memory-management-performance/efficient-image-handling-net-aspose-imaging/"
 "weight": 1
 ---

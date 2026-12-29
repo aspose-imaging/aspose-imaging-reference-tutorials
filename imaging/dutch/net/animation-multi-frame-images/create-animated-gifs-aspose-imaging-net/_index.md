@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe je geanimeerde GIF's maakt met Aspose.Imaging voor .NET, ideaal voor web- en desktopapplicaties. Verbeter je vaardigheden in beeldverwerking met deze gedetailleerde handleiding."
-"title": "Maak geanimeerde GIF's met Aspose.Imaging .NET&#58; een uitgebreide handleiding"
+"title": "Maak geanimeerde GIF's met Aspose.Imaging .NET: een uitgebreide handleiding"
 "url": "/nl/net/animation-multi-frame-images/create-animated-gifs-aspose-imaging-net/"
 "weight": 1
 ---

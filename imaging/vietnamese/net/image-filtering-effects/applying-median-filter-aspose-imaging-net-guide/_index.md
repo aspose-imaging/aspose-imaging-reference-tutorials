@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách giảm nhiễu hình ảnh và tăng cường độ rõ nét bằng bộ lọc trung vị trong Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách áp dụng bộ lọc trung vị bằng Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách áp dụng bộ lọc trung vị bằng Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

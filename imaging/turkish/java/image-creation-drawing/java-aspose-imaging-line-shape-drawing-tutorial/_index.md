@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da çizgiler ve şekiller çizmeyi öğrenin. Bu eğitim, kurulum, çizim teknikleri ve grafikleri PDF olarak dışa aktarmayı kapsar."
-"title": "Java ile Aspose.Imaging Çizgi ve Şekil Çizimi&#58; Eksiksiz Bir Eğitim"
+"title": "Java ile Aspose.Imaging Çizgi ve Şekil Çizimi: Eksiksiz Bir Eğitim"
 "url": "/tr/java/image-creation-drawing/java-aspose-imaging-line-shape-drawing-tutorial/"
 "weight": 1
 ---

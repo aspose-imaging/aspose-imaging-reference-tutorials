@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Lär dig hur du bäddar in miniatyrbilder i EXIF-data för JPEG-filer med Aspose.Imaging för .NET. Förbättra hanteringen av bildmetadata med den här omfattande guiden."
-"title": "Lägg till miniatyrbild till EXIF i JPEG med hjälp av Aspose.Imaging .NET &#5; En steg-för-steg-guide"
+"title": "Lägg till miniatyrbild till EXIF i JPEG med hjälp av Aspose.Imaging .NET: En steg-för-steg-guide"
 "url": "/sv/net/metadata-exif-operations/aspose-imaging-net-add-thumbnail-exif-jpeg/"
 "weight": 1
 ---

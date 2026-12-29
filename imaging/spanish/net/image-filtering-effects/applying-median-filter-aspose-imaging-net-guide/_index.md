@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a reducir el ruido de la imagen y a mejorar la claridad con el filtro de mediana de Aspose.Imaging para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo aplicar un filtro de mediana con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Cómo aplicar un filtro de mediana con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u de helderheid van afbeeldingen kunt aanpassen met Aspose.Imaging voor .NET. Deze handleiding behandelt het laden, bewerken en opslaan van afbeeldingen, ideaal voor het verbeteren van uw .NET-applicaties."
-"title": "Pas de helderheid van een afbeelding aan met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Pas de helderheid van een afbeelding aan met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/color-brightness-adjustments/adjust-image-brightness-aspose-imaging-net/"
 "weight": 1
 ---

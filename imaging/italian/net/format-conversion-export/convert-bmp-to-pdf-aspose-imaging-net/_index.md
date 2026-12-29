@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come convertire le immagini BMP in PDF con Aspose.Imaging per .NET. Questa guida illustra la configurazione, i passaggi di conversione e i suggerimenti per l'ottimizzazione."
-"title": "Convertire BMP in PDF utilizzando Aspose.Imaging .NET&#58; una guida passo passo"
+"title": "Convertire BMP in PDF utilizzando Aspose.Imaging .NET: una guida passo passo"
 "url": "/it/net/format-conversion-export/convert-bmp-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

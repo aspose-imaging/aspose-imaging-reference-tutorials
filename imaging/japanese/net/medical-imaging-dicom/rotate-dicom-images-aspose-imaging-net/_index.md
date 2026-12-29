@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging .NET を使って DICOM 画像の回転操作をマスターしましょう。このガイドでは、ステップバイステップの説明と実践的な応用例を紹介します。"
-"title": "Aspose.Imaging .NET を使用した DICOM 画像の回転&#58; 開発者向け総合ガイド"
+"title": "Aspose.Imaging .NET を使用した DICOM 画像の回転: 開発者向け総合ガイド"
 "url": "/ja/net/medical-imaging-dicom/rotate-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

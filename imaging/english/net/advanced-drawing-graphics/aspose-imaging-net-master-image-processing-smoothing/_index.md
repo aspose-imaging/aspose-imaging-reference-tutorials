@@ -1,5 +1,5 @@
 ---
-title: "Master Image Processing in .NET&#58; Aspose.Imaging Tutorial for Loading and Smoothing Images"
+title: "Master Image Processing in .NET: Aspose.Imaging Tutorial for Loading and Smoothing Images"
 description: "Learn how to efficiently load various image formats and apply smoothing techniques using Aspose.Imaging for .NET. Enhance your graphics workflow with our comprehensive guide."
 date: "2025-06-03"
 weight: 1

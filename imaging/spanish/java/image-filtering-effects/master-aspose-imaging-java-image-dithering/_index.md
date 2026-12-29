@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a usar Aspose.Imaging para Java para aplicar tramado Floyd Steinberg a imágenes y configurar rutas de archivo dinámicamente. Mejore sus habilidades de procesamiento de imágenes hoy mismo."
-"title": "Aspose.Imaging Java&#58; tramado de imágenes maestras y rutas configurables"
+"title": "Aspose.Imaging Java: tramado de imágenes maestras y rutas configurables"
 "url": "/es/java/image-filtering-effects/master-aspose-imaging-java-image-dithering/"
 "weight": 1
 ---

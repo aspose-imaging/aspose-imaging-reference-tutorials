@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak vytvářet a ukládat grafiku s rozšířenými metasoubory (EMF) s textem pomocí Aspose.Imaging pro .NET. Tato příručka se zabývá nastavením, kreslením textu a ukládáním vektorové grafiky."
-"title": "Aspose.Imaging pro .NET&#58; Jak vytvořit a uložit grafiku EMF s textem"
+"title": "Aspose.Imaging pro .NET: Jak vytvořit a uložit grafiku EMF s textem"
 "url": "/cs/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Draw Rectangles in BMP with Aspose.Imaging for Java&#58; A Complete Guide"
+title: "Draw Rectangles in BMP with Aspose.Imaging for Java: A Complete Guide"
 description: "Learn how to draw rectangles in BMP files using Aspose.Imaging for Java. This tutorial covers configuration, drawing techniques, and practical applications for developers."
 date: "2025-06-04"
 weight: 1

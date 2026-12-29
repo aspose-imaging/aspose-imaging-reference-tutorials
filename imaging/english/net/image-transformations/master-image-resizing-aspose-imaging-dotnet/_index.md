@@ -1,5 +1,5 @@
 ---
-title: "Master Image Resizing in .NET with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Master Image Resizing in .NET with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn to resize images efficiently using Aspose.Imaging for .NET. This guide covers Lanczos resampling, ensuring high-quality results."
 date: "2025-06-03"
 weight: 1

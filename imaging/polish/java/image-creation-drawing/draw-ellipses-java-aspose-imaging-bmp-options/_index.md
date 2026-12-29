@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak rysować elipsy na obrazach bitmapowych za pomocą Aspose.Imaging for Java. Odkryj, jak skonfigurować opcje BMP, aby uzyskać optymalną jakość i usprawnić zadania związane z manipulacją obrazami."
-"title": "Rysowanie elips w Javie z Aspose.Imaging&#58; Przewodnik po opcjach BMP"
+"title": "Rysowanie elips w Javie z Aspose.Imaging: Przewodnik po opcjach BMP"
 "url": "/pl/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging 在 Java 中使用固定閾值執行影像二值化。立即簡化您的 OCR 和資料擷取項目。"
-"title": "使用 Aspose.Imaging&#58; 固定閾值教學進行 Java 影像二值化"
+"title": "使用 Aspose.Imaging: 固定閾值教學進行 Java 影像二值化"
 "url": "/zh-hant/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

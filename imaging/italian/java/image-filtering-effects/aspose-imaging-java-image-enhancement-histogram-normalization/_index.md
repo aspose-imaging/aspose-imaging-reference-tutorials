@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come migliorare la qualità delle immagini usando Aspose.Imaging Java normalizzando gli istogrammi. Aumenta efficacemente il contrasto e la luminosità delle tue immagini."
-"title": "Aspose.Imaging Java&#58; Migliora le immagini con la normalizzazione dell'istogramma"
+"title": "Aspose.Imaging Java: Migliora le immagini con la normalizzazione dell'istogramma"
 "url": "/it/java/image-filtering-effects/aspose-imaging-java-image-enhancement-histogram-normalization/"
 "weight": 1
 ---

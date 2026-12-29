@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการโหลด ครอบตัด และแปลงภาพ WMF อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อการประมวลผลภาพอย่างราบรื่น"
-"title": "โหลดและครอบตัดรูปภาพ WMF โดยใช้ Aspose.Imaging สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "โหลดและครอบตัดรูปภาพ WMF โดยใช้ Aspose.Imaging สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

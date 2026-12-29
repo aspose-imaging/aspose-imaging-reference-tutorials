@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come caricare e salvare in modo efficiente le immagini in formato PNG utilizzando Aspose.Imaging per .NET. Questa guida illustra le tecniche di caricamento, manipolazione e salvataggio."
-"title": "Padroneggia la gestione delle immagini in .NET con Aspose.Imaging&#58; carica e salva facilmente le immagini PNG"
+"title": "Padroneggia la gestione delle immagini in .NET con Aspose.Imaging: carica e salva facilmente le immagini PNG"
 "url": "/it/net/image-loading-saving/mastering-image-handling-dotnet-aspose-imaging/"
 "weight": 1
 ---

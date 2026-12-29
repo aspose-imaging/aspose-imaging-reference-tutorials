@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a extraer y guardar miniaturas JPEG con Aspose.Imaging para Java. Esta guía paso a paso explica cómo cargar imágenes, acceder a datos EXIF y guardar archivos BMP de forma eficiente."
-"title": "Extraer miniaturas JPEG con Aspose.Imaging para Java&#58; guía paso a paso"
+"title": "Extraer miniaturas JPEG con Aspose.Imaging para Java: guía paso a paso"
 "url": "/es/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/"
 "weight": 1
 ---

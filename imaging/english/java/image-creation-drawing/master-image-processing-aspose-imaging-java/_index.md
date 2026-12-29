@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Load and Binarize PNG Images for Developers"
+title: "Aspose.Imaging Java: Load and Binarize PNG Images for Developers"
 description: "Master image processing in Java with Aspose.Imaging. Learn how to load, binarize, and save PNG images efficiently. Perfect for developers enhancing applications."
 date: "2025-06-04"
 weight: 1

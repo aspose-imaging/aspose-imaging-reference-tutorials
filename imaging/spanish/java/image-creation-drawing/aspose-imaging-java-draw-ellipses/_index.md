@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Domine el dibujo de elipses con contornos punteados y continuos en Java con Aspose.Imaging. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas para desarrolladores."
-"title": "Cómo dibujar elipses en Java con Aspose.Imaging&#58; contornos punteados y continuos"
+"title": "Cómo dibujar elipses en Java con Aspose.Imaging: contornos punteados y continuos"
 "url": "/es/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

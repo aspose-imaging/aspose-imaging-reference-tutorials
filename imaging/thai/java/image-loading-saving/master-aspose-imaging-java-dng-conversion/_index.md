@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีการโหลด แปลง และจัดการรูปภาพ DNG โดยใช้ Aspose.Imaging สำหรับ Java พัฒนาทักษะของคุณด้วยคู่มือที่ครอบคลุมเกี่ยวกับการประมวลผลรูปภาพคุณภาพสูงนี้"
-"title": "Aspose.Imaging สำหรับ Java&#58; Master DNG Conversion และการประมวลผลในโครงการของคุณ"
+"title": "Aspose.Imaging สำหรับ Java: Master DNG Conversion และการประมวลผลในโครงการของคุณ"
 "url": "/th/java/image-loading-saving/master-aspose-imaging-java-dng-conversion/"
 "weight": 1
 ---

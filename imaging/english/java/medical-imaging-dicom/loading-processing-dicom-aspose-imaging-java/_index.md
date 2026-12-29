@@ -1,5 +1,5 @@
 ---
-title: "Master DICOM Processing in Java with Aspose.Imaging&#58; Load, Binarize and Save BMP"
+title: "Master DICOM Processing in Java with Aspose.Imaging: Load, Binarize and Save BMP"
 description: "Learn how to efficiently load, binarize using Otsu's method, and save DICOM images as BMP files with Aspose.Imaging for Java. Streamline your medical imaging tasks today!"
 date: "2025-06-04"
 weight: 1

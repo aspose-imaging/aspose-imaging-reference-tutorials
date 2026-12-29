@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du använder Aspose.Imaging för Java för att ladda bilder och extrahera datummetadata effektivt. Perfekt för utvecklare som söker robusta lösningar för bildhantering."
-"title": "Aspose.Imaging Java&#50; Läs in bilder och extrahera datummetadataguide"
+"title": "Aspose.Imaging Java: Läs in bilder och extrahera datummetadataguide"
 "url": "/sv/java/metadata-exif-operations/master-aspose-imaging-java-load-images-date-info/"
 "weight": 1
 ---

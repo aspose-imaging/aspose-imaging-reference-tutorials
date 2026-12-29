@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come correggere l'inclinazione delle immagini utilizzando Aspose.Imaging per Java. Questa guida fornisce un approccio passo passo alla correzione programmatica delle immagini distorte, migliorando la presentazione dei documenti."
-"title": "Deskew delle immagini in Java con Aspose.Imaging&#58; una guida passo passo"
+"title": "Deskew delle immagini in Java con Aspose.Imaging: una guida passo passo"
 "url": "/it/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

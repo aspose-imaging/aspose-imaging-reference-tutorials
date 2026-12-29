@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come convertire i file SVG nel formato compresso SVGZ utilizzando Aspose.Imaging per .NET, migliorando l'efficienza e le prestazioni della grafica web."
-"title": "Convertire SVG in SVGZ utilizzando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Convertire SVG in SVGZ utilizzando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/vector-graphics-svg/convert-svg-to-svgz-aspose-imaging-net/"
 "weight": 1
 ---

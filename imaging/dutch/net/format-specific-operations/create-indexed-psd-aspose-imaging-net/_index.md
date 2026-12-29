@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u geïndexeerde PSD-bestanden maakt met Aspose.Imaging voor .NET en optimaliseer uw workflow en beeldkwaliteit. Volg deze uitgebreide handleiding voor efficiënt kleurbeheer in digitale beeldbewerking."
-"title": "Hoe u geïndexeerde PSD-bestanden maakt met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u geïndexeerde PSD-bestanden maakt met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/format-specific-operations/create-indexed-psd-aspose-imaging-net/"
 "weight": 1
 ---

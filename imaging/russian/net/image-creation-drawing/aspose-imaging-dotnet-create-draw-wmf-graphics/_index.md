@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как создавать и обрабатывать графику Windows Metafile (WMF) с помощью Aspose.Imaging для .NET. Улучшите свои приложения с помощью векторных изображений, фигур и текста."
-"title": "Освоение графики WMF с помощью Aspose.Imaging для .NET&#58; Создание и рисование векторных изображений"
+"title": "Освоение графики WMF с помощью Aspose.Imaging для .NET: Создание и рисование векторных изображений"
 "url": "/ru/net/image-creation-drawing/aspose-imaging-dotnet-create-draw-wmf-graphics/"
 "weight": 1
 ---

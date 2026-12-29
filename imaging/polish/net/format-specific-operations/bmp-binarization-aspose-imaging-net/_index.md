@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak binaryzować obrazy BMP za pomocą algorytmu progowego Bradleya w Aspose.Imaging dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać wydajne przetwarzanie obrazów."
-"title": "Binaryzacja obrazów BMP z Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Binaryzacja obrazów BMP z Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/format-specific-operations/bmp-binarization-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как загружать и обрабатывать изображения AVIF с помощью Aspose.Imaging для Java. В этом руководстве рассматриваются настройка, реализация и передовые методы эффективной обработки изображений."
-"title": "Загрузка изображений AVIF в Java с помощью Aspose.Imaging&#58; Руководство разработчика"
+"title": "Загрузка изображений AVIF в Java с помощью Aspose.Imaging: Руководство разработчика"
 "url": "/ru/java/image-loading-saving/load-avif-images-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come ruotare e aggiungere filigrane alle immagini TIFF senza sforzo utilizzando Aspose.Imaging per Java. Ideale per gli sviluppatori che cercano tecniche avanzate di manipolazione delle immagini."
-"title": "Aspose.Imaging Java&#58; ruota e aggiungi filigrana alle immagini TIFF con facilità"
+"title": "Aspose.Imaging Java: ruota e aggiungi filigrana alle immagini TIFF con facilità"
 "url": "/it/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

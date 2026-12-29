@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 載入和轉換影像、建立圖形路徑遮罩以及輕鬆移除浮水印。"
-"title": "Aspose.Imaging .NET&#58; 進階影像處理與浮水印去除技術"
+"title": "Aspose.Imaging .NET: 進階影像處理與浮水印去除技術"
 "url": "/zh-hant/net/watermarking-protection/aspose-imaging-net-image-manipulation-watermark-removal/"
 "weight": 1
 ---

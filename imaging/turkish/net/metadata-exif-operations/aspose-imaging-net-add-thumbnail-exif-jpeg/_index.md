@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak JPEG dosyalarının EXIF verilerine küçük resimlerin nasıl yerleştirileceğini öğrenin. Bu kapsamlı kılavuzla görüntü meta verisi yönetimini geliştirin."
-"title": "Aspose.Imaging .NET&#58;i Kullanarak JPEG'e EXIF Olarak Küçük Resim Ekleme Adım Adım Kılavuz"
+"title": "Aspose.Imaging .NET:i Kullanarak JPEG'e EXIF Olarak Küçük Resim Ekleme Adım Adım Kılavuz"
 "url": "/tr/net/metadata-exif-operations/aspose-imaging-net-add-thumbnail-exif-jpeg/"
 "weight": 1
 ---

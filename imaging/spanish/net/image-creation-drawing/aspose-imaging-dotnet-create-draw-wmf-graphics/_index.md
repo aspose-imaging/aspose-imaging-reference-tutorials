@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a crear y manipular gráficos de metarchivo de Windows (WMF) con Aspose.Imaging para .NET. Mejore sus aplicaciones con imágenes, formas y texto vectoriales."
-"title": "Dominando los gráficos WMF con Aspose.Imaging para .NET&#58; Creando y dibujando imágenes vectoriales"
+"title": "Dominando los gráficos WMF con Aspose.Imaging para .NET: Creando y dibujando imágenes vectoriales"
 "url": "/es/net/image-creation-drawing/aspose-imaging-dotnet-create-draw-wmf-graphics/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging .NET&#58; Programmatically Create and Manipulate Images in C#"
+title: "Aspose.Imaging .NET: Programmatically Create and Manipulate Images in C#"
 description: "Learn how to create stunning images programmatically using Aspose.Imaging for .NET. Master image creation, drawing shapes, and applying effects with this comprehensive guide."
 date: "2025-06-02"
 weight: 1

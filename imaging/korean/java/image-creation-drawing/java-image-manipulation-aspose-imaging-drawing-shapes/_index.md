@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "강력한 Aspose.Imaging 라이브러리를 사용하여 Java에서 도형을 그리고 조작하는 방법을 알아보세요. 이 가이드에서는 비트맵 구성, 그래픽 초기화, 그리고 도형 그리기 기법을 다룹니다."
-"title": "Java 이미지 조작&#58; Aspose.Imaging을 사용한 모양 그리기"
+"title": "Java 이미지 조작: Aspose.Imaging을 사용한 모양 그리기"
 "url": "/ko/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

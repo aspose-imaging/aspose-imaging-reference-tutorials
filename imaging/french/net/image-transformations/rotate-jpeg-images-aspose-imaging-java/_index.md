@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à faire pivoter des images JPEG de 270 degrés avec Aspose.Imaging pour Java. Ce guide explique comment charger, faire pivoter et enregistrer efficacement des images."
-"title": "Faire pivoter des images JPEG avec Aspose.Imaging en Java &#58; un guide étape par étape"
+"title": "Faire pivoter des images JPEG avec Aspose.Imaging en Java: un guide étape par étape"
 "url": "/fr/net/image-transformations/rotate-jpeg-images-aspose-imaging-java/"
 "weight": 1
 ---

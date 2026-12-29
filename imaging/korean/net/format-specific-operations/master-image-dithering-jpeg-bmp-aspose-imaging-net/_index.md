@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 JPEG 이미지를 BMP 형식으로 효과적으로 변환하고 디더링하는 방법을 알아보세요. 색상 심도를 향상시키는 Floyd Steinberg 디더링을 마스터하세요."
-"title": "마스터 이미지 디더링&#58; Aspose.Imaging을 사용하여 .NET에서 JPEG를 BMP로 변환"
+"title": "마스터 이미지 디더링: Aspose.Imaging을 사용하여 .NET에서 JPEG를 BMP로 변환"
 "url": "/ko/net/format-specific-operations/master-image-dithering-jpeg-bmp-aspose-imaging-net/"
 "weight": 1
 ---

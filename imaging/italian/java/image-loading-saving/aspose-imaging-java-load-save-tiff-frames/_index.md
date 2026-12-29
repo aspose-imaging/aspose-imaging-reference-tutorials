@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come caricare, manipolare e salvare in modo efficiente i frame TIFF utilizzando Aspose.Imaging per Java. Questa guida fornisce passaggi pratici per migliorare le tue applicazioni di elaborazione delle immagini."
-"title": "Aspose.Imaging Java&#58; carica e salva in modo efficiente i frame TIFF"
+"title": "Aspose.Imaging Java: carica e salva in modo efficiente i frame TIFF"
 "url": "/it/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

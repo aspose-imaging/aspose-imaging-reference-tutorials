@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memutar gambar secara efisien dengan sudut tertentu menggunakan Aspose.Imaging untuk .NET. Panduan langkah demi langkah ini mencakup kiat penyiapan, penerapan, dan pengoptimalan."
-"title": "Memutar Gambar di .NET Menggunakan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Memutar Gambar di .NET Menggunakan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/image-transformations/rotate-images-net-aspose-imaging-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET を使用して、GIF 画像をグレースケールカラータイプとプログレッシブ圧縮を備えた JPEG 形式に変換する方法を学びます。このステップバイステップガイドでは、インストール、設定、実装について説明します。"
-"title": "包括的なガイド&#58; Aspose.Imaging .NET を使用して、グレースケールとプログレッシブ圧縮で GIF を JPEG に変換する"
+"title": "包括的なガイド: Aspose.Imaging .NET を使用して、グレースケールとプログレッシブ圧縮で GIF を JPEG に変換する"
 "url": "/ja/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Lär dig hur du skapar och sparar förbättrade metafilgrafik (EMF) med text med Aspose.Imaging för .NET. Den här guiden behandlar installation, ritning av text och hur du sparar dina vektorgrafikfiler."
-"title": "Aspose.Imaging för .NET&#56; Hur man skapar och sparar EMF-grafik med text"
+"title": "Aspose.Imaging för .NET: Hur man skapar och sparar EMF-grafik med text"
 "url": "/sv/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u TIFF-streamgegevens efficiënt kunt opslaan met Aspose.Imaging voor .NET met deze uitgebreide handleiding. Leer technieken voor beeldverwerking en bestandsverwerking."
-"title": "TIFF-streamgegevens opslaan met Aspose.Imaging in .NET&#58; een complete handleiding"
+"title": "TIFF-streamgegevens opslaan met Aspose.Imaging in .NET: een complete handleiding"
 "url": "/nl/net/format-specific-operations/save-tiff-stream-data-aspose-imaging-net/"
 "weight": 1
 ---

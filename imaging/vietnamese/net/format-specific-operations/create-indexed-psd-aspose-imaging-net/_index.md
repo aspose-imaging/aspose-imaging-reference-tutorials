@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tạo tệp PSD được lập chỉ mục bằng Aspose.Imaging cho .NET, tối ưu hóa quy trình làm việc và chất lượng hình ảnh của bạn. Thực hiện theo hướng dẫn toàn diện này để quản lý màu hiệu quả trong hình ảnh kỹ thuật số."
-"title": "Cách tạo tệp PSD được lập chỉ mục bằng Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo tệp PSD được lập chỉ mục bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/format-specific-operations/create-indexed-psd-aspose-imaging-net/"
 "weight": 1
 ---

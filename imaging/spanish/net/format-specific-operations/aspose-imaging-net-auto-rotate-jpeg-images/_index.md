@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a rotar automáticamente imágenes JPEG con Aspose.Imaging para .NET aprovechando los metadatos EXIF. Optimice su flujo de trabajo y garantice una orientación de imagen uniforme sin esfuerzo."
-"title": "Cómo rotar automáticamente imágenes JPEG con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Cómo rotar automáticamente imágenes JPEG con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-specific-operations/aspose-imaging-net-auto-rotate-jpeg-images/"
 "weight": 1
 ---

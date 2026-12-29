@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải, lọc và lưu hình ảnh hiệu quả bằng Aspose.Imaging for Java. Nâng cao kỹ năng xử lý hình ảnh của bạn ngay hôm nay."
-"title": "Xử lý hình ảnh hiệu quả trong Java với Aspose.Imaging&#58; Tải, Lọc, Lưu"
+"title": "Xử lý hình ảnh hiệu quả trong Java với Aspose.Imaging: Tải, Lọc, Lưu"
 "url": "/vi/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

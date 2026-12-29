@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 SVG 파일에서 래스터 이미지를 효율적으로 추출하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Imaging for .NET을 사용하여 SVG에서 래스터 이미지를 추출하는 방법&#58; 종합 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 SVG에서 래스터 이미지를 추출하는 방법: 종합 가이드"
 "url": "/ko/net/vector-graphics-svg/extract-raster-images-svg-aspose-imaging-net/"
 "weight": 1
 ---

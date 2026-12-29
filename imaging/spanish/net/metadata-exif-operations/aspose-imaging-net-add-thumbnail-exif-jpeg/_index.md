@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a incrustar miniaturas en los datos EXIF de archivos JPEG con Aspose.Imaging para .NET. Mejore la gestión de metadatos de imágenes con esta guía completa."
-"title": "Agregar miniatura a EXIF en JPEG con Aspose.Imaging .NET&#58; guía paso a paso"
+"title": "Agregar miniatura a EXIF en JPEG con Aspose.Imaging .NET: guía paso a paso"
 "url": "/es/net/metadata-exif-operations/aspose-imaging-net-add-thumbnail-exif-jpeg/"
 "weight": 1
 ---

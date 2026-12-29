@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à gérer efficacement les images PNG avec Aspose.Imaging pour .NET. Ce guide explique comment charger, modifier et enregistrer des fichiers PNG tout en préservant leur qualité."
-"title": "Maîtriser la gestion des fichiers PNG avec Aspose.Imaging pour .NET &#58; un guide étape par étape"
+"title": "Maîtriser la gestion des fichiers PNG avec Aspose.Imaging pour .NET: un guide étape par étape"
 "url": "/fr/net/format-specific-operations/master-png-handling-aspose-imaging-net/"
 "weight": 1
 ---

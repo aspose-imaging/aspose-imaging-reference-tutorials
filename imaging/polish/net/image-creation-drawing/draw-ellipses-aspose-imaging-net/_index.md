@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak rysować elipsy na obrazach za pomocą Aspose.Imaging dla .NET. Ten przewodnik krok po kroku obejmuje instalację, implementację kodu i praktyczne zastosowania."
-"title": "Jak rysować elipsy na obrazach za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak rysować elipsy na obrazach za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-creation-drawing/draw-ellipses-aspose-imaging-net/"
 "weight": 1
 ---

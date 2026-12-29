@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come sostituire senza problemi i font mancanti nelle immagini vettoriali con Aspose.Imaging per .NET. Questa guida illustra come impostare i font predefiniti, gestire vari formati vettoriali e ottimizzare il flusso di lavoro di elaborazione delle immagini."
-"title": "Sostituzione dei font master nei metafile con Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Sostituzione dei font master nei metafile con Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/vector-graphics-svg/master-font-replacement-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u WebP-afbeeldingen efficiënt kunt vergroten, verkleinen, bijsnijden en roteren met Aspose.Imaging voor .NET. Verbeter vandaag nog de mogelijkheden voor beeldverwerking in uw app!"
-"title": "WebP-beeldmanipulatie in .NET onder de knie krijgen&#58; formaat wijzigen, bijsnijden en roteren met Aspose.Imaging"
+"title": "WebP-beeldmanipulatie in .NET onder de knie krijgen: formaat wijzigen, bijsnijden en roteren met Aspose.Imaging"
 "url": "/nl/net/image-transformations/master-webp-manipulation-net-resize-crop-rotate-aspose-imaging/"
 "weight": 1
 ---

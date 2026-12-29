@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u efficiënt TIFF-bestanden met meerdere pagina's kunt maken met Aspose.Imaging voor .NET. Deze handleiding behandelt het laden van afbeeldingen, het optimaliseren van de prestaties en praktische toepassingen."
-"title": "Beheers het maken van meerdere pagina's TIFF met Aspose.Imaging .NET&#58; een uitgebreide handleiding"
+"title": "Beheers het maken van meerdere pagina's TIFF met Aspose.Imaging .NET: een uitgebreide handleiding"
 "url": "/nl/net/format-specific-operations/mastering-multipage-tiffs-aspose-imaging-net/"
 "weight": 1
 ---

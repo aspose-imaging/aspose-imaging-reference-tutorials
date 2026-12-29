@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java için Aspose.Imaging kullanarak TIFF görüntülerini zahmetsizce döndürmeyi ve filigran eklemeyi öğrenin. Gelişmiş görüntü işleme teknikleri arayan geliştiriciler için idealdir."
-"title": "Aspose.Imaging Java&#58; TIFF Görüntülerini Kolayca Döndürün ve Filigranlayın"
+"title": "Aspose.Imaging Java: TIFF Görüntülerini Kolayca Döndürün ve Filigranlayın"
 "url": "/tr/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

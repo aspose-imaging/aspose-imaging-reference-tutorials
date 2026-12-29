@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải, xoay và lưu ảnh DICOM hiệu quả bằng Aspose.Imaging for Java. Hoàn hảo cho các dự án hình ảnh y tế."
-"title": "Xoay hình ảnh DICOM trong Java với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Xoay hình ảnh DICOM trong Java với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/java/medical-imaging-dicom/load-rotate-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

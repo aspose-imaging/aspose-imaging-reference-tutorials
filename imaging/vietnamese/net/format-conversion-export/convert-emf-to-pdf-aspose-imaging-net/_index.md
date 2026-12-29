@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi tệp EMF sang PDF dễ dàng bằng Aspose.Imaging cho .NET. Hướng dẫn này cung cấp các bước rõ ràng và ứng dụng thực tế."
-"title": "Chuyển đổi EMF sang PDF trong .NET&#58; Hướng dẫn từng bước sử dụng Aspose.Imaging"
+"title": "Chuyển đổi EMF sang PDF trong .NET: Hướng dẫn từng bước sử dụng Aspose.Imaging"
 "url": "/vi/net/format-conversion-export/convert-emf-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

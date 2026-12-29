@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Imaging for .NET&#58; Load and Extract EPS Images Efficiently"
+title: "Mastering Aspose.Imaging for .NET: Load and Extract EPS Images Efficiently"
 description: "Learn how to load, extract, and manage EPS images using Aspose.Imaging for .NET with this step-by-step guide."
 date: "2025-06-03"
 weight: 1

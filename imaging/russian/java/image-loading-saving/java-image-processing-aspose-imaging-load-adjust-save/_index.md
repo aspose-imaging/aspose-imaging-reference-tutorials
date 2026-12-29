@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Освойте обработку изображений в Java с помощью Aspose.Imaging. Узнайте, как загружать изображения, настраивать контрастность и сохранять их в виде высококачественных файлов TIFF."
-"title": "Обработка изображений Java с помощью Aspose.Imaging&#58; Загрузка, улучшение и сохранение изображений"
+"title": "Обработка изображений Java с помощью Aspose.Imaging: Загрузка, улучшение и сохранение изображений"
 "url": "/ru/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/"
 "weight": 1
 ---

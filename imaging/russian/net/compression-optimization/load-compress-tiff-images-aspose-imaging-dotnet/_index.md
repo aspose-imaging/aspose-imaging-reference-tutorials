@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Узнайте, как эффективно загружать и сжимать изображения TIFF с помощью Aspose.Imaging для .NET. Улучшите качество изображения, одновременно уменьшив размер файла с помощью сжатия Adobe Deflate."
-"title": "Эффективная загрузка и сжатие изображений TIFF с помощью Aspose.Imaging .NET&#58; Пошаговое руководство"
+"title": "Эффективная загрузка и сжатие изображений TIFF с помощью Aspose.Imaging .NET: Пошаговое руководство"
 "url": "/ru/net/compression-optimization/load-compress-tiff-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

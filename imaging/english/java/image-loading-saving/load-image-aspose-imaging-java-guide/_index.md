@@ -1,5 +1,5 @@
 ---
-title: "Load Image in Java with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Load Image in Java with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to efficiently load images using Aspose.Imaging for Java. Follow this step-by-step guide to integrate image processing into your applications."
 date: "2025-06-04"
 weight: 1

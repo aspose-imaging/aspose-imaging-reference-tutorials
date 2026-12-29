@@ -1,5 +1,5 @@
 ---
-title: "Master Multi-Frame TIFF Processing with Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "Master Multi-Frame TIFF Processing with Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to efficiently manage multi-frame TIFF images using Aspose.Imaging for .NET. This guide covers installation, loading, processing, and saving frames individually."
 date: "2025-06-03"
 weight: 1

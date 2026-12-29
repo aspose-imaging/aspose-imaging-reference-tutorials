@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer efficiënt afbeeldingen laden en vergroten/verkleinen met Aspose.Imaging voor .NET. Deze handleiding behandelt best practices, codevoorbeelden en prestatietips om de beeldverwerkingsmogelijkheden van uw applicatie te verbeteren."
-"title": "Efficiënt afbeeldingen laden en formaat wijzigen met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Efficiënt afbeeldingen laden en formaat wijzigen met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-transformations/efficient-image-loading-resizing-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u TIFF RGB-afbeeldingen naar CMYK kunt converteren met Aspose.Imaging voor .NET met deze uitgebreide handleiding, ideaal voor afdrukken en grafisch ontwerp."
-"title": "Converteer TIFF RGB naar CMYK met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "Converteer TIFF RGB naar CMYK met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/format-specific-operations/convert-tiff-rgb-to-cmyk-aspose-imaging-net/"
 "weight": 1
 ---

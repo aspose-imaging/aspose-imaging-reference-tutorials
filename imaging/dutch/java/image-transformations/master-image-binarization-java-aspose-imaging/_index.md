@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u met Aspose.Imaging afbeeldingen kunt binariseren met een vaste drempelwaarde in Java. Vereenvoudig uw OCR- en data-extractieprojecten vandaag nog."
-"title": "Java-afbeeldingsbinarisatie met Aspose.Imaging&#58; tutorial over vaste drempels"
+"title": "Java-afbeeldingsbinarisatie met Aspose.Imaging: tutorial over vaste drempels"
 "url": "/nl/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

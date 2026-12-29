@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprende a dibujar cadenas con diferentes alineaciones usando Aspose.Imaging para Java. Mejora el aspecto visual de tu aplicación dominando la alineación del texto a la izquierda, al centro y a la derecha."
-"title": "Domine la alineación de texto en Java con Aspose.Imaging&#58; Dibuje cadenas fácilmente"
+"title": "Domine la alineación de texto en Java con Aspose.Imaging: Dibuje cadenas fácilmente"
 "url": "/es/java/image-creation-drawing/draw-strings-java-aspose-imaging/"
 "weight": 1
 ---

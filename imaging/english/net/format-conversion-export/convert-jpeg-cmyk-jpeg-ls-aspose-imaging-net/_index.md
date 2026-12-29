@@ -1,5 +1,5 @@
 ---
-title: "How to Convert JPEG to CMYK JPEG-LS Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "How to Convert JPEG to CMYK JPEG-LS Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to convert JPEG images to CMYK JPEG-LS format using Aspose.Imaging for .NET. This step-by-step guide covers installation, conversion process, and best practices."
 date: "2025-06-03"
 weight: 1

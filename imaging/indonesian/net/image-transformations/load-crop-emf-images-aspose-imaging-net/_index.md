@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Kuasai pemuatan, pemotongan, dan penyimpanan gambar EMF dengan Aspose.Imaging untuk .NET. Panduan ini mencakup penyiapan, contoh kode, dan aplikasi praktis."
-"title": "Memuat dan Memotong Gambar EMF Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat dan Memotong Gambar EMF Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-transformations/load-crop-emf-images-aspose-imaging-net/"
 "weight": 1
 ---

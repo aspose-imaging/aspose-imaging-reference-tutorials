@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Μάθετε πώς να φορτώνετε και να επεξεργάζεστε εικόνες AVIF χρησιμοποιώντας το Aspose.Imaging για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τις βέλτιστες πρακτικές για αποτελεσματικό χειρισμό εικόνων."
-"title": "Φόρτωση εικόνων AVIF σε Java με το Aspose.Imaging&#58; Οδηγός για προγραμματιστές"
+"title": "Φόρτωση εικόνων AVIF σε Java με το Aspose.Imaging: Οδηγός για προγραμματιστές"
 "url": "/el/java/image-loading-saving/load-avif-images-aspose-imaging-java/"
 "weight": 1
 ---

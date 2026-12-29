@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi các tệp Enhanced Metafile (EMF) thành nhiều định dạng raster khác nhau bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm các kỹ thuật thiết lập, cấu hình và chuyển đổi."
-"title": "Xuất tệp EMF sang định dạng Raster bằng Aspose.Imaging cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xuất tệp EMF sang định dạng Raster bằng Aspose.Imaging cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/format-conversion-export/export-emf-files-aspose-imaging-net/"
 "weight": 1
 ---

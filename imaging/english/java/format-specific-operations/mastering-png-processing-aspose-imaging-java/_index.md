@@ -1,5 +1,5 @@
 ---
-title: "PNG Image Processing in Java with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "PNG Image Processing in Java with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to master PNG image processing in Java using Aspose.Imaging for loading, saving, and manipulating images. Enhance your applications today!"
 date: "2025-06-04"
 weight: 1

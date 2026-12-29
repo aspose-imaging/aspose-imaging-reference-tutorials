@@ -1,5 +1,5 @@
 ---
-title: "Master Image Processing&#58; Load and Binarize PNG Images with Aspose.Imaging for .NET"
+title: "Master Image Processing: Load and Binarize PNG Images with Aspose.Imaging for .NET"
 description: "Learn how to load and binarize PNG images using Aspose.Imaging for .NET. Enhance your application's image processing capabilities."
 date: "2025-06-04"
 weight: 1

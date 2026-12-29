@@ -1,5 +1,5 @@
 ---
-title: "Convert CDR to PNG Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Convert CDR to PNG Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to convert CorelDRAW (CDR) files to PNG using Aspose.Imaging for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-06-03"
 weight: 1

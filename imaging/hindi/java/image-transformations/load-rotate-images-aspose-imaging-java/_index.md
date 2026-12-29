@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "जावा में Aspose.Imaging का उपयोग करके छवियों को सहजता से लोड और घुमाना सीखें। कुशल छवि प्रसंस्करण तकनीकों के साथ अपने अनुप्रयोगों को बेहतर बनाएँ।"
-"title": "Aspose.Imaging for Java के साथ छवियों को लोड और घुमाएँ&#58; एक डेवलपर गाइड"
+"title": "Aspose.Imaging for Java के साथ छवियों को लोड और घुमाएँ: एक डेवलपर गाइड"
 "url": "/hi/java/image-transformations/load-rotate-images-aspose-imaging-java/"
 "weight": 1
 ---

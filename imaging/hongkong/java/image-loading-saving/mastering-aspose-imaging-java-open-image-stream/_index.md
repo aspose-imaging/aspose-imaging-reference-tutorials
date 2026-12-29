@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging 在 Java 中使用串流有效率地開啟和處理圖像。透過消除中間文件儲存來優化應用程式的效能。"
-"title": "Java 映像處理&#58;使用 Aspose.Imaging Stream 開啟映像"
+"title": "Java 映像處理:使用 Aspose.Imaging Stream 開啟映像"
 "url": "/zh-hant/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

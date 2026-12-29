@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 여러 이미지를 원활하게 병합하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Java에서 Aspose.Imaging을 사용하여 이미지를 결합하는 방법&#58; 완벽한 가이드"
+"title": "Java에서 Aspose.Imaging을 사용하여 이미지를 결합하는 방법: 완벽한 가이드"
 "url": "/ko/java/image-creation-drawing/combine-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

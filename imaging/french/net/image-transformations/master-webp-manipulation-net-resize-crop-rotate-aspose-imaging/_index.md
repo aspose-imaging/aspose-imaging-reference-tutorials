@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à redimensionner, recadrer et faire pivoter efficacement des images WebP avec Aspose.Imaging pour .NET. Boostez dès aujourd'hui les capacités de gestion d'images de votre application !"
-"title": "Maîtriser la manipulation d'images WebP dans .NET &#58; redimensionner, recadrer et faire pivoter avec Aspose.Imaging"
+"title": "Maîtriser la manipulation d'images WebP dans .NET: redimensionner, recadrer et faire pivoter avec Aspose.Imaging"
 "url": "/fr/net/image-transformations/master-webp-manipulation-net-resize-crop-rotate-aspose-imaging/"
 "weight": 1
 ---

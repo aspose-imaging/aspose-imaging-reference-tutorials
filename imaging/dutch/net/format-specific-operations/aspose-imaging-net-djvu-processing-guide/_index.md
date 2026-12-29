@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u Aspose.Imaging met .NET kunt gebruiken voor efficiënte DjVu-beeldverwerking. Deze handleiding behandelt het laden, inspecteren en exporteren van DjVu-afbeeldingen in C#."
-"title": "Master Aspose.Imaging .NET voor DjVu-beeldverwerking&#58; een uitgebreide handleiding"
+"title": "Master Aspose.Imaging .NET voor DjVu-beeldverwerking: een uitgebreide handleiding"
 "url": "/nl/net/format-specific-operations/aspose-imaging-net-djvu-processing-guide/"
 "weight": 1
 ---

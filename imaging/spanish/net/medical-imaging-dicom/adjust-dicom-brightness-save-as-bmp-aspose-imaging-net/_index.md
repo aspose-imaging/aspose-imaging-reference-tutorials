@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a ajustar el brillo de las imágenes DICOM y a guardarlas en formato BMP con Aspose.Imaging para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Ajuste y guarde imágenes DICOM como BMP con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Ajuste y guarde imágenes DICOM como BMP con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/medical-imaging-dicom/adjust-dicom-brightness-save-as-bmp-aspose-imaging-net/"
 "weight": 1
 ---

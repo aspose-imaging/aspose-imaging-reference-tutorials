@@ -1,5 +1,5 @@
 ---
-title: "Rotate Images in .NET Using Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Rotate Images in .NET Using Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to efficiently rotate images by specific angles using Aspose.Imaging for .NET. This step-by-step guide covers setup, implementation, and optimization tips."
 date: "2025-06-03"
 weight: 1

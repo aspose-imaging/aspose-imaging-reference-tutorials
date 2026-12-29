@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menggambar busur pada gambar menggunakan Aspose.Imaging for .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan contoh kode."
-"title": "Cara Menggambar Busur di .NET Menggunakan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Cara Menggambar Busur di .NET Menggunakan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/image-creation-drawing/drawing-arcs-aspose-imaging-net/"
 "weight": 1
 ---

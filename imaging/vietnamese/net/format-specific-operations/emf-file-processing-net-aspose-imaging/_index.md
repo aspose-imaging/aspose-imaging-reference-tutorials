@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải, cắt và lưu các tệp Enhanced Metafile (EMF) hiệu quả trong các ứng dụng .NET của bạn bằng thư viện Aspose.Imaging mạnh mẽ."
-"title": "Xử lý tệp EMF hiệu quả trong .NET bằng cách sử dụng kỹ thuật tải và cắt Aspose.Imaging&#58;"
+"title": "Xử lý tệp EMF hiệu quả trong .NET bằng cách sử dụng kỹ thuật tải và cắt Aspose.Imaging:"
 "url": "/vi/net/format-specific-operations/emf-file-processing-net-aspose-imaging/"
 "weight": 1
 ---

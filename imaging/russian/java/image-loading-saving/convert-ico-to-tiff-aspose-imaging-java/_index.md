@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как легко конвертировать изображения ICO в формат TIFF с помощью Aspose.Imaging для Java. Это руководство содержит пошаговое руководство, идеально подходящее для разработчиков, желающих улучшить навыки обработки изображений."
-"title": "Как конвертировать ICO в TIFF с помощью Aspose.Imaging Java&#58; Пошаговое руководство"
+"title": "Как конвертировать ICO в TIFF с помощью Aspose.Imaging Java: Пошаговое руководство"
 "url": "/ru/java/image-loading-saving/convert-ico-to-tiff-aspose-imaging-java/"
 "weight": 1
 ---

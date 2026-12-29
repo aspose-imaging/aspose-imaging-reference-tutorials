@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u afbeeldingen proportioneel kunt aanpassen met Aspose.Imaging voor .NET, zodat de beeldkwaliteit en beeldverhouding optimaal zijn. Volg deze stapsgewijze handleiding voor een naadloze implementatie."
-"title": "Proportionele beeldgrootte wijzigen in .NET met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Proportionele beeldgrootte wijzigen in .NET met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/net/image-transformations/resize-images-proportionally-aspose-imaging-dotnet/"
 "weight": 1
 ---

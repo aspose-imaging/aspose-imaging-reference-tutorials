@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "了解如何使用 Aspose.Imaging for Java 从 EMF 文件加载和访问字体数据。高效的图元文件处理简化您的工作流程。"
-"title": "Aspose.Imaging Java&#58; 访问 EMF 字体和元文件数据"
+"title": "Aspose.Imaging Java: 访问 EMF 字体和元文件数据"
 "url": "/zh/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

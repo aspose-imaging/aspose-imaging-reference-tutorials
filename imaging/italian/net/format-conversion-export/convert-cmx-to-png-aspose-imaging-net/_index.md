@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come convertire le immagini CMX in formato PNG senza problemi utilizzando Aspose.Imaging per .NET. Questa guida completa include suggerimenti per la configurazione, l'implementazione e l'ottimizzazione."
-"title": "Come convertire le immagini CMX in PNG utilizzando Aspose.Imaging per .NET&#58; una guida passo passo"
+"title": "Come convertire le immagini CMX in PNG utilizzando Aspose.Imaging per .NET: una guida passo passo"
 "url": "/it/net/format-conversion-export/convert-cmx-to-png-aspose-imaging-net/"
 "weight": 1
 ---

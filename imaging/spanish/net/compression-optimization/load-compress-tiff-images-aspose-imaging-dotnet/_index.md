@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a cargar y comprimir imágenes TIFF de forma eficiente con Aspose.Imaging para .NET. Mejore la calidad de la imagen y reduzca el tamaño del archivo con la compresión Adobe Deflate."
-"title": "Carga y compresión eficiente de imágenes TIFF con Aspose.Imaging .NET&#58; guía paso a paso"
+"title": "Carga y compresión eficiente de imágenes TIFF con Aspose.Imaging .NET: guía paso a paso"
 "url": "/es/net/compression-optimization/load-compress-tiff-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

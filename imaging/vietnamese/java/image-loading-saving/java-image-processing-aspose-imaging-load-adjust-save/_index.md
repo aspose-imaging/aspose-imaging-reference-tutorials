@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Làm chủ xử lý hình ảnh trong Java bằng Aspose.Imaging. Tìm hiểu cách tải hình ảnh, điều chỉnh độ tương phản và lưu chúng dưới dạng tệp TIFF chất lượng cao."
-"title": "Xử lý hình ảnh Java với Aspose.Imaging&#58; Tải, Nâng cao & Lưu hình ảnh"
+"title": "Xử lý hình ảnh Java với Aspose.Imaging: Tải, Nâng cao & Lưu hình ảnh"
 "url": "/vi/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/"
 "weight": 1
 ---

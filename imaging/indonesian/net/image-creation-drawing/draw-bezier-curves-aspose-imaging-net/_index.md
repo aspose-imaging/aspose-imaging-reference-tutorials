@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menggambar kurva Bezier dengan Aspose.Imaging untuk .NET. Ikuti panduan langkah demi langkah ini untuk menyempurnakan desain grafis dan elemen UI Anda."
-"title": "Menggambar Kurva Bezier di .NET Menggunakan Aspose.Imaging&#58; Panduan Langkah demi Langkah"
+"title": "Menggambar Kurva Bezier di .NET Menggunakan Aspose.Imaging: Panduan Langkah demi Langkah"
 "url": "/id/net/image-creation-drawing/draw-bezier-curves-aspose-imaging-net/"
 "weight": 1
 ---

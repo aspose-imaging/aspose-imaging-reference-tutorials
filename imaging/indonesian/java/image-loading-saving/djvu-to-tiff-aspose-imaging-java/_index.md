@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara mengonversi gambar DjVu ke berkas TIFF berkualitas tinggi menggunakan Aspose.Imaging untuk Java. Panduan ini mencakup opsi instalasi, konfigurasi, dan ekspor multi-halaman."
-"title": "Konversi DjVu ke TIFF dengan Aspose.Imaging untuk Java&#58; Panduan Lengkap"
+"title": "Konversi DjVu ke TIFF dengan Aspose.Imaging untuk Java: Panduan Lengkap"
 "url": "/id/java/image-loading-saving/djvu-to-tiff-aspose-imaging-java/"
 "weight": 1
 ---

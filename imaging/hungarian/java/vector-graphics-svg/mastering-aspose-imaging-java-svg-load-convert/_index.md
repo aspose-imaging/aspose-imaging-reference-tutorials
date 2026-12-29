@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan tölthetsz be és konvertálhatsz SVG képeket PNG formátumba az Aspose.Imaging segítségével Java nyelven. Fejleszd projektjeidet hatékony képfeldolgozó funkciókkal."
-"title": "Aspose.Imaging Java®&#58; SVG betöltése és PNG-vé konvertálása egyszerűen"
+"title": "Aspose.Imaging Java®: SVG betöltése és PNG-vé konvertálása egyszerűen"
 "url": "/hu/java/vector-graphics-svg/mastering-aspose-imaging-java-svg-load-convert/"
 "weight": 1
 ---

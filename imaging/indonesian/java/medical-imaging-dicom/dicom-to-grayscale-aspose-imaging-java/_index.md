@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara mengubah gambar DICOM menjadi skala abu-abu secara efisien menggunakan Aspose.Imaging untuk Java. Sempurna untuk pemrosesan dan analisis pencitraan medis."
-"title": "Konversi DICOM ke Skala Abu-abu dengan Aspose.Imaging Java&#58; Panduan Langkah demi Langkah"
+"title": "Konversi DICOM ke Skala Abu-abu dengan Aspose.Imaging Java: Panduan Langkah demi Langkah"
 "url": "/id/java/medical-imaging-dicom/dicom-to-grayscale-aspose-imaging-java/"
 "weight": 1
 ---

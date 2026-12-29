@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके कुशलतापूर्वक छवियों को लोड करना सीखें। यह ट्यूटोरियल सेटअप, संसाधन प्रबंधन और सर्वोत्तम प्रथाओं को कवर करता है।"
-"title": "Aspose.Imaging for Java के साथ डिस्क से छवियाँ लोड करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Imaging for Java के साथ डिस्क से छवियाँ लोड करें: एक संपूर्ण गाइड"
 "url": "/hi/java/image-loading-saving/load-image-disk-aspose-imaging-java/"
 "weight": 1
 ---

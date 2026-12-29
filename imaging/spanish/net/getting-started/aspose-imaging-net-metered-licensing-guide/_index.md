@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a implementar licencias medidas con Aspose.Imaging para .NET. Esta guía abarca la configuración y las aplicaciones prácticas para optimizar el uso de la API eficazmente."
-"title": "Implementación de licencias medidas en Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Implementación de licencias medidas en Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

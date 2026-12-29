@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習使用 Aspose.Imaging Java 儲存映像，實現強大的中斷處理，實現無縫操作。非常適合尋求高效影像處理解決方案的開發人員。"
-"title": "Aspose.Imaging Java&#58; 使用中斷處理儲存映像"
+"title": "Aspose.Imaging Java: 使用中斷處理儲存映像"
 "url": "/zh-hant/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

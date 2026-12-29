@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak wykonać binaryzację obrazu przy użyciu stałego progu w Javie z Aspose.Imaging. Uprość swoje projekty OCR i ekstrakcji danych już dziś."
-"title": "Samouczek dotyczący binaryzacji obrazu Java za pomocą Aspose.Imaging&#58; Fixed Threshold"
+"title": "Samouczek dotyczący binaryzacji obrazu Java za pomocą Aspose.Imaging: Fixed Threshold"
 "url": "/pl/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

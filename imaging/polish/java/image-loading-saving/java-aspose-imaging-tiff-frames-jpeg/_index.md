@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak skutecznie konwertować obrazy TIFF z wieloma klatkami na JPEG za pomocą Javy i Aspose.Imaging. Ten przewodnik obejmuje konfigurację, iterację klatek, ustawienia rozdzielczości i zapisywanie obrazów."
-"title": "Przewodnik po Javie&#58; Konwersja ramek TIFF do JPEG za pomocą Aspose.Imaging"
+"title": "Przewodnik po Javie: Konwersja ramek TIFF do JPEG za pomocą Aspose.Imaging"
 "url": "/pl/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

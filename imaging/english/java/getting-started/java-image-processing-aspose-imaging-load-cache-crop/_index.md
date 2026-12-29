@@ -1,5 +1,5 @@
 ---
-title: "Java Image Processing with Aspose.Imaging&#58; Load, Cache, and Crop"
+title: "Java Image Processing with Aspose.Imaging: Load, Cache, and Crop"
 description: "Learn to master image processing in Java using Aspose.Imaging. This guide covers loading images into RasterImage objects, optimizing performance through caching, and cropping sections efficiently."
 date: "2025-06-04"
 weight: 1

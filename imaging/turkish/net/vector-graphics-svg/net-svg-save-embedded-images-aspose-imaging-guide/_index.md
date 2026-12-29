@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging kullanarak gömülü resimlerle .NET SVG dosyalarını nasıl kaydedeceğinizi öğrenin. Uygulamanızın grafik yeteneklerini zahmetsizce geliştirin."
-"title": ".NET SVG Gömülü Görüntülerle Kaydetme&#58; Aspose.Imaging Kullanarak Tam Bir Kılavuz"
+"title": ".NET SVG Gömülü Görüntülerle Kaydetme: Aspose.Imaging Kullanarak Tam Bir Kılavuz"
 "url": "/tr/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

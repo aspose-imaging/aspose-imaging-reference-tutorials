@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan tölthetsz be képeket és hogyan kinyerhetsz pixeladatokat az Aspose.Imaging segítségével Java nyelven. Optimalizáld a képfeldolgozást webfejlesztéshez, multimédiás alkalmazásokhoz vagy adatelemzéshez."
-"title": "Java képfeldolgozás Aspose.Imaging segítségével&#58; Pixelek hatékony betöltése és kinyerése"
+"title": "Java képfeldolgozás Aspose.Imaging segítségével: Pixelek hatékony betöltése és kinyerése"
 "url": "/hu/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/"
 "weight": 1
 ---

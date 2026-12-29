@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Thành thạo cấu hình ảnh BMP trong .NET bằng Aspose.Imaging. Học cách thiết lập độ sâu màu, tối ưu hóa hiệu suất và áp dụng các ứng dụng thực tế."
-"title": "Cấu hình hình ảnh BMP trong .NET với Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Cấu hình hình ảnh BMP trong .NET với Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/net/format-specific-operations/implement-net-bmp-configuration-aspose-imaging-guide/"
 "weight": 1
 ---

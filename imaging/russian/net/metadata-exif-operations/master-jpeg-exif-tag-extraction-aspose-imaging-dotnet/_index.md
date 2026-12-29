@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно извлекать и отображать теги EXIF из изображений JPEG с помощью Aspose.Imaging для .NET. Это пошаговое руководство охватывает установку, примеры кода и практические приложения."
-"title": "Извлечение EXIF-тегов из изображений JPEG с помощью Aspose.Imaging .NET&#58; Подробное руководство"
+"title": "Извлечение EXIF-тегов из изображений JPEG с помощью Aspose.Imaging .NET: Подробное руководство"
 "url": "/ru/net/metadata-exif-operations/master-jpeg-exif-tag-extraction-aspose-imaging-dotnet/"
 "weight": 1
 ---

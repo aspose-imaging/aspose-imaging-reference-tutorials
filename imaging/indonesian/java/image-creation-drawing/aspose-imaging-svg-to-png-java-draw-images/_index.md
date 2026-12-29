@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menggunakan Aspose.Imaging untuk Java guna mengonversi berkas SVG menjadi gambar PNG berkualitas tinggi dan menggambar pada gambar raster, menyimpannya sebagai SVG yang dapat diskalakan. Sempurna bagi pengembang yang bekerja dengan grafis."
-"title": "Aspose.Imaging untuk Java&#58; Mengonversi SVG ke PNG & Menggambar pada Gambar"
+"title": "Aspose.Imaging untuk Java: Mengonversi SVG ke PNG & Menggambar pada Gambar"
 "url": "/id/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/"
 "weight": 1
 ---

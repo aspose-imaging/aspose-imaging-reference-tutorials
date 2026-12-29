@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके DICOM छवियों पर निश्चित सीमा बाइनरीकरण करना सीखें। ग्रेस्केल पिक्सेल को बाइनरी में परिवर्तित करके मेडिकल इमेजिंग अनुप्रयोगों को बेहतर बनाएँ।"
-"title": "Aspose.Imaging का उपयोग करके Java&#58; निश्चित सीमा के साथ DICOM छवियों को बाइनरीकृत करें"
+"title": "Aspose.Imaging का उपयोग करके Java: निश्चित सीमा के साथ DICOM छवियों को बाइनरीकृत करें"
 "url": "/hi/java/medical-imaging-dicom/binarize-dicom-images-fixed-threshold-java-aspose-imaging/"
 "weight": 1
 ---

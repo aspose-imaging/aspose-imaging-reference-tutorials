@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": ".NET에서 Aspose.Imaging을 사용하여 SVG 이미지의 크기를 조절하고 PNG로 변환하는 방법을 알아보세요. 이 단계별 튜토리얼을 통해 이미지 처리 워크플로를 간소화하세요."
-"title": "Aspose.Imaging for .NET을 사용하여 SVG를 PNG로 크기 조정하기&#58; 포괄적인 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 SVG를 PNG로 크기 조정하기: 포괄적인 가이드"
 "url": "/ko/net/image-loading-saving/resize-svg-to-png-aspose-imaging-dotnet/"
 "weight": 1
 ---

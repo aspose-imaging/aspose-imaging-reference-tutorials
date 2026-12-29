@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно создавать многостраничные файлы TIFF с помощью Aspose.Imaging для .NET. В этом руководстве рассматриваются загрузка изображений, оптимизация производительности и практические приложения."
-"title": "Мастер создания многостраничных TIFF с помощью Aspose.Imaging .NET&#58; Полное руководство"
+"title": "Мастер создания многостраничных TIFF с помощью Aspose.Imaging .NET: Полное руководство"
 "url": "/ru/net/format-specific-operations/mastering-multipage-tiffs-aspose-imaging-net/"
 "weight": 1
 ---

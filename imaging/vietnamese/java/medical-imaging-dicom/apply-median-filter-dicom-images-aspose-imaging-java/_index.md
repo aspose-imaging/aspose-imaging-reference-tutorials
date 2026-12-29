@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách áp dụng bộ lọc trung vị cho hình ảnh DICOM bằng Aspose.Imaging for Java, cải thiện chất lượng hình ảnh bằng cách giảm nhiễu trong khi vẫn giữ nguyên các cạnh. Hoàn hảo cho các ứng dụng hình ảnh y tế."
-"title": "Cải thiện hình ảnh DICOM với Aspose.Imaging Java&#58; Hướng dẫn về bộ lọc Median"
+"title": "Cải thiện hình ảnh DICOM với Aspose.Imaging Java: Hướng dẫn về bộ lọc Median"
 "url": "/vi/java/medical-imaging-dicom/apply-median-filter-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

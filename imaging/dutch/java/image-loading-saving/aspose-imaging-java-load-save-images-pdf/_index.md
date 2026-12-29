@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je moeiteloos afbeeldingen laadt en opslaat als PDF met Aspose.Imaging voor Java. Beheers beeldverwerkingstechnieken die je productiviteit verhogen."
-"title": "Afbeeldingen laden en opslaan als PDF met Aspose.Imaging in Java&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen laden en opslaan als PDF met Aspose.Imaging in Java: een uitgebreide handleiding"
 "url": "/nl/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/"
 "weight": 1
 ---

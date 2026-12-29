@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Làm chủ việc pha trộn hình ảnh với Aspose.Imaging cho Java. Tìm hiểu cách phủ hình ảnh với độ trong suốt alpha bằng hướng dẫn toàn diện này."
-"title": "Cách pha trộn hình ảnh bằng Aspose.Imaging cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách pha trộn hình ảnh bằng Aspose.Imaging cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/image-creation-drawing/blend-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

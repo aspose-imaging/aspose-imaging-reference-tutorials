@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Apprenez à créer de superbes images par programmation avec Aspose.Imaging pour .NET. Maîtrisez la création d'images, le dessin de formes et l'application d'effets grâce à ce guide complet."
-"title": "Aspose.Imaging .NET &#58; Créer et manipuler des images par programmation en C#"
+"title": "Aspose.Imaging .NET: Créer et manipuler des images par programmation en C#"
 "url": "/fr/net/image-creation-drawing/aspose-imaging-net-create-images-programmatically/"
 "weight": 1
 ---

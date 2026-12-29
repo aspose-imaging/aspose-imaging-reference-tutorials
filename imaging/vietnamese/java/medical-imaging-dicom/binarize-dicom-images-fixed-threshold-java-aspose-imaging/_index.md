@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách thực hiện nhị phân hóa ngưỡng cố định trên hình ảnh DICOM bằng Aspose.Imaging cho Java. Nâng cao ứng dụng hình ảnh y tế bằng cách chuyển đổi pixel thang độ xám thành nhị phân."
-"title": "Nhị phân hóa hình ảnh DICOM với Java&#58; Ngưỡng cố định sử dụng Aspose.Imaging"
+"title": "Nhị phân hóa hình ảnh DICOM với Java: Ngưỡng cố định sử dụng Aspose.Imaging"
 "url": "/vi/java/medical-imaging-dicom/binarize-dicom-images-fixed-threshold-java-aspose-imaging/"
 "weight": 1
 ---

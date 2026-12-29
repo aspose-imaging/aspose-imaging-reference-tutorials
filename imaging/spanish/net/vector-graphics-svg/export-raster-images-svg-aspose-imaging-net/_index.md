@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir fácilmente imágenes rasterizadas como JPEG y PNG a gráficos vectoriales escalables (SVG) con Aspose.Imaging para .NET. Esta guía explica la configuración, las opciones de conversión y sus aplicaciones prácticas."
-"title": "Convertir imágenes raster a SVG con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Convertir imágenes raster a SVG con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/vector-graphics-svg/export-raster-images-svg-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Add a Watermark to Images Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Add a Watermark to Images Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to add watermarks to images using Aspose.Imaging for .NET with this step-by-step guide. Protect and brand your digital assets easily."
 date: "2025-06-02"
 weight: 1

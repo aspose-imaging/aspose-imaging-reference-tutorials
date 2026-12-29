@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à traiter efficacement les images PNG avec Aspose.Imaging pour .NET. Ce guide couvre le chargement, l'enregistrement avec compression avancée et l'optimisation des performances des images."
-"title": "Maîtriser le traitement d'images PNG dans .NET avec Aspose.Imaging &#58; un guide complet"
+"title": "Maîtriser le traitement d'images PNG dans .NET avec Aspose.Imaging: un guide complet"
 "url": "/fr/net/format-specific-operations/master-png-processing-net-aspose-imaging/"
 "weight": 1
 ---

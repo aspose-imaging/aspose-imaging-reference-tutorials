@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a sincronizar el acceso a MemoryStream en .NET con Aspose.Imaging. Mejore el rendimiento y la seguridad de subprocesos con esta guía paso a paso."
-"title": "Sincronizar MemoryStream en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Sincronizar MemoryStream en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/memory-management-performance/synchronize-memory-stream-net-aspose-imaging/"
 "weight": 1
 ---

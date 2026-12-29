@@ -1,5 +1,5 @@
 ---
-title: "Java Motion Wiener Filter with Aspose.Imaging&#58; Image Processing Guide"
+title: "Java Motion Wiener Filter with Aspose.Imaging: Image Processing Guide"
 description: "Learn how to apply the Motion Wiener Filter in Java using Aspose.Imaging. Enhance image clarity and reduce motion blur effectively."
 date: "2025-06-04"
 weight: 1

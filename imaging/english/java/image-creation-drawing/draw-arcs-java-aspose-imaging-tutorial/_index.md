@@ -1,5 +1,5 @@
 ---
-title: "How to Draw Arcs in Java with Aspose.Imaging&#58; Complete Tutorial"
+title: "How to Draw Arcs in Java with Aspose.Imaging: Complete Tutorial"
 description: "Learn how to draw arcs on images using Aspose.Imaging for Java. Master BMP configurations and enhance your graphics with this detailed guide."
 date: "2025-06-04"
 weight: 1

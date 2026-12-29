@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "使用 Aspose.Imaging 学习 Java 高级图像处理。掌握高效加载、过滤和保存图像的方法。"
-"title": "Aspose.Imaging for Java&#58; 高级图像处理技术"
+"title": "Aspose.Imaging for Java: 高级图像处理技术"
 "url": "/zh/java/image-loading-saving/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

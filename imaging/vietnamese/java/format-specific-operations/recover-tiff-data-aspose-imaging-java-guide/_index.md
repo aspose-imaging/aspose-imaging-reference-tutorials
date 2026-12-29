@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách khôi phục và xử lý hình ảnh TIFF bị hỏng bằng Aspose.Imaging for Java. Hướng dẫn này bao gồm thiết lập, kỹ thuật khôi phục và tối ưu hóa hiệu suất."
-"title": "Phục hồi dữ liệu Java TIFF bằng Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Phục hồi dữ liệu Java TIFF bằng Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/java/format-specific-operations/recover-tiff-data-aspose-imaging-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh TIFF nhiều trang thành tệp PNG (APNG) động bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm cài đặt, ví dụ về mã và mẹo về hiệu suất."
-"title": "Tạo PNG động từ tệp TIFF bằng Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo PNG động từ tệp TIFF bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/animation-multi-frame-images/create-animated-png-from-tiff-aspose-imaging-net/"
 "weight": 1
 ---

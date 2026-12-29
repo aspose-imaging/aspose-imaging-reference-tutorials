@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à convertir efficacement des fichiers SVG en PDF avec Aspose.Imaging pour Java. Gérez les polices, optimisez les performances et implémentez-les dans des scénarios concrets."
-"title": "Aspose.Imaging Java &#58; Conversion de fichiers SVG en PDF avec gestion des polices"
+"title": "Aspose.Imaging Java: Conversion de fichiers SVG en PDF avec gestion des polices"
 "url": "/fr/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

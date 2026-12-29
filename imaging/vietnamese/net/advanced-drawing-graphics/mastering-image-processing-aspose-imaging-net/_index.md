@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Khám phá cách quản lý và thao tác hình ảnh hiệu quả trong các ứng dụng .NET của bạn bằng Aspose.Imaging. Tìm hiểu thiết lập, các tính năng chính và tích hợp."
-"title": "Làm chủ xử lý hình ảnh với Aspose.Imaging cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Làm chủ xử lý hình ảnh với Aspose.Imaging cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/advanced-drawing-graphics/mastering-image-processing-aspose-imaging-net/"
 "weight": 1
 ---

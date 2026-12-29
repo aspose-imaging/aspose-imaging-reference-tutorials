@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come disegnare curve di Bézier con Aspose.Imaging per .NET. Segui questa guida passo passo per migliorare i tuoi progetti grafici e gli elementi dell'interfaccia utente."
-"title": "Disegno di curve di Bézier in .NET utilizzando Aspose.Imaging&#58; una guida passo passo"
+"title": "Disegno di curve di Bézier in .NET utilizzando Aspose.Imaging: una guida passo passo"
 "url": "/it/net/image-creation-drawing/draw-bezier-curves-aspose-imaging-net/"
 "weight": 1
 ---

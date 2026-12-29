@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak ulepszyć swoje aplikacje .NET, optymalizując wydajność obrazu za pomocą Aspose.Imaging. Odkryj techniki ładowania, buforowania i wydajnego dostosowywania kontrastu."
-"title": "Optymalizacja wydajności obrazu w .NET z Aspose.Imaging&#58; Ładowanie i dostosowywanie kontrastu"
+"title": "Optymalizacja wydajności obrazu w .NET z Aspose.Imaging: Ładowanie i dostosowywanie kontrastu"
 "url": "/pl/net/compression-optimization/optimize-image-performance-aspose-imaging-net/"
 "weight": 1
 ---

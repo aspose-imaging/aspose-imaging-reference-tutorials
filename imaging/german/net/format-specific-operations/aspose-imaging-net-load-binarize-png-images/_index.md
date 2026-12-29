@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie PNG-Bilder mit Aspose.Imaging für .NET laden und binärisieren. Verbessern Sie die Bildverarbeitungsfunktionen Ihrer Anwendung."
-"title": "Bildverarbeitung meistern&#58; PNG-Bilder mit Aspose.Imaging für .NET laden und binarisieren"
+"title": "Bildverarbeitung meistern: PNG-Bilder mit Aspose.Imaging für .NET laden und binarisieren"
 "url": "/de/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

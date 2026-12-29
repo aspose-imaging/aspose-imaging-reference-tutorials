@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Découvrez comment convertir des images EMF (Enhanced Metafile) au format PNG avec des polices personnalisées grâce à Aspose.Imaging pour .NET. Suivez notre guide détaillé pour améliorer le rendu visuel de votre application."
-"title": "Convertir EMF en PNG à l'aide de polices personnalisées dans Aspose.Imaging pour .NET &#58; un guide étape par étape"
+"title": "Convertir EMF en PNG à l'aide de polices personnalisées dans Aspose.Imaging pour .NET: un guide étape par étape"
 "url": "/fr/net/format-conversion-export/convert-emf-to-png-custom-fonts-aspose-imaging/"
 "weight": 1
 ---

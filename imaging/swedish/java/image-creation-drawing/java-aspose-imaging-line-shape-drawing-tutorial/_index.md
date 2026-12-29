@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du ritar linjer och former i Java med Aspose.Imaging. Den här handledningen behandlar installation, rittekniker och export av grafik som PDF-filer."
-"title": "Java linje- och formteckning med Aspose.Imaging &#5; En komplett handledning"
+"title": "Java linje- och formteckning med Aspose.Imaging: En komplett handledning"
 "url": "/sv/java/image-creation-drawing/java-aspose-imaging-line-shape-drawing-tutorial/"
 "weight": 1
 ---

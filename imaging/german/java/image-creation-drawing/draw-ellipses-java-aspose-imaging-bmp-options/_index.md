@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie mit Aspose.Imaging für Java Ellipsen auf Bitmap-Bildern zeichnen. Entdecken Sie, wie Sie BMP-Optionen für optimale Qualität konfigurieren und Ihre Bildbearbeitung optimieren."
-"title": "Zeichnen Sie Ellipsen in Java mit Aspose.Imaging&#58; BMP-Optionshandbuch"
+"title": "Zeichnen Sie Ellipsen in Java mit Aspose.Imaging: BMP-Optionshandbuch"
 "url": "/de/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

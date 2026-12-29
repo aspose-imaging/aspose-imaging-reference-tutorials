@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีใช้ Aspose.Imaging สำหรับ Java เพื่อแปลงไฟล์ SVG เป็นภาพ PNG คุณภาพสูงและวาดภาพแรสเตอร์แล้วบันทึกเป็น SVG ที่ปรับขนาดได้ เหมาะสำหรับนักพัฒนาที่ทำงานกับกราฟิก"
-"title": "Aspose.Imaging สำหรับ Java&#58; แปลง SVG เป็น PNG และวาดบนรูปภาพ"
+"title": "Aspose.Imaging สำหรับ Java: แปลง SVG เป็น PNG และวาดบนรูปภาพ"
 "url": "/th/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/"
 "weight": 1
 ---

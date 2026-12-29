@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Ismerje meg, hogyan valósíthat meg mért licencelést az Aspose.Imaging for .NET segítségével. Ez az útmutató a beállítást, a konfigurációt és a gyakorlati alkalmazásokat ismerteti az API-használat hatékony optimalizálása érdekében."
-"title": "Mért licencelés megvalósítása az Aspose.Imaging for .NET-ben&#58; Átfogó útmutató"
+"title": "Mért licencelés megvalósítása az Aspose.Imaging for .NET-ben: Átfogó útmutató"
 "url": "/hu/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

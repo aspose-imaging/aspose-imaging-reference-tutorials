@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีการวาดส่วนโค้งโดยใช้ Aspose.Imaging สำหรับ Java ด้วยคู่มือฉบับสมบูรณ์นี้ ปรับปรุงภาพบิตแมปของคุณได้อย่างง่ายดายโดยเชี่ยวชาญการจัดการภาพและการวาดกราฟิก"
-"title": "Aspose.Imaging Java&#58; วิธีการวาดส่วนโค้งบนภาพบิตแมป (คู่มือฉบับสมบูรณ์)"
+"title": "Aspose.Imaging Java: วิธีการวาดส่วนโค้งบนภาพบิตแมป (คู่มือฉบับสมบูรณ์)"
 "url": "/th/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

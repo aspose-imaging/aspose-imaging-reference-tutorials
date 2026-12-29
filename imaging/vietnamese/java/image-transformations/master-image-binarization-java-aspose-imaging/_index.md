@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách thực hiện nhị phân hóa hình ảnh bằng ngưỡng cố định trong Java với Aspose.Imaging. Đơn giản hóa các dự án trích xuất dữ liệu và OCR của bạn ngay hôm nay."
-"title": "Hướng dẫn về nhị phân hóa hình ảnh Java với Aspose.Imaging&#58; ngưỡng cố định"
+"title": "Hướng dẫn về nhị phân hóa hình ảnh Java với Aspose.Imaging: ngưỡng cố định"
 "url": "/vi/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

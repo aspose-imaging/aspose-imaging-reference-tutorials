@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Advanced Custom Rasterization for EMF, ODG, SVG, WMF"
+title: "Aspose.Imaging Java: Advanced Custom Rasterization for EMF, ODG, SVG, WMF"
 description: "Learn to customize rasterization in Aspose.Imaging Java. Convert vector formats like EMF, ODG, SVG, and WMF into high-quality PNGs with ease."
 date: "2025-06-04"
 weight: 1

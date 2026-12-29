@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tanuld meg, hogyan konvertálhatsz CAD fájlokat PSD formátumba az Aspose.Imaging segítségével .NET-ben. Ez az útmutató a betöltést, az exportálást és a konvertálás utáni tisztítást ismerteti."
-"title": "Aspose.Imaging .NET&#58; CAD-ből PSD-be konvertálási útmutató a zökkenőmentes formátumkonverzióhoz"
+"title": "Aspose.Imaging .NET: CAD-ből PSD-be konvertálási útmutató a zökkenőmentes formátumkonverzióhoz"
 "url": "/hu/net/format-conversion-export/master-aspose-imaging-net-cad-psd-export-guide/"
 "weight": 1
 ---

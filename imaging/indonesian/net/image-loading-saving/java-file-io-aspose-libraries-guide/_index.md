@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengelola operasi file secara efisien dalam aplikasi Java dengan pustaka Aspose. Panduan ini mencakup membaca, menulis, dan mengintegrasikan Aspose.Imaging dengan Java."
-"title": "Kuasai Java File I/O Menggunakan Pustaka Aspose&#58; Panduan Lengkap untuk Memuat & Menyimpan Gambar"
+"title": "Kuasai Java File I/O Menggunakan Pustaka Aspose: Panduan Lengkap untuk Memuat & Menyimpan Gambar"
 "url": "/id/net/image-loading-saving/java-file-io-aspose-libraries-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer geavanceerde beeldverwerking in Java met Aspose.Imaging. Leer efficiënt afbeeldingen laden, filteren en opslaan."
-"title": "Aspose.Imaging voor Java&#58; geavanceerde beeldverwerkingstechnieken"
+"title": "Aspose.Imaging voor Java: geavanceerde beeldverwerkingstechnieken"
 "url": "/nl/java/image-loading-saving/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

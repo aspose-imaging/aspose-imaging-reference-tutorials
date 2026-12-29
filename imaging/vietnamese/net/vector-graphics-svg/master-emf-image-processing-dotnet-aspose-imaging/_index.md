@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và lưu hình ảnh EMF+ bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, xử lý siêu dữ liệu và các kỹ thuật nâng cao."
-"title": "Làm chủ xử lý hình ảnh EMF+ trong .NET với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ xử lý hình ảnh EMF+ trong .NET với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/vector-graphics-svg/master-emf-image-processing-dotnet-aspose-imaging/"
 "weight": 1
 ---

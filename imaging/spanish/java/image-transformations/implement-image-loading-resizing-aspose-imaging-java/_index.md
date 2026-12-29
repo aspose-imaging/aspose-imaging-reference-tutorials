@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar y redimensionar imágenes JPEG de forma eficiente con Aspose.Imaging para Java. Mejore sus habilidades de procesamiento de imágenes con nuestro tutorial paso a paso."
-"title": "Carga y redimensionamiento de imágenes maestras con Aspose.Imaging para Java&#58; guía completa"
+"title": "Carga y redimensionamiento de imágenes maestras con Aspose.Imaging para Java: guía completa"
 "url": "/es/java/image-transformations/implement-image-loading-resizing-aspose-imaging-java/"
 "weight": 1
 ---

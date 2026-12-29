@@ -1,5 +1,5 @@
 ---
-title: "Adjust Image Brightness Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Adjust Image Brightness Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to adjust image brightness with Aspose.Imaging for .NET. This guide covers loading, manipulating, and saving images, perfect for enhancing your .NET applications."
 date: "2025-06-02"
 weight: 1

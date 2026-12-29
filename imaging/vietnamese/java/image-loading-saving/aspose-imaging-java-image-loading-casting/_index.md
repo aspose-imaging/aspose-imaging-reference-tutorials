@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách tải và truyền hình ảnh hiệu quả bằng Aspose.Imaging for Java. Hướng dẫn này bao gồm các kỹ thuật thiết yếu, thiết lập và ứng dụng thực tế để thao tác hình ảnh liền mạch."
-"title": "Aspose.Imaging cho Java&#58; Kỹ thuật tải và đúc hình ảnh chính"
+"title": "Aspose.Imaging cho Java: Kỹ thuật tải và đúc hình ảnh chính"
 "url": "/vi/java/image-loading-saving/aspose-imaging-java-image-loading-casting/"
 "weight": 1
 ---

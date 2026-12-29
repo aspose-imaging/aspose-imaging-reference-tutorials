@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat dan memproses file SVG secara efisien menggunakan Aspose.Imaging untuk Java. Kuasai teknik-teknik utama dan opsi konfigurasi."
-"title": "Memuat Gambar SVG di Java dengan Aspose.Imaging&#58; Panduan Langkah demi Langkah"
+"title": "Memuat Gambar SVG di Java dengan Aspose.Imaging: Panduan Langkah demi Langkah"
 "url": "/id/java/vector-graphics-svg/load-svg-image-aspose-imaging-java/"
 "weight": 1
 ---

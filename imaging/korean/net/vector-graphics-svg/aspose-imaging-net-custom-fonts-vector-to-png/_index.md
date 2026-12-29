@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "사용자 지정 글꼴을 사용하고 SVG와 같은 벡터 그래픽을 일관된 렌더링으로 PNG로 변환하는 방법을 배우면서 Aspose.Imaging for .NET을 완벽하게 익혀보세요. .NET 개발자에게 안성맞춤입니다."
-"title": "Aspose.Imaging .NET&#58; 사용자 정의 글꼴을 사용하여 벡터 그래픽을 PNG로 변환"
+"title": "Aspose.Imaging .NET: 사용자 정의 글꼴을 사용하여 벡터 그래픽을 PNG로 변환"
 "url": "/ko/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer EMF-afbeeldingen laden, bijsnijden en opslaan met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "EMF-afbeeldingen laden en bijsnijden met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "EMF-afbeeldingen laden en bijsnijden met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-transformations/load-crop-emf-images-aspose-imaging-net/"
 "weight": 1
 ---

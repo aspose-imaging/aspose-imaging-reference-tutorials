@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 SVG 파일을 고품질 PNG 이미지로 변환하고, 래스터 이미지에 그림을 그려 확장 가능한 SVG로 저장하는 방법을 알아보세요. 그래픽 작업 개발자에게 안성맞춤입니다."
-"title": "Aspose.Imaging for Java&#58; SVG를 PNG로 변환하고 이미지에 그리기"
+"title": "Aspose.Imaging for Java: SVG를 PNG로 변환하고 이미지에 그리기"
 "url": "/ko/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/"
 "weight": 1
 ---

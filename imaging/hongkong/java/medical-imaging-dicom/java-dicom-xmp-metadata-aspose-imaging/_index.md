@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "了解如何使用 Aspose.Imaging for Java 在 DICOM 檔案中有效新增和管理自訂 XMP 元數據，確保數位醫療保健中更好的數據管理。"
-"title": "使用 Java 增強 DICOM 映像 &#58; 使用 Aspose.Imaging 新增 XMP 元數據"
+"title": "使用 Java 增強 DICOM 映像: 使用 Aspose.Imaging 新增 XMP 元數據"
 "url": "/zh-hant/java/medical-imaging-dicom/java-dicom-xmp-metadata-aspose-imaging/"
 "weight": 1
 ---

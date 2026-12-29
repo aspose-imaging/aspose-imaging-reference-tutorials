@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 加载、修改和保存 DICOM 元数据。立即简化您的医学成像工作流程。"
-"title": "Aspose.Imaging for .NET&#58; 如何高效修改 DICOM 元数据"
+"title": "Aspose.Imaging for .NET: 如何高效修改 DICOM 元数据"
 "url": "/zh/net/medical-imaging-dicom/aspose-imaging-dotnet-modify-dicom-metadata/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u gedoseerde licenties implementeert met Aspose.Imaging voor .NET. Deze handleiding behandelt installatie, configuratie en praktische toepassingen om API-gebruik effectief te optimaliseren."
-"title": "Implementatie van Metered Licensing in Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Implementatie van Metered Licensing in Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

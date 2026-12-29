@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách vẽ đường, hình dạng và lưu chúng dưới dạng PDF bằng Aspose.Imaging cho .NET. Nâng cao ứng dụng đồ họa của bạn bằng các kỹ thuật vẽ chính xác."
-"title": "Làm chủ việc vẽ đường thẳng và hình dạng trong .NET với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc vẽ đường thẳng và hình dạng trong .NET với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/image-creation-drawing/master-dotnet-drawing-aspose-imaging-lines-shapes/"
 "weight": 1
 ---

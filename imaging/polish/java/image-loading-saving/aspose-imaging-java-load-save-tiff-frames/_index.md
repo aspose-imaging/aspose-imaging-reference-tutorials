@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak efektywnie ładować, manipulować i zapisywać klatki TIFF za pomocą Aspose.Imaging for Java. Ten przewodnik zawiera praktyczne kroki, które pomogą Ci ulepszyć aplikacje do przetwarzania obrazu."
-"title": "Aspose.Imaging Java&#58; Ładowanie i zapisywanie ramek TIFF w sposób wydajny"
+"title": "Aspose.Imaging Java: Ładowanie i zapisywanie ramek TIFF w sposób wydajny"
 "url": "/pl/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

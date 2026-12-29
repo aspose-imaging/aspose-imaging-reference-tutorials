@@ -1,5 +1,5 @@
 ---
-title: "Load and Validate APNG Images Using Aspose.Imaging in .NET&#58; A Developer's Guide"
+title: "Load and Validate APNG Images Using Aspose.Imaging in .NET: A Developer's Guide"
 description: "Learn how to efficiently load and validate Animated Portable Network Graphics (APNG) images using Aspose.Imaging for .NET. This guide covers setup, implementation, validation, and troubleshooting."
 date: "2025-06-03"
 weight: 1

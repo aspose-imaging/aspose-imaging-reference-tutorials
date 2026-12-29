@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naucz się automatyzować zadania przetwarzania obrazu w Javie za pomocą Aspose.Imaging. Odkryj techniki ładowania, zapisywania i stosowania zaawansowanych funkcji, takich jak narzędzie Magic Wand i efekty wtapiania."
-"title": "Opanuj przetwarzanie obrazów w Javie z Aspose.Imaging&#58; Podręcznik programisty"
+"title": "Opanuj przetwarzanie obrazów w Javie z Aspose.Imaging: Podręcznik programisty"
 "url": "/pl/java/getting-started/master-image-processing-java-aspose-imaging-guide/"
 "weight": 1
 ---

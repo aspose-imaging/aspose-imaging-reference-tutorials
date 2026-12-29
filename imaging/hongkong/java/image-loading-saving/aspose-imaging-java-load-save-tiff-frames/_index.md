@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging for Java 有效率地載入、操作和儲存 TIFF 幀。本指南提供增強影像處理應用程式的實用步驟。"
-"title": "Aspose.Imaging Java&#58;高效能載入和儲存 TIFF 幀"
+"title": "Aspose.Imaging Java:高效能載入和儲存 TIFF 幀"
 "url": "/zh-hant/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

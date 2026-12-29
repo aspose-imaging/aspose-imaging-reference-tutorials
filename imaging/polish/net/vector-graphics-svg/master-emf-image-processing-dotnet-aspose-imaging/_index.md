@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak ładować i zapisywać obrazy EMF+ za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, obsługę metadanych i zaawansowane techniki."
-"title": "Opanuj przetwarzanie obrazu EMF+ w .NET z Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Opanuj przetwarzanie obrazu EMF+ w .NET z Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/net/vector-graphics-svg/master-emf-image-processing-dotnet-aspose-imaging/"
 "weight": 1
 ---

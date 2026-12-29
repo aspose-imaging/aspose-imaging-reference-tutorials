@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Kuasai pemuatan dan pengubahan ukuran gambar yang efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup praktik terbaik, contoh kode, dan kiat performa untuk meningkatkan kemampuan pemrosesan gambar aplikasi Anda."
-"title": "Pemuatan & Pengubahan Ukuran Gambar yang Efisien dengan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Pemuatan & Pengubahan Ukuran Gambar yang Efisien dengan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-transformations/efficient-image-loading-resizing-aspose-imaging-net/"
 "weight": 1
 ---

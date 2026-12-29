@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Ismerje meg, hogyan állíthat helyre sérült TIFF fájlokat az Aspose.Imaging for .NET segítségével. Ez az útmutató a beállítást, a konfigurációt és a gyakorlati példákat ismerteti C#-ban."
-"title": "Aspose.Imaging .NET-hez&#58; Sérült TIFF fájlok helyreállítása C#-ban"
+"title": "Aspose.Imaging .NET-hez: Sérült TIFF fájlok helyreállítása C#-ban"
 "url": "/hu/net/format-specific-operations/aspose-imaging-tiff-recovery-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно загружать и обрабатывать файлы SVG с помощью Aspose.Imaging для Java. Основные ключевые методы и параметры конфигурации."
-"title": "Загрузка изображения SVG в Java с помощью Aspose.Imaging&#58; Пошаговое руководство"
+"title": "Загрузка изображения SVG в Java с помощью Aspose.Imaging: Пошаговое руководство"
 "url": "/ru/java/vector-graphics-svg/load-svg-image-aspose-imaging-java/"
 "weight": 1
 ---

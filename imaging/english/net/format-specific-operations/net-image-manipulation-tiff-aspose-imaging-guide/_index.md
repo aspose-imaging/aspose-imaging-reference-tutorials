@@ -1,5 +1,5 @@
 ---
-title: "Master Image Manipulation in .NET&#58; Convert & Align TIFF Images with Aspose.Imaging"
+title: "Master Image Manipulation in .NET: Convert & Align TIFF Images with Aspose.Imaging"
 description: "Learn how to master image manipulation in .NET by converting and aligning TIFF images using Aspose.Imaging. Follow this guide for seamless integration and powerful functionality."
 date: "2025-06-02"
 weight: 1

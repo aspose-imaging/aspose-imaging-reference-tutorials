@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Padroneggia l'elaborazione delle immagini implementando filtri di convoluzione con Aspose.Imaging .NET. Impara a creare e applicare kernel personalizzati per effetti immagine avanzati."
-"title": "Implementazione di filtri di convoluzione con Aspose.Imaging .NET&#58; una guida completa"
+"title": "Implementazione di filtri di convoluzione con Aspose.Imaging .NET: una guida completa"
 "url": "/it/net/image-filtering-effects/aspose-imaging-net-convolution-filters-guide/"
 "weight": 1
 ---

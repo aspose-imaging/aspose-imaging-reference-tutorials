@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как рисовать линии и фигуры в Java с помощью Aspose.Imaging. В этом руководстве рассматриваются настройка, методы рисования и экспорт графики в формате PDF."
-"title": "Рисование линий и фигур Java с помощью Aspose.Imaging&#58; Полное руководство"
+"title": "Рисование линий и фигур Java с помощью Aspose.Imaging: Полное руководство"
 "url": "/ru/java/image-creation-drawing/java-aspose-imaging-line-shape-drawing-tutorial/"
 "weight": 1
 ---

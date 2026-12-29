@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả hình ảnh TIFF nhiều khung sang JPEG bằng Java và Aspose.Imaging. Hướng dẫn này bao gồm thiết lập, lặp lại khung, cài đặt độ phân giải và lưu hình ảnh."
-"title": "Hướng dẫn Java&#58; Chuyển đổi khung TIFF sang JPEG bằng Aspose.Imaging"
+"title": "Hướng dẫn Java: Chuyển đổi khung TIFF sang JPEG bằng Aspose.Imaging"
 "url": "/vi/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

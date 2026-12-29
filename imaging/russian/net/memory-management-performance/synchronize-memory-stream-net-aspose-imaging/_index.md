@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как синхронизировать доступ к MemoryStream в .NET с помощью Aspose.Imaging. Повысьте производительность и безопасность потоков с помощью этого пошагового руководства."
-"title": "Синхронизация MemoryStream в .NET с Aspose.Imaging&#58; Подробное руководство"
+"title": "Синхронизация MemoryStream в .NET с Aspose.Imaging: Подробное руководство"
 "url": "/ru/net/memory-management-performance/synchronize-memory-stream-net-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je PNG-beeldverwerking in Java onder de knie krijgt met Aspose.Imaging voor het laden, opslaan en bewerken van afbeeldingen. Verbeter je applicaties vandaag nog!"
-"title": "PNG-beeldverwerking in Java met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "PNG-beeldverwerking in Java met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/"
 "weight": 1
 ---

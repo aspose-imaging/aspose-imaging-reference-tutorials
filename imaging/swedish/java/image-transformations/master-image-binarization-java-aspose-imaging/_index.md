@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du utför bildbinarisering med ett fast tröskelvärde i Java med Aspose.Imaging. Förenkla dina OCR- och dataextraktionsprojekt idag."
-"title": "Java-bildbinarisering med Aspose.Imaging&#50; Fixed Threshold-handledning"
+"title": "Java-bildbinarisering med Aspose.Imaging: Fixed Threshold-handledning"
 "url": "/sv/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

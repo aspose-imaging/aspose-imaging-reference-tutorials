@@ -1,5 +1,5 @@
 ---
-title: "How to Adjust DICOM Image Contrast Using Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "How to Adjust DICOM Image Contrast Using Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to adjust DICOM image contrast using Aspose.Imaging for .NET. This step-by-step guide covers loading, modifying, and saving medical images with enhanced clarity."
 date: "2025-06-03"
 weight: 1

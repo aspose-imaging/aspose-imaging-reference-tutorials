@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à récupérer et traiter des images TIFF corrompues avec Aspose.Imaging pour Java. Ce guide couvre la configuration, les techniques de récupération et l'optimisation des performances."
-"title": "Récupération de données Java TIFF avec Aspose.Imaging &#58; guide complet"
+"title": "Récupération de données Java TIFF avec Aspose.Imaging: guide complet"
 "url": "/fr/java/format-specific-operations/recover-tiff-data-aspose-imaging-java-guide/"
 "weight": 1
 ---

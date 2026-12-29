@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar imágenes eficientemente con Aspose.Imaging para Java. Este tutorial abarca la configuración, la gestión de recursos y las mejores prácticas."
-"title": "Cargar imágenes desde el disco con Aspose.Imaging para Java&#58; una guía completa"
+"title": "Cargar imágenes desde el disco con Aspose.Imaging para Java: una guía completa"
 "url": "/es/java/image-loading-saving/load-image-disk-aspose-imaging-java/"
 "weight": 1
 ---

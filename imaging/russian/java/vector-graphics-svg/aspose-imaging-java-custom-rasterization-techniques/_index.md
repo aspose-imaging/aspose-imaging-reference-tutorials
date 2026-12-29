@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как настроить растеризацию в Aspose.Imaging Java. С легкостью конвертируйте векторные форматы, такие как EMF, ODG, SVG и WMF, в высококачественные PNG."
-"title": "Aspose.Imaging Java&#58; Расширенная пользовательская растеризация для EMF, ODG, SVG, WMF"
+"title": "Aspose.Imaging Java: Расширенная пользовательская растеризация для EMF, ODG, SVG, WMF"
 "url": "/ru/java/vector-graphics-svg/aspose-imaging-java-custom-rasterization-techniques/"
 "weight": 1
 ---

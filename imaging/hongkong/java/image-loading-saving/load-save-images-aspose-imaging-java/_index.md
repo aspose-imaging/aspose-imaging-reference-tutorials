@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging for Java 有效地載入和儲存圖像。這份全面的指南將提升您的影像處理技能。"
-"title": "Aspose.Imaging for Java&#58;載入並儲存圖片教學"
+"title": "Aspose.Imaging for Java:載入並儲存圖片教學"
 "url": "/zh-hant/java/image-loading-saving/load-save-images-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "เรียนรู้การกำหนดค่าภาพ BMP ใน .NET โดยใช้ Aspose.Imaging เรียนรู้การตั้งค่าความลึกของสี เพิ่มประสิทธิภาพการทำงาน และนำแอปพลิเคชันในทางปฏิบัติไปใช้"
-"title": "การกำหนดค่ารูปภาพ BMP ใน .NET ด้วย Aspose.Imaging&#58; คู่มือฉบับสมบูรณ์"
+"title": "การกำหนดค่ารูปภาพ BMP ใน .NET ด้วย Aspose.Imaging: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/format-specific-operations/implement-net-bmp-configuration-aspose-imaging-guide/"
 "weight": 1
 ---

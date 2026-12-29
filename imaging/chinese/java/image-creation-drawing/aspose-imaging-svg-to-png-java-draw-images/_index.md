@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习如何使用 Aspose.Imaging for Java 将 SVG 文件转换为高质量的 PNG 图像，并在光栅图像上绘图，并将其保存为可缩放的 SVG 文件。非常适合图形开发人员。"
-"title": "Aspose.Imaging for Java&#58; 将 SVG 转换为 PNG 并在图像上绘图"
+"title": "Aspose.Imaging for Java: 将 SVG 转换为 PNG 并在图像上绘图"
 "url": "/zh/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/"
 "weight": 1
 ---

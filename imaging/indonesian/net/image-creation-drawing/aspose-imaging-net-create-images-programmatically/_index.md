@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara membuat gambar yang memukau secara terprogram menggunakan Aspose.Imaging untuk .NET. Kuasai pembuatan gambar, menggambar bentuk, dan menerapkan efek dengan panduan lengkap ini."
-"title": "Aspose.Imaging .NET&#58; Membuat dan Memanipulasi Gambar Secara Terprogram dalam C#"
+"title": "Aspose.Imaging .NET: Membuat dan Memanipulasi Gambar Secara Terprogram dalam C#"
 "url": "/id/net/image-creation-drawing/aspose-imaging-net-create-images-programmatically/"
 "weight": 1
 ---

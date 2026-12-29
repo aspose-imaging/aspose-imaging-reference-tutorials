@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi tệp CAD sang PSD bằng Aspose.Imaging trong .NET. Hướng dẫn này bao gồm tải, xuất và dọn dẹp sau khi chuyển đổi."
-"title": "Aspose.Imaging .NET&#58; Chuyển đổi CAD sang PSD Hướng dẫn chuyển đổi định dạng liền mạch"
+"title": "Aspose.Imaging .NET: Chuyển đổi CAD sang PSD Hướng dẫn chuyển đổi định dạng liền mạch"
 "url": "/vi/net/format-conversion-export/master-aspose-imaging-net-cad-psd-export-guide/"
 "weight": 1
 ---

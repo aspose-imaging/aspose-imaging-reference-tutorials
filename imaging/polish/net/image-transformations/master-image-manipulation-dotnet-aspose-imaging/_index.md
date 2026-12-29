@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie ładować, zapisywać z kompresją RLE4 i usuwać obrazy BMP za pomocą Aspose.Imaging dla .NET. Usprawnij zadania związane z przetwarzaniem obrazów dzięki naszemu szczegółowemu przewodnikowi."
-"title": "Opanuj manipulację obrazami w .NET&#58; przy użyciu Aspose.Imaging dla plików BMP"
+"title": "Opanuj manipulację obrazami w .NET: przy użyciu Aspose.Imaging dla plików BMP"
 "url": "/pl/net/image-transformations/master-image-manipulation-dotnet-aspose-imaging/"
 "weight": 1
 ---

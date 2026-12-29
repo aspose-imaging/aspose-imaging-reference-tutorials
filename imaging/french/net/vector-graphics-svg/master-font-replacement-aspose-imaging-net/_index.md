@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Découvrez comment remplacer facilement les polices manquantes dans vos images vectorielles avec Aspose.Imaging pour .NET. Ce guide explique comment définir les polices par défaut, gérer différents formats vectoriels et optimiser votre flux de traitement d'images."
-"title": "Maîtriser le remplacement des polices dans les métafichiers à l'aide d'Aspose.Imaging pour .NET &#58; un guide complet"
+"title": "Maîtriser le remplacement des polices dans les métafichiers à l'aide d'Aspose.Imaging pour .NET: un guide complet"
 "url": "/fr/net/vector-graphics-svg/master-font-replacement-aspose-imaging-net/"
 "weight": 1
 ---

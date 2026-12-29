@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak tworzyć i zapisywać ulepszone grafiki metaplikowe (EMF) z tekstem przy użyciu Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, rysowanie tekstu i zapisywanie grafiki wektorowej."
-"title": "Aspose.Imaging dla .NET&#58; Jak tworzyć i zapisywać grafikę EMF z tekstem"
+"title": "Aspose.Imaging dla .NET: Jak tworzyć i zapisywać grafikę EMF z tekstem"
 "url": "/pl/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

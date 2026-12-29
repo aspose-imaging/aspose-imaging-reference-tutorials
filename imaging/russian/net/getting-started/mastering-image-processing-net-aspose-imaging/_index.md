@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как освоить обработку изображений в .NET с помощью Aspose.Imaging. Это руководство охватывает эффективную загрузку, обрезку и сохранение изображений."
-"title": "Мастер обработки изображений в .NET с Aspose.Imaging&#58; Подробное руководство"
+"title": "Мастер обработки изображений в .NET с Aspose.Imaging: Подробное руководство"
 "url": "/ru/net/getting-started/mastering-image-processing-net-aspose-imaging/"
 "weight": 1
 ---

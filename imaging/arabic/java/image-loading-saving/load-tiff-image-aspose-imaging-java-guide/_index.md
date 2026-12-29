@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "تعرّف على كيفية تحميل ومعالجة صور TIFF باستخدام Aspose.Imaging لجافا. استكشف الإعداد والأمثلة ونصائح التحسين لمعالجة الصور بكفاءة."
-"title": "تحميل صور TIFF في Java باستخدام Aspose.Imaging&#58; الدليل الكامل"
+"title": "تحميل صور TIFF في Java باستخدام Aspose.Imaging: الدليل الكامل"
 "url": "/ar/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/"
 "weight": 1
 ---

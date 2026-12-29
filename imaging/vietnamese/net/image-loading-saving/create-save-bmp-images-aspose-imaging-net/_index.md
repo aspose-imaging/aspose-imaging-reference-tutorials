@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách tạo và lưu hình ảnh bitmap (BMP) theo chương trình bằng Aspose.Imaging cho .NET. Thực hiện theo hướng dẫn từng bước này về cách cấu hình tùy chọn BMP, tạo hình ảnh và tối ưu hóa hiệu suất."
-"title": "Cách tạo và lưu ảnh BMP bằng Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo và lưu ảnh BMP bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/image-loading-saving/create-save-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

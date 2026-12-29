@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi ảnh GIF sang định dạng JPEG với kiểu màu thang độ xám và nén lũy tiến bằng Aspose.Imaging cho .NET. Hướng dẫn từng bước này bao gồm cài đặt, cấu hình và triển khai."
-"title": "Hướng dẫn toàn diện&#58; Chuyển đổi GIF sang JPEG với Grayscale và Nén lũy tiến bằng Aspose.Imaging .NET"
+"title": "Hướng dẫn toàn diện: Chuyển đổi GIF sang JPEG với Grayscale và Nén lũy tiến bằng Aspose.Imaging .NET"
 "url": "/vi/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

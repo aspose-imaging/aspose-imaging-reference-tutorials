@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как настроить яркость изображений DICOM и сохранить их в формате BMP с помощью Aspose.Imaging для .NET. В этом руководстве рассматриваются настройка, реализация и передовые практики."
-"title": "Настройка и сохранение изображений DICOM в формате BMP с помощью Aspose.Imaging для .NET&#58; Полное руководство"
+"title": "Настройка и сохранение изображений DICOM в формате BMP с помощью Aspose.Imaging для .NET: Полное руководство"
 "url": "/ru/net/medical-imaging-dicom/adjust-dicom-brightness-save-as-bmp-aspose-imaging-net/"
 "weight": 1
 ---

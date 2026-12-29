@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a procesar y comprimir imágenes DICOM eficientemente con Aspose.Imaging para Java. Domine las técnicas de compresión JPEG, JPEG2000 y RLE para un mejor almacenamiento y transmisión."
-"title": "Optimizar imágenes DICOM con Aspose.Imaging Java&#58; Guía de compresión y procesamiento"
+"title": "Optimizar imágenes DICOM con Aspose.Imaging Java: Guía de compresión y procesamiento"
 "url": "/es/java/medical-imaging-dicom/dicom-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je BMP-images in Java kunt maken met Aspose.Imaging. Deze handleiding behandelt het beheer van tijdelijke bestanden, streamverwerking en de configuratie van images voor efficiënte verwerking."
-"title": "Maak BMP-afbeeldingen in Java met Aspose.Imaging&#58; stapsgewijze handleiding"
+"title": "Maak BMP-afbeeldingen in Java met Aspose.Imaging: stapsgewijze handleiding"
 "url": "/nl/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/"
 "weight": 1
 ---

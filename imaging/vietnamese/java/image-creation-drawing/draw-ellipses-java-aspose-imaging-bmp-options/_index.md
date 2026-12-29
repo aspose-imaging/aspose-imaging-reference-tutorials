@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách vẽ hình elip trên ảnh bitmap bằng Aspose.Imaging cho Java. Khám phá cách cấu hình tùy chọn BMP để có chất lượng tối ưu và hợp lý hóa các tác vụ thao tác hình ảnh của bạn."
-"title": "Vẽ hình elip trong Java bằng Aspose.Imaging&#58; Hướng dẫn tùy chọn BMP"
+"title": "Vẽ hình elip trong Java bằng Aspose.Imaging: Hướng dẫn tùy chọn BMP"
 "url": "/vi/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

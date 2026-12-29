@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Beheers het blenden van afbeeldingen met Aspose.Imaging voor Java. Leer hoe je afbeeldingen kunt overlappen met alfatransparantie met behulp van deze uitgebreide tutorial."
-"title": "Afbeeldingen mengen met Aspose.Imaging voor Java&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen mengen met Aspose.Imaging voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/image-creation-drawing/blend-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

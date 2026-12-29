@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Maîtrisez le dessin d'ellipses avec des contours pointillés et continus en Java grâce à Aspose.Imaging. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques pour les développeurs."
-"title": "Comment dessiner des ellipses en Java avec Aspose.Imaging &#58; contours pointillés et continus"
+"title": "Comment dessiner des ellipses en Java avec Aspose.Imaging: contours pointillés et continus"
 "url": "/fr/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

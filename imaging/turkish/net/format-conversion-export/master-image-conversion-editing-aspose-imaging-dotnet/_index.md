@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "JPEG/PNG görüntülerini TGA formatına nasıl dönüştüreceğinizi ve Aspose.Imaging for .NET kullanarak meta verileri nasıl düzenleyeceğinizi öğrenin. Bu verimli görüntü işleme teknikleriyle iş akışınızı kolaylaştırın."
-"title": "Aspose.Imaging for .NET&#58; JPEG to TGA ve Meta Veri Düzenleme ile Usta Görüntü Dönüştürme ve Düzenleme"
+"title": "Aspose.Imaging for .NET: JPEG to TGA ve Meta Veri Düzenleme ile Usta Görüntü Dönüştürme ve Düzenleme"
 "url": "/tr/net/format-conversion-export/master-image-conversion-editing-aspose-imaging-dotnet/"
 "weight": 1
 ---

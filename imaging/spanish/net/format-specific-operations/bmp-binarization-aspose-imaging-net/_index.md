@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a binarizar imágenes BMP con el algoritmo de umbral Bradley en Aspose.Imaging para .NET. Siga esta guía paso a paso para un procesamiento de imágenes eficiente."
-"title": "Binarización de imágenes BMP con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Binarización de imágenes BMP con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-specific-operations/bmp-binarization-aspose-imaging-net/"
 "weight": 1
 ---

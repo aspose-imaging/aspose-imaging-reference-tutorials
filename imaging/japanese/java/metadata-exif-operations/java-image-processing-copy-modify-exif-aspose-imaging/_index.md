@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Javaを使用してJPEG画像のメタデータを効率的に管理および変更する方法を学びます。デジタルアセットのEXIFデータを更新するテクニックを習得します。"
-"title": "Java画像処理をマスターする&#58; Aspose.ImagingでEXIFデータを変更する"
+"title": "Java画像処理をマスターする: Aspose.ImagingでEXIFデータを変更する"
 "url": "/ja/java/metadata-exif-operations/java-image-processing-copy-modify-exif-aspose-imaging/"
 "weight": 1
 ---

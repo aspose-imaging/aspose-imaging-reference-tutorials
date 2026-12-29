@@ -1,5 +1,5 @@
 ---
-title: "Create BMP Images in Java with Aspose.Imaging&#58; Step-by-Step Guide"
+title: "Create BMP Images in Java with Aspose.Imaging: Step-by-Step Guide"
 description: "Master creating BMP images in Java using Aspose.Imaging. This guide covers temporary file management, stream handling, and image configuration for efficient processing."
 date: "2025-06-04"
 weight: 1

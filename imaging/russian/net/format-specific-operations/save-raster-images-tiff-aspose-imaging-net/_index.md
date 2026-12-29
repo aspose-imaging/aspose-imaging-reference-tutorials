@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как сохранять растровые изображения в виде файлов TIFF с помощью Aspose.Imaging для .NET со сжатием AdobeDeflate, оптимизируя размер файла без ущерба для качества."
-"title": "Сохранение растровых изображений в формате TIFF с помощью Aspose.Imaging .NET&#58; Руководство по сжатию AdobeDeflate"
+"title": "Сохранение растровых изображений в формате TIFF с помощью Aspose.Imaging .NET: Руководство по сжатию AdobeDeflate"
 "url": "/ru/net/format-specific-operations/save-raster-images-tiff-aspose-imaging-net/"
 "weight": 1
 ---

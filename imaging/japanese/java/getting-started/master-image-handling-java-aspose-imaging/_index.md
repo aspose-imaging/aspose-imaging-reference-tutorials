@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imagingを使用して、JavaでPNG画像を効率的に読み込み、圧縮する方法を学びます。実践的な例を通して、最適化された画像処理のテクニックを学びます。"
-"title": "Aspose.Imaging Java チュートリアル&#58; 画像の読み込みと圧縮のマスター"
+"title": "Aspose.Imaging Java チュートリアル: 画像の読み込みと圧縮のマスター"
 "url": "/ja/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

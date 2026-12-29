@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara membuat dan menyimpan grafik metafile yang disempurnakan (EMF) dengan teks menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pengaturan, menggambar teks, dan menyimpan grafik vektor Anda."
-"title": "Aspose.Imaging untuk .NET&#58; Cara Membuat dan Menyimpan Grafik EMF dengan Teks"
+"title": "Aspose.Imaging untuk .NET: Cara Membuat dan Menyimpan Grafik EMF dengan Teks"
 "url": "/id/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

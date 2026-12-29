@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Imaging for Java programot SVG fájlok kiváló minőségű PNG képekké konvertálásához, raszteres képekre rajzoláshoz és skálázható SVG-ként való mentéshez. Tökéletes grafikákkal dolgozó fejlesztők számára."
-"title": "Aspose.Imaging Java-hoz&#58; SVG konvertálása PNG-vé és képekre rajzolás"
+"title": "Aspose.Imaging Java-hoz: SVG konvertálása PNG-vé és képekre rajzolás"
 "url": "/hu/java/image-creation-drawing/aspose-imaging-svg-to-png-java-draw-images/"
 "weight": 1
 ---

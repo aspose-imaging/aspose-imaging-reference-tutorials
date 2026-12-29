@@ -1,5 +1,5 @@
 ---
-title: "Convert GIF to PDF in .NET using Aspose.Imaging&#58; Step-by-Step Guide"
+title: "Convert GIF to PDF in .NET using Aspose.Imaging: Step-by-Step Guide"
 description: "Learn how to convert GIF images to PDF documents seamlessly with Aspose.Imaging for .NET. Follow our step-by-step guide to integrate this powerful feature into your applications."
 date: "2025-06-03"
 weight: 1

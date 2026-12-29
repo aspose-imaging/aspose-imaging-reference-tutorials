@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET을 사용하여 이미지를 그리고 서식을 지정하는 방법을 알아보세요. 이 가이드에서는 라이브러리 설정, 사각형 그리기, 효율적인 이미지 저장 방법을 다룹니다."
-"title": "Aspose.Imaging for .NET을 사용하여 이미지를 그리거나 포맷하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 이미지를 그리거나 포맷하는 방법: 포괄적인 가이드"
 "url": "/ko/net/image-creation-drawing/draw-format-images-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java için Aspose.Imaging kullanarak AVIF görüntülerinin nasıl yükleneceğini ve işleneceğini öğrenin. Bu kılavuz, verimli görüntü işleme için kurulumu, uygulamayı ve en iyi uygulamaları kapsar."
-"title": "Java'da Aspose.Imaging ile AVIF Görüntülerini Yükleme&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Java'da Aspose.Imaging ile AVIF Görüntülerini Yükleme: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/java/image-loading-saving/load-avif-images-aspose-imaging-java/"
 "weight": 1
 ---

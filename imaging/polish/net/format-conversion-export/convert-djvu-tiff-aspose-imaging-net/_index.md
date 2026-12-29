@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak konwertować obrazy DjVu do TIFF za pomocą Aspose.Imaging dla .NET z tym kompleksowym przewodnikiem. Idealny dla programistów i projektantów graficznych."
-"title": "Konwersja DjVu do TIFF za pomocą Aspose.Imaging .NET&#58; Przewodnik krok po kroku"
+"title": "Konwersja DjVu do TIFF za pomocą Aspose.Imaging .NET: Przewodnik krok po kroku"
 "url": "/pl/net/format-conversion-export/convert-djvu-tiff-aspose-imaging-net/"
 "weight": 1
 ---

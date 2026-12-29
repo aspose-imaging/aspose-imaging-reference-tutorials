@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải hình ảnh và truy xuất siêu dữ liệu bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, tải và truy xuất ngày sửa đổi."
-"title": "Làm chủ Xử lý hình ảnh trong .NET với Aspose.Imaging&#58; Tải hình ảnh & Truy xuất siêu dữ liệu"
+"title": "Làm chủ Xử lý hình ảnh trong .NET với Aspose.Imaging: Tải hình ảnh & Truy xuất siêu dữ liệu"
 "url": "/vi/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Extract JPEG Thumbnails with Aspose.Imaging for Java&#58; Step-by-Step Guide"
+title: "Extract JPEG Thumbnails with Aspose.Imaging for Java: Step-by-Step Guide"
 description: "Learn how to extract and save JPEG thumbnails using Aspose.Imaging for Java. This step-by-step guide covers loading images, accessing EXIF data, and saving BMP files efficiently."
 date: "2025-06-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à charger et convertir des images SVG en PNG avec Aspose.Imaging en Java. Optimisez vos projets grâce à de puissantes fonctionnalités de traitement d'images."
-"title": "Aspose.Imaging Java &#58; chargez et convertissez facilement des fichiers SVG en PNG"
+"title": "Aspose.Imaging Java: chargez et convertissez facilement des fichiers SVG en PNG"
 "url": "/fr/java/vector-graphics-svg/mastering-aspose-imaging-java-svg-load-convert/"
 "weight": 1
 ---

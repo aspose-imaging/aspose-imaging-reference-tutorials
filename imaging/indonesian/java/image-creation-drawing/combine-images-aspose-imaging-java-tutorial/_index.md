@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menggabungkan beberapa gambar dengan mudah menggunakan Aspose.Imaging untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Menggabungkan Gambar Menggunakan Aspose.Imaging di Java&#58; Panduan Lengkap"
+"title": "Cara Menggabungkan Gambar Menggunakan Aspose.Imaging di Java: Panduan Lengkap"
 "url": "/id/java/image-creation-drawing/combine-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

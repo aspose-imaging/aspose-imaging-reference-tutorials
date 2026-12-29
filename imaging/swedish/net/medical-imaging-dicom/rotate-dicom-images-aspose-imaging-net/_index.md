@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Bemästra konsten att rotera DICOM-bilder med Aspose.Imaging .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar."
-"title": "Rotera DICOM-bilder med Aspose.Imaging .NET&#5; En omfattande guide för utvecklare"
+"title": "Rotera DICOM-bilder med Aspose.Imaging .NET: En omfattande guide för utvecklare"
 "url": "/sv/net/medical-imaging-dicom/rotate-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

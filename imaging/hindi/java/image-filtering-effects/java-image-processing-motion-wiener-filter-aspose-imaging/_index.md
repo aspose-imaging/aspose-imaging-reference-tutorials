@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging का उपयोग करके Java में मोशन वीनर फ़िल्टर लागू करना सीखें। छवि स्पष्टता बढ़ाएँ और प्रभावी रूप से मोशन ब्लर को कम करें।"
-"title": "जावा मोशन वीनर फ़िल्टर Aspose.Imaging&#58; इमेज प्रोसेसिंग गाइड के साथ"
+"title": "जावा मोशन वीनर फ़िल्टर Aspose.Imaging: इमेज प्रोसेसिंग गाइड के साथ"
 "url": "/hi/java/image-filtering-effects/java-image-processing-motion-wiener-filter-aspose-imaging/"
 "weight": 1
 ---

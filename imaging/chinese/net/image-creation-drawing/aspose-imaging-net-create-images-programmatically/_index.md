@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "学习如何使用 Aspose.Imaging for .NET 以编程方式创建令人惊叹的图像。本指南内容全面，助您掌握图像创建、形状绘制和效果应用的技巧。"
-"title": "Aspose.Imaging .NET&#58; 使用 C# 编程创建和操作图像"
+"title": "Aspose.Imaging .NET: 使用 C# 编程创建和操作图像"
 "url": "/zh/net/image-creation-drawing/aspose-imaging-net-create-images-programmatically/"
 "weight": 1
 ---

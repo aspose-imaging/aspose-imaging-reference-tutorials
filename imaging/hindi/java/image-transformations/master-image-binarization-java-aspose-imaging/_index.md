@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging के साथ Java में एक निश्चित सीमा का उपयोग करके इमेज बाइनरीकरण करना सीखें। आज ही अपने OCR और डेटा निष्कर्षण प्रोजेक्ट को सरल बनाएँ।"
-"title": "Aspose.Imaging के साथ जावा इमेज बाइनरीकरण&#58; निश्चित सीमा ट्यूटोरियल"
+"title": "Aspose.Imaging के साथ जावा इमेज बाइनरीकरण: निश्चित सीमा ट्यूटोरियल"
 "url": "/hi/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

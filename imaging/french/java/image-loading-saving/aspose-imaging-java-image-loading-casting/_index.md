@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à charger et à diffuser efficacement des images avec Aspose.Imaging pour Java. Ce guide présente les techniques essentielles, la configuration et les applications pratiques pour une manipulation d'images fluide."
-"title": "Aspose.Imaging pour Java &#58; techniques de chargement et de conversion d'images principales"
+"title": "Aspose.Imaging pour Java: techniques de chargement et de conversion d'images principales"
 "url": "/fr/java/image-loading-saving/aspose-imaging-java-image-loading-casting/"
 "weight": 1
 ---

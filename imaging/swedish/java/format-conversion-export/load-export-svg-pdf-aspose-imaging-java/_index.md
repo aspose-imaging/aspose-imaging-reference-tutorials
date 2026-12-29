@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du effektivt konverterar SVG-filer till PDF med Aspose.Imaging för Java. Hantera teckensnitt, optimera prestanda och implementera i verkliga scenarier."
-"title": "Aspose.Imaging Java&#50; Konvertera SVG till PDF med teckensnittshantering"
+"title": "Aspose.Imaging Java: Konvertera SVG till PDF med teckensnittshantering"
 "url": "/sv/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

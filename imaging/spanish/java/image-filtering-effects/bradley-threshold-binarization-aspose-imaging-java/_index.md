@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a implementar la binarización de imágenes mediante el algoritmo de umbral de Bradley con Aspose.Imaging para Java. Mejore sus habilidades de procesamiento de imágenes."
-"title": "Binarización de umbral de Bradley con Aspose.Imaging para Java&#58; guía paso a paso"
+"title": "Binarización de umbral de Bradley con Aspose.Imaging para Java: guía paso a paso"
 "url": "/es/java/image-filtering-effects/bradley-threshold-binarization-aspose-imaging-java/"
 "weight": 1
 ---

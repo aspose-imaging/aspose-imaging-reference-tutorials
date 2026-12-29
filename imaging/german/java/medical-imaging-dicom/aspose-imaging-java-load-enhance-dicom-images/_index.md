@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lernen Sie, DICOM-Bilder mit Aspose.Imaging für Java zu laden, zu optimieren und zu speichern. Optimieren Sie Ihre medizinischen Bildgebungsprojekte mit erweiterten Gamma-Anpassungen und Formatkonvertierungen."
-"title": "Aspose.Imaging Java&#58; Master DICOM-Bildverarbeitung und -verbesserung"
+"title": "Aspose.Imaging Java: Master DICOM-Bildverarbeitung und -verbesserung"
 "url": "/de/java/medical-imaging-dicom/aspose-imaging-java-load-enhance-dicom-images/"
 "weight": 1
 ---

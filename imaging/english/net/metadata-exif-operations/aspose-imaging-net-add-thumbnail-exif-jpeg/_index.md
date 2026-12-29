@@ -1,5 +1,5 @@
 ---
-title: "Add Thumbnail to EXIF in JPEG Using Aspose.Imaging .NET&#58; A Step-by-Step Guide"
+title: "Add Thumbnail to EXIF in JPEG Using Aspose.Imaging .NET: A Step-by-Step Guide"
 description: "Learn how to embed thumbnails into the EXIF data of JPEG files using Aspose.Imaging for .NET. Enhance image metadata management with this comprehensive guide."
 date: "2025-06-03"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习如何使用 Java 和 Aspose.Imaging 将多帧 TIFF 图像高效转换为 JPEG。本指南涵盖设置、帧迭代、分辨率设置以及图像保存。"
-"title": "Java 指南&#58;使用 Aspose.Imaging 将 TIFF 帧转换为 JPEG"
+"title": "Java 指南:使用 Aspose.Imaging 将 TIFF 帧转换为 JPEG"
 "url": "/zh/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

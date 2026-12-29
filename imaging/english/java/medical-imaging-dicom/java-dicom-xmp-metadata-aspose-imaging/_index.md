@@ -1,5 +1,5 @@
 ---
-title: "Enhance DICOM Images with Java&#58; Add XMP Metadata Using Aspose.Imaging"
+title: "Enhance DICOM Images with Java: Add XMP Metadata Using Aspose.Imaging"
 description: "Learn how to efficiently add and manage custom XMP metadata in DICOM files using Aspose.Imaging for Java, ensuring better data management in digital healthcare."
 date: "2025-06-04"
 weight: 1

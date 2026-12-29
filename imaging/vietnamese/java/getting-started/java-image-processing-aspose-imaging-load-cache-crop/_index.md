@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách làm chủ xử lý hình ảnh trong Java bằng Aspose.Imaging. Hướng dẫn này bao gồm cách tải hình ảnh vào đối tượng RasterImage, tối ưu hóa hiệu suất thông qua bộ nhớ đệm và cắt các phần một cách hiệu quả."
-"title": "Xử lý hình ảnh Java với Aspose.Imaging&#58; Tải, Bộ nhớ đệm và Cắt"
+"title": "Xử lý hình ảnh Java với Aspose.Imaging: Tải, Bộ nhớ đệm và Cắt"
 "url": "/vi/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

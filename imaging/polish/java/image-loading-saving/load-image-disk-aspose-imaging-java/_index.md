@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak skutecznie ładować obrazy za pomocą Aspose.Imaging dla Java. Ten samouczek obejmuje konfigurację, zarządzanie zasobami i najlepsze praktyki."
-"title": "Ładowanie obrazów z dysku za pomocą Aspose.Imaging dla Java&#58; Kompletny przewodnik"
+"title": "Ładowanie obrazów z dysku za pomocą Aspose.Imaging dla Java: Kompletny przewodnik"
 "url": "/pl/java/image-loading-saving/load-image-disk-aspose-imaging-java/"
 "weight": 1
 ---

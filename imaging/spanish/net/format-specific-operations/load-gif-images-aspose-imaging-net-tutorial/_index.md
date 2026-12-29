@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a cargar y manipular imágenes GIF de forma eficiente en sus aplicaciones .NET con Aspose.Imaging. Esta guía completa abarca la configuración, ejemplos de código y consejos de rendimiento."
-"title": "Cómo cargar y manipular imágenes GIF en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Cómo cargar y manipular imágenes GIF en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/format-specific-operations/load-gif-images-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

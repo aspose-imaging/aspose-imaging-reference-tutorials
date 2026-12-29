@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je Java-beeldverwerking onder de knie krijgt met Aspose.Imaging. Deze handleiding behandelt het laden, cachen, aanpassen van gamma en het efficiënt opslaan van afbeeldingen."
-"title": "Java-beeldverwerking met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Java-beeldverwerking met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

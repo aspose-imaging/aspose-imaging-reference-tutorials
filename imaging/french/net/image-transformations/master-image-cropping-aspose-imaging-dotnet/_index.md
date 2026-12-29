@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à recadrer efficacement des images avec Aspose.Imaging pour .NET. Ce guide couvre la configuration, les techniques et les applications pratiques."
-"title": "Maîtriser le recadrage d'images dans .NET avec Aspose.Imaging &#58; un guide étape par étape"
+"title": "Maîtriser le recadrage d'images dans .NET avec Aspose.Imaging: un guide étape par étape"
 "url": "/fr/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

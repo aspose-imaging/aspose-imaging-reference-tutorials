@@ -1,5 +1,5 @@
 ---
-title: "Master Image Handling in .NET with Aspose.Imaging&#58; Load and Save PNG Images Easily"
+title: "Master Image Handling in .NET with Aspose.Imaging: Load and Save PNG Images Easily"
 description: "Learn how to efficiently load and save images as PNG using Aspose.Imaging for .NET. This guide covers loading, manipulation, and saving techniques."
 date: "2025-06-03"
 weight: 1

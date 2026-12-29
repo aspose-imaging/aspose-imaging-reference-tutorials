@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak efektivně načítat, manipulovat a ukládat obrázky pomocí Aspose.Imaging pro .NET. Ideální pro vývojáře, kteří potřebují robustní řešení pro zpracování obrazu."
-"title": "Zvládnutí práce s obrázky v .NET&#58; Komplexní průvodce Aspose.Imaging"
+"title": "Zvládnutí práce s obrázky v .NET: Komplexní průvodce Aspose.Imaging"
 "url": "/cs/net/format-conversion-export/mastering-dotnet-image-handling-aspose-imaging/"
 "weight": 1
 ---

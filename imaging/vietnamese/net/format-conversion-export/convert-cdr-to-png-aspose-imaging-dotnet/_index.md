@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi tệp CorelDRAW (CDR) sang PNG bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Chuyển đổi CDR sang PNG bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi CDR sang PNG bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-conversion-export/convert-cdr-to-png-aspose-imaging-dotnet/"
 "weight": 1
 ---

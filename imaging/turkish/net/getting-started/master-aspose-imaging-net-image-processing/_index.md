@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging .NET'i kullanarak görüntüleri kolayca yüklemeyi, filtrelemeyi ve kaydetmeyi öğrenin. Bu kılavuz, kurulumu, Gaussian Wiener filtrelerini uygulamayı ve performansı optimize etmeyi kapsar."
-"title": "Etkili Görüntü İşleme için Aspose.Imaging .NET'i Kullanın&#58; Yükleyin, Filtreleyin ve Kaydedin"
+"title": "Etkili Görüntü İşleme için Aspose.Imaging .NET'i Kullanın: Yükleyin, Filtreleyin ve Kaydedin"
 "url": "/tr/net/getting-started/master-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

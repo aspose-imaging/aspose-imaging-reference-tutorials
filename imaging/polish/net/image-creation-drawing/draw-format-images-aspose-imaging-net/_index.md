@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak rysować i formatować obrazy za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurowanie biblioteki, rysowanie prostokątów i efektywne zapisywanie obrazów."
-"title": "Jak rysować i formatować obrazy za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak rysować i formatować obrazy za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-creation-drawing/draw-format-images-aspose-imaging-net/"
 "weight": 1
 ---

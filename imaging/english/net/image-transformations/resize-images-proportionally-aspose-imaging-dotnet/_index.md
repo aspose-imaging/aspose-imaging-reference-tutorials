@@ -1,5 +1,5 @@
 ---
-title: "Proportional Image Resizing in .NET with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Proportional Image Resizing in .NET with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to resize images proportionally using Aspose.Imaging for .NET, ensuring image quality and aspect ratio. Follow this step-by-step guide for seamless implementation."
 date: "2025-06-03"
 weight: 1

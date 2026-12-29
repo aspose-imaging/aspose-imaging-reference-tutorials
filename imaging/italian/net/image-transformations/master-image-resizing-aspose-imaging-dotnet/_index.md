@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Impara a ridimensionare le immagini in modo efficiente utilizzando Aspose.Imaging per .NET. Questa guida illustra il ricampionamento di Lanczos, garantendo risultati di alta qualità."
-"title": "Ridimensionamento delle immagini in .NET con Aspose.Imaging&#58; una guida completa"
+"title": "Ridimensionamento delle immagini in .NET con Aspose.Imaging: una guida completa"
 "url": "/it/net/image-transformations/master-image-resizing-aspose-imaging-dotnet/"
 "weight": 1
 ---

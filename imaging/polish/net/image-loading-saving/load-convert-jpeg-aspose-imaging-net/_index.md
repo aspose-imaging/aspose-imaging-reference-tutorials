@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak ładować, konwertować i stosować profile kolorów do obrazów JPEG przy użyciu Aspose.Imaging dla .NET. Zapewnij dokładne zarządzanie kolorami w swoich projektach."
-"title": "Jak ładować i konwertować obrazy JPEG za pomocą Aspose.Imaging dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak ładować i konwertować obrazy JPEG za pomocą Aspose.Imaging dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/image-loading-saving/load-convert-jpeg-aspose-imaging-net/"
 "weight": 1
 ---

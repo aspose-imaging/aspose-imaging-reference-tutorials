@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a dominar el procesamiento de imágenes en .NET con Aspose.Imaging. Esta guía explica cómo cargar, normalizar y ajustar imágenes eficazmente."
-"title": "Domine el procesamiento de imágenes en .NET con Aspose.Imaging&#58; una guía completa para desarrolladores"
+"title": "Domine el procesamiento de imágenes en .NET con Aspose.Imaging: una guía completa para desarrolladores"
 "url": "/es/net/advanced-drawing-graphics/master-image-processing-net-aspose-imaging-guide/"
 "weight": 1
 ---

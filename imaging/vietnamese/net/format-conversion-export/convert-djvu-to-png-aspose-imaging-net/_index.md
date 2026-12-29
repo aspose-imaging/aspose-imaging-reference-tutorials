@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi tệp DJVU sang hình ảnh PNG bằng Aspose.Imaging trong .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các ứng dụng thực tế."
-"title": "Chuyển đổi DJVU sang PNG bằng Aspose.Imaging .NET&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Chuyển đổi DJVU sang PNG bằng Aspose.Imaging .NET: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/format-conversion-export/convert-djvu-to-png-aspose-imaging-net/"
 "weight": 1
 ---

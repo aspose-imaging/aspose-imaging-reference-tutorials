@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menggunakan Aspose.Imaging .NET untuk manipulasi gambar TIFF yang lancar. Panduan ini mencakup cara menyalin, mengganti nama, dan memodifikasi gambar TIFF secara efisien."
-"title": "Kuasai Manipulasi TIFF dengan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Kuasai Manipulasi TIFF dengan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/master-tiff-manipulation-aspose-imaging-net/"
 "weight": 1
 ---

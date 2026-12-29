@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 손상된 TIFF 파일을 복구하는 방법을 알아보세요. 이 가이드에서는 C#에서의 설정, 구성 및 실제 예제를 다룹니다."
-"title": "Aspose.Imaging for .NET&#58; C#에서 손상된 TIFF 파일 복구"
+"title": "Aspose.Imaging for .NET: C#에서 손상된 TIFF 파일 복구"
 "url": "/ko/net/format-specific-operations/aspose-imaging-tiff-recovery-net/"
 "weight": 1
 ---

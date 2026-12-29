@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как преобразовать изображение GIF в формат JPEG с типом цвета в оттенках серого и прогрессивным сжатием с помощью Aspose.Imaging для .NET. Это пошаговое руководство охватывает установку, настройку и реализацию."
-"title": "Полное руководство&#58; конвертация GIF в JPEG с оттенками серого и прогрессивным сжатием с использованием Aspose.Imaging .NET"
+"title": "Полное руководство: конвертация GIF в JPEG с оттенками серого и прогрессивным сжатием с использованием Aspose.Imaging .NET"
 "url": "/ru/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come ritagliare in modo efficiente le immagini Windows Metafile (WMF) utilizzando Aspose.Imaging per .NET. Questa guida illustra il caricamento, il ritaglio e il salvataggio delle immagini WMF con esempi di codice dettagliati."
-"title": "Come ritagliare le immagini WMF usando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Come ritagliare le immagini WMF usando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/image-transformations/crop-wmf-images-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả hình ảnh WMF sang định dạng WebP hiện đại bằng Aspose.Imaging cho .NET. Làm theo hướng dẫn toàn diện của chúng tôi để tối ưu hóa quy trình làm việc hình ảnh của bạn."
-"title": "Chuyển đổi WMF sang WebP bằng Aspose.Imaging cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi WMF sang WebP bằng Aspose.Imaging cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/image-loading-saving/load-convert-wmf-webp-aspose-imaging-net/"
 "weight": 1
 ---

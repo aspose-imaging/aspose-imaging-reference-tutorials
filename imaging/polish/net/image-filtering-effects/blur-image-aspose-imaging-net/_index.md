@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak stosować efekty rozmycia Gaussa do obrazów za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak rozmyć obraz za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak rozmyć obraz za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-filtering-effects/blur-image-aspose-imaging-net/"
 "weight": 1
 ---

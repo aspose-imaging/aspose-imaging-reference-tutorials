@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara mengelola file SVG di Java menggunakan Aspose.Imaging. Tutorial ini mencakup pemuatan, penyimpanan, penyematan sumber daya, dan pengeksporan gambar secara efektif."
-"title": "Manajemen SVG yang Efisien di Java dengan Aspose.Imaging&#58; Muat, Simpan, dan Ekspor"
+"title": "Manajemen SVG yang Efisien di Java dengan Aspose.Imaging: Muat, Simpan, dan Ekspor"
 "url": "/id/java/vector-graphics-svg/master-svg-handling-java-aspose-imaging/"
 "weight": 1
 ---

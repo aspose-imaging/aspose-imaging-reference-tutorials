@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a cargar y modificar imágenes PNG con Aspose.Imaging para .NET. Mejore sus proyectos con potentes técnicas de manipulación de imágenes."
-"title": "Domine la manipulación de imágenes PNG en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Domine la manipulación de imágenes PNG en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/format-specific-operations/master-png-image-manipulation-net-aspose-imaging/"
 "weight": 1
 ---

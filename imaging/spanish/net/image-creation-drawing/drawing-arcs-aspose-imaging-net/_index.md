@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a dibujar arcos en imágenes con Aspose.Imaging para .NET. Esta guía proporciona instrucciones paso a paso y ejemplos de código."
-"title": "Cómo dibujar arcos en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Cómo dibujar arcos en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/image-creation-drawing/drawing-arcs-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar y guardar imágenes como PDF fácilmente con Aspose.Imaging para Java. Domine las técnicas de procesamiento de imágenes que impulsan la productividad."
-"title": "Cargar y guardar imágenes como PDF con Aspose.Imaging en Java&#58; una guía completa"
+"title": "Cargar y guardar imágenes como PDF con Aspose.Imaging en Java: una guía completa"
 "url": "/es/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/"
 "weight": 1
 ---

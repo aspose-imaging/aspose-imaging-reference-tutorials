@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer afbeeldingen verwerken in Java met Aspose.Imaging. Deze handleiding behandelt het laden, identificeren van formaten, instellen van rasteropties en het renderen van tekst."
-"title": "Aspose.Imaging Java Tutorial&#58; beeldverwerking onder de knie krijgen en formaatidentificatie"
+"title": "Aspose.Imaging Java Tutorial: beeldverwerking onder de knie krijgen en formaatidentificatie"
 "url": "/nl/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

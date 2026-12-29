@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "使用 Aspose.Imaging 掌握 Java 影像處理。學習如何有效率地載入、二值化和保存 PNG 映像。非常適合開發人員增強應用程式。"
-"title": "Aspose.Imaging Java&#58; 為開發人員載入和二值化 PNG 映像"
+"title": "Aspose.Imaging Java: 為開發人員載入和二值化 PNG 映像"
 "url": "/zh-hant/java/image-creation-drawing/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

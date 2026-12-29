@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat dan mengompres gambar PNG secara efisien di Java menggunakan Aspose.Imaging. Temukan teknik untuk penanganan gambar yang optimal dengan contoh-contoh praktis."
-"title": "Tutorial Java Aspose.Imaging&#58; Menguasai Pemuatan dan Kompresi Gambar"
+"title": "Tutorial Java Aspose.Imaging: Menguasai Pemuatan dan Kompresi Gambar"
 "url": "/id/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert JPEG to Lossless CMYK with Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Convert JPEG to Lossless CMYK with Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Master converting JPEG images to lossless CMYK format using Aspose.Imaging for .NET. Learn how to maintain color integrity and enhance print quality."
 date: "2025-06-03"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je JPEG-afbeeldingen maakt, bewerkt en opslaat met Aspose.Imaging voor Java. Leer EXIF-gegevens bewerken en miniaturen toevoegen in deze gedetailleerde tutorial."
-"title": "Hoe u JPEG kunt manipuleren met Aspose.Imaging voor Java&#58; een complete gids"
+"title": "Hoe u JPEG kunt manipuleren met Aspose.Imaging voor Java: een complete gids"
 "url": "/nl/java/image-transformations/master-jpeg-manipulation-aspose-imaging-java/"
 "weight": 1
 ---

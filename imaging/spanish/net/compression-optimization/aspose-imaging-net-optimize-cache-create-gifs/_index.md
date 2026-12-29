@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a optimizar la configuración de caché y a crear GIF de paletas personalizadas con Aspose.Imaging para .NET. Mejore el rendimiento y personalice la salida de imágenes eficazmente."
-"title": "Optimice el procesamiento de imágenes con Aspose.Imaging para .NET&#58; configuración de caché y paletas GIF personalizadas"
+"title": "Optimice el procesamiento de imágenes con Aspose.Imaging para .NET: configuración de caché y paletas GIF personalizadas"
 "url": "/es/net/compression-optimization/aspose-imaging-net-optimize-cache-create-gifs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak opanować przetwarzanie obrazów PNG w Javie, używając Aspose.Imaging do ładowania, zapisywania i manipulowania obrazami. Ulepsz swoje aplikacje już dziś!"
-"title": "Przetwarzanie obrazów PNG w Javie z Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Przetwarzanie obrazów PNG w Javie z Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/"
 "weight": 1
 ---

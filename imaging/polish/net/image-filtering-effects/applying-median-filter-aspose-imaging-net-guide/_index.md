@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak zmniejszyć szum obrazu i zwiększyć przejrzystość za pomocą filtra medianowego w Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak zastosować filtr medianowy za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Jak zastosować filtr medianowy za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

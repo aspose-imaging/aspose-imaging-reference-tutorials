@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java에서 가우스 위너 필터를 사용하여 이미지 품질을 향상시키는 방법을 알아보세요. 이 가이드에서는 설정, 적용 및 저장 방법을 다룹니다."
-"title": "Aspose.Imaging을 사용하여 Java에서 가우스 위너 필터 적용하기&#58; 개발자 가이드"
+"title": "Aspose.Imaging을 사용하여 Java에서 가우스 위너 필터 적용하기: 개발자 가이드"
 "url": "/ko/java/image-filtering-effects/master-gauss-wiener-filter-aspose-imaging-java/"
 "weight": 1
 ---

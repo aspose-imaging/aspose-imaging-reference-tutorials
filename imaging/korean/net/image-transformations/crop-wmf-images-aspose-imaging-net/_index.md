@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 Windows 메타파일(WMF) 이미지를 효율적으로 자르는 방법을 알아보세요. 이 가이드에서는 자세한 코드 예제를 통해 WMF 이미지의 로드, 자르기, 저장 방법을 다룹니다."
-"title": "Aspose.Imaging for .NET을 사용하여 WMF 이미지를 자르는 방법&#58; 종합 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 WMF 이미지를 자르는 방법: 종합 가이드"
 "url": "/ko/net/image-transformations/crop-wmf-images-aspose-imaging-net/"
 "weight": 1
 ---

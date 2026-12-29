@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải, trích xuất và quản lý hình ảnh EPS bằng Aspose.Imaging cho .NET với hướng dẫn từng bước này."
-"title": "Làm chủ Aspose.Imaging cho .NET&#58; Tải và trích xuất hình ảnh EPS hiệu quả"
+"title": "Làm chủ Aspose.Imaging cho .NET: Tải và trích xuất hình ảnh EPS hiệu quả"
 "url": "/vi/net/format-specific-operations/mastering-aspose-imaging-dotnet-load-extract-eps-images/"
 "weight": 1
 ---

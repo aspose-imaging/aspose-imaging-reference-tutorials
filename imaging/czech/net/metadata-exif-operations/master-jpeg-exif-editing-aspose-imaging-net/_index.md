@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak snadno zapisovat a upravovat data EXIF pro obrázky JPEG pomocí Aspose.Imaging .NET. Tato příručka zahrnuje instalaci, podrobné úpravy a praktické aplikace."
-"title": "Zvládnutí úprav JPEG EXIF s Aspose.Imaging .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí úprav JPEG EXIF s Aspose.Imaging .NET: Komplexní průvodce"
 "url": "/cs/net/metadata-exif-operations/master-jpeg-exif-editing-aspose-imaging-net/"
 "weight": 1
 ---

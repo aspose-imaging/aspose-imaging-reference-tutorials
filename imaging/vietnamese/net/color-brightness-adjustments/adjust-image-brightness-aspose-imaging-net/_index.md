@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách điều chỉnh độ sáng hình ảnh bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm tải, xử lý và lưu hình ảnh, hoàn hảo để nâng cao ứng dụng .NET của bạn."
-"title": "Điều chỉnh độ sáng hình ảnh bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Điều chỉnh độ sáng hình ảnh bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/color-brightness-adjustments/adjust-image-brightness-aspose-imaging-net/"
 "weight": 1
 ---

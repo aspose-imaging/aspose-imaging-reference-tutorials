@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a dominar la manipulación de imágenes en .NET con Aspose.Imaging. Optimice la transparencia, la compresión y la conversión de PNG entre formatos como PNG y JPEG."
-"title": "Domine la manipulación de imágenes en .NET con Aspose.Imaging&#58; técnicas de transparencia, compresión y conversión"
+"title": "Domine la manipulación de imágenes en .NET con Aspose.Imaging: técnicas de transparencia, compresión y conversión"
 "url": "/es/net/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-net/"
 "weight": 1
 ---

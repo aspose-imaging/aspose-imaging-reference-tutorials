@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan tölthetsz be, szűrhetsz és menthetsz hatékonyan képeket az Aspose.Imaging for Java segítségével. Fejleszd képfeldolgozási készségeidet még ma!"
-"title": "Hatékony képfeldolgozás Java nyelven az Aspose.Imaging segítségével&#58; betöltés, szűrés, mentés"
+"title": "Hatékony képfeldolgozás Java nyelven az Aspose.Imaging segítségével: betöltés, szűrés, mentés"
 "url": "/hu/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

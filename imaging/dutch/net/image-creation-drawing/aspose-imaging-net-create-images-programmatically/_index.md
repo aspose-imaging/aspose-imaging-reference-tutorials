@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe je programmatisch verbluffende afbeeldingen kunt maken met Aspose.Imaging voor .NET. Leer afbeeldingen maken, vormen tekenen en effecten toepassen met deze uitgebreide handleiding."
-"title": "Aspose.Imaging .NET&#58; Programmatisch afbeeldingen maken en manipuleren in C#"
+"title": "Aspose.Imaging .NET: Programmatisch afbeeldingen maken en manipuleren in C#"
 "url": "/nl/net/image-creation-drawing/aspose-imaging-net-create-images-programmatically/"
 "weight": 1
 ---

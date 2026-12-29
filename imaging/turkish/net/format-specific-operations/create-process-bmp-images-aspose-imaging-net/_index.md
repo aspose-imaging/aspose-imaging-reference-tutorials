@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging kullanarak .NET uygulamalarınızda BMP görüntülerini nasıl verimli bir şekilde oluşturacağınızı ve işleyeceğinizi öğrenin. Bu adım adım kılavuz, kurulumdan gelişmiş işleme tekniklerine kadar her şeyi kapsar."
-"title": "Aspose.Imaging for .NET Kullanarak BMP Görüntüleri Oluşturma ve İşleme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging for .NET Kullanarak BMP Görüntüleri Oluşturma ve İşleme: Adım Adım Kılavuz"
 "url": "/tr/net/format-specific-operations/create-process-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

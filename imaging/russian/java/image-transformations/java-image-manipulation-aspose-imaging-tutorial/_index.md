@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как освоить манипуляцию изображениями в Java с помощью Aspose.Imaging. В этом руководстве рассматриваются загрузка, сохранение изображений и многое другое для разработчиков."
-"title": "Эффективная обработка изображений в Java с помощью Aspose.Imaging&#58; Полное руководство"
+"title": "Эффективная обработка изображений в Java с помощью Aspose.Imaging: Полное руководство"
 "url": "/ru/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/"
 "weight": 1
 ---

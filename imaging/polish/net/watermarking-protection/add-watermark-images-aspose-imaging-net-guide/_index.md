@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak dodawać znaki wodne do obrazów za pomocą Aspose.Imaging dla .NET dzięki temu przewodnikowi krok po kroku. Chroń i markuj swoje zasoby cyfrowe w prosty sposób."
-"title": "Dodawanie znaku wodnego do obrazów za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Dodawanie znaku wodnego do obrazów za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/watermarking-protection/add-watermark-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

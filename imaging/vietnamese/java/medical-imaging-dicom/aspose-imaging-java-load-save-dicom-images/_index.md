@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và lưu ảnh DICOM hiệu quả bằng Aspose.Imaging for Java. Nắm vững các kỹ thuật thiết yếu với các ứng dụng thực tế."
-"title": "Aspose.Imaging cho Java&#58; Tải và lưu hình ảnh DICOM dễ dàng"
+"title": "Aspose.Imaging cho Java: Tải và lưu hình ảnh DICOM dễ dàng"
 "url": "/vi/java/medical-imaging-dicom/aspose-imaging-java-load-save-dicom-images/"
 "weight": 1
 ---

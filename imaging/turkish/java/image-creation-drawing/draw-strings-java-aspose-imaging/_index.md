@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java için Aspose.Imaging'i kullanarak farklı hizalamalarla dizeleri nasıl çizeceğinizi öğrenin. Sol, orta ve sağ metin hizalamasında ustalaşarak uygulamanızın görsellerini geliştirin."
-"title": "Aspose.Imaging ile Java'da Metin Hizalamasını Ustalaştırın&#58; Dizeleri Kolayca Çizin"
+"title": "Aspose.Imaging ile Java'da Metin Hizalamasını Ustalaştırın: Dizeleri Kolayca Çizin"
 "url": "/tr/java/image-creation-drawing/draw-strings-java-aspose-imaging/"
 "weight": 1
 ---

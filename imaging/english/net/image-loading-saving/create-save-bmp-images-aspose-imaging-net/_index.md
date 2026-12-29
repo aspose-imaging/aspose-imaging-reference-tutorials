@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Save BMP Images Using Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "How to Create and Save BMP Images Using Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to create and save bitmap (BMP) images programmatically using Aspose.Imaging for .NET. Follow this step-by-step guide on configuring BMP options, generating images, and optimizing performance."
 date: "2025-06-02"
 weight: 1

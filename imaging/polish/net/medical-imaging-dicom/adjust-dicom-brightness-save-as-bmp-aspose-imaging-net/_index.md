@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak dostosować jasność obrazów DICOM i zapisać je w formacie BMP za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Dostosowywanie i zapisywanie obrazów DICOM jako BMP przy użyciu Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Dostosowywanie i zapisywanie obrazów DICOM jako BMP przy użyciu Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/medical-imaging-dicom/adjust-dicom-brightness-save-as-bmp-aspose-imaging-net/"
 "weight": 1
 ---

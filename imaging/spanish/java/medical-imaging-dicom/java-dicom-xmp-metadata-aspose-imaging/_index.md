@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a agregar y administrar de manera eficiente metadatos XMP personalizados en archivos DICOM usando Aspose.Imaging para Java, garantizando una mejor gestión de datos en la atención médica digital."
-"title": "Mejorar imágenes DICOM con Java&#58; añadir metadatos XMP mediante Aspose.Imaging"
+"title": "Mejorar imágenes DICOM con Java: añadir metadatos XMP mediante Aspose.Imaging"
 "url": "/es/java/medical-imaging-dicom/java-dicom-xmp-metadata-aspose-imaging/"
 "weight": 1
 ---

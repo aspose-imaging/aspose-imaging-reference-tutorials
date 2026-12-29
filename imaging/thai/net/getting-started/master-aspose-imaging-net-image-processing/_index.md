@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "เรียนรู้วิธีใช้ Aspose.Imaging .NET สำหรับการโหลด การกรอง และการบันทึกภาพอย่างง่ายดาย คู่มือนี้ครอบคลุมถึงการติดตั้ง การใช้ฟิลเตอร์ Gaussian Wiener และการเพิ่มประสิทธิภาพการทำงาน"
-"title": "เรียนรู้การใช้ Aspose.Imaging .NET เพื่อการประมวลผลภาพที่มีประสิทธิภาพ &#58; โหลด กรอง และบันทึก"
+"title": "เรียนรู้การใช้ Aspose.Imaging .NET เพื่อการประมวลผลภาพที่มีประสิทธิภาพ: โหลด กรอง และบันทึก"
 "url": "/th/net/getting-started/master-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

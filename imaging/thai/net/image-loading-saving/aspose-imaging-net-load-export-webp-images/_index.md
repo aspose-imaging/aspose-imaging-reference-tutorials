@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการโหลดและส่งออกรูปภาพเป็นรูปแบบ WebP อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ .NET เพิ่มประสิทธิภาพแอปพลิเคชันเว็บของคุณวันนี้"
-"title": "การประมวลผลภาพหลัก&#58; โหลดและส่งออกภาพไปยัง WebP ด้วย Aspose.Imaging .NET"
+"title": "การประมวลผลภาพหลัก: โหลดและส่งออกภาพไปยัง WebP ด้วย Aspose.Imaging .NET"
 "url": "/th/net/image-loading-saving/aspose-imaging-net-load-export-webp-images/"
 "weight": 1
 ---

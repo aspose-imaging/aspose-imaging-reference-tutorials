@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak DICOM görüntülerini yüklemeyi, geliştirmeyi ve kaydetmeyi öğrenin. Gelişmiş gama ayarlamaları ve biçim dönüşümleriyle tıbbi görüntüleme projelerinizi hızlandırın."
-"title": "Aspose.Imaging Java&#58; Master DICOM Görüntü İşleme ve Geliştirme"
+"title": "Aspose.Imaging Java: Master DICOM Görüntü İşleme ve Geliştirme"
 "url": "/tr/java/medical-imaging-dicom/aspose-imaging-java-load-enhance-dicom-images/"
 "weight": 1
 ---

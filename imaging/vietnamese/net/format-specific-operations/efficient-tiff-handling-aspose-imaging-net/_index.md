@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách xử lý hiệu quả hình ảnh TIFF bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm các kỹ thuật cài đặt, tải và lưu với các ứng dụng thực tế."
-"title": "Làm chủ xử lý hình ảnh TIFF trong .NET với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ xử lý hình ảnh TIFF trong .NET với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/efficient-tiff-handling-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak opanować manipulację obrazami w Javie za pomocą Aspose.Imaging. Ten przewodnik obejmuje ładowanie obrazów, tworzenie grafiki i mierzenie rozmiarów tekstu."
-"title": "Manipulacja obrazami w Javie za pomocą Aspose.Imaging&#58; Kompletny przewodnik dla programistów"
+"title": "Manipulacja obrazami w Javie za pomocą Aspose.Imaging: Kompletny przewodnik dla programistów"
 "url": "/pl/java/image-transformations/master-java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

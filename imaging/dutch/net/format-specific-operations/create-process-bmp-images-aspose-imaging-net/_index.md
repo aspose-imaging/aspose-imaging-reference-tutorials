@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u efficiënt BMP-images kunt maken en verwerken in uw .NET-toepassingen met Aspose.Imaging. Deze stapsgewijze handleiding behandelt alles, van installatie tot geavanceerde verwerkingstechnieken."
-"title": "BMP-afbeeldingen maken en verwerken met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "BMP-afbeeldingen maken en verwerken met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/format-specific-operations/create-process-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

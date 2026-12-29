@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come convertire senza problemi i file CMX in PNG di alta qualità utilizzando Aspose.Imaging Java. Questa guida passo passo copre tutto, dal caricamento e l'elaborazione delle immagini alla configurazione delle opzioni di rasterizzazione."
-"title": "Convertire CMX in PNG con Aspose.Imaging Java&#58; una guida completa"
+"title": "Convertire CMX in PNG con Aspose.Imaging Java: una guida completa"
 "url": "/it/java/image-loading-saving/convert-cmx-to-png-aspose-imaging-java/"
 "weight": 1
 ---

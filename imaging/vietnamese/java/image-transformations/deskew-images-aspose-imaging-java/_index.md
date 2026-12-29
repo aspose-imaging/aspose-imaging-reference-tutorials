@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách làm lệch hình ảnh bằng Aspose.Imaging for Java. Hướng dẫn này cung cấp phương pháp từng bước để sửa hình ảnh bị lệch theo chương trình, cải thiện khả năng trình bày tài liệu."
-"title": "Deskew Images trong Java với Aspose.Imaging&#58; Hướng dẫn từng bước"
+"title": "Deskew Images trong Java với Aspose.Imaging: Hướng dẫn từng bước"
 "url": "/vi/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

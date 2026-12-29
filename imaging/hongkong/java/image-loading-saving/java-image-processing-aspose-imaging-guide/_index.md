@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "使用 Aspose.Imaging 學習 Java 進階影像處理。掌握高效能載入、過濾和保存影像的方法。"
-"title": "Aspose.Imaging for Java&#58; 進階影像處理技術"
+"title": "Aspose.Imaging for Java: 進階影像處理技術"
 "url": "/zh-hant/java/image-loading-saving/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

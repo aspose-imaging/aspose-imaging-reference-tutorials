@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging kullanarak .NET'te görüntü düzenlemede ustalaşmayı öğrenin. PNG şeffaflığını, sıkıştırmayı ve PNG ve JPEG gibi formatlar arasındaki dönüşümü optimize edin."
-"title": "Aspose ile .NET'te Görüntü İşlemede Ustalaşın.Görüntüleme&#58; Şeffaflık, Sıkıştırma ve Dönüştürme Teknikleri"
+"title": "Aspose ile .NET'te Görüntü İşlemede Ustalaşın.Görüntüleme: Şeffaflık, Sıkıştırma ve Dönüştürme Teknikleri"
 "url": "/tr/net/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-net/"
 "weight": 1
 ---

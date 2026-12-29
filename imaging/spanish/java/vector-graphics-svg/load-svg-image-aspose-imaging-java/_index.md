@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar y procesar archivos SVG eficientemente con Aspose.Imaging para Java. Domine las técnicas de claves y las opciones de configuración."
-"title": "Cómo cargar una imagen SVG en Java con Aspose.Imaging&#58; una guía paso a paso"
+"title": "Cómo cargar una imagen SVG en Java con Aspose.Imaging: una guía paso a paso"
 "url": "/es/java/vector-graphics-svg/load-svg-image-aspose-imaging-java/"
 "weight": 1
 ---

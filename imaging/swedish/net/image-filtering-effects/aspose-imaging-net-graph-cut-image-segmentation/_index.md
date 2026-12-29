@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Lär dig hur du använder Aspose.Imaging .NET för effektiv bildsegmentering med Graph Cut-metoder. Förbättra dina applikationer med avancerade automatiska maskeringstekniker."
-"title": "Masterbildsegmentering med Aspose.Imaging .NET &#5; En guide till automatisk maskering av grafklipp"
+"title": "Masterbildsegmentering med Aspose.Imaging .NET: En guide till automatisk maskering av grafklipp"
 "url": "/sv/net/image-filtering-effects/aspose-imaging-net-graph-cut-image-segmentation/"
 "weight": 1
 ---

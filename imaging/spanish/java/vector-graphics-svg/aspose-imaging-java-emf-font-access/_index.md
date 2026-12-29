@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a usar Aspose.Imaging para Java para cargar y acceder a datos de fuentes desde archivos EMF. Optimice su flujo de trabajo con una gestión eficiente de metarchivos."
-"title": "Aspose.Imaging Java&#58; Acceso a fuentes EMF y datos de metarchivos"
+"title": "Aspose.Imaging Java: Acceso a fuentes EMF y datos de metarchivos"
 "url": "/es/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

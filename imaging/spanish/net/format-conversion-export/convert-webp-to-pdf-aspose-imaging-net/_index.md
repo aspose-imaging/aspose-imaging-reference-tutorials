@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir imágenes WebP a PDF con Aspose.Imaging para .NET. Siga esta guía paso a paso para automatizar los flujos de trabajo de documentos y mantener la calidad de la imagen."
-"title": "Convertir WebP a PDF con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Convertir WebP a PDF con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/format-conversion-export/convert-webp-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

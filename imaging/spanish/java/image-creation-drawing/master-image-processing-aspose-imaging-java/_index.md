@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Domina el procesamiento de imágenes en Java con Aspose.Imaging. Aprende a cargar, binarizar y guardar imágenes PNG eficientemente. Ideal para desarrolladores que optimizan sus aplicaciones."
-"title": "Aspose.Imaging Java&#58; Carga y binariza imágenes PNG para desarrolladores"
+"title": "Aspose.Imaging Java: Carga y binariza imágenes PNG para desarrolladores"
 "url": "/es/java/image-creation-drawing/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

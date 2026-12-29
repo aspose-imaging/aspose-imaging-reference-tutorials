@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à ouvrir et traiter efficacement des images à l'aide de flux en Java avec Aspose.Imaging. Optimisez les performances de votre application en éliminant le stockage de fichiers intermédiaires."
-"title": "Traitement d'images Java &#58; ouvrir des images avec Aspose.Imaging Stream"
+"title": "Traitement d'images Java: ouvrir des images avec Aspose.Imaging Stream"
 "url": "/fr/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

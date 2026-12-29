@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách dễ dàng ghi và sửa đổi dữ liệu EXIF cho hình ảnh JPEG bằng Aspose.Imaging .NET. Hướng dẫn này bao gồm cài đặt, chỉnh sửa từng bước và ứng dụng thực tế."
-"title": "Làm chủ chỉnh sửa JPEG EXIF với Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ chỉnh sửa JPEG EXIF với Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/metadata-exif-operations/master-jpeg-exif-editing-aspose-imaging-net/"
 "weight": 1
 ---

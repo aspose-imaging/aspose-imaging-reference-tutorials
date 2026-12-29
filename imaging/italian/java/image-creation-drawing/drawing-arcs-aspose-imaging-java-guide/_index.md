@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Impara a disegnare archi usando Aspose.Imaging per Java con questa guida completa. Migliora le tue immagini bitmap senza sforzo padroneggiando la manipolazione delle immagini e il disegno grafico."
-"title": "Aspose.Imaging Java&#58; come disegnare archi su immagini bitmap (guida completa)"
+"title": "Aspose.Imaging Java: come disegnare archi su immagini bitmap (guida completa)"
 "url": "/it/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

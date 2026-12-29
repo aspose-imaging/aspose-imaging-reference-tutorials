@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "เรียนรู้วิธีรวมภาพอย่างราบรื่นด้วย Aspose.Imaging สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า เทคนิค และการใช้งานจริง"
-"title": "วิธีการรวมภาพโดยใช้ Aspose.Imaging สำหรับ .NET&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "วิธีการรวมภาพโดยใช้ Aspose.Imaging สำหรับ .NET: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/net/image-creation-drawing/combine-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

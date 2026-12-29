@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak ładować i przetwarzać obrazy TIFF za pomocą Aspose.Imaging for Java. Poznaj konfigurację, przykłady i wskazówki dotyczące optymalizacji w celu wydajnej obsługi obrazów."
-"title": "Ładowanie obrazów TIFF w Javie za pomocą Aspose.Imaging&#58; Kompletny przewodnik"
+"title": "Ładowanie obrazów TIFF w Javie za pomocą Aspose.Imaging: Kompletny przewodnik"
 "url": "/pl/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách vẽ đường cong Bezier bằng Aspose.Imaging cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao thiết kế đồ họa và các thành phần UI của bạn."
-"title": "Vẽ Đường cong Bezier trong .NET Sử dụng Aspose.Imaging&#58; Hướng dẫn từng bước"
+"title": "Vẽ Đường cong Bezier trong .NET Sử dụng Aspose.Imaging: Hướng dẫn từng bước"
 "url": "/vi/net/image-creation-drawing/draw-bezier-curves-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi gambar TIFF RGB ke CMYK menggunakan Aspose.Imaging untuk .NET dengan panduan komprehensif ini, ideal untuk pencetakan dan desain grafis."
-"title": "Konversi TIFF RGB ke CMYK Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konversi TIFF RGB ke CMYK Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/format-specific-operations/convert-tiff-rgb-to-cmyk-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak ustawić przezroczystość w obrazach rastrowych za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje wydajne ładowanie, edytowanie i zapisywanie plików PNG."
-"title": "Ustawianie przezroczystości w obrazach rastrowych za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Ustawianie przezroczystości w obrazach rastrowych za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-masking-transparency/aspose-imaging-net-set-transparency-raster-images/"
 "weight": 1
 ---

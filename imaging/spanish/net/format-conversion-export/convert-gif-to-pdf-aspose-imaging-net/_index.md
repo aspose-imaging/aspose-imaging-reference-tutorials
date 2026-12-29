@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir imágenes GIF a documentos PDF sin problemas con Aspose.Imaging para .NET. Siga nuestra guía paso a paso para integrar esta potente función en sus aplicaciones."
-"title": "Convierta GIF a PDF en .NET con Aspose.Imaging&#58; Guía paso a paso"
+"title": "Convierta GIF a PDF en .NET con Aspose.Imaging: Guía paso a paso"
 "url": "/es/net/format-conversion-export/convert-gif-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

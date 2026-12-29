@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 JPG 파일 크기를 조절하고 다중 프레임 TIFF 파일을 만드는 방법을 배워보세요. 이 단계별 튜토리얼을 통해 이미지 처리 능력을 향상시켜 보세요."
-"title": "Aspose.Imaging Java를 사용하여 JPG 크기 조정 및 TIFF 생성&#58; 완전 가이드"
+"title": "Aspose.Imaging Java를 사용하여 JPG 크기 조정 및 TIFF 생성: 완전 가이드"
 "url": "/ko/java/getting-started/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

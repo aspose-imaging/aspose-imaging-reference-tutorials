@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for Java का उपयोग करके JPEG छवियों को 270 डिग्री तक घुमाना सीखें। यह मार्गदर्शिका छवियों को कुशलतापूर्वक लोड करना, घुमाना और सहेजना सिखाती है।"
-"title": "Java में Aspose.Imaging का उपयोग करके JPEG छवियों को घुमाएं&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java में Aspose.Imaging का उपयोग करके JPEG छवियों को घुमाएं: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/image-transformations/rotate-jpeg-images-aspose-imaging-java/"
 "weight": 1
 ---

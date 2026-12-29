@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menggunakan Aspose.Imaging for .NET untuk memuat dan menyimpan file CDR sebagai PNG dengan opsi rasterisasi. Sempurna untuk pengembang yang mengerjakan proyek pemrosesan gambar."
-"title": "Memuat & Menyimpan CDR sebagai PNG Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat & Menyimpan CDR sebagai PNG Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-loading-saving/load-save-cdr-png-aspose-imaging-net/"
 "weight": 1
 ---

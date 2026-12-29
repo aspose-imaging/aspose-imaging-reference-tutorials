@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat dan memanipulasi gambar GIF secara efisien di aplikasi .NET Anda menggunakan Aspose.Imaging. Panduan komprehensif ini mencakup penyiapan, contoh kode, dan kiat performa."
-"title": "Cara Memuat dan Memanipulasi Gambar GIF di .NET Menggunakan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Cara Memuat dan Memanipulasi Gambar GIF di .NET Menggunakan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/load-gif-images-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

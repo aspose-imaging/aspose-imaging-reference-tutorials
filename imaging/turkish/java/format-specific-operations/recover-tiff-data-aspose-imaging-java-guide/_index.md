@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak bozuk TIFF görüntülerinin nasıl kurtarılacağını ve işleneceğini öğrenin. Bu kılavuz, kurulum, kurtarma teknikleri ve performans optimizasyonunu kapsar."
-"title": "Aspose.Imaging ile Java TIFF Veri Kurtarma&#58; Tam Bir Kılavuz"
+"title": "Aspose.Imaging ile Java TIFF Veri Kurtarma: Tam Bir Kılavuz"
 "url": "/tr/java/format-specific-operations/recover-tiff-data-aspose-imaging-java-guide/"
 "weight": 1
 ---

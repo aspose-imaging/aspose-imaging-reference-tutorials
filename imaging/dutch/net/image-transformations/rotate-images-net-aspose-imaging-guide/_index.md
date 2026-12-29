@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u afbeeldingen efficiënt kunt roteren met specifieke hoeken met Aspose.Imaging voor .NET. Deze stapsgewijze handleiding behandelt tips voor installatie, implementatie en optimalisatie."
-"title": "Afbeeldingen roteren in .NET met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen roteren in .NET met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/net/image-transformations/rotate-images-net-aspose-imaging-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "學習如何使用 Aspose.Imaging for .NET 中的 Otsu 閾值有效地載入、快取和二值化影像。立即提升您的影像處理技能。"
-"title": "掌握 Aspose.Imaging for .NET&#58; 圖片載入與二值化技術"
+"title": "掌握 Aspose.Imaging for .NET: 圖片載入與二值化技術"
 "url": "/zh-hant/net/getting-started/implement-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat, memotong, dan mengonversi gambar WMF secara efisien menggunakan Aspose.Imaging for .NET. Ikuti panduan langkah demi langkah ini untuk pemrosesan gambar yang lancar."
-"title": "Memuat dan Memotong Gambar WMF Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat dan Memotong Gambar WMF Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

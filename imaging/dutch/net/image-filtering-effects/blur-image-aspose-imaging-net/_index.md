@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe je Gaussiaanse vervagingseffecten op afbeeldingen toepast met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Een afbeelding vervagen met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Een afbeelding vervagen met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-filtering-effects/blur-image-aspose-imaging-net/"
 "weight": 1
 ---

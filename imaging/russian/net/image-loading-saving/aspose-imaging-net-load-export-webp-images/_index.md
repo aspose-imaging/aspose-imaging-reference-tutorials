@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно загружать и экспортировать изображения в формат WebP с помощью Aspose.Imaging для .NET. Оптимизируйте свои веб-приложения сегодня."
-"title": "Основная обработка изображений&#58; загрузка и экспорт изображений в WebP с помощью Aspose.Imaging .NET"
+"title": "Основная обработка изображений: загрузка и экспорт изображений в WebP с помощью Aspose.Imaging .NET"
 "url": "/ru/net/image-loading-saving/aspose-imaging-net-load-export-webp-images/"
 "weight": 1
 ---

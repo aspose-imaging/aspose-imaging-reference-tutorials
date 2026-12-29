@@ -1,5 +1,5 @@
 ---
-title: "Load and Crop EMF Images Using Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Load and Crop EMF Images Using Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Master loading, cropping, and saving EMF images with Aspose.Imaging for .NET. This guide covers setup, code examples, and practical applications."
 date: "2025-06-03"
 weight: 1

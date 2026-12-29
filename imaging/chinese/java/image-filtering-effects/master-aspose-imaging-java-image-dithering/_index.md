@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习如何使用 Aspose.Imaging for Java 在图像上应用 Floyd Steinberg 抖动并动态配置文件路径。立即提升您的图像处理技能。"
-"title": "Aspose.Imaging Java&#58; 掌握图像抖动和可配置路径"
+"title": "Aspose.Imaging Java: 掌握图像抖动和可配置路径"
 "url": "/zh/java/image-filtering-effects/master-aspose-imaging-java-image-dithering/"
 "weight": 1
 ---

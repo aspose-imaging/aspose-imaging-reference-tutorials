@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách tải, chuyển đổi và áp dụng các cấu hình màu cho ảnh JPEG bằng Aspose.Imaging cho .NET. Đảm bảo quản lý màu chính xác trong các dự án của bạn."
-"title": "Cách Tải và Chuyển đổi Hình ảnh JPEG Sử dụng Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách Tải và Chuyển đổi Hình ảnh JPEG Sử dụng Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/image-loading-saving/load-convert-jpeg-aspose-imaging-net/"
 "weight": 1
 ---

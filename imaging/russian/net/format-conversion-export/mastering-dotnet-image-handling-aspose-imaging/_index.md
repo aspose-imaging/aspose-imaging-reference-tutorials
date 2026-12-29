@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно загружать, обрабатывать и сохранять изображения с помощью Aspose.Imaging для .NET. Идеально подходит для разработчиков, которым нужны надежные решения для обработки изображений."
-"title": "Освоение обработки изображений в .NET&#58; Полное руководство по Aspose.Imaging"
+"title": "Освоение обработки изображений в .NET: Полное руководство по Aspose.Imaging"
 "url": "/ru/net/format-conversion-export/mastering-dotnet-image-handling-aspose-imaging/"
 "weight": 1
 ---

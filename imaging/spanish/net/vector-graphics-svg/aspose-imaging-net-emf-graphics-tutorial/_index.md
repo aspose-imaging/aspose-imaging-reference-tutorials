@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a crear y guardar gráficos de metarchivo mejorados (EMF) con texto usando Aspose.Imaging para .NET. Esta guía explica cómo configurar, dibujar texto y guardar sus gráficos vectoriales."
-"title": "Aspose.Imaging para .NET&#58; Cómo crear y guardar gráficos EMF con texto"
+"title": "Aspose.Imaging para .NET: Cómo crear y guardar gráficos EMF con texto"
 "url": "/es/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

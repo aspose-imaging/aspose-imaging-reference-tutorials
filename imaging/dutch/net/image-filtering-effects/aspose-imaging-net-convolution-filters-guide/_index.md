@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Beheers beeldverwerking door convolutiefilters te implementeren met Aspose.Imaging .NET. Leer hoe u aangepaste kernels kunt maken en toepassen voor verbeterde beeldeffecten."
-"title": "Implementatie van convolutiefilters met Aspose.Imaging .NET&#58; een uitgebreide handleiding"
+"title": "Implementatie van convolutiefilters met Aspose.Imaging .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-filtering-effects/aspose-imaging-net-convolution-filters-guide/"
 "weight": 1
 ---

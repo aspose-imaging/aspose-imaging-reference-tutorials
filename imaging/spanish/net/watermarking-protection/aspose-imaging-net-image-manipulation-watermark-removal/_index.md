@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a utilizar Aspose.Imaging para .NET para cargar y convertir imágenes, crear máscaras de rutas gráficas y eliminar marcas de agua con facilidad."
-"title": "Aspose.Imaging .NET&#58; Técnicas avanzadas de manipulación de imágenes y eliminación de marcas de agua"
+"title": "Aspose.Imaging .NET: Técnicas avanzadas de manipulación de imágenes y eliminación de marcas de agua"
 "url": "/es/net/watermarking-protection/aspose-imaging-net-image-manipulation-watermark-removal/"
 "weight": 1
 ---

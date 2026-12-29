@@ -1,5 +1,5 @@
 ---
-title: "Convert SVG to SVGZ Using Aspose.Imaging for .NET&#58; A Complete Guide"
+title: "Convert SVG to SVGZ Using Aspose.Imaging for .NET: A Complete Guide"
 description: "Learn how to convert SVG files to compressed SVGZ format using Aspose.Imaging for .NET, enhancing web graphics efficiency and performance."
 date: "2025-06-03"
 weight: 1

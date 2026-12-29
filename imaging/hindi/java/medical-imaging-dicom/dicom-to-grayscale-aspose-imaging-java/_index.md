@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके DICOM छवियों को ग्रेस्केल में कुशलतापूर्वक रूपांतरित करना सीखें। मेडिकल इमेजिंग प्रोसेसिंग और विश्लेषण के लिए बिल्कुल सही।"
-"title": "Aspose.Imaging Java&#58; के साथ DICOM को ग्रेस्केल में बदलें एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Imaging Java: के साथ DICOM को ग्रेस्केल में बदलें एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/medical-imaging-dicom/dicom-to-grayscale-aspose-imaging-java/"
 "weight": 1
 ---

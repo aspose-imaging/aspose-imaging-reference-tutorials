@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và xử lý hình ảnh TIFF bằng Aspose.Imaging for Java. Khám phá thiết lập, ví dụ và mẹo tối ưu hóa để xử lý hình ảnh hiệu quả."
-"title": "Tải hình ảnh TIFF trong Java bằng Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Tải hình ảnh TIFF trong Java bằng Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/java/image-loading-saving/load-tiff-image-aspose-imaging-java-guide/"
 "weight": 1
 ---

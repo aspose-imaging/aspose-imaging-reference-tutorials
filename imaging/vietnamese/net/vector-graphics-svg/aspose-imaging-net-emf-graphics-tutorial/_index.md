@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tạo và lưu đồ họa metafile nâng cao (EMF) có văn bản bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, vẽ văn bản và lưu đồ họa vector của bạn."
-"title": "Aspose.Imaging cho .NET&#58; Cách tạo và lưu đồ họa EMF với văn bản"
+"title": "Aspose.Imaging cho .NET: Cách tạo và lưu đồ họa EMF với văn bản"
 "url": "/vi/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

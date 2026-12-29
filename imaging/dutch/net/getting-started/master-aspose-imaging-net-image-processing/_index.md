@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u Aspose.Imaging .NET gebruikt om eenvoudig afbeeldingen te laden, filteren en op te slaan. Deze handleiding behandelt de installatie, het toepassen van Gaussiaanse Wiener-filters en het optimaliseren van de prestaties."
-"title": "Master Aspose.Imaging .NET voor effectieve beeldverwerking&#58; laden, filteren en opslaan"
+"title": "Master Aspose.Imaging .NET voor effectieve beeldverwerking: laden, filteren en opslaan"
 "url": "/nl/net/getting-started/master-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

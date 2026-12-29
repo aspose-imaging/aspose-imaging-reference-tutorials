@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat, memutar, dan menyimpan gambar DICOM secara efisien menggunakan Aspose.Imaging untuk Java. Sempurna untuk proyek pencitraan medis."
-"title": "Memutar Gambar DICOM di Java dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Memutar Gambar DICOM di Java dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/java/medical-imaging-dicom/load-rotate-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "掌握使用 Aspose.Imaging 在 Java 中进行图像处理的方法。学习如何加载图像、调整对比度以及将其保存为高质量的 TIFF 文件。"
-"title": "使用 Aspose.Imaging 进行 Java 图像处理&#58;加载、增强和保存图像"
+"title": "使用 Aspose.Imaging 进行 Java 图像处理:加载、增强和保存图像"
 "url": "/zh/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a recortar imágenes DICOM con Aspose.Imaging para .NET. Esta guía explica cómo cargar, recortar y guardar como BMP, además de ofrecer consejos de integración."
-"title": "Cómo recortar y guardar imágenes DICOM con Aspose.Imaging para .NET&#58; guía paso a paso"
+"title": "Cómo recortar y guardar imágenes DICOM con Aspose.Imaging para .NET: guía paso a paso"
 "url": "/es/net/medical-imaging-dicom/crop-save-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

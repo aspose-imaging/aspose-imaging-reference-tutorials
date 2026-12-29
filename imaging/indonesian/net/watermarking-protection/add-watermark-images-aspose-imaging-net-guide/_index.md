@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menambahkan tanda air ke gambar menggunakan Aspose.Imaging for .NET dengan panduan langkah demi langkah ini. Lindungi dan beri merek pada aset digital Anda dengan mudah."
-"title": "Menambahkan Tanda Air ke Gambar Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Menambahkan Tanda Air ke Gambar Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/watermarking-protection/add-watermark-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengubah ukuran gambar secara proporsional menggunakan Aspose.Imaging untuk .NET, dengan memastikan kualitas gambar dan rasio aspek. Ikuti panduan langkah demi langkah ini untuk penerapan yang lancar."
-"title": "Pengubahan Ukuran Gambar Proporsional di .NET dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Pengubahan Ukuran Gambar Proporsional di .NET dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/image-transformations/resize-images-proportionally-aspose-imaging-dotnet/"
 "weight": 1
 ---

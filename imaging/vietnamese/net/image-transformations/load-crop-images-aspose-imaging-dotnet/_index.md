@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải, lưu trữ đệm, cắt ảnh hiệu quả bằng Aspose.Imaging cho .NET. Hướng dẫn này đề cập đến các phương pháp hay nhất để chuyển đổi ảnh trong ứng dụng .NET của bạn."
-"title": "Tải và cắt ảnh hiệu quả với Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tải và cắt ảnh hiệu quả với Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/image-transformations/load-crop-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

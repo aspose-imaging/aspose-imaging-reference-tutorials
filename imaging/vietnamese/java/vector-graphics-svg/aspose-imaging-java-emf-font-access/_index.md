@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách sử dụng Aspose.Imaging for Java để tải và truy cập dữ liệu phông chữ từ các tệp EMF. Hợp lý hóa quy trình làm việc của bạn với khả năng xử lý metafile hiệu quả."
-"title": "Aspose.Imaging Java&#58; Truy cập phông chữ EMF & dữ liệu Metafile"
+"title": "Aspose.Imaging Java: Truy cập phông chữ EMF & dữ liệu Metafile"
 "url": "/vi/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

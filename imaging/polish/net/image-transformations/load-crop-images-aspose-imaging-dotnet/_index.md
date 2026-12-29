@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie ładować, buforować i przycinać obrazy za pomocą Aspose.Imaging dla .NET. Ten samouczek obejmuje najlepsze praktyki dotyczące transformacji obrazów w aplikacjach .NET."
-"title": "Efektywne ładowanie i przycinanie obrazów za pomocą Aspose.Imaging dla .NET&#58; Przewodnik krok po kroku"
+"title": "Efektywne ładowanie i przycinanie obrazów za pomocą Aspose.Imaging dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/image-transformations/load-crop-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

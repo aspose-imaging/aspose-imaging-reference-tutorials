@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak skutecznie ładować, filtrować i zapisywać obrazy za pomocą Aspose.Imaging dla Java. Popraw swoje umiejętności przetwarzania obrazów już dziś."
-"title": "Wydajne przetwarzanie obrazów w Javie z Aspose.Imaging&#58; Ładowanie, filtrowanie, zapisywanie"
+"title": "Wydajne przetwarzanie obrazów w Javie z Aspose.Imaging: Ładowanie, filtrowanie, zapisywanie"
 "url": "/pl/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

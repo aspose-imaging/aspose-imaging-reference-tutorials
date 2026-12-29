@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách làm chủ xử lý hình ảnh Java bằng Aspose.Imaging. Hướng dẫn này bao gồm tải, lưu trữ đệm, điều chỉnh gamma và lưu hình ảnh hiệu quả."
-"title": "Xử lý hình ảnh Java với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Xử lý hình ảnh Java với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/java/getting-started/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

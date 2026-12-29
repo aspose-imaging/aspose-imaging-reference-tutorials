@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menganimasikan grafik dalam aplikasi .NET Anda menggunakan Aspose.Imaging. Panduan ini mencakup semuanya mulai dari menyiapkan adegan hingga menerapkan animasi untuk peningkatan UI/UX."
-"title": "Animasi Grafik di .NET dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Animasi Grafik di .NET dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/animation-multi-frame-images/animate-graphics-net-aspose-imaging-guide/"
 "weight": 1
 ---

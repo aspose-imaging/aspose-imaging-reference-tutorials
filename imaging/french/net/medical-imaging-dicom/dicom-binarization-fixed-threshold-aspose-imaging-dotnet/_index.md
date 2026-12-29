@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Découvrez comment réaliser la binarisation d'images DICOM avec un seuil fixe grâce à Aspose.Imaging pour .NET. Ce guide présente des conseils de configuration, de mise en œuvre et d'optimisation."
-"title": "Guide de binarisation DICOM dans .NET à l'aide d'Aspose.Imaging &#58; seuil fixe"
+"title": "Guide de binarisation DICOM dans .NET à l'aide d'Aspose.Imaging: seuil fixe"
 "url": "/fr/net/medical-imaging-dicom/dicom-binarization-fixed-threshold-aspose-imaging-dotnet/"
 "weight": 1
 ---

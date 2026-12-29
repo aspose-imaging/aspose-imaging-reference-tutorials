@@ -1,5 +1,5 @@
 ---
-title: "How to Auto-Rotate JPEG Images using Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "How to Auto-Rotate JPEG Images using Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to auto-rotate JPEG images with Aspose.Imaging for .NET by leveraging EXIF metadata. Streamline your workflow and ensure consistent image orientation effortlessly."
 date: "2025-06-03"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Découvrez comment convertir efficacement des images avec Aspose.Imaging pour .NET. Ce guide explique comment exporter vers plusieurs formats, comme JPEG, PNG et TIFF, tout en optimisant la qualité de l'image."
-"title": "Maîtrisez la conversion d'images efficace avec Aspose.Imaging pour .NET &#58; exportation vers JPEG, PNG, TIFF"
+"title": "Maîtrisez la conversion d'images efficace avec Aspose.Imaging pour .NET: exportation vers JPEG, PNG, TIFF"
 "url": "/fr/net/format-conversion-export/aspose-imaging-net-efficient-image-conversion/"
 "weight": 1
 ---

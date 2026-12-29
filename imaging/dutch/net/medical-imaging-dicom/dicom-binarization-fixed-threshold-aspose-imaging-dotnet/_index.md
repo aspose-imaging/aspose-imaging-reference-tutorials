@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u DICOM-afbeeldingen kunt binariseren met een vaste drempelwaarde met Aspose.Imaging voor .NET. Deze handleiding behandelt tips voor installatie, implementatie en optimalisatie."
-"title": "DICOM-binarisatie in .NET met behulp van Aspose.Imaging&#58; handleiding voor vaste drempelwaarden"
+"title": "DICOM-binarisatie in .NET met behulp van Aspose.Imaging: handleiding voor vaste drempelwaarden"
 "url": "/nl/net/medical-imaging-dicom/dicom-binarization-fixed-threshold-aspose-imaging-dotnet/"
 "weight": 1
 ---

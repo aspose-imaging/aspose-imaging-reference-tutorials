@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak ładować i przetwarzać obrazy AVIF za pomocą Aspose.Imaging for Java. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki dotyczące wydajnej obsługi obrazów."
-"title": "Ładowanie obrazów AVIF w Javie za pomocą Aspose.Imaging&#58; Podręcznik programisty"
+"title": "Ładowanie obrazów AVIF w Javie za pomocą Aspose.Imaging: Podręcznik programisty"
 "url": "/pl/java/image-loading-saving/load-avif-images-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak BMP görüntülerini nasıl verimli bir şekilde yükleyeceğinizi, RLE4 sıkıştırmasıyla nasıl kaydedeceğinizi ve sileceğinizi öğrenin. Ayrıntılı kılavuzumuzla görüntü işleme görevlerinizi kolaylaştırın."
-"title": "BMP Dosyaları için Aspose.Imaging Kullanarak .NET&#58;te Usta Görüntü İşleme"
+"title": "BMP Dosyaları için Aspose.Imaging Kullanarak .NET:te Usta Görüntü İşleme"
 "url": "/tr/net/image-transformations/master-image-manipulation-dotnet-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a añadir marcas de agua a imágenes con Aspose.Imaging para .NET con esta guía paso a paso. Proteja y marque sus activos digitales fácilmente."
-"title": "Cómo agregar una marca de agua a las imágenes con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Cómo agregar una marca de agua a las imágenes con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/watermarking-protection/add-watermark-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

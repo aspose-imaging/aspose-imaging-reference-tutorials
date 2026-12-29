@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Узнайте, как рисовать дуги на изображениях с помощью Aspose.Imaging для .NET. Это руководство содержит пошаговые инструкции и примеры кода."
-"title": "Как рисовать дуги в .NET с помощью Aspose.Imaging&#58; Подробное руководство"
+"title": "Как рисовать дуги в .NET с помощью Aspose.Imaging: Подробное руководство"
 "url": "/ru/net/image-creation-drawing/drawing-arcs-aspose-imaging-net/"
 "weight": 1
 ---

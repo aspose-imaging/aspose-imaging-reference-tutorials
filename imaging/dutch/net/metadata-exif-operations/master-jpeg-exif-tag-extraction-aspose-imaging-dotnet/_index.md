@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u EXIF-tags efficiënt uit JPEG-afbeeldingen kunt extraheren en weergeven met Aspose.Imaging voor .NET. Deze stapsgewijze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "EXIF-tags uit JPEG-afbeeldingen extraheren met Aspose.Imaging .NET&#58; een uitgebreide handleiding"
+"title": "EXIF-tags uit JPEG-afbeeldingen extraheren met Aspose.Imaging .NET: een uitgebreide handleiding"
 "url": "/nl/net/metadata-exif-operations/master-jpeg-exif-tag-extraction-aspose-imaging-dotnet/"
 "weight": 1
 ---

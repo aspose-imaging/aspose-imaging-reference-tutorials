@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a usar Aspose.Imaging .NET para una segmentación de imágenes eficiente mediante métodos de corte gráfico. Mejore sus aplicaciones con técnicas avanzadas de enmascaramiento automático."
-"title": "Segmentación de imágenes con Aspose.Imaging .NET&#58; guía para el enmascaramiento automático de cortes de gráficos"
+"title": "Segmentación de imágenes con Aspose.Imaging .NET: guía para el enmascaramiento automático de cortes de gráficos"
 "url": "/es/net/image-filtering-effects/aspose-imaging-net-graph-cut-image-segmentation/"
 "weight": 1
 ---

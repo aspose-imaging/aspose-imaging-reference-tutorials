@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara membuat file TIFF multihalaman secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pemuatan gambar, pengoptimalan kinerja, dan aplikasi praktis."
-"title": "Kuasai Pembuatan TIFF Multihalaman dengan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Kuasai Pembuatan TIFF Multihalaman dengan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/mastering-multipage-tiffs-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi gambar Enhanced Metafile (EMF) ke PNG dengan font khusus menggunakan Aspose.Imaging for .NET. Ikuti panduan terperinci kami untuk menyempurnakan hasil visual aplikasi Anda."
-"title": "Konversi EMF ke PNG Menggunakan Font Kustom di Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konversi EMF ke PNG Menggunakan Font Kustom di Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/format-conversion-export/convert-emf-to-png-custom-fonts-aspose-imaging/"
 "weight": 1
 ---

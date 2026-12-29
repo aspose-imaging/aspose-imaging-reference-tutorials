@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้การประมวลผลภาพอย่างเชี่ยวชาญด้วย Aspose.Imaging ใน Java เรียนรู้วิธีโหลดภาพ ปรับคอนทราสต์ และบันทึกเป็นไฟล์ TIFF คุณภาพสูง"
-"title": "การประมวลผลภาพ Java ด้วย Aspose.Imaging&#58; การโหลด การปรับปรุง และการบันทึกภาพ"
+"title": "การประมวลผลภาพ Java ด้วย Aspose.Imaging: การโหลด การปรับปรุง และการบันทึกภาพ"
 "url": "/th/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/"
 "weight": 1
 ---

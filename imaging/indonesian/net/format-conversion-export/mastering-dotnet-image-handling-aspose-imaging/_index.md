@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat, memanipulasi, dan menyimpan gambar secara efisien menggunakan Aspose.Imaging for .NET. Sempurna bagi pengembang yang membutuhkan solusi pemrosesan gambar yang tangguh."
-"title": "Menguasai Penanganan Gambar di .NET&#58; Panduan Lengkap untuk Aspose.Imaging"
+"title": "Menguasai Penanganan Gambar di .NET: Panduan Lengkap untuk Aspose.Imaging"
 "url": "/id/net/format-conversion-export/mastering-dotnet-image-handling-aspose-imaging/"
 "weight": 1
 ---

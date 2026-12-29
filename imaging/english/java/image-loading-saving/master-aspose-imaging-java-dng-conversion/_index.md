@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for Java&#58; Master DNG Conversion and Processing in Your Projects"
+title: "Aspose.Imaging for Java: Master DNG Conversion and Processing in Your Projects"
 description: "Learn how to load, convert, and manipulate DNG images using Aspose.Imaging for Java. Perfect your skills with this comprehensive guide on high-quality image processing."
 date: "2025-06-04"
 weight: 1

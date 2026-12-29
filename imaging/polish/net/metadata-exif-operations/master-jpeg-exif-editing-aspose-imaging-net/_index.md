@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak bez wysiłku zapisywać i modyfikować dane EXIF dla obrazów JPEG za pomocą Aspose.Imaging .NET. Ten przewodnik obejmuje instalację, edycję krok po kroku i praktyczne zastosowania."
-"title": "Opanowanie edycji JPEG EXIF za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie edycji JPEG EXIF za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/metadata-exif-operations/master-jpeg-exif-editing-aspose-imaging-net/"
 "weight": 1
 ---

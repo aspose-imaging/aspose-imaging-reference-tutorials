@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi tệp SVG sang định dạng SVGZ nén bằng Aspose.Imaging cho .NET, nâng cao hiệu quả và hiệu suất đồ họa web."
-"title": "Chuyển đổi SVG sang SVGZ bằng Aspose.Imaging cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi SVG sang SVGZ bằng Aspose.Imaging cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/vector-graphics-svg/convert-svg-to-svgz-aspose-imaging-net/"
 "weight": 1
 ---

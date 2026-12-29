@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memeriksa dan menyesuaikan pengaturan kualitas JPEG menggunakan Aspose.Imaging untuk .NET. Optimalkan kinerja gambar dengan panduan lengkap kami."
-"title": "Cara Memeriksa Kualitas JPEG di .NET Menggunakan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Cara Memeriksa Kualitas JPEG di .NET Menggunakan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/jpeg-quality-check-net-aspose-imaging-guide/"
 "weight": 1
 ---

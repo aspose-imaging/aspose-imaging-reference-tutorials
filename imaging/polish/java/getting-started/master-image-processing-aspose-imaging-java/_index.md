@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naucz się zmieniać rozmiar JPG-ów i tworzyć wieloklatkowe pliki TIFF za pomocą Aspose.Imaging for Java. Popraw swoje umiejętności przetwarzania obrazu dzięki temu samouczkowi krok po kroku."
-"title": "Zmień rozmiar JPG i stwórz TIFF za pomocą Aspose.Imaging Java&#58; Kompletny przewodnik"
+"title": "Zmień rozmiar JPG i stwórz TIFF za pomocą Aspose.Imaging Java: Kompletny przewodnik"
 "url": "/pl/java/getting-started/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

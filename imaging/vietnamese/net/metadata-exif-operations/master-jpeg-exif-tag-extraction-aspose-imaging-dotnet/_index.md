@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách trích xuất và hiển thị hiệu quả các thẻ EXIF từ hình ảnh JPEG bằng Aspose.Imaging cho .NET. Hướng dẫn từng bước này bao gồm cài đặt, ví dụ mã và ứng dụng thực tế."
-"title": "Trích xuất thẻ EXIF từ hình ảnh JPEG bằng Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất thẻ EXIF từ hình ảnh JPEG bằng Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/metadata-exif-operations/master-jpeg-exif-tag-extraction-aspose-imaging-dotnet/"
 "weight": 1
 ---

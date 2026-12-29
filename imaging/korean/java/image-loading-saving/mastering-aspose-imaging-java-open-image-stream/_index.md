@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging을 사용하여 Java에서 스트림을 사용하여 이미지를 효율적으로 열고 처리하는 방법을 알아보세요. 중간 파일 저장 공간을 없애 애플리케이션 성능을 최적화하세요."
-"title": "Java 이미지 처리&#58; Aspose.Imaging Stream을 사용한 Open Images"
+"title": "Java 이미지 처리: Aspose.Imaging Stream을 사용한 Open Images"
 "url": "/ko/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

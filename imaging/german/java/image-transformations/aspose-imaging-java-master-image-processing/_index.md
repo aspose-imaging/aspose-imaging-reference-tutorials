@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie mit Aspose.Imaging für Java effizient Hintergründe aus Bildern laden, speichern und entfernen. Ideal für Entwickler, die fortgeschrittene Bildverarbeitungstechniken suchen."
-"title": "Meistern Sie die Bildverarbeitung mit Aspose.Imaging für Java&#58; Laden, Speichern und Entfernen von Hintergründen"
+"title": "Meistern Sie die Bildverarbeitung mit Aspose.Imaging für Java: Laden, Speichern und Entfernen von Hintergründen"
 "url": "/de/java/image-transformations/aspose-imaging-java-master-image-processing/"
 "weight": 1
 ---

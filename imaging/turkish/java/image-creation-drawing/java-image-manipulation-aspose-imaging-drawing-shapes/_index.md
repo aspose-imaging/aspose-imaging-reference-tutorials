@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Güçlü Aspose.Imaging kütüphanesini kullanarak Java'da şekillerin nasıl çizileceğini ve düzenleneceğini öğrenin. Bu kılavuz bitmap yapılandırmasını, grafik başlatmayı ve şekil çizim tekniklerini kapsar."
-"title": "Java Görüntü İşleme&#58; Aspose.Imaging ile Şekil Çizimi"
+"title": "Java Görüntü İşleme: Aspose.Imaging ile Şekil Çizimi"
 "url": "/tr/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

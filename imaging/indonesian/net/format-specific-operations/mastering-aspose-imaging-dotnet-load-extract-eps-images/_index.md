@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat, mengekstrak, dan mengelola gambar EPS menggunakan Aspose.Imaging untuk .NET dengan panduan langkah demi langkah ini."
-"title": "Menguasai Aspose.Imaging untuk .NET&#58; Memuat dan Mengekstrak Gambar EPS Secara Efisien"
+"title": "Menguasai Aspose.Imaging untuk .NET: Memuat dan Mengekstrak Gambar EPS Secara Efisien"
 "url": "/id/net/format-specific-operations/mastering-aspose-imaging-dotnet-load-extract-eps-images/"
 "weight": 1
 ---

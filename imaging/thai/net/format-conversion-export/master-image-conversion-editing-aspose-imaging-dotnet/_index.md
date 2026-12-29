@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการแปลงภาพ JPEG/PNG เป็นรูปแบบ TGA และแก้ไขข้อมูลเมตาโดยใช้ Aspose.Imaging สำหรับ .NET ปรับปรุงเวิร์กโฟลว์ของคุณด้วยเทคนิคการประมวลผลภาพที่มีประสิทธิภาพเหล่านี้"
-"title": "การแปลงและแก้ไขรูปภาพอย่างเชี่ยวชาญด้วย Aspose.Imaging สำหรับ .NET&#58; JPEG เป็น TGA และการแก้ไขข้อมูลเมตา"
+"title": "การแปลงและแก้ไขรูปภาพอย่างเชี่ยวชาญด้วย Aspose.Imaging สำหรับ .NET: JPEG เป็น TGA และการแก้ไขข้อมูลเมตา"
 "url": "/th/net/format-conversion-export/master-image-conversion-editing-aspose-imaging-dotnet/"
 "weight": 1
 ---

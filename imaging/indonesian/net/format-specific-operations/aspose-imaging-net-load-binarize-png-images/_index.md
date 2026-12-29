@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat dan mengombinasikan gambar PNG menggunakan Aspose.Imaging untuk .NET. Tingkatkan kemampuan pemrosesan gambar aplikasi Anda."
-"title": "Master Image Processing&#58; Memuat dan Membinerisasi Gambar PNG dengan Aspose.Imaging untuk .NET"
+"title": "Master Image Processing: Memuat dan Membinerisasi Gambar PNG dengan Aspose.Imaging untuk .NET"
 "url": "/id/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

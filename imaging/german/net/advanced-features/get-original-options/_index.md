@@ -2,7 +2,7 @@
 "description": "Schöpfen Sie das volle Potenzial von Aspose.Imaging für .NET mit unserer Schritt-für-Schritt-Anleitung zum Erhalten origineller Optionen. Erfahren Sie, wie Sie mühelos mit Bildern in Ihren .NET-Anwendungen arbeiten."
 "linktitle": "Holen Sie sich Originaloptionen in Aspose.Imaging für .NET"
 "second_title": "Aspose.Imaging .NET Bildverarbeitungs-API"
-"title": "Aspose.Imaging für .NET meistern&#58; Ein Leitfaden zum Erhalten von Originalbildoptionen"
+"title": "Aspose.Imaging für .NET meistern: Ein Leitfaden zum Erhalten von Originalbildoptionen"
 "url": "/de/net/advanced-features/get-original-options/"
 "weight": 10
 ---

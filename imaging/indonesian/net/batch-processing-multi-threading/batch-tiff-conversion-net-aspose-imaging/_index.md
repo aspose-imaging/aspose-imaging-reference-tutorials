@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi gambar TIFF secara batch secara efisien menggunakan pustaka Aspose.Imaging yang canggih dengan panduan terperinci ini. Tingkatkan aplikasi .NET Anda sekarang!"
-"title": "Konversi TIFF Batch dalam .NET Menggunakan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Konversi TIFF Batch dalam .NET Menggunakan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/net/batch-processing-multi-threading/batch-tiff-conversion-net-aspose-imaging/"
 "weight": 1
 ---

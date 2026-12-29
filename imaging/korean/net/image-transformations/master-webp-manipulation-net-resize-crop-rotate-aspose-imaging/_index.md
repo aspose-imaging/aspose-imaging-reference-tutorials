@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 WebP 이미지의 크기를 효율적으로 조절하고, 자르고, 회전하는 방법을 알아보세요. 지금 바로 앱의 이미지 처리 기능을 향상시켜 보세요!"
-"title": ".NET에서 WebP 이미지 조작 마스터하기&#58; Aspose.Imaging을 사용하여 크기 조정, 자르기 및 회전"
+"title": ".NET에서 WebP 이미지 조작 마스터하기: Aspose.Imaging을 사용하여 크기 조정, 자르기 및 회전"
 "url": "/ko/net/image-transformations/master-webp-manipulation-net-resize-crop-rotate-aspose-imaging/"
 "weight": 1
 ---

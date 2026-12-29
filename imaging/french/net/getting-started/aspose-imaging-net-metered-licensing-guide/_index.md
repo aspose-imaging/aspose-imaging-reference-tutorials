@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Découvrez comment implémenter des licences mesurées avec Aspose.Imaging pour .NET. Ce guide couvre l'installation, la configuration et les applications pratiques pour optimiser efficacement l'utilisation des API."
-"title": "Implémentation des licences mesurées dans Aspose.Imaging pour .NET &#58; un guide complet"
+"title": "Implémentation des licences mesurées dans Aspose.Imaging pour .NET: un guide complet"
 "url": "/fr/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

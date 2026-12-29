@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging का उपयोग करके एम्बेडेड छवियों के साथ .NET SVG फ़ाइलों को सहेजना सीखें। अपने एप्लिकेशन की ग्राफ़िक्स क्षमताओं को आसानी से बढ़ाएँ।"
-"title": ".NET SVG एम्बेडेड छवियों के साथ सहेजें&#58; Aspose.Imaging का उपयोग करके एक पूर्ण गाइड"
+"title": ".NET SVG एम्बेडेड छवियों के साथ सहेजें: Aspose.Imaging का उपयोग करके एक पूर्ण गाइड"
 "url": "/hi/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

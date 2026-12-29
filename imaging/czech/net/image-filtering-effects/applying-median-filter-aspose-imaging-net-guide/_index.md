@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Naučte se, jak redukovat šum v obrazu a zvýšit jasnost pomocí mediánového filtru v Aspose.Imaging pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
-"title": "Jak aplikovat mediánový filtr pomocí Aspose.Imaging .NET&#58; Komplexní průvodce"
+"title": "Jak aplikovat mediánový filtr pomocí Aspose.Imaging .NET: Komplexní průvodce"
 "url": "/cs/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Efficient Image Loading & Resizing with Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "Efficient Image Loading & Resizing with Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Master efficient image loading and resizing using Aspose.Imaging for .NET. This guide covers best practices, code examples, and performance tips to enhance your application's image processing capabilities."
 date: "2025-06-03"
 weight: 1

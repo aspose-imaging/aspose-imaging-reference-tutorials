@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprende a redimensionar, recortar y rotar imágenes WebP de forma eficiente con Aspose.Imaging para .NET. ¡Mejora la gestión de imágenes de tu aplicación hoy mismo!"
-"title": "Dominando la manipulación de imágenes WebP en .NET&#58; redimensionar, recortar y rotar con Aspose.Imaging"
+"title": "Dominando la manipulación de imágenes WebP en .NET: redimensionar, recortar y rotar con Aspose.Imaging"
 "url": "/es/net/image-transformations/master-webp-manipulation-net-resize-crop-rotate-aspose-imaging/"
 "weight": 1
 ---

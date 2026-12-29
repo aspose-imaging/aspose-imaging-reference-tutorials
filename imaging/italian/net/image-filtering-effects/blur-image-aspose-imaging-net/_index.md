@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come applicare effetti di sfocatura gaussiana alle immagini utilizzando Aspose.Imaging per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come sfocare un'immagine usando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Come sfocare un'immagine usando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/image-filtering-effects/blur-image-aspose-imaging-net/"
 "weight": 1
 ---

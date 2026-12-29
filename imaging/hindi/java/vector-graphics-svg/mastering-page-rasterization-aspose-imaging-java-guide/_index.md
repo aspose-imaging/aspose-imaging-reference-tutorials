@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging का उपयोग करके Java में जटिल वेक्टर मल्टीपेज इमेज को संभालना सीखें। उच्च-गुणवत्ता वाली इमेज प्रोसेसिंग के लिए प्रत्येक पेज के रास्टराइज़ेशन पर सटीक नियंत्रण प्राप्त करें।"
-"title": "जावा में Aspose.Imaging के साथ मास्टर पेज रास्टराइजेशन&#58; वेक्टर ग्राफिक्स गाइड"
+"title": "जावा में Aspose.Imaging के साथ मास्टर पेज रास्टराइजेशन: वेक्टर ग्राफिक्स गाइड"
 "url": "/hi/java/vector-graphics-svg/mastering-page-rasterization-aspose-imaging-java-guide/"
 "weight": 1
 ---

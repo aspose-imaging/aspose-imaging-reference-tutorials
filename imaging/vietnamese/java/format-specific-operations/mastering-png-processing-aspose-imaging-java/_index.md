@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách làm chủ xử lý hình ảnh PNG trong Java bằng Aspose.Imaging để tải, lưu và thao tác hình ảnh. Nâng cao ứng dụng của bạn ngay hôm nay!"
-"title": "Xử lý hình ảnh PNG trong Java với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Xử lý hình ảnh PNG trong Java với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/java/format-specific-operations/mastering-png-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan konvertálhatsz zökkenőmentesen CMX fájlokat kiváló minőségű PNG formátumba az Aspose.Imaging Java használatával. Ez a lépésről lépésre szóló útmutató mindent lefed a képek betöltésétől és feldolgozásától kezdve a raszterizálási beállítások konfigurálásáig."
-"title": "CMX konvertálása PNG-vé az Aspose.Imaging Java segítségével&#58; Átfogó útmutató"
+"title": "CMX konvertálása PNG-vé az Aspose.Imaging Java segítségével: Átfogó útmutató"
 "url": "/hu/java/image-loading-saving/convert-cmx-to-png-aspose-imaging-java/"
 "weight": 1
 ---

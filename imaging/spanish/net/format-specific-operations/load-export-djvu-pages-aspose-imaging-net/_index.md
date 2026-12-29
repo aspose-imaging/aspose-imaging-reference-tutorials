@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a cargar y exportar páginas específicas de documentos DjVu de forma eficiente con Aspose.Imaging para .NET. Siga esta guía paso a paso para optimizar sus proyectos de procesamiento de documentos."
-"title": "Cómo cargar y exportar páginas DJVu como BMP con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Cómo cargar y exportar páginas DJVu como BMP con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-specific-operations/load-export-djvu-pages-aspose-imaging-net/"
 "weight": 1
 ---

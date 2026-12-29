@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "फ़्लोयड स्टाइनबर्ग डिथरिंग को छवियों पर लागू करने और फ़ाइल पथों को गतिशील रूप से कॉन्फ़िगर करने के लिए Aspose.Imaging for Java का उपयोग करना सीखें। आज ही अपने इमेज प्रोसेसिंग कौशल को बेहतर बनाएँ।"
-"title": "Aspose.Imaging Java&#58; मास्टर इमेज डिथरिंग और कॉन्फ़िगर करने योग्य पथ"
+"title": "Aspose.Imaging Java: मास्टर इमेज डिथरिंग और कॉन्फ़िगर करने योग्य पथ"
 "url": "/hi/java/image-filtering-effects/master-aspose-imaging-java-image-dithering/"
 "weight": 1
 ---

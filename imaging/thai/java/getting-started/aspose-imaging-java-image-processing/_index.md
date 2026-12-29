@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีการโหลดและประมวลผลภาพแรสเตอร์อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ Java ค้นพบเทคนิคต่างๆ เช่น FloydSteinberg dithering เพื่อปรับปรุงคุณภาพของภาพ"
-"title": "เรียนรู้การประมวลผลภาพอย่างเชี่ยวชาญด้วยเทคนิค Aspose.Imaging&#58; Loading และ Dithering"
+"title": "เรียนรู้การประมวลผลภาพอย่างเชี่ยวชาญด้วยเทคนิค Aspose.Imaging: Loading และ Dithering"
 "url": "/th/java/getting-started/aspose-imaging-java-image-processing/"
 "weight": 1
 ---

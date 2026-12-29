@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Opanuj ręczne maskowanie obrazów i eksportowanie przezroczystych obrazów PNG za pomocą Aspose.Imaging w Javie. Naucz się tworzyć niestandardowe ścieżki graficzne i stosować precyzyjną segmentację, aby uzyskać profesjonalne rezultaty."
-"title": "Aspose.Imaging for Java&#58; Zaawansowany ręczny samouczek maskowania i eksportu PNG"
+"title": "Aspose.Imaging for Java: Zaawansowany ręczny samouczek maskowania i eksportu PNG"
 "url": "/pl/java/image-masking-transparency/aspose-imaging-java-manual-masking-png-export/"
 "weight": 1
 ---

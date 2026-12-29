@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak efektivně načítat a ořezávat obrázky v Javě pomocí Aspose.Imaging. Vylepšete výkon své aplikace pomocí podrobných návodů k technikám ukládání do mezipaměti a ořezávání."
-"title": "Aspose.Imaging Java&#58; Zvládněte efektivní techniky načítání a ořezávání obrázků"
+"title": "Aspose.Imaging Java: Zvládněte efektivní techniky načítání a ořezávání obrázků"
 "url": "/cs/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

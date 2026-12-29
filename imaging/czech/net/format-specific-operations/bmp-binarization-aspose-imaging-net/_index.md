@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak binarizovat obrázky BMP pomocí algoritmu Bradleyho prahu v Aspose.Imaging pro .NET. Postupujte podle tohoto podrobného návodu pro efektivní zpracování obrázků."
-"title": "Binární tvorba obrázků BMP pomocí Aspose.Imaging .NET&#58; Komplexní průvodce"
+"title": "Binární tvorba obrázků BMP pomocí Aspose.Imaging .NET: Komplexní průvodce"
 "url": "/cs/net/format-specific-operations/bmp-binarization-aspose-imaging-net/"
 "weight": 1
 ---

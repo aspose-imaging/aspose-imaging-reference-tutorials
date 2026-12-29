@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách chuyển đổi tệp SVG sang PDF hiệu quả bằng Aspose.Imaging cho Java. Xử lý phông chữ, tối ưu hóa hiệu suất và triển khai trong các tình huống thực tế."
-"title": "Aspose.Imaging Java&#58; Chuyển đổi SVG sang PDF với Xử lý Phông chữ"
+"title": "Aspose.Imaging Java: Chuyển đổi SVG sang PDF với Xử lý Phông chữ"
 "url": "/vi/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

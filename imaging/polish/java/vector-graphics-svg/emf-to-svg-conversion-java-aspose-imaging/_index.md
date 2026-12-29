@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak przekonwertować Enhanced Metafile (EMF) na Scalable Vector Graphics (SVG) przy użyciu Aspose.Imaging for Java. Ten przewodnik obejmuje kroki konfiguracji, konfiguracji i konwersji."
-"title": "Konwersja Java EMF do SVG za pomocą Aspose.Imaging&#58; Kompletny przewodnik"
+"title": "Konwersja Java EMF do SVG za pomocą Aspose.Imaging: Kompletny przewodnik"
 "url": "/pl/java/vector-graphics-svg/emf-to-svg-conversion-java-aspose-imaging/"
 "weight": 1
 ---

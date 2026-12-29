@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và cắt ảnh hiệu quả trong Java bằng Aspose.Imaging. Nâng cao hiệu suất ứng dụng của bạn với hướng dẫn từng bước về kỹ thuật lưu trữ đệm và cắt ảnh."
-"title": "Aspose.Imaging Java&#58; Làm chủ các kỹ thuật tải và cắt hình ảnh hiệu quả"
+"title": "Aspose.Imaging Java: Làm chủ các kỹ thuật tải và cắt hình ảnh hiệu quả"
 "url": "/vi/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat dan menyimpan gambar SVG secara efisien di aplikasi .NET Anda menggunakan Aspose.Imaging. Panduan ini mencakup penginstalan, contoh kode, dan kiat performa."
-"title": "Memuat dan Menyimpan Gambar SVG dengan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat dan Menyimpan Gambar SVG dengan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/vector-graphics-svg/load-save-svg-aspose-imaging-net/"
 "weight": 1
 ---

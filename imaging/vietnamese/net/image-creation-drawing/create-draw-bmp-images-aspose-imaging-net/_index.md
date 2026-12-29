@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách tạo và vẽ hình ảnh BMP bằng Aspose.Imaging trong .NET. Hướng dẫn này bao gồm thiết lập, cấu hình, kỹ thuật vẽ và tối ưu hóa cho nhà phát triển."
-"title": "Tạo và Vẽ Hình ảnh BMP Sử dụng Aspose.Imaging .NET&#58; Hướng dẫn Toàn diện"
+"title": "Tạo và Vẽ Hình ảnh BMP Sử dụng Aspose.Imaging .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/image-creation-drawing/create-draw-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

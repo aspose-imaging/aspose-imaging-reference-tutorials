@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menyesuaikan kecerahan gambar dengan Aspose.Imaging untuk .NET. Panduan ini mencakup pemuatan, manipulasi, dan penyimpanan gambar, yang sempurna untuk menyempurnakan aplikasi .NET Anda."
-"title": "Menyesuaikan Kecerahan Gambar Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Menyesuaikan Kecerahan Gambar Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/color-brightness-adjustments/adjust-image-brightness-aspose-imaging-net/"
 "weight": 1
 ---

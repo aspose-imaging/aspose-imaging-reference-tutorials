@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Làm chủ việc chuyển đổi hình ảnh JPEG sang định dạng CMYK không mất dữ liệu bằng Aspose.Imaging cho .NET. Tìm hiểu cách duy trì tính toàn vẹn của màu sắc và nâng cao chất lượng in."
-"title": "Chuyển đổi JPEG sang CMYK không mất dữ liệu với Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi JPEG sang CMYK không mất dữ liệu với Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-conversion-export/convert-jpeg-cmyk-aspose-imaging-net/"
 "weight": 1
 ---

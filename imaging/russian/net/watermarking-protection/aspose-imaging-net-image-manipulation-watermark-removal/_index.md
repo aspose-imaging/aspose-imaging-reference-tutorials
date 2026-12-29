@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как использовать Aspose.Imaging для .NET для загрузки и преобразования изображений, создания графических масок контуров и легкого удаления водяных знаков."
-"title": "Aspose.Imaging .NET&#58; Расширенные методы обработки изображений и удаления водяных знаков"
+"title": "Aspose.Imaging .NET: Расширенные методы обработки изображений и удаления водяных знаков"
 "url": "/ru/net/watermarking-protection/aspose-imaging-net-image-manipulation-watermark-removal/"
 "weight": 1
 ---

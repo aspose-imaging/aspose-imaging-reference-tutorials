@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Load Images & Extract Date Metadata Guide"
+title: "Aspose.Imaging Java: Load Images & Extract Date Metadata Guide"
 description: "Learn how to use Aspose.Imaging for Java to load images and extract date metadata efficiently. Perfect for developers seeking robust image management solutions."
 date: "2025-06-04"
 weight: 1

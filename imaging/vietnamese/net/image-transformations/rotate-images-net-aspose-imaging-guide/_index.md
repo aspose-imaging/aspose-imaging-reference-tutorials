@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách xoay hình ảnh hiệu quả theo các góc cụ thể bằng Aspose.Imaging cho .NET. Hướng dẫn từng bước này bao gồm các mẹo thiết lập, triển khai và tối ưu hóa."
-"title": "Xoay hình ảnh trong .NET bằng Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Xoay hình ảnh trong .NET bằng Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/image-transformations/rotate-images-net-aspose-imaging-guide/"
 "weight": 1
 ---

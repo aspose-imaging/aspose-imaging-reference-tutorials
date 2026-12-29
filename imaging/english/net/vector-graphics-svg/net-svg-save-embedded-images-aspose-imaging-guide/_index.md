@@ -1,5 +1,5 @@
 ---
-title: ".NET SVG Save with Embedded Images&#58; A Complete Guide Using Aspose.Imaging"
+title: ".NET SVG Save with Embedded Images: A Complete Guide Using Aspose.Imaging"
 description: "Learn how to save .NET SVG files with embedded images using Aspose.Imaging. Enhance your application's graphics capabilities effortlessly."
 date: "2025-06-03"
 weight: 1

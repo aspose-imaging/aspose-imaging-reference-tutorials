@@ -1,5 +1,5 @@
 ---
-title: "How to Draw Arcs in .NET Using Aspose.Imaging&#58; A Comprehensive Guide"
+title: "How to Draw Arcs in .NET Using Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to draw arcs on images using Aspose.Imaging for .NET. This guide provides step-by-step instructions and code examples."
 date: "2025-06-02"
 weight: 1

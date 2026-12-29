@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải, cắt và chuyển đổi hình ảnh WMF hiệu quả bằng Aspose.Imaging cho .NET. Làm theo hướng dẫn từng bước này để xử lý hình ảnh liền mạch."
-"title": "Tải và cắt hình ảnh WMF bằng Aspose.Imaging cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tải và cắt hình ảnh WMF bằng Aspose.Imaging cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

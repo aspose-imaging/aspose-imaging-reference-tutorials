@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "掌握使用 Java 中的 Aspose.Imaging 進行手動圖像遮罩和透明 PNG 導出的方法。學習建立自訂圖形路徑並套用精確分割以獲得專業效果。"
-"title": "Aspose.Imaging for Java&#58; 進階手動遮罩與 PNG 匯出教學課程"
+"title": "Aspose.Imaging for Java: 進階手動遮罩與 PNG 匯出教學課程"
 "url": "/zh-hant/java/image-masking-transparency/aspose-imaging-java-manual-masking-png-export/"
 "weight": 1
 ---

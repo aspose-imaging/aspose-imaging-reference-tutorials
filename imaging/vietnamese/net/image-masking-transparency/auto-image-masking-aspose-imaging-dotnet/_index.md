@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách tự động hóa việc che hình ảnh trong các ứng dụng .NET của bạn bằng Aspose.Imaging. Thực hiện theo hướng dẫn toàn diện này để đơn giản hóa và nâng cao các tác vụ xử lý hình ảnh."
-"title": "Tự động che mặt nạ hình ảnh với Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước để tích hợp liền mạch"
+"title": "Tự động che mặt nạ hình ảnh với Aspose.Imaging cho .NET: Hướng dẫn từng bước để tích hợp liền mạch"
 "url": "/vi/net/image-masking-transparency/auto-image-masking-aspose-imaging-dotnet/"
 "weight": 1
 ---

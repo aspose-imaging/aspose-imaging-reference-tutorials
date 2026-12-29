@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh hiệu quả bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm xuất sang nhiều định dạng như JPEG, PNG và TIFF trong khi tối ưu hóa chất lượng hình ảnh."
-"title": "Làm chủ chuyển đổi hình ảnh hiệu quả với Aspose.Imaging cho .NET&#58; Xuất sang JPEG, PNG, TIFF"
+"title": "Làm chủ chuyển đổi hình ảnh hiệu quả với Aspose.Imaging cho .NET: Xuất sang JPEG, PNG, TIFF"
 "url": "/vi/net/format-conversion-export/aspose-imaging-net-efficient-image-conversion/"
 "weight": 1
 ---

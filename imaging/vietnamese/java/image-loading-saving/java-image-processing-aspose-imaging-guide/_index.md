@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Học cách xử lý hình ảnh nâng cao trong Java với Aspose.Imaging. Làm chủ việc tải, lọc và lưu hình ảnh một cách hiệu quả."
-"title": "Aspose.Imaging cho Java&#58; Kỹ thuật xử lý hình ảnh nâng cao"
+"title": "Aspose.Imaging cho Java: Kỹ thuật xử lý hình ảnh nâng cao"
 "url": "/vi/java/image-loading-saving/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

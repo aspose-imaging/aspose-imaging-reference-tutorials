@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez le traitement d'images avancé en Java avec Aspose.Imaging. Maîtrisez le chargement, le filtrage et l'enregistrement d'images efficacement."
-"title": "Aspose.Imaging pour Java &#58; Techniques avancées de traitement d'images"
+"title": "Aspose.Imaging pour Java: Techniques avancées de traitement d'images"
 "url": "/fr/java/image-loading-saving/java-image-processing-aspose-imaging-guide/"
 "weight": 1
 ---

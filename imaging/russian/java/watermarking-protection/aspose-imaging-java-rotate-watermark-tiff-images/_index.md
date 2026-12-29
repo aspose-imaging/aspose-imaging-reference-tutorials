@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как легко вращать и добавлять водяные знаки к изображениям TIFF с помощью Aspose.Imaging для Java. Идеально подходит для разработчиков, ищущих продвинутые методы обработки изображений."
-"title": "Aspose.Imaging Java™&#58; поворот и нанесение водяных знаков на изображения TIFF с легкостью"
+"title": "Aspose.Imaging Java™: поворот и нанесение водяных знаков на изображения TIFF с легкостью"
 "url": "/ru/java/watermarking-protection/aspose-imaging-java-rotate-watermark-tiff-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak opanować przetwarzanie obrazów za pomocą Aspose.Imaging w Javie. Ten samouczek obejmuje ładowanie obrazów, obracanie i odwracanie oraz eksportowanie ich w formatach JPEG, PNG i TIFF."
-"title": "Kompleksowy przewodnik&#58; Aspose.Imaging Java do przetwarzania i eksportowania obrazów"
+"title": "Kompleksowy przewodnik: Aspose.Imaging Java do przetwarzania i eksportowania obrazów"
 "url": "/pl/java/getting-started/aspose-imaging-java-image-processing-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tạo, thao tác và lưu ảnh JPEG bằng Aspose.Imaging cho Java. Làm chủ việc chỉnh sửa dữ liệu EXIF và thêm hình thu nhỏ trong hướng dẫn chi tiết này."
-"title": "Cách xử lý JPEG bằng Aspose.Imaging cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách xử lý JPEG bằng Aspose.Imaging cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/image-transformations/master-jpeg-manipulation-aspose-imaging-java/"
 "weight": 1
 ---

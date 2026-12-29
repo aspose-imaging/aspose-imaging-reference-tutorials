@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a convertir imágenes EMF a formato WMF con Aspose.Imaging para Java. Esta guía paso a paso abarca las técnicas de configuración, conversión y optimización."
-"title": "Convertir EMF a WMF con Aspose.Imaging para Java&#58; guía paso a paso"
+"title": "Convertir EMF a WMF con Aspose.Imaging para Java: guía paso a paso"
 "url": "/es/java/image-loading-saving/convert-emf-to-wmf-aspose-imaging-java-guide/"
 "weight": 1
 ---

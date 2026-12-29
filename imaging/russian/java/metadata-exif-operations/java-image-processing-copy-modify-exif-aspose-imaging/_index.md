@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как эффективно управлять и изменять метаданные изображений JPEG с помощью Aspose.Imaging для Java. Освойте методы обновления данных EXIF в ваших цифровых активах."
-"title": "Мастер обработки изображений Java&#58; изменение данных EXIF с помощью Aspose.Imaging"
+"title": "Мастер обработки изображений Java: изменение данных EXIF с помощью Aspose.Imaging"
 "url": "/ru/java/metadata-exif-operations/java-image-processing-copy-modify-exif-aspose-imaging/"
 "weight": 1
 ---

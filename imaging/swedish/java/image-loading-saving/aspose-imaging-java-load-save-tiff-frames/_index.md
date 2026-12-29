@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du effektivt laddar, manipulerar och sparar TIFF-ramar med Aspose.Imaging för Java. Den här guiden ger praktiska steg för att förbättra dina bildbehandlingsprogram."
-"title": "Aspose.Imaging Java&#50; Läser in och sparar TIFF-ramar effektivt"
+"title": "Aspose.Imaging Java: Läser in och sparar TIFF-ramar effektivt"
 "url": "/sv/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Master DICOM Image Processing & Enhancement"
+title: "Aspose.Imaging Java: Master DICOM Image Processing & Enhancement"
 description: "Learn to load, enhance, and save DICOM images using Aspose.Imaging for Java. Boost your medical imaging projects with advanced gamma adjustments and format conversions."
 date: "2025-06-04"
 weight: 1

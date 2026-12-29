@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Opanuj rysowanie elips z kropkowanymi i ciągłymi konturami w Javie przy użyciu Aspose.Imaging. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania dla programistów."
-"title": "Jak rysować elipsy w Javie za pomocą Aspose.Imaging&#58; Kropkowane i ciągłe kontury"
+"title": "Jak rysować elipsy w Javie za pomocą Aspose.Imaging: Kropkowane i ciągłe kontury"
 "url": "/pl/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

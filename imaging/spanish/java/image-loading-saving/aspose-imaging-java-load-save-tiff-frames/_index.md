@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar, manipular y guardar fotogramas TIFF de forma eficiente con Aspose.Imaging para Java. Esta guía proporciona pasos prácticos para optimizar sus aplicaciones de procesamiento de imágenes."
-"title": "Aspose.Imaging Java&#58; Carga y guarda fotogramas TIFF de forma eficiente"
+"title": "Aspose.Imaging Java: Carga y guarda fotogramas TIFF de forma eficiente"
 "url": "/es/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

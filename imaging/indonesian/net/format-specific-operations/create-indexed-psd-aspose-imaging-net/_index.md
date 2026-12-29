@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara membuat file PSD terindeks dengan Aspose.Imaging untuk .NET, yang mengoptimalkan alur kerja dan kualitas gambar Anda. Ikuti panduan lengkap ini untuk manajemen warna yang efisien dalam pencitraan digital."
-"title": "Cara Membuat File PSD Terindeks Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat File PSD Terindeks Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/format-specific-operations/create-indexed-psd-aspose-imaging-net/"
 "weight": 1
 ---

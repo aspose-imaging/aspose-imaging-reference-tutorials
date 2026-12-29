@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 선과 도형을 그리고 PDF로 저장하는 방법을 알아보세요. 정밀한 그리기 기법으로 그래픽 애플리케이션을 더욱 향상시켜 보세요."
-"title": "Aspose.Imaging을 사용하여 .NET에서 선과 도형 그리기 마스터하기&#58; 포괄적인 가이드"
+"title": "Aspose.Imaging을 사용하여 .NET에서 선과 도형 그리기 마스터하기: 포괄적인 가이드"
 "url": "/ko/net/image-creation-drawing/master-dotnet-drawing-aspose-imaging-lines-shapes/"
 "weight": 1
 ---

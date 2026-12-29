@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách lưu ảnh TIFF nhiều khung hình hiệu quả dưới dạng các tệp PNG riêng lẻ bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến triển khai."
-"title": "Lưu Khung TIFF dưới dạng PNG trong .NET Sử dụng Aspose.Imaging&#58; Hướng dẫn từng bước"
+"title": "Lưu Khung TIFF dưới dạng PNG trong .NET Sử dụng Aspose.Imaging: Hướng dẫn từng bước"
 "url": "/vi/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

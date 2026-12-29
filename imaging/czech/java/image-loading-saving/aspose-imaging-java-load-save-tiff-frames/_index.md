@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak efektivně načítat, manipulovat a ukládat snímky TIFF pomocí Aspose.Imaging pro Javu. Tato příručka poskytuje praktické kroky pro vylepšení vašich aplikací pro zpracování obrazu."
-"title": "Aspose.Imaging Java&#58; Efektivní načítání a ukládání snímků TIFF"
+"title": "Aspose.Imaging Java: Efektivní načítání a ukládání snímků TIFF"
 "url": "/cs/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

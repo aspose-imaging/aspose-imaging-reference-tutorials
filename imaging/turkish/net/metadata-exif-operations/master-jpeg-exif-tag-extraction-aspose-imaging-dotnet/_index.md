@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak JPEG görüntülerinden EXIF etiketlerini nasıl verimli bir şekilde çıkaracağınızı ve görüntüleyeceğinizi öğrenin. Bu adım adım kılavuz, kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Imaging .NET&#58;i Kullanarak JPEG Görüntülerden EXIF Etiketlerini Çıkarma Kapsamlı Bir Kılavuz"
+"title": "Aspose.Imaging .NET:i Kullanarak JPEG Görüntülerden EXIF Etiketlerini Çıkarma Kapsamlı Bir Kılavuz"
 "url": "/tr/net/metadata-exif-operations/master-jpeg-exif-tag-extraction-aspose-imaging-dotnet/"
 "weight": 1
 ---

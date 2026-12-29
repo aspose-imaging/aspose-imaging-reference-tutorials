@@ -2,7 +2,7 @@
 "description": "Odemkněte plný potenciál Aspose.Imaging pro .NET s naším podrobným návodem k získání originálních možností. Naučte se, jak snadno pracovat s obrázky ve vašich .NET aplikacích."
 "linktitle": "Získejte originální možnosti v Aspose.Imaging pro .NET"
 "second_title": "Rozhraní API pro zpracování obrazu Aspose.Imaging .NET"
-"title": "Zvládnutí Aspose.Imaging pro .NET&#58; Průvodce získáním možností originálního obrázku"
+"title": "Zvládnutí Aspose.Imaging pro .NET: Průvodce získáním možností originálního obrázku"
 "url": "/cs/net/advanced-features/get-original-options/"
 "weight": 10
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 이미지에 선을 그리는 방법을 알아보세요. 이 가이드에서는 비트맵 옵션, 그래픽 초기화, 편집된 이미지의 효율적인 저장 방법을 다룹니다."
-"title": "Aspose.Imaging을 사용하여 Java로 선 그리기 마스터하기&#58; 단계별 가이드"
+"title": "Aspose.Imaging을 사용하여 Java로 선 그리기 마스터하기: 단계별 가이드"
 "url": "/ko/java/image-creation-drawing/aspose-imaging-java-draw-lines/"
 "weight": 1
 ---

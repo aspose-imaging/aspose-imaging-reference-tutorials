@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Μάθετε πώς να τελειοποιείτε τον χειρισμό εικόνων σε Java χρησιμοποιώντας το Aspose.Imaging. Αυτός ο οδηγός καλύπτει τη φόρτωση εικόνων, τη δημιουργία γραφικών και τη μέτρηση μεγεθών κειμένου."
-"title": "Επεξεργασία εικόνας Java με Aspose.Imaging&#58; Ένας πλήρης οδηγός για προγραμματιστές"
+"title": "Επεξεργασία εικόνας Java με Aspose.Imaging: Ένας πλήρης οδηγός για προγραμματιστές"
 "url": "/el/java/image-transformations/master-java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

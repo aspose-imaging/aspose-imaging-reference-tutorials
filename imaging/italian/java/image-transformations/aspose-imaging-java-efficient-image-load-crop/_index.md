@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come caricare e ritagliare in modo efficiente le immagini in Java utilizzando Aspose.Imaging. Migliora le prestazioni della tua applicazione con guide dettagliate sulle tecniche di caching e ritaglio."
-"title": "Aspose.Imaging Java&#58; padroneggia le tecniche efficienti di caricamento e ritaglio delle immagini"
+"title": "Aspose.Imaging Java: padroneggia le tecniche efficienti di caricamento e ritaglio delle immagini"
 "url": "/it/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir fotogramas TIFF a JPEG de forma eficiente con Aspose.Imaging para .NET. Esta guía explica cómo cargar, iterar y guardar con una configuración optimizada."
-"title": "Convierta fotogramas TIFF a JPEG con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Convierta fotogramas TIFF a JPEG con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-specific-operations/convert-tiff-frames-to-jpegs-aspose-imaging-net/"
 "weight": 1
 ---

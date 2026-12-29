@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Μάθετε πώς να σχεδιάζετε τόξα σε εικόνες χρησιμοποιώντας το Aspose.Imaging για .NET. Αυτός ο οδηγός παρέχει οδηγίες βήμα προς βήμα και παραδείγματα κώδικα."
-"title": "Πώς να σχεδιάσετε τόξα σε .NET χρησιμοποιώντας Aspose.Imaging&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να σχεδιάσετε τόξα σε .NET χρησιμοποιώντας Aspose.Imaging: Ένας πλήρης οδηγός"
 "url": "/el/net/image-creation-drawing/drawing-arcs-aspose-imaging-net/"
 "weight": 1
 ---

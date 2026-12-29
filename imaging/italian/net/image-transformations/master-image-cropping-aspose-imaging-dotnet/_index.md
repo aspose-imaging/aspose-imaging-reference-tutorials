@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come ritagliare le immagini in modo efficiente utilizzando Aspose.Imaging per .NET. Questa guida illustra la configurazione, le tecniche e le applicazioni pratiche."
-"title": "Padroneggia il ritaglio delle immagini in .NET con Aspose.Imaging&#58; una guida passo passo"
+"title": "Padroneggia il ritaglio delle immagini in .NET con Aspose.Imaging: una guida passo passo"
 "url": "/it/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

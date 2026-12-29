@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách tải, lưu trữ đệm và nhị phân hóa hình ảnh hiệu quả bằng ngưỡng Otsu với Aspose.Imaging cho .NET. Nâng cao kỹ năng xử lý hình ảnh của bạn ngay hôm nay."
-"title": "Làm chủ Aspose.Imaging cho Kỹ thuật tải hình ảnh và nhị phân hóa .NET&#58;"
+"title": "Làm chủ Aspose.Imaging cho Kỹ thuật tải hình ảnh và nhị phân hóa .NET:"
 "url": "/vi/net/getting-started/implement-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 이미지를 로드하고 메타데이터를 가져오는 방법을 알아보세요. 이 가이드에서는 설정, 로드 및 수정 날짜 검색 방법을 다룹니다."
-"title": "Aspose.Imaging을 사용하여 .NET에서 이미지 처리 마스터하기&#58; 이미지 로드 및 메타데이터 검색"
+"title": "Aspose.Imaging을 사용하여 .NET에서 이미지 처리 마스터하기: 이미지 로드 및 메타데이터 검색"
 "url": "/ko/net/getting-started/mastering-net-image-processing-aspose-imaging/"
 "weight": 1
 ---

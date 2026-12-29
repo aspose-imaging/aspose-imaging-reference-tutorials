@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีโหลดและแปลงภาพ WebP โดยใช้ Aspose.Imaging สำหรับ .NET พัฒนาทักษะการประมวลผลภาพของคุณด้วยคู่มือที่ครอบคลุมนี้"
-"title": "การเรียนรู้ Aspose.Imaging สำหรับ .NET&#58; การโหลดและการแปลงภาพ WebP อย่างมีประสิทธิภาพ"
+"title": "การเรียนรู้ Aspose.Imaging สำหรับ .NET: การโหลดและการแปลงภาพ WebP อย่างมีประสิทธิภาพ"
 "url": "/th/net/format-conversion-export/mastering-aspose-imaging-net-load-convert-webp/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a gestionar archivos SVG en Java con Aspose.Imaging. Este tutorial explica cómo cargar, guardar, incrustar recursos y exportar imágenes de forma eficaz."
-"title": "Gestión eficiente de SVG en Java con Aspose.Imaging&#58; Cargar, guardar y exportar"
+"title": "Gestión eficiente de SVG en Java con Aspose.Imaging: Cargar, guardar y exportar"
 "url": "/es/java/vector-graphics-svg/master-svg-handling-java-aspose-imaging/"
 "weight": 1
 ---

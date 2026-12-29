@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีการแปลงภาพเป็นไบนารีโดยใช้เกณฑ์คงที่ใน Java ด้วย Aspose.Imaging ลดความซับซ้อนของโครงการ OCR และการแยกข้อมูลของคุณวันนี้"
-"title": "บทช่วยสอนการแปลงภาพเป็นไบนารีใน Java ด้วย Aspose.Imaging&#58; Fixed Threshold"
+"title": "บทช่วยสอนการแปลงภาพเป็นไบนารีใน Java ด้วย Aspose.Imaging: Fixed Threshold"
 "url": "/th/java/image-transformations/master-image-binarization-java-aspose-imaging/"
 "weight": 1
 ---

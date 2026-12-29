@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 컨볼루션 및 디컨볼루션 필터를 적용하는 방법을 알아보세요. 이미지 품질을 향상하고, 워크플로를 자동화하고, 실제 적용 사례를 살펴보세요."
-"title": "Aspose.Imaging for Java를 사용하여 이미지 향상&#58; 합성곱 및 디합성곱"
+"title": "Aspose.Imaging for Java를 사용하여 이미지 향상: 합성곱 및 디합성곱"
 "url": "/ko/java/image-filtering-effects/master-convolution-deconvolution-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके आसानी से छवियों को PDF के रूप में लोड और सहेजना सीखें। उत्पादकता बढ़ाने वाली छवि प्रसंस्करण तकनीकों में महारत हासिल करें।"
-"title": "Java में Aspose.Imaging के साथ छवियों को PDF के रूप में लोड और सहेजें&#58; एक व्यापक गाइड"
+"title": "Java में Aspose.Imaging के साथ छवियों को PDF के रूप में लोड और सहेजें: एक व्यापक गाइड"
 "url": "/hi/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/"
 "weight": 1
 ---

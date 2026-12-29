@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tanuld meg, hogyan konvertálhatsz GIF képet JPEG formátumba szürkeárnyalatos színtípussal és progresszív tömörítéssel az Aspose.Imaging for .NET segítségével. Ez a lépésről lépésre szóló útmutató a telepítést, a konfigurációt és a megvalósítást ismerteti."
-"title": "Átfogó útmutató&#58; GIF konvertálása JPEG-be szürkeárnyalatos és progresszív tömörítéssel az Aspose.Imaging .NET használatával"
+"title": "Átfogó útmutató: GIF konvertálása JPEG-be szürkeárnyalatos és progresszív tömörítéssel az Aspose.Imaging .NET használatával"
 "url": "/hu/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

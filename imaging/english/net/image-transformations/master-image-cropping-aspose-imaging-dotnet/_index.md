@@ -1,5 +1,5 @@
 ---
-title: "Master Image Cropping in .NET with Aspose.Imaging&#58; A Step-by-Step Guide"
+title: "Master Image Cropping in .NET with Aspose.Imaging: A Step-by-Step Guide"
 description: "Learn how to crop images efficiently using Aspose.Imaging for .NET. This guide covers setup, techniques, and practical applications."
 date: "2025-06-03"
 weight: 1

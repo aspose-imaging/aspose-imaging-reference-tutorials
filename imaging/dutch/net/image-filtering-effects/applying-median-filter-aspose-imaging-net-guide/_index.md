@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u beeldruis kunt verminderen en de helderheid kunt verbeteren met het mediaanfilter in Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Een mediaanfilter toepassen met Aspose.Imaging .NET&#58; een uitgebreide handleiding"
+"title": "Een mediaanfilter toepassen met Aspose.Imaging .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

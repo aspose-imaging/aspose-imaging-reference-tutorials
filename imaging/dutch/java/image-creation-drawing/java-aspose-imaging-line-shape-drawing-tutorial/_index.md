@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je lijnen en vormen tekent in Java met Aspose.Imaging. Deze tutorial behandelt de installatie, tekentechnieken en het exporteren van afbeeldingen als pdf."
-"title": "Java-lijn- en vormtekenen met Aspose.Imaging&#58; een complete tutorial"
+"title": "Java-lijn- en vormtekenen met Aspose.Imaging: een complete tutorial"
 "url": "/nl/java/image-creation-drawing/java-aspose-imaging-line-shape-drawing-tutorial/"
 "weight": 1
 ---

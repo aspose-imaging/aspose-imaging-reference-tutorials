@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je rechthoeken tekent in BMP-bestanden met Aspose.Imaging voor Java. Deze tutorial behandelt configuratie, tekentechnieken en praktische toepassingen voor ontwikkelaars."
-"title": "Rechthoeken tekenen in BMP met Aspose.Imaging voor Java&#58; een complete gids"
+"title": "Rechthoeken tekenen in BMP met Aspose.Imaging voor Java: een complete gids"
 "url": "/nl/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

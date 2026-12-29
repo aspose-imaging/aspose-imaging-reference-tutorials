@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie obracać obrazy o określone kąty za pomocą Aspose.Imaging dla .NET. Ten przewodnik krok po kroku obejmuje wskazówki dotyczące konfiguracji, implementacji i optymalizacji."
-"title": "Obracanie obrazów w .NET przy użyciu Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Obracanie obrazów w .NET przy użyciu Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/net/image-transformations/rotate-images-net-aspose-imaging-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 이미지를 효율적으로 로드하고 저장하는 방법을 알아보세요. 이 종합 가이드를 통해 이미지 처리 기술을 향상시키세요."
-"title": "Aspose.Imaging for Java&#58; 이미지 로드 및 저장 튜토리얼"
+"title": "Aspose.Imaging for Java: 이미지 로드 및 저장 튜토리얼"
 "url": "/ko/java/image-loading-saving/load-save-images-aspose-imaging-java/"
 "weight": 1
 ---

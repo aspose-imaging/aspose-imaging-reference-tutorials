@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET ile Bezier eğrilerinin nasıl çizileceğini öğrenin. Grafik tasarımlarınızı ve kullanıcı arayüzü öğelerinizi geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Imaging Kullanarak .NET'te Bezier Eğrileri Çizme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging Kullanarak .NET'te Bezier Eğrileri Çizme: Adım Adım Kılavuz"
 "url": "/tr/net/image-creation-drawing/draw-bezier-curves-aspose-imaging-net/"
 "weight": 1
 ---

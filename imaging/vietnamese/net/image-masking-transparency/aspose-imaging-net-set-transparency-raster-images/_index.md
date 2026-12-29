@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách thiết lập độ trong suốt trong hình ảnh raster bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm cách tải, chỉnh sửa và lưu tệp PNG hiệu quả."
-"title": "Thiết lập độ trong suốt trong hình ảnh Raster bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thiết lập độ trong suốt trong hình ảnh Raster bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/image-masking-transparency/aspose-imaging-net-set-transparency-raster-images/"
 "weight": 1
 ---

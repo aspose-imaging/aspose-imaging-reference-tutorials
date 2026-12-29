@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u beschadigde TIFF-bestanden kunt herstellen met Aspose.Imaging voor .NET. Deze handleiding behandelt installatie, configuratie en praktische voorbeelden in C#."
-"title": "Aspose.Imaging voor .NET&#58; beschadigde TIFF-bestanden herstellen in C#"
+"title": "Aspose.Imaging voor .NET: beschadigde TIFF-bestanden herstellen in C#"
 "url": "/nl/net/format-specific-operations/aspose-imaging-tiff-recovery-net/"
 "weight": 1
 ---

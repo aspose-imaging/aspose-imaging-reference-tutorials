@@ -1,5 +1,5 @@
 ---
-title: "Master Image Manipulation in .NET&#58; Using Aspose.Imaging for BMP Files"
+title: "Master Image Manipulation in .NET: Using Aspose.Imaging for BMP Files"
 description: "Learn how to efficiently load, save with RLE4 compression, and delete BMP images using Aspose.Imaging for .NET. Streamline your image processing tasks with our detailed guide."
 date: "2025-06-03"
 weight: 1

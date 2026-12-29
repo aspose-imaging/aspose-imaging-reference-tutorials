@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "जानें कि .NET के लिए Aspose.Imaging का उपयोग करके JPEG/PNG छवियों को TGA प्रारूप में कैसे परिवर्तित करें और मेटाडेटा संपादित करें। इन कुशल छवि प्रसंस्करण तकनीकों के साथ अपने वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": ".NET&#58; JPEG से TGA और मेटाडेटा संपादन के लिए Aspose.Imaging के साथ मास्टर छवि रूपांतरण और संपादन"
+"title": ".NET: JPEG से TGA और मेटाडेटा संपादन के लिए Aspose.Imaging के साथ मास्टर छवि रूपांतरण और संपादन"
 "url": "/hi/net/format-conversion-export/master-image-conversion-editing-aspose-imaging-dotnet/"
 "weight": 1
 ---

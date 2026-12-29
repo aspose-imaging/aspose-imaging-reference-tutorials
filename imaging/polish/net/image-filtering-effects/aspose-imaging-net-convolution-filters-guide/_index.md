@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Opanuj przetwarzanie obrazu, wdrażając filtry splotowe przy użyciu Aspose.Imaging .NET. Naucz się tworzyć i stosować niestandardowe jądra w celu uzyskania ulepszonych efektów obrazu."
-"title": "Implementacja filtrów splotowych za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Implementacja filtrów splotowych za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-filtering-effects/aspose-imaging-net-convolution-filters-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và xử lý hình ảnh JPEG và trích xuất dữ liệu EXIF có giá trị bằng Aspose.Imaging cho Java. Hoàn hảo để nâng cao ứng dụng thư viện ảnh và quản lý tài sản kỹ thuật số."
-"title": "Truy cập dữ liệu JPEG EXIF trong Java với Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Truy cập dữ liệu JPEG EXIF trong Java với Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/java/metadata-exif-operations/mastering-image-processing-java-aspose-imaging-exif-data/"
 "weight": 1
 ---

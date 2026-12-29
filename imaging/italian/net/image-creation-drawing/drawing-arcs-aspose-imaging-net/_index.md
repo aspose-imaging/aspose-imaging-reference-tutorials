@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come disegnare archi sulle immagini usando Aspose.Imaging per .NET. Questa guida fornisce istruzioni dettagliate ed esempi di codice."
-"title": "Come disegnare archi in .NET usando Aspose.Imaging&#58; una guida completa"
+"title": "Come disegnare archi in .NET usando Aspose.Imaging: una guida completa"
 "url": "/it/net/image-creation-drawing/drawing-arcs-aspose-imaging-net/"
 "weight": 1
 ---

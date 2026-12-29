@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a ajustar el brillo de las imágenes con Aspose.Imaging para .NET. Esta guía explica cómo cargar, manipular y guardar imágenes, ideal para optimizar sus aplicaciones .NET."
-"title": "Ajuste del brillo de la imagen con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Ajuste del brillo de la imagen con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/color-brightness-adjustments/adjust-image-brightness-aspose-imaging-net/"
 "weight": 1
 ---

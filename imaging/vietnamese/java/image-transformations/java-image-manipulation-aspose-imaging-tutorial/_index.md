@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách làm chủ thao tác hình ảnh trong Java bằng Aspose.Imaging. Hướng dẫn này bao gồm tải, lưu hình ảnh và nhiều hơn nữa cho các nhà phát triển."
-"title": "Xử lý hình ảnh hiệu quả trong Java với Aspose.Imaging&#58; Hướng dẫn đầy đủ"
+"title": "Xử lý hình ảnh hiệu quả trong Java với Aspose.Imaging: Hướng dẫn đầy đủ"
 "url": "/vi/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/"
 "weight": 1
 ---

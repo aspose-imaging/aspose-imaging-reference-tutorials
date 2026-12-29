@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a usar Aspose.Imaging para .NET para cargar y guardar archivos CDR como PNG con opciones de rasterización. Ideal para desarrolladores que trabajan en proyectos de procesamiento de imágenes."
-"title": "Cargar y guardar CDR como PNG con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Cargar y guardar CDR como PNG con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/image-loading-saving/load-save-cdr-png-aspose-imaging-net/"
 "weight": 1
 ---

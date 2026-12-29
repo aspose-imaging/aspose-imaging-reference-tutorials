@@ -1,5 +1,5 @@
 ---
-title: "Master Image Optimization with Aspose.Imaging .NET&#58; Loading, Caching, and Cropping Techniques"
+title: "Master Image Optimization with Aspose.Imaging .NET: Loading, Caching, and Cropping Techniques"
 description: "Learn to optimize image handling in .NET applications using Aspose.Imaging. Discover efficient loading, caching, cropping techniques for better performance."
 date: "2025-06-03"
 weight: 1

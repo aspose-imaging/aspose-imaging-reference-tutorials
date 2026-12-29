@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a cargar, almacenar en caché y binarizar imágenes de forma eficiente usando el umbral de Otsu con Aspose.Imaging para .NET. Mejore sus habilidades de procesamiento de imágenes hoy mismo."
-"title": "Dominio de Aspose.Imaging para .NET&#58; técnicas de carga y binarización de imágenes"
+"title": "Dominio de Aspose.Imaging para .NET: técnicas de carga y binarización de imágenes"
 "url": "/es/net/getting-started/implement-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

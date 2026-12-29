@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak JPG'leri yeniden boyutlandırmayı ve çok çerçeveli TIFF dosyaları oluşturmayı öğrenin. Bu adım adım eğitimle görüntü işleme becerilerinizi geliştirin."
-"title": "Aspose.Imaging Java ile JPG'yi yeniden boyutlandırın ve TIFF oluşturun&#58; Tam Kılavuz"
+"title": "Aspose.Imaging Java ile JPG'yi yeniden boyutlandırın ve TIFF oluşturun: Tam Kılavuz"
 "url": "/tr/java/getting-started/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a corregir imágenes sesgadas con Aspose.Imaging para Java. Esta guía ofrece un método paso a paso para corregir imágenes sesgadas mediante programación y mejorar la presentación de los documentos."
-"title": "Corregir la alineación de imágenes en Java con Aspose.Imaging&#58; una guía paso a paso"
+"title": "Corregir la alineación de imágenes en Java con Aspose.Imaging: una guía paso a paso"
 "url": "/es/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

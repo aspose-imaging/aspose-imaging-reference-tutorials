@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải, lưu và xóa nền khỏi hình ảnh hiệu quả bằng Aspose.Imaging for Java. Hoàn hảo cho các nhà phát triển đang tìm kiếm các kỹ thuật xử lý hình ảnh tiên tiến."
-"title": "Làm chủ xử lý hình ảnh với Aspose.Imaging cho Java&#58; Tải, Lưu và Xóa Nền"
+"title": "Làm chủ xử lý hình ảnh với Aspose.Imaging cho Java: Tải, Lưu và Xóa Nền"
 "url": "/vi/java/image-transformations/aspose-imaging-java-master-image-processing/"
 "weight": 1
 ---

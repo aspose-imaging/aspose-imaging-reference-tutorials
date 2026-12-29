@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u JPEG-afbeeldingen converteert naar CMYK JPEG-LS-formaat met Aspose.Imaging voor .NET. Deze stapsgewijze handleiding behandelt de installatie, het conversieproces en aanbevolen procedures."
-"title": "Hoe u JPEG naar CMYK JPEG-LS converteert met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u JPEG naar CMYK JPEG-LS converteert met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/format-conversion-export/convert-jpeg-cmyk-jpeg-ls-aspose-imaging-net/"
 "weight": 1
 ---

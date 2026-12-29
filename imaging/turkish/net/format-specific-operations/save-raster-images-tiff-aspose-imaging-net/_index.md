@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET ve AdobeDeflate sıkıştırmasını kullanarak raster görüntüleri TIFF dosyaları olarak nasıl kaydedeceğinizi öğrenin; kaliteyi feda etmeden dosya boyutunu optimize edin."
-"title": "Aspose.Imaging .NET&#58; AdobeDeflate Sıkıştırma Kılavuzu Kullanarak Raster Görüntüleri TIFF Olarak Kaydetme"
+"title": "Aspose.Imaging .NET: AdobeDeflate Sıkıştırma Kılavuzu Kullanarak Raster Görüntüleri TIFF Olarak Kaydetme"
 "url": "/tr/net/format-specific-operations/save-raster-images-tiff-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengubah ukuran gambar DICOM secara proporsional menggunakan Aspose.Imaging untuk .NET, menjaga kualitas dan efisiensi dalam alur kerja pencitraan medis."
-"title": "Pengubahan Ukuran Gambar DICOM Proporsional dengan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Pengubahan Ukuran Gambar DICOM Proporsional dengan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/medical-imaging-dicom/resize-dicom-images-proportionally-aspose-imaging-net/"
 "weight": 1
 ---

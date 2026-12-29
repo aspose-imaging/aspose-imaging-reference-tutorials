@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u afbeeldingen in uw .NET-applicaties kunt animeren met Aspose.Imaging. Deze handleiding behandelt alles, van het instellen van scènes tot het implementeren van animaties voor UI/UX-verbetering."
-"title": "Animeren van afbeeldingen in .NET met Aspose.Imaging&#58; een complete gids"
+"title": "Animeren van afbeeldingen in .NET met Aspose.Imaging: een complete gids"
 "url": "/nl/net/animation-multi-frame-images/animate-graphics-net-aspose-imaging-guide/"
 "weight": 1
 ---

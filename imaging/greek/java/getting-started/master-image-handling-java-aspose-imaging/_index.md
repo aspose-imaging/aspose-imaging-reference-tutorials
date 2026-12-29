@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Μάθετε πώς να φορτώνετε και να συμπιέζετε αποτελεσματικά εικόνες PNG σε Java χρησιμοποιώντας το Aspose.Imaging. Ανακαλύψτε τεχνικές για βελτιστοποιημένο χειρισμό εικόνων με πρακτικά παραδείγματα."
-"title": "Aspose.Imaging Java Tutorial&#58; Κύριο Φόρτωση και Συμπίεση Εικόνας"
+"title": "Aspose.Imaging Java Tutorial: Κύριο Φόρτωση και Συμπίεση Εικόνας"
 "url": "/el/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

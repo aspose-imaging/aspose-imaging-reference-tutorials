@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide&#58; Aspose.Imaging Java for Image Processing & Exporting"
+title: "Comprehensive Guide: Aspose.Imaging Java for Image Processing & Exporting"
 description: "Learn how to master image processing with Aspose.Imaging in Java. This tutorial covers loading images, rotating and flipping, and exporting as JPEG, PNG, and TIFF formats."
 date: "2025-06-04"
 weight: 1

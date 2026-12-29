@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tạo và tối ưu hóa hình ảnh WebP bằng Aspose.Imaging cho .NET, nâng cao hiệu suất trang web mà không làm giảm chất lượng. Làm theo hướng dẫn toàn diện này."
-"title": "Tạo hình ảnh WebP bằng Aspose.Imaging cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo hình ảnh WebP bằng Aspose.Imaging cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/format-conversion-export/create-webp-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh WMF sang định dạng SVG dễ dàng bằng Aspose.Imaging cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, các bước chuyển đổi và mẹo tối ưu hóa."
-"title": "Cách chuyển đổi WMF sang SVG bằng Aspose.Imaging cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách chuyển đổi WMF sang SVG bằng Aspose.Imaging cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/format-conversion-export/convert-wmf-to-svg-aspose-imaging-dotnet/"
 "weight": 1
 ---

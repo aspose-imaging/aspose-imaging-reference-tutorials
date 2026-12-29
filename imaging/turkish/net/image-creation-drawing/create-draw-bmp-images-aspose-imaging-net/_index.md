@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": ".NET'te Aspose.Imaging ile BMP görüntüleri oluşturmayı ve çizmeyi öğrenin. Bu kılavuz, geliştiriciler için kurulum, yapılandırma, çizim teknikleri ve optimizasyonu kapsar."
-"title": "Aspose.Imaging .NET&#58;i Kullanarak BMP Görüntüleri Oluşturma ve Çizme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Imaging .NET:i Kullanarak BMP Görüntüleri Oluşturma ve Çizme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/image-creation-drawing/create-draw-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak wydajnie tworzyć wielostronicowe pliki TIFF przy użyciu Aspose.Imaging dla .NET. Ten przewodnik obejmuje ładowanie obrazów, optymalizację wydajności i praktyczne zastosowania."
-"title": "Opanuj tworzenie wielostronicowych plików TIFF za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj tworzenie wielostronicowych plików TIFF za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/format-specific-operations/mastering-multipage-tiffs-aspose-imaging-net/"
 "weight": 1
 ---

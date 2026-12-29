@@ -1,5 +1,5 @@
 ---
-title: "Java DICOM to BMP&#58; Load, Crop, and Save Using Aspose.Imaging"
+title: "Java DICOM to BMP: Load, Crop, and Save Using Aspose.Imaging"
 description: "Learn how to efficiently load, crop, and save DICOM images as BMP using Aspose.Imaging for Java. Perfect for medical image processing applications."
 date: "2025-06-04"
 weight: 1

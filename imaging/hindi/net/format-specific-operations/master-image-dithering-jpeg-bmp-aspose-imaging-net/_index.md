@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET का उपयोग करके JPEG छवियों को BMP प्रारूप में प्रभावी ढंग से परिवर्तित और डिथर करना सीखें। बढ़ी हुई रंग गहराई के लिए फ़्लॉयड स्टाइनबर्ग डिथरिंग में महारत हासिल करें।"
-"title": "मास्टर इमेज डिथरिंग&#58; .NET में Aspose.Imaging के साथ JPEG को BMP में बदलें"
+"title": "मास्टर इमेज डिथरिंग: .NET में Aspose.Imaging के साथ JPEG को BMP में बदलें"
 "url": "/hi/net/format-specific-operations/master-image-dithering-jpeg-bmp-aspose-imaging-net/"
 "weight": 1
 ---

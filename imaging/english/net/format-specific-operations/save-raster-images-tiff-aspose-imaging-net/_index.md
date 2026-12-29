@@ -1,5 +1,5 @@
 ---
-title: "Save Raster Images as TIFF Using Aspose.Imaging .NET&#58; AdobeDeflate Compression Guide"
+title: "Save Raster Images as TIFF Using Aspose.Imaging .NET: AdobeDeflate Compression Guide"
 description: "Learn how to save raster images as TIFF files using Aspose.Imaging for .NET with AdobeDeflate compression, optimizing file size without sacrificing quality."
 date: "2025-06-03"
 weight: 1

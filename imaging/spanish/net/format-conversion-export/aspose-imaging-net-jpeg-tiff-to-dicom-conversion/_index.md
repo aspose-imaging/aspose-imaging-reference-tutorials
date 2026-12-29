@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir imágenes JPEG y TIFF al formato DICOM esencial con Aspose.Imaging .NET. Ideal para profesionales de la imagenología médica."
-"title": "Aspose.Imaging .NET&#58; Convierte JPEG y TIFF a formato DICOM para imágenes médicas"
+"title": "Aspose.Imaging .NET: Convierte JPEG y TIFF a formato DICOM para imágenes médicas"
 "url": "/es/net/format-conversion-export/aspose-imaging-net-jpeg-tiff-to-dicom-conversion/"
 "weight": 1
 ---

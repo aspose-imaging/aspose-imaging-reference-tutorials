@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie zapisywać wieloklatkowe obrazy TIFF jako pojedyncze pliki PNG przy użyciu Aspose.Imaging dla .NET. Ten przewodnik obejmuje wszystko, od konfiguracji do wdrożenia."
-"title": "Zapisywanie klatek TIFF jako PNG w .NET przy użyciu Aspose.Imaging&#58; Przewodnik krok po kroku"
+"title": "Zapisywanie klatek TIFF jako PNG w .NET przy użyciu Aspose.Imaging: Przewodnik krok po kroku"
 "url": "/pl/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Auto Image Masking with Aspose.Imaging for .NET&#58; A Step-by-Step Guide to Seamless Integration"
+title: "Auto Image Masking with Aspose.Imaging for .NET: A Step-by-Step Guide to Seamless Integration"
 description: "Learn how to automate image masking in your .NET applications using Aspose.Imaging. Follow this comprehensive guide to simplify and enhance image processing tasks."
 date: "2025-06-02"
 weight: 1

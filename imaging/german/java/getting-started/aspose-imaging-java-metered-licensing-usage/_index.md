@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie die getaktete Lizenzierung in Aspose.Imaging für Java einrichten und überwachen und so eine kostengünstige Bildverarbeitung gewährleisten. Perfekt für die Optimierung der API-Nutzung."
-"title": "Aspose.Imaging Java&#58; Implementierung einer gebührenpflichtigen Lizenzierung für eine effiziente API-Nutzung"
+"title": "Aspose.Imaging Java: Implementierung einer gebührenpflichtigen Lizenzierung für eine effiziente API-Nutzung"
 "url": "/de/java/getting-started/aspose-imaging-java-metered-licensing-usage/"
 "weight": 1
 ---

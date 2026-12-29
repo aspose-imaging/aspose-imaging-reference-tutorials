@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Impara ad aprire ed elaborare immagini in modo efficiente utilizzando flussi in Java con Aspose.Imaging. Ottimizza le prestazioni della tua applicazione eliminando l'archiviazione di file intermedi."
-"title": "Elaborazione delle immagini Java&#58; apri le immagini con Aspose.Imaging Stream"
+"title": "Elaborazione delle immagini Java: apri le immagini con Aspose.Imaging Stream"
 "url": "/it/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

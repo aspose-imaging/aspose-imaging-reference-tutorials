@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da SVG dosyalarının nasıl yönetileceğini öğrenin. Bu eğitim, kaynakları yüklemeyi, kaydetmeyi, yerleştirmeyi ve görüntüleri etkili bir şekilde dışa aktarmayı kapsar."
-"title": "Java'da Aspose.Imaging ile Etkin SVG Yönetimi&#58; Yükleme, Kaydetme ve Dışa Aktarma"
+"title": "Java'da Aspose.Imaging ile Etkin SVG Yönetimi: Yükleme, Kaydetme ve Dışa Aktarma"
 "url": "/tr/java/vector-graphics-svg/master-svg-handling-java-aspose-imaging/"
 "weight": 1
 ---

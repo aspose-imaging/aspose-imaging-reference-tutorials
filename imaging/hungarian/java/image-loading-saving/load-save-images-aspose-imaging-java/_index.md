@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan tölthetsz be és menthetsz hatékonyan képeket az Aspose.Imaging for Java segítségével. Fejleszd képfeldolgozási készségeidet ezzel az átfogó útmutatóval."
-"title": "Aspose.Imaging Java-hoz&#58; Képek betöltése és mentése oktatóanyag"
+"title": "Aspose.Imaging Java-hoz: Képek betöltése és mentése oktatóanyag"
 "url": "/hu/java/image-loading-saving/load-save-images-aspose-imaging-java/"
 "weight": 1
 ---

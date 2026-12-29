@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách kết hợp hình ảnh liền mạch với Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, kỹ thuật và ứng dụng thực tế."
-"title": "Cách kết hợp hình ảnh bằng Aspose.Imaging cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách kết hợp hình ảnh bằng Aspose.Imaging cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/image-creation-drawing/combine-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

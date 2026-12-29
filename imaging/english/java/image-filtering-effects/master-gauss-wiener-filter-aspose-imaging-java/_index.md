@@ -1,5 +1,5 @@
 ---
-title: "Apply Gauss Wiener Filter in Java with Aspose.Imaging&#58; A Developer's Guide"
+title: "Apply Gauss Wiener Filter in Java with Aspose.Imaging: A Developer's Guide"
 description: "Learn how to enhance image quality using the Gauss Wiener filter with Aspose.Imaging for Java. This guide covers setup, application, and saving techniques."
 date: "2025-06-04"
 weight: 1

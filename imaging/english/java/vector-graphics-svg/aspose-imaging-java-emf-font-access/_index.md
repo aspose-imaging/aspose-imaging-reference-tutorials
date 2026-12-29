@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Accessing EMF Fonts & Metafile Data"
+title: "Aspose.Imaging Java: Accessing EMF Fonts & Metafile Data"
 description: "Learn how to use Aspose.Imaging for Java to load and access font data from EMF files. Streamline your workflow with efficient metafile handling."
 date: "2025-06-04"
 weight: 1

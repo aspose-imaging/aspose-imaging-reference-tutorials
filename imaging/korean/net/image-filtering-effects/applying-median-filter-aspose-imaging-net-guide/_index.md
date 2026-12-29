@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET에서 중앙값 필터를 사용하여 이미지 노이즈를 줄이고 선명도를 높이는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Imaging .NET을 사용하여 중앙값 필터를 적용하는 방법&#58; 종합 가이드"
+"title": "Aspose.Imaging .NET을 사용하여 중앙값 필터를 적용하는 방법: 종합 가이드"
 "url": "/ko/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

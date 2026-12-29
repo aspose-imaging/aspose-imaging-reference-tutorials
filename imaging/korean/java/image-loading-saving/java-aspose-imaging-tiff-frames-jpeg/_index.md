@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java와 Aspose.Imaging을 사용하여 다중 프레임 TIFF 이미지를 JPEG로 효율적으로 변환하는 방법을 알아보세요. 이 가이드에서는 설정, 프레임 반복, 해상도 설정 및 이미지 저장 방법을 다룹니다."
-"title": "Java 가이드&#58; Aspose.Imaging을 사용하여 TIFF 프레임을 JPEG로 변환"
+"title": "Java 가이드: Aspose.Imaging을 사용하여 TIFF 프레임을 JPEG로 변환"
 "url": "/ko/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

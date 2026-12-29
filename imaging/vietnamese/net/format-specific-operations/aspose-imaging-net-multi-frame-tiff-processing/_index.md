@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách quản lý hiệu quả hình ảnh TIFF nhiều khung hình bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm cài đặt, tải, xử lý và lưu từng khung hình riêng lẻ."
-"title": "Làm chủ xử lý TIFF đa khung hình với Aspose.Imaging .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ xử lý TIFF đa khung hình với Aspose.Imaging .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/aspose-imaging-net-multi-frame-tiff-processing/"
 "weight": 1
 ---

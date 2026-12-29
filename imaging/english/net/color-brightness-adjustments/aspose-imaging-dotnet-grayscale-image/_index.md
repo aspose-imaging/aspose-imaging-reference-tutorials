@@ -1,5 +1,5 @@
 ---
-title: "Convert Images to Grayscale with Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "Convert Images to Grayscale with Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently convert images to grayscale using Aspose.Imaging for .NET, enhancing your digital content in web and desktop applications."
 date: "2025-06-03"
 weight: 1

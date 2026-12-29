@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie in dieser umfassenden Anleitung, wie Sie mit Aspose.Imaging für Java Bögen zeichnen. Verbessern Sie Ihre Bitmap-Bilder mühelos, indem Sie Bildbearbeitung und Grafikzeichnung beherrschen."
-"title": "Aspose.Imaging Java&#58; So zeichnen Sie Bögen auf Bitmap-Bildern (vollständige Anleitung)"
+"title": "Aspose.Imaging Java: So zeichnen Sie Bögen auf Bitmap-Bildern (vollständige Anleitung)"
 "url": "/de/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

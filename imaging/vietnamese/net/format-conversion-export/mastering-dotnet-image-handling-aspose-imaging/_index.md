@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải, thao tác và lưu hình ảnh hiệu quả bằng Aspose.Imaging cho .NET. Hoàn hảo cho các nhà phát triển cần giải pháp xử lý hình ảnh mạnh mẽ."
-"title": "Làm chủ xử lý hình ảnh trong .NET&#58; Hướng dẫn toàn diện về Aspose.Imaging"
+"title": "Làm chủ xử lý hình ảnh trong .NET: Hướng dẫn toàn diện về Aspose.Imaging"
 "url": "/vi/net/format-conversion-export/mastering-dotnet-image-handling-aspose-imaging/"
 "weight": 1
 ---

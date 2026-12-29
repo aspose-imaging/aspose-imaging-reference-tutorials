@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak rysować linie w obrazach za pomocą Aspose.Imaging for Java. Ten przewodnik obejmuje opcje bitmap, inicjalizację grafiki i wydajne zapisywanie edytowanych obrazów."
-"title": "Opanuj rysowanie linii w Javie za pomocą Aspose.Imaging&#58; Przewodnik krok po kroku"
+"title": "Opanuj rysowanie linii w Javie za pomocą Aspose.Imaging: Przewodnik krok po kroku"
 "url": "/pl/java/image-creation-drawing/aspose-imaging-java-draw-lines/"
 "weight": 1
 ---

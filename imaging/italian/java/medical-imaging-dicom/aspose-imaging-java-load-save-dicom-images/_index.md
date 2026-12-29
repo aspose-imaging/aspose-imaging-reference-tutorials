@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come caricare e salvare in modo efficiente le immagini DICOM utilizzando Aspose.Imaging per Java. Padroneggia le tecniche essenziali con applicazioni concrete."
-"title": "Aspose.Imaging per Java&#58; caricamento e salvataggio di immagini DICOM senza sforzo"
+"title": "Aspose.Imaging per Java: caricamento e salvataggio di immagini DICOM senza sforzo"
 "url": "/it/java/medical-imaging-dicom/aspose-imaging-java-load-save-dicom-images/"
 "weight": 1
 ---

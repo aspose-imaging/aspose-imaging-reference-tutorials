@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как легко загружать и вращать изображения с помощью Aspose.Imaging в Java. Улучшите свои приложения с помощью эффективных методов обработки изображений."
-"title": "Загрузка и поворот изображений с помощью Aspose.Imaging для Java&#58; Руководство разработчика"
+"title": "Загрузка и поворот изображений с помощью Aspose.Imaging для Java: Руководство разработчика"
 "url": "/ru/java/image-transformations/load-rotate-images-aspose-imaging-java/"
 "weight": 1
 ---

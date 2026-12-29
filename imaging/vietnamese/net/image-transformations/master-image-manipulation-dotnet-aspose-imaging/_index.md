@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải, lưu hiệu quả với nén RLE4 và xóa hình ảnh BMP bằng Aspose.Imaging cho .NET. Đơn giản hóa các tác vụ xử lý hình ảnh của bạn với hướng dẫn chi tiết của chúng tôi."
-"title": "Master Image Manipulation trong .NET&#58; Sử dụng Aspose.Imaging cho các tệp BMP"
+"title": "Master Image Manipulation trong .NET: Sử dụng Aspose.Imaging cho các tệp BMP"
 "url": "/vi/net/image-transformations/master-image-manipulation-dotnet-aspose-imaging/"
 "weight": 1
 ---

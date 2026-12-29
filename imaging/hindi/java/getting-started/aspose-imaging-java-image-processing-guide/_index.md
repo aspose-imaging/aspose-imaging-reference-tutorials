@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "जावा में Aspose.Imaging के साथ इमेज प्रोसेसिंग में महारत हासिल करना सीखें। यह ट्यूटोरियल इमेज लोड करना, घुमाना और फ़्लिप करना, और JPEG, PNG, और TIFF फ़ॉर्मेट में निर्यात करना सिखाता है।"
-"title": "व्यापक गाइड&#58; Aspose.Imaging जावा छवि प्रसंस्करण और निर्यात के लिए"
+"title": "व्यापक गाइड: Aspose.Imaging जावा छवि प्रसंस्करण और निर्यात के लिए"
 "url": "/hi/java/getting-started/aspose-imaging-java-image-processing-guide/"
 "weight": 1
 ---

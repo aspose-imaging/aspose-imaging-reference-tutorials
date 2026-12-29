@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно загружать и проверять изображения Animated Portable Network Graphics (APNG) с помощью Aspose.Imaging для .NET. Это руководство охватывает настройку, реализацию, проверку и устранение неполадок."
-"title": "Загрузка и проверка изображений APNG с помощью Aspose.Imaging в .NET&#58; Руководство разработчика"
+"title": "Загрузка и проверка изображений APNG с помощью Aspose.Imaging в .NET: Руководство разработчика"
 "url": "/ru/net/format-specific-operations/load-validate-apng-aspose-imaging-dotnet/"
 "weight": 1
 ---

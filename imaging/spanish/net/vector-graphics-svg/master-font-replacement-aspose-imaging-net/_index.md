@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a reemplazar fácilmente las fuentes faltantes en imágenes vectoriales con Aspose.Imaging para .NET. Esta guía explica cómo configurar fuentes predeterminadas, manejar diversos formatos vectoriales y optimizar el flujo de trabajo de procesamiento de imágenes."
-"title": "Reemplazo de fuentes maestras en metarchivos con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Reemplazo de fuentes maestras en metarchivos con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/vector-graphics-svg/master-font-replacement-aspose-imaging-net/"
 "weight": 1
 ---

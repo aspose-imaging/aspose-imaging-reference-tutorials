@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for Java&#58; Master Image Loading and Casting Techniques"
+title: "Aspose.Imaging for Java: Master Image Loading and Casting Techniques"
 description: "Learn to efficiently load and cast images using Aspose.Imaging for Java. This guide covers essential techniques, setup, and practical applications for seamless image manipulation."
 date: "2025-06-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Zvládněte zpracování obrazu implementací konvolučních filtrů pomocí Aspose.Imaging .NET. Naučte se vytvářet a používat vlastní jádra pro vylepšené obrazové efekty."
-"title": "Implementace konvolučních filtrů pomocí Aspose.Imaging .NET&#58; Komplexní průvodce"
+"title": "Implementace konvolučních filtrů pomocí Aspose.Imaging .NET: Komplexní průvodce"
 "url": "/cs/net/image-filtering-effects/aspose-imaging-net-convolution-filters-guide/"
 "weight": 1
 ---

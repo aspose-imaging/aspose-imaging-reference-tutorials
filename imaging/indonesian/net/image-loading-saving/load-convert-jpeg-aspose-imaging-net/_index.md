@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara memuat, mengonversi, dan menerapkan profil warna ke gambar JPEG menggunakan Aspose.Imaging untuk .NET. Pastikan manajemen warna yang akurat dalam proyek Anda."
-"title": "Cara Memuat dan Mengonversi Gambar JPEG Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memuat dan Mengonversi Gambar JPEG Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/image-loading-saving/load-convert-jpeg-aspose-imaging-net/"
 "weight": 1
 ---

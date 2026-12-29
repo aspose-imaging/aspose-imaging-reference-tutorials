@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải, thao tác và lưu khung TIFF hiệu quả bằng Aspose.Imaging for Java. Hướng dẫn này cung cấp các bước thực tế để nâng cao ứng dụng xử lý hình ảnh của bạn."
-"title": "Aspose.Imaging Java&#58; Tải và Lưu Khung TIFF Hiệu Quả"
+"title": "Aspose.Imaging Java: Tải và Lưu Khung TIFF Hiệu Quả"
 "url": "/vi/java/image-loading-saving/aspose-imaging-java-load-save-tiff-frames/"
 "weight": 1
 ---

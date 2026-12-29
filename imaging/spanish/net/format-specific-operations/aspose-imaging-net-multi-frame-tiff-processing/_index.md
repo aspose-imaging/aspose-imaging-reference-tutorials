@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a gestionar eficientemente imágenes TIFF multifotograma con Aspose.Imaging para .NET. Esta guía explica la instalación, la carga, el procesamiento y el guardado de fotogramas individualmente."
-"title": "Domine el procesamiento TIFF de múltiples fotogramas con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Domine el procesamiento TIFF de múltiples fotogramas con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-specific-operations/aspose-imaging-net-multi-frame-tiff-processing/"
 "weight": 1
 ---

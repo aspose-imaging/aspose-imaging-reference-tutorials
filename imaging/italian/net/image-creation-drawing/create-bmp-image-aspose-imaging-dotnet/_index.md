@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come creare e gestire file BMP nei tuoi progetti .NET utilizzando la libreria Aspose.Imaging. Questa guida illustra la configurazione, la personalizzazione e le applicazioni pratiche."
-"title": "Creazione di immagini BMP in .NET utilizzando Aspose.Imaging&#58; una guida completa"
+"title": "Creazione di immagini BMP in .NET utilizzando Aspose.Imaging: una guida completa"
 "url": "/it/net/image-creation-drawing/create-bmp-image-aspose-imaging-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके JPEG थंबनेल निकालने और सहेजने का तरीका जानें। यह चरण-दर-चरण मार्गदर्शिका छवियों को लोड करना, EXIF डेटा तक पहुँचना और BMP फ़ाइलों को कुशलतापूर्वक सहेजना शामिल करती है।"
-"title": "Aspose.Imaging for Java के साथ JPEG थंबनेल निकालें&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Imaging for Java के साथ JPEG थंबनेल निकालें: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/"
 "weight": 1
 ---

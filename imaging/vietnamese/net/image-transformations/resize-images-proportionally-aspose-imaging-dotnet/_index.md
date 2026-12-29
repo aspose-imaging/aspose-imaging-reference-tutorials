@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách thay đổi kích thước hình ảnh theo tỷ lệ bằng Aspose.Imaging cho .NET, đảm bảo chất lượng hình ảnh và tỷ lệ khung hình. Làm theo hướng dẫn từng bước này để triển khai liền mạch."
-"title": "Thay đổi kích thước hình ảnh theo tỷ lệ trong .NET với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Thay đổi kích thước hình ảnh theo tỷ lệ trong .NET với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/image-transformations/resize-images-proportionally-aspose-imaging-dotnet/"
 "weight": 1
 ---

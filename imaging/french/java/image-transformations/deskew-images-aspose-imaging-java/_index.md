@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à redresser des images avec Aspose.Imaging pour Java. Ce guide propose une approche étape par étape pour corriger les images biaisées par programmation et améliorer la présentation des documents."
-"title": "Redresser des images en Java avec Aspose.Imaging &#58; un guide étape par étape"
+"title": "Redresser des images en Java avec Aspose.Imaging: un guide étape par étape"
 "url": "/fr/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

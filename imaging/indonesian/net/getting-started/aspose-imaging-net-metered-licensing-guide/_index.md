@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menerapkan lisensi terukur dengan Aspose.Imaging untuk .NET. Panduan ini mencakup pengaturan, konfigurasi, dan aplikasi praktis untuk mengoptimalkan penggunaan API secara efektif."
-"title": "Menerapkan Lisensi Terukur di Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Menerapkan Lisensi Terukur di Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/aspose-imaging-net-metered-licensing-guide/"
 "weight": 1
 ---

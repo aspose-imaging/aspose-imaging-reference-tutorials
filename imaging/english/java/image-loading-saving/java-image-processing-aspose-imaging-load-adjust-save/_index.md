@@ -1,5 +1,5 @@
 ---
-title: "Java Image Processing with Aspose.Imaging&#58; Loading, Enhancing & Saving Images"
+title: "Java Image Processing with Aspose.Imaging: Loading, Enhancing & Saving Images"
 description: "Master image processing in Java using Aspose.Imaging. Learn how to load images, adjust contrast, and save them as high-quality TIFF files."
 date: "2025-06-04"
 weight: 1

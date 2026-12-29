@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Opanuj sztukę obracania obrazów DICOM za pomocą Aspose.Imaging .NET. Ten przewodnik zawiera instrukcje krok po kroku i praktyczne zastosowania."
-"title": "Obróć obrazy DICOM za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik dla programistów"
+"title": "Obróć obrazy DICOM za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/medical-imaging-dicom/rotate-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

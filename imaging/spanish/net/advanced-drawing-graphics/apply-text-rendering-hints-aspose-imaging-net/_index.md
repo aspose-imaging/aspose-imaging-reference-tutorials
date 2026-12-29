@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a aplicar sugerencias de renderizado de texto con Aspose.Imaging para .NET. Mejore la claridad y la calidad de las imágenes con esta guía paso a paso."
-"title": "Dominando las sugerencias de representación de texto en .NET con Aspose.Imaging&#58; una guía completa"
+"title": "Dominando las sugerencias de representación de texto en .NET con Aspose.Imaging: una guía completa"
 "url": "/es/net/advanced-drawing-graphics/apply-text-rendering-hints-aspose-imaging-net/"
 "weight": 1
 ---

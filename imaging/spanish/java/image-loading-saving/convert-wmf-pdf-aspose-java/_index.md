@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a convertir archivos WMF a PDF con Aspose.Imaging para Java. Esta guía paso a paso explica cómo cargar, rasterizar y guardar imágenes de forma eficiente."
-"title": "Convertir WMF a PDF con Aspose.Imaging en Java&#58; Guía completa"
+"title": "Convertir WMF a PDF con Aspose.Imaging en Java: Guía completa"
 "url": "/es/java/image-loading-saving/convert-wmf-pdf-aspose-java/"
 "weight": 1
 ---

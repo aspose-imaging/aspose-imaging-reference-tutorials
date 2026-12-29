@@ -1,5 +1,5 @@
 ---
-title: "Master Text Alignment in Java with Aspose.Imaging&#58; Draw Strings Easily"
+title: "Master Text Alignment in Java with Aspose.Imaging: Draw Strings Easily"
 description: "Learn how to draw strings with different alignments using Aspose.Imaging for Java. Enhance your app's visuals by mastering left, center, and right text alignment."
 date: "2025-06-04"
 weight: 1

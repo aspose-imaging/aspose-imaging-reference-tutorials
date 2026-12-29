@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно обрабатывать изображения TIFF с помощью Aspose.Imaging для .NET. В этом руководстве рассматриваются методы установки, загрузки и сохранения с практическими приложениями."
-"title": "Освойте обработку изображений TIFF в .NET с помощью Aspose.Imaging&#58; Полное руководство"
+"title": "Освойте обработку изображений TIFF в .NET с помощью Aspose.Imaging: Полное руководство"
 "url": "/ru/net/format-specific-operations/efficient-tiff-handling-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak konwertować pliki Enhanced Metafile (EMF) do różnych formatów rastrowych przy użyciu Aspose.Imaging dla .NET. Ten przewodnik obejmuje konfigurację, ustawienia i techniki konwersji."
-"title": "Eksportuj pliki EMF do formatów rastrowych za pomocą Aspose.Imaging dla .NET&#58; Kompletny przewodnik"
+"title": "Eksportuj pliki EMF do formatów rastrowych za pomocą Aspose.Imaging dla .NET: Kompletny przewodnik"
 "url": "/pl/net/format-conversion-export/export-emf-files-aspose-imaging-net/"
 "weight": 1
 ---

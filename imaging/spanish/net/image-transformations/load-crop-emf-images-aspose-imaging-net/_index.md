@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Domine la carga, el recorte y el guardado de imágenes EMF con Aspose.Imaging para .NET. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Cargar y recortar imágenes EMF con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Cargar y recortar imágenes EMF con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/image-transformations/load-crop-emf-images-aspose-imaging-net/"
 "weight": 1
 ---

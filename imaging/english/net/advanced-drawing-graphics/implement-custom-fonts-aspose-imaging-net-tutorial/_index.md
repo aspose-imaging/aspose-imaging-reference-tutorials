@@ -1,5 +1,5 @@
 ---
-title: "Implementing Custom Fonts in Images with Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "Implementing Custom Fonts in Images with Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to enhance your .NET applications by implementing custom fonts in images using Aspose.Imaging. This guide covers setup, configuration, and practical applications."
 date: "2025-06-03"
 weight: 1

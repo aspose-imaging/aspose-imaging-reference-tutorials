@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara membuka dan memproses gambar secara efisien menggunakan aliran di Java dengan Aspose.Imaging. Optimalkan kinerja aplikasi Anda dengan menghilangkan penyimpanan file perantara."
-"title": "Pemrosesan Gambar Java&#58; Buka Gambar dengan Aliran Aspose.Imaging"
+"title": "Pemrosesan Gambar Java: Buka Gambar dengan Aliran Aspose.Imaging"
 "url": "/id/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Domina la conversión de imágenes a SVG con Aspose.Imaging para Java. Mejora el rendimiento y la calidad web de tus proyectos."
-"title": "Convertir imágenes a SVG con Aspose.Imaging para Java&#58; guía completa"
+"title": "Convertir imágenes a SVG con Aspose.Imaging para Java: guía completa"
 "url": "/es/java/vector-graphics-svg/convert-images-svg-aspose-imaging-java/"
 "weight": 1
 ---

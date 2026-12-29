@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je JPEG-afbeeldingen laadt en verwerkt en waardevolle EXIF-gegevens extraheert met Aspose.Imaging voor Java. Perfect voor het verbeteren van fotogalerij-apps en het beheren van digitale assets."
-"title": "Toegang tot JPEG EXIF-gegevens in Java met Aspose.Imaging&#58; een complete gids"
+"title": "Toegang tot JPEG EXIF-gegevens in Java met Aspose.Imaging: een complete gids"
 "url": "/nl/java/metadata-exif-operations/mastering-image-processing-java-aspose-imaging-exif-data/"
 "weight": 1
 ---

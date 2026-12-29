@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "學習如何使用 Aspose.Imaging 在 .NET 應用程式中輕鬆載入和儲存增強型圖元檔案 (EMF)。本指南內容全面，涵蓋整合、載入、保存和優化技術。"
-"title": "Aspose.Imaging .NET&#58; 如何輕鬆載入和儲存 EMF 文件"
+"title": "Aspose.Imaging .NET: 如何輕鬆載入和儲存 EMF 文件"
 "url": "/zh-hant/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

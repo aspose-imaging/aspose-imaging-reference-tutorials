@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Opanuj ładowanie i eksportowanie obrazów TIFF za pomocą Aspose.Imaging dla .NET. Dowiedz się, jak zarządzać właściwościami obrazu, konwertować do PDF i optymalizować ustawienia rozdzielczości w aplikacjach .NET."
-"title": "Jak ładować i eksportować obrazy TIFF za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak ładować i eksportować obrazy TIFF za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/image-loading-saving/load-export-tiff-images-aspose-imaging-net/"
 "weight": 1
 ---

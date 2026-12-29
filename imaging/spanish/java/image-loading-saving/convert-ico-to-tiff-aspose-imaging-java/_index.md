@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a convertir imágenes ICO a formato TIFF sin problemas con Aspose.Imaging para Java. Esta guía ofrece un tutorial paso a paso, ideal para desarrolladores que buscan mejorar sus habilidades de procesamiento de imágenes."
-"title": "Cómo convertir ICO a TIFF con Aspose.Imaging Java&#58; guía paso a paso"
+"title": "Cómo convertir ICO a TIFF con Aspose.Imaging Java: guía paso a paso"
 "url": "/es/java/image-loading-saving/convert-ico-to-tiff-aspose-imaging-java/"
 "weight": 1
 ---

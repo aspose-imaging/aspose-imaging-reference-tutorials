@@ -1,5 +1,5 @@
 ---
-title: "Implementing Convolution Filters with Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "Implementing Convolution Filters with Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Master image processing by implementing convolution filters using Aspose.Imaging .NET. Learn to create and apply custom kernels for enhanced image effects."
 date: "2025-06-03"
 weight: 1

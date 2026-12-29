@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer beeldverwerking in Java onder de knie te krijgen met Aspose.Imaging. Deze handleiding behandelt het laden van afbeeldingen in RasterImage-objecten, het optimaliseren van prestaties door middel van caching en het efficiënt bijsnijden van secties."
-"title": "Java-beeldverwerking met Aspose.Imaging&#58; laden, cachen en bijsnijden"
+"title": "Java-beeldverwerking met Aspose.Imaging: laden, cachen en bijsnijden"
 "url": "/nl/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

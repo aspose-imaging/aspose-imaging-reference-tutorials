@@ -1,5 +1,5 @@
 ---
-title: "Mastering WebP Image Manipulation in .NET&#58; Resize, Crop, and Rotate with Aspose.Imaging"
+title: "Mastering WebP Image Manipulation in .NET: Resize, Crop, and Rotate with Aspose.Imaging"
 description: "Learn how to efficiently resize, crop, and rotate WebP images using Aspose.Imaging for .NET. Boost your app's image handling capabilities today!"
 date: "2025-06-03"
 weight: 1

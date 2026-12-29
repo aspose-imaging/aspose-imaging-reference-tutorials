@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for Java&#58; Advanced Manual Masking & PNG Export Tutorial"
+title: "Aspose.Imaging for Java: Advanced Manual Masking & PNG Export Tutorial"
 description: "Master manual image masking and transparent PNG export with Aspose.Imaging in Java. Learn to create custom graphics paths and apply precise segmentation for professional results."
 date: "2025-06-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "효율적인 DjVu 이미지 처리를 위해 .NET에서 Aspose.Imaging을 사용하는 방법을 알아보세요. 이 가이드에서는 C#에서 DjVu 이미지를 로드하고, 검사하고, 내보내는 방법을 다룹니다."
-"title": "DjVu 이미지 처리를 위한 Aspose.Imaging .NET 마스터하기&#58; 종합 가이드"
+"title": "DjVu 이미지 처리를 위한 Aspose.Imaging .NET 마스터하기: 종합 가이드"
 "url": "/ko/net/format-specific-operations/aspose-imaging-net-djvu-processing-guide/"
 "weight": 1
 ---

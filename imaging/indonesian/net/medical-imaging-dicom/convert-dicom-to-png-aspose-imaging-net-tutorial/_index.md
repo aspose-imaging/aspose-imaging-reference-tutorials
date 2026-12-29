@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengonversi file DICOM ke format PNG dengan mudah menggunakan Aspose.Imaging .NET. Tutorial ini menawarkan panduan langkah demi langkah, ideal bagi para profesional pencitraan medis yang mencari solusi yang efisien."
-"title": "Konversi DICOM ke PNG Menggunakan Aspose.Imaging .NET&#58; Panduan Langkah demi Langkah untuk Profesional Pencitraan Medis"
+"title": "Konversi DICOM ke PNG Menggunakan Aspose.Imaging .NET: Panduan Langkah demi Langkah untuk Profesional Pencitraan Medis"
 "url": "/id/net/medical-imaging-dicom/convert-dicom-to-png-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

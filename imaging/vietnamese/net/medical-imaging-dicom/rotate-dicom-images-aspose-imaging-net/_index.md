@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Làm chủ nghệ thuật xoay hình ảnh DICOM với Aspose.Imaging .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và ứng dụng thực tế."
-"title": "Xoay hình ảnh DICOM bằng Aspose.Imaging .NET&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Xoay hình ảnh DICOM bằng Aspose.Imaging .NET: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/medical-imaging-dicom/rotate-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

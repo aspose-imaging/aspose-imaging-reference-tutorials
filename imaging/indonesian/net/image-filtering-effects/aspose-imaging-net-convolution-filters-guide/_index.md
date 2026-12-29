@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Kuasai pemrosesan gambar dengan menerapkan filter konvolusi menggunakan Aspose.Imaging .NET. Pelajari cara membuat dan menerapkan kernel khusus untuk efek gambar yang lebih baik."
-"title": "Menerapkan Filter Konvolusi dengan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Menerapkan Filter Konvolusi dengan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/image-filtering-effects/aspose-imaging-net-convolution-filters-guide/"
 "weight": 1
 ---

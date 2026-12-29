@@ -1,5 +1,5 @@
 ---
-title: "Optimize WebP Images with Aspose.Imaging in Java&#58; A Step-by-Step Guide"
+title: "Optimize WebP Images with Aspose.Imaging in Java: A Step-by-Step Guide"
 description: "Learn how to efficiently create and save WebP images using Aspose.Imaging for Java, enhancing your web performance. Follow this guide for step-by-step instructions."
 date: "2025-06-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách vẽ cung tròn trên hình ảnh bằng Aspose.Imaging cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và ví dụ về mã."
-"title": "Cách vẽ cung tròn trong .NET bằng Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Cách vẽ cung tròn trong .NET bằng Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/image-creation-drawing/drawing-arcs-aspose-imaging-net/"
 "weight": 1
 ---

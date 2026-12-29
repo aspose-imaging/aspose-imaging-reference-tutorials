@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à convertir des fichiers CAO en PSD avec Aspose.Imaging dans .NET. Ce guide couvre le chargement, l'exportation et le nettoyage après conversion."
-"title": "Guide de conversion CAD en PSD pour Aspose.Imaging .NET &#58; conversion transparente des formats"
+"title": "Guide de conversion CAD en PSD pour Aspose.Imaging .NET: conversion transparente des formats"
 "url": "/fr/net/format-conversion-export/master-aspose-imaging-net-cad-psd-export-guide/"
 "weight": 1
 ---

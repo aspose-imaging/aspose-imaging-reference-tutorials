@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u watermerken aan afbeeldingen toevoegt met Aspose.Imaging voor .NET met deze stapsgewijze handleiding. Bescherm en voorzie uw digitale bestanden eenvoudig van uw merk."
-"title": "Een watermerk toevoegen aan afbeeldingen met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Een watermerk toevoegen aan afbeeldingen met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/watermarking-protection/add-watermark-images-aspose-imaging-net-guide/"
 "weight": 1
 ---

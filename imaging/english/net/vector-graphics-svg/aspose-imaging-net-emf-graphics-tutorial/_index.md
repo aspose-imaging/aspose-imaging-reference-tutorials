@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for .NET&#58; How to Create and Save EMF Graphics with Text"
+title: "Aspose.Imaging for .NET: How to Create and Save EMF Graphics with Text"
 description: "Learn how to create and save enhanced metafile graphics (EMF) with text using Aspose.Imaging for .NET. This guide covers setup, drawing text, and saving your vector graphics."
 date: "2025-06-03"
 weight: 1

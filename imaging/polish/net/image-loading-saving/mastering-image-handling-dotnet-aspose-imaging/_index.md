@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak efektywnie ładować i zapisywać obrazy jako PNG przy użyciu Aspose.Imaging dla .NET. Ten przewodnik obejmuje techniki ładowania, manipulacji i zapisywania."
-"title": "Opanuj obsługę obrazów w .NET z Aspose.Imaging&#58; Łatwe ładowanie i zapisywanie obrazów PNG"
+"title": "Opanuj obsługę obrazów w .NET z Aspose.Imaging: Łatwe ładowanie i zapisywanie obrazów PNG"
 "url": "/pl/net/image-loading-saving/mastering-image-handling-dotnet-aspose-imaging/"
 "weight": 1
 ---

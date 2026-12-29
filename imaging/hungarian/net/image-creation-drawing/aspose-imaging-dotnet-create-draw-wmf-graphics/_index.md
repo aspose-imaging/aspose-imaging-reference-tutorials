@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tanulja meg, hogyan hozhat létre és manipulálhat Windows Metafile (WMF) grafikákat az Aspose.Imaging for .NET segítségével. Fejlessze alkalmazásait vektor alapú képekkel, alakzatokkal és szöveggel."
-"title": "WMF grafika elsajátítása az Aspose.Imaging for .NET segítségével&#58; Vektorképek létrehozása és rajzolása"
+"title": "WMF grafika elsajátítása az Aspose.Imaging for .NET segítségével: Vektorképek létrehozása és rajzolása"
 "url": "/hu/net/image-creation-drawing/aspose-imaging-dotnet-create-draw-wmf-graphics/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u DICOM-afbeeldingen kunt bijsnijden met Aspose.Imaging voor .NET. Deze handleiding behandelt het laden, bijsnijden, opslaan als BMP en integratietips."
-"title": "DICOM-afbeeldingen bijsnijden en opslaan met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "DICOM-afbeeldingen bijsnijden en opslaan met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/medical-imaging-dicom/crop-save-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je lijnen in afbeeldingen tekent met Aspose.Imaging voor Java. Deze handleiding behandelt bitmapopties, grafische initialisatie en het efficiënt opslaan van bewerkte afbeeldingen."
-"title": "Leer lijnen tekenen in Java met Aspose.Imaging&#58; een stapsgewijze handleiding"
+"title": "Leer lijnen tekenen in Java met Aspose.Imaging: een stapsgewijze handleiding"
 "url": "/nl/java/image-creation-drawing/aspose-imaging-java-draw-lines/"
 "weight": 1
 ---

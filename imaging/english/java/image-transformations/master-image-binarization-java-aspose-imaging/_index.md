@@ -1,5 +1,5 @@
 ---
-title: "Java Image Binarization with Aspose.Imaging&#58; Fixed Threshold Tutorial"
+title: "Java Image Binarization with Aspose.Imaging: Fixed Threshold Tutorial"
 description: "Learn how to perform image binarization using a fixed threshold in Java with Aspose.Imaging. Simplify your OCR and data extraction projects today."
 date: "2025-06-04"
 weight: 1

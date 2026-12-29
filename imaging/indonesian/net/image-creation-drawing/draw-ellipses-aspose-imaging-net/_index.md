@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menggambar elips pada gambar menggunakan Aspose.Imaging untuk .NET. Panduan langkah demi langkah ini mencakup instalasi, implementasi kode, dan aplikasi praktis."
-"title": "Cara Menggambar Elips pada Gambar Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menggambar Elips pada Gambar Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-creation-drawing/draw-ellipses-aspose-imaging-net/"
 "weight": 1
 ---

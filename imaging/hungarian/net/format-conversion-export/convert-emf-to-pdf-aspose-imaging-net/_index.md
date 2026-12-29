@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tanuld meg, hogyan konvertálhatsz könnyedén EMF fájlokat PDF-be az Aspose.Imaging for .NET segítségével. Ez az útmutató világos lépéseket és gyakorlati alkalmazásokat tartalmaz."
-"title": "EMF konvertálása PDF-be .NET-ben&#58; Lépésről lépésre útmutató az Aspose.Imaging használatával"
+"title": "EMF konvertálása PDF-be .NET-ben: Lépésről lépésre útmutató az Aspose.Imaging használatával"
 "url": "/hu/net/format-conversion-export/convert-emf-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

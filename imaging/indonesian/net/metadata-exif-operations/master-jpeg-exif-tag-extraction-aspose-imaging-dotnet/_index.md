@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara mengekstrak dan menampilkan tag EXIF dari gambar JPEG secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan langkah demi langkah ini mencakup penginstalan, contoh kode, dan aplikasi praktis."
-"title": "Mengekstrak Tag EXIF dari Gambar JPEG Menggunakan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Mengekstrak Tag EXIF dari Gambar JPEG Menggunakan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/metadata-exif-operations/master-jpeg-exif-tag-extraction-aspose-imaging-dotnet/"
 "weight": 1
 ---

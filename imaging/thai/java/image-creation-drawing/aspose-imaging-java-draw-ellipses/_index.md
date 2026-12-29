@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้การวาดวงรีด้วยเส้นประและเส้นต่อเนื่องใน Java โดยใช้ Aspose.Imaging คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันจริงสำหรับนักพัฒนา"
-"title": "วิธีการวาดรูปวงรีใน Java โดยใช้ Aspose.Imaging&#58; โครงร่างแบบจุดและต่อเนื่อง"
+"title": "วิธีการวาดรูปวงรีใน Java โดยใช้ Aspose.Imaging: โครงร่างแบบจุดและต่อเนื่อง"
 "url": "/th/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

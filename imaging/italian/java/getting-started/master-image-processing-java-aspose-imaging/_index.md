@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come caricare, filtrare e salvare le immagini in modo efficiente utilizzando Aspose.Imaging per Java. Migliora le tue competenze di elaborazione delle immagini oggi stesso."
-"title": "Elaborazione efficiente delle immagini in Java con Aspose.Imaging&#58; carica, filtra, salva"
+"title": "Elaborazione efficiente delle immagini in Java con Aspose.Imaging: carica, filtra, salva"
 "url": "/it/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

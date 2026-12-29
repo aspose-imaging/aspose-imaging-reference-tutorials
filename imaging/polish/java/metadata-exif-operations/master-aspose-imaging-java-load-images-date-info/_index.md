@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak używać Aspose.Imaging for Java do wydajnego ładowania obrazów i wyodrębniania metadanych dat. Idealne dla programistów poszukujących solidnych rozwiązań do zarządzania obrazami."
-"title": "Aspose.Imaging Java&#58; Ładowanie obrazów i wyodrębnianie metadanych daty Przewodnik"
+"title": "Aspose.Imaging Java: Ładowanie obrazów i wyodrębnianie metadanych daty Przewodnik"
 "url": "/pl/java/metadata-exif-operations/master-aspose-imaging-java-load-images-date-info/"
 "weight": 1
 ---

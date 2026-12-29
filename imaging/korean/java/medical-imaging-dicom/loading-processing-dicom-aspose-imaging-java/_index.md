@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 DICOM 이미지를 효율적으로 로드하고, Otsu 방식을 사용하여 이진화하고, BMP 파일로 저장하는 방법을 알아보세요. 지금 바로 의료 영상 작업을 간소화하세요!"
-"title": "Aspose.Imaging을 사용하여 Java에서 DICOM 처리 마스터하기&#58; BMP 로드, 이진화 및 저장"
+"title": "Aspose.Imaging을 사용하여 Java에서 DICOM 처리 마스터하기: BMP 로드, 이진화 및 저장"
 "url": "/ko/java/medical-imaging-dicom/loading-processing-dicom-aspose-imaging-java/"
 "weight": 1
 ---

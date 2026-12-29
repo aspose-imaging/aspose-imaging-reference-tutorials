@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 CDR 파일을 래스터화 옵션을 사용하여 PNG로 로드하고 저장하는 방법을 알아보세요. 이미지 처리 프로젝트를 진행하는 개발자에게 적합합니다."
-"title": "Aspose.Imaging for .NET을 사용하여 CDR을 PNG로 로드 및 저장하기&#58; 완벽한 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 CDR을 PNG로 로드 및 저장하기: 완벽한 가이드"
 "url": "/ko/net/image-loading-saving/load-save-cdr-png-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe je Bézier-curven tekent met Aspose.Imaging voor .NET. Volg deze stapsgewijze handleiding om je grafische ontwerpen en gebruikersinterface-elementen te verbeteren."
-"title": "Bézier-curven tekenen in .NET met behulp van Aspose.Imaging&#58; een stapsgewijze handleiding"
+"title": "Bézier-curven tekenen in .NET met behulp van Aspose.Imaging: een stapsgewijze handleiding"
 "url": "/nl/net/image-creation-drawing/draw-bezier-curves-aspose-imaging-net/"
 "weight": 1
 ---

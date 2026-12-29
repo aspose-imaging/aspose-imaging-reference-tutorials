@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Bemästra skapandet av BMP-bilder i Java med Aspose.Imaging. Den här guiden behandlar hantering av temporära filer, hantering av strömmar och bildkonfiguration för effektiv bearbetning."
-"title": "Skapa BMP-bilder i Java med Aspose.Imaging&#58; steg-för-steg-guide"
+"title": "Skapa BMP-bilder i Java med Aspose.Imaging: steg-för-steg-guide"
 "url": "/sv/java/image-creation-drawing/create-bmp-images-java-aspose-imaging-guide/"
 "weight": 1
 ---

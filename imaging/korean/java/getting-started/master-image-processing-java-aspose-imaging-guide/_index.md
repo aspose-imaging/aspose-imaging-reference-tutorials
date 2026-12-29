@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging을 사용하여 Java에서 이미지 처리 작업을 자동화하는 방법을 알아보세요. 마법봉 도구 및 페더링 효과와 같은 고급 기능을 로드, 저장 및 적용하는 방법을 알아보세요."
-"title": "Aspose.Imaging을 활용한 Java 이미지 처리 마스터하기&#58; 개발자 가이드"
+"title": "Aspose.Imaging을 활용한 Java 이미지 처리 마스터하기: 개발자 가이드"
 "url": "/ko/java/getting-started/master-image-processing-java-aspose-imaging-guide/"
 "weight": 1
 ---

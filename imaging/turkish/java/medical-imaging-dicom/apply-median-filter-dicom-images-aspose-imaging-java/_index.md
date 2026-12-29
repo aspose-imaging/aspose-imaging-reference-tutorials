@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Java için Aspose.Imaging'i kullanarak DICOM görüntülerine medyan filtresinin nasıl uygulanacağını öğrenin, kenarları korurken gürültüyü azaltarak görüntü kalitesini artırın. Tıbbi görüntüleme uygulamaları için mükemmeldir."
-"title": "DICOM Görüntülerini Aspose.Imaging Java&#58; Median Filtre Eğitimi ile Geliştirin"
+"title": "DICOM Görüntülerini Aspose.Imaging Java: Median Filtre Eğitimi ile Geliştirin"
 "url": "/tr/java/medical-imaging-dicom/apply-median-filter-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

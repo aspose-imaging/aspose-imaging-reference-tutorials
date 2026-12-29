@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak načítat a převádět obrázky SVG do PNG pomocí Aspose.Imaging v Javě. Vylepšete své projekty pomocí výkonných funkcí pro zpracování obrazu."
-"title": "Aspose.Imaging Java&#58; Snadné načítání a převod SVG do PNG"
+"title": "Aspose.Imaging Java: Snadné načítání a převod SVG do PNG"
 "url": "/cs/java/vector-graphics-svg/mastering-aspose-imaging-java-svg-load-convert/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging을 사용하여 Java에서 이미지 처리를 마스터하는 방법을 알아보세요. 이 가이드에서는 RasterImage 객체에 이미지를 로드하고, 캐싱을 통해 성능을 최적화하고, 효율적으로 섹션을 자르는 방법을 다룹니다."
-"title": "Aspose.Imaging을 사용한 Java 이미지 처리&#58; 로드, 캐시 및 자르기"
+"title": "Aspose.Imaging을 사용한 Java 이미지 처리: 로드, 캐시 및 자르기"
 "url": "/ko/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

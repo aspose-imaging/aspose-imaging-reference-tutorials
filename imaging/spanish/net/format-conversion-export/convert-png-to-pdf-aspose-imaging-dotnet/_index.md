@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir imágenes PNG a archivos PDF usando Aspose.Imaging para .NET con esta guía paso a paso, que incluye opciones de configuración y personalización."
-"title": "Cómo convertir PNG a PDF con Aspose.Imaging .NET&#58; guía paso a paso"
+"title": "Cómo convertir PNG a PDF con Aspose.Imaging .NET: guía paso a paso"
 "url": "/es/net/format-conversion-export/convert-png-to-pdf-aspose-imaging-dotnet/"
 "weight": 1
 ---

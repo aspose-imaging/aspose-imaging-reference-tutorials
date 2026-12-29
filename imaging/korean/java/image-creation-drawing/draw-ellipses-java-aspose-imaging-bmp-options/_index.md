@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 비트맵 이미지에 타원을 그리는 방법을 알아보세요. 최적의 품질을 위해 BMP 옵션을 구성하고 이미지 조작 작업을 간소화하는 방법도 알아보세요."
-"title": "Aspose.Imaging&#58; BMP 옵션 가이드를 사용하여 Java에서 타원 그리기"
+"title": "Aspose.Imaging: BMP 옵션 가이드를 사용하여 Java에서 타원 그리기"
 "url": "/ko/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging을 사용하여 .NET에서 이미지 처리를 마스터하는 방법을 알아보세요. 이 가이드에서는 이미지를 효율적으로 로드하고, 자르고, 저장하는 방법을 다룹니다."
-"title": "Aspose.Imaging을 사용한 .NET에서의 이미지 처리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Imaging을 사용한 .NET에서의 이미지 처리 마스터하기: 종합 가이드"
 "url": "/ko/net/getting-started/mastering-image-processing-net-aspose-imaging/"
 "weight": 1
 ---

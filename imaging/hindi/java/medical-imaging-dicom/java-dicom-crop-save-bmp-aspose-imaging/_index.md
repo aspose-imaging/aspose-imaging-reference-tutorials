@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके DICOM छवियों को BMP के रूप में कुशलतापूर्वक लोड, क्रॉप और सेव करना सीखें। मेडिकल इमेज प्रोसेसिंग अनुप्रयोगों के लिए बिल्कुल सही।"
-"title": "Aspose.Imaging का उपयोग करके Java DICOM से BMP&#58; लोड, क्रॉप और सेव करें"
+"title": "Aspose.Imaging का उपयोग करके Java DICOM से BMP: लोड, क्रॉप और सेव करें"
 "url": "/hi/java/medical-imaging-dicom/java-dicom-crop-save-bmp-aspose-imaging/"
 "weight": 1
 ---

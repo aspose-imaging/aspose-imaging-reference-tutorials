@@ -1,5 +1,5 @@
 ---
-title: "Efficient Image Processing in Java with Aspose.Imaging&#58; Load, Filter, Save"
+title: "Efficient Image Processing in Java with Aspose.Imaging: Load, Filter, Save"
 description: "Learn how to efficiently load, filter, and save images using Aspose.Imaging for Java. Enhance your image processing skills today."
 date: "2025-06-04"
 weight: 1

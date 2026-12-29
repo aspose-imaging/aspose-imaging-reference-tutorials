@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a convertir imágenes de metarchivo mejorado (EMF) a PNG con fuentes personalizadas usando Aspose.Imaging para .NET. Siga nuestra guía detallada para mejorar el resultado visual de su aplicación."
-"title": "Convertir EMF a PNG usando fuentes personalizadas en Aspose.Imaging para .NET&#58; guía paso a paso"
+"title": "Convertir EMF a PNG usando fuentes personalizadas en Aspose.Imaging para .NET: guía paso a paso"
 "url": "/es/net/format-conversion-export/convert-emf-to-png-custom-fonts-aspose-imaging/"
 "weight": 1
 ---

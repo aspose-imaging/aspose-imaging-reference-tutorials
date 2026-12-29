@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan tölthetsz be és menthetsz el könnyedén képeket PDF formátumban az Aspose.Imaging for Java segítségével. Sajátítsd el a termelékenységet növelő képfeldolgozási technikákat."
-"title": "Képek betöltése és mentése PDF formátumban az Aspose.Imaging segítségével Java nyelven&#58; Átfogó útmutató"
+"title": "Képek betöltése és mentése PDF formátumban az Aspose.Imaging segítségével Java nyelven: Átfogó útmutató"
 "url": "/hu/java/image-loading-saving/aspose-imaging-java-load-save-images-pdf/"
 "weight": 1
 ---

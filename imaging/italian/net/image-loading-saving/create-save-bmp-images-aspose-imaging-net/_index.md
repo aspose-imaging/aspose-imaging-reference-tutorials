@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come creare e salvare immagini bitmap (BMP) a livello di codice utilizzando Aspose.Imaging per .NET. Segui questa guida dettagliata sulla configurazione delle opzioni BMP, la generazione di immagini e l'ottimizzazione delle prestazioni."
-"title": "Come creare e salvare immagini BMP utilizzando Aspose.Imaging per .NET&#58; una guida passo passo"
+"title": "Come creare e salvare immagini BMP utilizzando Aspose.Imaging per .NET: una guida passo passo"
 "url": "/it/net/image-loading-saving/create-save-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

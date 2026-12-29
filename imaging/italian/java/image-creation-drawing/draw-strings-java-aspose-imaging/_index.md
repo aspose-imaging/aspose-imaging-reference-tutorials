@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Impara a disegnare stringhe con diversi allineamenti usando Aspose.Imaging per Java. Migliora l'aspetto visivo della tua app padroneggiando l'allineamento del testo a sinistra, al centro e a destra."
-"title": "Padroneggia l'allineamento del testo in Java con Aspose.Imaging&#58; disegna stringhe facilmente"
+"title": "Padroneggia l'allineamento del testo in Java con Aspose.Imaging: disegna stringhe facilmente"
 "url": "/it/java/image-creation-drawing/draw-strings-java-aspose-imaging/"
 "weight": 1
 ---

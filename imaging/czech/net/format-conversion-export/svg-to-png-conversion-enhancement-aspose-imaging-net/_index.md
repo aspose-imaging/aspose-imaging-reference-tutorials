@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Naučte se, jak bez problémů převádět soubory SVG do vysoce kvalitních PNG a vylepšovat je vlastní grafikou pomocí Aspose.Imaging pro .NET. Ideální pro vývojáře hledající efektivní řešení pro zpracování obrazu."
-"title": "Komplexní průvodce&#58; Převod SVG do PNG a vylepšení obrázků pomocí Aspose.Imaging pro .NET"
+"title": "Komplexní průvodce: Převod SVG do PNG a vylepšení obrázků pomocí Aspose.Imaging pro .NET"
 "url": "/cs/net/format-conversion-export/svg-to-png-conversion-enhancement-aspose-imaging-net/"
 "weight": 1
 ---

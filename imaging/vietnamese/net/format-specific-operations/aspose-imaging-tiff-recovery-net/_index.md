@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách khôi phục các tệp TIFF bị hỏng bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và các ví dụ thực tế trong C#."
-"title": "Aspose.Imaging cho .NET&#58; Phục hồi các tệp TIFF bị hỏng trong C#"
+"title": "Aspose.Imaging cho .NET: Phục hồi các tệp TIFF bị hỏng trong C#"
 "url": "/vi/net/format-specific-operations/aspose-imaging-tiff-recovery-net/"
 "weight": 1
 ---

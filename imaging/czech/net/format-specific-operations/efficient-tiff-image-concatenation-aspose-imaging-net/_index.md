@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Naučte se, jak efektivně zřetězit více obrázků TIFF pomocí Aspose.Imaging pro .NET. Tato příručka se zabývá bezproblémovým načítáním, zpracováním a ukládáním souborů TIFF."
-"title": "Efektivní zřetězení obrázků TIFF s Aspose.Imaging .NET&#58; Komplexní průvodce"
+"title": "Efektivní zřetězení obrázků TIFF s Aspose.Imaging .NET: Komplexní průvodce"
 "url": "/cs/net/format-specific-operations/efficient-tiff-image-concatenation-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memuat dan memvalidasi gambar Animated Portable Network Graphics (APNG) secara efisien menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup penyiapan, penerapan, validasi, dan pemecahan masalah."
-"title": "Memuat dan Memvalidasi Gambar APNG Menggunakan Aspose.Imaging di .NET&#58; Panduan Pengembang"
+"title": "Memuat dan Memvalidasi Gambar APNG Menggunakan Aspose.Imaging di .NET: Panduan Pengembang"
 "url": "/id/net/format-specific-operations/load-validate-apng-aspose-imaging-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging을 사용하여 Java에서 이미지를 처리하는 방법을 알아보세요. 이 가이드에서는 이미지 로딩, 포맷 식별, 래스터화 옵션 설정, 텍스트 렌더링에 대해 다룹니다."
-"title": "Aspose.Imaging Java 튜토리얼&#58; 이미지 처리 및 형식 식별 마스터"
+"title": "Aspose.Imaging Java 튜토리얼: 이미지 처리 및 형식 식별 마스터"
 "url": "/ko/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

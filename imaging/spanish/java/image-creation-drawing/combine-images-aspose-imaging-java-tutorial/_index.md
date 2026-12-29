@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a fusionar varias imágenes sin problemas con Aspose.Imaging para Java. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo combinar imágenes usando Aspose.Imaging en Java&#58; una guía completa"
+"title": "Cómo combinar imágenes usando Aspose.Imaging en Java: una guía completa"
 "url": "/es/java/image-creation-drawing/combine-images-aspose-imaging-java-tutorial/"
 "weight": 1
 ---

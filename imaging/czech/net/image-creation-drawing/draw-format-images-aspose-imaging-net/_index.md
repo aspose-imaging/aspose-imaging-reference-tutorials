@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Naučte se kreslit a formátovat obrázky pomocí knihovny Aspose.Imaging pro .NET. Tato příručka popisuje nastavení knihovny, kreslení obdélníků a efektivní ukládání obrázků."
-"title": "Jak kreslit a formátovat obrázky pomocí Aspose.Imaging pro .NET&#58; Komplexní průvodce"
+"title": "Jak kreslit a formátovat obrázky pomocí Aspose.Imaging pro .NET: Komplexní průvodce"
 "url": "/cs/net/image-creation-drawing/draw-format-images-aspose-imaging-net/"
 "weight": 1
 ---

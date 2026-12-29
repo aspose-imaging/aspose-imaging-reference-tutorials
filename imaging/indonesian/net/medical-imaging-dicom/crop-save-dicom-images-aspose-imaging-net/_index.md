@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara memotong gambar DICOM menggunakan Aspose.Imaging untuk .NET. Panduan ini mencakup pemuatan, pemotongan, penyimpanan sebagai BMP, dan kiat integrasi."
-"title": "Cara Memotong dan Menyimpan Gambar DICOM Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memotong dan Menyimpan Gambar DICOM Menggunakan Aspose.Imaging untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/medical-imaging-dicom/crop-save-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

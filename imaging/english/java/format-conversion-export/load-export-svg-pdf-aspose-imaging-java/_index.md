@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging Java&#58; Convert SVG to PDF with Font Handling"
+title: "Aspose.Imaging Java: Convert SVG to PDF with Font Handling"
 description: "Learn how to efficiently convert SVG files to PDF using Aspose.Imaging for Java. Handle fonts, optimize performance, and implement in real-world scenarios."
 date: "2025-06-04"
 weight: 1

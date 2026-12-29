@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u het DICOM-beeldcontrast kunt aanpassen met Aspose.Imaging voor .NET. Deze stapsgewijze handleiding behandelt het laden, wijzigen en opslaan van medische beelden met verbeterde helderheid."
-"title": "Hoe u het DICOM-beeldcontrast kunt aanpassen met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u het DICOM-beeldcontrast kunt aanpassen met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/medical-imaging-dicom/adjust-dicom-image-contrast-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara mengurangi noise pada gambar dan meningkatkan kejernihan menggunakan filter median di Aspose.Imaging untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Menerapkan Filter Median Menggunakan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Cara Menerapkan Filter Median Menggunakan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/image-filtering-effects/applying-median-filter-aspose-imaging-net-guide/"
 "weight": 1
 ---

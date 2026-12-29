@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как улучшить качество изображения с помощью Aspose.Imaging Java путем нормализации гистограмм. Эффективно повышайте контрастность и яркость изображений."
-"title": "Aspose.Imaging Java&#58; Улучшение изображений с помощью нормализации гистограммы"
+"title": "Aspose.Imaging Java: Улучшение изображений с помощью нормализации гистограммы"
 "url": "/ru/java/image-filtering-effects/aspose-imaging-java-image-enhancement-histogram-normalization/"
 "weight": 1
 ---

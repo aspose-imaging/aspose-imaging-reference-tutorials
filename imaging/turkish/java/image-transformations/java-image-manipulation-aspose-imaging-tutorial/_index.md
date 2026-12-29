@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da görüntü düzenlemede ustalaşmayı öğrenin. Bu kılavuz, geliştiriciler için görüntü yükleme, kaydetme ve daha fazlasını kapsar."
-"title": "Java'da Aspose.Imaging ile Verimli Görüntü İşleme&#58; Tam Bir Kılavuz"
+"title": "Java'da Aspose.Imaging ile Verimli Görüntü İşleme: Tam Bir Kılavuz"
 "url": "/tr/java/image-transformations/java-image-manipulation-aspose-imaging-tutorial/"
 "weight": 1
 ---

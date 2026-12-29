@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak zmieniać rozmiar obrazów proporcjonalnie za pomocą Aspose.Imaging dla .NET, zapewniając jakość obrazu i współczynnik proporcji. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zapewnić bezproblemową implementację."
-"title": "Proporcjonalna zmiana rozmiaru obrazu w .NET z Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Proporcjonalna zmiana rozmiaru obrazu w .NET z Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/net/image-transformations/resize-images-proportionally-aspose-imaging-dotnet/"
 "weight": 1
 ---

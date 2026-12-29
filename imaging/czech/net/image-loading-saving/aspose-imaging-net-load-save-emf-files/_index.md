@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Naučte se, jak snadno načítat a ukládat soubory Enhanced Metafile (EMF) ve vašich aplikacích .NET pomocí Aspose.Imaging. Tato komplexní příručka zahrnuje techniky integrace, načítání, ukládání a optimalizace."
-"title": "Aspose.Imaging .NET&#58; Jak snadno načíst a uložit soubory EMF"
+"title": "Aspose.Imaging .NET: Jak snadno načíst a uložit soubory EMF"
 "url": "/cs/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách sử dụng Aspose.Imaging cho .NET để tải và chuyển đổi hình ảnh, tạo mặt nạ đường dẫn đồ họa và xóa hình mờ dễ dàng."
-"title": "Aspose.Imaging .NET&#58; Kỹ thuật xử lý hình ảnh nâng cao & xóa hình mờ"
+"title": "Aspose.Imaging .NET: Kỹ thuật xử lý hình ảnh nâng cao & xóa hình mờ"
 "url": "/vi/net/watermarking-protection/aspose-imaging-net-image-manipulation-watermark-removal/"
 "weight": 1
 ---

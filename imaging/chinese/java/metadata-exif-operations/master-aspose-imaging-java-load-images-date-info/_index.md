@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习如何使用 Aspose.Imaging for Java 高效加载图像并提取日期元数据。非常适合寻求强大图像管理解决方案的开发人员。"
-"title": "Aspose.Imaging Java&#58;加载图像和提取日期元数据指南"
+"title": "Aspose.Imaging Java:加载图像和提取日期元数据指南"
 "url": "/zh/java/metadata-exif-operations/master-aspose-imaging-java-load-images-date-info/"
 "weight": 1
 ---

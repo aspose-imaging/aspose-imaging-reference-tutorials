@@ -1,5 +1,5 @@
 ---
-title: "How to Combine Images Using Aspose.Imaging in Java&#58; A Complete Guide"
+title: "How to Combine Images Using Aspose.Imaging in Java: A Complete Guide"
 description: "Learn how to merge multiple images seamlessly using Aspose.Imaging for Java. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-06-04"
 weight: 1

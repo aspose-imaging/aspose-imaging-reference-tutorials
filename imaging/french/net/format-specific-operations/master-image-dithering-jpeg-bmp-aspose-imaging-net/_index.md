@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à convertir et à tramer efficacement des images JPEG au format BMP avec Aspose.Imaging pour .NET. Maîtrisez le tramage Floyd Steinberg pour une profondeur de couleur optimale."
-"title": "Master Image Dithering &#58; Conversion de fichiers JPEG en BMP avec Aspose.Imaging dans .NET"
+"title": "Master Image Dithering: Conversion de fichiers JPEG en BMP avec Aspose.Imaging dans .NET"
 "url": "/fr/net/format-specific-operations/master-image-dithering-jpeg-bmp-aspose-imaging-net/"
 "weight": 1
 ---

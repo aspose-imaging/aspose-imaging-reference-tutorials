@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải và xử lý tệp SVG hiệu quả bằng Aspose.Imaging cho Java. Nắm vững các kỹ thuật chính và tùy chọn cấu hình."
-"title": "Tải hình ảnh SVG trong Java bằng Aspose.Imaging&#58; Hướng dẫn từng bước"
+"title": "Tải hình ảnh SVG trong Java bằng Aspose.Imaging: Hướng dẫn từng bước"
 "url": "/vi/java/vector-graphics-svg/load-svg-image-aspose-imaging-java/"
 "weight": 1
 ---

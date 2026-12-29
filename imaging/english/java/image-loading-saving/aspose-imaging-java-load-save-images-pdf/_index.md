@@ -1,5 +1,5 @@
 ---
-title: "Load and Save Images as PDF with Aspose.Imaging in Java&#58; A Comprehensive Guide"
+title: "Load and Save Images as PDF with Aspose.Imaging in Java: A Comprehensive Guide"
 description: "Learn how to effortlessly load and save images as PDF using Aspose.Imaging for Java. Master image processing techniques that boost productivity."
 date: "2025-06-04"
 weight: 1

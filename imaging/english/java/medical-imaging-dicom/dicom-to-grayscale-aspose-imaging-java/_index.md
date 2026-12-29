@@ -1,5 +1,5 @@
 ---
-title: "Convert DICOM to Grayscale with Aspose.Imaging Java&#58; A Step-by-Step Guide"
+title: "Convert DICOM to Grayscale with Aspose.Imaging Java: A Step-by-Step Guide"
 description: "Learn how to efficiently transform DICOM images into grayscale using Aspose.Imaging for Java. Perfect for medical imaging processing and analysis."
 date: "2025-06-04"
 weight: 1

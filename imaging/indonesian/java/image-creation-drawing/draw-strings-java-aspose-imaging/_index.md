@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menggambar string dengan perataan berbeda menggunakan Aspose.Imaging untuk Java. Sempurnakan visual aplikasi Anda dengan menguasai perataan teks kiri, tengah, dan kanan."
-"title": "Kuasai Penyelarasan Teks di Java dengan Aspose.Imaging&#58; Gambar String dengan Mudah"
+"title": "Kuasai Penyelarasan Teks di Java dengan Aspose.Imaging: Gambar String dengan Mudah"
 "url": "/id/java/image-creation-drawing/draw-strings-java-aspose-imaging/"
 "weight": 1
 ---

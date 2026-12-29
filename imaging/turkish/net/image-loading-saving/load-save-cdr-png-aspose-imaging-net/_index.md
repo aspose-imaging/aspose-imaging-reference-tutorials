@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "CDR dosyalarını rasterleştirme seçenekleriyle PNG'ler olarak yüklemek ve kaydetmek için Aspose.Imaging for .NET'i nasıl kullanacağınızı öğrenin. Görüntü işleme projeleri üzerinde çalışan geliştiriciler için mükemmeldir."
-"title": "Aspose.Imaging for .NET Kullanarak CDR'yi PNG Olarak Yükleme ve Kaydetme&#58; Tam Bir Kılavuz"
+"title": "Aspose.Imaging for .NET Kullanarak CDR'yi PNG Olarak Yükleme ve Kaydetme: Tam Bir Kılavuz"
 "url": "/tr/net/image-loading-saving/load-save-cdr-png-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "了解如何使用 Aspose.Imaging for .NET 优化缓存设置并创建自定义调色板 GIF。有效提升性能并自定义图像输出。"
-"title": "使用 Aspose.Imaging for .NET&#58; 缓存设置和自定义 GIF 调色板优化图像处理"
+"title": "使用 Aspose.Imaging for .NET: 缓存设置和自定义 GIF 调色板优化图像处理"
 "url": "/zh/net/compression-optimization/aspose-imaging-net-optimize-cache-create-gifs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh WebP sang PDF bằng Aspose.Imaging cho .NET. Thực hiện theo hướng dẫn từng bước này để tự động hóa quy trình làm việc của tài liệu và duy trì chất lượng hình ảnh."
-"title": "Chuyển đổi WebP sang PDF bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi WebP sang PDF bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/format-conversion-export/convert-webp-to-pdf-aspose-imaging-net/"
 "weight": 1
 ---

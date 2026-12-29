@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u beeldmaskering in uw .NET-applicaties kunt automatiseren met Aspose.Imaging. Volg deze uitgebreide handleiding om beeldverwerkingstaken te vereenvoudigen en te verbeteren."
-"title": "Automatische beeldmaskering met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding voor naadloze integratie"
+"title": "Automatische beeldmaskering met Aspose.Imaging voor .NET: een stapsgewijze handleiding voor naadloze integratie"
 "url": "/nl/net/image-masking-transparency/auto-image-masking-aspose-imaging-dotnet/"
 "weight": 1
 ---

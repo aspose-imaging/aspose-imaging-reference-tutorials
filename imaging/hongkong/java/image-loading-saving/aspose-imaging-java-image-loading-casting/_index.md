@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging for Java 有效率地載入和轉換映像。本指南涵蓋無縫影像處理的基本技巧、設定和實際應用。"
-"title": "Aspose.Imaging for Java&#58; 掌握映像載入與轉換技術"
+"title": "Aspose.Imaging for Java: 掌握映像載入與轉換技術"
 "url": "/zh-hant/java/image-loading-saving/aspose-imaging-java-image-loading-casting/"
 "weight": 1
 ---

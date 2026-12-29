@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как эффективно обрезать изображения Windows Metafile (WMF) с помощью Aspose.Imaging для .NET. В этом руководстве описывается загрузка, обрезка и сохранение изображений WMF с подробными примерами кода."
-"title": "Как обрезать изображения WMF с помощью Aspose.Imaging для .NET&#58; Подробное руководство"
+"title": "Как обрезать изображения WMF с помощью Aspose.Imaging для .NET: Подробное руководство"
 "url": "/ru/net/image-transformations/crop-wmf-images-aspose-imaging-net/"
 "weight": 1
 ---

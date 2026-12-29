@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "जावा के लिए Aspose.Imaging का उपयोग करके BMP फ़ाइलों में आयत बनाना सीखें। यह ट्यूटोरियल डेवलपर्स के लिए कॉन्फ़िगरेशन, ड्राइंग तकनीक और व्यावहारिक अनुप्रयोगों को कवर करता है।"
-"title": "Aspose.Imaging for Java के साथ BMP में आयत बनाएं&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Imaging for Java के साथ BMP में आयत बनाएं: एक संपूर्ण गाइड"
 "url": "/hi/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

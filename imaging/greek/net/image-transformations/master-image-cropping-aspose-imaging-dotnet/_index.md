@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Μάθετε πώς να περικόπτετε εικόνες αποτελεσματικά χρησιμοποιώντας το Aspose.Imaging για .NET. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τις τεχνικές και τις πρακτικές εφαρμογές."
-"title": "Κύρια περικοπή εικόνας σε .NET με το Aspose.Imaging™&#58; Οδηγός βήμα προς βήμα"
+"title": "Κύρια περικοπή εικόνας σε .NET με το Aspose.Imaging™: Οδηγός βήμα προς βήμα"
 "url": "/el/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

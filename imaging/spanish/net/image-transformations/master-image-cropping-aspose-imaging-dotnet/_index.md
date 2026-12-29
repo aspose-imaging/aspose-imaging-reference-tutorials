@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a recortar imágenes eficientemente con Aspose.Imaging para .NET. Esta guía abarca la configuración, las técnicas y las aplicaciones prácticas."
-"title": "Domine el recorte de imágenes en .NET con Aspose.Imaging&#58; una guía paso a paso"
+"title": "Domine el recorte de imágenes en .NET con Aspose.Imaging: una guía paso a paso"
 "url": "/es/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

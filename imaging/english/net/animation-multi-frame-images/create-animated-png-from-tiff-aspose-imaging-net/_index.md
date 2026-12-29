@@ -1,5 +1,5 @@
 ---
-title: "Create Animated PNGs from TIFF Files Using Aspose.Imaging for .NET&#58; A Step-by-Step Guide"
+title: "Create Animated PNGs from TIFF Files Using Aspose.Imaging for .NET: A Step-by-Step Guide"
 description: "Learn how to convert multipage TIFF images into animated PNG (APNG) files using Aspose.Imaging for .NET. This guide includes installation, code examples, and performance tips."
 date: "2025-06-03"
 weight: 1

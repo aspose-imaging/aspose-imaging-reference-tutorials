@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Kuasai pemrosesan gambar di Java menggunakan Aspose.Imaging. Pelajari cara memuat gambar, menyesuaikan kontras, dan menyimpannya sebagai file TIFF berkualitas tinggi."
-"title": "Pemrosesan Gambar Java dengan Aspose.Imaging&#58; Memuat, Meningkatkan & Menyimpan Gambar"
+"title": "Pemrosesan Gambar Java dengan Aspose.Imaging: Memuat, Meningkatkan & Menyimpan Gambar"
 "url": "/id/java/image-loading-saving/java-image-processing-aspose-imaging-load-adjust-save/"
 "weight": 1
 ---

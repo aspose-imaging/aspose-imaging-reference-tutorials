@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging을 사용하여 .NET 애플리케이션에서 이미지를 효율적으로 관리하고 조작하는 방법을 알아보세요. 설정, 주요 기능 및 통합 방법을 알아보세요."
-"title": "Aspose.Imaging for .NET을 활용한 이미지 처리 마스터하기&#58; 개발자 가이드"
+"title": "Aspose.Imaging for .NET을 활용한 이미지 처리 마스터하기: 개발자 가이드"
 "url": "/ko/net/advanced-drawing-graphics/mastering-image-processing-aspose-imaging-net/"
 "weight": 1
 ---

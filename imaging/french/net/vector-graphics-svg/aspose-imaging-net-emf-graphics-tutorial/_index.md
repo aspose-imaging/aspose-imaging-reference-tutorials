@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Apprenez à créer et enregistrer des graphiques de métafichiers améliorés (EMF) avec du texte grâce à Aspose.Imaging pour .NET. Ce guide couvre la configuration, le dessin de texte et l'enregistrement de vos graphiques vectoriels."
-"title": "Aspose.Imaging pour .NET &#58; Comment créer et enregistrer des graphiques EMF avec du texte"
+"title": "Aspose.Imaging pour .NET: Comment créer et enregistrer des graphiques EMF avec du texte"
 "url": "/fr/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как создавать эффективные текстовые водяные знаки в Java с помощью Aspose.Imaging. Защитите свои изображения, добавив профессиональный брендинг без усилий."
-"title": "Водяные знаки Java Text с помощью Aspose.Imaging&#58; Пошаговое руководство"
+"title": "Водяные знаки Java Text с помощью Aspose.Imaging: Пошаговое руководство"
 "url": "/ru/java/watermarking-protection/java-text-watermark-aspose-imaging-tutorial/"
 "weight": 1
 ---

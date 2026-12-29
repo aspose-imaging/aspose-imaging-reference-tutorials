@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как рисовать и манипулировать фигурами в Java с помощью мощной библиотеки Aspose.Imaging. Это руководство охватывает конфигурацию растрового изображения, графическую инициализацию и методы рисования фигур."
-"title": "Обработка изображений Java&#58; рисование фигур с помощью Aspose.Imaging"
+"title": "Обработка изображений Java: рисование фигур с помощью Aspose.Imaging"
 "url": "/ru/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả khung TIFF sang JPEG bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm tải, lặp lại và lưu với các thiết lập được tối ưu hóa."
-"title": "Chuyển đổi khung TIFF sang JPEG bằng Aspose.Imaging .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi khung TIFF sang JPEG bằng Aspose.Imaging .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/format-specific-operations/convert-tiff-frames-to-jpegs-aspose-imaging-net/"
 "weight": 1
 ---

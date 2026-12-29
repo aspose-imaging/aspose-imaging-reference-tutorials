@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Erfahren Sie, wie Sie SVG-Dateien mit Aspose.Imaging für Java effizient in PDF konvertieren. Verwalten Sie Schriftarten, optimieren Sie die Leistung und implementieren Sie sie in realen Szenarien."
-"title": "Aspose.Imaging Java&#58; Konvertieren von SVG in PDF mit Schriftartenverwaltung"
+"title": "Aspose.Imaging Java: Konvertieren von SVG in PDF mit Schriftartenverwaltung"
 "url": "/de/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

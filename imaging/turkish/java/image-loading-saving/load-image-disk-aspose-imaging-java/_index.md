@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak görüntüleri verimli bir şekilde nasıl yükleyeceğinizi öğrenin. Bu eğitim, kurulum, kaynak yönetimi ve en iyi uygulamaları kapsar."
-"title": "Aspose.Imaging for Java ile Diskten Görüntüleri Yükleyin&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Imaging for Java ile Diskten Görüntüleri Yükleyin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/image-loading-saving/load-image-disk-aspose-imaging-java/"
 "weight": 1
 ---

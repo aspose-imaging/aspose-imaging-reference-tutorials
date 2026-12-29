@@ -1,5 +1,5 @@
 ---
-title: "How to Combine Images Using Aspose.Imaging for .NET&#58; A Complete Guide"
+title: "How to Combine Images Using Aspose.Imaging for .NET: A Complete Guide"
 description: "Learn how to combine images seamlessly with Aspose.Imaging for .NET. This guide covers setup, techniques, and practical applications."
 date: "2025-06-02"
 weight: 1

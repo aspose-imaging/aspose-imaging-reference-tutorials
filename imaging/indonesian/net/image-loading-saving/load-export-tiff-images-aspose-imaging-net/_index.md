@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Kuasai pemuatan dan pengeksporan gambar TIFF menggunakan Aspose.Imaging untuk .NET. Pelajari cara mengelola properti gambar, mengonversi ke PDF, dan mengoptimalkan pengaturan resolusi di aplikasi .NET Anda."
-"title": "Cara Memuat dan Mengekspor Gambar TIFF dengan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memuat dan Mengekspor Gambar TIFF dengan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-loading-saving/load-export-tiff-images-aspose-imaging-net/"
 "weight": 1
 ---

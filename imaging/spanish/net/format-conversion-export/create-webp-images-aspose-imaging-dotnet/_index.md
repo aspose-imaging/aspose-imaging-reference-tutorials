@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a crear y optimizar imágenes WebP con Aspose.Imaging para .NET, mejorando el rendimiento de su sitio web sin sacrificar la calidad. Siga esta guía completa."
-"title": "Cree imágenes WebP con Aspose.Imaging para .NET&#58; una guía paso a paso"
+"title": "Cree imágenes WebP con Aspose.Imaging para .NET: una guía paso a paso"
 "url": "/es/net/format-conversion-export/create-webp-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

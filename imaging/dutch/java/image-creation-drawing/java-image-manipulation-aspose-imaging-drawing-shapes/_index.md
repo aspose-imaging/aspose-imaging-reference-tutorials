@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je vormen in Java kunt tekenen en manipuleren met de krachtige Aspose.Imaging-bibliotheek. Deze gids behandelt bitmapconfiguratie, grafische initialisatie en technieken voor het tekenen van vormen."
-"title": "Java-beeldmanipulatie&#58; vormen tekenen met Aspose.Imaging"
+"title": "Java-beeldmanipulatie: vormen tekenen met Aspose.Imaging"
 "url": "/nl/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

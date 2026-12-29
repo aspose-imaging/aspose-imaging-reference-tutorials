@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je bogen tekent met Aspose.Imaging voor Java met deze complete gids. Verbeter je bitmapafbeeldingen moeiteloos door beeldmanipulatie en grafisch tekenen onder de knie te krijgen."
-"title": "Aspose.Imaging Java&#58; bogen tekenen op bitmapafbeeldingen (complete handleiding)"
+"title": "Aspose.Imaging Java: bogen tekenen op bitmapafbeeldingen (complete handleiding)"
 "url": "/nl/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

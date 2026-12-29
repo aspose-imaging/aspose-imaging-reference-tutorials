@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se zvládnout zpracování obrázků v Javě pomocí Aspose.Imaging. Tato příručka se zabývá načítáním obrázků do objektů RasterImage, optimalizací výkonu pomocí ukládání do mezipaměti a efektivním ořezáváním sekcí."
-"title": "Zpracování obrazu v Javě s Aspose.Imaging&#58; načítání, ukládání do mezipaměti a ořezávání"
+"title": "Zpracování obrazu v Javě s Aspose.Imaging: načítání, ukládání do mezipaměti a ořezávání"
 "url": "/cs/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara menerapkan efek Gaussian blur pada gambar menggunakan Aspose.Imaging for .NET. Panduan ini mencakup pengaturan, implementasi, dan aplikasi praktis."
-"title": "Cara Mengaburkan Gambar Menggunakan Aspose.Imaging untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengaburkan Gambar Menggunakan Aspose.Imaging untuk .NET: Panduan Lengkap"
 "url": "/id/net/image-filtering-effects/blur-image-aspose-imaging-net/"
 "weight": 1
 ---

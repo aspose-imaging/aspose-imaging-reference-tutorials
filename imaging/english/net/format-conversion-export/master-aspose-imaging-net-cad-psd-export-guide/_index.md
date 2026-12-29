@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging .NET&#58; Convert CAD to PSD Guide for Seamless Format Conversion"
+title: "Aspose.Imaging .NET: Convert CAD to PSD Guide for Seamless Format Conversion"
 description: "Learn how to convert CAD files to PSD using Aspose.Imaging in .NET. This guide covers loading, exporting, and cleaning up after conversion."
 date: "2025-06-03"
 weight: 1

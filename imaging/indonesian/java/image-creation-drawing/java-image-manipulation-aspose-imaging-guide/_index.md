@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara menggunakan Aspose.Imaging for Java secara efisien untuk memuat, mengubah, dan menyimpan gambar. Sempurnakan aplikasi Java Anda dengan kemampuan pemrosesan gambar tingkat lanjut."
-"title": "Menguasai Manipulasi Gambar di Java dengan Aspose.Imaging&#58; Panduan Lengkap"
+"title": "Menguasai Manipulasi Gambar di Java dengan Aspose.Imaging: Panduan Lengkap"
 "url": "/id/java/image-creation-drawing/java-image-manipulation-aspose-imaging-guide/"
 "weight": 1
 ---

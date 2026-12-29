@@ -1,5 +1,5 @@
 ---
-title: "How to Draw and Format Images with Aspose.Imaging for .NET&#58; A Comprehensive Guide"
+title: "How to Draw and Format Images with Aspose.Imaging for .NET: A Comprehensive Guide"
 description: "Learn how to draw and format images using Aspose.Imaging for .NET. This guide covers setting up the library, drawing rectangles, and saving images efficiently."
 date: "2025-06-02"
 weight: 1

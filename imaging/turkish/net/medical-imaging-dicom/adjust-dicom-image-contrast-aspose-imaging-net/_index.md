@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak DICOM görüntü kontrastını nasıl ayarlayacağınızı öğrenin. Bu adım adım kılavuz, tıbbi görüntüleri gelişmiş netlikle yüklemeyi, değiştirmeyi ve kaydetmeyi kapsar."
-"title": "Aspose.Imaging for .NET Kullanarak DICOM Görüntü Kontrastı Nasıl Ayarlanır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging for .NET Kullanarak DICOM Görüntü Kontrastı Nasıl Ayarlanır: Adım Adım Kılavuz"
 "url": "/tr/net/medical-imaging-dicom/adjust-dicom-image-contrast-aspose-imaging-net/"
 "weight": 1
 ---

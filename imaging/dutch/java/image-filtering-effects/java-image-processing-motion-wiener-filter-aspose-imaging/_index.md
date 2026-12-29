@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je het Motion Wiener-filter in Java toepast met Aspose.Imaging. Verbeter de beeldhelderheid en verminder bewegingsonscherpte effectief."
-"title": "Java Motion Wiener Filter met Aspose.Imaging&#58; handleiding voor beeldverwerking"
+"title": "Java Motion Wiener Filter met Aspose.Imaging: handleiding voor beeldverwerking"
 "url": "/nl/java/image-filtering-effects/java-image-processing-motion-wiener-filter-aspose-imaging/"
 "weight": 1
 ---

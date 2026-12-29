@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách cắt ảnh hiệu quả bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm thiết lập, kỹ thuật và ứng dụng thực tế."
-"title": "Làm chủ việc cắt ảnh trong .NET với Aspose.Imaging&#58; Hướng dẫn từng bước"
+"title": "Làm chủ việc cắt ảnh trong .NET với Aspose.Imaging: Hướng dẫn từng bước"
 "url": "/vi/net/image-transformations/master-image-cropping-aspose-imaging-dotnet/"
 "weight": 1
 ---

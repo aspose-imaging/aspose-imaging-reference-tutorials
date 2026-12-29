@@ -1,5 +1,5 @@
 ---
-title: "Master Image Dithering&#58; Convert JPEG to BMP with Aspose.Imaging in .NET"
+title: "Master Image Dithering: Convert JPEG to BMP with Aspose.Imaging in .NET"
 description: "Learn how to effectively convert and dither JPEG images to BMP format using Aspose.Imaging for .NET. Master Floyd Steinberg dithering for enhanced color depth."
 date: "2025-06-03"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à charger et recadrer efficacement des images en Java avec Aspose.Imaging. Améliorez les performances de votre application grâce à des guides détaillés sur les techniques de mise en cache et de recadrage."
-"title": "Aspose.Imaging Java &#58; maîtrisez les techniques efficaces de chargement et de recadrage d'images"
+"title": "Aspose.Imaging Java: maîtrisez les techniques efficaces de chargement et de recadrage d'images"
 "url": "/fr/java/image-transformations/aspose-imaging-java-efficient-image-load-crop/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как управлять файлами SVG в Java с помощью Aspose.Imaging. В этом руководстве рассматриваются загрузка, сохранение, внедрение ресурсов и эффективный экспорт изображений."
-"title": "Эффективное управление SVG в Java с помощью Aspose.Imaging&#58; Загрузка, сохранение и экспорт"
+"title": "Эффективное управление SVG в Java с помощью Aspose.Imaging: Загрузка, сохранение и экспорт"
 "url": "/ru/java/vector-graphics-svg/master-svg-handling-java-aspose-imaging/"
 "weight": 1
 ---

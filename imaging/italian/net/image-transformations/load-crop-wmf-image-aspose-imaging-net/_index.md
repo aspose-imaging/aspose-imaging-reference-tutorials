@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come caricare, ritagliare e convertire in modo efficiente le immagini WMF utilizzando Aspose.Imaging per .NET. Segui questa guida passo passo per un'elaborazione delle immagini impeccabile."
-"title": "Caricare e ritagliare immagini WMF utilizzando Aspose.Imaging per .NET&#58; una guida completa"
+"title": "Caricare e ritagliare immagini WMF utilizzando Aspose.Imaging per .NET: una guida completa"
 "url": "/it/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

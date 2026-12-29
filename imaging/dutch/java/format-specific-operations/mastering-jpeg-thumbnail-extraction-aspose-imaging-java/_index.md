@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je JPEG-miniaturen extraheert en opslaat met Aspose.Imaging voor Java. Deze stapsgewijze handleiding behandelt het laden van afbeeldingen, het openen van EXIF-gegevens en het efficiënt opslaan van BMP-bestanden."
-"title": "JPEG-miniaturen extraheren met Aspose.Imaging voor Java&#58; stapsgewijze handleiding"
+"title": "JPEG-miniaturen extraheren met Aspose.Imaging voor Java: stapsgewijze handleiding"
 "url": "/nl/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/"
 "weight": 1
 ---

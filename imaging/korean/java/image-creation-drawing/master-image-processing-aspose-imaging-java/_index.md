@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging을 사용하여 Java로 이미지 처리를 마스터하세요. PNG 이미지를 효율적으로 로드, 이진화, 저장하는 방법을 배우세요. 애플리케이션 개선을 위한 개발자에게 안성맞춤입니다."
-"title": "Aspose.Imaging Java&#58; 개발자를 위한 PNG 이미지 로드 및 이진화"
+"title": "Aspose.Imaging Java: 개발자를 위한 PNG 이미지 로드 및 이진화"
 "url": "/ko/java/image-creation-drawing/master-image-processing-aspose-imaging-java/"
 "weight": 1
 ---

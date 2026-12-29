@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à créer des filigranes textuels efficaces en Java avec Aspose.Imaging. Protégez vos images en ajoutant facilement une image de marque professionnelle."
-"title": "Filigrane de texte Java avec Aspose.Imaging &#58; guide étape par étape"
+"title": "Filigrane de texte Java avec Aspose.Imaging: guide étape par étape"
 "url": "/fr/java/watermarking-protection/java-text-watermark-aspose-imaging-tutorial/"
 "weight": 1
 ---

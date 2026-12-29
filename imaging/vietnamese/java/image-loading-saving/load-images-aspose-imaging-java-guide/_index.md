@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tìm hiểu cách tải hình ảnh dễ dàng vào ứng dụng Java của bạn bằng Aspose.Imaging. Hướng dẫn toàn diện này bao gồm thiết lập, các biện pháp thực hành tốt nhất và khắc phục sự cố."
-"title": "Tải ảnh chính bằng Aspose.Imaging cho Java&#58; Hướng dẫn cơ bản"
+"title": "Tải ảnh chính bằng Aspose.Imaging cho Java: Hướng dẫn cơ bản"
 "url": "/vi/java/image-loading-saving/load-images-aspose-imaging-java-guide/"
 "weight": 1
 ---

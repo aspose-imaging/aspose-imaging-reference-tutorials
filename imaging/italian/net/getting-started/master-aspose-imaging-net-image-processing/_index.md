@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Scopri come utilizzare Aspose.Imaging .NET per caricare, filtrare e salvare le immagini con facilità. Questa guida illustra l'installazione, l'applicazione di filtri Gaussian Wiener e l'ottimizzazione delle prestazioni."
-"title": "Padroneggia Aspose.Imaging .NET per un'elaborazione efficace delle immagini&#58; carica, filtra e salva"
+"title": "Padroneggia Aspose.Imaging .NET per un'elaborazione efficace delle immagini: carica, filtra e salva"
 "url": "/it/net/getting-started/master-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

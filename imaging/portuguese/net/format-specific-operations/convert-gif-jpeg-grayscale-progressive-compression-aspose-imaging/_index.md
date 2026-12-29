@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a converter uma imagem GIF para o formato JPEG com tipo de cor em escala de cinza e compressão progressiva usando o Aspose.Imaging para .NET. Este guia passo a passo abrange instalação, configuração e implementação."
-"title": "Guia completo&#58; converter GIF em JPEG com escala de cinza e compressão progressiva usando Aspose.Imaging .NET"
+"title": "Guia completo: converter GIF em JPEG com escala de cinza e compressão progressiva usando Aspose.Imaging .NET"
 "url": "/pt/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

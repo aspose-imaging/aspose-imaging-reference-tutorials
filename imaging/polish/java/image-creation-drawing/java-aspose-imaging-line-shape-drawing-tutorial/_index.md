@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak rysować linie i kształty w Javie za pomocą Aspose.Imaging. Ten samouczek obejmuje konfigurację, techniki rysowania i eksportowanie grafiki jako plików PDF."
-"title": "Rysowanie linii i kształtów w języku Java za pomocą Aspose.Imaging&#58; Kompletny samouczek"
+"title": "Rysowanie linii i kształtów w języku Java za pomocą Aspose.Imaging: Kompletny samouczek"
 "url": "/pl/java/image-creation-drawing/java-aspose-imaging-line-shape-drawing-tutorial/"
 "weight": 1
 ---

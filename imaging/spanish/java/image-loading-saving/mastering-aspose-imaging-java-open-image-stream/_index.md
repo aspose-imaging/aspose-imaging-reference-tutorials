@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a abrir y procesar imágenes eficientemente mediante flujos de datos en Java con Aspose.Imaging. Optimice el rendimiento de su aplicación eliminando el almacenamiento intermedio de archivos."
-"title": "Procesamiento de imágenes en Java&#58; Abrir imágenes con Aspose.Imaging Stream"
+"title": "Procesamiento de imágenes en Java: Abrir imágenes con Aspose.Imaging Stream"
 "url": "/es/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "เรียนรู้วิธีดำเนินการแปลงค่าเกณฑ์คงที่เป็นไบนารีบนภาพ DICOM โดยใช้ Aspose.Imaging สำหรับ Java ปรับปรุงแอปพลิเคชันการถ่ายภาพทางการแพทย์ด้วยการแปลงพิกเซลสีเทาเป็นไบนารี"
-"title": "แปลงภาพ DICOM เป็นไบนารีด้วย Java&#58; Fixed Threshold โดยใช้ Aspose.Imaging"
+"title": "แปลงภาพ DICOM เป็นไบนารีด้วย Java: Fixed Threshold โดยใช้ Aspose.Imaging"
 "url": "/th/java/medical-imaging-dicom/binarize-dicom-images-fixed-threshold-java-aspose-imaging/"
 "weight": 1
 ---

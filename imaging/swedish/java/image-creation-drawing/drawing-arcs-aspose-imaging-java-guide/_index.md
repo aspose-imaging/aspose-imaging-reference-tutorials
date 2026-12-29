@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du ritar bågar med Aspose.Imaging för Java med den här kompletta guiden. Förbättra dina bitmappsbilder enkelt genom att bemästra bildmanipulation och grafikteckning."
-"title": "Aspose.Imaging Java&#56; Hur man ritar bågar på bitmappsbilder (komplett guide)"
+"title": "Aspose.Imaging Java: Hur man ritar bågar på bitmappsbilder (komplett guide)"
 "url": "/sv/java/image-creation-drawing/drawing-arcs-aspose-imaging-java-guide/"
 "weight": 1
 ---

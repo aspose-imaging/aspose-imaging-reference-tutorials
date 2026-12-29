@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Làm chủ việc chuyển đổi SVG sang PDF với Aspose.Imaging .NET trong khi vẫn giữ nguyên chất lượng phông chữ. Tìm hiểu cách thiết lập thư mục, nhúng phông chữ và nhiều hơn nữa."
-"title": "Chuyển đổi SVG sang PDF hiệu quả bằng cách sử dụng Aspose.Imaging .NET&#58; Quản lý phông chữ và kỹ thuật"
+"title": "Chuyển đổi SVG sang PDF hiệu quả bằng cách sử dụng Aspose.Imaging .NET: Quản lý phông chữ và kỹ thuật"
 "url": "/vi/net/format-conversion-export/aspose-imaging-net-svg-to-pdf-conversion/"
 "weight": 1
 ---

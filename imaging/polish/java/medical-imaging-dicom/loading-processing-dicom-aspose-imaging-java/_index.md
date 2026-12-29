@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak skutecznie ładować, binaryzować za pomocą metody Otsu i zapisywać obrazy DICOM jako pliki BMP za pomocą Aspose.Imaging for Java. Usprawnij swoje zadania obrazowania medycznego już dziś!"
-"title": "Opanuj przetwarzanie DICOM w Javie z Aspose.Imaging&#58; Ładowanie, binaryzacja i zapisywanie BMP"
+"title": "Opanuj przetwarzanie DICOM w Javie z Aspose.Imaging: Ładowanie, binaryzacja i zapisywanie BMP"
 "url": "/pl/java/medical-imaging-dicom/loading-processing-dicom-aspose-imaging-java/"
 "weight": 1
 ---

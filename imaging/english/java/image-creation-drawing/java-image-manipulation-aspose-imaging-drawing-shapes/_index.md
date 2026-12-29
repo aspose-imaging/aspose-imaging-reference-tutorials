@@ -1,5 +1,5 @@
 ---
-title: "Java Image Manipulation&#58; Drawing Shapes with Aspose.Imaging"
+title: "Java Image Manipulation: Drawing Shapes with Aspose.Imaging"
 description: "Learn how to draw and manipulate shapes in Java using the powerful Aspose.Imaging library. This guide covers bitmap configuration, graphic initialization, and shape drawing techniques."
 date: "2025-06-04"
 weight: 1

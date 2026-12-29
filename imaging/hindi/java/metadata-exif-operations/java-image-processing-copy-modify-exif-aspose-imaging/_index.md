@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके JPEG इमेज मेटाडेटा को कुशलतापूर्वक प्रबंधित और संशोधित करना सीखें। अपने डिजिटल एसेट्स में EXIF डेटा को अपडेट करने की तकनीकों में महारत हासिल करें।"
-"title": "मास्टर जावा इमेज प्रोसेसिंग&#58; Aspose.Imaging के साथ EXIF डेटा संशोधित करें"
+"title": "मास्टर जावा इमेज प्रोसेसिंग: Aspose.Imaging के साथ EXIF डेटा संशोधित करें"
 "url": "/hi/java/metadata-exif-operations/java-image-processing-copy-modify-exif-aspose-imaging/"
 "weight": 1
 ---

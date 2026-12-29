@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Tanuld meg, hogyan sajátíthatod el a képfeldolgozást az Aspose.Imaging segítségével Java nyelven. Ez az oktatóanyag a képek betöltését, forgatását és tükrözését, valamint JPEG, PNG és TIFF formátumba exportálását tárgyalja."
-"title": "Átfogó útmutató a Java nyelven&#58; Aspose.Imaging képfeldolgozáshoz és -exportáláshoz"
+"title": "Átfogó útmutató a Java nyelven: Aspose.Imaging képfeldolgozáshoz és -exportáláshoz"
 "url": "/hu/java/getting-started/aspose-imaging-java-image-processing-guide/"
 "weight": 1
 ---

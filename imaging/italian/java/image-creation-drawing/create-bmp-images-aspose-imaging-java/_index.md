@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Scopri come creare e manipolare immagini BMP in Java utilizzando Aspose.Imaging. Questo tutorial passo passo illustra installazione, configurazione e applicazioni pratiche."
-"title": "Come creare immagini BMP con Aspose.Imaging per Java&#58; una guida completa"
+"title": "Come creare immagini BMP con Aspose.Imaging per Java: una guida completa"
 "url": "/it/java/image-creation-drawing/create-bmp-images-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Imaging for Java&#58; Image Processing Techniques & Optimization"
+title: "Master Aspose.Imaging for Java: Image Processing Techniques & Optimization"
 description: "Learn to leverage Aspose.Imaging for Java with comprehensive image processing, including format conversion and resizing. Boost your Java app's efficiency now!"
 date: "2025-06-04"
 weight: 1

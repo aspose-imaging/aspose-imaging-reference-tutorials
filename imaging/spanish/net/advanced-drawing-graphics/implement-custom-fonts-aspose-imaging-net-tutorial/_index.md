@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a mejorar sus aplicaciones .NET implementando fuentes personalizadas en imágenes con Aspose.Imaging. Esta guía abarca la configuración y las aplicaciones prácticas."
-"title": "Implementación de fuentes personalizadas en imágenes con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Implementación de fuentes personalizadas en imágenes con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/advanced-drawing-graphics/implement-custom-fonts-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

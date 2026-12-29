@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a configurar la transparencia en imágenes rasterizadas con Aspose.Imaging para .NET. Esta guía explica cómo cargar, editar y guardar archivos PNG de forma eficiente."
-"title": "Establecer la transparencia en imágenes rasterizadas con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Establecer la transparencia en imágenes rasterizadas con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/image-masking-transparency/aspose-imaging-net-set-transparency-raster-images/"
 "weight": 1
 ---

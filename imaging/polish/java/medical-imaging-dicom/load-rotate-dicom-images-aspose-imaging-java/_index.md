@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak efektywnie ładować, obracać i zapisywać obrazy DICOM przy użyciu Aspose.Imaging for Java. Idealne dla projektów obrazowania medycznego."
-"title": "Obrót obrazów DICOM w Javie za pomocą Aspose.Imaging&#58; Kompleksowy przewodnik"
+"title": "Obrót obrazów DICOM w Javie za pomocą Aspose.Imaging: Kompleksowy przewodnik"
 "url": "/pl/java/medical-imaging-dicom/load-rotate-dicom-images-aspose-imaging-java/"
 "weight": 1
 ---

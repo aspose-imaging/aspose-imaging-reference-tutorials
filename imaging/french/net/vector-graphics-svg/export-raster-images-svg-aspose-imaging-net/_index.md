@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Découvrez comment convertir facilement des images matricielles telles que JPEG et PNG en images vectorielles évolutives (SVG) avec Aspose.Imaging pour .NET. Ce guide couvre la configuration, les options de conversion et les applications pratiques."
-"title": "Convertir des images raster en SVG avec Aspose.Imaging pour .NET &#58; Guide complet"
+"title": "Convertir des images raster en SVG avec Aspose.Imaging pour .NET: Guide complet"
 "url": "/fr/net/vector-graphics-svg/export-raster-images-svg-aspose-imaging-net/"
 "weight": 1
 ---

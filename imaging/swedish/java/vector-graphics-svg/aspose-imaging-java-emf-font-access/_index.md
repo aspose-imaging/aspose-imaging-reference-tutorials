@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du använder Aspose.Imaging för Java för att läsa in och komma åt teckensnittsdata från EMF-filer. Effektivisera ditt arbetsflöde med effektiv metafilhantering."
-"title": "Aspose.Imaging Java&#50; Åtkomst till EMF-teckensnitt och metafildata"
+"title": "Aspose.Imaging Java: Åtkomst till EMF-teckensnitt och metafildata"
 "url": "/sv/java/vector-graphics-svg/aspose-imaging-java-emf-font-access/"
 "weight": 1
 ---

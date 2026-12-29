@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a dibujar elipses en imágenes con Aspose.Imaging para .NET. Esta guía paso a paso abarca la instalación, la implementación del código y las aplicaciones prácticas."
-"title": "Cómo dibujar elipses en imágenes con Aspose.Imaging para .NET&#58; una guía completa"
+"title": "Cómo dibujar elipses en imágenes con Aspose.Imaging para .NET: una guía completa"
 "url": "/es/net/image-creation-drawing/draw-ellipses-aspose-imaging-net/"
 "weight": 1
 ---

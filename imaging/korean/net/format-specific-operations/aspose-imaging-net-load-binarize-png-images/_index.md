@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for .NET을 사용하여 PNG 이미지를 로드하고 이진화하는 방법을 알아보세요. 애플리케이션의 이미지 처리 기능을 향상시켜 보세요."
-"title": "마스터 이미지 처리&#58; Aspose.Imaging for .NET을 사용하여 PNG 이미지 로드 및 이진화"
+"title": "마스터 이미지 처리: Aspose.Imaging for .NET을 사용하여 PNG 이미지 로드 및 이진화"
 "url": "/ko/net/format-specific-operations/aspose-imaging-net-load-binarize-png-images/"
 "weight": 1
 ---

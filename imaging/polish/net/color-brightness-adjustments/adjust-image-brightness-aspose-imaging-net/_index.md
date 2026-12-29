@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Dowiedz się, jak dostosować jasność obrazu za pomocą Aspose.Imaging dla .NET. Ten przewodnik obejmuje ładowanie, manipulowanie i zapisywanie obrazów, co jest idealne do ulepszania aplikacji .NET."
-"title": "Dostosuj jasność obrazu za pomocą Aspose.Imaging dla .NET&#58; Kompleksowy przewodnik"
+"title": "Dostosuj jasność obrazu za pomocą Aspose.Imaging dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/color-brightness-adjustments/adjust-image-brightness-aspose-imaging-net/"
 "weight": 1
 ---

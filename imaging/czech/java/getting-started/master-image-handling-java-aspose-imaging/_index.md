@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak efektivně načítat a komprimovat obrázky PNG v Javě pomocí Aspose.Imaging. Objevte techniky pro optimalizovanou práci s obrázky s praktickými příklady."
-"title": "Výukový program Aspose.Imaging v Javě&#58; Načítání a komprese obrázků"
+"title": "Výukový program Aspose.Imaging v Javě: Načítání a komprese obrázků"
 "url": "/cs/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

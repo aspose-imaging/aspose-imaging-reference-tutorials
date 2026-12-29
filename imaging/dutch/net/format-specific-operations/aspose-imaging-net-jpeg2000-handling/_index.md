@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u JPEG2000-afbeeldingen efficiënt kunt laden, verwerken en opslaan in .NET met Aspose.Imaging. Optimaliseer de prestaties en beheer het geheugengebruik effectief."
-"title": "Leer JPEG2000-afbeeldingen verwerken in .NET met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Leer JPEG2000-afbeeldingen verwerken in .NET met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/net/format-specific-operations/aspose-imaging-net-jpeg2000-handling/"
 "weight": 1
 ---

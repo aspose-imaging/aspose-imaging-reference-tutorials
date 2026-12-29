@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging for Java 在映像上套用 Floyd Steinberg 抖動並動態設定檔路徑。立即提升您的影像處理技能。"
-"title": "Aspose.Imaging Java&#58; 掌握影像抖動和可配置路徑"
+"title": "Aspose.Imaging Java: 掌握影像抖動和可配置路徑"
 "url": "/zh-hant/java/image-filtering-effects/master-aspose-imaging-java-image-dithering/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer beeldmanipulatie in .NET met Aspose.Imaging. Optimaliseer PNG-transparantie, compressie en conversie tussen formaten zoals PNG en JPEG."
-"title": "Beheers beeldmanipulatie in .NET met Aspose.Imaging&#58; transparantie-, compressie- en conversietechnieken"
+"title": "Beheers beeldmanipulatie in .NET met Aspose.Imaging: transparantie-, compressie- en conversietechnieken"
 "url": "/nl/net/advanced-drawing-graphics/master-image-manipulation-aspose-imaging-net/"
 "weight": 1
 ---

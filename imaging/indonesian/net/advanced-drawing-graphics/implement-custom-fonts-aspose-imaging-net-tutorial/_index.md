@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara menyempurnakan aplikasi .NET Anda dengan menerapkan font khusus pada gambar menggunakan Aspose.Imaging. Panduan ini mencakup pengaturan, konfigurasi, dan aplikasi praktis."
-"title": "Menerapkan Font Kustom dalam Gambar dengan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Menerapkan Font Kustom dalam Gambar dengan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/advanced-drawing-graphics/implement-custom-fonts-aspose-imaging-net-tutorial/"
 "weight": 1
 ---

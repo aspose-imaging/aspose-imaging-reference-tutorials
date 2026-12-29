@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer ellipsen tekenen met gestippelde en doorlopende contouren in Java met Aspose.Imaging. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen voor ontwikkelaars."
-"title": "Hoe je ellipsen tekent in Java met behulp van Aspose.Imaging&#58; gestippelde en doorlopende contouren"
+"title": "Hoe je ellipsen tekent in Java met behulp van Aspose.Imaging: gestippelde en doorlopende contouren"
 "url": "/nl/java/image-creation-drawing/aspose-imaging-java-draw-ellipses/"
 "weight": 1
 ---

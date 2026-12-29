@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "เรียนรู้วิธีการแปลงและกระจายภาพ JPEG เป็นรูปแบบ BMP อย่างมีประสิทธิภาพโดยใช้ Aspose.Imaging สำหรับ .NET เชี่ยวชาญการกระจายภาพแบบ Floyd Steinberg เพื่อเพิ่มความลึกของสี"
-"title": "Master Image Dithering&#58; แปลง JPEG เป็น BMP ด้วย Aspose.Imaging ใน .NET"
+"title": "Master Image Dithering: แปลง JPEG เป็น BMP ด้วย Aspose.Imaging ใน .NET"
 "url": "/th/net/format-specific-operations/master-image-dithering-jpeg-bmp-aspose-imaging-net/"
 "weight": 1
 ---

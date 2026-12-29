@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak wydajnie wyodrębniać i wyświetlać znaczniki EXIF z obrazów JPEG za pomocą Aspose.Imaging dla .NET. Ten przewodnik krok po kroku obejmuje instalację, przykłady kodu i praktyczne zastosowania."
-"title": "Wyodrębnianie tagów EXIF z obrazów JPEG za pomocą Aspose.Imaging .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnianie tagów EXIF z obrazów JPEG za pomocą Aspose.Imaging .NET: Kompleksowy przewodnik"
 "url": "/pl/net/metadata-exif-operations/master-jpeg-exif-tag-extraction-aspose-imaging-dotnet/"
 "weight": 1
 ---

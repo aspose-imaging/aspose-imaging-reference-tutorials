@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET kullanarak WMF görüntülerini nasıl verimli bir şekilde yükleyeceğinizi, kırpacağınızı ve dönüştüreceğinizi öğrenin. Sorunsuz görüntü işleme için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Imaging for .NET Kullanarak WMF Görüntülerini Yükleme ve Kırpma&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Imaging for .NET Kullanarak WMF Görüntülerini Yükleme ve Kırpma: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/image-transformations/load-crop-wmf-image-aspose-imaging-net/"
 "weight": 1
 ---

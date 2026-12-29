@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da PNG resimlerini nasıl verimli bir şekilde yükleyeceğinizi ve sıkıştıracağınızı öğrenin. Pratik örneklerle optimize edilmiş resim işleme tekniklerini keşfedin."
-"title": "Aspose.Imaging Java Eğitimi&#58; Ana Görüntü Yükleme ve Sıkıştırma"
+"title": "Aspose.Imaging Java Eğitimi: Ana Görüntü Yükleme ve Sıkıştırma"
 "url": "/tr/java/getting-started/master-image-handling-java-aspose-imaging/"
 "weight": 1
 ---

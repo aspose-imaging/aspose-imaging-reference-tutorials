@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u afbeeldingen naadloos kunt laden en roteren met Aspose.Imaging in Java. Verbeter uw applicaties met efficiënte beeldverwerkingstechnieken."
-"title": "Afbeeldingen laden en roteren met Aspose.Imaging voor Java&#58; een handleiding voor ontwikkelaars"
+"title": "Afbeeldingen laden en roteren met Aspose.Imaging voor Java: een handleiding voor ontwikkelaars"
 "url": "/nl/java/image-transformations/load-rotate-images-aspose-imaging-java/"
 "weight": 1
 ---

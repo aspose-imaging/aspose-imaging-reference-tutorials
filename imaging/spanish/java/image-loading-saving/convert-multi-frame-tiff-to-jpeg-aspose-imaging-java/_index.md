@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a convertir eficientemente cada fotograma de una imagen TIFF multifotograma en archivos JPEG independientes con Aspose.Imaging para Java. Ideal para proyectos de archivo digital y procesamiento de imágenes."
-"title": "Convertir TIFF multifotograma a JPEG con Aspose.Imaging para Java&#58; una guía completa"
+"title": "Convertir TIFF multifotograma a JPEG con Aspose.Imaging para Java: una guía completa"
 "url": "/es/java/image-loading-saving/convert-multi-frame-tiff-to-jpeg-aspose-imaging-java/"
 "weight": 1
 ---

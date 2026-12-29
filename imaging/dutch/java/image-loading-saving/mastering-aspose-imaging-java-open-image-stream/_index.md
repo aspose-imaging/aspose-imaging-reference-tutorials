@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u afbeeldingen efficiënt kunt openen en verwerken met behulp van streams in Java met Aspose.Imaging. Optimaliseer de prestaties van uw applicatie door tussenliggende bestandsopslag te elimineren."
-"title": "Java-beeldverwerking&#58; afbeeldingen openen met Aspose.Imaging Stream"
+"title": "Java-beeldverwerking: afbeeldingen openen met Aspose.Imaging Stream"
 "url": "/nl/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---

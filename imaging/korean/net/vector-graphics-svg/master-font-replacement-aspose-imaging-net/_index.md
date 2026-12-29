@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging for .NET을 사용하여 벡터 이미지에서 누락된 글꼴을 완벽하게 바꾸는 방법을 알아보세요. 이 가이드에서는 기본 글꼴 설정, 다양한 벡터 형식 처리, 이미지 처리 워크플로 최적화 방법을 다룹니다."
-"title": "Aspose.Imaging for .NET을 사용하여 메타파일에서 마스터 글꼴 교체하기&#58; 종합 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 메타파일에서 마스터 글꼴 교체하기: 종합 가이드"
 "url": "/ko/net/vector-graphics-svg/master-font-replacement-aspose-imaging-net/"
 "weight": 1
 ---

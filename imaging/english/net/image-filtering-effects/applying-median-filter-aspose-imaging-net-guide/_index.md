@@ -1,5 +1,5 @@
 ---
-title: "How to Apply a Median Filter Using Aspose.Imaging .NET&#58; A Comprehensive Guide"
+title: "How to Apply a Median Filter Using Aspose.Imaging .NET: A Comprehensive Guide"
 description: "Learn how to reduce image noise and enhance clarity using the median filter in Aspose.Imaging for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-06-02"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe je JPEG-afbeeldingen kunt converteren naar verliesvrij CMYK-formaat met Aspose.Imaging voor .NET. Leer hoe je kleurintegriteit behoudt en de afdrukkwaliteit verbetert."
-"title": "Converteer JPEG naar verliesvrij CMYK met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Converteer JPEG naar verliesvrij CMYK met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/format-conversion-export/convert-jpeg-cmyk-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Bradley Threshold Binarization with Aspose.Imaging for Java&#58; Step-by-Step Guide"
+title: "Bradley Threshold Binarization with Aspose.Imaging for Java: Step-by-Step Guide"
 description: "Learn how to implement image binarization using the Bradley threshold algorithm with Aspose.Imaging for Java. Enhance your image processing skills."
 date: "2025-06-04"
 weight: 1

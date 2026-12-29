@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a convertir archivos SVG a PNG de alta calidad sin problemas y a mejorarlos con gráficos personalizados con Aspose.Imaging para .NET. Ideal para desarrolladores que buscan soluciones eficientes de procesamiento de imágenes."
-"title": "Guía completa&#58; Convierta SVG a PNG y mejore imágenes con Aspose.Imaging para .NET"
+"title": "Guía completa: Convierta SVG a PNG y mejore imágenes con Aspose.Imaging para .NET"
 "url": "/es/net/format-conversion-export/svg-to-png-conversion-enhancement-aspose-imaging-net/"
 "weight": 1
 ---

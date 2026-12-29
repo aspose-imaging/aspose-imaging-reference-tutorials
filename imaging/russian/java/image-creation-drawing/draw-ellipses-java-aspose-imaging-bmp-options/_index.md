@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Узнайте, как рисовать эллипсы на растровых изображениях с помощью Aspose.Imaging для Java. Узнайте, как настроить параметры BMP для оптимального качества и оптимизировать задачи по обработке изображений."
-"title": "Рисование эллипсов в Java с помощью Aspose.Imaging&#58; Руководство по параметрам BMP"
+"title": "Рисование эллипсов в Java с помощью Aspose.Imaging: Руководство по параметрам BMP"
 "url": "/ru/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

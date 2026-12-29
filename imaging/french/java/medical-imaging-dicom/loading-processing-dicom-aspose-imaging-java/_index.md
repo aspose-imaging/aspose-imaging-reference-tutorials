@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à charger, binariser avec la méthode Otsu et enregistrer efficacement des images DICOM au format BMP avec Aspose.Imaging pour Java. Simplifiez vos tâches d'imagerie médicale dès aujourd'hui !"
-"title": "Maîtriser le traitement DICOM en Java avec Aspose.Imaging &#58; chargement, binarisation et enregistrement de fichiers BMP"
+"title": "Maîtriser le traitement DICOM en Java avec Aspose.Imaging: chargement, binarisation et enregistrement de fichiers BMP"
 "url": "/fr/java/medical-imaging-dicom/loading-processing-dicom-aspose-imaging-java/"
 "weight": 1
 ---

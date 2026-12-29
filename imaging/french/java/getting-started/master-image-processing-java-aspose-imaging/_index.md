@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à charger, filtrer et enregistrer efficacement des images avec Aspose.Imaging pour Java. Améliorez vos compétences en traitement d'images dès aujourd'hui."
-"title": "Traitement d'images efficace en Java avec Aspose.Imaging &#58; Charger, filtrer et enregistrer"
+"title": "Traitement d'images efficace en Java avec Aspose.Imaging: Charger, filtrer et enregistrer"
 "url": "/fr/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

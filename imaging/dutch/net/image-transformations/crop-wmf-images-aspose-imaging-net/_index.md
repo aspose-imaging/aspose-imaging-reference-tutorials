@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u Windows Metafile (WMF)-afbeeldingen efficiënt kunt bijsnijden met Aspose.Imaging voor .NET. Deze handleiding behandelt het laden, bijsnijden en opslaan van WMF-afbeeldingen met gedetailleerde codevoorbeelden."
-"title": "Hoe u WMF-afbeeldingen kunt bijsnijden met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u WMF-afbeeldingen kunt bijsnijden met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/image-transformations/crop-wmf-images-aspose-imaging-net/"
 "weight": 1
 ---

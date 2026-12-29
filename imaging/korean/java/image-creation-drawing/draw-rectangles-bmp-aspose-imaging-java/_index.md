@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java를 사용하여 BMP 파일에 사각형을 그리는 방법을 알아보세요. 이 튜토리얼에서는 개발자를 위한 구성, 그리기 기법 및 실용적인 활용법을 다룹니다."
-"title": "Aspose.Imaging for Java를 사용하여 BMP에 사각형 그리기&#58; 완벽한 가이드"
+"title": "Aspose.Imaging for Java를 사용하여 BMP에 사각형 그리기: 완벽한 가이드"
 "url": "/ko/java/image-creation-drawing/draw-rectangles-bmp-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Scopri come caricare, elaborare e salvare in modo efficiente immagini JPEG2000 in .NET con Aspose.Imaging. Ottimizza le prestazioni e gestisci efficacemente l'utilizzo della memoria."
-"title": "Padroneggiare la gestione delle immagini JPEG2000 in .NET utilizzando Aspose.Imaging&#58; una guida completa"
+"title": "Padroneggiare la gestione delle immagini JPEG2000 in .NET utilizzando Aspose.Imaging: una guida completa"
 "url": "/it/net/format-specific-operations/aspose-imaging-net-jpeg2000-handling/"
 "weight": 1
 ---

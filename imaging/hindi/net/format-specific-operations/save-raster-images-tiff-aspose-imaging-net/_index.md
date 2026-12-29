@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "जानें कि कैसे AdobeDeflate संपीड़न के साथ .NET के लिए Aspose.Imaging का उपयोग करके रेखापुंज छवियों को TIFF फ़ाइलों के रूप में सहेजा जाए, गुणवत्ता का त्याग किए बिना फ़ाइल आकार को अनुकूलित किया जाए।"
-"title": "Aspose.Imaging .NET&#58; AdobeDeflate संपीड़न गाइड का उपयोग करके रास्टर छवियों को TIFF के रूप में सहेजें"
+"title": "Aspose.Imaging .NET: AdobeDeflate संपीड़न गाइड का उपयोग करके रास्टर छवियों को TIFF के रूप में सहेजें"
 "url": "/hi/net/format-specific-operations/save-raster-images-tiff-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习使用 Aspose.Imaging for Java 加载、增强和保存 DICOM 图像。使用高级伽玛调整和格式转换功能，提升您的医学成像项目。"
-"title": "Aspose.Imaging Java&#58; Master DICOM图像处理与增强"
+"title": "Aspose.Imaging Java: Master DICOM图像处理与增强"
 "url": "/zh/java/medical-imaging-dicom/aspose-imaging-java-load-enhance-dicom-images/"
 "weight": 1
 ---

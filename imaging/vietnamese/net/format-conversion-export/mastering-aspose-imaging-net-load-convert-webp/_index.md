@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và chuyển đổi hình ảnh WebP bằng Aspose.Imaging cho .NET. Nâng cao kỹ năng xử lý hình ảnh của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ Aspose.Imaging cho .NET&#58; Tải và chuyển đổi hình ảnh WebP hiệu quả"
+"title": "Làm chủ Aspose.Imaging cho .NET: Tải và chuyển đổi hình ảnh WebP hiệu quả"
 "url": "/vi/net/format-conversion-export/mastering-aspose-imaging-net-load-convert-webp/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Maîtrisez Aspose.Imaging pour .NET en apprenant à utiliser des polices personnalisées et à convertir des images vectorielles comme SVG en PNG avec un rendu homogène. Idéal pour les développeurs .NET."
-"title": "Aspose.Imaging .NET &#58; Convertir des graphiques vectoriels au format PNG à l'aide de polices personnalisées"
+"title": "Aspose.Imaging .NET: Convertir des graphiques vectoriels au format PNG à l'aide de polices personnalisées"
 "url": "/fr/net/vector-graphics-svg/aspose-imaging-net-custom-fonts-vector-to-png/"
 "weight": 1
 ---

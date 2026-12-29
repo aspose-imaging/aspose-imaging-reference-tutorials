@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u de helderheid van DICOM-afbeeldingen kunt aanpassen en ze in BMP-formaat kunt opslaan met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "DICOM-afbeeldingen aanpassen en opslaan als BMP met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "DICOM-afbeeldingen aanpassen en opslaan als BMP met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/medical-imaging-dicom/adjust-dicom-brightness-save-as-bmp-aspose-imaging-net/"
 "weight": 1
 ---

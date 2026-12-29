@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách lưu dữ liệu luồng TIFF hiệu quả bằng Aspose.Imaging cho .NET với hướng dẫn toàn diện này. Nắm vững các kỹ thuật xử lý hình ảnh và xử lý tệp."
-"title": "Lưu dữ liệu luồng TIFF bằng Aspose.Imaging trong .NET&#58; Hướng dẫn đầy đủ"
+"title": "Lưu dữ liệu luồng TIFF bằng Aspose.Imaging trong .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/format-specific-operations/save-tiff-stream-data-aspose-imaging-net/"
 "weight": 1
 ---

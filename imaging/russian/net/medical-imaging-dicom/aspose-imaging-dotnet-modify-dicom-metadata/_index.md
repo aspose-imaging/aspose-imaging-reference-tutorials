@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как загружать, изменять и сохранять метаданные DICOM с помощью Aspose.Imaging для .NET. Оптимизируйте свой рабочий процесс медицинской визуализации уже сегодня."
-"title": "Aspose.Imaging for .NET&#58; Как эффективно изменять метаданные DICOM"
+"title": "Aspose.Imaging for .NET: Как эффективно изменять метаданные DICOM"
 "url": "/ru/net/medical-imaging-dicom/aspose-imaging-dotnet-modify-dicom-metadata/"
 "weight": 1
 ---

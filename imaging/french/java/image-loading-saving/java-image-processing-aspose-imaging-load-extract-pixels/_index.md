@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Apprenez à charger des images et à extraire des données de pixels avec Aspose.Imaging en Java. Optimisez le traitement des images pour le développement web, les applications multimédias ou l'analyse de données."
-"title": "Traitement d'images Java avec Aspose.Imaging &#58; chargement et extraction efficaces des pixels"
+"title": "Traitement d'images Java avec Aspose.Imaging: chargement et extraction efficaces des pixels"
 "url": "/fr/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/"
 "weight": 1
 ---

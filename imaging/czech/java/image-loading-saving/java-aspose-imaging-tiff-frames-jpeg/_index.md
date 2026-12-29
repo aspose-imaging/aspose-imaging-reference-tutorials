@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naučte se, jak efektivně převádět vícesnímkové obrázky TIFF do formátu JPEG pomocí Javy a Aspose.Imaging. Tato příručka se zabývá nastavením, iterací snímků, nastavením rozlišení a ukládáním obrázků."
-"title": "Průvodce Javou&#58; Převod snímků TIFF do JPEG pomocí Aspose.Imaging"
+"title": "Průvodce Javou: Převod snímků TIFF do JPEG pomocí Aspose.Imaging"
 "url": "/cs/java/image-loading-saving/java-aspose-imaging-tiff-frames-jpeg/"
 "weight": 1
 ---

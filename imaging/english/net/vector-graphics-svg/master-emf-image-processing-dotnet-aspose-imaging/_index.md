@@ -1,5 +1,5 @@
 ---
-title: "Master EMF+ Image Processing in .NET with Aspose.Imaging&#58; A Comprehensive Guide"
+title: "Master EMF+ Image Processing in .NET with Aspose.Imaging: A Comprehensive Guide"
 description: "Learn how to load and save EMF+ images using Aspose.Imaging for .NET. This guide covers setup, metadata handling, and advanced techniques."
 date: "2025-06-03"
 weight: 1

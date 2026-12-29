@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a crear GIF animados con Aspose.Imaging para .NET, ideal para aplicaciones web y de escritorio. Perfeccione sus habilidades en el procesamiento de imágenes con esta guía detallada."
-"title": "Cree GIF animados con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Cree GIF animados con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/animation-multi-frame-images/create-animated-gifs-aspose-imaging-net/"
 "weight": 1
 ---

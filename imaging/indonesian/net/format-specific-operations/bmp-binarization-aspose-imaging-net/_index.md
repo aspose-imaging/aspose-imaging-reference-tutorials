@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara melakukan binerisasi gambar BMP menggunakan algoritma ambang batas Bradley di Aspose.Imaging untuk .NET. Ikuti panduan langkah demi langkah ini untuk pemrosesan gambar yang efisien."
-"title": "Binarisasi Gambar BMP dengan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Binarisasi Gambar BMP dengan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/format-specific-operations/bmp-binarization-aspose-imaging-net/"
 "weight": 1
 ---

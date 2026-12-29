@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a dibujar y manipular formas en Java con la potente biblioteca Aspose.Imaging. Esta guía abarca la configuración de mapas de bits, la inicialización de gráficos y las técnicas de dibujo de formas."
-"title": "Manipulación de imágenes en Java&#58; Dibujo de formas con Aspose.Imaging"
+"title": "Manipulación de imágenes en Java: Dibujo de formas con Aspose.Imaging"
 "url": "/es/java/image-creation-drawing/java-image-manipulation-aspose-imaging-drawing-shapes/"
 "weight": 1
 ---

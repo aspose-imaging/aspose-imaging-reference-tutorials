@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u efficiënt rasterafbeeldingen uit SVG-bestanden kunt extraheren met Aspose.Imaging voor .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Rasterafbeeldingen uit SVG extraheren met Aspose.Imaging voor .NET&#58; een uitgebreide handleiding"
+"title": "Rasterafbeeldingen uit SVG extraheren met Aspose.Imaging voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/vector-graphics-svg/extract-raster-images-svg-aspose-imaging-net/"
 "weight": 1
 ---

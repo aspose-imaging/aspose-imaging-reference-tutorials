@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging Java를 사용하여 이미지를 저장하는 방법을 배우고, 원활한 작업을 위한 강력한 인터럽트 처리를 구현합니다. 효율적인 이미지 처리 솔루션을 찾는 개발자에게 이상적입니다."
-"title": "Aspose.Imaging Java&#58; 인터럽트 처리를 통한 이미지 저장"
+"title": "Aspose.Imaging Java: 인터럽트 처리를 통한 이미지 저장"
 "url": "/ko/java/image-loading-saving/master-aspose-imaging-java-image-save-interruption-handling/"
 "weight": 1
 ---

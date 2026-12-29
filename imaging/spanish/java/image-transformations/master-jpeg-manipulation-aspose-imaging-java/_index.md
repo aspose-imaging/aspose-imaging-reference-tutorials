@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a crear, manipular y guardar imágenes JPEG con Aspose.Imaging para Java. Domine la edición de datos EXIF y la adición de miniaturas con este tutorial detallado."
-"title": "Cómo manipular JPEG con Aspose.Imaging para Java&#58; una guía completa"
+"title": "Cómo manipular JPEG con Aspose.Imaging para Java: una guía completa"
 "url": "/es/java/image-transformations/master-jpeg-manipulation-aspose-imaging-java/"
 "weight": 1
 ---

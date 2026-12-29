@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a cargar, guardar y eliminar fondos de imágenes de forma eficiente con Aspose.Imaging para Java. Ideal para desarrolladores que buscan técnicas avanzadas de procesamiento de imágenes."
-"title": "Domine el procesamiento de imágenes con Aspose.Imaging para Java&#58; Cargar, guardar y eliminar fondos"
+"title": "Domine el procesamiento de imágenes con Aspose.Imaging para Java: Cargar, guardar y eliminar fondos"
 "url": "/es/java/image-transformations/aspose-imaging-java-master-image-processing/"
 "weight": 1
 ---

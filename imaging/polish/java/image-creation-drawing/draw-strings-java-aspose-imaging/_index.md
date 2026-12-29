@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak rysować ciągi znaków z różnymi wyrównaniami za pomocą Aspose.Imaging dla Java. Ulepsz wizualizacje swojej aplikacji, opanowując wyrównanie tekstu do lewej, środkowej i prawej strony."
-"title": "Opanuj wyrównywanie tekstu w Javie za pomocą Aspose.Imaging&#58; Rysuj ciągi w prosty sposób"
+"title": "Opanuj wyrównywanie tekstu w Javie za pomocą Aspose.Imaging: Rysuj ciągi w prosty sposób"
 "url": "/pl/java/image-creation-drawing/draw-strings-java-aspose-imaging/"
 "weight": 1
 ---

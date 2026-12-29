@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 将 GIF 图像转换为具有灰度颜色类型和渐进式压缩的 JPEG 格式。本分步指南涵盖安装、配置和实施。"
-"title": "综合指南&#58;使用 Aspose.Imaging .NET 将 GIF 转换为 JPEG，并进行灰度和渐进式压缩"
+"title": "综合指南:使用 Aspose.Imaging .NET 将 GIF 转换为 JPEG，并进行灰度和渐进式压缩"
 "url": "/zh/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

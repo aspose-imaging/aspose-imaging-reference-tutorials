@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Узнайте, как загружать и сохранять изображения EMF+ с помощью Aspose.Imaging для .NET. Это руководство охватывает настройку, обработку метаданных и передовые методы."
-"title": "Освойте обработку изображений EMF+ в .NET с помощью Aspose.Imaging&#58; Полное руководство"
+"title": "Освойте обработку изображений EMF+ в .NET с помощью Aspose.Imaging: Полное руководство"
 "url": "/ru/net/vector-graphics-svg/master-emf-image-processing-dotnet-aspose-imaging/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Java TIFF Data Recovery with Aspose.Imaging&#58; A Complete Guide"
+title: "Java TIFF Data Recovery with Aspose.Imaging: A Complete Guide"
 description: "Learn how to recover and process corrupted TIFF images using Aspose.Imaging for Java. This guide covers setup, recovery techniques, and performance optimization."
 date: "2025-06-04"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak JPEG küçük resimlerinin nasıl çıkarılacağını ve kaydedileceğini öğrenin. Bu adım adım kılavuz, görüntüleri yüklemeyi, EXIF verilerine erişmeyi ve BMP dosyalarını verimli bir şekilde kaydetmeyi kapsar."
-"title": "Aspose.Imaging for Java ile JPEG Küçük Resimlerini Çıkarın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging for Java ile JPEG Küçük Resimlerini Çıkarın: Adım Adım Kılavuz"
 "url": "/tr/java/format-specific-operations/mastering-jpeg-thumbnail-extraction-aspose-imaging-java/"
 "weight": 1
 ---

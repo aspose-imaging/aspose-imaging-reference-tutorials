@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "學習如何使用 Aspose.Imaging for Java 在點陣圖影像上繪製橢圓。了解如何配置 BMP 選項以獲得最佳品質並簡化影像處理任務。"
-"title": "使用 Aspose.Imaging&#58; BMP 選項指南在 Java 中繪製橢圓"
+"title": "使用 Aspose.Imaging: BMP 選項指南在 Java 中繪製橢圓"
 "url": "/zh-hant/java/image-creation-drawing/draw-ellipses-java-aspose-imaging-bmp-options/"
 "weight": 1
 ---

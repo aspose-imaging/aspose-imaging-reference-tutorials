@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe je afbeeldingen efficiënt kunt verkleinen met Aspose.Imaging voor .NET. Deze handleiding behandelt Lanczos-resampling, waarmee je resultaten van hoge kwaliteit kunt garanderen."
-"title": "Beheers het formaat van afbeeldingen in .NET met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Beheers het formaat van afbeeldingen in .NET met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/net/image-transformations/master-image-resizing-aspose-imaging-dotnet/"
 "weight": 1
 ---

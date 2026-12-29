@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak odkształcać obrazy za pomocą Aspose.Imaging dla Java. Ten przewodnik przedstawia krok po kroku podejście do korygowania przekrzywionych obrazów programowo, poprawiając prezentację dokumentu."
-"title": "Odchylanie obrazów w Javie za pomocą Aspose.Imaging&#58; Przewodnik krok po kroku"
+"title": "Odchylanie obrazów w Javie za pomocą Aspose.Imaging: Przewodnik krok po kroku"
 "url": "/pl/java/image-transformations/deskew-images-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a ajustar fácilmente el brillo de las imágenes DICOM con Aspose.Imaging para Java. Ideal para optimizar el software y los flujos de trabajo de imágenes médicas."
-"title": "Ajuste del brillo de la imagen DICOM con Aspose.Imaging para Java&#58; Guía rápida"
+"title": "Ajuste del brillo de la imagen DICOM con Aspose.Imaging para Java: Guía rápida"
 "url": "/es/java/medical-imaging-dicom/adjust-dicom-brightness-aspose-imaging-java/"
 "weight": 1
 ---

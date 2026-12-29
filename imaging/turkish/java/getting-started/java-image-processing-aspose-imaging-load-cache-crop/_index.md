@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging kullanarak Java'da görüntü işleme konusunda ustalaşmayı öğrenin. Bu kılavuz, görüntüleri RasterImage nesnelerine yüklemeyi, önbelleğe alma yoluyla performansı optimize etmeyi ve bölümleri verimli bir şekilde kırpmayı kapsar."
-"title": "Aspose.Imaging ile Java Görüntü İşleme&#58; Yükleme, Önbelleğe Alma ve Kırpma"
+"title": "Aspose.Imaging ile Java Görüntü İşleme: Yükleme, Önbelleğe Alma ve Kırpma"
 "url": "/tr/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

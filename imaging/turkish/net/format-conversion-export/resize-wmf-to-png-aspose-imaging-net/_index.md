@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Windows Metafile (WMF) görüntüsünün boyutunu nasıl verimli bir şekilde yeniden boyutlandıracağınızı ve Aspose.Imaging for .NET kullanarak PNG'ye nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, kod örnekleriyle tüm süreci kapsar."
-"title": "Aspose.Imaging .NET&#58;i Kullanarak WMF'yi PNG'ye Yeniden Boyutlandırma ve Dönüştürme Tam Bir Kılavuz"
+"title": "Aspose.Imaging .NET:i Kullanarak WMF'yi PNG'ye Yeniden Boyutlandırma ve Dönüştürme Tam Bir Kılavuz"
 "url": "/tr/net/format-conversion-export/resize-wmf-to-png-aspose-imaging-net/"
 "weight": 1
 ---

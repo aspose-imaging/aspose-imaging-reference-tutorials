@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET을 사용하여 이미지에 가우시안 블러 효과를 적용하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Imaging for .NET을 사용하여 이미지를 흐리게 만드는 방법&#58; 종합 가이드"
+"title": "Aspose.Imaging for .NET을 사용하여 이미지를 흐리게 만드는 방법: 종합 가이드"
 "url": "/ko/net/image-filtering-effects/blur-image-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Erfahren Sie, wie Sie Rasterbilder mit Aspose.Imaging für .NET mit AdobeDeflate-Komprimierung als TIFF-Dateien speichern und so die Dateigröße ohne Qualitätseinbußen optimieren."
-"title": "Speichern Sie Rasterbilder als TIFF mit Aspose.Imaging .NET&#58; AdobeDeflate-Komprimierungshandbuch"
+"title": "Speichern Sie Rasterbilder als TIFF mit Aspose.Imaging .NET: AdobeDeflate-Komprimierungshandbuch"
 "url": "/de/net/format-specific-operations/save-raster-images-tiff-aspose-imaging-net/"
 "weight": 1
 ---

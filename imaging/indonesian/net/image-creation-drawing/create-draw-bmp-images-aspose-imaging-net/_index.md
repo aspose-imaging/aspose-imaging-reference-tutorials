@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara membuat dan menggambar gambar BMP dengan Aspose.Imaging di .NET. Panduan ini mencakup penyiapan, konfigurasi, teknik menggambar, dan pengoptimalan untuk pengembang."
-"title": "Membuat dan Menggambar Gambar BMP Menggunakan Aspose.Imaging .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Menggambar Gambar BMP Menggunakan Aspose.Imaging .NET: Panduan Lengkap"
 "url": "/id/net/image-creation-drawing/create-draw-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "了解如何使用 Aspose.Imaging for .NET 创建和保存包含文本的增强型图元文件图形 (EMF)。本指南涵盖设置、绘制文本以及保存矢量图形。"
-"title": "Aspose.Imaging for .NET&#58; 如何创建和保存带有文本的 EMF 图形"
+"title": "Aspose.Imaging for .NET: 如何创建和保存带有文本的 EMF 图形"
 "url": "/zh/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

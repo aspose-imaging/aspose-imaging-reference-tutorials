@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Naucz się opanowywać przetwarzanie obrazów w Javie za pomocą Aspose.Imaging. Ten przewodnik obejmuje ładowanie obrazów do obiektów RasterImage, optymalizację wydajności poprzez buforowanie i efektywne przycinanie sekcji."
-"title": "Przetwarzanie obrazów w Javie z Aspose.Imaging&#58; Ładowanie, buforowanie i przycinanie"
+"title": "Przetwarzanie obrazów w Javie z Aspose.Imaging: Ładowanie, buforowanie i przycinanie"
 "url": "/pl/java/getting-started/java-image-processing-aspose-imaging-load-cache-crop/"
 "weight": 1
 ---

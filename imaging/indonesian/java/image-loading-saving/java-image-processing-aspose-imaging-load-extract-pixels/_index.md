@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat gambar dan mengekstrak data piksel menggunakan Aspose.Imaging di Java. Optimalkan pemrosesan gambar untuk pengembangan web, aplikasi multimedia, atau analisis data."
-"title": "Pemrosesan Gambar Java dengan Aspose.Imaging&#58; Memuat & Mengekstrak Piksel Secara Efisien"
+"title": "Pemrosesan Gambar Java dengan Aspose.Imaging: Memuat & Mengekstrak Piksel Secara Efisien"
 "url": "/id/java/image-loading-saving/java-image-processing-aspose-imaging-load-extract-pixels/"
 "weight": 1
 ---

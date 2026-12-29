@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak skutecznie konwertować pliki SVG do PDF za pomocą Aspose.Imaging for Java. Obsługuj czcionki, optymalizuj wydajność i wdrażaj w rzeczywistych scenariuszach."
-"title": "Aspose.Imaging Java&#58; Konwertuj SVG do PDF z obsługą czcionek"
+"title": "Aspose.Imaging Java: Konwertuj SVG do PDF z obsługą czcionek"
 "url": "/pl/java/format-conversion-export/load-export-svg-pdf-aspose-imaging-java/"
 "weight": 1
 ---

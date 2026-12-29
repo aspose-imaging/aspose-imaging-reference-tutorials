@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe u Enhanced Metafile Graphics (EMF) met tekst kunt maken en opslaan met Aspose.Imaging voor .NET. Deze handleiding behandelt de installatie, het tekenen van tekst en het opslaan van uw vectorafbeeldingen."
-"title": "Aspose.Imaging voor .NET&#58; EMF-afbeeldingen met tekst maken en opslaan"
+"title": "Aspose.Imaging voor .NET: EMF-afbeeldingen met tekst maken en opslaan"
 "url": "/nl/net/vector-graphics-svg/aspose-imaging-net-emf-graphics-tutorial/"
 "weight": 1
 ---

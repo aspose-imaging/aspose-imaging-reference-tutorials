@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je afbeeldingen efficiënt kunt laden en opslaan met Aspose.Imaging voor Java. Verbeter je beeldverwerkingsvaardigheden met deze uitgebreide handleiding."
-"title": "Aspose.Imaging voor Java&#58; tutorial over het laden en opslaan van afbeeldingen"
+"title": "Aspose.Imaging voor Java: tutorial over het laden en opslaan van afbeeldingen"
 "url": "/nl/java/image-loading-saving/load-save-images-aspose-imaging-java/"
 "weight": 1
 ---

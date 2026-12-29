@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Imaging for Java&#58; Load & Save Images Tutorial"
+title: "Aspose.Imaging for Java: Load & Save Images Tutorial"
 description: "Learn how to efficiently load and save images using Aspose.Imaging for Java. Enhance your image processing skills with this comprehensive guide."
 date: "2025-06-04"
 weight: 1

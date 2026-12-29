@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Pelajari cara memuat dan mengompres gambar TIFF secara efisien menggunakan Aspose.Imaging for .NET. Tingkatkan kualitas gambar sekaligus kurangi ukuran file dengan kompresi Adobe Deflate."
-"title": "Pemuatan dan Kompresi Gambar TIFF yang Efisien dengan Aspose.Imaging .NET&#58; Panduan Langkah demi Langkah"
+"title": "Pemuatan dan Kompresi Gambar TIFF yang Efisien dengan Aspose.Imaging .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/compression-optimization/load-compress-tiff-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

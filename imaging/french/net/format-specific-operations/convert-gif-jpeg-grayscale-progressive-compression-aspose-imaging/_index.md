@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Découvrez comment convertir une image GIF au format JPEG avec des niveaux de gris et une compression progressive grâce à Aspose.Imaging pour .NET. Ce guide étape par étape couvre l'installation, la configuration et la mise en œuvre."
-"title": "Guide complet &#58; Conversion de GIF en JPEG avec compression progressive et niveaux de gris à l'aide d'Aspose.Imaging .NET"
+"title": "Guide complet: Conversion de GIF en JPEG avec compression progressive et niveaux de gris à l'aide d'Aspose.Imaging .NET"
 "url": "/fr/net/format-specific-operations/convert-gif-jpeg-grayscale-progressive-compression-aspose-imaging/"
 "weight": 1
 ---

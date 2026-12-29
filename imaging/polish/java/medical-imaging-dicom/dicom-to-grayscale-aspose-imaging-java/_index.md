@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Dowiedz się, jak skutecznie przekształcać obrazy DICOM do skali szarości za pomocą Aspose.Imaging for Java. Idealne do przetwarzania i analizy obrazów medycznych."
-"title": "Konwersja DICOM do skali szarości za pomocą Aspose.Imaging Java&#58; Przewodnik krok po kroku"
+"title": "Konwersja DICOM do skali szarości za pomocą Aspose.Imaging Java: Przewodnik krok po kroku"
 "url": "/pl/java/medical-imaging-dicom/dicom-to-grayscale-aspose-imaging-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java kullanarak WMF görüntülerini sorunsuz bir şekilde PNG'ye nasıl dönüştüreceğinizi öğrenin. Bu ayrıntılı kılavuzda görüntü yeniden boyutlandırma, en boy oranı bakımı ve daha fazlasını keşfedin."
-"title": "WMF'yi Aspose ile PNG'ye Dönüştürme.Imaging Java&#58; Kapsamlı Bir Kılavuz"
+"title": "WMF'yi Aspose ile PNG'ye Dönüştürme.Imaging Java: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/image-loading-saving/convert-wmf-to-png-aspose-imaging-java/"
 "weight": 1
 ---

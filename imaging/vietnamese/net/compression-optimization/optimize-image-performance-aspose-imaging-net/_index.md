@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách nâng cao ứng dụng .NET của bạn bằng cách tối ưu hóa hiệu suất hình ảnh bằng Aspose.Imaging. Khám phá các kỹ thuật tải, lưu trữ đệm và điều chỉnh độ tương phản hiệu quả."
-"title": "Tối ưu hóa hiệu suất hình ảnh trong .NET với Aspose.Imaging&#58; Tải và điều chỉnh độ tương phản"
+"title": "Tối ưu hóa hiệu suất hình ảnh trong .NET với Aspose.Imaging: Tải và điều chỉnh độ tương phản"
 "url": "/vi/net/compression-optimization/optimize-image-performance-aspose-imaging-net/"
 "weight": 1
 ---

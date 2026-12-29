@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Leer hoe je efficiënt de grootte van een Windows Metafile (WMF)-afbeelding kunt aanpassen en deze naar PNG kunt converteren met Aspose.Imaging voor .NET. Deze handleiding behandelt het hele proces met codevoorbeelden."
-"title": "WMF-bestanden naar PNG converteren en de grootte ervan wijzigen met Aspose.Imaging .NET&#58; een complete handleiding"
+"title": "WMF-bestanden naar PNG converteren en de grootte ervan wijzigen met Aspose.Imaging .NET: een complete handleiding"
 "url": "/nl/net/format-conversion-export/resize-wmf-to-png-aspose-imaging-net/"
 "weight": 1
 ---

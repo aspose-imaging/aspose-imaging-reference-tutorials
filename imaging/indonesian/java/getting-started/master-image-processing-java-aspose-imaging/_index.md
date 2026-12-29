@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Pelajari cara memuat, memfilter, dan menyimpan gambar secara efisien menggunakan Aspose.Imaging untuk Java. Tingkatkan keterampilan pemrosesan gambar Anda hari ini."
-"title": "Pemrosesan Gambar Efisien di Java dengan Aspose.Imaging&#58; Muat, Filter, Simpan"
+"title": "Pemrosesan Gambar Efisien di Java dengan Aspose.Imaging: Muat, Filter, Simpan"
 "url": "/id/java/getting-started/master-image-processing-java-aspose-imaging/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aspose.Imaging for Java का उपयोग करके छवियों को कुशलतापूर्वक लोड और सहेजना सीखें। इस व्यापक गाइड के साथ अपने इमेज प्रोसेसिंग कौशल को बढ़ाएँ।"
-"title": "Aspose.Imaging for Java&#58; छवियाँ लोड करें और सहेजें ट्यूटोरियल"
+"title": "Aspose.Imaging for Java: छवियाँ लोड करें और सहेजें ट्यूटोरियल"
 "url": "/hi/java/image-loading-saving/load-save-images-aspose-imaging-java/"
 "weight": 1
 ---

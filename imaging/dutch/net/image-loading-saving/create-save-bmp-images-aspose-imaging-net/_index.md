@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Leer hoe u bitmapafbeeldingen (BMP) programmatisch kunt maken en opslaan met Aspose.Imaging voor .NET. Volg deze stapsgewijze handleiding voor het configureren van BMP-opties, het genereren van afbeeldingen en het optimaliseren van de prestaties."
-"title": "BMP-afbeeldingen maken en opslaan met Aspose.Imaging voor .NET&#58; een stapsgewijze handleiding"
+"title": "BMP-afbeeldingen maken en opslaan met Aspose.Imaging voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/image-loading-saving/create-save-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

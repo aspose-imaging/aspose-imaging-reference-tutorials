@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Aprenda a automatizar el procesamiento de imágenes en Java con Aspose.Imaging. Descubra técnicas para cargar, guardar y aplicar funciones avanzadas como la herramienta Varita mágica y los efectos de difuminado."
-"title": "Domine el procesamiento de imágenes en Java con Aspose.Imaging&#58; una guía para desarrolladores"
+"title": "Domine el procesamiento de imágenes en Java con Aspose.Imaging: una guía para desarrolladores"
 "url": "/es/java/getting-started/master-image-processing-java-aspose-imaging-guide/"
 "weight": 1
 ---

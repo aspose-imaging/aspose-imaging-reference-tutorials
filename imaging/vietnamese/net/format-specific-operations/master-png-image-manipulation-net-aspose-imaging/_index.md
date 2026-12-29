@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách tải và chỉnh sửa hình ảnh PNG bằng Aspose.Imaging cho .NET. Nâng cao dự án của bạn bằng các kỹ thuật chỉnh sửa hình ảnh mạnh mẽ."
-"title": "Làm chủ việc xử lý hình ảnh PNG trong .NET với Aspose.Imaging&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc xử lý hình ảnh PNG trong .NET với Aspose.Imaging: Hướng dẫn toàn diện"
 "url": "/vi/net/format-specific-operations/master-png-image-manipulation-net-aspose-imaging/"
 "weight": 1
 ---

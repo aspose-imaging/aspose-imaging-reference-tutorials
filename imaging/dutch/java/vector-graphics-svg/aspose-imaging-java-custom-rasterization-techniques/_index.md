@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe je rastering aanpast in Aspose.Imaging Java. Converteer vectorformaten zoals EMF, ODG, SVG en WMF eenvoudig naar hoogwaardige PNG's."
-"title": "Aspose.Imaging Java&#58; geavanceerde aangepaste rastering voor EMF, ODG, SVG, WMF"
+"title": "Aspose.Imaging Java: geavanceerde aangepaste rastering voor EMF, ODG, SVG, WMF"
 "url": "/nl/java/vector-graphics-svg/aspose-imaging-java-custom-rasterization-techniques/"
 "weight": 1
 ---

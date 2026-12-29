@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET kullanarak TIFF görüntülerini nasıl verimli bir şekilde yükleyeceğinizi ve sıkıştıracağınızı öğrenin. Adobe Deflate sıkıştırmasıyla dosya boyutunu azaltırken görüntü kalitesini artırın."
-"title": "Aspose.Imaging .NET&#58; ile Verimli TIFF Görüntü Yükleme ve Sıkıştırma Adım Adım Kılavuz"
+"title": "Aspose.Imaging .NET: ile Verimli TIFF Görüntü Yükleme ve Sıkıştırma Adım Adım Kılavuz"
 "url": "/tr/net/compression-optimization/load-compress-tiff-images-aspose-imaging-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aprenda a guardar eficientemente imágenes TIFF multifotograma como archivos PNG individuales con Aspose.Imaging para .NET. Esta guía abarca todo, desde la configuración hasta la implementación."
-"title": "Guardar fotogramas TIFF como PNG en .NET con Aspose.Imaging&#58; una guía paso a paso"
+"title": "Guardar fotogramas TIFF como PNG en .NET con Aspose.Imaging: una guía paso a paso"
 "url": "/es/net/image-loading-saving/save-tiff-frames-as-png-with-aspose-imaging-dotnet/"
 "weight": 1
 ---

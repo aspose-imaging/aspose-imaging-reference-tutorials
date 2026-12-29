@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Μάθετε να επεξεργάζεστε εικόνες σε Java χρησιμοποιώντας το Aspose.Imaging. Αυτός ο οδηγός καλύπτει τη φόρτωση, την αναγνώριση μορφών, τον ορισμό επιλογών ραστεροποίησης και την απόδοση κειμένου."
-"title": "Aspose.Imaging Java Tutorial&#58; Επεξεργασία εικόνας και αναγνώριση μορφής"
+"title": "Aspose.Imaging Java Tutorial: Επεξεργασία εικόνας και αναγνώριση μορφής"
 "url": "/el/java/image-transformations/mastering-aspose-imaging-java-image-processing/"
 "weight": 1
 ---

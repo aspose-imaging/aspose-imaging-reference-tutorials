@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Pelajari cara membuat dan memanipulasi grafik Windows Metafile (WMF) menggunakan Aspose.Imaging untuk .NET. Sempurnakan aplikasi Anda dengan gambar, bentuk, dan teks berbasis vektor."
-"title": "Menguasai Grafik WMF dengan Aspose.Imaging untuk .NET&#58; Membuat dan Menggambar Gambar Vektor"
+"title": "Menguasai Grafik WMF dengan Aspose.Imaging untuk .NET: Membuat dan Menggambar Gambar Vektor"
 "url": "/id/net/image-creation-drawing/aspose-imaging-dotnet-create-draw-wmf-graphics/"
 "weight": 1
 ---

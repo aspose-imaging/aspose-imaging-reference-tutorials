@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aprenda a concatenar varias imágenes TIFF de forma eficiente con Aspose.Imaging para .NET. Esta guía explica cómo cargar, procesar y guardar archivos TIFF sin problemas."
-"title": "Concatenación eficiente de imágenes TIFF con Aspose.Imaging .NET&#58; una guía completa"
+"title": "Concatenación eficiente de imágenes TIFF con Aspose.Imaging .NET: una guía completa"
 "url": "/es/net/format-specific-operations/efficient-tiff-image-concatenation-aspose-imaging-net/"
 "weight": 1
 ---

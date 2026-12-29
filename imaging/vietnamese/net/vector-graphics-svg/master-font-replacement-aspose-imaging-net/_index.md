@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Tìm hiểu cách thay thế liền mạch các phông chữ bị thiếu trong hình ảnh vector bằng Aspose.Imaging cho .NET. Hướng dẫn này bao gồm cách thiết lập phông chữ mặc định, xử lý nhiều định dạng vector khác nhau và tối ưu hóa quy trình xử lý hình ảnh của bạn."
-"title": "Thay thế phông chữ chính trong Metafiles bằng Aspose.Imaging cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thay thế phông chữ chính trong Metafiles bằng Aspose.Imaging cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/vector-graphics-svg/master-font-replacement-aspose-imaging-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging .NET ile DICOM görüntülerini döndürme sanatında ustalaşın. Bu kılavuz adım adım talimatlar ve pratik uygulamalar sağlar."
-"title": "Aspose.Imaging .NET&#58;i Kullanarak DICOM Görüntülerini Döndürme Geliştiriciler İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Imaging .NET:i Kullanarak DICOM Görüntülerini Döndürme Geliştiriciler İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/medical-imaging-dicom/rotate-dicom-images-aspose-imaging-net/"
 "weight": 1
 ---

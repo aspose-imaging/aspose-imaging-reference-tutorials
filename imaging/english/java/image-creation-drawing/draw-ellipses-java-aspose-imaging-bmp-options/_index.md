@@ -1,5 +1,5 @@
 ---
-title: "Draw Ellipses in Java with Aspose.Imaging&#58; BMP Options Guide"
+title: "Draw Ellipses in Java with Aspose.Imaging: BMP Options Guide"
 description: "Learn how to draw ellipses on bitmap images using Aspose.Imaging for Java. Discover how to configure BMP options for optimal quality and streamline your image manipulation tasks."
 date: "2025-06-04"
 weight: 1

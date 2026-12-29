@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Leer hoe u afbeeldingen efficiënt kunt laden met Aspose.Imaging voor Java. Volg deze stapsgewijze handleiding om beeldverwerking in uw applicaties te integreren."
-"title": "Afbeelding laden in Java met Aspose.Imaging&#58; een uitgebreide handleiding"
+"title": "Afbeelding laden in Java met Aspose.Imaging: een uitgebreide handleiding"
 "url": "/nl/java/image-loading-saving/load-image-aspose-imaging-java-guide/"
 "weight": 1
 ---

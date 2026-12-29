@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách sử dụng Aspose.Imaging .NET để tải, lọc và lưu hình ảnh dễ dàng. Hướng dẫn này bao gồm cài đặt, áp dụng bộ lọc Gaussian Wiener và tối ưu hóa hiệu suất."
-"title": "Làm chủ Aspose.Imaging .NET để xử lý hình ảnh hiệu quả&#58; Tải, Lọc và Lưu"
+"title": "Làm chủ Aspose.Imaging .NET để xử lý hình ảnh hiệu quả: Tải, Lọc và Lưu"
 "url": "/vi/net/getting-started/master-aspose-imaging-net-image-processing/"
 "weight": 1
 ---

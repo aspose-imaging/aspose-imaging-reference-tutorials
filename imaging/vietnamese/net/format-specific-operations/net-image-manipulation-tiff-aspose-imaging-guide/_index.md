@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Tìm hiểu cách làm chủ thao tác hình ảnh trong .NET bằng cách chuyển đổi và căn chỉnh hình ảnh TIFF bằng Aspose.Imaging. Thực hiện theo hướng dẫn này để tích hợp liền mạch và có chức năng mạnh mẽ."
-"title": "Master Image Manipulation trong .NET&#58; Chuyển đổi & Căn chỉnh Hình ảnh TIFF với Aspose.Imaging"
+"title": "Master Image Manipulation trong .NET: Chuyển đổi & Căn chỉnh Hình ảnh TIFF với Aspose.Imaging"
 "url": "/vi/net/format-specific-operations/net-image-manipulation-tiff-aspose-imaging-guide/"
 "weight": 1
 ---

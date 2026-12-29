@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Dowiedz się, jak bez wysiłku ładować i zapisywać pliki Enhanced Metafile (EMF) w aplikacjach .NET przy użyciu Aspose.Imaging. Ten kompleksowy przewodnik obejmuje techniki integracji, ładowania, zapisywania i optymalizacji."
-"title": "Aspose.Imaging .NET&#58; Jak łatwo ładować i zapisywać pliki EMF"
+"title": "Aspose.Imaging .NET: Jak łatwo ładować i zapisywać pliki EMF"
 "url": "/pl/net/image-loading-saving/aspose-imaging-net-load-save-emf-files/"
 "weight": 1
 ---

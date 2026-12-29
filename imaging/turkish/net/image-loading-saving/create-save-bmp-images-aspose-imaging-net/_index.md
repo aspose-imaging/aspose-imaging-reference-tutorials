@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-02"
 "description": "Aspose.Imaging for .NET kullanarak bitmap (BMP) görüntülerini programatik olarak nasıl oluşturacağınızı ve kaydedeceğinizi öğrenin. BMP seçeneklerini yapılandırma, görüntü oluşturma ve performansı optimize etme konusunda bu adım adım kılavuzu izleyin."
-"title": "Aspose.Imaging for .NET Kullanarak BMP Görüntüleri Nasıl Oluşturulur ve Kaydedilir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Imaging for .NET Kullanarak BMP Görüntüleri Nasıl Oluşturulur ve Kaydedilir: Adım Adım Kılavuz"
 "url": "/tr/net/image-loading-saving/create-save-bmp-images-aspose-imaging-net/"
 "weight": 1
 ---

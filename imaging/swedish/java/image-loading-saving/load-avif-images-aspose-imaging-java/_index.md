@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "Lär dig hur du laddar och bearbetar AVIF-bilder med Aspose.Imaging för Java. Den här guiden behandlar installation, implementering och bästa praxis för effektiv bildhantering."
-"title": "Ladda AVIF-bilder i Java med Aspose.Imaging&#5; En utvecklarguide"
+"title": "Ladda AVIF-bilder i Java med Aspose.Imaging: En utvecklarguide"
 "url": "/sv/java/image-loading-saving/load-avif-images-aspose-imaging-java/"
 "weight": 1
 ---

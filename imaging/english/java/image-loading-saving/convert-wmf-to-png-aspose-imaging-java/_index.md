@@ -1,5 +1,5 @@
 ---
-title: "Convert WMF to PNG with Aspose.Imaging Java&#58; A Comprehensive Guide"
+title: "Convert WMF to PNG with Aspose.Imaging Java: A Comprehensive Guide"
 description: "Learn how to seamlessly convert WMF images to PNG using Aspose.Imaging for Java. Explore image resizing, aspect ratio maintenance, and more in this detailed guide."
 date: "2025-06-04"
 weight: 1

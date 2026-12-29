@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-03"
 "description": "Aspose.Imaging을 사용하여 이미지가 포함된 .NET SVG 파일을 저장하는 방법을 알아보세요. 애플리케이션의 그래픽 기능을 손쉽게 향상시켜 보세요."
-"title": ".NET SVG 내장 이미지 저장&#58; Aspose.Imaging을 사용한 완벽한 가이드"
+"title": ".NET SVG 내장 이미지 저장: Aspose.Imaging을 사용한 완벽한 가이드"
 "url": "/ko/net/vector-graphics-svg/net-svg-save-embedded-images-aspose-imaging-guide/"
 "weight": 1
 ---

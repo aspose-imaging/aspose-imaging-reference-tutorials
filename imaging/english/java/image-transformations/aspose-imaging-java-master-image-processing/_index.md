@@ -1,5 +1,5 @@
 ---
-title: "Master Image Processing with Aspose.Imaging for Java&#58; Load, Save & Remove Backgrounds"
+title: "Master Image Processing with Aspose.Imaging for Java: Load, Save & Remove Backgrounds"
 description: "Learn how to efficiently load, save, and remove backgrounds from images using Aspose.Imaging for Java. Perfect for developers seeking advanced image processing techniques."
 date: "2025-06-04"
 weight: 1

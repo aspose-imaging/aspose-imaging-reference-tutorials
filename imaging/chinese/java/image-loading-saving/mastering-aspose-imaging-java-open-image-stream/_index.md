@@ -1,7 +1,7 @@
 ---
 "date": "2025-06-04"
 "description": "学习如何使用 Aspose.Imaging 在 Java 中使用流高效地打开和处理图像。通过消除中间文件存储来优化应用程序的性能。"
-"title": "Java 图像处理&#58;使用 Aspose.Imaging Stream 打开图像"
+"title": "Java 图像处理:使用 Aspose.Imaging Stream 打开图像"
 "url": "/zh/java/image-loading-saving/mastering-aspose-imaging-java-open-image-stream/"
 "weight": 1
 ---
