@@ -156,7 +156,7 @@ R : Oui, il prend en charge un large éventail de formats. Consultez la document
 A : Expérimentez avec les valeurs de luminosité ou assurez-vous que vos paramètres TIFF correspondent à vos besoins.
 
 **Q : Comment la mise en cache améliore-t-elle les performances ?**
-: En stockant les données d’image en mémoire, les opérations répétées deviennent plus rapides et moins gourmandes en ressources.
+A : En stockant les données d’image en mémoire, les opérations répétées deviennent plus rapides et moins gourmandes en ressources.
 
 **Q : Y a-t-il une limite à la quantité de luminosité que je peux régler ?**
 R : Bien que techniquement réalisables, des ajustements extrêmes peuvent dégrader la qualité de l’image.

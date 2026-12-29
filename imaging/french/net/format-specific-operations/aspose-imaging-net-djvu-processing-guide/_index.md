@@ -178,7 +178,7 @@ Pour améliorer encore vos capacités :
 ## Section FAQ
 
 **Q : Vers quels formats puis-je exporter des images DjVu à l’aide d’Aspose.Imaging ?**
-: Outre les formats PNG et TIFF, vous pouvez exporter vers JPEG, BMP, GIF, etc. Consultez le [documentation](https://reference.aspose.com/imaging/net/) pour plus de détails.
+A : Outre les formats PNG et TIFF, vous pouvez exporter vers JPEG, BMP, GIF, etc. Consultez le [documentation](https://reference.aspose.com/imaging/net/) pour plus de détails.
 
 **Q : Comment gérer efficacement les fichiers DjVu volumineux ?**
 A : Envisagez de traiter les pages individuellement ou par petits lots pour gérer efficacement l’utilisation de la mémoire.

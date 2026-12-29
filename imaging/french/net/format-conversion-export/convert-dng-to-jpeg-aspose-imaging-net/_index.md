@@ -130,7 +130,7 @@ Prêt à améliorer vos flux de travail d'imagerie ? Essayez ces solutions et d
 R : Un négatif numérique (DNG) est un format d'image brut développé par Adobe. La conversion au format JPEG facilite le partage et la visualisation des images.
 
 **Q : Aspose.Imaging peut-il gérer de grands lots d’images ?**
-: Oui, avec une gestion appropriée des ressources, vous pouvez traiter efficacement un grand nombre d’images.
+R : Oui, avec une gestion appropriée des ressources, vous pouvez traiter efficacement un grand nombre d’images.
 
 **Q : Comment fonctionne l’essai gratuit d’Aspose.Imaging ?**
 R : L'essai gratuit offre un accès limité aux fonctionnalités. Pour bénéficier de toutes les fonctionnalités, pensez à acheter une licence ou à demander une licence temporaire.

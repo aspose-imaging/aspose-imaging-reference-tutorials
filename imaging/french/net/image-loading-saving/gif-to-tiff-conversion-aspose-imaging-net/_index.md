@@ -164,7 +164,7 @@ A : Traitez les images par lots et optimisez l’utilisation de la mémoire de 
 R : Bien qu’il existe un essai gratuit, une licence doit être achetée pour une utilisation commerciale à long terme.
 
 **Q : Quels sont les avantages de la conversion de GIF en TIFF ?**
-: Le format TIFF offre une qualité supérieure et prend en charge davantage de profondeurs de couleurs, idéal pour l'impression ou l'archivage professionnel.
+R : Le format TIFF offre une qualité supérieure et prend en charge davantage de profondeurs de couleurs, idéal pour l'impression ou l'archivage professionnel.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Imaging .NET](https://reference.aspose.com/imaging/net/)

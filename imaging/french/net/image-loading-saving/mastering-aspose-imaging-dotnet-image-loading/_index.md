@@ -139,7 +139,7 @@ A : Utiliser `dotnet add package Aspose.Imaging` via la CLI .NET pour une intég
 R : Oui, il est conçu pour traiter des images de différentes tailles avec des performances optimisées.
 
 **Q : Quels formats de fichiers Aspose.Imaging prend-il en charge ?**
-: Il prend en charge une large gamme de formats, notamment JPEG, PNG, TIFF, etc. Vérifiez le [documentation](https://reference.aspose.com/imaging/net/) pour plus de détails.
+A : Il prend en charge une large gamme de formats, notamment JPEG, PNG, TIFF, etc. Vérifiez le [documentation](https://reference.aspose.com/imaging/net/) pour plus de détails.
 
 **Q : L’utilisation d’Aspose.Imaging pour .NET entraîne-t-elle des coûts ?**
 R : Vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluer ses fonctionnalités avant de décider de l'acheter.

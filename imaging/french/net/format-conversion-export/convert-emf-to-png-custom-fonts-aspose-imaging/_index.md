@@ -175,7 +175,7 @@ Vous devriez désormais être bien équipé pour gérer les conversions EMF vers
 R : Il prend en charge .NET Framework 4.6+ et .NET Core 3.1+, garantissant la compatibilité avec la plupart des environnements de développement modernes.
 
 **Q : Puis-je utiliser cette bibliothèque dans un projet commercial ?**
-: Oui, Aspose propose différentes options de licence adaptées aux projets open source et commerciaux.
+R : Oui, Aspose propose différentes options de licence adaptées aux projets open source et commerciaux.
 
 **Q : Comment gérer efficacement les fichiers EMF volumineux ?**
 A : Utilisez le mécanisme de mise en cache pour optimiser les temps de chargement et gérer efficacement l’utilisation de la mémoire.

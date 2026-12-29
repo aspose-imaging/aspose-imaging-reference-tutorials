@@ -188,7 +188,7 @@ Prêt à l'essayer ? Implémentez la solution dans votre projet dès aujourd'hu
 ## Section FAQ
 
 **Q : À quoi sert un format de fichier DjVu ?**
-: DjVu est optimisé pour le stockage de documents numérisés, en particulier ceux avec des mises en page complexes comme du texte et des images.
+R : DjVu est optimisé pour le stockage de documents numérisés, en particulier ceux avec des mises en page complexes comme du texte et des images.
 
 **Q : Puis-je convertir toutes les pages d’un document DjVu en TIFF ?**
 R : Oui, en définissant le `IntRange` de 0 au nombre total de pages moins un.

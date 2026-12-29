@@ -139,7 +139,7 @@ Vous pouvez utiliser .NET Core, qui est multiplateforme, vous permettant d’ex�
 Oui, avec une mise en cache et une gestion de la mémoire appropriées, il gère efficacement les images volumineuses.
 
 **Q3: Existe-t-il une limite au nombre de transformations d’images que je peux effectuer ?**  
-: Il n’y a pas de limite définie ; cependant, les performances peuvent varier en fonction des ressources de votre système.
+Il n’y a pas de limite définie ; cependant, les performances peuvent varier en fonction des ressources de votre système.
 
 **Q4: Comment puis-je obtenir de l’aide si je rencontre des problèmes avec Aspose.Imaging ?**  
 Vous pouvez les contacter via leur forum d'assistance officiel pour obtenir de l'aide.

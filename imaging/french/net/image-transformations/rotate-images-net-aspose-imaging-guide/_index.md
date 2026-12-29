@@ -128,7 +128,7 @@ Les prochaines étapes pourraient inclure l’exploration d’autres fonctionnal
 ## Section FAQ
 
 **Q : Puis-je faire pivoter les images selon n’importe quel angle ?**
-: Oui, vous pouvez spécifier n’importe quelle valeur à virgule flottante comme angle de rotation.
+R : Oui, vous pouvez spécifier n’importe quelle valeur à virgule flottante comme angle de rotation.
 
 **Q : Que se passe-t-il si l’image pivotée dépasse les limites d’origine ?**
 R : Vous pouvez définir une couleur d’arrière-plan (par exemple, rouge) qui remplit ces nouvelles zones.

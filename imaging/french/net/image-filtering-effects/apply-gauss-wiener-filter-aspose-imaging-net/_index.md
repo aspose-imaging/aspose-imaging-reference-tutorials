@@ -139,7 +139,7 @@ R : Oui, vous pouvez enchaîner plusieurs applications de filtrage à l'aide des
 A : Assurez-vous que votre fichier d’entrée est dans un format pris en charge et correctement chargé avant de le diffuser vers `RasterImage`.
 
 **Q : Comment gérer efficacement les fichiers image volumineux ?**
-: Utilisez des techniques de streaming et supprimez les objets dès qu'ils ne sont plus nécessaires pour libérer de la mémoire.
+R : Utilisez des techniques de streaming et supprimez les objets dès qu'ils ne sont plus nécessaires pour libérer de la mémoire.
 
 **Q : Où puis-je trouver d’autres exemples de filtres Aspose.Imaging ?**
 A : Le [Documentation Aspose](https://reference.aspose.com/imaging/net/) fournit de nombreux exemples et guides.

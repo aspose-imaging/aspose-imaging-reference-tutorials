@@ -162,7 +162,7 @@ R : Assurez-vous que votre système dispose de suffisamment de mémoire et envis
 R : Aspose.Imaging prend en charge de nombreux formats, notamment JPEG, PNG, GIF, BMP, etc. Consultez la documentation pour la liste complète.
 
 **Q : Est-il possible d’ajuster la durée des images dans les APNG ?**
-: Oui, vous pouvez définir des durées d'image personnalisées à l'aide de `ApngOptions`.
+R : Oui, vous pouvez définir des durées d'image personnalisées à l'aide de `ApngOptions`.
 
 **Q : Comment résoudre les problèmes avec Aspose.Imaging ?**
 A : Consultez le forum d'assistance [ici](https://forum.aspose.com/c/imaging/14) pour obtenir de l'aide.

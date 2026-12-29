@@ -170,7 +170,7 @@ R : Envisagez de traiter les images en morceaux plus petits ou d’optimiser l�
 R : Oui, vous pouvez parcourir les répertoires pour traiter efficacement plusieurs fichiers TIFF dans une opération par lots.
 
 **Q : Quels autres formats d’image Aspose.Imaging prend-il en charge ?**
-: Il prend en charge divers formats, notamment JPEG, PNG, BMP, etc. Vérifiez le [documentation](https://reference.aspose.com/imaging/net/) pour plus de détails.
+R : Il prend en charge divers formats, notamment JPEG, PNG, BMP, etc. Vérifiez le [documentation](https://reference.aspose.com/imaging/net/) pour plus de détails.
 
 **Q : L’utilisation d’Aspose.Imaging entraîne-t-elle des frais ?**
 R : Bien qu'un essai gratuit soit disponible, l'utilisation continue au-delà de la période d'essai nécessite l'achat d'une licence ou un abonnement.

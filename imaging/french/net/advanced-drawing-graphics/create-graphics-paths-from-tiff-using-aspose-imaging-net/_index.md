@@ -157,7 +157,7 @@ A: A `GraphicsPath` L'objet représente une série de lignes ou de courbes conne
 A : Optimisez votre code en traitant les chemins de manière incrémentielle et assurez-vous d’une élimination appropriée des ressources pour gérer efficacement l’utilisation de la mémoire.
 
 **Q : Aspose.Imaging peut-il être intégré aux applications .NET existantes ?**
-: Oui, il est conçu pour une intégration transparente avec n’importe quelle application .NET nécessitant des capacités de traitement d’image avancées.
+A: Oui, il est conçu pour une intégration transparente avec n’importe quelle application .NET nécessitant des capacités de traitement d’image avancées.
 
 **Q : Quelle assistance est disponible si je rencontre des problèmes ?**
 A : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/imaging/14) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
