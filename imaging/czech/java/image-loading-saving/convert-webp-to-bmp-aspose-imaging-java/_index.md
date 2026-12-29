@@ -14,7 +14,7 @@ Máte potíže s převodem obrázků WebP do formátu BMP pomocí Javy? Vzhledem
 
 ### Co se naučíte
 
-- **Primární klíčové slovo:** Jak převést obrázky WebP do formátu BMP.
+- Jak převést obrázky WebP do formátu BMP.
 - Jak nastavit a používat knihovnu Aspose.Imaging v projektu Java.
 - Podrobná implementace načítání a ukládání obrázků pomocí Aspose.Imaging pro Javu.
 - Praktické aplikace konverze obrazu v reálných situacích.

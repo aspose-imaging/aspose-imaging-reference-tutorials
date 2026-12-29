@@ -21,7 +21,7 @@ Are you struggling to convert WebP images to BMP format using Java? With the ris
 
 ### What You'll Learn
 
-- **Primary Keyword:** How to convert WebP images to BMP format.
+- How to convert WebP images to BMP format.
 - How to set up and use the Aspose.Imaging library in a Java project.
 - Step-by-step implementation of loading and saving images using Aspose.Imaging for Java.
 - Practical applications of image conversion in real-world scenarios.

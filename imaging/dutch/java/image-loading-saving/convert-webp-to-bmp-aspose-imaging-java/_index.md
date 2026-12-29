@@ -14,7 +14,7 @@ Heb je moeite met het converteren van WebP-afbeeldingen naar BMP-formaat met beh
 
 ### Wat je zult leren
 
-- **Primair trefwoord:** Hoe u WebP-afbeeldingen naar BMP-formaat converteert.
+- Hoe u WebP-afbeeldingen naar BMP-formaat converteert.
 - Hoe u de Aspose.Imaging-bibliotheek in een Java-project instelt en gebruikt.
 - Stapsgewijze implementatie van het laden en opslaan van afbeeldingen met Aspose.Imaging voor Java.
 - Praktische toepassingen van beeldconversie in realistische scenario's.

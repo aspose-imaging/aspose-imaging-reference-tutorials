@@ -198,8 +198,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 
 ## 结论
 本教程提供了使用 Aspose.Imaging for .NET 创建和处理 WMF 图形的全面指南。掌握这些技能后，您可以通过整合矢量图像、形状、文本等来增强应用程序的视觉功能。如需进一步了解，请参阅 [Aspose.Imaging 文档](https://docs。aspose.com/imaging/net/).
-
-## 关键词推荐
-- “WMF 图形”
-- “Aspose.Imaging for .NET”
-- “基于矢量的图像”

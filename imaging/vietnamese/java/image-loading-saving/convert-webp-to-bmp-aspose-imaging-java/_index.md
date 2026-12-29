@@ -14,7 +14,7 @@ Bạn có đang gặp khó khăn khi chuyển đổi hình ảnh WebP sang đị
 
 ### Những gì bạn sẽ học được
 
-- **Từ khóa chính:** Cách chuyển đổi hình ảnh WebP sang định dạng BMP.
+- Cách chuyển đổi hình ảnh WebP sang định dạng BMP.
 - Cách thiết lập và sử dụng thư viện Aspose.Imaging trong dự án Java.
 - Hướng dẫn từng bước thực hiện tải và lưu hình ảnh bằng Aspose.Imaging cho Java.
 - Ứng dụng thực tế của chuyển đổi hình ảnh trong các tình huống thực tế.

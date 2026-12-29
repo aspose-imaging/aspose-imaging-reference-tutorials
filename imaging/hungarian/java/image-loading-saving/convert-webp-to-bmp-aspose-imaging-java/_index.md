@@ -14,7 +14,7 @@ Nehezen tud WebP képeket BMP formátumba konvertálni Java használatával? Miv
 
 ### Amit tanulni fogsz
 
-- **Elsődleges kulcsszó:** Hogyan lehet WebP képeket BMP formátumba konvertálni?
+- Hogyan lehet WebP képeket BMP formátumba konvertálni?
 - Az Aspose.Imaging könyvtár beállítása és használata egy Java projektben.
 - Képek betöltésének és mentésének lépésről lépésre történő megvalósítása Aspose.Imaging for Java használatával.
 - A képkonverzió gyakorlati alkalmazásai valós helyzetekben.

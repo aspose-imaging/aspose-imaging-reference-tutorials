@@ -198,8 +198,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 
 ## Wniosek
 Ten samouczek zawiera kompleksowy przewodnik po tworzeniu i manipulowaniu grafiką WMF przy użyciu Aspose.Imaging dla .NET. Dzięki tym umiejętnościom możesz zwiększyć możliwości wizualne swojej aplikacji, włączając obrazy wektorowe, kształty, tekst i inne. Aby uzyskać więcej informacji, zapoznaj się z [Dokumentacja Aspose.Imaging](https://docs.aspose.com/imaging/net/).
-
-## Rekomendacje słów kluczowych
-- „Grafika WMF”
-- „Aspose.Imaging dla .NET”
-- „Obrazy wektorowe”

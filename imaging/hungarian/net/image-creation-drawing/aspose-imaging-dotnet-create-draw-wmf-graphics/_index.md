@@ -198,8 +198,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 
 ## Következtetés
 Ez az oktatóanyag átfogó útmutatást nyújtott a WMF grafikák Aspose.Imaging for .NET használatával történő létrehozásához és kezeléséhez. Ezekkel a készségekkel vektoralapú képek, alakzatok, szöveg és egyebek beépítésével bővítheti alkalmazása vizuális képességeit. További információkért lásd a következőt: [Aspose.Imaging dokumentáció](https://docs.aspose.com/imaging/net/).
-
-## Kulcsszóajánlások
-- "WMF grafika"
-- „Aspose.Imaging .NET-hez”
-- "Vektor alapú képek"

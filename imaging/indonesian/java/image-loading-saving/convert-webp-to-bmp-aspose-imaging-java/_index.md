@@ -14,7 +14,7 @@ Apakah Anda kesulitan mengonversi gambar WebP ke format BMP menggunakan Java? De
 
 ### Apa yang Akan Anda Pelajari
 
-- **Kata Kunci Utama:** Cara mengonversi gambar WebP ke format BMP.
+- Cara mengonversi gambar WebP ke format BMP.
 - Cara mengatur dan menggunakan pustaka Aspose.Imaging dalam proyek Java.
 - Implementasi langkah demi langkah untuk memuat dan menyimpan gambar menggunakan Aspose.Imaging untuk Java.
 - Aplikasi praktis konversi gambar dalam skenario dunia nyata.

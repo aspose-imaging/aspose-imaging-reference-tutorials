@@ -198,8 +198,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 
 ## خاتمة
 يقدم هذا البرنامج التعليمي دليلاً شاملاً لإنشاء رسومات WMF ومعالجتها باستخدام Aspose.Imaging لـ .NET. باستخدام هذه المهارات، يمكنك تحسين القدرات البصرية لتطبيقك من خلال دمج الصور والأشكال والنصوص المتجهة وغيرها. لمزيد من الاستكشاف، راجع [توثيق Aspose.Imaging](https://docs.aspose.com/imaging/net/).
-
-## توصيات الكلمات الرئيسية
-- "رسومات WMF"
-- "Aspose.Imaging لـ .NET"
-- "صور متجهة"

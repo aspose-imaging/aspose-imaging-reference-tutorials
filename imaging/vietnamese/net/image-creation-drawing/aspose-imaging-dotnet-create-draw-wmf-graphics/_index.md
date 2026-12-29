@@ -198,8 +198,3 @@ graphics.DrawString("Sample Text", font, Brushes.Black, new PointF(10, 10));
 
 ## Phần kết luận
 Hướng dẫn này cung cấp hướng dẫn toàn diện về cách tạo và thao tác đồ họa WMF bằng Aspose.Imaging cho .NET. Với các kỹ năng này, bạn có thể nâng cao khả năng trực quan của ứng dụng bằng cách kết hợp hình ảnh, hình dạng, văn bản dựa trên vector, v.v. Để khám phá thêm, hãy tham khảo [Tài liệu Aspose.Imaging](https://docs.aspose.com/imaging/net/).
-
-## Khuyến nghị từ khóa
-- "Đồ họa WMF"
-- "Aspose.Imaging cho .NET"
-- "Hình ảnh dựa trên Vector"

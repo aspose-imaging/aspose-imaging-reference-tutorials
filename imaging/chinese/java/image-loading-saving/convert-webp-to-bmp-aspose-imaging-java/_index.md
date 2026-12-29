@@ -14,7 +14,7 @@
 
 ### 您将学到什么
 
-- **主要关键字：** 如何将 WebP 图像转换为 BMP 格式。
+- 如何将 WebP 图像转换为 BMP 格式。
 - 如何在 Java 项目中设置和使用 Aspose.Imaging 库。
 - 使用 Aspose.Imaging for Java 逐步实现图像的加载和保存。
 - 图像转换在现实场景中的实际应用。

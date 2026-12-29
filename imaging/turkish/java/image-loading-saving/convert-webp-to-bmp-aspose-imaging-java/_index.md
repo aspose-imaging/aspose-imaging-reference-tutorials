@@ -14,7 +14,7 @@ Java kullanarak WebP görüntülerini BMP formatına dönüştürmekte zorlanıy
 
 ### Ne Öğreneceksiniz
 
-- **Birincil Anahtar Kelime:** WebP görüntüleri BMP formatına nasıl dönüştürülür.
+- WebP görüntüleri BMP formatına nasıl dönüştürülür.
 - Bir Java projesinde Aspose.Imaging kütüphanesi nasıl kurulur ve kullanılır.
 - Java için Aspose.Imaging kullanarak görsellerin yüklenmesi ve kaydedilmesinin adım adım uygulanması.
 - Gerçek dünya senaryolarında görüntü dönüşümünün pratik uygulamaları.
