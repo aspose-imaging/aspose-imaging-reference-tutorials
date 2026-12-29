@@ -11,16 +11,6 @@ url: /zh/net/animation-multi-frame-images/create-multi-frame-tiff-images-aspose-
 weight: 1
 ---
 
- not needed.
-
-We'll produce Chinese translation.
-
-Be careful not to translate URLs: https://purchase.aspose.com/temporary-license/ etc.
-
-Also not translate code block placeholders.
-
-Let's write.
-
 # 如何使用 Aspose.Imaging for .NET 将 JPEG 转换为 TIFF 并创建多帧 TIFF 图像
 
 ## 介绍
