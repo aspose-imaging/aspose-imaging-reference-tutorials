@@ -84,7 +84,7 @@ weight: 1
 
 在深入代码之前，让我们确保您的开发环境已准备就绪。
 
-## 常见问题快速解答
+## 快速答案
 - **aspose imaging java 能预览 EPS 文件吗？** 是的 – 使用 `EpsImage.getPreviewImage(EpsPreviewFormat.TIFF)` 获取 TIFF 流。  
 - **是否有内置的安全删除方法？** 将 `File.delete()` 与 `File.deleteOnExit()` 结合使用，以实现双层保证。  
 - **推荐使用哪种构建工具？** Maven 是最常用的，但 Gradle 同样适用。  

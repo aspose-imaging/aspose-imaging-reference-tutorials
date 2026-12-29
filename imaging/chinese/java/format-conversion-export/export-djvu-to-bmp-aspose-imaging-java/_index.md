@@ -50,7 +50,7 @@ weight: 1
 - 导出多页 DjVu 文档的指定页面。  
 - 内存管理和性能的最佳实践技巧。
 
-## 常见问题快速解答
+## 快速答案
 - **我可以使用 Maven 来添加依赖吗？** 是的 – 将 `aspose-imaging` 架构添加到你的 `pom.xml`。  
 - **哪个类用于加载 DjVu 文件？** `Image.load()` 可读取任何受支持的格式，包括 DjVu。  
 - **如何设置 BMP 质量？** 使用 `BmpOptions.setBitsPerPixel(32)` 获取真彩色输出。  

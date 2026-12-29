@@ -83,7 +83,7 @@ weight: 1
 
 在开始之前，请确保您熟悉 Java 基础，并且已安装 Maven 或 Gradle 用于依赖管理。让我们开始吧！
 
-## 常见问题快速解答
+## 快速答案
 - **如何将 Aspose.Imaging 添加到 Gradle 项目中？** 在 `build.gradle` 文件中添加 `aspose-imaging` 依赖。  
 - **哪个方法执行转换？** 在使用 `EmfRasterizationOptions` 光栅化后，使用 `Image.save(outputPath, ImageFormat)`。  
 - **我可以直接将 EMF 转换为 BMP 吗？** 可以——配置 `BmpOptions` 并调用 `save`。  
