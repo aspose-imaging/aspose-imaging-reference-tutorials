@@ -141,25 +141,20 @@ Próbáld meg még ma megvalósítani a megoldást a projektedben!
 
 ## GYIK szekció
 
-**1. kérdés: Betölthetek képeket URL-ből az Aspose.Imaging használatával?**
+**Betölthetek képeket URL-ből az Aspose.Imaging használatával?**  
+Igen, be tudja tölteni. Töltsön be egy képet URL megadásával. `Image.load()` fájlútvonal helyett.
 
-V1: Igen, be tudja tölteni. Töltsön be egy képet URL megadásával. `Image.load()` fájlútvonal helyett.
+**Hogyan kezelhetem a nem támogatott képformátumokat?**  
+Győződjön meg arról, hogy a rendszerén telepítve vannak a szükséges kodekek, vagy előzetesen konvertálja a képeket.
 
-**2. kérdés: Hogyan kezelhetem a nem támogatott képformátumokat?**
-
-A2: Győződjön meg arról, hogy a rendszerén telepítve vannak a szükséges kodekek, vagy előzetesen konvertálja a képeket.
-
-**3. kérdés: Milyen gyakori problémák merülnek fel a képek betöltésekor?**
-
+**Milyen gyakori problémák merülnek fel a képek betöltésekor?**  
 3. válasz: Gyakori problémák lehetnek a helytelen elérési utak és a kevés memória. Ellenőrizze a beállításokat ezek után.
 
-**4. kérdés: Az Aspose.Imaging képes kötegelt képfeldolgozásra?**
-
+**Az Aspose.Imaging képes kötegelt képfeldolgozásra?**  
 4. válasz: Igen, több képet is feldolgozhat egy ciklusban az itt ismertetett technikákkal.
 
-**K5: Hogyan méretezhetek át egy képet megjelenítés előtt?**
-
-A5: Használat `image.resize(width, height)` hogy szükség szerint módosítsa a méreteket.
+**Hogyan méretezhetek át egy képet megjelenítés előtt?**  
+Használat `image.resize(width, height)` hogy szükség szerint módosítsa a méreteket.
 
 ## Erőforrás
 

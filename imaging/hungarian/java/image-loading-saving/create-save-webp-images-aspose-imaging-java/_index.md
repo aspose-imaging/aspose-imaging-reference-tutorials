@@ -154,24 +154,19 @@ Készen állsz a továbblépésre? Alkalmazd ezeket a technikákat, és nézd me
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan biztosíthatom a kompatibilitást a régebbi, WebP-t nem támogató böngészőkkel?**
+**Hogyan biztosíthatom a kompatibilitást a régebbi, WebP-t nem támogató böngészőkkel?**  
+WebP-t nem támogató böngészőkhöz való tartalomszolgáltatás esetén JPEG vagy PNG formátumú tartalék képeket használjon.
 
-V1: WebP-t nem támogató böngészőkhöz való tartalomszolgáltatás esetén JPEG vagy PNG formátumú tartalék képeket használjon.
+**Az Aspose.Imaging képes a képek kötegelt feldolgozására?**  
+Igen, a könyvtárakon keresztüli iterációval és ugyanazon konverziós logika alkalmazásával hatékonyan feldolgozhat több fájlt egyszerre.
 
-**2. kérdés: Az Aspose.Imaging képes a képek kötegelt feldolgozására?**
-
-A2: Igen, a könyvtárakon keresztüli iterációval és ugyanazon konverziós logika alkalmazásával hatékonyan feldolgozhat több fájlt egyszerre.
-
-**3. kérdés: Milyen gyakori problémák merülnek fel az Aspose.Imaging Java-hoz való beállításakor?**
-
+**Milyen gyakori problémák merülnek fel az Aspose.Imaging Java-hoz való beállításakor?**  
 3. válasz: Gyakori problémák lehetnek a helytelen Maven/Gradle konfigurációk vagy a hiányzó licencbeállítások. Mindig ellenőrizze a projekt függőségi beállításait, és győződjön meg arról, hogy a licencek megfelelően vannak alkalmazva.
 
-**4. kérdés: Hogyan javítja a WebP a weboldal teljesítményét?**
+**Hogyan javítja a WebP a weboldal teljesítményét?**  
+A WebP képek általában kisebbek, mint a JPEG vagy PNG képek, ami gyorsabb betöltési időt és alacsonyabb sávszélesség-használatot eredményez a minőség feláldozása nélkül.
 
-A4: A WebP képek általában kisebbek, mint a JPEG vagy PNG képek, ami gyorsabb betöltési időt és alacsonyabb sávszélesség-használatot eredményez a minőség feláldozása nélkül.
-
-**5. kérdés: Vannak-e korlátozások az Aspose.Imaging Java-ban történő WebP-vel történő használatakor?**
-
+**Vannak-e korlátozások az Aspose.Imaging Java-ban történő WebP-vel történő használatakor?**  
 5. válasz: Bár kiválóan alkalmasak, egyes speciális funkciókhoz kereskedelmi licenc szükséges. Ezenkívül győződjön meg arról, hogy a fejlesztői környezet megfelel az optimális teljesítményhez szükséges követelményeknek.
 
 ## Erőforrás

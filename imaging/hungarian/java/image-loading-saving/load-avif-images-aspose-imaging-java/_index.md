@@ -169,19 +169,19 @@ Készen állsz, hogy Java projektjeidet a következő szintre emeld? Csapj bele,
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket egy AVIF kép Aspose.Imaging általi betöltésekor?**  
+**Hogyan kezeljem a kivételeket egy AVIF kép Aspose.Imaging általi betöltésekor?**  
 Használj try-catch blokkokat a `Image.load()` módszer a fájlolvasás során előforduló hibák rögzítésére és kezelésére.
 
-**2. kérdés: Az Aspose.Imaging az AVIF-en kívül más képformátumokat is fel tud dolgozni?**  
+**Az Aspose.Imaging az AVIF-en kívül más képformátumokat is fel tud dolgozni?**  
 Igen, az Aspose.Imaging számos formátumot támogat, beleértve a JPEG, PNG, TIFF és egyebeket. Az egyes formátumok részleteiről lásd a dokumentációt.
 
-**3. kérdés: Van támogatás a képek kötegelt feldolgozásához az Aspose.Imaging segítségével?**  
+**Van támogatás a képek kötegelt feldolgozásához az Aspose.Imaging segítségével?**  
 Abszolút! Több képet is feldolgozhatsz egy ciklusban, ugyanazt a logikát alkalmazva minden fájlra külön-külön.
 
-**4. kérdés: Hogyan biztosíthatom az alkalmazásom optimalizálását az Aspose.Imaging használatakor?**  
+**Hogyan biztosíthatom az alkalmazásom optimalizálását az Aspose.Imaging használatakor?**  
 Figyeld a memóriahasználatot és optimalizáld a kódodat pufferelt adatfolyamok használatával és az erőforrások hatékony kezelésével a try-with-resources utasításokon belül.
 
-**5. kérdés: Hol találok további példákat az Aspose.Imaging Java-ban való használatára?**  
+**Hol találok további példákat az Aspose.Imaging Java-ban való használatára?**  
 A [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/java/) számos példát és használati esetet kínál, amelyek segítenek a különféle képfeldolgozási feladatok elkezdésében.
 
 ## Erőforrás

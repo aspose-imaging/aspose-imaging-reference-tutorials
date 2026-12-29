@@ -135,20 +135,20 @@ További felfedezéshez érdemes mélyebben belemerülni az Aspose.Imaging dokum
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Imaging Java-ban való használatának fő előnye?**
-A1: Az Aspose.Imaging leegyszerűsíti az összetett képfeldolgozási feladatokat, így azok könnyen hozzáférhetőek és hatékonnyá válnak.
+**Mi az Aspose.Imaging Java-ban való használatának fő előnye?**  
+A: Az Aspose.Imaging leegyszerűsíti az összetett képfeldolgozási feladatokat, így azok könnyen hozzáférhetőek és hatékonnyá válnak.
 
-**2. kérdés: Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
-A2: Igen, licenc megvásárlása után telepítheti az Aspose.Imaging szoftvert kereskedelmi alkalmazásokban.
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+A: Igen, licenc megvásárlása után telepítheti az Aspose.Imaging szoftvert kereskedelmi alkalmazásokban.
 
-**3. kérdés: Hogyan kezeljem a képbetöltés során fellépő hibákat?**
-A3: Implementáljon try-catch blokkokat a kivételek kezelésére, mint például `IOException` fájlok elérésekor.
+**Hogyan kezeljem a képbetöltés során fellépő hibákat?**  
+A: Implementáljon try-catch blokkokat a kivételek kezelésére, mint például `IOException` fájlok elérésekor.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a képek binarizálásával kapcsolatban?**
-A4: Biztosítsa a megfelelő küszöbértékeket; a helytelen beállítások gyenge kontrasztot eredményezhetnek a kimeneten.
+**Milyen gyakori problémák merülnek fel a képek binarizálásával kapcsolatban?**  
+A: Biztosítsa a megfelelő küszöbértékeket; a helytelen beállítások gyenge kontrasztot eredményezhetnek a kimeneten.
 
-**5. kérdés: Hogyan optimalizálhatom a teljesítményt nagyméretű képfájlok esetén?**
-A5: Képek szekvenciális feldolgozása és a memória hatékony kezelése az objektumok szükségtelen lezárásával.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű képfájlok esetén?**  
+A: Képek szekvenciális feldolgozása és a memória hatékony kezelése az objektumok szükségtelen lezárásával.
 
 ## Erőforrás
 

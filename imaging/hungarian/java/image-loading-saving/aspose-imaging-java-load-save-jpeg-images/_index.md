@@ -149,20 +149,20 @@ Készen állsz a belevágásra? Kísérletezz az Aspose.Imaginggel még ma, és 
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Imaging-et licenc nélkül?**
-V: Igen, de az értékelés során korlátozásokba ütközhet. Fontolja meg egy ideiglenes vagy állandó licenc beszerzését a teljes hozzáférés érdekében.
+**Használhatom az Aspose.Imaging-et licenc nélkül?**  
+Igen, de az értékelés során korlátozásokba ütközhet. Fontolja meg egy ideiglenes vagy állandó licenc beszerzését a teljes hozzáférés érdekében.
 
-**2. kérdés: Hogyan kezelhetem a nagy képeket az Aspose.Imaging segítségével?**
-A: Használjon memóriakezelési gyakorlatokat, és a szivárgások megelőzése érdekében azonnal semmisítse meg az erőforrásokat.
+**Hogyan kezelhetem a nagy képeket az Aspose.Imaging segítségével?**  
+Használjon memóriakezelési gyakorlatokat, és a szivárgások megelőzése érdekében azonnal semmisítse meg az erőforrásokat.
 
-**3. kérdés: Lehetséges több kép kötegelt feldolgozása?**
-V: Természetesen végigmehetsz a könyvtárakon, és minden képre alkalmazhatod ugyanazokat a feldolgozási lépéseket.
+**Lehetséges több kép kötegelt feldolgozása?**  
+Természetesen végigmehetsz a könyvtárakon, és minden képre alkalmazhatod ugyanazokat a feldolgozási lépéseket.
 
-**4. kérdés: Melyek az Aspose.Imaginggel kapcsolatos gyakori hibaelhárítási tippek?**
-A: Győződjön meg a helyes fájlelérési utakat, kezelje megfelelően a kivételeket, és ellenőrizze a könyvtár kompatibilitását a Java verziójával.
+**Melyek az Aspose.Imaginggel kapcsolatos gyakori hibaelhárítási tippek?**  
+Győződjön meg a helyes fájlelérési utakat, kezelje megfelelően a kivételeket, és ellenőrizze a könyvtár kompatibilitását a Java verziójával.
 
-**5. kérdés: Hogyan biztosíthatom, hogy az alkalmazásom teljesítménye optimális maradjon az Aspose.Imaging használatakor?**
-A: Figyelemmel kell kísérni az erőforrás-felhasználást, optimalizálni kell a képfeldolgozási logikát, és ahol lehetséges, hatékony adatstruktúrákat kell használni.
+**Hogyan biztosíthatom, hogy az alkalmazásom teljesítménye optimális maradjon az Aspose.Imaging használatakor?**  
+Figyelemmel kell kísérni az erőforrás-felhasználást, optimalizálni kell a képfeldolgozási logikát, és ahol lehetséges, hatékony adatstruktúrákat kell használni.
 
 ## Erőforrás
 

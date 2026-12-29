@@ -125,16 +125,16 @@ Fedezze fel az Aspose.Imaging további funkcióit, például a képtranszformác
 
 ## GYIK szekció
 
-**1. kérdés: Mi a legjobb módja a nagy DICOM fájlok kezelésének?**  
+**Mi a legjobb módja a nagy DICOM fájlok kezelésének?**  
 Használjon hatékony memóriakezelési technikákat, és szükség esetén fontolja meg a képek darabokban történő feldolgozását.
 
-**2. kérdés: Konvertálhatok egyszerre több DICOM oldalt?**  
+**Konvertálhatok egyszerre több DICOM oldalt?**  
 Igen, az Aspose.Imaging támogatja a több képkockás DICOM fájlokat. Képkockákon keresztül haladhat, és mentheti őket egyenként vagy egy nagyobb képkészlet részeként.
 
-**3. kérdés: Mit tegyek, ha a konvertálás sikertelen?**  
+**Mit tegyek, ha a konvertálás sikertelen?**  
 Ellenőrizze a fájlok betöltése és mentése során fellépő hibákat. Győződjön meg arról, hogy a DICOM fájlok elérhetők és nem sérültek.
 
-**4. kérdés: Hogyan optimalizálhatom tovább a PNG kimeneti minőségét?**  
+**Hogyan optimalizálhatom tovább a PNG kimeneti minőségét?**  
 Beállítás `PngOptions` beállításokat, például a színmélységet, a tömörítési szintet és a felbontást az igényeidnek megfelelően.
 
 **Lehetséges ez a konverzió integrálni egy webes alkalmazásba?**  

@@ -151,20 +151,20 @@ Fontolja meg az Aspose.Imaging által kínált további funkciók felfedezését
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Imaging for Java-t egy kereskedelmi projektben?**
-V1: Igen, de be kell szereznie a megfelelő engedélyt.
+**Használhatom az Aspose.Imaging for Java-t egy kereskedelmi projektben?**  
+Igen, de be kell szereznie a megfelelő engedélyt.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagy képfájlokat az Aspose.Imaging segítségével?**
-A2: Pufferelt adatfolyamok használata és a memóriakezelési gyakorlatok optimalizálása.
+**Hogyan kezelhetem hatékonyan a nagy képfájlokat az Aspose.Imaging segítségével?**  
+Pufferelt adatfolyamok használata és a memóriakezelési gyakorlatok optimalizálása.
 
-**3. kérdés: Mi a teendő, ha a JPEG fájlom nem tartalmaz EXIF adatokat?**
-A3: A könyvtár az ilyen eseteket szabályosan kezeli, ha a hiányzó adatmezők esetén null értéket ad vissza.
+**Mi a teendő, ha a JPEG fájlom nem tartalmaz EXIF adatokat?**  
+A könyvtár az ilyen eseteket szabályosan kezeli, ha a hiányzó adatmezők esetén null értéket ad vissza.
 
-**4. kérdés: Vannak-e korlátozások az Aspose.Imaging ingyenes próbaverziójára vonatkozóan?**
+**Vannak-e korlátozások az Aspose.Imaging ingyenes próbaverziójára vonatkozóan?**  
 4. válasz: A próbaverziónak lehetnek használati korlátozásai, például vízjel vagy feldolgozási korlátok.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Imaging használatával?**
-A5: Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/imaging/14) a közösségi és hivatalos támogatásért.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Imaging használatával?**  
+Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/imaging/14) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 

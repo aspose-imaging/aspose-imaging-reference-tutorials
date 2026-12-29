@@ -131,20 +131,20 @@ Most már megtanultad, hogyan tölthetsz be és menthetsz hatékonyan TIFF képe
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.Imaging-et?**
+**Ingyenesen használhatom az Aspose.Imaging-et?**  
 1. válasz: Ingyenes próbaverzióval kezdheti. Szélesebb körű használathoz licencet kell vásárolnia, vagy ideiglenes licencet kell igényelnie.
 
-**2. kérdés: Az Aspose.Imaging támogat más képformátumokat is a TIFF-en kívül?**
-A2: Igen, számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+**Az Aspose.Imaging támogat más képformátumokat is a TIFF-en kívül?**  
+Igen, számos formátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
 
-**3. kérdés: Hogyan javíthatom az alkalmazásom teljesítményét az Aspose.Imaging használatával?**
+**Hogyan javíthatom az alkalmazásom teljesítményét az Aspose.Imaging használatával?**  
 3. válasz: Optimalizálja a memóriakezelést és finomhangolja a konfigurációs beállításokat a Teljesítményszempontok című részben leírtak szerint.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel TIFF képekkel való munka során?**
+**Milyen gyakori problémák merülnek fel TIFF képekkel való munka során?**  
 4. válasz: Gyakori problémák lehetnek a helytelen fájlelérési utak, a nem megfelelő konfigurációs beállítások és a nem támogatott képformátumok. Mindig győződjön meg arról, hogy az elérési utak helyesek, és a konfigurációk megfelelnek az Ön igényeinek.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Imagingről?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és a [Fórumok](https://forum.aspose.com/c/imaging/14) közösségi támogatásért.
+**Hol találok további forrásokat az Aspose.Imagingről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/net/) átfogó útmutatókért és a [Fórumok](https://forum.aspose.com/c/imaging/14) közösségi támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

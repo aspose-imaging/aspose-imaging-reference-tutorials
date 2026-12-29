@@ -149,20 +149,20 @@ Próbálja ki ezt a megoldást a következő projektjében, és tapasztalja meg 
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a CMX fájlformátum?**
-A: A CMX egy elsősorban grafikai tervezéshez használt képformátum, amely vektoros és bitképes adatok támogatásáról ismert.
+**Mi az a CMX fájlformátum?**  
+A CMX egy elsősorban grafikai tervezéshez használt képformátum, amely vektoros és bitképes adatok támogatásáról ismert.
 
-**2. kérdés: Konvertálhatok egyszerre több CMX fájlt?**
-V: Igen, a CMX fájlok könyvtárának iteratív bejárásával, és az átalakítási folyamat mindegyikre sorban történő alkalmazásával.
+**Konvertálhatok egyszerre több CMX fájlt?**  
+Igen, a CMX fájlok könyvtárának iteratív bejárásával, és az átalakítási folyamat mindegyikre sorban történő alkalmazásával.
 
-**3. kérdés: Hogyan kezelhetem a nagy képfájlokat anélkül, hogy elfogyna a memória?**
-V: Fontolja meg a képek kisebb részekre bontását, vagy az Aspose.Imaging által biztosított streamelési technikák használatát.
+**Hogyan kezelhetem a nagy képfájlokat anélkül, hogy elfogyna a memória?**  
+Fontolja meg a képek kisebb részekre bontását, vagy az Aspose.Imaging által biztosított streamelési technikák használatát.
 
-**4. kérdés: Az Aspose.Imaging for .NET kompatibilis a .NET-keretrendszer összes verziójával?**
-V: A legújabb verziókkal kompatibilis, de a konkrét verziókövetelményekkel kapcsolatban mindig ellenőrizd a hivatalos dokumentációt.
+**Az Aspose.Imaging for .NET kompatibilis a .NET-keretrendszer összes verziójával?**  
+A legújabb verziókkal kompatibilis, de a konkrét verziókövetelményekkel kapcsolatban mindig ellenőrizd a hivatalos dokumentációt.
 
-**5. kérdés: Mit tegyek, ha a konvertált PDF nem a várt módon néz ki?**
-A: Tekintse át a raszterezési és simítási beállításokat a `PdfOptions` konfiguráció. Ezek módosítása jelentősen befolyásolhatja a kimeneti minőséget.
+**Mit tegyek, ha a konvertált PDF nem a várt módon néz ki?**  
+Tekintse át a raszterezési és simítási beállításokat a `PdfOptions` konfiguráció. Ezek módosítása jelentősen befolyásolhatja a kimeneti minőséget.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

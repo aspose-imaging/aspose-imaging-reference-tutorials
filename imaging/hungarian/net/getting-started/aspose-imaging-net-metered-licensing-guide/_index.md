@@ -145,20 +145,21 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan valósítható meg a mért li
 Javasoljuk, hogy próbálja ki ezt a megoldást a projektjeiben. Ha kérdése van, vagy segítségre van szüksége, forduljon hozzánk bizalommal a következő címen: [Aspose közösségi fórum](https://forum.aspose.com/c/imaging/14).
 
 ## GYIK szekció
-**1. kérdés: Mi a mért licencelés?**
-A1: A mért licencelés az adatfogyasztás mérésével követi nyomon az API-használatot, lehetővé téve a tényleges használaton alapuló pontos ellenőrzést és számlázást.
 
-**2. kérdés: Hogyan szerezhetem meg az Aspose.Imaging kulcsokat a mért licenceléshez?**
+**Mi a mért licencelés?**  
+A mért licencelés az adatfogyasztás mérésével követi nyomon az API-használatot, lehetővé téve a tényleges használaton alapuló pontos ellenőrzést és számlázást.
+
+**Hogyan szerezhetem meg az Aspose.Imaging kulcsokat a mért licenceléshez?**  
 2. válasz: A szükséges nyilvános és privát kulcsokat az Aspose fiókján keresztül szerezheti be, miután megvásárolta vagy beszerezte a próbalicencet.
 
-**3. kérdés: Nyomon követhetem a használatot több API-hívás során?**
-A3: Igen, a használatával `GetConsumptionQuantity` egy sor API-hívás előtt és után meghatározhatja a teljes adatfelhasználást.
+**Nyomon követhetem a használatot több API-hívás során?**  
+Igen, a használatával `GetConsumptionQuantity` egy sor API-hívás előtt és után meghatározhatja a teljes adatfelhasználást.
 
-**4. kérdés: Mi van, ha az alkalmazásom meghaladja a licencelt API-kvótát?**
+**Mi van, ha az alkalmazásom meghaladja a licencelt API-kvótát?**  
 4. válasz: Fontolja meg a kód optimalizálását vagy további licencek vásárlását a nagyobb felhasználói igények kielégítése érdekében.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Imaging for .NET-tel kapcsolatban?**
-A5: Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/imaging/net/) és fedezze fel a részletes útmutatókat, API-referenciákat és közösségi támogatási fórumokat.
+**Hol találok további forrásokat az Aspose.Imaging for .NET-tel kapcsolatban?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/imaging/net/) és fedezze fel a részletes útmutatókat, API-referenciákat és közösségi támogatási fórumokat.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/imaging/net/).

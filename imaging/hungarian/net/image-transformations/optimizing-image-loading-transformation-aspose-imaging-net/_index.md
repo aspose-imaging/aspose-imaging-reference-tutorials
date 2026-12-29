@@ -154,19 +154,19 @@ Következő lépésként kísérletezzen ezekkel a funkciókkal a projektjeiben,
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Imaging .NET?**
-A1: Az Aspose.Imaging for .NET egy átfogó képfeldolgozási könyvtár, amely olyan funkciókat kínál, mint a képek betöltése, átalakítása és optimalizálása .NET alkalmazásokban.
+**Mi az Aspose.Imaging .NET?**  
+Az Aspose.Imaging for .NET egy átfogó képfeldolgozási könyvtár, amely olyan funkciókat kínál, mint a képek betöltése, átalakítása és optimalizálása .NET alkalmazásokban.
 
-**2. kérdés: Hogyan optimalizálhatom a memóriahasználatot az Aspose.Imaging segítségével?**
-A2: Használja a `BufferSizeHint` opció a képek betöltésekor a kívánt pufferméret megadásához, csökkentve ezzel a felesleges memóriafoglalást.
+**Hogyan optimalizálhatom a memóriahasználatot az Aspose.Imaging segítségével?**  
+Használja a `BufferSizeHint` opció a képek betöltésekor a kívánt pufferméret megadásához, csökkentve ezzel a felesleges memóriafoglalást.
 
-**3. kérdés: Végezhetek forgatásokat a kép tükrözése nélkül?**
-A3: Igen, használja a `RotateFlipType.Rotate90FlipNone` felsorolás forgatáshoz tükrözés nélkül.
+**Végezhetek forgatásokat a kép tükrözése nélkül?**  
+Igen, használja a `RotateFlipType.Rotate90FlipNone` felsorolás forgatáshoz tükrözés nélkül.
 
-**4. kérdés: Milyen gyakori teljesítményproblémák vannak a .NET képfeldolgozásával kapcsolatban?**
+**Milyen gyakori teljesítményproblémák vannak a .NET képfeldolgozásával kapcsolatban?**  
 4. válasz: Gyakori problémák a túlzott memóriahasználat és a lassú feldolgozási idők, amelyeket az Aspose.Imaging optimalizált módszereivel lehet enyhíteni.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Imaging-et a meglévő projektekbe?**
+**Hogyan integrálhatom az Aspose.Imaging-et a meglévő projektekbe?**  
 5. válasz: Telepítse a kódtárat a NuGet vagy a Package Manager segítségével, és kövesse az ebben az útmutatóban ismertetett inicializálási lépéseket a zökkenőmentes beépítéshez.
 
 ## Erőforrás

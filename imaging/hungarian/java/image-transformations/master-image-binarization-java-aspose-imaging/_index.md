@@ -164,20 +164,20 @@ Próbáld ki a képbináris konverzió megvalósítását a következő Java pro
 
 ## GYIK szekció
 
-**1. kérdés: Mi a fix küszöbérték a kép binarizálásában?**
-V1: A fix küszöbérték egy beállított pixelintenzitási szint, amely meghatározza, hogy a pixelek feketévé vagy fehérré alakulnak-e.
+**Mi a fix küszöbérték a kép binarizálásában?**  
+A fix küszöbérték egy beállított pixelintenzitási szint, amely meghatározza, hogy a pixelek feketévé vagy fehérré alakulnak-e.
 
-**2. kérdés: Használhatom az Aspose.Imaging-et Java-ban licenc vásárlása nélkül?**
-A2: Igen, elkezdheti egy ingyenes próbaverzióval vagy ideiglenes licenccel, hogy kiértékelje a könyvtár képességeit.
+**Használhatom az Aspose.Imaging-et Java-ban licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval vagy ideiglenes licenccel, hogy kiértékelje a könyvtár képességeit.
 
-**3. kérdés: Hogyan javítja a gyorsítótárazás a képfeldolgozás teljesítményét?**
-A3: A gyorsítótárazás a képadatokat a memóriába tölti, csökkentve az ismételt lemezhozzáféréseket és felgyorsítva a feldolgozási időt.
+**Hogyan javítja a gyorsítótárazás a képfeldolgozás teljesítményét?**  
+A gyorsítótárazás a képadatokat a memóriába tölti, csökkentve az ismételt lemezhozzáféréseket és felgyorsítva a feldolgozási időt.
 
-**4. kérdés: Mit tegyek, ha a bináris képeim nem megfelelően jelennek meg?**
-A4: Állítsa be a küszöbértéket. Az alacsonyabb értékek sötétebbé, míg a magasabb értékek világosabbá teszik a képet.
+**Mit tegyek, ha a bináris képeim nem megfelelően jelennek meg?**  
+Állítsa be a küszöbértéket. Az alacsonyabb értékek sötétebbé, míg a magasabb értékek világosabbá teszik a képet.
 
-**5. kérdés: Az Aspose.Imaging képes kezelni a különböző képformátumokat?**
-V5: Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
+**Az Aspose.Imaging képes kezelni a különböző képformátumokat?**  
+Igen, az Aspose.Imaging számos képformátumot támogat, beleértve a JPEG, PNG, BMP és egyebeket.
 
 ## Erőforrás
 

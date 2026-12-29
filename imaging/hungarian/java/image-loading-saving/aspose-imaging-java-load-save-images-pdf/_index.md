@@ -133,19 +133,19 @@ A készségeid fejlesztéséhez fedezd fel az Aspose.Imaging által kínált tov
 
 ## GYIK szekció
 
-**1. kérdés: Betölthetek képeket távoli URL-címekről?**
-V1: Igen, az Aspose.Imaging támogatja a képek betöltését mind a helyi elérési utakról, mind a távoli URL-ekről.
+**Betölthetek képeket távoli URL-címekről?**  
+Igen, az Aspose.Imaging támogatja a képek betöltését mind a helyi elérési utakról, mind a távoli URL-ekről.
 
-**2. kérdés: Milyen fájlformátum-korlátozások vonatkoznak a PDF formátumban mentésre?**
-A2: A legtöbb képformátumot (pl. JPEG, PNG) közvetlenül PDF-be mentheti az Aspose.Imaging segítségével.
+**Milyen fájlformátum-korlátozások vonatkoznak a PDF formátumban mentésre?**  
+A legtöbb képformátumot (pl. JPEG, PNG) közvetlenül PDF-be mentheti az Aspose.Imaging segítségével.
 
-**3. kérdés: Hogyan kezeljem a kivételeket a képfeldolgozás során?**
-A3: Használjon try-catch blokkokat a kódjában a kivételek hatékony kezeléséhez és naplózásához.
+**Hogyan kezeljem a kivételeket a képfeldolgozás során?**  
+Használjon try-catch blokkokat a kódjában a kivételek hatékony kezeléséhez és naplózásához.
 
-**4. kérdés: Van mód több kép kötegelt feldolgozására?**
-V4: Igen, kötegelt feldolgozáshoz ciklusonként végigmehet a könyvtárakon, és alkalmazhatja ezeket a metódusokat minden fájlra.
+**Van mód több kép kötegelt feldolgozására?**  
+Igen, kötegelt feldolgozáshoz ciklusonként végigmehet a könyvtárakon, és alkalmazhatja ezeket a metódusokat minden fájlra.
 
-**5. kérdés: Milyen licenckövetelmények vonatkoznak az Aspose.Imaging éles környezetben történő használatára?**
+**Milyen licenckövetelmények vonatkoznak az Aspose.Imaging éles környezetben történő használatára?**  
 5. válasz: Éles környezetben a zavartalan használathoz érvényes licenc szükséges. Fontolja meg egy teljes licenc megvásárlását vagy ideiglenes licenc igénylését a fejlesztés idejére.
 
 ## Erőforrás

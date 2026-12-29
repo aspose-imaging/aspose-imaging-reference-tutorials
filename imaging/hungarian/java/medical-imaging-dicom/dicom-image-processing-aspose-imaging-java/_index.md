@@ -210,20 +210,20 @@ Készségeid további fejlesztéséhez tekintsd át a weboldalon elérhető kite
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Imaging Java-hoz?**
-A1: Ez egy átfogó könyvtár, amely támogatja a képek betöltését, mentését és kezelését különböző formátumokban, beleértve a DICOM-ot is.
+**Mi az Aspose.Imaging Java-hoz?**  
+Ez egy átfogó könyvtár, amely támogatja a képek betöltését, mentését és kezelését különböző formátumokban, beleértve a DICOM-ot is.
 
-**2. kérdés: Hogyan válasszam ki a megfelelő tömörítési típust?**
+**Hogyan válasszam ki a megfelelő tömörítési típust?**  
 2. válasz: Vegye figyelembe a fájlméret csökkentésének szükségességét a minőségmegőrzéssel szemben. A JPEG közepes minőséghez megfelelő, míg a JPEG2000 és az RLE a kiváló minőségű vagy specifikus adattípusokhoz jobb.
 
-**3. kérdés: Az Aspose.Imaging hatékonyan tudja kezelni a nagyméretű képadatkészleteket?**
-A3: Igen, megfelelő memóriakezeléssel és optimalizálási technikákkal nagy mennyiségű képet is hatékonyan képes feldolgozni.
+**Az Aspose.Imaging hatékonyan tudja kezelni a nagyméretű képadatkészleteket?**  
+Igen, megfelelő memóriakezeléssel és optimalizálási technikákkal nagy mennyiségű képet is hatékonyan képes feldolgozni.
 
-**4. kérdés: Mi a legjobb módja annak, hogy többet megtudjak a DICOM-kezelésről Java nyelven?**
-A4: Merülj el a hivatalos világban [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és kísérletezzenek mintaprojektekkel.
+**Mi a legjobb módja annak, hogy többet megtudjak a DICOM-kezelésről Java nyelven?**  
+Merülj el a hivatalos világban [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) és kísérletezzenek mintaprojektekkel.
 
-**5. kérdés: Vannak-e költségek az Aspose.Imaging Java-ban történő használatának?**
-V5: Vannak ingyenes próbaverziók, de a teljes funkcionalitás eléréséhez licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
+**Vannak-e költségek az Aspose.Imaging Java-ban történő használatának?**  
+Vannak ingyenes próbaverziók, de a teljes funkcionalitás eléréséhez licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
 
 ## Erőforrás
 

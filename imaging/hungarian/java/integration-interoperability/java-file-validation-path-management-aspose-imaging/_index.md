@@ -189,25 +189,20 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a megoldásokat a sa
 
 ## GYIK szekció
 
-**1. kérdés: Milyen fájlformátumokat támogat az Aspose.Imaging az érvényesítéshez?**
+**Milyen fájlformátumokat támogat az Aspose.Imaging az érvényesítéshez?**  
+Az Aspose.Imaging számos képformátumot támogat, beleértve többek között a PNG, JPEG, TIFF, BMP és CDR formátumokat. A teljes listát lásd a [hivatalos dokumentáció](https://reference.aspose.com/imaging/java/).
 
-A1: Az Aspose.Imaging számos képformátumot támogat, beleértve többek között a PNG, JPEG, TIFF, BMP és CDR formátumokat. A teljes listát lásd a [hivatalos dokumentáció](https://reference.aspose.com/imaging/java/).
+**Hogyan kezeljem a kivételeket a fájlformátumok ellenőrzésekor?**  
+Csomagolja be a kódját try-catch blokkokba a kivételek szabályos kezelése érdekében, biztosítva az olyan specifikus hibák kezelését, mint például a `FileNotFoundException`.
 
-**2. kérdés: Hogyan kezeljem a kivételeket a fájlformátumok ellenőrzésekor?**
+**Használható az Aspose.Imaging fájlok kötegelt feldolgozására?**  
+Igen, képes rá. Használjon ciklusokat vagy párhuzamos adatfolyamokat több fájl hatékony feldolgozásához.
 
-A2: Csomagolja be a kódját try-catch blokkokba a kivételek szabályos kezelése érdekében, biztosítva az olyan specifikus hibák kezelését, mint például a `FileNotFoundException`.
+**Van-e korlátozás a fájlméretre vonatkozóan, amelyet az Aspose.Imaging képes kezelni?**  
+Bár az Aspose.Imaging maga nem határoz meg explicit korlátot, a Java memóriakezelése és a rendszer erőforrásai határozzák meg, hogy mekkora fájlokkal tud hatékonyan dolgozni.
 
-**3. kérdés: Használható az Aspose.Imaging fájlok kötegelt feldolgozására?**
-
-V3: Igen, képes rá. Használjon ciklusokat vagy párhuzamos adatfolyamokat több fájl hatékony feldolgozásához.
-
-**4. kérdés: Van-e korlátozás a fájlméretre vonatkozóan, amelyet az Aspose.Imaging képes kezelni?**
-
-V4: Bár az Aspose.Imaging maga nem határoz meg explicit korlátot, a Java memóriakezelése és a rendszer erőforrásai határozzák meg, hogy mekkora fájlokkal tud hatékonyan dolgozni.
-
-**5. kérdés: Hogyan integrálhatom az Aspose.Imaging-et a meglévő projektekbe?**
-
-V5: Adja hozzá az Aspose.Imaging függőséget a projekthez Maven vagy Gradle használatával, és kövesse a megadott telepítési utasításokat. Győződjön meg a kompatibilitásról az aktuális Java verziójával.
+**Hogyan integrálhatom az Aspose.Imaging-et a meglévő projektekbe?**  
+Adja hozzá az Aspose.Imaging függőséget a projekthez Maven vagy Gradle használatával, és kövesse a megadott telepítési utasításokat. Győződjön meg a kompatibilitásról az aktuális Java verziójával.
 
 ## Erőforrás
 

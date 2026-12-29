@@ -149,20 +149,20 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be, méretezhetsz át é
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Imaging-et nem JPEG formátumokhoz?**
-V1: Igen, az Aspose.Imaging különféle képformátumokat támogat, beleértve a PNG-t, GIF-et, BMP-t és egyebeket.
+**Használhatom az Aspose.Imaging-et nem JPEG formátumokhoz?**  
+Igen, az Aspose.Imaging különféle képformátumokat támogat, beleértve a PNG-t, GIF-et, BMP-t és egyebeket.
 
-**2. kérdés: Mi az interpoláció a képfeldolgozásban?**
-A2: Az interpoláció egy olyan módszer, amellyel új pixelértékeket becsülhetünk meg képek átméretezésekor vagy transzformálásakor, biztosítva a sima átmeneteket.
+**Mi az interpoláció a képfeldolgozásban?**  
+Az interpoláció egy olyan módszer, amellyel új pixelértékeket becsülhetünk meg képek átméretezésekor vagy transzformálásakor, biztosítva a sima átmeneteket.
 
-**3. kérdés: Hogyan kezeli az Aspose.Imaging a nagy képfájlokat?**
-A3: Hatékony memóriakezelési technikákat biztosít, de gondoskodjon arról, hogy a rendszer elegendő erőforrással rendelkezzen az optimális teljesítményhez.
+**Hogyan kezeli az Aspose.Imaging a nagy képfájlokat?**  
+Hatékony memóriakezelési technikákat biztosít, de gondoskodjon arról, hogy a rendszer elegendő erőforrással rendelkezzen az optimális teljesítményhez.
 
-**4. kérdés: Van támogatás a kötegelt feldolgozáshoz az Aspose.Imaging segítségével?**
-A4: Igen, több képet is feldolgozhat egy ciklusban vagy párhuzamos adatfolyamok használatával a hatékonyság növelése érdekében.
+**Van támogatás a kötegelt feldolgozáshoz az Aspose.Imaging segítségével?**  
+Igen, több képet is feldolgozhat egy ciklusban vagy párhuzamos adatfolyamok használatával a hatékonyság növelése érdekében.
 
-**5. kérdés: Integrálhatom az Aspose.Imaging-et meglévő Java alkalmazásokba?**
-V5: Teljesen egyetértek. Úgy tervezték, hogy könnyen integrálható és más könyvtárakkal együtt használható legyen.
+**Integrálhatom az Aspose.Imaging-et meglévő Java alkalmazásokba?**  
+Teljesen egyetértek. Úgy tervezték, hogy könnyen integrálható és más könyvtárakkal együtt használható legyen.
 
 ## Erőforrás
 

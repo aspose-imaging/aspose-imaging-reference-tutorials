@@ -160,20 +160,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet raszteres képet bet�
 
 ## GYIK szekció
 
-**1. kérdés:** Melyek az Aspose.Imaging Java-ban való futtatásának minimális rendszerkövetelményei?  
-**A1:** Egy modern JDK és elegendő memória a projekt összetettségétől függően.
+**Melyek az Aspose.Imaging Java-ban való futtatásának minimális rendszerkövetelményei?**  
+**A:** Egy modern JDK és elegendő memória a projekt összetettségétől függően.
 
-**2. kérdés:** Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?  
-**A2:** Igen, automatizálhatja a kötegelt műveleteket ciklusok segítségével, hogy hatékonyan feldolgozhasson több fájlt.
+**Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**  
+**A:** Igen, automatizálhatja a kötegelt műveleteket ciklusok segítségével, hogy hatékonyan feldolgozhasson több fájlt.
 
-**3. kérdés:** Van-e korlátozás a feldolgozható képek méretére vonatkozóan?  
-**A3:** Bár nincs benne rejlő korlát, a nagyobb képek több memóriát igényelnek, és befolyásolhatják a teljesítményt.
+**Van-e korlátozás a feldolgozható képek méretére vonatkozóan?**  
+**A:** Bár nincs benne rejlő korlát, a nagyobb képek több memóriát igényelnek, és befolyásolhatják a teljesítményt.
 
-**4. negyedév:** Hogyan kezelhetem a nem támogatott képformátumokat az Aspose.Imaging segítségével?  
-**A4:** Feldolgozás előtt konvertálja őket támogatott formátumokba, vagy keressen frissítéseket, amelyek új formátumtámogatást is tartalmazhatnak.
+**Hogyan kezelhetem a nem támogatott képformátumokat az Aspose.Imaging segítségével?**  
+**A:** Feldolgozás előtt konvertálja őket támogatott formátumokba, vagy keressen frissítéseket, amelyek új formátumtámogatást is tartalmazhatnak.
 
-**5. kérdés:** Mit tegyek, ha licencelési hibát tapasztalok az Aspose.Imaging használatával?  
-**A5:** Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és hivatkozva a kódban. A megoldatlan problémákkal forduljon az Aspose támogatásához.
+**Mit tegyek, ha licencelési hibát tapasztalok az Aspose.Imaging használatával?**  
+**A:** Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és hivatkozva a kódban. A megoldatlan problémákkal forduljon az Aspose támogatásához.
 
 ## Erőforrás
 

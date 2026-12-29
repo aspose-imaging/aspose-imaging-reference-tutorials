@@ -181,25 +181,20 @@ Javasoljuk, hogy próbálja meg ezeket a megoldásokat megvalósítani saját al
 
 ## GYIK szekció
 
-**1. kérdés: Mi a legjobb módja a nagy képek kezelésének az Aspose.Imaging segítségével?**
+**Mi a legjobb módja a nagy képek kezelésének az Aspose.Imaging segítségével?**  
+A képek gyorsítótárazása jelentősen javíthatja a teljesítményt nagy fájlokkal végzett munka során.
 
-V1: A képek gyorsítótárazása jelentősen javíthatja a teljesítményt nagy fájlokkal végzett munka során.
+**Hogyan állíthatom be a gamma értékét bizonyos színcsatornákhoz?**  
+Használat `adjustGamma(float red, float green, float blue)` módszer az egyes csatornák egyedi értékeinek beállítására.
 
-**2. kérdés: Hogyan állíthatom be a gamma értékét bizonyos színcsatornákhoz?**
+**Használható-e az Aspose.Imaging kereskedelmi projektekben?**  
+Igen, miután megvásárolta a licencet, vagy kipróbálhatja az Aspose weboldalán elérhető opciókkal.
 
-A2: Használat `adjustGamma(float red, float green, float blue)` módszer az egyes csatornák egyedi értékeinek beállítására.
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Különböző formátumokat támogat, beleértve a TIFF, JPEG, PNG és egyebeket. A részletekért tekintse meg a dokumentációt.
 
-**3. kérdés: Használható-e az Aspose.Imaging kereskedelmi projektekben?**
-
-V3: Igen, miután megvásárolta a licencet, vagy kipróbálhatja az Aspose weboldalán elérhető opciókkal.
-
-**4. kérdés: Milyen fájlformátumokat támogat az Aspose.Imaging?**
-
-A4: Különböző formátumokat támogat, beleértve a TIFF, JPEG, PNG és egyebeket. A részletekért tekintse meg a dokumentációt.
-
-**5. kérdés: Hogyan kaphatok segítséget, ha problémákba ütközöm?**
-
-A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők segítségét kérni.
+**Hogyan kaphatok segítséget, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők segítségét kérni.
 
 ## Erőforrás
 

@@ -140,20 +140,20 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektedben? Prób�
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Imaging for .NET-et Linuxon?**
-V1: Igen, az Aspose.Imaging többplatformos, és támogatja a .NET Core alkalmazásokat Linuxon.
+**Használhatom az Aspose.Imaging for .NET-et Linuxon?**  
+Igen, az Aspose.Imaging többplatformos, és támogatja a .NET Core alkalmazásokat Linuxon.
 
-**2. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány kép ágyazható be egy SVG fájlba?**
+**Van-e korlátozás arra vonatkozóan, hogy hány kép ágyazható be egy SVG fájlba?**  
 2. válasz: Bár nincsenek szigorú korlátok, a túl sok nagyméretű kép beágyazása befolyásolhatja a teljesítményt.
 
-**3. kérdés: Hogyan kezeljem a kereskedelmi projektek licencelését?**
-A3: Vásároljon licencet az Aspose-tól. Különböző csomagokat kínálnak, amelyek különböző méretű és igényű projektekhez alkalmasak.
+**Hogyan kezeljem a kereskedelmi projektek licencelését?**  
+Vásároljon licencet az Aspose-tól. Különböző csomagokat kínálnak, amelyek különböző méretű és igényű projektekhez alkalmasak.
 
-**4. kérdés: Melyek a beágyazott képeket tartalmazó SVG-k optimalizálásának legjobb gyakorlatai?**
-A4: Tartsa a képfelbontást ésszerű szinten, ahol lehetséges, tömörítse a képeket, és rendszeresen készítsen profilt az alkalmazás teljesítményéről.
+**Melyek a beágyazott képeket tartalmazó SVG-k optimalizálásának legjobb gyakorlatai?**  
+Tartsa a képfelbontást ésszerű szinten, ahol lehetséges, tömörítse a képeket, és rendszeresen készítsen profilt az alkalmazás teljesítményéről.
 
-**5. kérdés: Szerkeszthetek egy SVG fájlt a képek Aspose.Imaging segítségével történő beágyazása után?**
-V5: Igen, betöltheti és szükség szerint tovább módosíthatja az SVG fájlt. Csak ügyeljen az erőforrások hatékony kezelésére.
+**Szerkeszthetek egy SVG fájlt a képek Aspose.Imaging segítségével történő beágyazása után?**  
+Igen, betöltheti és szükség szerint tovább módosíthatja az SVG fájlt. Csak ügyeljen az erőforrások hatékony kezelésére.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

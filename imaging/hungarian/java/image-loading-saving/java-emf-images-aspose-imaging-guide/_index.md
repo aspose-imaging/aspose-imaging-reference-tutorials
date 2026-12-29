@@ -152,19 +152,19 @@ Készen állsz arra, hogy ezeket a technikákat a gyakorlatba is átültesd? Pr�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű EMF fájlokat az Aspose.Imaging for Java segítségével?**
-A1: Használjon streamelési és kötegelt feldolgozási technikákat a memóriahasználat minimalizálása és a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű EMF fájlokat az Aspose.Imaging for Java segítségével?**  
+Használjon streamelési és kötegelt feldolgozási technikákat a memóriahasználat minimalizálása és a teljesítmény optimalizálása érdekében.
 
-**2. kérdés: Milyen gyakori problémák merülnek fel az EMF képek betöltésekor?**
+**Milyen gyakori problémák merülnek fel az EMF képek betöltésekor?**  
 2. válasz: Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik olvasási jogosultságokkal az EMF-fájlokat tartalmazó könyvtárhoz.
 
-**3. kérdés: Testreszabhatom dinamikusan a vágási területet a felhasználói bevitel alapján?**
-V3: Igen, beviteli mezők használatával engedélyezze a felhasználóknak a vágási méretek megadását futásidőben.
+**Testreszabhatom dinamikusan a vágási területet a felhasználói bevitel alapján?**  
+Igen, beviteli mezők használatával engedélyezze a felhasználóknak a vágási méretek megadását futásidőben.
 
-**4. kérdés: Van mód a változtatások előnézetére a feldolgozott kép mentése előtt?**
+**Van mód a változtatások előnézetére a feldolgozott kép mentése előtt?**  
 4. válasz: Implementáljon egy előnézeti funkciót úgy, hogy a kivágott képet a mentési metódus meghívása előtt megjeleníti az alkalmazás felhasználói felületén.
 
-**5. kérdés: Hogyan kezelhetem az Aspose.Imaging licenceit?**
+**Hogyan kezelhetem az Aspose.Imaging licenceit?**  
 5. válasz: A licenc megszerzéséhez és aktiválásához kövesse a licenc beszerzése részben leírt lépéseket, függetlenül attól, hogy ingyenes próbaverzióról vagy megvásárolt verzióról van szó.
 
 ## Erőforrás

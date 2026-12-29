@@ -211,25 +211,20 @@ Most már megtanultad, hogyan állítsd be és használd az Aspose.Imaging köny
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Imaging elsődleges felhasználási esete Java-ban?**
+**Mi az Aspose.Imaging elsődleges felhasználási esete Java-ban?**  
+Az Aspose.Imaging elsősorban átfogó képszerkesztésre szolgál, beleértve a képek betöltését, szerkesztését és mentését különböző formátumokban Java alkalmazásokon belül.
 
-A1: Az Aspose.Imaging elsősorban átfogó képszerkesztésre szolgál, beleértve a képek betöltését, szerkesztését és mentését különböző formátumokban Java alkalmazásokon belül.
-
-**2. kérdés: Hogyan kezelhetek nagy képfájlokat az Aspose.Imaging segítségével?**
-
+**Hogyan kezelhetek nagy képfájlokat az Aspose.Imaging segítségével?**  
 2. válasz: Győződjön meg arról, hogy az alkalmazás elegendő memóriával rendelkezik. Használjon kötegelt feldolgozást több kép hatékony kezeléséhez.
 
-**3. kérdés: Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**
+**Használhatom az Aspose.Imaging-et kereskedelmi projektekhez?**  
+Igen, beszerezhet kereskedelmi licencet az Aspose-tól, hogy a könyvtáraikat kereskedelmi alkalmazásokban használhassa.
 
-V3: Igen, beszerezhet kereskedelmi licencet az Aspose-tól, hogy a könyvtáraikat kereskedelmi alkalmazásokban használhassa.
+**Lehetséges képeket különböző formátumok között konvertálni az Aspose.Imaging segítségével?**  
+Teljesen egyetértek. Az Aspose.Imaging könnyedén konvertálja a képeket számos formátum között.
 
-**4. kérdés: Lehetséges képeket különböző formátumok között konvertálni az Aspose.Imaging segítségével?**
-
-A4: Teljesen egyetértek. Az Aspose.Imaging könnyedén konvertálja a képeket számos formátum között.
-
-**5. kérdés: Hogyan állíthatom be az átlátszó színt egy kép csak bizonyos részeire?**
-
-A5: Használhatja a `setTransparentColor()` metódust, megadva azt a színt, amelyet a teljes képen átlátszóvá szeretne tenni.
+**Hogyan állíthatom be az átlátszó színt egy kép csak bizonyos részeire?**  
+Használhatja a `setTransparentColor()` metódust, megadva azt a színt, amelyet a teljes képen átlátszóvá szeretne tenni.
 
 ## Erőforrás
 

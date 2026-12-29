@@ -190,8 +190,8 @@ A következő lépések közé tartozik a különböző raszterizációs beáll�
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket a fájlbetöltés során az Aspose.Imagingben?**
-A1: Használj try-catch blokkokat a `Image.Load` módszer a felmerülő hibák szabályos kezelésére.
+**Hogyan kezeljem a kivételeket a fájlbetöltés során az Aspose.Imagingben?**  
+Használj try-catch blokkokat a `Image.Load` módszer a felmerülő hibák szabályos kezelésére.
 
-**2. kérdés: Használhatok a hiányzó betűtípus-helyettesítéshez a „Comic Sans MS”-től eltérő betűtípusokat?**
+**Használhatok a hiányzó betűtípus-helyettesítéshez a „Comic Sans MS”-től eltérő betűtípusokat?**  
 2. válasz: Igen, bármelyik telepített betűtípust beállíthatja alapértelmezett tartalék betűtípusként a következő módosításával: `FontSettings.DefaultFontName`.

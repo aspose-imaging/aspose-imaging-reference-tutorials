@@ -141,20 +141,21 @@ Most már elsajátítottad a DICOM képek binarizálását Bradley adaptív küs
 Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Mi a Bradley-féle adaptív küszöbérték-módszer?**
-A1: Ez egy képfeldolgozási technika, amely a helyi pixelértékek alapján állítja be a küszöbértéket, dinamikusan javítva a kontrasztot a jobb elemzés érdekében.
 
-**2. kérdés: Használhatom az Aspose.Imaging programot nem DICOM képekhez?**
-A2: Igen, az Aspose.Imaging különféle képformátumokat támogat, így sokoldalúan használható az orvosi képalkotáson túlmutató alkalmazásokhoz.
+**Mi a Bradley-féle adaptív küszöbérték-módszer?**  
+Ez egy képfeldolgozási technika, amely a helyi pixelértékek alapján állítja be a küszöbértéket, dinamikusan javítva a kontrasztot a jobb elemzés érdekében.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a DICOM fájlok Aspose.Imaging segítségével történő feldolgozása során?**
+**Használhatom az Aspose.Imaging programot nem DICOM képekhez?**  
+Igen, az Aspose.Imaging különféle képformátumokat támogat, így sokoldalúan használható az orvosi képalkotáson túlmutató alkalmazásokhoz.
+
+**Milyen gyakori problémák merülnek fel a DICOM fájlok Aspose.Imaging segítségével történő feldolgozása során?**  
 3. válasz: Gyakori problémák lehetnek a helytelen fájlelérési utak és a sérült fájlok. Győződjön meg a beállítások helyességéről, és ellenőrizze a DICOM képek integritását.
 
-**4. kérdés: Hogyan szerezhetek licencet az Aspose.Imaginghez?**
-A4: Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a kiterjesztett értékeléshez a szolgáltatótól. [hivatalos weboldal](https://purchase.aspose.com/temporary-license/).
+**Hogyan szerezhetek licencet az Aspose.Imaginghez?**  
+Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a kiterjesztett értékeléshez a szolgáltatótól. [hivatalos weboldal](https://purchase.aspose.com/temporary-license/).
 
-**K5: Bradley módszere minden típusú orvosi képhez alkalmas?**
-V5: Bár hatékony, leginkább olyan képekhez alkalmas, ahol a lokális kontrasztváltozások feltűnőek. Mindig vegye figyelembe az adathalmaz sajátosságait.
+**Bradley módszere minden típusú orvosi képhez alkalmas?**  
+Bár hatékony, leginkább olyan képekhez alkalmas, ahol a lokális kontrasztváltozások feltűnőek. Mindig vegye figyelembe az adathalmaz sajátosságait.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET referencia](https://reference.aspose.com/imaging/net/)

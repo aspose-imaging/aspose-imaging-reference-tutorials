@@ -126,20 +126,20 @@ Készen állsz arra, hogy továbbfejlesszd a képességeidet? Próbáld meg alka
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a JPEG-LS?**
-A1: A JPEG-LS egy veszteségmentes tömörítési szabvány, amely a képminőség megőrzéséről ismert, miközben csökkenti a fájlméretet.
+**Mi az a JPEG-LS?**  
+A JPEG-LS egy veszteségmentes tömörítési szabvány, amely a képminőség megőrzéséről ismert, miközben csökkenti a fájlméretet.
 
-**2. kérdés: Hogyan kezelhetem a nagy képeket az Aspose.Imaging segítségével?**
-A2: Használjon memóriakezelési technikákat, például objektumok megsemmisítését és darabokban történő feldolgozást a nagy fájlok hatékony kezeléséhez.
+**Hogyan kezelhetem a nagy képeket az Aspose.Imaging segítségével?**  
+Használjon memóriakezelési technikákat, például objektumok megsemmisítését és darabokban történő feldolgozást a nagy fájlok hatékony kezeléséhez.
 
-**3. kérdés: Használható az Aspose.Imaging webes alkalmazásokban?**
-A3: Igen, kompatibilis a .NET Core-ral, így ASP.NET alkalmazásokhoz is alkalmas.
+**Használható az Aspose.Imaging webes alkalmazásokban?**  
+Igen, kompatibilis a .NET Core-ral, így ASP.NET alkalmazásokhoz is alkalmas.
 
-**4. kérdés: Milyen fájlformátumokat támogat az Aspose.Imaging?**
-A4: Számos képformátumot támogat, beleértve a JPEG, PNG, TIFF és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Imaging?**  
+Számos képformátumot támogat, beleértve a JPEG, PNG, TIFF és egyebeket.
 
-**5. kérdés: Hogyan szabhatom testre a tömörítési beállításokat JPEG-LS-ben az Aspose.Imaging segítségével?**
-V5: Tömörítési tulajdonságok beállítása a következővel: `JpegOptions` osztály, hogy az Ön egyedi igényeihez igazíthassa őket.
+**Hogyan szabhatom testre a tömörítési beállításokat JPEG-LS-ben az Aspose.Imaging segítségével?**  
+Tömörítési tulajdonságok beállítása a következővel: `JpegOptions` osztály, hogy az Ön egyedi igényeihez igazíthassa őket.
 
 ## Erőforrás
 További olvasmányokért és eszközökért:

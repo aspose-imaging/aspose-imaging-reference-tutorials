@@ -166,24 +166,19 @@ folytatáshoz fedezze fel az Aspose.Imaging további funkcióit, és kísérlete
 
 ## GYIK szekció
 
-**1. kérdés: Mi a Bradley-küszöbérték használatának célja?**
+**Mi a Bradley-küszöbérték használatának célja?**  
+A Bradley-küszöb segít a képek bináris formátumba szegmentálásában a helyi fényerő-változások alapján, ami hasznos a képelemzési feladatokhoz.
 
-A1: A Bradley-küszöb segít a képek bináris formátumba szegmentálásában a helyi fényerő-változások alapján, ami hasznos a képelemzési feladatokhoz.
+**Hogyan válasszam ki a megfelelő küszöbértéket?**  
+Kezdjen egy alapértelmezett értékkel, például 0,15-tel, és állítsa be az Ön konkrét igényeinek és a feldolgozott képek jellegének megfelelően.
 
-**2. kérdés: Hogyan válasszam ki a megfelelő küszöbértéket?**
+**Ingyenesen használható az Aspose.Imaging?**  
+Tesztelés céljából próbaverzió érhető el, de a teljes hozzáféréshez licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
 
-A2: Kezdjen egy alapértelmezett értékkel, például 0,15-tel, és állítsa be az Ön konkrét igényeinek és a feldolgozott képek jellegének megfelelően.
+**Feldolgozhatok nem PNG formátumú képeket ezzel a módszerrel?**  
+Igen, az Aspose.Imaging különféle képformátumokat támogat. Győződjön meg róla, hogy a megfelelő formátumot tölti be a megfelelő osztály használatával.
 
-**3. kérdés: Ingyenesen használható az Aspose.Imaging?**
-
-A3: Tesztelés céljából próbaverzió érhető el, de a teljes hozzáféréshez licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
-
-**4. kérdés: Feldolgozhatok nem PNG formátumú képeket ezzel a módszerrel?**
-
-A4: Igen, az Aspose.Imaging különféle képformátumokat támogat. Győződjön meg róla, hogy a megfelelő formátumot tölti be a megfelelő osztály használatával.
-
-**5. kérdés: Mi van akkor, ha a képfeldolgozó alkalmazásomnak nagy mennyiségű adatot kell kezelnie?**
-
+**Mi van akkor, ha a képfeldolgozó alkalmazásomnak nagy mennyiségű adatot kell kezelnie?**  
 5. válasz: Fontolja meg Java környezetének memóriakezelésre optimalizálását, és vizsgálja meg a kötegelt feldolgozási lehetőségeket.
 
 ## Erőforrás

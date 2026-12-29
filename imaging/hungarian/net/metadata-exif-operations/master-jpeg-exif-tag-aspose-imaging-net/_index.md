@@ -131,20 +131,20 @@ Készségeid további fejlesztéséhez érdemes lehet felfedezned az Aspose.Imag
 
 ## GYIK szekció
 
-**1. kérdés: Mik azok az EXIF adatok?**
-A1: Az EXIF (Exchangeable Image File Format) adatok a JPEG képekbe ágyazott metaadatokat tartalmazzák, például a kamera beállításait és az időbélyegeket.
+**Mik azok az EXIF adatok?**  
+Az EXIF (Exchangeable Image File Format) adatok a JPEG képekbe ágyazott metaadatokat tartalmazzák, például a kamera beállításait és az időbélyegeket.
 
-**2. kérdés: Olvashatok EXIF címkéket más képformátumokból az Aspose.Imaging segítségével?**
-A2: Igen, az Aspose.Imaging számos képformátumot támogat. A konkrét formátumtámogatással kapcsolatban tekintse meg a dokumentációt.
+**Olvashatok EXIF címkéket más képformátumokból az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging számos képformátumot támogat. A konkrét formátumtámogatással kapcsolatban tekintse meg a dokumentációt.
 
-**3. kérdés: Hogyan kezeljem a képek betöltésekor fellépő hibákat?**
-A3: Implementáljon try-catch blokkokat a képbetöltési kód köré a kivételek szabályos kezelése érdekében.
+**Hogyan kezeljem a képek betöltésekor fellépő hibákat?**  
+Implementáljon try-catch blokkokat a képbetöltési kód köré a kivételek szabályos kezelése érdekében.
 
-**4. kérdés: Lehetséges az EXIF adatok módosítása az Aspose.Imaging segítségével?**
-V4: Igen, az Aspose.Imaging átfogó API-jával EXIF-címkéket is lehet olvasni és írni.
+**Lehetséges az EXIF adatok módosítása az Aspose.Imaging segítségével?**  
+Igen, az Aspose.Imaging átfogó API-jával EXIF-címkéket is lehet olvasni és írni.
 
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14) a közösségi és hivatalos támogatásért.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 

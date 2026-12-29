@@ -124,20 +124,20 @@ Gratulálunk! Elsajátítottad a JPEG fájlok betöltésének, a Floyd Steinberg
 
 ## GYIK szekció
 
-**1. kérdés: Mi a Floyd Steinberg-féle dithering?**
-A1: Ez egy algoritmus, amelyet digitális képekben használnak, hogy korlátozott színekkel a színmélység illúzióját keltsék, csökkentve a sávosodási hatásokat.
+**Mi a Floyd Steinberg-féle dithering?**  
+A: Ez egy algoritmus, amelyet digitális képekben használnak, hogy korlátozott színekkel a színmélység illúzióját keltsék, csökkentve a sávosodási hatásokat.
 
-**2. kérdés: Hogyan szerezhetek ideiglenes Aspose.Imaging licencet?**
-A2: Látogatás [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+**Hogyan szerezhetek ideiglenes Aspose.Imaging licencet?**  
+A: Látogatás [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-**3. kérdés: Az Aspose.Imaging a JPEG és a BMP mellett más képformátumokat is képes kezelni?**
-A3: Igen, számos formátumot támogat, beleértve a PNG-t, a TIFF-et és a GIF-et.
+**Az Aspose.Imaging a JPEG és a BMP mellett más képformátumokat is képes kezelni?**  
+A: Igen, számos formátumot támogat, beleértve a PNG-t, a TIFF-et és a GIF-et.
 
-**4. kérdés: Mit tegyek, ha lassú a képfeldolgozás?**
-A4: Optimalizálja kódját az erőforrások hatékony kezelésével, és fontolja meg a kötegelt folyamatok párhuzamosítását.
+**Mit tegyek, ha lassú a képfeldolgozás?**  
+A: Optimalizálja kódját az erőforrások hatékony kezelésével, és fontolja meg a kötegelt folyamatok párhuzamosítását.
 
-**5. kérdés: Hol találok további dokumentációt az Aspose.Imagingről?**
-A5: Részletes dokumentáció a következő címen található: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/).
+**Hol találok további dokumentációt az Aspose.Imagingről?**  
+A: Részletes dokumentáció a következő címen található: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

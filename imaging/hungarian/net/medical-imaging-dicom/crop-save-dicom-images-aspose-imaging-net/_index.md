@@ -158,20 +158,20 @@ Próbáld ki a megoldás bevezetését még ma, hogy lásd, hogyan illeszkedik a
 
 ## GYIK szekció
 
-**1. kérdés:** Milyen rendszerkövetelmények vannak az Aspose.Imaging .NET-tel való használatához?
-**A1:** Alapvető .NET fejlesztői környezet és C# programozási ismeretek szükségesek. Győződjön meg róla, hogy telepítette az Aspose.Imaging programot NuGet-en keresztül.
+**Milyen rendszerkövetelmények vannak az Aspose.Imaging .NET-tel való használatához?**  
+**A:** Alapvető .NET fejlesztői környezet és C# programozási ismeretek szükségesek. Győződjön meg róla, hogy telepítette az Aspose.Imaging programot NuGet-en keresztül.
 
-**2. kérdés:** Vághatok a DICOM fájloktól eltérő képeket az Aspose.Imaging segítségével?
-**A2:** Igen, az Aspose.Imaging a DICOM-on kívül számos más képformátumot is támogat, így sokoldalú képmanipulációs lehetőségeket kínál.
+**Vághatok a DICOM fájloktól eltérő képeket az Aspose.Imaging segítségével?**  
+**A:** Igen, az Aspose.Imaging a DICOM-on kívül számos más képformátumot is támogat, így sokoldalú képmanipulációs lehetőségeket kínál.
 
-**3. kérdés:** Hogyan befolyásolják az eltolódási értékek a vágási folyamatot?
-**A3:** Az eltolási értékek határozzák meg, hogy az egyes oldalak (bal, jobb, felső, alsó) mekkora részét vágja le a program az eredeti képhez képest.
+**Hogyan befolyásolják az eltolódási értékek a vágási folyamatot?**  
+**A:** Az eltolási értékek határozzák meg, hogy az egyes oldalak (bal, jobb, felső, alsó) mekkora részét vágja le a program az eredeti képhez képest.
 
-**4. negyedév:** Lehetséges a képeket BMP-n kívül más formátumban is menteni?
-**A4:** Abszolút! Az Aspose.Imaging több kimeneti formátumot támogat. Lásd a [dokumentáció](https://reference.aspose.com/imaging/net/) a támogatott formátumokkal kapcsolatos részletekért.
+**Lehetséges a képeket BMP-n kívül más formátumban is menteni?**  
+**A:** Abszolút! Az Aspose.Imaging több kimeneti formátumot támogat. Lásd a [dokumentáció](https://reference.aspose.com/imaging/net/) a támogatott formátumokkal kapcsolatos részletekért.
 
-**5. kérdés:** Mit tegyek, ha hibát tapasztalok a vágás során?
-**A5:** Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy a DICOM fájlok elérhetők. Használj kivételkezelést a hibák szabályos kezeléséhez.
+**Mit tegyek, ha hibát tapasztalok a vágás során?**  
+**A:** Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy a DICOM fájlok elérhetők. Használj kivételkezelést a hibák szabályos kezeléséhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

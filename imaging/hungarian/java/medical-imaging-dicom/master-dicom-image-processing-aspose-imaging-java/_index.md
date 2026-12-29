@@ -251,19 +251,19 @@ Most már elsajátítottad a DICOM-manipuláció alapjait az Aspose.Imaging Java
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?**
-A1: Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes jogosítvány igényléséhez.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?**  
+Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes jogosítvány igényléséhez.
 
-**2. kérdés: Használhatom az Aspose.Imaging-et más programozási nyelvekkel?**
-A2: Igen, az Aspose képalkotó könyvtárakat kínál különböző platformokhoz, beleértve a .NET-et, a C++-t és egyebeket. A lehetőségekért tekintse meg a weboldalukat.
+**Használhatom az Aspose.Imaging-et más programozási nyelvekkel?**  
+Igen, az Aspose képalkotó könyvtárakat kínál különböző platformokhoz, beleértve a .NET-et, a C++-t és egyebeket. A lehetőségekért tekintse meg a weboldalukat.
 
-**3. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Imaging Java használatára?**
-A3: Győződjön meg róla, hogy telepítve van a JDK kompatibilis verziója, valamint a Maven vagy a Gradle a függőségek kezeléséhez.
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Imaging Java használatára?**  
+Győződjön meg róla, hogy telepítve van a JDK kompatibilis verziója, valamint a Maven vagy a Gradle a függőségek kezeléséhez.
 
-**4. kérdés: Lehetséges a nem DICOM képformátumok manipulálása az Aspose.Imaging segítségével?**
-A4: Természetesen, az Aspose.Imaging különféle formátumokat támogat, például JPEG, PNG, BMP és egyebeket. 
+**Lehetséges a nem DICOM képformátumok manipulálása az Aspose.Imaging segítségével?**  
+Természetesen, az Aspose.Imaging különféle formátumokat támogat, például JPEG, PNG, BMP és egyebeket. 
 
-**5. kérdés: Hogyan oldhatom meg a DICOM fájlok betöltésével kapcsolatos problémákat?**
+**Hogyan oldhatom meg a DICOM fájlok betöltésével kapcsolatos problémákat?**  
 5. válasz: Ellenőrizze, hogy a fájl elérési útja helyes-e, győződjön meg arról, hogy rendelkezik a megfelelő jogosultságokkal, és keressen a kódban olyan kivételeket, amelyek a problémára utalhatnak.
 
 ## Erőforrás

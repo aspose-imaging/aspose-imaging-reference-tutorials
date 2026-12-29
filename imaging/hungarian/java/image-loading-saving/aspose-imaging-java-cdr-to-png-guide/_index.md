@@ -171,20 +171,20 @@ Készen állsz arra, hogy ezeket a funkciókat beépítsd a projektedbe? Merülj
 
 ## GYIK szekció
 
-**1. kérdés: Betölthetek más vektorformátumokat az Aspose.Imaging Java segítségével?**
-V1: Igen, az Aspose.Imaging a CDR-en túl számos vektorgrafikus formátumot támogat, beleértve az AI-t, az EPS-t és az SVG-t.
+**Betölthetek más vektorformátumokat az Aspose.Imaging Java segítségével?**  
+Igen, az Aspose.Imaging a CDR-en túl számos vektorgrafikus formátumot támogat, beleértve az AI-t, az EPS-t és az SVG-t.
 
-**2. kérdés: Hogyan kezeljem a nagy képeket a memóriaproblémák elkerülése érdekében?**
-A2: Használjon kötegelt feldolgozást, és győződjön meg arról, hogy a rendszer rendelkezik megfelelő erőforrásokkal. Használat után azonnal zárja be a képobjektumokat.
+**Hogyan kezeljem a nagy képeket a memóriaproblémák elkerülése érdekében?**  
+Használjon kötegelt feldolgozást, és győződjön meg arról, hogy a rendszer rendelkezik megfelelő erőforrásokkal. Használat után azonnal zárja be a képobjektumokat.
 
-**3. kérdés: Mi van, ha a raszterezési beállításaim nem a kívánt kimeneti minőséget eredményezik?**
-A3: Beállítás `CdrRasterizationOptions` paraméterek, például a felbontás és a pozicionálási típusok az eredmények finomhangolásához.
+**Mi van, ha a raszterezési beállításaim nem a kívánt kimeneti minőséget eredményezik?**  
+Beállítás `CdrRasterizationOptions` paraméterek, például a felbontás és a pozicionálási típusok az eredmények finomhangolásához.
 
-**4. kérdés: Vannak-e licenckövetelmények az Aspose.Imaging kereskedelmi célú felhasználásához?**
+**Vannak-e licenckövetelmények az Aspose.Imaging kereskedelmi célú felhasználásához?**  
 4. válasz: Kereskedelmi alkalmazásokhoz licenc vásárlása szükséges. Ingyenes próbaverzióval kezdheti, vagy ideiglenes licencet kérhet.
 
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/imaging/14) segítségnyújtásért és közösségi beszélgetésekért.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/imaging/14) segítségnyújtásért és közösségi beszélgetésekért.
 
 ## Erőforrás
 

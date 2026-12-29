@@ -162,20 +162,20 @@ Készen állsz a következő lépésekre? Kísérletezz ezekkel a technikákkal 
 
 ## GYIK szekció
 
-**1. kérdés: Az Aspose.Imaging a WMF-en kívül más formátumokat is képes kezelni?**
-V1: Igen, számos képformátumot támogat, beleértve a JPEG, BMP, TIFF és egyebeket.
+**Az Aspose.Imaging a WMF-en kívül más formátumokat is képes kezelni?**  
+Igen, számos képformátumot támogat, beleértve a JPEG, BMP, TIFF és egyebeket.
 
-**2. kérdés: Hogyan kezdhetem el az Aspose.Imaging használatát Java-ban?**
-A2: Töltse le a könyvtárat, adja hozzá a projekt függőségeihez, és kövesse az oktatóanyag beállítási lépéseit.
+**Hogyan kezdhetem el az Aspose.Imaging használatát Java-ban?**  
+Töltse le a könyvtárat, adja hozzá a projekt függőségeihez, és kövesse az oktatóanyag beállítási lépéseit.
 
-**3. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány képet dolgozhatok fel?**
-A3: A feldolgozásnak nincsenek inherens korlátai; azonban a rendszer erőforrásai gyakorlati korlátokat szabhatnak.
+**Van-e korlátozás arra vonatkozóan, hogy hány képet dolgozhatok fel?**  
+A feldolgozásnak nincsenek inherens korlátai; azonban a rendszer erőforrásai gyakorlati korlátokat szabhatnak.
 
-**4. kérdés: Használható az Aspose.Imaging kötegelt képfeldolgozásra?**
-A4: Teljesen egyetértek. Úgy tervezték, hogy hatékonyan kezeljen több fájlt megfelelő erőforrás-kezeléssel.
+**Használható az Aspose.Imaging kötegelt képfeldolgozásra?**  
+Teljesen egyetértek. Úgy tervezték, hogy hatékonyan kezeljen több fájlt megfelelő erőforrás-kezeléssel.
 
-**5. kérdés: Hogyan alkalmazhatok szűrőket vagy effektusokat képekre az Aspose.Imaging használatával?**
-A5: Használja az Aspose.Imaging által biztosított különféle módszereket a képek átalakításához és javításához.
+**Hogyan alkalmazhatok szűrőket vagy effektusokat képekre az Aspose.Imaging használatával?**  
+Használja az Aspose.Imaging által biztosított különféle módszereket a képek átalakításához és javításához.
 
 ## Erőforrás
 

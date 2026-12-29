@@ -133,19 +133,20 @@ Most már megtanultad, hogyan használhatod az Aspose.Imaging .NET-et a rasztere
 - Integrálja ezeket a technikákat nagyobb projektekbe az átfogó megoldások érdekében.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Imaging programot több kép kötegelt feldolgozására?**
+
+**Használhatom az Aspose.Imaging programot több kép kötegelt feldolgozására?**  
 Igen, végigmehetsz egy képkönyvtáron, és mindegyikre alkalmazhatod ugyanazokat az átlátszósági beállításokat ciklusok segítségével a C# kódodban.
 
-**2. kérdés: Hogyan biztosíthatom a kimeneti képem kiváló minőségét?**
+**Hogyan biztosíthatom a kimeneti képem kiváló minőségét?**  
 Használjon PNG formátumot képek mentéséhez, mivel támogatja a veszteségmentes tömörítést, megőrzi a képminőséget az átlátszóság alkalmazása mellett.
 
-**3. kérdés: Mit tegyek, ha az Aspose.Imaging nem ismeri fel a telepítés után?**
+**Mit tegyek, ha az Aspose.Imaging nem ismeri fel a telepítés után?**  
 Győződjön meg arról, hogy a csomag megfelelően van telepítve és hivatkozik rá a projektben. Ellenőrizze újra a projekt függőségeit, és építse újra a megoldást.
 
-**4. kérdés: Befolyásolhatják-e az átlátszósági beállítások a képek teljesítményét webes alkalmazásokban?**
+**Befolyásolhatják-e az átlátszósági beállítások a képek teljesítményét webes alkalmazásokban?**  
 Az átlátszóság alkalmazása kissé növelheti a fájlméretet a hozzáadott színinformációk miatt, de a PNG hatékony tömörítése minimalizálja ezt a hatást.
 
-**5. kérdés: Van mód arra, hogy automatizáljuk az átlátszósági beállításokat különböző színű képekhez?**
+**Van mód arra, hogy automatizáljuk az átlátszósági beállításokat különböző színű képekhez?**  
 Implementáljon logikát az alkalmazásában, amely dinamikusan beállítja a `TransparentColor` a domináns szín vagy az előre meghatározott feltételek alapján.
 
 ## Erőforrás

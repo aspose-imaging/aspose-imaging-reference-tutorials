@@ -157,20 +157,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Imaging for
 
 ## GYIK szekció
 
-**1. kérdés: Mit jelent a hisztogram normalizálása képekben?**
-A1: Ez egy olyan technika, amely a kép színegyensúlyának beállítására szolgál, javítva annak általános megjelenését a leggyakoribb intenzitásértékek elosztásával.
+**Mit jelent a hisztogram normalizálása képekben?**  
+Ez egy olyan technika, amely a kép színegyensúlyának beállítására szolgál, javítva annak általános megjelenését a leggyakoribb intenzitásértékek elosztásával.
 
-**2. kérdés: Hogyan tudom beállítani a kontrasztot az Aspose.Imaging segítségével?**
-A2: Használja a `AdjustContrast` metódust -100 és 100 közötti értékkel, ahol a pozitív értékek növelik, a negatív értékek pedig csökkentik a kontrasztot.
+**Hogyan tudom beállítani a kontrasztot az Aspose.Imaging segítségével?**  
+Használja a `AdjustContrast` metódust -100 és 100 közötti értékkel, ahol a pozitív értékek növelik, a negatív értékek pedig csökkentik a kontrasztot.
 
-**3. kérdés: Alkalmas az Aspose.Imaging kereskedelmi projektekhez?**
-A3: Igen, de győződjön meg róla, hogy megfelelő engedélyt szerez be a következőtől: [Aspose](https://purchase.aspose.com/buy) ha a projekted kereskedelmi célú.
+**Alkalmas az Aspose.Imaging kereskedelmi projektekhez?**  
+Igen, de győződjön meg róla, hogy megfelelő engedélyt szerez be a következőtől: [Aspose](https://purchase.aspose.com/buy) ha a projekted kereskedelmi célú.
 
-**4. kérdés: Feldolgozhatok több képet egyszerre az Aspose.Imaging segítségével?**
+**Feldolgozhatok több képet egyszerre az Aspose.Imaging segítségével?**  
 4. válasz: Igen, kötegelt feldolgozást kell alkalmazni a több fájl hatékony kezelése érdekében, ami jelentősen csökkentheti a feldolgozási időt.
 
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) segítségért mind az Aspose csapatától, mind a közösség tagjaitól.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) segítségért mind az Aspose csapatától, mind a közösség tagjaitól.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatókat és API-referenciákat itt talál: [Aspose.Imaging dokumentáció](https://reference.aspose.com/imaging/net/).

@@ -189,25 +189,20 @@ Az Aspose.Imaging képességeinek további felfedezéséhez érdemes lehet belem
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepítsem az Aspose.Imaging-et, ha nem használok build eszközt?**
+**Hogyan telepítsem az Aspose.Imaging-et, ha nem használok build eszközt?**  
+Töltse le manuálisan a könyvtárat innen: [Aspose.Imaging kiadások](https://releases.aspose.com/imaging/java/) és add hozzá a projekted osztályútvonalához.
 
-V1: Töltse le manuálisan a könyvtárat innen: [Aspose.Imaging kiadások](https://releases.aspose.com/imaging/java/) és add hozzá a projekted osztályútvonalához.
-
-**2. kérdés: Mit tegyek, ha a képem nem rendelkezik EXIF adatokkal?**
-
+**Mit tegyek, ha a képem nem rendelkezik EXIF adatokkal?**  
 2. válasz: Nem minden kép tartalmaz EXIF-információkat. Győződjön meg arról, hogy olyan JPEG-fájlt használ, amelyet olyan eszközzel rögzített, amely beágyazza az ilyen metaadatokat.
 
-**3. kérdés: Az Aspose.Imaging képes más képformátumokat kezelni?**
+**Az Aspose.Imaging képes más képformátumokat kezelni?**  
+Igen, az Aspose.Imaging különféle formátumokat támogat, például PNG, BMP, TIFF és egyebeket.
 
-A3: Igen, az Aspose.Imaging különféle formátumokat támogat, például PNG, BMP, TIFF és egyebeket.
+**Hogyan igényelhetek ideiglenes engedélyt meghosszabbított tesztelésre?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hozzáférést kérni az ingyenes próbaidőszakon túl is.
 
-**4. kérdés: Hogyan igényelhetek ideiglenes engedélyt meghosszabbított tesztelésre?**
-
-A4: Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hozzáférést kérni az ingyenes próbaidőszakon túl is.
-
-**5. kérdés: Milyen források állnak rendelkezésre, ha problémákba ütközöm?**
-
-A5: Az Aspose közösségi fórum kiváló hely a segítségkérésre. Nézd meg [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14) támogatásért és megbeszélésekért.
+**Milyen források állnak rendelkezésre, ha problémákba ütközöm?**  
+Az Aspose közösségi fórum kiváló hely a segítségkérésre. Nézd meg [Aspose.Imaging fórum](https://forum.aspose.com/c/imaging/14) támogatásért és megbeszélésekért.
 
 ## Erőforrás
 

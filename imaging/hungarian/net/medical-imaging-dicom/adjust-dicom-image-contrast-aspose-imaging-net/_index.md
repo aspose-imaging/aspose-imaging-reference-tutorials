@@ -134,20 +134,21 @@ További kutatáshoz:
 Készen állsz kipróbálni? Merülj el a mellékelt kódrészletekben, és nézd meg, milyen egyszerű ezt a funkciót megvalósítani a projektjeidben!
 
 ## GYIK szekció (H2)
-**1. kérdés: Milyen gyakori problémák merülnek fel a DICOM kontraszt beállításakor?**
+
+**Milyen gyakori problémák merülnek fel a DICOM kontraszt beállításakor?**  
 1. válasz: Gyakori problémák a fájlhozzáférési hibák és a memória-túlcsordulás. Mindig ügyeljen a helyes fájlelérési utakra, és hatékonyan kezelje az erőforrásokat.
 
-**2. kérdés: Használhatom az Aspose.Imaging for .NET-et bármilyen operációs rendszeren?**
-A2: Igen, többplatformos könyvtárként működik Windows, Linux és macOS rendszerekkel.
+**Használhatom az Aspose.Imaging for .NET-et bármilyen operációs rendszeren?**  
+Igen, többplatformos könyvtárként működik Windows, Linux és macOS rendszerekkel.
 
-**3. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?**
-A3: Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Imaginghez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-**4. kérdés: Milyen formátumokban menthetem el a DICOM képeket a beállítás után?**
-A4: Különböző formátumokban, például BMP, PNG vagy JPEG formátumban mentheti őket a megfelelő beállítási osztályok használatával.
+**Milyen formátumokban menthetem el a DICOM képeket a beállítás után?**  
+Különböző formátumokban, például BMP, PNG vagy JPEG formátumban mentheti őket a megfelelő beállítási osztályok használatával.
 
-**5. kérdés: Alkalmas-e az Aspose.Imaging nagyméretű orvosi képalkotó projektekhez?**
-V5: Teljesen egyetértek. Robusztus funkciókészlete és teljesítményoptimalizálása ideálissá teszi mind a kis, mind a nagyméretű alkalmazásokhoz.
+**Alkalmas-e az Aspose.Imaging nagyméretű orvosi képalkotó projektekhez?**  
+Teljesen egyetértek. Robusztus funkciókészlete és teljesítményoptimalizálása ideálissá teszi mind a kis, mind a nagyméretű alkalmazásokhoz.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

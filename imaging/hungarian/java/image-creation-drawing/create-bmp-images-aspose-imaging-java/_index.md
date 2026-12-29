@@ -152,20 +152,20 @@ Készen állsz BMP képek létrehozására a projektedben? Látogass el ide: [As
 
 ## GYIK szekció
 
-**1. kérdés: Létrehozhatok BMP képeket fizetős licenc nélkül?**
-V1: Igen, használhatja az Aspose.Imaging ingyenes próbaverzióját, amely bizonyos korlátozásokkal rendelkezik. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy vásárolt licencet vásárolni.
+**Létrehozhatok BMP képeket fizetős licenc nélkül?**  
+Igen, használhatja az Aspose.Imaging ingyenes próbaverzióját, amely bizonyos korlátozásokkal rendelkezik. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy vásárolt licencet vásárolni.
 
-**2. kérdés: Melyek az Aspose.Imaging for Java főbb jellemzői?**
-A2: Több képformátumot, fejlett feldolgozási képességeket és zökkenőmentes integrációt támogat a Java alkalmazásokba.
+**Melyek az Aspose.Imaging for Java főbb jellemzői?**  
+Több képformátumot, fejlett feldolgozási képességeket és zökkenőmentes integrációt támogat a Java alkalmazásokba.
 
-**3. kérdés: Hogyan kezelhetem a nagy képeket az Aspose.Imaging segítségével?**
-A3: Használjon hatékony memóriakezelési technikákat, például a „try-with-resources” módszert, és optimalizálja a memóriakezelést. `BmpOptions` beállítások a fájlméretek hatékony kezeléséhez.
+**Hogyan kezelhetem a nagy képeket az Aspose.Imaging segítségével?**  
+Használjon hatékony memóriakezelési technikákat, például a „try-with-resources” módszert, és optimalizálja a memóriakezelést. `BmpOptions` beállítások a fájlméretek hatékony kezeléséhez.
 
-**4. kérdés: Integrálhatom az Aspose.Imaging-et más Java könyvtárakkal?**
-V4: Igen, az Aspose.Imaging más Java könyvtárakkal együtt használható átfogó képfeldolgozási megoldásokhoz.
+**Integrálhatom az Aspose.Imaging-et más Java könyvtárakkal?**  
+Igen, az Aspose.Imaging más Java könyvtárakkal együtt használható átfogó képfeldolgozási megoldásokhoz.
 
-**5. kérdés: Hol kaphatok támogatást, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) segítségért és közösségi útmutatásért.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/imaging/14) segítségért és közösségi útmutatásért.
 
 ## Erőforrás
 

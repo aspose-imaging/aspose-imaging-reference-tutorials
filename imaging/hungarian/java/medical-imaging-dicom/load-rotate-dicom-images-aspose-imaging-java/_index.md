@@ -157,20 +157,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Kezdj kís�
 
 ## GYIK szekció
 
-**1. kérdés: Elforgathatom a DICOM képeket 10 foktól eltérően az Aspose.Imaging for Java használatával?**  
-V1: Igen, bármilyen elforgatási szöget megadhat az érvényes tartományon belül (0-360 fok).
+**Elforgathatom a DICOM képeket 10 foktól eltérően az Aspose.Imaging for Java használatával?**  
+Igen, bármilyen elforgatási szöget megadhat az érvényes tartományon belül (0-360 fok).
 
-**2. kérdés: Milyen gyakori problémák merülnek fel a DICOM fájlokkal való munka során Java nyelven?**  
+**Milyen gyakori problémák merülnek fel a DICOM fájlokkal való munka során Java nyelven?**  
 2. válasz: Gyakori problémák a helytelen fájlelérési utak és a nem támogatott képformátumok.
 
-**3. kérdés: Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagy képeket?**  
-A3: Optimalizálja a memóriahasználatot a memóriában lévő képek feldolgozásával és az erőforrások gyors megsemmisítésével.
+**Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagy képeket?**  
+Optimalizálja a memóriahasználatot a memóriában lévő képek feldolgozásával és az erőforrások gyors megsemmisítésével.
 
-**4. kérdés: Lehetséges az Aspose.Imaging integrálása más Java könyvtárakkal?**  
-A4: Természetesen az Aspose.Imaging kombinálható különféle Java keretrendszerekkel a funkcionalitás javítása érdekében.
+**Lehetséges az Aspose.Imaging integrálása más Java könyvtárakkal?**  
+Természetesen az Aspose.Imaging kombinálható különféle Java keretrendszerekkel a funkcionalitás javítása érdekében.
 
-**5. kérdés: Mit tegyek, ha hibákat tapasztalok a képforgatás során?**  
-V5: Ellenőrizd a kódodat szintaktikai hibák szempontjából, és győződj meg róla, hogy minden függőség megfelelően van konfigurálva.
+**Mit tegyek, ha hibákat tapasztalok a képforgatás során?**  
+Ellenőrizd a kódodat szintaktikai hibák szempontjából, és győződj meg róla, hogy minden függőség megfelelően van konfigurálva.
 
 ## Erőforrás
 

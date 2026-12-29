@@ -176,20 +176,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan kezelhetjük a JPEG2000 mem
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Imaging programot JPEG2000 tömörítéshez licenc nélkül?**
-A1: Az Aspose.Imaging teljes funkcionalitását ingyenes próbaverzióval tesztelheti, amely lehetővé teszi a teljesítményének és funkcióinak értékelését.
+**Használhatom az Aspose.Imaging programot JPEG2000 tömörítéshez licenc nélkül?**  
+Az Aspose.Imaging teljes funkcionalitását ingyenes próbaverzióval tesztelheti, amely lehetővé teszi a teljesítményének és funkcióinak értékelését.
 
-**2. kérdés: Hogyan befolyásolja a pufferméret beállítása a képfeldolgozást?**
+**Hogyan befolyásolja a pufferméret beállítása a képfeldolgozást?**  
 2. válasz: A pufferméret megadása segít a memóriahasználat kezelésében, megakadályozva, hogy az alkalmazás túlzott erőforrásokat használjon fel a képfájl-műveletek során.
 
-**3. kérdés: Vannak-e alternatívái a JPEG2000-nek a kiváló minőségű képek esetében?**
-A3: Míg a JPEG2000 kiváló minőség és tömörítés szempontjából, a PNG vagy a TIFF formátumok alkalmasabbak lehetnek a felhasználási esettől függően.
+**Vannak-e alternatívái a JPEG2000-nek a kiváló minőségű képek esetében?**  
+Míg a JPEG2000 kiváló minőség és tömörítés szempontjából, a PNG vagy a TIFF formátumok alkalmasabbak lehetnek a felhasználási esettől függően.
 
-**4. kérdés: Mit tegyek, ha az alkalmazásom feldolgozás közben elfogy a memória?**
+**Mit tegyek, ha az alkalmazásom feldolgozás közben elfogy a memória?**  
 4. válasz: Tekintse át a pufferméret-beállításokat a kódjában. A kép méretének csökkentése vagy a rendszererőforrások növelése is segíthet.
 
-**5. kérdés: Hogyan tudhatok meg többet az Aspose.Imaging for Java használatáról?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és példákért, amelyekkel bővítheted ismereteidet.
+**Hogyan tudhatok meg többet az Aspose.Imaging for Java használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/imaging/java/) átfogó útmutatókért és példákért, amelyekkel bővítheted ismereteidet.
 
 ## Erőforrás
 

@@ -157,25 +157,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a megoldásokat a projektjeidben m
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan méretezhetek át egy SVG fájlt a minőség romlása nélkül?
+**Hogyan méretezhetek át egy SVG fájlt a minőség romlása nélkül?**  
+**A:** Használjon vektorméretezési beállításokat, például `SvgRasterizationOptions` a kép integritásának megőrzése érdekében átméretezés közben.
 
-**A1:** Használjon vektorméretezési beállításokat, például `SvgRasterizationOptions` a kép integritásának megőrzése érdekében átméretezés közben.
+**Konvertálhatok más fájlformátumokat az Aspose.Imaging segítségével?**  
+**A:** Igen, az Aspose.Imaging az SVG-n és a PNG-n kívül számos képformátumot támogat.
 
-**2. kérdés:** Konvertálhatok más fájlformátumokat az Aspose.Imaging segítségével?
+**Mi van, ha az átméretezett kép torznak tűnik?**  
+**A:** Ügyeljen arra, hogy a képarányok megmaradjanak, vagy megfelelő méretezési tényezőket használjon a torzítás elkerülése érdekében.
 
-**A2:** Igen, az Aspose.Imaging az SVG-n és a PNG-n kívül számos képformátumot támogat.
+**Hogyan automatizálhatom a képek kötegelt feldolgozását az Aspose.Imaging segítségével?**  
+**A:** Használj ciklusokat a C# kódodban több fájl iteratív feldolgozásához az itt bemutatott hasonló módszerek használatával.
 
-**3. kérdés:** Mi van, ha az átméretezett kép torznak tűnik?
-
-**A3:** Ügyeljen arra, hogy a képarányok megmaradjanak, vagy megfelelő méretezési tényezőket használjon a torzítás elkerülése érdekében.
-
-**4. negyedév:** Hogyan automatizálhatom a képek kötegelt feldolgozását az Aspose.Imaging segítségével?
-
-**A4:** Használj ciklusokat a C# kódodban több fájl iteratív feldolgozásához az itt bemutatott hasonló módszerek használatával.
-
-**5. kérdés:** Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Imaging használatával?
-
-**A5:** Látogassa meg a [Aspose.Imaging támogatói fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők és fejlesztők segítségét kérni.
+**Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Imaging használatával?**  
+**A:** Látogassa meg a [Aspose.Imaging támogatói fórum](https://forum.aspose.com/c/imaging/14) közösségi szakértők és fejlesztők segítségét kérni.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

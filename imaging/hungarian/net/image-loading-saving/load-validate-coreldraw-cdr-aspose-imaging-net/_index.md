@@ -138,20 +138,20 @@ Fedezze fel az Aspose.Imaging kiterjedt dokumentációját, vagy kísérletezzen
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Imaging for .NET programot?**
+**Hogyan telepíthetem az Aspose.Imaging for .NET programot?**  
 1. válasz: Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet Package Manager UI-t az „Aspose.Imaging” keresésével.
 
-**2. kérdés: Mi a CDR képformátum validálásának célja?**
-A2: Az érvényesítés biztosítja, hogy az alkalmazás csak a kívánt fájltípusokat dolgozza fel, megakadályozva a hibákat és megőrizve az adatok integritását.
+**Mi a CDR képformátum validálásának célja?**  
+Az érvényesítés biztosítja, hogy az alkalmazás csak a kívánt fájltípusokat dolgozza fel, megakadályozva a hibákat és megőrizve az adatok integritását.
 
-**3. kérdés: Az Aspose.Imaging a CDR-en kívül más képformátumokat is képes kezelni?**
-A3: Igen, számos formátumot támogat, beleértve a PNG, JPEG, BMP, GIF, TIFF és egyebeket.
+**Az Aspose.Imaging a CDR-en kívül más képformátumokat is képes kezelni?**  
+Igen, számos formátumot támogat, beleértve a PNG, JPEG, BMP, GIF, TIFF és egyebeket.
 
-**4. kérdés: Mit tegyek, ha a betöltött fájlformátum nem egyezik meg a várt formátummal?**
-A4: Kezelje ezt kivételkezeléssel, hogy figyelmeztesse a felhasználókat, vagy naplózza a hibát kivizsgálás céljából.
+**Mit tegyek, ha a betöltött fájlformátum nem egyezik meg a várt formátummal?**  
+Kezelje ezt kivételkezeléssel, hogy figyelmeztesse a felhasználókat, vagy naplózza a hibát kivizsgálás céljából.
 
-**5. kérdés: Vannak-e teljesítménybeli szempontok az Aspose.Imaging használatakor?**
-V5: Igen, a hatékony memóriakezelés és az erőforrás-elhelyezés fontos. `using` utasításokat, és optimalizálja a kódját a jobb teljesítmény érdekében.
+**Vannak-e teljesítménybeli szempontok az Aspose.Imaging használatakor?**  
+Igen, a hatékony memóriakezelés és az erőforrás-elhelyezés fontos. `using` utasításokat, és optimalizálja a kódját a jobb teljesítmény érdekében.
 
 ## Erőforrás
 - [Aspose.Imaging .NET dokumentáció](https://reference.aspose.com/imaging/net/)

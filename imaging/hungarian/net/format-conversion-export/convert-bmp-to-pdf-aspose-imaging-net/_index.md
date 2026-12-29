@@ -116,20 +116,21 @@ Most már megismerkedtél azzal, hogyan konvertálhatsz BMP képeket PDF fájlok
 Következő lépésként érdemes lehet az Aspose.Imaging egyéb funkcióit is megismerni, vagy mélyebben beleásni magunkat a speciális lehetőségekbe, mint például a vízjelek hozzáadása vagy a PDF-fájlok tömörítése.
 
 ## GYIK szekció
-**1. kérdés: Konvertálhatok egyszerre több BMP-t?**
-V1: Igen, kötegelt feldolgozást végezhet a képeken egy könyvtáron keresztüli iterációval, és az átalakítási logikát alkalmazza minden fájlra.
 
-**2. kérdés: Az Aspose.Imaging kereskedelmi célú felhasználása ingyenes?**
-A2: Próbaverzió elérhető, de kereskedelmi használatra licenc beszerzése szükséges. Látogassa meg a következőt: [Vásárlás](https://purchase.aspose.com/buy) további részletekért.
+**Konvertálhatok egyszerre több BMP-t?**  
+Igen, kötegelt feldolgozást végezhet a képeken egy könyvtáron keresztüli iterációval, és az átalakítási logikát alkalmazza minden fájlra.
 
-**3. kérdés: Hogyan javíthatom ki a konverziós hibákat?**
-V3: Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy az Aspose.Imaging megfelelően telepítve van. További információ: [Támogatási fórum](https://forum.aspose.com/c/imaging/14) ha a problémák továbbra is fennállnak.
+**Az Aspose.Imaging kereskedelmi célú felhasználása ingyenes?**  
+Próbaverzió elérhető, de kereskedelmi használatra licenc beszerzése szükséges. Látogassa meg a következőt: [Vásárlás](https://purchase.aspose.com/buy) további részletekért.
 
-**4. kérdés: Módosíthatom a PDF dokumentum tulajdonságait a konvertálás során?**
-V4: Igen, beállíthat különféle dokumentuminformációs tulajdonságokat, például címet, szerzőt vagy kulcsszavakat a következő használatával: `PdfDocumentInfo`.
+**Hogyan javíthatom ki a konverziós hibákat?**  
+Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy az Aspose.Imaging megfelelően telepítve van. További információ: [Támogatási fórum](https://forum.aspose.com/c/imaging/14) ha a problémák továbbra is fennállnak.
 
-**5. kérdés: Milyen alternatívái vannak az Aspose.Imagingnek a BMP PDF-be konvertálásához?**
-V5: További könyvtárak közé tartozik az ImageMagick és a Ghostscript, bár ezek további konfigurációt igényelhetnek az Aspose.Imaging egyszerűsített megközelítéséhez képest.
+**Módosíthatom a PDF dokumentum tulajdonságait a konvertálás során?**  
+Igen, beállíthat különféle dokumentuminformációs tulajdonságokat, például címet, szerzőt vagy kulcsszavakat a következő használatával: `PdfDocumentInfo`.
+
+**Milyen alternatívái vannak az Aspose.Imagingnek a BMP PDF-be konvertálásához?**  
+További könyvtárak közé tartozik az ImageMagick és a Ghostscript, bár ezek további konfigurációt igényelhetnek az Aspose.Imaging egyszerűsített megközelítéséhez képest.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/imaging/net/)

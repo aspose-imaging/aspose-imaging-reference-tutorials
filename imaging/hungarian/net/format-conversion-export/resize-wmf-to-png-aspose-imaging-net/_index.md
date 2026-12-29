@@ -136,19 +136,20 @@ Az útmutató követésével megtanultad, hogyan méretezhetsz át egy WMF képe
 Az Aspose.Imaginggel való folytatáshoz fedezz fel további funkciókat, mint például a speciális szerkesztés vagy a formátumkonverziók. Próbáld ki ezeket a technikákat a következő projektedben is!
 
 ## GYIK szekció
-**1. kérdés: Átméretezhetem a WMF-től eltérő képeket az Aspose.Imaging használatával?**
+
+**Átméretezhetem a WMF-től eltérő képeket az Aspose.Imaging használatával?**  
 Igen, a könyvtár különféle formátumokat támogat, beleértve a JPEG, BMP és GIF fájlokat.
 
-**2. kérdés: Hogyan kezeljem a képfeldolgozás során fellépő hibákat?**
+**Hogyan kezeljem a képfeldolgozás során fellépő hibákat?**  
 A kritikus szakaszok köré try-catch blokkokat kell bevezetni a kivételek hatékony kezelése érdekében.
 
-**3. kérdés: Van-e méretkorlátozás a kép átméretezésekor?**
+**Van-e méretkorlátozás a kép átméretezésekor?**  
 Bár a könyvtár nagy fájlokat is képes kezelni, vegye figyelembe a rendkívül nagy felbontású képek teljesítményre gyakorolt hatásait.
 
-**4. kérdés: Automatizálhatom ezt a folyamatot kötegelt módban?**
+**Automatizálhatom ezt a folyamatot kötegelt módban?**  
 Igen, írd meg ezeket a lépéseket szkriptben, és futtasd őket több fájlon a .NET fájlkezelési képességeinek használatával.
 
-**5. kérdés: Milyen long tail kulcsszavak kapcsolódnak ehhez az oktatóanyaghoz?**
+**Milyen long tail kulcsszavak kapcsolódnak ehhez az oktatóanyaghoz?**  
 „WMF kép átméretezése az Aspose.Imaging segítségével”, „WMF konvertálása PNG-vé C#-ban” és „Aspose.Imaging.NET képfeldolgozás”.
 
 ## Erőforrás

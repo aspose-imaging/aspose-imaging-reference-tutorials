@@ -185,20 +185,20 @@ Miközben folytatod az Aspose.Imaging felfedezését, érdemes lehet belemerüln
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a különböző képformátumokat?**
-A1: Az Aspose.Imaging számos formátumot támogat. A következővel konvertálhat közöttük: `Image.save()` a megadott kívánt formátummal.
+**Hogyan kezelhetem a különböző képformátumokat?**  
+A: Az Aspose.Imaging számos formátumot támogat. A következővel konvertálhat közöttük: `Image.save()` a megadott kívánt formátummal.
 
-**2. kérdés: Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**
-A2: Igen, több képet is feldolgozhat egy ciklusban vagy párhuzamos adatfolyamok használatával a teljesítmény javítása érdekében.
+**Használhatom az Aspose.Imaging programot képek kötegelt feldolgozásához?**  
+A: Igen, több képet is feldolgozhat egy ciklusban vagy párhuzamos adatfolyamok használatával a teljesítmény javítása érdekében.
 
-**3. kérdés: Milyen gyakori hibaelhárítási tippeket használhatok grafikus objektumokkal való munka során?**
-A3: Grafikák létrehozása előtt győződjön meg arról, hogy a kép teljesen be van töltve. A kivételeket megfelelően kezelje, hogy a rajzolási műveletek során felmerülő problémákat észlelje.
+**Milyen gyakori hibaelhárítási tippeket használhatok grafikus objektumokkal való munka során?**  
+A: Grafikák létrehozása előtt győződjön meg arról, hogy a kép teljesen be van töltve. A kivételeket megfelelően kezelje, hogy a rajzolási műveletek során felmerülő problémákat észlelje.
 
-**4. kérdés: Vannak-e méretkorlátok a feldolgozható képek tekintetében?**
-A4: Bár az Aspose.Imaging hatékonyan kezeli a nagy fájlokat, a rendkívül nagy felbontású képek memóriahasználatával kell foglalkozni.
+**Vannak-e méretkorlátok a feldolgozható képek tekintetében?**  
+A: Bár az Aspose.Imaging hatékonyan kezeli a nagy fájlokat, a rendkívül nagy felbontású képek memóriahasználatával kell foglalkozni.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Imaging-et más Java keretrendszerekkel?**
-A5: Az Aspose.Imaging kompatibilis a legtöbb Java keretrendszerrel. Könnyen beilleszthető webes alkalmazásokba Spring vagy önálló asztali alkalmazások segítségével.
+**Hogyan integrálhatom az Aspose.Imaging-et más Java keretrendszerekkel?**  
+A: Az Aspose.Imaging kompatibilis a legtöbb Java keretrendszerrel. Könnyen beilleszthető webes alkalmazásokba Spring vagy önálló asztali alkalmazások segítségével.
 
 ## Erőforrás
 

@@ -189,17 +189,17 @@ Készen állsz a tanultak alkalmazására? Kezdd a mellékelt kódrészletek meg
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a licencelési problémákat az Aspose.Imaging használatakor?**
+**Hogyan kezeljem a licencelési problémákat az Aspose.Imaging használatakor?**  
 1. válasz: Kezdje egy ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a weboldalukon. Hosszú távú használat esetén érdemes lehet teljes licencet vásárolni.
 
-**2. kérdés: Milyen fájlformátumokat támogat az Aspose.Imaging a BMP, JPEG, PNG és TIFF mellett?**
-A2: Több mint 20 különböző képformátumot támogat, beleértve a GIF-et, a WebP-t, a PSD-t és egyebeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/imaging/net/) egy átfogó listáért.
+**Milyen fájlformátumokat támogat az Aspose.Imaging a BMP, JPEG, PNG és TIFF mellett?**  
+Több mint 20 különböző képformátumot támogat, beleértve a GIF-et, a WebP-t, a PSD-t és egyebeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/imaging/net/) egy átfogó listáért.
 
-**3. kérdés: Testreszabhatom a tömörítési beállításokat képek exportálásakor?**
-V3: Igen, az Aspose.Imaging részletes vezérlést kínál a tömörítési beállítások felett formátumspecifikus opciókon keresztül, mint például `JpegOptions`, `PngOptions`, stb.
+**Testreszabhatom a tömörítési beállításokat képek exportálásakor?**  
+Igen, az Aspose.Imaging részletes vezérlést kínál a tömörítési beállítások felett formátumspecifikus opciókon keresztül, mint például `JpegOptions`, `PngOptions`, stb.
 
-**4. kérdés: Támogatott a képek kötegelt feldolgozása?**
-V4: Teljesen biztos! A .NET párhuzamos programozási technikáival több fájlt is hatékonyan feldolgozhat.
+**Támogatott a képek kötegelt feldolgozása?**  
+Teljesen biztos! A .NET párhuzamos programozási technikáival több fájlt is hatékonyan feldolgozhat.
 
-**5. kérdés: Hogyan oldhatom meg az Aspose.Imaging gyakori problémáit?**
-A5: Ellenőrizze a [támogatási fórum](https://forum.aspose.com/c/imaging/14) gyakori problémák megoldásaiért, és tekintse meg a széleskörű [dokumentáció](https://reference.aspose.com/imaging/net/) útmutatásért.
+**Hogyan oldhatom meg az Aspose.Imaging gyakori problémáit?**  
+Ellenőrizze a [támogatási fórum](https://forum.aspose.com/c/imaging/14) gyakori problémák megoldásaiért, és tekintse meg a széleskörű [dokumentáció](https://reference.aspose.com/imaging/net/) útmutatásért.

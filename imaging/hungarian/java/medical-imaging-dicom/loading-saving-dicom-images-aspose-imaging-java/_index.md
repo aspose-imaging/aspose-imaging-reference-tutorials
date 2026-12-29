@@ -181,19 +181,19 @@ Fontold meg a különböző képformátumok kipróbálását, és további, az A
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Imaging-et más képformátumokhoz?**  
+**Használhatom az Aspose.Imaging-et más képformátumokhoz?**  
 Igen, az Aspose.Imaging a DICOM-on és a PNG-n kívül számos képformátumot támogat.
 
-**2. kérdés: Hogyan kezeljem a képek betöltésekor fellépő hibákat?**  
+**Hogyan kezeljem a képek betöltésekor fellépő hibákat?**  
 Használj try-catch blokkokat a kivételek hatékony kezelésére a képbetöltési folyamat során.
 
-**3. kérdés: Támogatott a DICOM fájlok kötegelt feldolgozása?**  
+**Támogatott a DICOM fájlok kötegelt feldolgozása?**  
 A kötegelt feldolgozás megvalósítható egy DICOM fájlokból álló könyvtáron keresztüli iterációval, szabványos Java fájlkezelési technikák használatával.
 
-**4. kérdés: Mennyibe kerül a licencelés az Aspose.Imaging esetében?**  
+**Mennyibe kerül a licencelés az Aspose.Imaging esetében?**  
 A licencelési részletek és az árak a következő címen találhatók: [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
 
-**5. kérdés: Vannak-e rendszerkövetelmények az Aspose.Imaging futtatásához?**  
+**Vannak-e rendszerkövetelmények az Aspose.Imaging futtatásához?**  
 Győződjön meg róla, hogy telepítve van egy kompatibilis JDK. Nincsenek konkrét operációs rendszerre vonatkozó korlátozások, így sokoldalúan használható különböző platformokon.
 
 ## Erőforrás
