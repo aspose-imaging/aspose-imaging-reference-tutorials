@@ -189,7 +189,7 @@ namespace AsposeImagingSetup
 ## ส่วนคำถามที่พบบ่อย
 
 1. **ฉันจะตั้งค่า Aspose.Imaging สำหรับ .NET ได้อย่างไร**
-   - ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet หรือใช้ .NET CLI กับ `dotnet add package Aspose-Imaging`.
+   - ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet หรือใช้ .NET CLI กับ `dotnet add package Aspose.Imaging`.
 2. **ฉันสามารถกู้คืนไฟล์ TIFF ที่เสียหายทุกประเภทโดยใช้ Aspose.Imaging ได้หรือไม่**
    - แม้ว่า Aspose.Imaging จะทรงพลัง แต่ประสิทธิภาพของมันอาจแตกต่างกันไป ขึ้นอยู่กับขอบเขตและลักษณะของความเสียหาย
 3. **ต้องมีใบอนุญาตเพื่อใช้ Aspose.Imaging หรือไม่?**

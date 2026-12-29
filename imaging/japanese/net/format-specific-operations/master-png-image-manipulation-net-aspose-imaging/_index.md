@@ -87,7 +87,7 @@ Aspose.Imagingを使えば、既存のPNGファイルの読み込みが簡単で
 
 #### ステップ1: PNG画像を読み込む
 
-まず、画像のあるディレクトリを指定して、 `Image。Load`.
+まず、画像のあるディレクトリを指定して、 `Image.Load`.
 
 ```csharp
 using System.IO;

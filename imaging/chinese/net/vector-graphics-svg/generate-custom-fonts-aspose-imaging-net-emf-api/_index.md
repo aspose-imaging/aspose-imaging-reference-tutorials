@@ -121,7 +121,7 @@ using (EmfImage emf = new EmfImage(700, 100))
 *解释*：代码片段演示了如何创建 EMF 对象、使用所需属性配置字体记录以及如何使用字形索引呈现文本。
 
 #### 故障排除提示：
-- 确保字体文件夹路径设置正确 `FontSettings。SetFontsFolder`.
+- 确保字体文件夹路径设置正确 `FontSettings.SetFontsFolder`.
 - 检查是否存在可能导致运行时错误的缺失依赖项。
 - 验证 Aspose.Imaging 是否正确安装。
 

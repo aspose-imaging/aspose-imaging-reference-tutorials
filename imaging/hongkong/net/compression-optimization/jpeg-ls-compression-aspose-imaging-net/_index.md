@@ -121,7 +121,7 @@ using (JpegImage jpegImage = (JpegImage)Image.Load(outputJpegFileName))
     // 繼續進行 PNG 轉換設置
 }
 ```
-**解釋：** 使用以下方式載入先前儲存的 JPEG-LS 文件 `Image。Load()`.
+**解釋：** 使用以下方式載入先前儲存的 JPEG-LS 文件 `Image.Load()`.
 
 ##### 步驟 2：配置轉換選項
 ```csharp

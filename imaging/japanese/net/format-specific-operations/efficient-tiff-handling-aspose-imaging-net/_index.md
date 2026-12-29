@@ -171,7 +171,7 @@ Aspose.Imaging for .NET を実装して TIFF 画像を効率的に読み込み�
 これは、TIFF を含む複数の形式をサポートする、.NET アプリケーションで画像を処理するための強力なライブラリです。
 
 **画像を読み込むときにバッファ サイズのヒントを設定するにはどうすればよいですか?**  
-使用 `LoadOptions { BufferSizeHint = <size> }` 通話中 `Image。Load`.
+使用 `LoadOptions { BufferSizeHint = <size> }` 通話中 `Image.Load`.
 
 **Aspose.Imaging は TIFF 以外の画像形式も処理できますか?**  
 はい、JPEG、PNG、BMP など、幅広い画像形式をサポートしています。

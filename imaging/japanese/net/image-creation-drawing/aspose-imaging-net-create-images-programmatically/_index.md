@@ -160,7 +160,7 @@ Aspose.Imaging for .NET を使用する場合は、次のパフォーマンス�
 これは、.NET アプリケーション内でプログラムによって画像を作成、編集、変換するために使用されます。
 
 **.NET プロジェクトに Aspose.Imaging をインストールするにはどうすればよいですか?**  
-.NET CLIまたはパッケージマネージャーを使用して `dotnet add package Aspose.Imaging` または `Install-Package Aspose。Imaging`.
+.NET CLIまたはパッケージマネージャーを使用して `dotnet add package Aspose.Imaging` または `Install-Package Aspose.Imaging`.
 
 **Aspose.Imaging を使用して画像内にカスタム図形を作成できますか?**  
 はい、Graphics オブジェクトを使用して、楕円や多角形などのさまざまな図形を描画できます。

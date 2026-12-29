@@ -160,7 +160,7 @@ Aspose.Imaging for .NET 功能多样。以下是该库的一些实际应用：
 它用于在 .NET 应用程序内以编程方式创建、编辑和转换图像。
 
 **如何在我的.NET项目中安装Aspose.Imaging？**  
-使用 .NET CLI 或包管理器 `dotnet add package Aspose.Imaging` 或者 `Install-Package Aspose。Imaging`.
+使用 .NET CLI 或包管理器 `dotnet add package Aspose.Imaging` 或者 `Install-Package Aspose.Imaging`.
 
 **我可以使用 Aspose.Imaging 在图像中创建自定义形状吗？**  
 是的，您可以使用 Graphics 对象绘制各种形状，如椭圆和多边形。

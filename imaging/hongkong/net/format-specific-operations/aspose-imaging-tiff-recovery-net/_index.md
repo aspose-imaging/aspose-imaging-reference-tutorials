@@ -189,7 +189,7 @@ Aspose.Imaging 的 TIFF 復原功能可應用於各種實際場景：
 ## 常見問題部分
 
 **如何設定 Aspose.Imaging for .NET？**  
-透過 NuGet 套件管理器安裝或使用 .NET CLI `dotnet add package Aspose。Imaging`.
+透過 NuGet 套件管理器安裝或使用 .NET CLI `dotnet add package Aspose.Imaging`.
 
 **我可以使用 Aspose.Imaging 恢復任何類型的損壞的 TIFF 檔案嗎？**  
 儘管 Aspose.Imaging 功能強大，但其有效性會根據損壞的程度和性質而有所不同。

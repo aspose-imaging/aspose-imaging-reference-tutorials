@@ -88,7 +88,7 @@ weight: 1
 - **What is the fastest way to compress PNG to JPEG?** Load the PNG with `Image.load()` and save using `JpegOptions` with a quality of 85–90.  
 - **Do I need a license for large files?** A temporary or paid license removes evaluation limits and enables full‑memory handling.  
 - **Can I process many files at once?** Yes—iterate over a directory and reuse the same `JpegOptions` instance for batch conversion.  
-- **Which Maven artifact do I add?** `com.aspose:aspose-imaging-java`.  
+- **Which Maven artifact do I add?** `com.aspose:aspose-imaging`.  
 - **Is JPEG lossless?** No, JPEG is lossy; choose a quality level that balances size and visual fidelity.
 
 ## Τι είναι το how to compress PNG;

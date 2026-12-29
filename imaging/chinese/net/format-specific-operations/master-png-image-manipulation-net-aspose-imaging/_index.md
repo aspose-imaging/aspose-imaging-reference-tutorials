@@ -87,7 +87,7 @@ using Aspose.Imaging;
 
 #### 步骤1：加载PNG图像
 
-首先，指定包含图像的目录并使用 `Image。Load`.
+首先，指定包含图像的目录并使用 `Image.Load`.
 
 ```csharp
 using System.IO;

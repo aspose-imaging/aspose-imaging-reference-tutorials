@@ -171,7 +171,7 @@ image.Save(outputPath, new TiffOptions(TiffExpectedFormat.Default));
 它是一個用於在 .NET 應用程式中處理影像的強大函式庫，支援包括 TIFF 在內的多種格式。
 
 **如何在載入影像時設定緩衝區大小提示？**  
-使用 `LoadOptions { BufferSizeHint = <size> }` 通話時 `Image。Load`.
+使用 `LoadOptions { BufferSizeHint = <size> }` 通話時 `Image.Load`.
 
 **Aspose.Imaging 除了 TIFF 之外還能處理其他影像格式嗎？**  
 是的，它支援多種影像格式，包括 JPEG、PNG、BMP 等。

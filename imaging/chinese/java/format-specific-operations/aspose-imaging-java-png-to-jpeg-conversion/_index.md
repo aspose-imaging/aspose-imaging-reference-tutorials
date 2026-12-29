@@ -86,7 +86,7 @@ weight: 1
 - **压缩 PNG 为 JPEG 的最快方法是什么？** 使用 `Image.load()` 加载 PNG，并使用质量为 85–90 的 `JpegOptions` 保存。  
 - **处理大型文件是否需要许可证？** 临时或付费许可证可解除评估限制并启用完整内存处理。  
 - **我可以一次处理多个文件吗？** 可以——遍历目录并在批量转换时复用同一个 `JpegOptions` 实例。  
-- **需要添加哪个 Maven 构件？** `com.aspose:aspose-imaging-java`。  
+- **需要添加哪个 Maven 构件？** `com.aspose:aspose-imaging`。  
 - **JPEG 是无损的吗？** 不是，JPEG 是有损的；请选择在文件大小和视觉保真度之间取得平衡的质量等级。
 
 ## 什么是压缩 PNG？

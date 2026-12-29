@@ -88,7 +88,7 @@ We współczesnych aplikacjach internetowych i mobilnych, **sposób kompresji PN
 - **Jaki jest najszybszy sposób kompresji PNG do JPEG?** Załaduj PNG przy pomocy `Image.load()` i zapisz używając `JpegOptions` z jakością 85–90.  
 - **Czy potrzebna jest licencja dla dużych plików?** Tymczasowa lub płatna licencja usuwa ograniczenia wersji ewaluacyjnej i umożliwia pełne zarządzanie pamięcią.  
 - **Czy mogę przetwarzać wiele plików jednocześnie?** Tak — iteruj po katalogu i ponownie używaj tej samej instancji `JpegOptions` w konwersji wsadowej.  
-- **Jaką zależność Maven dodać?** `com.aspose:aspose-imaging-java`.  
+- **Jaką zależność Maven dodać?** `com.aspose:aspose-imaging`.  
 - **Czy JPEG jest bezstratny?** Nie, JPEG jest stratny; wybierz poziom jakości, który równoważy rozmiar i jakość wizualną.
 
 ## Co to jest kompresja PNG?

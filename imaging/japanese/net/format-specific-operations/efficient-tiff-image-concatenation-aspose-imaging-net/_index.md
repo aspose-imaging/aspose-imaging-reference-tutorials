@@ -82,7 +82,7 @@ license.SetLicense("Aspose.Imaging.lic");
    ```
 
 2. **画像をメモリに読み込む**：
-   リストを反復処理し、各画像をロードします。 `Aspose。Imaging.Image.Load`.
+   リストを反復処理し、各画像をロードします。 `Aspose.Imaging.Image.Load`.
    ```csharp
    List<TiffImage> images = new List<TiffImage>();
    try

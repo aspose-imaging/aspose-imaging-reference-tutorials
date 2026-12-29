@@ -155,7 +155,7 @@ image.Save();
 ## 常见问题解答部分
 
 **如何安装 Aspose.Imaging for .NET？**  
-通过 NuGet 包管理器或 CLI 安装 `dotnet add package Aspose。Imaging`.
+通过 NuGet 包管理器或 CLI 安装 `dotnet add package Aspose.Imaging`.
 
 **什么是贝塞尔曲线，为什么要使用它？**  
 贝塞尔曲线允许点之间平滑过渡。它被广泛应用于图形设计中，以提高精确度。

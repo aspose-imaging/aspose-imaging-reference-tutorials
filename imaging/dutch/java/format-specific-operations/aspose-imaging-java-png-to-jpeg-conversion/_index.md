@@ -88,7 +88,7 @@ In moderne web‑ en mobiele toepassingen kan **how to compress PNG** efficiënt
 - **Wat is de snelste manier om PNG naar JPEG te comprimeren?** Laad de PNG met `Image.load()` en sla op met `JpegOptions` met een kwaliteit van 85–90.  
 - **Heb ik een licentie nodig voor grote bestanden?** Een tijdelijke of betaalde licentie verwijdert evaluatielimieten en maakt volledige geheugenafhandeling mogelijk.  
 - **Kan ik veel bestanden tegelijk verwerken?** Ja — iterate over een map en hergebruik dezelfde `JpegOptions`‑instantie voor batchconversie.  
-- **Welke Maven‑artifact voeg ik toe?** `com.aspose:aspose-imaging-java`.  
+- **Welke Maven‑artifact voeg ik toe?** `com.aspose:aspose-imaging`.  
 - **Is JPEG verliesvrij?** Nee, JPEG is lossy; kies een kwaliteitsniveau dat grootte en visuele getrouwheid in balans brengt.
 
 ## Wat is how to compress PNG?

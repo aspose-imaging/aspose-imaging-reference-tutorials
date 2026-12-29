@@ -82,7 +82,7 @@ license.SetLicense("Aspose.Imaging.lic");
    ```
 
 2. **將圖像載入到記憶體中**：
-   遍歷列表並使用加載每個圖像 `Aspose。Imaging.Image.Load`.
+   遍歷列表並使用加載每個圖像 `Aspose.Imaging.Image.Load`.
    ```csharp
    List<TiffImage> images = new List<TiffImage>();
    try

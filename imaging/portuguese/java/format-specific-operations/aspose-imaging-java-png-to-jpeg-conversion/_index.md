@@ -88,7 +88,7 @@ Em aplicações web e móveis modernas, **how to compress PNG** de forma eficien
 - **Qual é a maneira mais rápida de comprimir PNG para JPEG?** Carregue o PNG com `Image.load()` e salve usando `JpegOptions` com qualidade de 85–90.  
 - **Preciso de licença para arquivos grandes?** Uma licença temporária ou paga remove limites de avaliação e permite o manuseio completo de memória.  
 - **Posso processar muitos arquivos de uma vez?** Sim — itere sobre um diretório e reutilize a mesma instância de `JpegOptions` para conversão em lote.  
-- **Qual artefato Maven devo adicionar?** `com.aspose:aspose-imaging-java`.  
+- **Qual artefato Maven devo adicionar?** `com.aspose:aspose-imaging`.  
 - **JPEG é sem perdas?** Não, JPEG é com perdas; escolha um nível de qualidade que equilibre tamanho e fidelidade visual.
 
 ## O que é how to compress PNG?

@@ -86,7 +86,7 @@ weight: 1
 - **PNG를 JPEG로 가장 빠르게 압축하는 방법은?** PNG를 `Image.load()` 로 로드하고 품질 85–90의 `JpegOptions` 로 저장합니다.  
 - **대용량 파일에 라이선스가 필요합니까?** 임시 또는 유료 라이선스를 사용하면 평가 제한이 해제되고 전체 메모리 처리가 가능합니다.  
 - **한 번에 많은 파일을 처리할 수 있나요?** 예—디렉터리를 순회하면서 동일한 `JpegOptions` 인스턴스를 재사용하여 배치 변환을 수행합니다.  
-- **추가해야 할 Maven 아티팩트는?** `com.aspose:aspose-imaging-java`.  
+- **추가해야 할 Maven 아티팩트는?** `com.aspose:aspose-imaging`.  
 - **JPEG는 무손실인가요?** 아니요, JPEG는 손실 압축이며 크기와 시각적 품질 사이의 균형을 맞추는 품질 수준을 선택해야 합니다.
 
 ## "how to compress PNG"란 무엇인가?

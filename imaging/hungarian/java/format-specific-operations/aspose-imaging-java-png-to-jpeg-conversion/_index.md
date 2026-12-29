@@ -88,7 +88,7 @@ A modern web- és mobilalkalmazásokban a **how to compress PNG** hatékony vég
 - **Mi a leggyorsabb módja a PNG JPEG‑re tömörítésének?** Töltsd be a PNG‑t az `Image.load()`‑val, és mentsd el `JpegOptions`‑szel, 85–90 minőség mellett.  
 - **Szükségem van licencre nagy fájlokhoz?** Egy ideiglenes vagy fizetett licenc eltávolítja a kiértékelési korlátokat és lehetővé teszi a teljes memória kezelését.  
 - **Feldolgozhatok sok fájlt egyszerre?** Igen – iterálj egy könyvtáron, és használd újra ugyanazt a `JpegOptions` példányt a kötegelt konverzióhoz.  
-- **Mely Maven artefaktot kell hozzáadni?** `com.aspose:aspose-imaging-java`.  
+- **Mely Maven artefaktot kell hozzáadni?** `com.aspose:aspose-imaging`.  
 - **A JPEG veszteségmentes?** Nem, a JPEG veszteséges; válassz egy minőségi szintet, amely egyensúlyt teremt a méret és a vizuális hűség között.
 
 ## Mi a how to compress PNG?

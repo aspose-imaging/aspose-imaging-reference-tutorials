@@ -87,7 +87,7 @@ Modern web ve mobil uygulamalarda, **how to compress PNG** verimli bir şekilde 
 - **PNG'yi JPEG'e sıkıştırmanın en hızlı yolu nedir?** PNG'yi `Image.load()` ile yükleyin ve kalite 85–90 olan `JpegOptions` ile kaydedin.  
 - **Büyük dosyalar için lisansa ihtiyacım var mı?** Geçici veya ücretli lisans, değerlendirme sınırlamalarını kaldırır ve tam bellek kullanımını etkinleştirir.  
 - **Birçok dosyayı aynı anda işleyebilir miyim?** Evet—bir dizini yineleyin ve toplu dönüşüm için aynı `JpegOptions` örneğini yeniden kullanın.  
-- **Hangi Maven artefaktını eklemeliyim?** `com.aspose:aspose-imaging-java`.  
+- **Hangi Maven artefaktını eklemeliyim?** `com.aspose:aspose-imaging`.  
 - **JPEG kayıpsız mı?** Hayır, JPEG kayıplıdır; boyut ve görsel doğruluk arasında denge kuracak bir kalite seviyesi seçin.  
 
 ## how to compress PNG nedir?

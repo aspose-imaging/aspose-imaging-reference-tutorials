@@ -194,4 +194,4 @@ Aspose.Imaging を使用してアプリケーションのパフォーマンス�
 A1: try-catchブロックを使って `Image.Load` 発生したエラーを適切に管理する方法。
 
 **Q2: 不足しているフォントの置換に「Comic Sans MS」以外のフォントを使用できますか?**
-A2: はい、インストールされているフォントをデフォルトのフォールバックフォントとして設定できます。 `FontSettings。DefaultFontName`.
+A2: はい、インストールされているフォントをデフォルトのフォールバックフォントとして設定できます。 `FontSettings.DefaultFontName`.

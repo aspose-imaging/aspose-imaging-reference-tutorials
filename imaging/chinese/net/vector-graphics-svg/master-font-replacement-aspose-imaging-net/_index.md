@@ -194,4 +194,4 @@ for (int i = 0; i < files.Length; i++) {
 A1：在 `Image.Load` 方法来优雅地管理发生的任何错误。
 
 **问题2：我可以使用“Comic Sans MS”以外的字体来替换缺失的字体吗？**
-A2：是的，您可以通过修改以下方式将任何已安装的字体设置为默认备用字体： `FontSettings。DefaultFontName`.
+A2：是的，您可以通过修改以下方式将任何已安装的字体设置为默认备用字体： `FontSettings.DefaultFontName`.

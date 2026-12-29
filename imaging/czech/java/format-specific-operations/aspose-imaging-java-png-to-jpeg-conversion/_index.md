@@ -87,7 +87,7 @@ V moderních webových a mobilních aplikacích může **how to compress PNG** e
 - **Jaký je nejrychlejší způsob, jak komprimovat PNG na JPEG?** Načtěte PNG pomocí `Image.load()` a uložte pomocí `JpegOptions` s kvalitou 85–90.  
 - **Potřebuji licenci pro velké soubory?** Dočasná nebo placená licence odstraňuje omezení hodnocení a umožňuje plné zpracování v paměti.  
 - **Mohu zpracovávat mnoho souborů najednou?** Ano — iterujte přes adresář a opakovaně použijte stejnou instanci `JpegOptions` pro dávkovou konverzi.  
-- **Jaký Maven artefakt přidám?** `com.aspose:aspose-imaging-java`.  
+- **Jaký Maven artefakt přidám?** `com.aspose:aspose-imaging`.  
 - **Je JPEG bezztrátový?** Ne, JPEG je ztrátový; zvolte úroveň kvality, která vyvažuje velikost a vizuální věrnost.
 
 ## Co je how to compress PNG?

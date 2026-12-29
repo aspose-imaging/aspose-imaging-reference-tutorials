@@ -88,7 +88,7 @@ Dalam aplikasi web dan seluler modern, **cara mengompres PNG** secara efisien da
 - **Apa cara tercepat mengompres PNG ke JPEG?** Muat PNG dengan `Image.load()` dan simpan menggunakan `JpegOptions` dengan kualitas 85–90.  
 - **Apakah saya memerlukan lisensi untuk file besar?** Lisensi sementara atau berbayar menghapus batas evaluasi dan memungkinkan penanganan memori penuh.  
 - **Bisakah saya memproses banyak file sekaligus?** Ya—iterasi melalui direktori dan gunakan kembali instance `JpegOptions` yang sama untuk konversi batch.  
-- **Artifact Maven mana yang harus saya tambahkan?** `com.aspose:aspose-imaging-java`.  
+- **Artifact Maven mana yang harus saya tambahkan?** `com.aspose:aspose-imaging`.  
 - **Apakah JPEG lossless?** Tidak, JPEG bersifat lossy; pilih tingkat kualitas yang menyeimbangkan ukuran dan fidelitas visual.
 
 ## Apa itu cara mengompres PNG?

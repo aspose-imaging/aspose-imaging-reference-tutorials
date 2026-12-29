@@ -135,7 +135,7 @@ Aspose.Imaging を使用する場合は、次のヒントを考慮してくだ�
 開発者が .NET アプリケーション内で形式変換などの画像処理タスクを処理できるようにするライブラリ。
 
 **2. Aspose.Imaging をインストールするにはどうすればよいですか?**  
-NuGetパッケージマネージャーまたは.NET CLIを使用してインストールできます。 `dotnet add package Aspose。Imaging`.
+NuGetパッケージマネージャーまたは.NET CLIを使用してインストールできます。 `dotnet add package Aspose.Imaging`.
 
 **3. BMP以外の画像をPNGに変換できますか？**  
 はい、Aspose.Imaging は幅広い画像形式の変換をサポートしています。

@@ -135,7 +135,7 @@ image.Save(resultFile, options);
 一个允许开发人员在其 .NET 应用程序中处理图像处理任务（包括格式转换）的库。
 
 **2. 如何安装 Aspose.Imaging？**  
-您可以通过 NuGet 包管理器或使用 .NET CLI 安装它 `dotnet add package Aspose。Imaging`.
+您可以通过 NuGet 包管理器或使用 .NET CLI 安装它 `dotnet add package Aspose.Imaging`.
 
 **3. 我可以将 BMP 以外的图像转换为 PNG 吗？**  
 是的，Aspose.Imaging 支持多种图像格式的转换。

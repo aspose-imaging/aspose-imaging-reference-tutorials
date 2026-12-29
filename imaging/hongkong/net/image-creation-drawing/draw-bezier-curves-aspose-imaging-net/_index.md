@@ -155,7 +155,7 @@ image.Save();
 ## 常見問題部分
 
 **如何安裝 Aspose.Imaging for .NET？**  
-透過 NuGet 套件管理器或 CLI 安裝 `dotnet add package Aspose。Imaging`.
+透過 NuGet 套件管理器或 CLI 安裝 `dotnet add package Aspose.Imaging`.
 
 **什麼是貝塞爾曲線，為什麼要使用它？**  
 貝塞爾曲線允許點之間平滑過渡。它被廣泛應用於圖形設計中，以提高精確度。

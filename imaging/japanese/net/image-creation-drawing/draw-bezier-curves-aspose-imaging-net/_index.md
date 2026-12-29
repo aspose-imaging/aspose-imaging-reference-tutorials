@@ -155,7 +155,7 @@ Aspose.Imaging を使用する際のパフォーマンスを最適化するに�
 ## FAQセクション
 
 **Q1: Aspose.Imaging for .NET をインストールするにはどうすればよいですか?**  
-NuGetパッケージマネージャーまたはCLIを使用してインストールします。 `dotnet add package Aspose。Imaging`.
+NuGetパッケージマネージャーまたはCLIを使用してインストールします。 `dotnet add package Aspose.Imaging`.
 
 **Q2: ベジェ曲線とは何ですか? また、なぜ使用するのですか?**  
 ベジェ曲線は、点間の滑らかな遷移を可能にします。精密なグラフィックデザインに広く使用されています。

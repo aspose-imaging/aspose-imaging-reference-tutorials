@@ -75,7 +75,7 @@ going (Image image = Image.Load(dataDir + "/sample.dib"))
 }
 ```
 
-- **解釋：** 這 `Image.Load` 方法從指定路徑讀取影像。我們使用 `FileFormat` 屬性來取得和顯示目前影像格式 `Console。WriteLine`.
+- **解釋：** 這 `Image.Load` 方法從指定路徑讀取影像。我們使用 `FileFormat` 屬性來取得和顯示目前影像格式 `Console.WriteLine`.
 
 ### 以不同格式儲存影像
 使用 Aspose.Imaging 可以輕鬆在格式之間轉換影像：

@@ -82,7 +82,7 @@ license.SetLicense("Aspose.Imaging.lic");
    ```
 
 2. **将图像加载到内存中**：
-   遍历列表并使用加载每个图像 `Aspose。Imaging.Image.Load`.
+   遍历列表并使用加载每个图像 `Aspose.Imaging.Image.Load`.
    ```csharp
    List<TiffImage> images = new List<TiffImage>();
    try
