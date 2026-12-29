@@ -10,14 +10,6 @@ url: /ru/net/basic-drawing/draw-arc/
 weight: 10
 ---
 
-, ensure proper RTL formatting if needed" but Russian is LTR, ignore.
-
-Let's produce final content.
-
-We need to keep the initial shortcodes lines unchanged.
-
-Proceed.
-
 # Как нарисовать дугу с помощью Aspose.Imaging для .NET
 
 В мире обработки изображений **как нарисовать дугу** — это распространённая задача, которая может добавить визуальный акцент любой графике. С Aspose.Imaging для .NET вы можете создавать BMP‑изображения, задавать их размер и рисовать дугу карандашом (pen) всего в несколько строк C#. К концу этого руководства вы точно будете знать, как нарисовать дугу, задать фон графики и без труда сохранить полученный BMP‑файл.

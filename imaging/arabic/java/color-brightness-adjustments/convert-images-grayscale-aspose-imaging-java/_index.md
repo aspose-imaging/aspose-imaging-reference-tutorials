@@ -14,20 +14,6 @@ url: /ar/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
- code block placeholders unchanged.
-
-Also keep markdown formatting.
-
-Let's produce Arabic translation.
-
-Be careful with markdown list indentation.
-
-Let's translate.
-
-Arabic text direction: we can just write Arabic sentences; markdown will render.
-
-Proceed.
-
 # كيفية تخزين الصور مؤقتًا وتحويل الصور إلى تدرج الرمادي باستخدام Aspose.Imaging Java
 
 ## Introduction

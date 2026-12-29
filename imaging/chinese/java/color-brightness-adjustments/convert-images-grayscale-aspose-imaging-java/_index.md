@@ -12,14 +12,6 @@ url: /zh/java/color-brightness-adjustments/convert-images-grayscale-aspose-imagi
 weight: 1
 ---
 
- text.
-
-Let's produce Chinese translation.
-
-Be careful to keep markdown syntax.
-
-Proceed.
-
 # 如何使用 Aspose.Imaging Java 缓存图像并将图像转换为灰度
 
 ## Introduction
