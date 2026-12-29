@@ -8,12 +8,6 @@ url: /id/net/batch-processing-multi-threading/
 weight: 14
 ---
 
- blocks: none.
-
-Make sure to keep markdown formatting.
-
-Let's assemble.
-
 # Cara Multithread Aspose.Imaging di .NET: Pemrosesan Batch dan Tutorial Multi‑threading
 
 Dalam panduan ini, Anda akan menemukan **cara multithread Aspose.Imaging di .NET** sehingga Anda dapat mempercepat alur kerja batch gambar, mengurangi tekanan memori, dan memanfaatkan prosesor multi‑core modern sebaik‑baiknya. Kami akan menjelaskan konsep inti, menunjukkan mengapa pemrosesan gambar multi‑thread penting, dan mengarahkan Anda ke tutorial siap pakai yang mendemonstrasikan teknik ini dalam proyek nyata.

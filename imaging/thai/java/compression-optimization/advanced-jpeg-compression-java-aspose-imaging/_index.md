@@ -13,10 +13,6 @@ url: /th/java/compression-optimization/advanced-jpeg-compression-java-aspose-ima
 weight: 1
 ---
 
--backtop-button >}}
-
-Now produce final content. Ensure no extra explanation.
-
 # การเชี่ยวชาญการบีบอัด JPEG ขั้นสูงใน Java ด้วย Aspose.Imaging
 
 ## บทนำ

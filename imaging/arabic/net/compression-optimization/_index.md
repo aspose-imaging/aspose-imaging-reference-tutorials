@@ -7,18 +7,6 @@ url: /ar/net/compression-optimization/
 weight: 13
 ---
 
--backtop-button >}}
-
-We must keep them.
-
-Now ensure we preserve markdown formatting.
-
-Make sure to keep bullet list spacing with two spaces after each bullet? Not needed.
-
-Now produce final content with Arabic translations.
-
-Let's assemble.
-
 # دروس ضغط وتحسين الصور في .NET باستخدام Aspose.Imaging
 
 تحسين الصور ضروري لصفحات ويب سريعة التحميل، وتقليل تكاليف التخزين، وتوفير تجارب مستخدم أكثر سلاسة. في هذه الصفحة ستقوم **بإنشاء لوحات ألوان GIF مخصصة**، وتستكشف طرق الضغط غير الفاقد والفاقد، وتكتشف حيلًا لتعزيز الأداء لمجموعة واسعة من الصيغ—كل ذلك باستخدام مكتبة Aspose.Imaging القوية لـ .NET.

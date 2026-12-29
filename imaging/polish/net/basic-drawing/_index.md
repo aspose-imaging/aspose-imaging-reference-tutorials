@@ -10,12 +10,6 @@ url: /pl/net/basic-drawing/
 weight: 22
 ---
 
- **...** ..." we keep same.
-
-Now produce final content with all translations.
-
-Let's assemble.
-
 # Podstawowe rysowanie przy użyciu Aspose.Imaging dla .NET
 
 Jeśli kiedykolwiek zachwycała Cię piękno grafiki cyfrowej i zastanawiałeś się, jak ją tworzyć, jesteś we właściwym miejscu. **W tym przewodniku nauczysz się, jak tworzyć elipsę przy użyciu Aspose.Imaging dla .NET** oraz opanujesz inne niezbędne prymitywy rysowania. Aspose.Imaging dla .NET otwiera świat możliwości, pozwalając uwolnić Twoją kreatywność poprzez rysowanie. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz przygodę z grafiką .NET, te krok‑po‑kroku przewodniki uczynią proces prostym i przyjemnym.

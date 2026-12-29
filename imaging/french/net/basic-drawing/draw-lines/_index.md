@@ -10,18 +10,6 @@ url: /fr/net/basic-drawing/draw-lines/
 weight: 13
 ---
 
-"
-
-"Your Document Directory" keep as is? It's a placeholder string; we keep it unchanged but translate surrounding text.
-
-Now produce final content.
-
-Check for any "step‑by‑step" hyphen; keep same.
-
-Make sure to preserve markdown formatting.
-
-Let's craft.
-
 # Maîtriser le dessin de lignes avec Aspose.Imaging pour .NET
 
 Si vous souhaitez **créer une image aspose.imaging** et ajouter des lignes époustouflantes et précises dans votre application .NET, Aspose.Imaging pour .NET est un outil puissant qui peut vous aider à y parvenir. Dans ce tutoriel, nous vous guiderons à travers le processus de dessin de lignes avec Aspose.Imaging pour .NET. Ce guide pas‑à‑pas couvrira tout, de la configuration des espaces de noms nécessaires à la création de belles images avec des lignes.

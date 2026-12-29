@@ -7,10 +7,6 @@ url: /ko/net/batch-processing-multi-threading/
 weight: 14
 ---
 
- no fenced code block. There's inline code with backticks, keep them.
-
-Now produce final content.
-
 # Aspose.Imaging을 .NET에서 멀티스레드로 사용하는 방법: 배치 처리 및 멀티스레딩 튜토리얼
 
 이 가이드에서는 **.NET에서 Aspose.Imaging을 멀티스레드로 사용하는 방법**을 알아보게 됩니다. 이를 통해 배치 이미지 워크플로를 가속화하고 메모리 부담을 줄이며 최신 멀티코어 프로세서를 최대한 활용할 수 있습니다. 핵심 개념을 살펴보고 멀티스레드 이미지 처리가 왜 중요한지 설명하며, 실제 프로젝트에서 기술을 시연하는 바로 사용할 수 있는 튜토리얼을 안내합니다.
