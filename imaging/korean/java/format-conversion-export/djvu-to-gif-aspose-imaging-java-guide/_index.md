@@ -136,13 +136,13 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 `DjvuImage`는 Aspose.Imaging이 DjVu 문서를 표현하는 방식으로, 각 페이지를 개별 래스터 이미지로 노출합니다.
 
 - **단계 1: 필요한 클래스 가져오기**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **단계 2: 이미지 로드**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -155,14 +155,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions`는 색 깊이, 인터레이싱, 압축 수준 등 GIF‑특화 설정을 정의하는 클래스입니다.
 
 - **단계 1: 필요한 클래스 가져오기**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **단계 2: 내보내기 옵션 설정**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -183,13 +183,13 @@ exportOptions.setPalette(ColorPaletteHelper.create8Bit());
 `PageOptions`(또는 이미지 객체의 페이지‑범위 속성)는 Aspose.Imaging에게 어떤 페이지를 렌더링할지 알려주며, 다중 페이지 DjVu 파일에 필수적입니다.
 
 - **단계 1: 필요한 클래스 가져오기**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **단계 2: 페이지 범위 정의**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -204,7 +204,7 @@ exportOptions.setMultiPageOptions(multiPageOptions);
 `Image.save`는 앞서 정의한 `GifOptions`를 적용하여 실제 파일 쓰기를 수행합니다.
 
 - **단계 1: 내보내기 옵션을 사용하여 저장**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

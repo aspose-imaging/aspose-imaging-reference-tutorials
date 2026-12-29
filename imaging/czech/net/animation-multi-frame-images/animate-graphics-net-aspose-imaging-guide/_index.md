@@ -135,7 +135,8 @@ Ten/Ta/To `Scene` třída spravuje objekty a přehrávání animací. Používá
 - **PřidatObjekt**: Přidá grafické objekty do scény.
 - **Hrát**: Přehraje animaci aktualizací snímků na základě uplynulého času.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

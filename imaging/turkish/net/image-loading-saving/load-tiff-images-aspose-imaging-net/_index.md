@@ -90,6 +90,7 @@ Görüntü işleme veya analizi gerektiren uygulamalarla uğraşırken, görünt
 
 ```csharp
 string inputFileName = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

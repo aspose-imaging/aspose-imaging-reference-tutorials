@@ -107,7 +107,7 @@ Puoi ottenere l'ultima versione da [Aspose.Imaging for Java releases](https://re
     com.aspose.imaging.License license = new com.aspose.imaging.License();
     // Apply the license
     license.setLicense("path_to_your_license_file");
-    ```  
+```
 
 ## Come utilizzare una java image manipulation library per file EMF?
 

@@ -90,6 +90,7 @@ Primeiro, defina o caminho para o seu arquivo TIFF de entrada. Substitua `YOUR_D
 
 ```csharp
 string inputFileName = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

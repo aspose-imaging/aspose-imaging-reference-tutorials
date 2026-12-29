@@ -117,7 +117,7 @@ license.SetLicense("Aspose.Imaging.lic");
 
 1. **カスタムTIFFオプションを定義する**：
    サンプルあたりのビット数、圧縮方法などのパラメータを指定して、TIFF 画像の作成プロセスをカスタマイズします。
-   ```csharp
+```csharp
 tiffOptions createOptions = 新しい TiffOptions(TiffExpectedFormat.Default)
 {
     BitsPerSample = 新しいushort[] { 1 },
@@ -130,7 +130,7 @@ tiffOptions createOptions = 新しい TiffOptions(TiffExpectedFormat.Default)
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ catch (Exception ex)
 
 1. **出力イメージの初期化**：
    最初のソースイメージの最初のフレームから開始します。
-   ```csharp
+```csharp
 試す
 {
     foreach (画像内の変数入力)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

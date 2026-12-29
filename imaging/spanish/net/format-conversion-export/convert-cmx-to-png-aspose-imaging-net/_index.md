@@ -30,11 +30,11 @@ Antes de implementar nuestra conversión de imágenes, asegúrese de tener:
 ### Bibliotecas y configuración del entorno necesarias
 1. **Biblioteca de imágenes Aspose.Imaging**:Instale Aspose.Imaging para .NET utilizando uno de estos métodos:
    - **CLI de .NET**:
-     ```shell
+```shell
 dotnet agrega el paquete Aspose.Imaging
 ```
    - **Package Manager**:
-     ```powershell
+```powershell
 Install-Package Aspose.Imaging
 ```
    - **Interfaz de usuario del administrador de paquetes NuGet**:Busque "Aspose.Imaging" e instale la última versión.
@@ -52,7 +52,7 @@ Para comenzar a utilizar Aspose.Imaging, asegúrese de que esté correctamente i
 1. **Instalación**:Siga los pasos de instalación según su método preferido.
 2. **Inicialización de la licencia**:
    - Inicialice un archivo de licencia al inicio de su aplicación con:
-     ```csharp
+```csharp
 Aspose.Imaging.License licencia = nueva Aspose.Imaging.License();
 licencia.SetLicense("Aspose.Total.lic");
 ```
@@ -67,18 +67,18 @@ This section demonstrates how to load CMX image files from a directory and conve
 
 #### Step-by-Step Implementation
 1. **Define Directory Path**: Set up the path where your CMX images are stored.
-   ```csharp
+```csharp
 private const string DocumentDirectory = @"YOUR_DOCUMENT_DIRECTORY";
 ```
 2. **Especificar archivos de imagen**:Crea una matriz con los nombres de archivo de las imágenes CMX a convertir.
-   ```csharp
+```csharp
 cadena[] nombresDeArchivo = nueva cadena[] {
     "Rectángulo.cmx",
     // Agregue más archivos según sea necesario
 };
 ```
 3. **Conversion Logic**: Implement a method that loads each image and converts it to PNG.
-   ```csharp
+```csharp
 using Aspose.Imaging;
 using Aspose.Imaging.ImageOptions;
 

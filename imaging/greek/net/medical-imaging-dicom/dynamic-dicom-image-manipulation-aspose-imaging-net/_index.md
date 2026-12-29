@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Δείτε πώς μπορείτε να σχεδιάσετε ορθογώνια και ελλείψεις με διαφορετικά χρώματα:
 - **Ορθογώνιο παραλληλόγραμμο** καλύπτοντας όλα τα όρια:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.BlueViolet), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Πορτοκαλί Έλλειψη** κεντραρισμένο σε ένα σημείο:
   
-  ```csharp
+```csharp
 graphics.FillEllipse(new SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

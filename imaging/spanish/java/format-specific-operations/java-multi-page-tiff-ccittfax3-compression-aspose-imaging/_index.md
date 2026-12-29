@@ -138,12 +138,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## ¿Cómo crear una instancia de TiffImage en Java?
 
@@ -152,14 +152,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## ¿Cómo cargar y redimensionar imágenes de origen desde una carpeta?
 
@@ -177,7 +177,7 @@ Filtre el directorio objetivo en busca de archivos JPEG, lea cada imagen y redim
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -187,7 +187,7 @@ Filtre el directorio objetivo en busca de archivos JPEG, lea cada imagen y redim
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## ¿Cómo agregar cada imagen como un marco al TIFF multipágina?
 
@@ -210,7 +210,7 @@ Filtre el directorio objetivo en busca de archivos JPEG, lea cada imagen y redim
         }
         index++;
     }
-    ```  
+```
 
 ## ¿Cómo guardar el archivo TIFF multipágina final?
 
@@ -223,7 +223,7 @@ Llame al método `save` en la instancia `TiffImage`, pasando la ruta de salida d
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Aplicaciones prácticas
 

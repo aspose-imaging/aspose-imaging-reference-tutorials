@@ -137,12 +137,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Πώς να δημιουργήσετε ένα αντικείμενο TiffImage σε Java;
 
@@ -151,14 +151,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Πώς να φορτώσετε και να αλλάξετε το μέγεθος των πηγαίων εικόνων από φάκελο;
 
@@ -176,7 +176,7 @@ license.setLicense("path_to_your_license.lic");
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -186,7 +186,7 @@ license.setLicense("path_to_your_license.lic");
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Πώς να προσθέσετε κάθε εικόνα ως καρέ στο πολυ‑σελίδων TIFF;
 
@@ -209,7 +209,7 @@ license.setLicense("path_to_your_license.lic");
         }
         index++;
     }
-    ```  
+```
 
 ## Πώς να αποθηκεύσετε το τελικό πολυ‑σελίδων αρχείο TIFF;
 
@@ -222,7 +222,7 @@ license.setLicense("path_to_your_license.lic");
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Πρακτικές εφαρμογές
 

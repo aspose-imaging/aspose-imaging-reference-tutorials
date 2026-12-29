@@ -135,12 +135,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## วิธีสร้างอินสแตนซ์ TiffImage ใน Java?
 
@@ -149,14 +149,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## วิธีโหลดและปรับขนาดภาพต้นทางจากโฟลเดอร์?
 
@@ -174,7 +174,7 @@ license.setLicense("path_to_your_license.lic");
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -184,7 +184,7 @@ license.setLicense("path_to_your_license.lic");
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## วิธีเพิ่มแต่ละภาพเป็นเฟรมใน TIFF หลายหน้า?
 
@@ -207,7 +207,7 @@ license.setLicense("path_to_your_license.lic");
         }
         index++;
     }
-    ```  
+```
 
 ## วิธีบันทึกไฟล์ TIFF หลายหน้าสุดท้าย?
 
@@ -220,7 +220,7 @@ license.setLicense("path_to_your_license.lic");
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## การประยุกต์ใช้ในทางปฏิบัติ
 

@@ -100,6 +100,7 @@ string outputDir = @"YOUR_OUTPUT_DIRECTORY";
 
 // حفظ الصورة مع الاحتفاظ بالخيارات
 image.Save(outputDir + "result.png\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

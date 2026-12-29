@@ -128,12 +128,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## 如何在 Java 中建立 TiffImage 實例？
 `TiffImage` 代表記憶體中的多頁 TIFF 文件，並提供操作其框架的方法。首先，定義所有頁面共用的寬度與高度。然後使用先前建立的 `TiffOptions` 例項化 `TiffImage`。`TiffImage` 物件充當各個框架的容器，讓您在儲存最終檔案前能加入、移除或重新排序頁面。
@@ -141,14 +141,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## 如何從資料夾載入並調整來源圖像大小？
 篩選目標目錄中的 JPEG 檔案，讀取每張圖像，並將其調整大小以符合 TIFF 畫布。於加入框架前先調整大小可降低記憶體使用並加速儲存操作。將每個來源圖像轉換為所需的尺寸與像素格式，可確保頁面版面一致，並避免在將框架附加至 TIFF 文件時發生執行時錯誤。
@@ -165,7 +165,7 @@ license.setLicense("path_to_your_license.lic");
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -175,7 +175,7 @@ license.setLicense("path_to_your_license.lic");
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## 如何將每張圖像作為框架加入多頁 TIFF？
 `TiffFrame` 是在 TIFF 中保存單一頁面圖像及其相關中繼資料的物件。遍歷已調整大小的圖像，建立新的 `TiffFrame`，並將其附加至 `TiffImage`。每個框架會成為最終文件中的獨立頁面，函式庫會自動處理必要的中繼資料更新，如頁數與偏移量，確保產生有效的多頁 TIFF 結構。
@@ -197,7 +197,7 @@ license.setLicense("path_to_your_license.lic");
         }
         index++;
     }
-    ```  
+```
 
 ## 如何儲存最終的多頁 TIFF 檔案？
 在 `TiffImage` 實例上呼叫 `save` 方法，並傳入目標輸出路徑。函式庫會自動以 CCITTFAX3 壓縮寫入所有框架，並有效率地將資料串流至磁碟，同時關閉任何底層資源。儲存完成後，產生的檔案將包含所有頁面且已套用指定的壓縮，隨時可供分發或歸檔使用。
@@ -209,7 +209,7 @@ license.setLicense("path_to_your_license.lic");
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## 實務應用
 - **文件歸檔：** 以最小的儲存開銷保存掃描的合約、發票或法律紀錄。

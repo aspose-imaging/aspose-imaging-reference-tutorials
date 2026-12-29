@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 다양한 색상으로 사각형과 타원을 그리는 방법은 다음과 같습니다.
 - **구형** 전체 경계를 포괄함:
   
-  ```csharp
+```csharp
 그래픽.FillRectangle(새로운 SolidBrush(Color.BlueViolet), 이미지.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **오렌지 타원** 한 지점을 중심으로:
   
-  ```csharp
+```csharp
 그래픽.FillEllipse(새로운 SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

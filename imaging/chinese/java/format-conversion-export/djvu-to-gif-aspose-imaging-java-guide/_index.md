@@ -135,13 +135,13 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 `DjvuImage` 是 Aspose.Imaging 对 DjVu 文档的表示，将每页作为单独的光栅图像暴露。
 
 - **步骤 1：导入所需类**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **步骤 2：加载图像**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -154,14 +154,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions` 是定义 GIF 特定设置（如颜色深度、交错和压缩级别）的类。
 
 - **步骤 1：导入必要类**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **步骤 2：设置导出选项**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -182,13 +182,13 @@ exportOptions.setPalette(ColorPaletteHelper.create8Bit());
 `PageOptions`（或图像对象上的页面范围属性）告诉 Aspose.Imaging 要渲染哪些页面，这对于多页 DjVu 文件至关重要。
 
 - **步骤 1：导入所需类**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **步骤 2：定义页面范围**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -203,7 +203,7 @@ exportOptions.setMultiPageOptions(multiPageOptions);
 `Image.save` 执行实际的文件写入，应用先前定义的 `GifOptions`。
 
 - **步骤 1：使用导出选项保存**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

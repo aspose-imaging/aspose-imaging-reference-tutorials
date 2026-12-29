@@ -90,6 +90,7 @@ Aspose.Imaging for .NET을 사용하여 TIFF 이미지를 로드하는 방법을
 
 ```csharp
 string inputFileName = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

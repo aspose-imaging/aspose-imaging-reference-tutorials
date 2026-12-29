@@ -90,6 +90,7 @@ Tải hình ảnh là việc cơ bản khi xử lý các ứng dụng yêu cầu
 
 ```csharp
 string inputFileName = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

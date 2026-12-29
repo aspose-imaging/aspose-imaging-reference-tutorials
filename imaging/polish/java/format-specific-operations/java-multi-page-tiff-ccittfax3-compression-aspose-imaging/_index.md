@@ -137,12 +137,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Jak utworzyć instancję TiffImage w Javie?
 
@@ -151,14 +151,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Jak wczytać i zmienić rozmiar obrazów źródłowych z folderu?
 
@@ -176,7 +176,7 @@ Filtruj docelowy katalog pod kątem plików JPEG, odczytuj każdy obraz i zmień
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -186,7 +186,7 @@ Filtruj docelowy katalog pod kątem plików JPEG, odczytuj każdy obraz i zmień
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Jak dodać każdy obraz jako klatkę do wielostronicowego TIFF?
 
@@ -209,7 +209,7 @@ Filtruj docelowy katalog pod kątem plików JPEG, odczytuj każdy obraz i zmień
         }
         index++;
     }
-    ```  
+```
 
 ## Jak zapisać ostateczny wielostronicowy plik TIFF?
 
@@ -222,7 +222,7 @@ Call the `save` method on the `TiffImage` instance, passing the desired output p
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Praktyczne zastosowania
 

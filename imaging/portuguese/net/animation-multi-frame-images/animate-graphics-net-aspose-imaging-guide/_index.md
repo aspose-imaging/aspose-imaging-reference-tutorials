@@ -135,7 +135,8 @@ O `Scene` classe gerencia objetos e manipula a reprodução de animações. Ela 
 - **Adicionar Objeto**: Adiciona objetos gráficos à cena.
 - **Jogar**: Reproduz a animação atualizando os quadros com base no tempo decorrido.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

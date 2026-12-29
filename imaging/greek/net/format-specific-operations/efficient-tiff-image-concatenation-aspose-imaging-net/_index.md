@@ -117,7 +117,7 @@ license.SetLicense("Aspose.Imaging.lic");
 
 1. **Ορισμός προσαρμοσμένων επιλογών TIFF**:
    Καθορίστε παραμέτρους όπως bit ανά δείγμα, μέθοδο συμπίεσης κ.λπ., για να προσαρμόσετε τη διαδικασία δημιουργίας εικόνας TIFF.
-   ```csharp
+```csharp
 tiffOptions createOptions = νέο TiffOptions(TiffExpectedFormat.Default)
 {
     BitsPerSample = νέο ushort[] {1},
@@ -130,7 +130,7 @@ tiffOptions createOptions = νέο TiffOptions(TiffExpectedFormat.Default)
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ catch (Exception ex)
 
 1. **Αρχικοποίηση εικόνας εξόδου**:
    Ξεκινήστε με το πρώτο καρέ της πρώτης εικόνας πηγής.
-   ```csharp
+```csharp
 δοκιμή
 {
     foreach (είσοδος var σε εικόνες)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

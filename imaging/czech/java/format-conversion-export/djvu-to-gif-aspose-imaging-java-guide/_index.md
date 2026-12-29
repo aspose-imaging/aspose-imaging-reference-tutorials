@@ -136,13 +136,13 @@ Tato sekce poskytuje stručný přehled workflow konverze. Nejprve se dokument D
 `DjvuImage` je reprezentace DjVu dokumentu v Aspose.Imaging, která každou stránku vystavuje jako samostatný rastrový obrázek.
 
 - **Krok 1: Import požadovaných tříd**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **Krok 2: Načtení obrázku**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -155,14 +155,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions` je třída, která definuje nastavení specifická pro GIF, jako je barevná hloubka, prokládání a úroveň komprese.
 
 - **Krok 1: Import potřebných tříd**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **Krok 2: Nastavení exportních možností**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -183,13 +183,13 @@ Tyto konfigurace vám umožní řídit kvalitu a vzhled výstupního GIF, např�
 `PageOptions` (nebo vlastnost rozsahu stránek na objektu obrázku) říká Aspose.Imaging, které stránky vykreslit, což je nezbytné pro vícestránkové soubory DjVu.
 
 - **Krok 1: Import požadovaných tříd**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **Krok 2: Definování rozsahu stránek**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -204,7 +204,7 @@ Tento krok zajišťuje, že do konverze jsou zahrnuty pouze vybrané stránky, c
 `Image.save` provádí skutečný zápis souboru, aplikujíc dříve definované `GifOptions`.
 
 - **Krok 1: Použití exportních možností pro uložení**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

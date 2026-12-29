@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 下面介绍如何绘制具有不同颜色的矩形和椭圆：
 - **长方形** 覆盖整个边界：
   
-  ```csharp
+```csharp
 图形.填充矩形（新SolidBrush（Color.BlueViolet），图像.Bounds）；
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **橙色椭圆** 以一点为中心：
   
-  ```csharp
+```csharp
 图形.填充椭圆（新SolidBrush（Color.Orange），30，50，70，30）；
 ```
 

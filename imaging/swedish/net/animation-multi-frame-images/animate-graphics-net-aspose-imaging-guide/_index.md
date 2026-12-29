@@ -135,7 +135,8 @@ De `Scene` Klassen hanterar objekt och uppspelning av animationer. Den använder
 - **Lägg till objekt**: Lägger till grafiska objekt i scenen.
 - **Spela**: Spelar upp animationen genom att uppdatera bildrutor baserat på förfluten tid.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

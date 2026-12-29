@@ -117,7 +117,7 @@ license.SetLicense("Aspose.Imaging.lic");
 
 1. **กำหนดตัวเลือก TIFF ที่กำหนดเอง**-
    ระบุพารามิเตอร์เช่น บิตต่อตัวอย่าง วิธีการบีบอัด ฯลฯ เพื่อปรับแต่งกระบวนการสร้างภาพ TIFF
-   ```csharp
+```csharp
 ตัวเลือก tiffOptions สร้างตัวเลือก = ตัวเลือก Tiff ใหม่ (TiffExpectedFormat.Default)
 -
     BitsPerSample = new ushort[] { 1 },
@@ -130,7 +130,7 @@ license.SetLicense("Aspose.Imaging.lic");
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ catch (Exception ex)
 
 1. **เริ่มต้นภาพเอาท์พุต**-
    เริ่มต้นด้วยเฟรมแรกของภาพต้นฉบับแรก
-   ```csharp
+```csharp
 พยายาม
 -
     foreach (อินพุต var ในรูปภาพ)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

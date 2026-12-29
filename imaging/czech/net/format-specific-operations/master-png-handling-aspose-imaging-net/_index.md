@@ -100,6 +100,7 @@ string outputDir = @"YOUR_OUTPUT_DIRECTORY";
 
 // Uložit obrázek se zachovanými možnostmi
 image.Save(outputDir + "result.png\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

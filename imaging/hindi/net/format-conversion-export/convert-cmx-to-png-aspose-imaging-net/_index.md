@@ -30,11 +30,11 @@ CMX इमेज को PNG में बदलने में परेशा�
 ### आवश्यक लाइब्रेरी और पर्यावरण सेटअप
 1. **Aspose.इमेजिंग लाइब्रेरी**: इनमें से किसी एक विधि का उपयोग करके .NET के लिए Aspose.Imaging स्थापित करें:
    - **.NET सीएलआई**:
-     ```shell
+```shell
 dotnet Aspose.Imaging पैकेज जोड़ें
 ```
    - **Package Manager**:
-     ```powershell
+```powershell
 Install-Package Aspose.Imaging
 ```
    - **NuGet पैकेज मैनेजर UI**: "Aspose.Imaging" खोजें और नवीनतम संस्करण स्थापित करें।
@@ -52,7 +52,7 @@ Aspose.Imaging का उपयोग शुरू करने के लिए
 1. **इंस्टालेशन**: अपनी पसंदीदा विधि के आधार पर स्थापना चरणों का पालन करें।
 2. **लाइसेंस आरंभीकरण**:
    - अपने एप्लिकेशन के आरंभ में लाइसेंस फ़ाइल आरंभ करें:
-     ```csharp
+```csharp
 Aspose.Imaging.License लाइसेंस = नया Aspose.Imaging.License();
 लाइसेंस.SetLicense("Aspose.Total.lic");
 ```
@@ -67,18 +67,18 @@ This section demonstrates how to load CMX image files from a directory and conve
 
 #### Step-by-Step Implementation
 1. **Define Directory Path**: Set up the path where your CMX images are stored.
-   ```csharp
+```csharp
 private const string DocumentDirectory = @"YOUR_DOCUMENT_DIRECTORY";
 ```
 2. **छवि फ़ाइलें निर्दिष्ट करें**: परिवर्तित करने के लिए CMX छवियों के फ़ाइल नामों के साथ एक सरणी बनाएँ।
-   ```csharp
+```csharp
 स्ट्रिंग[] फ़ाइल नाम = नया स्ट्रिंग[] {
     "आयत.cmx",
     // आवश्यकतानुसार अधिक फ़ाइलें जोड़ें
 };
 ```
 3. **Conversion Logic**: Implement a method that loads each image and converts it to PNG.
-   ```csharp
+```csharp
 using Aspose.Imaging;
 using Aspose.Imaging.ImageOptions;
 

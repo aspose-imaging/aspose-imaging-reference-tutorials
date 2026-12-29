@@ -93,6 +93,7 @@ Po načtení jej můžete chtít upravit nebo uložit v jiném formátu. Zde je 
 Zadejte možnosti výstupu pomocí `BigTiffOptions` pro převod obrázku:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

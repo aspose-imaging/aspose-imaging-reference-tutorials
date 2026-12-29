@@ -96,6 +96,7 @@ Leer hoe u uw geladen afbeeldingen kunt opslaan in PNG-formaat met opgegeven ras
 Stel het bestandspad in waar u uw PNG-afbeelding wilt opslaan. Zorg ervoor `"YOUR_OUTPUT_DIRECTORY"` is correct ingesteld.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

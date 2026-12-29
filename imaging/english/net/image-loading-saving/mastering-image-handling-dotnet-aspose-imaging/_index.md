@@ -101,6 +101,7 @@ Learn how to save your loaded images in PNG format with specified rasterization 
 Set up the file path where you want to save your PNG image. Ensure `"YOUR_OUTPUT_DIRECTORY"` is correctly set.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

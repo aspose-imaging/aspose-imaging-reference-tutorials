@@ -93,6 +93,7 @@ using (var image = Image.Load(inputFilePath) as BigTiffImage)
 Καθορίστε τις επιλογές εξόδου χρησιμοποιώντας `BigTiffOptions` για να μετατρέψετε την εικόνα:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

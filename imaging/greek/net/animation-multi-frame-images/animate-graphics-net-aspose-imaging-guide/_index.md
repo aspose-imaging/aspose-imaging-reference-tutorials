@@ -135,7 +135,8 @@ scene.Animation = new ParallelAnimation() {
 - **Προσθήκη αντικειμένου**: Προσθέτει γραφικά αντικείμενα στη σκηνή.
 - **Παιχνίδι**: Αναπαράγει την κινούμενη εικόνα ενημερώνοντας τα καρέ με βάση τον χρόνο που έχει παρέλθει.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

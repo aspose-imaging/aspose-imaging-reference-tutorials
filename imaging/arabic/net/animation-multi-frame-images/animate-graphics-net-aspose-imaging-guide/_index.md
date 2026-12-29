@@ -135,7 +135,8 @@ scene.Animation = new ParallelAnimation() {
 - **إضافة كائن**:يضيف كائنات رسومية إلى المشهد.
 - **يلعب**:يتم تشغيل الرسوم المتحركة عن طريق تحديث الإطارات استنادًا إلى الوقت المنقضي.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

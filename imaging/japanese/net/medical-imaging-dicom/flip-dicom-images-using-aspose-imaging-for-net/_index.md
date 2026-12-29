@@ -86,6 +86,7 @@ DICOMファイルを開くには `FileStream` 指定したディレクトリか�
 
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

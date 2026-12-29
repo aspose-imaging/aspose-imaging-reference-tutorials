@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 İşte farklı renklerle dikdörtgen ve elips çizmenin yolu:
 - **Dikdörtgen** tüm sınırları kapsayan:
   
-  ```csharp
+```csharp
 grafikler.FillRectangle(new SolidBrush(Color.BlueViolet), resim.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Turuncu Elips** bir noktada merkezlenmiş:
   
-  ```csharp
+```csharp
 grafikler.FillEllipse(yeni SolidBrush(Renk.Turuncu), 30, 50, 70, 30);
 ```
 

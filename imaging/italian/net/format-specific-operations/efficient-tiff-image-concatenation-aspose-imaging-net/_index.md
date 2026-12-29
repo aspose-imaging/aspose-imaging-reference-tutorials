@@ -117,7 +117,7 @@ La creazione di nuove immagini TIFF con impostazioni specifiche consente un magg
 
 1. **Definisci opzioni TIFF personalizzate**:
    Specificare parametri quali bit per campione, metodo di compressione, ecc. per personalizzare il processo di creazione dell'immagine TIFF.
-   ```csharp
+```csharp
 tiffOptions createOptions = new TiffOptions(TiffExpectedFormat.Default)
 {
     BitsPerSample = nuovo ushort[] { 1 },
@@ -130,7 +130,7 @@ tiffOptions createOptions = new TiffOptions(TiffExpectedFormat.Default)
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ Questa funzione consolida più fotogrammi provenienti da varie immagini TIFF in 
 
 1. **Inizializza l'immagine di output**:
    Iniziare con il primo fotogramma della prima immagine sorgente.
-   ```csharp
+```csharp
 Tentativo
 {
     foreach (input var nelle immagini)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

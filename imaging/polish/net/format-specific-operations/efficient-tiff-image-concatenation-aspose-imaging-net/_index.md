@@ -117,7 +117,7 @@ Tworzenie nowych obrazów TIFF ze specyficznymi ustawieniami pozwala na większ�
 
 1. **Zdefiniuj niestandardowe opcje TIFF**:
    Określ parametry, takie jak liczba bitów na próbkę, metoda kompresji itp., aby dostosować proces tworzenia obrazu TIFF.
-   ```csharp
+```csharp
 tiffOptions createOptions = nowe TiffOptions(TiffExpectedFormat.Default)
 {
     BitsPerSample = nowy ushort[] { 1 },
@@ -130,7 +130,7 @@ tiffOptions createOptions = nowe TiffOptions(TiffExpectedFormat.Default)
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ Funkcja ta konsoliduje wiele klatek z różnych obrazów TIFF w jeden obraz doce
 
 1. **Zainicjuj obraz wyjściowy**:
    Zacznij od pierwszej klatki pierwszego obrazu źródłowego.
-   ```csharp
+```csharp
 próbować
 {
     foreach (zmienna wejściowa w obrazach)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

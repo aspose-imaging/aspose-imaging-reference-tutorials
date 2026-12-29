@@ -96,6 +96,7 @@ using (Image image = Image.Load(inputFileName)) {
 设置要保存 PNG 图像的文件路径。确保 `"YOUR_OUTPUT_DIRECTORY"` 是否正确设置。
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

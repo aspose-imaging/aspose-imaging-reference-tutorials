@@ -135,7 +135,8 @@ Le `Scene` La classe gère les objets et la lecture des animations. Elle utilise
 - **Ajouter un objet**: Ajoute des objets graphiques à la scène.
 - **Jouer**:Lit l'animation en mettant à jour les images en fonction du temps écoulé.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

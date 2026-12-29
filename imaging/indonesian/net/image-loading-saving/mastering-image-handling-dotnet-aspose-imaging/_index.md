@@ -96,6 +96,7 @@ Pelajari cara menyimpan gambar yang Anda unggah dalam format PNG dengan opsi ras
 Siapkan jalur file tempat Anda ingin menyimpan gambar PNG Anda. Pastikan `"YOUR_OUTPUT_DIRECTORY"` telah diatur dengan benar.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

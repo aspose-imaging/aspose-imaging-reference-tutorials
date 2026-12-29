@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 異なる色で長方形と楕円を描く方法は次のとおりです。
 - **矩形** 境界全体をカバーする：
   
-  ```csharp
+```csharp
 graphics.FillRectangle(新しい SolidBrush(Color.BlueViolet), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **オレンジ色の楕円** 一点を中心とする:
   
-  ```csharp
+```csharp
 graphics.FillEllipse(新しいSolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

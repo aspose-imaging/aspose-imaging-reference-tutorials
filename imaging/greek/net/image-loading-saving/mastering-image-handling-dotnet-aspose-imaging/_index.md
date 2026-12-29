@@ -96,6 +96,7 @@ using (Image image = Image.Load(inputFileName)) {
 Ορίστε τη διαδρομή αρχείου όπου θέλετε να αποθηκεύσετε την εικόνα PNG. Βεβαιωθείτε ότι `"YOUR_OUTPUT_DIRECTORY"` έχει ρυθμιστεί σωστά.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

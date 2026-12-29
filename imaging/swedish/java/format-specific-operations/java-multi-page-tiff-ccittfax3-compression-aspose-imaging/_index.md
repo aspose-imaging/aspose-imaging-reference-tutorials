@@ -136,12 +136,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Hur man skapar en TiffImage‑instans i Java?
 
@@ -150,14 +150,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Hur man laddar och ändrar storlek på källbilder från en mapp?
 
@@ -175,7 +175,7 @@ Filtrera målkatalogen efter JPEG‑filer, läs varje bild och ändra storlek s�
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -185,7 +185,7 @@ Filtrera målkatalogen efter JPEG‑filer, läs varje bild och ändra storlek s�
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Hur man lägger till varje bild som en ram i den flersidiga TIFF‑filen?
 
@@ -208,7 +208,7 @@ Filtrera målkatalogen efter JPEG‑filer, läs varje bild och ändra storlek s�
         }
         index++;
     }
-    ```  
+```
 
 ## Hur man sparar den slutliga flersidiga TIFF‑filen?
 
@@ -221,7 +221,7 @@ Anropa `save`‑metoden på `TiffImage`‑instansen och ange den önskade utdata
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Praktiska tillämpningar
 

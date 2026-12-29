@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Zde je návod, jak kreslit obdélníky a elipsy různými barvami:
 - **Obdélník** pokrývající celé hranice:
   
-  ```csharp
+```csharp
 grafika.VýplňObdélník(nový SolidBrush(Barva.ModráFialová), obrázek.Hranice);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Oranžová elipsa** se středem v bodě:
   
-  ```csharp
+```csharp
 grafika.FillEllipse(nový SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

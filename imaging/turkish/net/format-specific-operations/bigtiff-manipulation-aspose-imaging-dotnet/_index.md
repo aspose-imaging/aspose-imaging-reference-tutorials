@@ -93,6 +93,7 @@ Yükledikten sonra, bunu değiştirmek veya farklı bir biçimde kaydetmek istey
 Çıktı seçeneklerini kullanarak belirtin `BigTiffOptions` Resmi dönüştürmek için:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

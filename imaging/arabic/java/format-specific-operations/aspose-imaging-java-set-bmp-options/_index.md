@@ -116,7 +116,6 @@ weight: 1
 يمكنك إضافة Aspose.Imaging إلى مشروعك عبر Maven أو Gradle.
 
 **Maven**  
-```  
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -124,13 +123,10 @@ weight: 1
     <version>25.5</version>
 </dependency>
 ```  
-```  
 
 **Gradle**  
-```  
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
-```  
 ```  
 
 بدلاً من ذلك، يمكنك تنزيل أحدث نسخة مباشرة من [إصدارات Aspose.Imaging للغة Java](https://releases.aspose.com/imaging/java/).
@@ -147,53 +143,43 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 
 بعد إضافة الاعتماد، قم بتهيئة المكتبة كما هو موضح:
 
-```  
 ```java
 // Initialize Aspose.Imaging for Java
 com.aspose.imaging.License license = new com.aspose.imaging.License();
 license.setLicense("path/to/your/license/file");
-```  
 ```  
 
 ## كيفية تحويل الصورة إلى BMP في Java
 
 يتكون سير عمل التحويل في Java من ثلاث خطوات رئيسية: تحميل الصورة المصدر إلى كائن `Image`، تكوين كائن `BmpOptions` بالإعدادات المطلوبة مثل عدد البتات لكل بكسل والضغط، وأخيرًا حفظ الصورة باستخدام طريقة `save` مع تمرير `BmpOptions`. يضمن هذا النهج أن ملف BMP الناتج يلتزم بالمعلمات المحددة مع الحفاظ على كفاءة استهلاك الذاكرة.
 
-```  
 ```text
 Load the source file → configure BmpOptions → call Image.save(..., BmpOptions)
-```  
 ```  
 
 ### إنشاء كائن BmpOptions
 
 `BmpOptions` هي الفئة التي تحزم جميع إعدادات BMP الخاصة مثل عدد البتات لكل بكسل، الضغط، و DPI.
 
-```  
 ```java
 import com.aspose.imaging.imageoptions.BmpOptions;
-```  
 ```  
 
 غلف الكائن داخل كتلة try‑with‑resources لضمان التخلص السليم:
 
-```  
 ```java
 try (BmpOptions bmpOptions = new BmpOptions()) {
     // Configuration code goes here
 }
-```  
 ```  
 
 ### ضبط عدد البتات لكل بكسل
 
 عدد البتات لكل بكسل يتحكم في عمق اللون. ضبطه إلى **24** ينتج صورًا ذات ألوان حقيقية (16 مليون لون) مع الحفاظ على حجم ملف معقول لمعظم سيناريوهات الويب وسطح المكتب.
 
-```  
 ```java
 // Set the bits per pixel for color depth
 bmpOptions.setBitsPerPixel(24);
-```  
 ```  
 
 **لماذا هذا مهم** – عدد البتات الأعلى يحسن دقة اللون لكنه يزيد من حجم التخزين؛ 24 bpp هو الإعداد المتوازن لمعظم التطبيقات.

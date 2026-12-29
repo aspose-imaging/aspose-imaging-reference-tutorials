@@ -96,6 +96,7 @@ Yüklediğiniz görselleri belirtilen rasterleştirme seçenekleriyle PNG format
 PNG resminizi kaydetmek istediğiniz dosya yolunu ayarlayın. `"YOUR_OUTPUT_DIRECTORY"` doğru şekilde ayarlanmıştır.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

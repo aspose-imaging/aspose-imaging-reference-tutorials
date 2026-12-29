@@ -117,7 +117,7 @@ Vytváření nových obrázků TIFF se specifickým nastavením umožňuje vět�
 
 1. **Definování vlastních možností TIFF**:
    Zadejte parametry, jako je počet bitů na vzorek, metoda komprese atd., pro přizpůsobení procesu vytváření obrazu TIFF.
-   ```csharp
+```csharp
 MožnostiTiffu createOptions = new MožnostiTiffu(OčekávanýFormatTiffu.Default)
 {
     BitůPerSample = new ushort[] { 1 },
@@ -130,7 +130,7 @@ MožnostiTiffu createOptions = new MožnostiTiffu(OčekávanýFormatTiffu.Defaul
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ Tato funkce slučuje více snímků z různých obrázků TIFF do jednoho cílov
 
 1. **Inicializovat výstupní obraz**:
    Začněte s prvním snímkem prvního zdrojového obrazu.
-   ```csharp
+```csharp
 pokus
 {
     foreach (vstup proměnné v obrázcích)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

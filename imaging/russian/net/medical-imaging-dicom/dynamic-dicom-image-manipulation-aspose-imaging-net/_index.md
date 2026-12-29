@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Вот как можно рисовать прямоугольники и эллипсы разными цветами:
 - **Прямоугольник** охватывающий все границы:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.BlueViolet), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Оранжевый эллипс** с центром в точке:
   
-  ```csharp
+```csharp
 graphics.FillEllipse(new SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

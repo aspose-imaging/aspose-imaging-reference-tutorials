@@ -117,7 +117,7 @@ license.SetLicense("Aspose.Imaging.lic");
 
 1. **定義自訂 TIFF 選項**：
    指定每樣本位數、壓縮方法等參數，以自訂 TIFF 影像建立流程。
-   ```csharp
+```csharp
 tiffOptions 建立選項 = 新 TiffOptions（TiffExpectedFormat.Default）
 {
     BitsPerSample = new ushort[] { 1 },
@@ -130,7 +130,7 @@ tiffOptions 建立選項 = 新 TiffOptions（TiffExpectedFormat.Default）
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ catch (Exception ex)
 
 1. **初始化輸出影像**：
    從第一個來源影像的第一幀開始。
-   ```csharp
+```csharp
 嘗試
 {
     foreach（影像中的 var 輸入）
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

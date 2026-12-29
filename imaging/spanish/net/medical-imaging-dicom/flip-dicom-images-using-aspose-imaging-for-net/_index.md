@@ -86,6 +86,7 @@ Abra el archivo DICOM usando `FileStream` desde el directorio especificado.
 
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

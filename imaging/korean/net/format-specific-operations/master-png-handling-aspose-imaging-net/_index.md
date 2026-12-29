@@ -100,6 +100,7 @@ string outputDir = @"YOUR_OUTPUT_DIRECTORY";
 
 // 유지된 옵션으로 이미지 저장
 image.Save(outputDir + "result.png\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

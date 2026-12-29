@@ -136,13 +136,13 @@ Deze sectie geeft een beknopt overzicht van de conversieworkflow. Eerst wordt he
 `DjvuImage` is de weergave van Aspose.Imaging voor een DjVu‑document, waarbij elke pagina als een individuele rasterafbeelding wordt blootgesteld.
 
 - **Stap 1: Vereiste klassen importeren**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **Stap 2: De afbeelding laden**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -155,14 +155,14 @@ De code opent een DjVu‑bestand en maakt het klaar voor verdere bewerkingen.
 `GifOptions` is de klasse die GIF‑specifieke instellingen definieert, zoals kleurdiepte, interlacing en compressieniveau.
 
 - **Stap 1: Benodigde klassen importeren**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **Stap 2: Exportopties instellen**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -183,13 +183,13 @@ Met deze configuraties kun je de kwaliteit en het uiterlijk van je uitvoer‑GIF
 `PageOptions` (of de paginabereik‑eigenschap op het image‑object) vertelt Aspose.Imaging welke pagina's moeten worden gerenderd, wat essentieel is voor multi‑page DjVu‑bestanden.
 
 - **Stap 1: Vereiste klassen importeren**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **Stap 2: Paginabereik definiëren**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -204,7 +204,7 @@ Deze stap zorgt ervoor dat alleen de geselecteerde pagina's in de conversie word
 `Image.save` voert de feitelijke bestands­schrijft uit, met de eerder gedefinieerde `GifOptions`.
 
 - **Stap 1: Exportopties gebruiken om op te slaan**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

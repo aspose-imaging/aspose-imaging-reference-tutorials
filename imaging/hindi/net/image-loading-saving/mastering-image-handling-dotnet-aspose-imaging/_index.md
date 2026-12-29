@@ -96,6 +96,7 @@ using (Image image = Image.Load(inputFileName)) {
 वह फ़ाइल पथ सेट करें जहाँ आप अपनी PNG छवि सहेजना चाहते हैं। `"YOUR_OUTPUT_DIRECTORY"` सही ढंग से सेट किया गया है.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

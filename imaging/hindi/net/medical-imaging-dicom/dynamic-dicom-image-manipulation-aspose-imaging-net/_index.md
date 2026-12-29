@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 यहां बताया गया है कि आप विभिन्न रंगों से आयत और दीर्घवृत्त कैसे बना सकते हैं:
 - **आयत** संपूर्ण सीमा को कवर करते हुए:
   
-  ```csharp
+```csharp
 ग्राफिक्स.FillRectangle(नया सॉलिडब्रश(रंग.BlueViolet), छवि.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **नारंगी दीर्घवृत्त** एक बिंदु पर केन्द्रित:
   
-  ```csharp
+```csharp
 ग्राफिक्स.FillEllipse(नया सॉलिडब्रश(रंग.नारंगी), 30, 50, 70, 30);
 ```
 

@@ -138,12 +138,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Hoe een TiffImage‑instantie maken in Java?
 
@@ -152,14 +152,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Hoe bronafbeeldingen laden en schalen vanuit een map?
 
@@ -177,7 +177,7 @@ Filter de doelmap op JPEG‑bestanden, lees elke afbeelding en schaal deze naar 
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -187,7 +187,7 @@ Filter de doelmap op JPEG‑bestanden, lees elke afbeelding en schaal deze naar 
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Hoe elke afbeelding toevoegen als frame aan de multi‑page TIFF?
 
@@ -210,7 +210,7 @@ Filter de doelmap op JPEG‑bestanden, lees elke afbeelding en schaal deze naar 
         }
         index++;
     }
-    ```  
+```
 
 ## Hoe het uiteindelijke multi‑page TIFF‑bestand opslaan?
 
@@ -223,7 +223,7 @@ Roep de `save`‑methode aan op de `TiffImage`‑instantie en geef het gewenste 
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Praktische toepassingen
 

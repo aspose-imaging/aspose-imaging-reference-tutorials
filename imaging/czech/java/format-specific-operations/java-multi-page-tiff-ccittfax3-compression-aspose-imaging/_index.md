@@ -136,12 +136,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Jak vytvořit instanci TiffImage v Javě?
 
@@ -150,14 +150,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Jak načíst a změnit velikost zdrojových obrázků ze složky?
 
@@ -175,7 +175,7 @@ Filtrujte cílový adresář na JPEG soubory, načtěte každý obrázek a změ�
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -185,7 +185,7 @@ Filtrujte cílový adresář na JPEG soubory, načtěte každý obrázek a změ�
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Jak přidat každý obrázek jako rámec do vícestránkového TIFF?
 
@@ -208,7 +208,7 @@ Filtrujte cílový adresář na JPEG soubory, načtěte každý obrázek a změ�
         }
         index++;
     }
-    ```  
+```
 
 ## Jak uložit finální vícestránkový TIFF soubor?
 
@@ -221,7 +221,7 @@ Zavolejte metodu `save` na instanci `TiffImage` a předáte požadovanou výstup
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Praktické aplikace
 

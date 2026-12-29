@@ -135,7 +135,8 @@ Itu `Scene` kelas mengelola objek dan menangani pemutaran animasi. Ia menggunaka
 - **TambahkanObjek**: Menambahkan objek grafis ke pemandangan.
 - **Bermain**: Memutar animasi dengan memperbarui bingkai berdasarkan waktu yang telah berlalu.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

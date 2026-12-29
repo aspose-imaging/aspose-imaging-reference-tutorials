@@ -30,11 +30,11 @@ Sebelum menerapkan konversi gambar kami, pastikan Anda memiliki:
 ### Pustaka yang Diperlukan dan Pengaturan Lingkungan
 1. **Pustaka Aspose.Imaging**: Instal Aspose.Imaging untuk .NET menggunakan salah satu metode berikut:
    - **.KLIK NET**:
-     ```shell
+```shell
 dotnet tambahkan paket Aspose.Imaging
 ```
    - **Package Manager**:
-     ```powershell
+```powershell
 Install-Package Aspose.Imaging
 ```
    - **Antarmuka Pengguna Pengelola Paket NuGet**: Cari "Aspose.Imaging" dan instal versi terbaru.
@@ -52,7 +52,7 @@ Untuk mulai menggunakan Aspose.Imaging, pastikan sudah terinstal dan dikonfigura
 1. **Instalasi**Ikuti langkah-langkah instalasi berdasarkan metode pilihan Anda.
 2. **Inisialisasi Lisensi**:
    - Inisialisasi file lisensi di awal aplikasi Anda dengan:
-     ```csharp
+```csharp
 Aspose.Imaging.License lisensi = new Aspose.Imaging.License();
 lisensi.SetLicense("Aspose.Total.lic");
 ```
@@ -67,18 +67,18 @@ This section demonstrates how to load CMX image files from a directory and conve
 
 #### Step-by-Step Implementation
 1. **Define Directory Path**: Set up the path where your CMX images are stored.
-   ```csharp
+```csharp
 private const string DocumentDirectory = @"YOUR_DOCUMENT_DIRECTORY";
 ```
 2. **Tentukan File Gambar**: Buat array dengan nama file gambar CMX yang akan dikonversi.
-   ```csharp
+```csharp
 string[] namafile = new string[] {
     "Persegi Panjang.cmx",
     // Tambahkan lebih banyak file sesuai kebutuhan
 Bahasa Indonesia: };
 ```
 3. **Conversion Logic**: Implement a method that loads each image and converts it to PNG.
-   ```csharp
+```csharp
 using Aspose.Imaging;
 using Aspose.Imaging.ImageOptions;
 

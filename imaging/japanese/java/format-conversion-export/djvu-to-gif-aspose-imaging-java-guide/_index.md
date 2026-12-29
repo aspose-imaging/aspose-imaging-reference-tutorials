@@ -136,13 +136,13 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 `DjvuImage` は Aspose.Imaging が DjVu ドキュメントを表すクラスで、各ページを個別のラスタ画像として公開します。
 
 - **ステップ 1: 必要なクラスをインポート**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **ステップ 2: 画像を読み込む**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -155,14 +155,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions` は GIF 固有の設定（色深度、インターレース、圧縮レベルなど）を定義するクラスです。
 
 - **ステップ 1: 必要なクラスをインポート**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **ステップ 2: エクスポートオプションを設定**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -183,13 +183,13 @@ exportOptions.setPalette(ColorPaletteHelper.create8Bit());
 `PageOptions`（または画像オブジェクトのページ範囲プロパティ）は、Aspose.Imaging にどのページをレンダリングするかを指示し、マルチページ DjVu ファイルでは重要です。
 
 - **ステップ 1: 必要なクラスをインポート**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **ステップ 2: ページ範囲を定義**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -204,7 +204,7 @@ exportOptions.setMultiPageOptions(multiPageOptions);
 `Image.save` は実際のファイル書き込みを行い、先に定義した `GifOptions` を適用します。
 
 - **ステップ 1: エクスポートオプションを使用して保存**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

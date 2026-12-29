@@ -96,6 +96,7 @@ using (Image image = Image.Load(inputFileName)) {
 ตั้งค่าเส้นทางไฟล์ที่คุณต้องการบันทึกภาพ PNG ของคุณ ตรวจสอบให้แน่ใจว่า `"YOUR_OUTPUT_DIRECTORY"` ได้ถูกตั้งค่าไว้ถูกต้องแล้ว
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

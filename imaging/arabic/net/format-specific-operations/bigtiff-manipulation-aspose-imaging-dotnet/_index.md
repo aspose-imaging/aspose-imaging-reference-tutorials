@@ -93,6 +93,7 @@ using (var image = Image.Load(inputFilePath) as BigTiffImage)
 حدد خيارات الإخراج باستخدام `BigTiffOptions` لتحويل الصورة:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

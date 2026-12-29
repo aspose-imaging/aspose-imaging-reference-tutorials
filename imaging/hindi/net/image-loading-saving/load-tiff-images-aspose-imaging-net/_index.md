@@ -90,6 +90,7 @@ Aspose.Imaging का उपयोग शुरू करने के लिए
 
 ```csharp
 string inputFileName = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

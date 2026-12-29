@@ -136,13 +136,13 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 `DjvuImage` هو تمثيل Aspose.Imaging لمستند DjVu، يعرض كل صفحة كصورة نقطية منفصلة.
 
 - **الخطوة 1: استيراد الفئات المطلوبة**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **الخطوة 2: تحميل الصورة**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -155,14 +155,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions` هي الفئة التي تحدد إعدادات GIF الخاصة مثل عمق اللون، والترقيم المتداخل، ومستوى الضغط.
 
 - **الخطوة 1: استيراد الفئات الضرورية**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **الخطوة 2: ضبط خيارات التصدير**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -183,13 +183,13 @@ exportOptions.setPalette(ColorPaletteHelper.create8Bit());
 `PageOptions` (أو خاصية نطاق الصفحات على كائن الصورة) تخبر Aspose.Imaging أي الصفحات يجب عرضها، وهو أمر أساسي لملفات DjVu متعددة الصفحات.
 
 - **الخطوة 1: استيراد الفئات المطلوبة**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **الخطوة 2: تعريف نطاق الصفحات**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -204,7 +204,7 @@ exportOptions.setMultiPageOptions(multiPageOptions);
 `Image.save` ينفذ عملية كتابة الملف الفعلية، مطبقًا `GifOptions` التي تم تعريفها مسبقًا.
 
 - **الخطوة 1: استخدام خيارات التصدير للحفظ**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

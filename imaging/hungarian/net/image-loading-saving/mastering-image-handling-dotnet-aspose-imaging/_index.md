@@ -96,6 +96,7 @@ Ismerje meg, hogyan mentheti el a betöltött képeket PNG formátumban, megadot
 Állítsa be a PNG kép mentési útvonalát. Győződjön meg róla, hogy `"YOUR_OUTPUT_DIRECTORY"` helyesen van beállítva.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

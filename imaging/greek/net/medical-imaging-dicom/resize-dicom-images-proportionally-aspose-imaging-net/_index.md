@@ -85,6 +85,7 @@ string outputDir = "YOUR_OUTPUT_DIRECTORY";
 
 // Άνοιγμα αρχείου DICOM για ανάγνωση
 using (var fileStream = new FileStream(dataDir + "/file.dcm\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

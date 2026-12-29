@@ -125,7 +125,7 @@ Color[] colors = image.LoadPixels(new Rectangle(0, 0, image.Width, image.Height)
 ## اعتبارات الأداء
 لضمان الأداء الأمثل، ضع هذه النصائح في الاعتبار:
 - **إدارة الذاكرة**:إدارة الموارد بكفاءة من خلال التخلص من التدفقات والكائنات التي لم تعد هناك حاجة إليها.
-  ```csharp
+```csharp
 عالمي باستخدام النظام؛
 rgbprofile.التخلص();
 cmykprofile.Dispose();

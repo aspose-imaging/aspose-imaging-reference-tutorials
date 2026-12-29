@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Så här kan du rita rektanglar och ellipser med olika färger:
 - **Rektangel** som täcker hela gränsen:
   
-  ```csharp
+```csharp
 grafik.FyllRectangle(new SolidBrush(Color.BlueViolet), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Orange ellips** centrerad i en punkt:
   
-  ```csharp
+```csharp
 grafik.FillEllipse(new SolidBrush(Färg.Orange), 30, 50, 70, 30);
 ```
 

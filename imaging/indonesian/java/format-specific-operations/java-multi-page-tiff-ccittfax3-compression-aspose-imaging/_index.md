@@ -137,12 +137,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Cara membuat instance TiffImage di Java?
 
@@ -151,14 +151,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Cara memuat dan mengubah ukuran gambar sumber dari folder?
 
@@ -176,7 +176,7 @@ Filter direktori target untuk file JPEG, baca setiap gambar, dan ubah ukurannya 
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -186,7 +186,7 @@ Filter direktori target untuk file JPEG, baca setiap gambar, dan ubah ukurannya 
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Cara menambahkan setiap gambar sebagai frame ke TIFF multi‑halaman?
 
@@ -209,7 +209,7 @@ Filter direktori target untuk file JPEG, baca setiap gambar, dan ubah ukurannya 
         }
         index++;
     }
-    ```  
+```
 
 ## Cara menyimpan file TIFF multi‑halaman akhir?
 
@@ -222,7 +222,7 @@ Panggil metode `save` pada instance `TiffImage`, dengan memberikan jalur output 
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Aplikasi Praktis
 

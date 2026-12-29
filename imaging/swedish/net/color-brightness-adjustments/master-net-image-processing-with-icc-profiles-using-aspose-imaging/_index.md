@@ -125,7 +125,7 @@ Att förstå hur man hanterar ICC-profiler kan vara fördelaktigt i olika scenar
 ## Prestandaöverväganden
 För att säkerställa optimal prestanda, överväg dessa tips:
 - **Minneshantering**Hantera resurser effektivt genom att göra dig av med strömmar och objekt som inte längre behövs.
-  ```csharp
+```csharp
 globalt med hjälp av System;
 rgbprofile.Dispose();
 cmykprofile.Dispose();

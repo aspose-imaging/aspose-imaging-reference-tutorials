@@ -125,6 +125,7 @@ public class ExpandOrCropImageFeature
 
             // संशोधित छवि को JPEG प्रारूप में सहेजें
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

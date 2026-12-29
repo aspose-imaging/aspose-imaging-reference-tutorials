@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Zo kunt u rechthoeken en ellipsen met verschillende kleuren tekenen:
 - **Rechthoek** de gehele grens bestrijkend:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.BlueViolet), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Oranje Ellips** gecentreerd op een punt:
   
-  ```csharp
+```csharp
 graphics.FillEllipse(new SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

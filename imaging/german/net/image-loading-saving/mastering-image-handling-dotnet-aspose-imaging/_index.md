@@ -96,6 +96,7 @@ Erfahren Sie, wie Sie Ihre geladenen Bilder im PNG-Format mit angegebenen Raster
 Legen Sie den Dateipfad fest, in dem Sie Ihr PNG-Bild speichern möchten. Stellen Sie sicher, `"YOUR_OUTPUT_DIRECTORY"` richtig eingestellt ist.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

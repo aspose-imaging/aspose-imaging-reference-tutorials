@@ -125,7 +125,7 @@ Wiedza na temat zarządzania profilami ICC może okazać się przydatna w różn
 ## Rozważania dotyczące wydajności
 Aby zapewnić optymalną wydajność, należy wziąć pod uwagę poniższe wskazówki:
 - **Zarządzanie pamięcią**:Wydajnie zarządzaj zasobami, usuwając strumienie i obiekty, które nie są już potrzebne.
-  ```csharp
+```csharp
 globalne użycie System;
 rgbprofile.Usuń();
 cmykprofile.Dispose();

@@ -96,6 +96,7 @@ Aprenda a salvar suas imagens carregadas no formato PNG com opções de rasteriz
 Configure o caminho do arquivo onde deseja salvar sua imagem PNG. Certifique-se `"YOUR_OUTPUT_DIRECTORY"` está configurado corretamente.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

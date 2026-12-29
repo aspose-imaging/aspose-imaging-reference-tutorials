@@ -135,7 +135,8 @@ Các `Scene` lớp quản lý các đối tượng và xử lý phát lại ho�
 - **ThêmĐối Tượng**: Thêm các đối tượng đồ họa vào cảnh.
 - **Chơi**: Phát hoạt hình bằng cách cập nhật khung hình dựa trên thời gian đã trôi qua.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

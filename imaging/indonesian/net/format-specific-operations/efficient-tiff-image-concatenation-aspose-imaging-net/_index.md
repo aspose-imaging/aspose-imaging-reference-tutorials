@@ -117,7 +117,7 @@ Pembuatan gambar TIFF baru dengan pengaturan tertentu memungkinkan kontrol yang 
 
 1. **Tentukan Opsi TIFF Kustom**:
    Tentukan parameter seperti bit per sampel, metode kompresi, dll., untuk menyesuaikan proses pembuatan gambar TIFF.
-   ```csharp
+```csharp
 Opsi tiff buatOpsi = Opsi Tiff baru(Format Ekspektasi Tiff.Default)
 {
     BitsPerSample = ushort[] baru { 1 },
@@ -130,7 +130,7 @@ Bahasa Indonesia: };
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ Fitur ini menggabungkan beberapa bingkai dari berbagai gambar TIFF menjadi satu 
 
 1. **Inisialisasi Gambar Output**:
    Mulailah dengan bingkai pertama dari gambar sumber pertama.
-   ```csharp
+```csharp
 mencoba
 {
     foreach (var input dalam gambar)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

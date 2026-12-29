@@ -136,13 +136,13 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 `DjvuImage` Aspose.Imaging का DjVu दस्तावेज़ प्रतिनिधित्व है, जो प्रत्येक पृष्ठ को व्यक्तिगत रास्टर इमेज के रूप में उजागर करता है।
 
 - **चरण 1: आवश्यक क्लासेस इम्पोर्ट करें**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **चरण 2: इमेज लोड करें**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -155,14 +155,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions` वह क्लास है जो GIF‑विशिष्ट सेटिंग्स जैसे रंग गहराई, इंटरलेसिंग, और कम्प्रेशन लेवल को परिभाषित करती है।
 
 - **चरण 1: आवश्यक क्लासेस इम्पोर्ट करें**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **चरण 2: निर्यात विकल्प सेट करें**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -183,13 +183,13 @@ exportOptions.setPalette(ColorPaletteHelper.create8Bit());
 `PageOptions` (या इमेज ऑब्जेक्ट पर पेज‑रेंज प्रॉपर्टी) Aspose.Imaging को बताता है कि कौन से पृष्ठ रेंडर करने हैं, जो बहु‑पृष्ठ DjVu फ़ाइलों के लिए आवश्यक है।
 
 - **चरण 1: आवश्यक क्लासेस इम्पोर्ट करें**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **चरण 2: पेज रेंज परिभाषित करें**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -204,7 +204,7 @@ exportOptions.setMultiPageOptions(multiPageOptions);
 `Image.save` वास्तविक फ़ाइल लिखता है, पहले परिभाषित `GifOptions` को लागू करता है।
 
 - **चरण 1: निर्यात विकल्पों का उपयोग करके सहेजें**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

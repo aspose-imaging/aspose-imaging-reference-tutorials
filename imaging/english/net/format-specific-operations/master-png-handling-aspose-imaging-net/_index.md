@@ -105,6 +105,7 @@ string outputDir = @"YOUR_OUTPUT_DIRECTORY";
 
 // Save the image with retained options
 image.Save(outputDir + "result.png\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

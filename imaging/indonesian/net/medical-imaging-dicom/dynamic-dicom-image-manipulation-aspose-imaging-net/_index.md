@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Berikut cara menggambar persegi panjang dan elips dengan warna berbeda:
 - **Persegi panjang** meliputi seluruh batas:
   
-  ```csharp
+```csharp
 grafis.FillRectangle(solidBrush baru(Warna.BlueViolet), gambar.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Elips Oranye** berpusat pada satu titik:
   
-  ```csharp
+```csharp
 grafis.FillEllipse(new SolidBrush(Warna.Oranye), 30, 50, 70, 30);
 ```
 

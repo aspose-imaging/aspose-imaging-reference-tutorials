@@ -125,7 +125,7 @@ Az ICC profilok kezelésének megértése számos esetben hasznos lehet:
 ## Teljesítménybeli szempontok
 Az optimális teljesítmény biztosítása érdekében vegye figyelembe az alábbi tippeket:
 - **Memóriakezelés**Hatékonyan kezelheti az erőforrásokat a már nem szükséges adatfolyamok és objektumok eltávolításával.
-  ```csharp
+```csharp
 globális rendszer használatával;
 rgbprofil.Dispose();
 cmykprofile.Dispose();

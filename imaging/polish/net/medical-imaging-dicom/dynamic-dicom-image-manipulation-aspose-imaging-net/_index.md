@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Oto jak można rysować prostokąty i elipsy przy użyciu różnych kolorów:
 - **Prostokąt** obejmujący całe granice:
   
-  ```csharp
+```csharp
 grafika.FillRectangle(nowy SolidBrush(Kolor.Niebiesko-Fioletowy), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Pomarańczowa elipsa** wyśrodkowany w punkcie:
   
-  ```csharp
+```csharp
 grafika.FillEllipse(nowy SolidBrush(Kolor.Pomarańczowy), 30, 50, 70, 30);
 ```
 

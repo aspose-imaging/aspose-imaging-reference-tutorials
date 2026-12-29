@@ -138,13 +138,13 @@ Ten rozdział przedstawia zwięzły przegląd przepływu konwersji. Najpierw dok
 `DjvuImage` jest reprezentacją dokumentu DjVu w Aspose.Imaging, udostępniającą każdą stronę jako osobny obraz rastrowy.
 
 - **Krok 1: Import wymaganych klas**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **Krok 2: Ładowanie obrazu**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -157,14 +157,14 @@ Powyższy fragment otwiera plik DjVu i przygotowuje go do dalszych operacji.
 `GifOptions` to klasa definiująca ustawienia specyficzne dla GIF, takie jak głębia kolorów, przeplot i poziom kompresji.
 
 - **Krok 1: Import niezbędnych klas**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **Krok 2: Ustawienie opcji eksportu**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -185,13 +185,13 @@ Te konfiguracje pozwalają kontrolować jakość i wygląd wyjściowego GIF, np.
 `PageOptions` (lub właściwość zakresu stron na obiekcie obrazu) informuje Aspose.Imaging, które strony mają zostać wyrenderowane, co jest niezbędne przy plikach DjVu wielostronicowych.
 
 - **Krok 1: Import wymaganych klas**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **Krok 2: Definicja zakresu stron**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -206,7 +206,7 @@ Ten krok zapewnia, że w konwersji uwzględnione zostaną tylko wybrane strony, 
 `Image.save` wykonuje rzeczywiste zapisanie pliku, stosując wcześniej zdefiniowane `GifOptions`.
 
 - **Krok 1: Użycie opcji eksportu do zapisu**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

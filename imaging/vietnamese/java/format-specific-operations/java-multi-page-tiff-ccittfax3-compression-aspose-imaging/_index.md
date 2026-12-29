@@ -137,12 +137,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Cách tạo một thể hiện TiffImage trong Java?
 
@@ -151,14 +151,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Cách tải và thay đổi kích thước ảnh nguồn từ thư mục?
 
@@ -176,7 +176,7 @@ Lọc thư mục mục tiêu để tìm các tệp JPEG, đọc từng ảnh và
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -186,7 +186,7 @@ Lọc thư mục mục tiêu để tìm các tệp JPEG, đọc từng ảnh và
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Cách thêm mỗi ảnh làm khung vào TIFF đa trang?
 
@@ -209,7 +209,7 @@ Lọc thư mục mục tiêu để tìm các tệp JPEG, đọc từng ảnh và
         }
         index++;
     }
-    ```  
+```
 
 ## Cách lưu tệp TIFF đa trang cuối cùng?
 
@@ -222,7 +222,7 @@ Gọi phương thức `save` trên thể hiện `TiffImage`, truyền đường 
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Ứng dụng thực tiễn
 

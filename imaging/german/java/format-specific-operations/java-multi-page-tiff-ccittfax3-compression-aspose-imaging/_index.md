@@ -137,12 +137,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Wie erstelle ich eine TiffImage‑Instanz in Java?
 
@@ -151,14 +151,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Wie lade und skaliere ich Quellbilder aus einem Ordner?
 
@@ -176,7 +176,7 @@ Filtern Sie das Zielverzeichnis nach JPEG‑Dateien, lesen Sie jedes Bild ein un
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -186,7 +186,7 @@ Filtern Sie das Zielverzeichnis nach JPEG‑Dateien, lesen Sie jedes Bild ein un
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Wie füge ich jedes Bild als Frame zum mehrseitigen TIFF hinzu?
 
@@ -209,7 +209,7 @@ Filtern Sie das Zielverzeichnis nach JPEG‑Dateien, lesen Sie jedes Bild ein un
         }
         index++;
     }
-    ```  
+```
 
 ## Wie speichere ich die endgültige mehrseitige TIFF‑Datei?
 
@@ -222,7 +222,7 @@ Rufen Sie die `save`‑Methode auf der `TiffImage`‑Instanz auf und übergeben 
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Praktische Anwendungen
 

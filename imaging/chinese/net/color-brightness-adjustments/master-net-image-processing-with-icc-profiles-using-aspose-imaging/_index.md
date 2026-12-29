@@ -125,7 +125,7 @@ Color[] colors = image.LoadPixels(new Rectangle(0, 0, image.Width, image.Height)
 ## 性能考虑
 为确保最佳性能，请考虑以下提示：
 - **内存管理**：通过处理不再需要的流和对象来有效地管理资源。
-  ```csharp
+```csharp
 全局使用系统；
 rgbprofile.Dispose()；
 cmykprofile.处置();

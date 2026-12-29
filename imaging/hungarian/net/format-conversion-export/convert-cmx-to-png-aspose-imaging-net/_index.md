@@ -30,11 +30,11 @@ A képkonverzió végrehajtása előtt győződjön meg arról, hogy rendelkezik
 ### Szükséges könyvtárak és környezet beállítása
 1. **Aspose.Imaging könyvtár**Telepítse az Aspose.Imaging for .NET programot az alábbi módszerek egyikével:
    - **.NET parancssori felület**:
-     ```shell
+```shell
 dotnet csomag hozzáadása Aspose.Imaging
 ```
    - **Package Manager**:
-     ```powershell
+```powershell
 Install-Package Aspose.Imaging
 ```
    - **NuGet csomagkezelő felhasználói felület**Keresd meg az „Aspose.Imaging” fájlt, és telepítsd a legújabb verziót.
@@ -52,7 +52,7 @@ Az Aspose.Imaging használatának megkezdéséhez győződjön meg arról, hogy 
 1. **Telepítés**Kövesse a telepítési lépéseket a kívánt módszer alapján.
 2. **Licenc inicializálása**:
    - Inicializálja a licencfájlt az alkalmazás elején a következő paranccsal:
-     ```csharp
+```csharp
 Aspose.Imaging.License licenc = new Aspose.Imaging.License();
 license.SetLicense("Aspose.Total.lic");
 ```
@@ -67,18 +67,18 @@ This section demonstrates how to load CMX image files from a directory and conve
 
 #### Step-by-Step Implementation
 1. **Define Directory Path**: Set up the path where your CMX images are stored.
-   ```csharp
+```csharp
 private const string DocumentDirectory = @"YOUR_DOCUMENT_DIRECTORY";
 ```
 2. **Képfájlok megadása**: Hozzon létre egy tömböt a konvertálandó CMX képek fájlneveivel.
-   ```csharp
+```csharp
 karakterlánc[] fájlNevek = új karakterlánc[] {
     "Téglalap.cmx",
     // Szükség szerint adjon hozzá további fájlokat
 };
 ```
 3. **Conversion Logic**: Implement a method that loads each image and converts it to PNG.
-   ```csharp
+```csharp
 using Aspose.Imaging;
 using Aspose.Imaging.ImageOptions;
 

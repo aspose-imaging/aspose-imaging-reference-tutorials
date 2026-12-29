@@ -140,7 +140,8 @@ The `Scene` class manages objects and handles animation playback. It uses an int
 - **AddObject**: Adds graphical objects to the scene.
 - **Play**: Plays the animation by updating frames based on elapsed time.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

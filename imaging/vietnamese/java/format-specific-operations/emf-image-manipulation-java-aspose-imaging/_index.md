@@ -107,7 +107,7 @@ Bạn có thể tải phiên bản mới nhất từ [Aspose.Imaging for Java re
     com.aspose.imaging.License license = new com.aspose.imaging.License();
     // Apply the license
     license.setLicense("path_to_your_license_file");
-    ```  
+```
 
 ## Cách sử dụng thư viện xử lý ảnh Java cho tệp EMF?
 

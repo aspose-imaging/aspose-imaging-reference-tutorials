@@ -136,12 +136,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## كيفية إنشاء كائن TiffImage في Java؟
 
@@ -150,14 +150,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## كيفية تحميل وتغيير حجم الصور المصدر من مجلد؟
 
@@ -175,7 +175,7 @@ license.setLicense("path_to_your_license.lic");
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -185,7 +185,7 @@ license.setLicense("path_to_your_license.lic");
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## كيفية إضافة كل صورة كإطار إلى TIFF متعدد الصفحات؟
 
@@ -208,7 +208,7 @@ license.setLicense("path_to_your_license.lic");
         }
         index++;
     }
-    ```  
+```
 
 ## كيفية حفظ ملف TIFF متعدد الصفحات النهائي؟
 
@@ -221,7 +221,7 @@ license.setLicense("path_to_your_license.lic");
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## التطبيقات العملية
 

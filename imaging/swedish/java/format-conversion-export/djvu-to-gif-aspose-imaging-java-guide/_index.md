@@ -137,13 +137,13 @@ Detta avsnitt ger en kortfattad översikt av konverteringsarbetsflödet. Först 
 `DjvuImage` är Aspose.Imaging:s representation av ett DjVu‑dokument, som exponerar varje sida som en enskild rasterbild.
 
 - **Steg 1: Importera nödvändiga klasser**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **Steg 2: Ladda bilden**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -156,14 +156,14 @@ Kodsnutten öppnar en DjVu‑fil och förbereder den för efterföljande operati
 `GifOptions` är klassen som definierar GIF‑specifika inställningar såsom färgdjup, interlacing och komprimeringsnivå.
 
 - **Steg 1: Importera nödvändiga klasser**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **Steg 2: Ställ in exportalternativ**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -184,13 +184,13 @@ Dessa konfigurationer låter dig kontrollera kvaliteten och utseendet på din ut
 `PageOptions` (eller sidintervall‑egenskapen på bildobjektet) talar om för Aspose.Imaging vilka sidor som ska renderas, vilket är avgörande för flersidiga DjVu‑filer.
 
 - **Steg 1: Importera nödvändiga klasser**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **Steg 2: Definiera sidintervall**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -205,7 +205,7 @@ Detta steg säkerställer att endast de valda sidorna inkluderas i konverteringe
 `Image.save` utför den faktiska filskrivningen och tillämpar de tidigare definierade `GifOptions`.
 
 - **Steg 1: Använd exportalternativ för att spara**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

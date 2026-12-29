@@ -117,7 +117,7 @@ license.SetLicense("Aspose.Imaging.lic");
 
 1. **사용자 정의 TIFF 옵션 정의**:
    TIFF 이미지 생성 프로세스를 사용자 지정하려면 샘플당 비트 수, 압축 방법 등의 매개변수를 지정합니다.
-   ```csharp
+```csharp
 tiffOptions createOptions = 새 TiffOptions(TiffExpectedFormat.Default)
 {
     BitsPerSample = 새로운 ushort[] { 1 },
@@ -130,7 +130,7 @@ tiffOptions createOptions = 새 TiffOptions(TiffExpectedFormat.Default)
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ catch (Exception ex)
 
 1. **출력 이미지 초기화**:
    첫 번째 소스 이미지의 첫 번째 프레임부터 시작합니다.
-   ```csharp
+```csharp
 노력하다
 {
     foreach(이미지의 var 입력)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

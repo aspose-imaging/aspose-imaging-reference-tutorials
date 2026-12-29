@@ -125,7 +125,7 @@ Memahami cara mengelola profil ICC dapat bermanfaat dalam berbagai skenario:
 ## Pertimbangan Kinerja
 Untuk memastikan kinerja optimal, pertimbangkan kiat-kiat berikut:
 - **Manajemen Memori**: Kelola sumber daya secara efisien dengan membuang aliran dan objek yang tidak lagi diperlukan.
-  ```csharp
+```csharp
 global menggunakan Sistem;
 rgbprofile.Buang();
 cmykprofile.Buang();

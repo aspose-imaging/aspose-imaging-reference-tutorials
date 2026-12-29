@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 So können Sie Rechtecke und Ellipsen mit unterschiedlichen Farben zeichnen:
 - **Rechteck** die gesamten Grenzen abdecken:
   
-  ```csharp
+```csharp
 Grafik.FillRectangle(neuer SolidBrush(Farbe.BlauViolett), Bild.Grenzen);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Orange Ellipse** zentriert auf einen Punkt:
   
-  ```csharp
+```csharp
 Grafiken.FillEllipse (neuer SolidBrush (Farbe.Orange), 30, 50, 70, 30);
 ```
 

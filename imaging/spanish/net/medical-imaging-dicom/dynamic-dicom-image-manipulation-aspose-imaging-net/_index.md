@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 A continuación te mostramos cómo dibujar rectángulos y elipses con diferentes colores:
 - **Rectángulo** cubriendo todos los límites:
   
-  ```csharp
+```csharp
 gráficos.FillRectangle(new SolidBrush(Color.BlueViolet), imagen.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Elipse naranja** centrado en un punto:
   
-  ```csharp
+```csharp
 gráficos.FillEllipse(new SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

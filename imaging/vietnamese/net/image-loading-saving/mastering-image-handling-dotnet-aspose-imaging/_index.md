@@ -96,6 +96,7 @@ Tìm hiểu cách lưu hình ảnh đã tải ở định dạng PNG với các 
 Thiết lập đường dẫn tệp mà bạn muốn lưu hình ảnh PNG của mình. Đảm bảo `"YOUR_OUTPUT_DIRECTORY"` được thiết lập đúng.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

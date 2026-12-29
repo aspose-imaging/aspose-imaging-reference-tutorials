@@ -93,6 +93,7 @@ Nach dem Laden möchten Sie die Datei möglicherweise ändern oder in einem ande
 Geben Sie die Ausgabeoptionen an mit `BigTiffOptions` So konvertieren Sie das Bild:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

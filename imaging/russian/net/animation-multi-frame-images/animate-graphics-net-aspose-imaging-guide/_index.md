@@ -135,7 +135,8 @@ The `Scene` класс управляет объектами и обрабаты
 - **ДобавитьОбъект**: Добавляет графические объекты на сцену.
 - **Играть**: Воспроизводит анимацию, обновляя кадры на основе прошедшего времени.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

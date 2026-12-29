@@ -135,7 +135,8 @@ De `Scene` klasse beheert objecten en verwerkt het afspelen van animaties. Het g
 - **Object toevoegen**: Voegt grafische objecten toe aan de scène.
 - **Toneelstuk**: Speelt de animatie af door frames bij te werken op basis van de verstreken tijd.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

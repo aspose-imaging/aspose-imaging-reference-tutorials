@@ -135,7 +135,8 @@ scene.Animation = new ParallelAnimation() {
 - **เพิ่มวัตถุ**: เพิ่มวัตถุกราฟิกลงในฉาก
 - **เล่น**:เล่นแอนิเมชันโดยอัปเดตเฟรมตามเวลาที่ผ่านไป
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

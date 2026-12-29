@@ -93,6 +93,7 @@ Sau khi tải, bạn có thể muốn sửa đổi hoặc lưu ở định dạn
 Chỉ định các tùy chọn đầu ra bằng cách sử dụng `BigTiffOptions` để chuyển đổi hình ảnh:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

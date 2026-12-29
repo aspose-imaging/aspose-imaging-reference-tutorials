@@ -125,7 +125,7 @@ ICC profillerinin nasıl yönetileceğini anlamak çeşitli senaryolarda faydal�
 ## Performans Hususları
 En iyi performansı elde etmek için şu ipuçlarını göz önünde bulundurun:
 - **Bellek Yönetimi**: Artık ihtiyaç duyulmayan akışları ve nesneleri bertaraf ederek kaynakları verimli bir şekilde yönetin.
-  ```csharp
+```csharp
 küresel Sistem kullanarak;
 rgbprofile.At();
 cmykprofile.At();

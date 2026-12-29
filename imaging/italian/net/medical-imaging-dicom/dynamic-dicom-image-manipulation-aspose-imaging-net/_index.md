@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Ecco come puoi disegnare rettangoli ed ellissi con colori diversi:
 - **Rettangolo** coprendo tutti i limiti:
   
-  ```csharp
+```csharp
 grafica.FillRectangle(new SolidBrush(Color.BlueViolet), immagine.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Ellisse arancione** centrato in un punto:
   
-  ```csharp
+```csharp
 grafica.FillEllipse(new SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

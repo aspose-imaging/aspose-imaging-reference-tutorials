@@ -93,6 +93,7 @@ Na het laden kunt u het bestand aanpassen of opslaan in een ander formaat. Zo do
 Geef uitvoeropties op met behulp van `BigTiffOptions` om de afbeelding te converteren:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

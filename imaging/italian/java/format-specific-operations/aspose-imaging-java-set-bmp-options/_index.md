@@ -117,7 +117,6 @@ Aspose.Imaging supporta **oltre 60 formati di immagine** e può gestire file BMP
 Puoi aggiungere Aspose.Imaging al tuo progetto tramite Maven o Gradle.
 
 **Maven**  
-``` 
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -125,14 +124,11 @@ Puoi aggiungere Aspose.Imaging al tuo progetto tramite Maven o Gradle.
     <version>25.5</version>
 </dependency>
 ``` 
-```  
 
 **Gradle**  
-``` 
 ```gradle
 compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 ``` 
-```  
 
 In alternativa, puoi scaricare direttamente l'ultima versione da [Aspose.Imaging per Java releases](https://releases.aspose.com/imaging/java/).
 
@@ -148,54 +144,44 @@ Per sbloccare tutte le funzionalità devi applicare una licenza:
 
 Dopo aver aggiunto la dipendenza, inizializza la libreria come mostrato:
 
-``` 
 ```java
 // Initialize Aspose.Imaging for Java
 com.aspose.imaging.License license = new com.aspose.imaging.License();
 license.setLicense("path/to/your/license/file");
 ``` 
-```  
 
 ## Come convertire un'immagine in BMP in Java
 
 Il flusso di conversione in Java consiste in tre passaggi principali: caricare l'immagine sorgente in un oggetto `Image`, configurare un'istanza di `BmpOptions` con le impostazioni desiderate (come bit‑per‑pixel e compressione) e infine salvare l'immagine usando il metodo `save` con le `BmpOptions` fornite. Questo approccio garantisce che il file BMP di output rispetti i parametri specificati mantenendo efficiente l'uso della memoria.
 
-``` 
 ```text
 Load the source file → configure BmpOptions → call Image.save(..., BmpOptions)
 ``` 
-```  
 
 ### Creare un'istanza di BmpOptions
 
 `BmpOptions` è la classe che racchiude tutte le impostazioni specifiche per BMP, come bit‑per‑pixel, compressione e DPI.
 
-``` 
 ```java
 import com.aspose.imaging.imageoptions.BmpOptions;
 ``` 
-```  
 
 Avvolgi l'istanza in un blocco try‑with‑resources per garantire il corretto rilascio:
 
-``` 
 ```java
 try (BmpOptions bmpOptions = new BmpOptions()) {
     // Configuration code goes here
 }
 ``` 
-```  
 
 ### Configurare i bit per pixel
 
 I bit per pixel controllano la profondità di colore. Impostandola a **24** si ottengono immagini true‑color (16 milioni di colori) mantenendo una dimensione del file ragionevole per la maggior parte degli scenari web e desktop.
 
-``` 
 ```java
 // Set the bits per pixel for color depth
 bmpOptions.setBitsPerPixel(24);
 ``` 
-```  
 
 **Perché è importante** – Un numero maggiore di bit per pixel migliora la fedeltà dei colori ma aumenta lo spazio di archiviazione; 24 bpp è un valore predefinito equilibrato per la maggior parte delle applicazioni.
 

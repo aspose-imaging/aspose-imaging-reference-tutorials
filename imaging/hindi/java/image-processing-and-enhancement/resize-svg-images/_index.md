@@ -85,7 +85,9 @@ image.resize(image.getWidth() * 10, image.getHeight() * 15);
 
 आप अपनी आवश्यकताओं के अनुसार गुणा कारकों को समायोजित कर सकते हैं। यह **howें
 
- में```java
+ में
+
+```java
 image.save(outDir + "Logotype_10_15_out.png", new PngOptions()
 {{
     setVectorRasterizationOptions(new SvgRasterizationOptions());

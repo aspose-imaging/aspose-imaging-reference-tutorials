@@ -96,6 +96,7 @@ Dowiedz się, jak zapisać załadowane obrazy w formacie PNG z określonymi opcj
 Ustaw ścieżkę pliku, w którym chcesz zapisać obraz PNG. Upewnij się, że `"YOUR_OUTPUT_DIRECTORY"` jest ustawiony poprawnie.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

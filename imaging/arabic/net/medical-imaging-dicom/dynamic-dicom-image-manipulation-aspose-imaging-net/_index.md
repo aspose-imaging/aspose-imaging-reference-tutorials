@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 إليك كيفية رسم المستطيلات والأشكال البيضاوية بألوان مختلفة:
 - **المستطيل** تغطية الحدود بأكملها:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(فرشاة صلبة جديدة (اللون.أزرق بنفسجي)، حدود الصورة)؛
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **قطع بيضاوي برتقالي** متمركزة في نقطة:
   
-  ```csharp
+```csharp
 graphics.FillEllipse(فرشاة صلبة جديدة(اللون البرتقالي)، 30، 50، 70، 30)؛
 ```
 

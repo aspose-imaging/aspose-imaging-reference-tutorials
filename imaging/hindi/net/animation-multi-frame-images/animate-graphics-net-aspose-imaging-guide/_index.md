@@ -135,7 +135,8 @@ The `Scene` क्लास ऑब्जेक्ट्स को मैने�
 - **ऑब्जेक्ट जोड़ें**: दृश्य में ग्राफ़िकल ऑब्जेक्ट जोड़ता है.
 - **खेल**: बीते समय के आधार पर फ़्रेम को अपडेट करके एनीमेशन चलाता है।
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

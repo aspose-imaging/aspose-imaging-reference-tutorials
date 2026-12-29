@@ -135,13 +135,13 @@ This section provides a concise overview of the conversion workflow. First, the 
 `DjvuImage` is Aspose.Imaging's representation of a DjVu document, exposing each page as an individual raster image.
 
 - **Step 1: Import Required Classes**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **Step 2: Load the Image**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -154,14 +154,14 @@ The snippet opens a DjVu file and prepares it for subsequent operations.
 `GifOptions` is the class that defines GIF‑specific settings such as color depth, interlacing, and compression level.
 
 - **Step 1: Import Necessary Classes**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **Step 2: Set Export Options**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -182,13 +182,13 @@ These configurations let you control the quality and appearance of your output G
 `PageOptions` (or the page‑range property on the image object) tells Aspose.Imaging which pages to render, which is essential for multi‑page DjVu files.
 
 - **Step 1: Import Required Classes**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **Step 2: Define Page Range**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -203,7 +203,7 @@ This step ensures only the selected pages are included in the conversion, reduci
 `Image.save` performs the actual file write, applying the previously defined `GifOptions`.
 
 - **Step 1: Use Export Options to Save**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

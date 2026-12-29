@@ -98,19 +98,19 @@ Graphics graphics = new Graphics(image);
 Here's how you can draw rectangles and ellipses with different colors:
 - **Rectangle** covering the entire bounds:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.BlueViolet), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Orange Ellipse** centered at a point:
   
-  ```csharp
+```csharp
 graphics.FillEllipse(new SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

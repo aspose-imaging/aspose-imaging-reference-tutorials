@@ -96,6 +96,7 @@ Naučte se, jak ukládat načtené obrázky ve formátu PNG se zadanými možnos
 Nastavte cestu k souboru, kam chcete uložit obrázek PNG. Ujistěte se, že `"YOUR_OUTPUT_DIRECTORY"` je správně nastaveno.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

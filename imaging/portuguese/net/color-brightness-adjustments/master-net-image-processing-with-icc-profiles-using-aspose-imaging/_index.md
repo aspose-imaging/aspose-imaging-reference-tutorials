@@ -125,7 +125,7 @@ Entender como gerenciar perfis ICC pode ser benéfico em vários cenários:
 ## Considerações de desempenho
 Para garantir um desempenho ideal, considere estas dicas:
 - **Gerenciamento de memória**: Gerencie recursos de forma eficiente descartando fluxos e objetos que não são mais necessários.
-  ```csharp
+```csharp
 global usando Sistema;
 rgbprofile.Dispose();
 cmykprofile.Dispose();

@@ -135,7 +135,8 @@ The `Scene` sınıf nesneleri yönetir ve animasyon oynatmayı yönetir. Bir ara
 - **Nesne Ekle**: Sahneye grafiksel nesneler ekler.
 - **Oynamak**: Animasyonu, geçen zamana göre kareleri güncelleyerek oynatır.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

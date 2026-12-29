@@ -125,7 +125,7 @@ Kennis van het beheer van ICC-profielen kan in verschillende scenario's nuttig z
 ## Prestatieoverwegingen
 Om optimale prestaties te garanderen, kunt u het volgende doen:
 - **Geheugenbeheer**: Beheer hulpbronnen efficiënt door stromen en objecten die niet langer nodig zijn, af te voeren.
-  ```csharp
+```csharp
 wereldwijd met behulp van Systeem;
 rgbprofiel.Dispose();
 cmykprofiel.Dispose();

@@ -90,6 +90,7 @@ Először is, add meg a bemeneti TIFF fájl elérési útját. `YOUR_DOCUMENT_DI
 
 ```csharp
 string inputFileName = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

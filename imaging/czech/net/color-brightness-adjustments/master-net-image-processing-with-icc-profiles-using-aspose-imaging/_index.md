@@ -125,7 +125,7 @@ Pochopení toho, jak spravovat ICC profily, může být užitečné v různých 
 ## Úvahy o výkonu
 Pro zajištění optimálního výkonu zvažte tyto tipy:
 - **Správa paměti**Efektivně spravujte zdroje likvidací nepotřebných streamů a objektů.
-  ```csharp
+```csharp
 globální použití systému;
 rgbprofile.Zlikvidovat();
 cmykprofile.Zlikvidovat();

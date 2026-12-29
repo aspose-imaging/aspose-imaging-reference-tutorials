@@ -125,7 +125,7 @@ Das Verständnis der Verwaltung von ICC-Profilen kann in verschiedenen Szenarien
 ## Überlegungen zur Leistung
 Um eine optimale Leistung sicherzustellen, beachten Sie die folgenden Tipps:
 - **Speicherverwaltung**: Verwalten Sie Ressourcen effizient, indem Sie nicht mehr benötigte Streams und Objekte entsorgen.
-  ```csharp
+```csharp
 globales Verwendungssystem;
 rgbprofile.Dispose();
 cmykprofile.Dispose();

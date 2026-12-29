@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Sau đây là cách bạn có thể vẽ hình chữ nhật và hình elip bằng nhiều màu sắc khác nhau:
 - **Hình chữ nhật** bao phủ toàn bộ ranh giới:
   
-  ```csharp
+```csharp
 đồ họa.FillRectangle(SolidBrush(Color.BlueViolet) mới, image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Hình elip màu cam** tập trung tại một điểm:
   
-  ```csharp
+```csharp
 đồ họa.FillEllipse(SolidBrush(Color.Orange) mới, 30, 50, 70, 30);
 ```
 

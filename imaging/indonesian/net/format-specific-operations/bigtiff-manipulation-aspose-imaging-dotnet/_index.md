@@ -93,6 +93,7 @@ Setelah memuat, Anda mungkin ingin memodifikasi atau menyimpannya dalam format y
 Tentukan opsi keluaran menggunakan `BigTiffOptions` untuk mengonversi gambar:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

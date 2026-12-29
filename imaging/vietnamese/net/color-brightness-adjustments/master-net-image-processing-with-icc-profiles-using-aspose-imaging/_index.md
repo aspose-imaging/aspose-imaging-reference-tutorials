@@ -125,7 +125,7 @@ Hiểu cách quản lý hồ sơ ICC có thể mang lại lợi ích trong nhi�
 ## Cân nhắc về hiệu suất
 Để đảm bảo hiệu suất tối ưu, hãy cân nhắc những mẹo sau:
 - **Quản lý bộ nhớ**:Quản lý tài nguyên hiệu quả bằng cách loại bỏ các luồng và đối tượng không còn cần thiết.
-  ```csharp
+```csharp
 toàn cầu sử dụng Hệ thống;
 rgbprofile.Vứt bỏ();
 cmykprofile. Vứt bỏ();

@@ -125,7 +125,7 @@ Comprender cómo gestionar los perfiles ICC puede resultar beneficioso en divers
 ## Consideraciones de rendimiento
 Para garantizar un rendimiento óptimo, tenga en cuenta estos consejos:
 - **Gestión de la memoria**:Administre recursos de manera eficiente eliminando flujos y objetos que ya no necesita.
-  ```csharp
+```csharp
 global usando Sistema;
 perfilrgb.Dispose();
 cmykprofile.Dispose();

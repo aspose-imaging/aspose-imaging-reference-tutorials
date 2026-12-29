@@ -136,13 +136,13 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 `DjvuImage` เป็นการแทนเอกสาร DjVu ของ Aspose.Imaging ที่เปิดเผยแต่ละหน้าเป็นภาพแรสเตอร์แยกกัน.
 
 - **ขั้นตอนที่ 1: นำเข้าคลาสที่จำเป็น**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **ขั้นตอนที่ 2: โหลดภาพ**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -155,14 +155,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions` เป็นคลาสที่กำหนดการตั้งค่าเฉพาะของ GIF เช่น ความลึกของสี, การสลับบรรทัด, และระดับการบีบอัด.
 
 - **ขั้นตอนที่ 1: นำเข้าคลาสที่จำเป็น**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **ขั้นตอนที่ 2: ตั้งค่าตัวเลือกการส่งออก**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -183,13 +183,13 @@ exportOptions.setPalette(ColorPaletteHelper.create8Bit());
 `PageOptions` (หรือคุณสมบัติช่วงหน้าในวัตถุภาพ) บอก Aspose.Imaging ว่าจะเรนเดอร์หน้าใด ซึ่งสำคัญสำหรับไฟล์ DjVu ที่มีหลายหน้า.
 
 - **ขั้นตอนที่ 1: นำเข้าคลาสที่จำเป็น**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **ขั้นตอนที่ 2: กำหนดช่วงหน้า**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -204,7 +204,7 @@ exportOptions.setMultiPageOptions(multiPageOptions);
 `Image.save` ทำการเขียนไฟล์จริงโดยใช้ `GifOptions` ที่กำหนดไว้ก่อนหน้า.
 
 - **ขั้นตอนที่ 1: ใช้ตัวเลือกการส่งออกเพื่อบันทึก**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

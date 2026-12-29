@@ -86,6 +86,7 @@ DICOM dosyasını kullanarak açın `FileStream` belirttiğiniz dizinden.
 
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -136,13 +136,13 @@ Bu bölüm, dönüşüm iş akışının kısa bir özetini sunar. İlk olarak, 
 `DjvuImage`, Aspose.Imaging'in bir DjVu belgesini temsil eden sınıfıdır ve her sayfayı ayrı bir raster görüntü olarak ortaya çıkarır.
 
 - **Adım 1: Gerekli Sınıfları İçe Aktarın**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **Adım 2: Görüntüyü Yükleyin**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -155,14 +155,14 @@ Bu kod parçacığı bir DjVu dosyasını açar ve sonraki işlemler için hazı
 `GifOptions`, renk derinliği, satır aralığı ve sıkıştırma seviyesi gibi GIF‑özel ayarları tanımlayan sınıftır.
 
 - **Adım 1: Gerekli Sınıfları İçe Aktarın**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **Adım 2: Dışa Aktarma Seçeneklerini Ayarlayın**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -183,13 +183,13 @@ Bu yapılandırmalar, örneğin GIF spesifikasyonuna uymak için paleti 256 renk
 `PageOptions` (veya görüntü nesnesindeki sayfa‑aralığı özelliği), Aspose.Imaging'e hangi sayfaların işleneceğini bildirir; bu, çok sayfalı DjVu dosyaları için esastır.
 
 - **Adım 1: Gerekli Sınıfları İçe Aktarın**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **Adım 2: Sayfa Aralığını Tanımlayın**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -204,7 +204,7 @@ Bu adım, yalnızca seçilen sayfaların dönüşüme dahil edilmesini sağlayar
 `Image.save`, daha önce tanımlanan `GifOptions`'ı uygulayarak gerçek dosya yazma işlemini gerçekleştirir.
 
 - **Adım 1: Dışa Aktarma Seçeneklerini Kullanarak Kaydedin**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

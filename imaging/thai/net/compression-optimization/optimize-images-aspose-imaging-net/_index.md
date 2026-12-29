@@ -125,6 +125,7 @@ public class ExpandOrCropImageFeature
 
             // บันทึกภาพที่แก้ไขแล้วในรูปแบบ JPEG
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

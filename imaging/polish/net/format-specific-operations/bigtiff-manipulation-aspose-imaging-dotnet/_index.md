@@ -93,6 +93,7 @@ Po załadowaniu możesz chcieć zmodyfikować lub zapisać go w innym formacie. 
 Określ opcje wyjściowe za pomocą `BigTiffOptions` aby przekonwertować obraz:
 ```csharp
 string outputFilePath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

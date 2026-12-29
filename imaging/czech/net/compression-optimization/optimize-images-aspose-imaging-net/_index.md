@@ -125,6 +125,7 @@ public class ExpandOrCropImageFeature
 
             // Uložte upravený obrázek ve formátu JPEG
             rasterImage.Save(dataDir + "/Grayscaling_out.jpg\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

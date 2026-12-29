@@ -117,7 +117,7 @@ Az új TIFF képek speciális beállításokkal történő létrehozása nagyobb
 
 1. **Egyéni TIFF-beállítások meghatározása**:
    Adjon meg paramétereket, például a mintánkénti bitszámot, a tömörítési módszert stb. a TIFF kép létrehozási folyamatának testreszabásához.
-   ```csharp
+```csharp
 tiffOptions létrehozásiBeállítások = new TiffOptions(TiffVárhatóFormátum.Alapértelmezett)
 {
     BitsPerSample = new ushort[] { 1 },
@@ -130,7 +130,7 @@ tiffOptions létrehozásiBeállítások = new TiffOptions(TiffVárhatóFormátum
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ Ez a funkció különböző TIFF képekből származó több képkockát egyesí
 
 1. **Kimeneti kép inicializálása**:
    Kezdje az első forráskép első képkockájával.
-   ```csharp
+```csharp
 megpróbál
 {
     foreach (változó bemenet képekben)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

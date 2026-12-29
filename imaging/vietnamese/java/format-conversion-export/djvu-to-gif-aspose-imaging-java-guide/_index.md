@@ -138,13 +138,13 @@ Phần này cung cấp cái nhìn tổng quan ngắn gọn về quy trình chuy�
 `DjvuImage` là đại diện của Aspose.Imaging cho tài liệu DjVu, cung cấp mỗi trang dưới dạng ảnh raster riêng lẻ.
 
 - **Bước 1: Nhập các lớp cần thiết**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **Bước 2: Tải ảnh**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -157,14 +157,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions` là lớp định nghĩa các thiết lập đặc thù cho GIF như độ sâu màu, interlacing và mức nén.
 
 - **Bước 1: Nhập các lớp cần thiết**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **Bước 2: Đặt các tùy chọn xuất**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -185,13 +185,13 @@ Các cấu hình này cho phép bạn kiểm soát chất lượng và ngoại h
 `PageOptions` (hoặc thuộc tính phạm vi trang trên đối tượng ảnh) cho Aspose.Imaging biết nên render những trang nào, điều này rất quan trọng đối với các tệp DjVu đa trang.
 
 - **Bước 1: Nhập các lớp cần thiết**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **Bước 2: Định nghĩa phạm vi trang**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -206,7 +206,7 @@ Bước này đảm bảo chỉ các trang đã chọn được đưa vào quá 
 `Image.save` thực hiện việc ghi tệp thực tế, áp dụng các `GifOptions` đã định nghĩa trước.
 
 - **Bước 1: Sử dụng tùy chọn xuất để lưu**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

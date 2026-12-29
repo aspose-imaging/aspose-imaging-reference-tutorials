@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 คุณสามารถวาดรูปสี่เหลี่ยมผืนผ้าและวงรีด้วยสีต่างๆ ได้ดังนี้
 - **สี่เหลี่ยมผืนผ้า** ครอบคลุมทั่วทุกขอบเขต:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.BlueViolet), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **วงรีสีส้ม** อยู่กึ่งกลางที่จุดหนึ่ง:
   
-  ```csharp
+```csharp
 กราฟิก.FillEllipse(new SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

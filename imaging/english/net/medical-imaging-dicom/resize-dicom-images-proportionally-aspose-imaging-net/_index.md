@@ -90,6 +90,7 @@ string outputDir = "YOUR_OUTPUT_DIRECTORY";
 
 // Open a DICOM file for reading
 using (var fileStream = new FileStream(dataDir + "/file.dcm\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

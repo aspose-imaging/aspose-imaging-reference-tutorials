@@ -30,11 +30,11 @@ Před provedením naší konverze obrázků se ujistěte, že máte:
 ### Požadované knihovny a nastavení prostředí
 1. **Knihovna Aspose.Imaging**Nainstalujte Aspose.Imaging pro .NET pomocí jedné z těchto metod:
    - **Rozhraní příkazového řádku .NET**:
-     ```shell
+```shell
 dotnet přidat balíček Aspose.Imaging
 ```
    - **Package Manager**:
-     ```powershell
+```powershell
 Install-Package Aspose.Imaging
 ```
    - **Uživatelské rozhraní Správce balíčků NuGet**Vyhledejte „Aspose.Imaging“ a nainstalujte nejnovější verzi.
@@ -52,7 +52,7 @@ Chcete-li začít používat Aspose.Imaging, ujistěte se, že je správně nain
 1. **Instalace**Postupujte podle kroků instalace na základě preferované metody.
 2. **Inicializace licence**:
    - Inicializujte licenční soubor na začátku aplikace pomocí:
-     ```csharp
+```csharp
 Aspose.Imaging.License licence = new Aspose.Imaging.License();
 licence.SetLicense("Aspose.Celkem.licence");
 ```
@@ -67,18 +67,18 @@ This section demonstrates how to load CMX image files from a directory and conve
 
 #### Step-by-Step Implementation
 1. **Define Directory Path**: Set up the path where your CMX images are stored.
-   ```csharp
+```csharp
 private const string DocumentDirectory = @"YOUR_DOCUMENT_DIRECTORY";
 ```
 2. **Zadejte obrazové soubory**Vytvořte pole s názvy souborů obrázků CMX, které chcete převést.
-   ```csharp
+```csharp
 řetězec[] názvy_souborů = nový řetězec[] {
     "Obdélník.cmx",
     // V případě potřeby přidejte další soubory
 };
 ```
 3. **Conversion Logic**: Implement a method that loads each image and converts it to PNG.
-   ```csharp
+```csharp
 using Aspose.Imaging;
 using Aspose.Imaging.ImageOptions;
 

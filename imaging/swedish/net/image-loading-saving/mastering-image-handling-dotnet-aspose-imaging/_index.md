@@ -96,6 +96,7 @@ Lär dig hur du sparar dina laddade bilder i PNG-format med angivna rasteriserin
 Ange sökvägen till filen där du vill spara din PNG-bild. Se till `"YOUR_OUTPUT_DIRECTORY"` är korrekt inställd.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

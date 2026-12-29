@@ -93,11 +93,9 @@ Antes de mergulhar no código, certifique‑se de que possui o seguinte:
 O namespace `com.aspose.imaging` fornece todas as classes principais necessárias para carregar, converter e salvar imagens. Importe‑as no topo do seu arquivo fonte Java para que o compilador possa resolver os tipos.
 
 ```java
-```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.imageoptions.TiffOptions;
 import com.aspose.imaging.fileformats.tiff.enums.TiffExpectedFormat;
-```
 ```
 
 ## Etapa 1: Carregando uma Imagem
@@ -105,18 +103,15 @@ import com.aspose.imaging.fileformats.tiff.enums.TiffExpectedFormat;
 Para ler uma imagem TIFF em Java, chame o método estático `Image.load` passando o caminho do arquivo. Esse método retorna um objeto `Image` que representa todo o raster na memória, pronto para manipulação adicional.
 
 ```java
-```java
 String dataDir = "Your Document Directory" + "ConvertingImages/";
 String sourceFilePath = "testTileDeflate.tif";
 Image image = Image.load(dataDir + sourceFilePath);
-```
 ```
 
 ## Etapa 2: Executando o Processamento de Imagem
 
 A classe `TiffOptions` configura o formato de saída e a compressão para arquivos TIFF. Definindo as propriedades `bitsPerSample` e `compression`, você pode produzir um TIFF codificado em CMYK com compressão LZW, pronto para impressão e eficiente em tamanho.
 
-```java
 ```java
 TiffOptions options = new TiffOptions(TiffExpectedFormat.TiffLzwCmyk);
 String outputFilePath = "testTileDeflateCmyk.tif";
@@ -126,7 +121,6 @@ try {
 } finally {
     image.dispose();
 }
-```
 ```
 
 > **Dica profissional:** Ajuste o `TiffOptions` para experimentar outros métodos de compressão (por exemplo, `TiffLzwRgb`) ou formatos de cor conforme as necessidades do seu projeto.

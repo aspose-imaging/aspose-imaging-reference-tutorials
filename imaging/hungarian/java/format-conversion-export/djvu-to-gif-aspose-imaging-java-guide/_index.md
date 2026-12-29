@@ -138,13 +138,13 @@ Ez a szakasz egy tömör áttekintést nyújt a konverziós munkafolyamatról. E
 `DjvuImage` az Aspose.Imaging DjVu dokumentum ábrázolása, amely minden oldalt egyedi raszter képként tesz elérhetővé.
 
 - **1. lépés: Szükséges osztályok importálása**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **2. lépés: Kép betöltése**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -157,14 +157,14 @@ A kódrészlet megnyit egy DjVu fájlt, és előkészíti a további műveletekh
 `GifOptions` az a osztály, amely meghatározza a GIF‑specifikus beállításokat, mint a színmélység, az interlacing és a tömörítési szint.
 
 - **1. lépés: Szükséges osztályok importálása**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **2. lépés: Exportálási beállítások megadása**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -185,13 +185,13 @@ Ezek a konfigurációk lehetővé teszik a kimeneti GIF minőségének és megje
 `PageOptions` (vagy a kép objektum oldaltartomány‑tulajdonsága) azt mondja meg az Aspose.Imaging‑nek, mely oldalakat kell renderelni, ami elengedhetetlen a többoldalas DjVu fájloknál.
 
 - **1. lépés: Szükséges osztályok importálása**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **2. lépés: Oldaltartomány meghatározása**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -206,7 +206,7 @@ Ez a lépés biztosítja, hogy csak a kiválasztott oldalak kerüljenek a konver
 `Image.save` végrehajtja a tényleges fájlírást, alkalmazva a korábban definiált `GifOptions`‑t.
 
 - **1. lépés: Exportálási beállítások használata a mentéshez**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

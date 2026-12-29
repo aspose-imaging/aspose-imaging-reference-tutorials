@@ -86,6 +86,7 @@ DICOM फ़ाइल को खोलें `FileStream` अपनी निर
 
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

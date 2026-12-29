@@ -137,12 +137,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Hogyan hozzunk létre egy TiffImage példányt Java-ban?
 
@@ -151,14 +151,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Hogyan töltsük be és méretezzük át a forrásképeket egy mappából?
 
@@ -176,7 +176,7 @@ Szűrje a célkönyvtárat JPEG fájlokra, olvassa be minden képet, és mérete
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -186,7 +186,7 @@ Szűrje a célkönyvtárat JPEG fájlokra, olvassa be minden képet, és mérete
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Hogyan adjuk hozzá minden képet keretként a többoldalas TIFF-hez?
 
@@ -209,7 +209,7 @@ Szűrje a célkönyvtárat JPEG fájlokra, olvassa be minden képet, és mérete
         }
         index++;
     }
-    ```  
+```
 
 ## Hogyan mentse el a végleges többoldalas TIFF fájlt?
 
@@ -222,7 +222,7 @@ Hívja meg a `save` metódust a `TiffImage` példányon, megadva a kívánt kime
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Gyakorlati alkalmazások
 

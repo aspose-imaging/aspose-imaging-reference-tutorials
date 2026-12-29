@@ -86,6 +86,7 @@ string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 
 ```csharp
 using (var fileStream = new FileStream(dataDir + "file.dcm\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

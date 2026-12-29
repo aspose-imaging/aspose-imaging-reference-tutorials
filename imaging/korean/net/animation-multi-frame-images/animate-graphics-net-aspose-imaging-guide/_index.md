@@ -135,7 +135,8 @@ scene.Animation = new ParallelAnimation() {
 - **AddObject**: 장면에 그래픽 객체를 추가합니다.
 - **놀다**: 경과 시간에 따라 프레임을 업데이트하여 애니메이션을 재생합니다.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

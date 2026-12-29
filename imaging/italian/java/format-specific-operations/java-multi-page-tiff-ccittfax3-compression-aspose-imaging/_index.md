@@ -137,12 +137,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Come creare un'istanza di TiffImage in Java?
 
@@ -151,14 +151,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Come caricare e ridimensionare le immagini di origine da una cartella?
 
@@ -176,7 +176,7 @@ Filtra la directory di destinazione per i file JPEG, leggi ogni immagine e ridim
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -186,7 +186,7 @@ Filtra la directory di destinazione per i file JPEG, leggi ogni immagine e ridim
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Come aggiungere ogni immagine come frame al TIFF multi‑pagina?
 
@@ -209,7 +209,7 @@ Filtra la directory di destinazione per i file JPEG, leggi ogni immagine e ridim
         }
         index++;
     }
-    ```  
+```
 
 ## Come salvare il file TIFF multi‑pagina finale?
 
@@ -222,7 +222,7 @@ Chiama il metodo `save` sull'istanza `TiffImage`, passando il percorso di output
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Applicazioni pratiche
 

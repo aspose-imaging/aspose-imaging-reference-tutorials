@@ -136,12 +136,12 @@ license.setLicense("path_to_your_license.lic");
     import com.aspose.imaging.sources.FileCreateSource;
 
     TiffOptions outputSettings = new TiffOptions(TiffExpectedFormat.TiffCcittFax3);
-    ```  
+```
 
 ```java
     // Replace "YOUR_OUTPUT_DIRECTORY" with your actual directory path
     outputSettings.setSource(new FileCreateSource("YOUR_OUTPUT_DIRECTORY/output.tiff", false));
-    ```  
+```
 
 ## Java'da bir TiffImage örneği nasıl oluşturulur?
 
@@ -150,14 +150,14 @@ license.setLicense("path_to_your_license.lic");
 ```java
     final int newWidth = 500;
     final int newHeight = 500;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.Image;
     import com.aspose.imaging.fileformats.tiff.TiffImage;
 
     TiffImage tiffImage = (TiffImage) Image.create(outputSettings, newWidth, newHeight);
-    ```  
+```
 
 ## Bir klasörden kaynak görüntüleri nasıl yükleyip yeniden boyutlandırırsınız?
 
@@ -175,7 +175,7 @@ Hedef dizini JPEG dosyaları için filtreleyin, her görüntüyü okuyun ve TIFF
     });
 
     if (files == null) return;
-    ```  
+```
 
 ```java
     import com.aspose.imaging.RasterImage;
@@ -185,7 +185,7 @@ Hedef dizini JPEG dosyaları için filtreleyin, her görüntüyü okuyun ve TIFF
         RasterImage image = (RasterImage) Image.load(fileEntry.getAbsolutePath());
         image.resize(newWidth, newHeight, ResizeType.NearestNeighbourResample);
     }
-    ```  
+```
 
 ## Her görüntüyü çok sayfalı TIFF'e çerçeve olarak nasıl eklersiniz?
 
@@ -208,7 +208,7 @@ Hedef dizini JPEG dosyaları için filtreleyin, her görüntüyü okuyun ve TIFF
         }
         index++;
     }
-    ```  
+```
 
 ## Son çok sayfalı TIFF dosyasını nasıl kaydedersiniz?
 
@@ -221,7 +221,7 @@ Hedef dizini JPEG dosyaları için filtreleyin, her görüntüyü okuyun ve TIFF
         tiffImage.close();
         outputSettings.close();
     }
-    ```  
+```
 
 ## Pratik uygulamalar
 

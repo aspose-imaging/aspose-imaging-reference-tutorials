@@ -117,7 +117,7 @@ Belirli ayarlarla yeni TIFF görüntüleri oluşturmak, çıktı kalitesi ve bi�
 
 1. **Özel TIFF Seçeneklerini Tanımla**:
    TIFF görüntü oluşturma sürecini özelleştirmek için örnek başına bit sayısı, sıkıştırma yöntemi vb. gibi parametreleri belirtin.
-   ```csharp
+```csharp
 tiffOptions createOptions = yeni TiffOptions(TiffExpectedFormat.Default)
 {
     ÖrnekBaşınaBit = yeni ushort[] { 1 },
@@ -130,7 +130,7 @@ tiffOptions createOptions = yeni TiffOptions(TiffExpectedFormat.Default)
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ Bu özellik, çeşitli TIFF görüntülerinden birden fazla kareyi tek bir hedef
 
 1. **Çıkış Görüntüsünü Başlat**:
    İlk kaynak görüntünün ilk karesinden başlayın.
-   ```csharp
+```csharp
 denemek
 {
     foreach (resimlerdeki değişken girişi)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

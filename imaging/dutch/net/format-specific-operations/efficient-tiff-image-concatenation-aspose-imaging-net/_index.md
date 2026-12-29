@@ -117,7 +117,7 @@ Door nieuwe TIFF-afbeeldingen met specifieke instellingen te maken, hebt u meer 
 
 1. **Aangepaste TIFF-opties definiëren**:
    Geef parameters op, zoals bits per sample, compressiemethode, enz., om het proces voor het maken van TIFF-afbeeldingen aan te passen.
-   ```csharp
+```csharp
 tiffOptions createOptions = new TiffOptions(TiffExpectedFormat.Default)
 {
     BitsPerSample = nieuwe ushort[] { 1 },
@@ -130,7 +130,7 @@ tiffOptions createOptions = new TiffOptions(TiffExpectedFormat.Default)
 
 2. **Create the TIFF Image**:
    Instantiate a new `TiffImage` using these options.
-   ```csharp
+```csharp
 TiffImage output = null;
 try
 {
@@ -152,7 +152,7 @@ Met deze functie worden meerdere frames uit verschillende TIFF-afbeeldingen same
 
 1. **Initialiseer uitvoerafbeelding**:
    Begin met het eerste frame van de eerste bronafbeelding.
-   ```csharp
+```csharp
 poging
 {
     foreach (var input in afbeeldingen)
@@ -186,7 +186,7 @@ The final step is to save your concatenated image with all frames combined into 
 
 1. **Save the Final Image**:
    Write the processed image to disk.
-   ```csharp
+```csharp
 try
 {
     if (output != null)

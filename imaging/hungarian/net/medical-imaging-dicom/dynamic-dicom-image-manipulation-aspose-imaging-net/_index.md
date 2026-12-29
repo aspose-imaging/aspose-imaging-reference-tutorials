@@ -93,19 +93,19 @@ Graphics graphics = new Graphics(image);
 Így rajzolhatsz téglalapokat és ellipsziseket különböző színekkel:
 - **Téglalap** lefedi a teljes határt:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.BlueViolet), image.Bounds);
 ```
 
 - **Aqua Rectangle** at a specific location:
   
-  ```csharp
+```csharp
 graphics.FillRectangle(new SolidBrush(Color.Aqua), 10, 20, 50, 20);
 ```
 
 - **Narancssárga ellipszis** egy pontra középre igazítva:
   
-  ```csharp
+```csharp
 graphics.FillEllipse(new SolidBrush(Color.Orange), 30, 50, 70, 30);
 ```
 

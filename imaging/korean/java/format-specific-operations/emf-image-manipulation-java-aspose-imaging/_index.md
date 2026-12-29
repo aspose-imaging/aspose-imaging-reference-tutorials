@@ -107,7 +107,7 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
     com.aspose.imaging.License license = new com.aspose.imaging.License();
     // Apply the license
     license.setLicense("path_to_your_license_file");
-    ```  
+```
 
 ## EMF 파일을 위한 Java 이미지 조작 라이브러리 사용 방법
 

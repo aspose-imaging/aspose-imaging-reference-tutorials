@@ -30,11 +30,11 @@
 ### 所需的庫和環境設置
 1. **Aspose.Imaging 庫**：使用下列方法之一安裝 Aspose.Imaging for .NET：
    - **.NET CLI**：
-     ```shell
+```shell
 dotnet 新增套件 Aspose.Imaging
 ```
    - **Package Manager**:
-     ```powershell
+```powershell
 Install-Package Aspose.Imaging
 ```
    - **NuGet 套件管理器 UI**：搜尋“Aspose.Imaging”並安裝最新版本。
@@ -52,7 +52,7 @@ Aspose.Imaging 需要許可證才能使用全部功能：
 1. **安裝**：根據您的首選方法執行安裝步驟。
 2. **許可證初始化**：
    - 在應用程式啟動時使用以下命令初始化許可證文件：
-     ```csharp
+```csharp
 Aspose.Imaging.License 許可證 = 新的 Aspose.Imaging.License();
 許可證.設定許可證（“Aspose.Total.lic”）；
 ```
@@ -67,18 +67,18 @@ This section demonstrates how to load CMX image files from a directory and conve
 
 #### Step-by-Step Implementation
 1. **Define Directory Path**: Set up the path where your CMX images are stored.
-   ```csharp
+```csharp
 private const string DocumentDirectory = @"YOUR_DOCUMENT_DIRECTORY";
 ```
 2. **指定影像文件**：建立一個包含要轉換的 CMX 影像檔案名稱的陣列。
-   ```csharp
+```csharp
 字串[] 檔名 = 新字串[] {
     "矩形.cmx",
     // 根據需要新增更多文件
 };
 ```
 3. **Conversion Logic**: Implement a method that loads each image and converts it to PNG.
-   ```csharp
+```csharp
 using Aspose.Imaging;
 using Aspose.Imaging.ImageOptions;
 

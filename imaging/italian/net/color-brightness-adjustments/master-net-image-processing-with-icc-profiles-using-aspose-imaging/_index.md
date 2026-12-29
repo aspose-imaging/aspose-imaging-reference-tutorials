@@ -125,7 +125,7 @@ Capire come gestire i profili ICC può essere utile in diversi scenari:
 ## Considerazioni sulle prestazioni
 Per garantire prestazioni ottimali, tieni presente questi suggerimenti:
 - **Gestione della memoria**: Gestire in modo efficiente le risorse eliminando flussi e oggetti non più necessari.
-  ```csharp
+```csharp
 globale utilizzando il sistema;
 rgbprofile.Dispose();
 cmykprofile.Dispose();

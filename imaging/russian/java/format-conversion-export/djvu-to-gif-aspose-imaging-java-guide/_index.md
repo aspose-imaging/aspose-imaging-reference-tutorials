@@ -135,13 +135,13 @@ compile(group: 'com.aspose', name: 'aspose-imaging', version: '25.5')
 `DjvuImage` — представление Aspose.Imaging документа DjVu, предоставляющее каждую страницу как отдельное растровое изображение.
 
 - **Шаг 1: Импортировать необходимые классы**  
-  ```java
+```java
 import com.aspose.imaging.Image;
 import com.aspose.imaging.fileformats.djvu.DjvuImage;
 ```  
 
 - **Шаг 2: Загрузить изображение**  
-  ```java
+```java
 try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.djvu")) {
     // The DjvuImage object is now ready for further processing.
 }
@@ -154,14 +154,14 @@ try (DjvuImage image = (DjvuImage) Image.load("YOUR_DOCUMENT_DIRECTORY/Sample.dj
 `GifOptions` — класс, определяющий настройки GIF, такие как глубина цвета, чередование строк и уровень сжатия.
 
 - **Шаг 1: Импортировать необходимые классы**  
-  ```java
+```java
 import com.aspose.imaging.ColorPaletteHelper;
 import com.aspose.imaging.imageoptions.GifOptions;
 import com.aspose.imaging.ResolutionSetting;
 ```  
 
 - **Шаг 2: Установить параметры экспорта**  
-  ```java
+```java
 // Create GIF options with default settings.
 GifOptions exportOptions = new GifOptions();
 
@@ -182,13 +182,13 @@ exportOptions.setPalette(ColorPaletteHelper.create8Bit());
 `PageOptions` (или свойство диапазона страниц у объекта изображения) указывает Aspose.Imaging, какие страницы рендерить, что важно для многостраничных файлов DjVu.
 
 - **Шаг 1: Импортировать необходимые классы**  
-  ```java
+```java
 import com.aspose.imaging.IntRange;
 import com.aspose.imaging.imageoptions.DjvuMultiPageOptions;
 ```  
 
 - **Шаг 2: Определить диапазон страниц**  
-  ```java
+```java
 // Export the first two pages (0 and 1).
 IntRange pageRange = new IntRange(0, 2);
 
@@ -203,7 +203,7 @@ exportOptions.setMultiPageOptions(multiPageOptions);
 `Image.save` выполняет фактическую запись файла, применяя ранее определённые `GifOptions`.
 
 - **Шаг 1: Использовать параметры экспорта для сохранения**  
-  ```java
+```java
 image.save("YOUR_OUTPUT_DIRECTORY/ConvertDjvuPagesToGif_out.gif", exportOptions);
 ```  
 

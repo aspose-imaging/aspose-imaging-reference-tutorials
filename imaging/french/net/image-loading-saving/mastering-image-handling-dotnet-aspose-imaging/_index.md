@@ -96,6 +96,7 @@ Découvrez comment enregistrer vos images chargées au format PNG avec des optio
 Définissez le chemin d'accès au fichier où vous souhaitez enregistrer votre image PNG. Assurez-vous `"YOUR_OUTPUT_DIRECTORY"` est correctement réglé.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

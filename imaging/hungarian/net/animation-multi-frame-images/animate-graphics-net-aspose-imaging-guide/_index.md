@@ -135,7 +135,8 @@ A `Scene` osztály kezeli az objektumokat és kezeli az animációk lejátszás�
 - **Objektum hozzáadása**: Grafikus objektumokat ad a jelenethez.
 - **Játék**: Az animációt az eltelt idő alapján frissíti a képkockákat.
 
-```csharp\public void Play(ApngImage animationImage, uint totalDuration) {
+```csharp
+public void Play(ApngImage animationImage, uint totalDuration) {
     // Logic to update and render frames over specified duration
 }
 ```

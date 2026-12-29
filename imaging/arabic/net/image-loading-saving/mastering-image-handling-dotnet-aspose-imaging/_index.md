@@ -96,6 +96,7 @@ using (Image image = Image.Load(inputFileName)) {
 حدد مسار الملف الذي تريد حفظ صورة PNG فيه. تأكد من `"YOUR_OUTPUT_DIRECTORY"` تم ضبطه بشكل صحيح.
 ```csharp
 string outputFileName = Path.Combine("YOUR_OUTPUT_DIRECTORY\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
